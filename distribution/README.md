@@ -21,3 +21,9 @@ These are six **draft** WinGet manifests, not accepted public package IDs. The s
 - Chocolatey and Microsoft Store are not submitted. Store packaging and signature decisions remain deferred. No paid services, new copyright holders, or separate Software Center.
 
 Official guidance: https://learn.microsoft.com/windows/package-manager/package/manifest and https://learn.microsoft.com/windows/package-manager/package/winget-validation.
+
+## Verified audit — 2026-11-27
+
+[Windows audit run 45982574863](https://github.com/gs-applabs/gs-applabs/actions/runs/45982574863) completed successfully. All six downloaded installer files matched their API digests and SHA-256 sidecars. This does not certify malware safety or digital signatures. Manifest CLI availability is recorded in the attached report.
+
+[Clean installation and uninstall test run](https://github.com/gs-applabs/gs-applabs/actions/runs/45982879786) — consult actual job conclusions; a queued or failed test is not a pass.

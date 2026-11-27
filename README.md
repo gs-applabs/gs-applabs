@@ -111,6 +111,12 @@ Silent, 30-second tours of real application screenshots. These are slideshows, n
 
 [All media and social artwork / Όλα τα πολυμέσα](assets/showcase/README.md)
 
+### Real interaction video / Βίντεο πραγματικής λειτουργίας
+
+[OPSIS Media Suite — 30 seconds of real UI actions](https://github.com/gs-applabs/OpsisMediaSuite/tree/master/docs/live-demo). This capture contains 240 actual frames sampled at 8 fps, including test tone, visualizer, presets and tab changes. / Πραγματικές ενέργειες στην εφαρμογή, όχι slideshow.
+
+[Public release integrity and distribution readiness](distribution/README.md) — WinGet drafts and independent hash audit, not a claim of package-store acceptance.
+
 ## Product showcase / Στιγμιότυπα εφαρμογών
 
 Fresh interface snapshots rendered by the real applications in isolated Windows CI environments. Click a preview to explore the corresponding gallery. / Νέα στιγμιότυπα από τις πραγματικές εφαρμογές σε Windows CI. Επιλέξτε μια εικόνα για ολόκληρη τη συλλογή.
