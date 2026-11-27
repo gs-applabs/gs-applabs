@@ -79,16 +79,26 @@ Six public software projects with published releases. Choose a product to explor
 
 ## Product showcase / Στιγμιότυπα εφαρμογών
 
+Fresh interface snapshots rendered by the real applications in isolated Windows CI environments. Click a preview to explore the corresponding gallery. / Νέα στιγμιότυπα από τις πραγματικές εφαρμογές σε Windows CI. Επιλέξτε μια εικόνα για ολόκληρη τη συλλογή.
+
 <table>
 <tr>
-<td width="50%"><a href="https://github.com/gs-applabs/GearWin"><img src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/img/en_Home.png" alt="GearWin home screen" width="100%"/></a><br/><sub>GearWin · System dashboard</sub></td>
-<td width="50%"><a href="https://github.com/gs-applabs/OpsisMediaSuite"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/img/dark-player.png" alt="Opsis Media Suite dark player" width="100%"/></a><br/><sub>OPSIS Media Suite · Dark player</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/Opsis/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/Opsis/main/docs/product-snapshots/page-Dashboard.png" alt="OPSIS · Dashboard" width="100%"/></a><br/><sub>OPSIS · Dashboard</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/Opsis/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/Opsis/main/docs/product-snapshots/page-Wallpaper.png" alt="OPSIS · Wallpaper gallery" width="100%"/></a><br/><sub>OPSIS · Wallpaper gallery</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisMediaSuite/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/0-midnight-player.png" alt="Media Suite · Player" width="100%"/></a><br/><sub>Media Suite · Player</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisMediaSuite/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png" alt="Media Suite · Audio enhancement" width="100%"/></a><br/><sub>Media Suite · Audio enhancement</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisNewsCrawler/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-analytics/analytics-00.png" alt="News Crawler · Analytics" width="100%"/></a><br/><sub>News Crawler · Analytics</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/san-shmera/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png" alt="Chronikologio · Calendar" width="100%"/></a><br/><sub>Chronikologio · Calendar</sub></td>
 </tr>
 </table>
 
-<a href="https://github.com/gs-applabs/OpsisNewsCrawler"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/screenshots/bar-news-1.png" width="100%" alt="OPSIS News Crawler news bar"/></a>
+<a href="https://github.com/gs-applabs/OpsisNewsCrawler/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-bar/snapshot-bar.png" width="100%" alt="OPSIS News Crawler bar preview"/></a>
 
-<sub>Existing project screenshots; they illustrate the interfaces and may depict earlier builds.</sub>
+<sub>Application-rendered previews; some views use sample data. Galleries record the source commit. These images do not constitute full functional acceptance tests.</sub>
 
 ## Ecosystem / Οικοσύστημα
 
