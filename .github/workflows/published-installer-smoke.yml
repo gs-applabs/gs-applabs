@@ -1,0 +1,31 @@
+name: Published installer clean install and uninstall
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/test_published_installer.ps1','.github/workflows/published-installer-smoke.yml']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        app: [Opsis, GearWin, OpsisMediaSuite, OpsisNewsCrawler, Kombos, san-shmera]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - name: Test actual public installer in clean VM
+        shell: pwsh
+        run: ./tools/test_published_installer.ps1 -Repository '${{ matrix.app }}'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: installer-smoke-${{ matrix.app }}
+          path: ${{ runner.temp }}/gs-installer-smoke/
+          if-no-files-found: warn
