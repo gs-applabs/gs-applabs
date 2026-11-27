@@ -12,9 +12,15 @@
 
 ---
 
+<details>
+<summary><b>Animated studio showcase / Κινούμενη παρουσίαση GS App Labs</b></summary>
+<p align="center"><img src="assets/showcase/gs-applabs.gif" width="100%" alt="Animated slideshow of six real application screenshots"/></p>
+<sub>Screenshot slideshow, not a live screen recording. / Παρουσίαση στιγμιοτύπων, όχι ζωντανή καταγραφή.</sub>
+</details>
+
 ## Website & support / Ιστότοπος και υποστήριξη
 
-[Website source / Πηγαίος κώδικας ιστοτόπου](index.html) · [FAQ, security and roadmap / Συχνές ερωτήσεις, ασφάλεια και πορεία](support.html) · [Visual showcase / Οπτική παρουσίαση](showcase.html)
+[Website source / Πηγαίος κώδικας ιστοτόπου](index.html) · [FAQ, security and roadmap / Συχνές ερωτήσεις, ασφάλεια και πορεία](support.html) · [GIF, video & social preview gallery / Συλλογή GIF, βίντεο και εικόνων](assets/showcase/README.md)
 
 The standalone static website source is maintained here. A live hosting URL will be added only after deployment is verified.
 
@@ -43,13 +49,15 @@ Six public software projects with published releases. Choose a product to explor
 <a href="https://github.com/gs-applabs/Opsis"><img width="100%" src="assets/projects/opsis.svg" alt="OPSIS"/></a>
 <p><b>Live wallpapers, widgets, desktop organization, Windows appearance and plugin integration.</b><br/>Κινούμενα φόντα, widgets, οργάνωση επιφάνειας εργασίας και εξατομίκευση Windows.</p>
 <p><sub>C# · .NET 11 · WebView2</sub></p>
-<p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><b>Download / Λήψη · v2.8.0.2511</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis">Source / Κώδικας</a></p>
+<p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis">Source / Κώδικας</a> &nbsp;·&nbsp; <a href="assets/showcase/opsis.mp4">30s tour</a></p>
+<p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/Opsis?label=release"/></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/gs-applabs/GearWin"><img width="100%" src="assets/projects/gearwin.svg" alt="GearWin"/></a>
 <p><b>Windows maintenance, optimization, system diagnostics, backup and migration tools.</b><br/>Συντήρηση, βελτιστοποίηση, διαγνωστικά, αντίγραφα ασφαλείας και εργαλεία μεταφοράς.</p>
 <p><sub>C# · WPF · .NET 11</sub></p>
-<p><a href="https://github.com/gs-applabs/GearWin/releases/latest"><b>Download / Λήψη · v7.0.0</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/GearWin">Source / Κώδικας</a></p>
+<p><a href="https://github.com/gs-applabs/GearWin/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/GearWin">Source / Κώδικας</a> &nbsp;·&nbsp; <a href="assets/showcase/gearwin.mp4">30s tour</a></p>
+<p><a href="https://github.com/gs-applabs/GearWin/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/GearWin?label=release"/></a></p>
 </td>
 </tr>
 <tr>
@@ -57,13 +65,15 @@ Six public software projects with published releases. Choose a product to explor
 <a href="https://github.com/gs-applabs/OpsisMediaSuite"><img width="100%" src="assets/projects/media.svg" alt="OPSIS Media Suite"/></a>
 <p><b>Media playback, real-time audio enhancement, equalizer, visualizers and conversion.</b><br/>Αναπαραγωγή πολυμέσων, ενίσχυση ήχου, ισοσταθμιστής, οπτικοποιήσεις και μετατροπές.</p>
 <p><sub>Electron · JavaScript · Web Audio</sub></p>
-<p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><b>Download / Λήψη · v2.4.2</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite">Source / Κώδικας</a></p>
+<p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite">Source / Κώδικας</a> &nbsp;·&nbsp; <a href="assets/showcase/media.mp4">30s tour</a></p>
+<p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisMediaSuite?label=release"/></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/gs-applabs/OpsisNewsCrawler"><img width="100%" src="assets/projects/crawler.svg" alt="OPSIS News Crawler"/></a>
 <p><b>Desktop news ticker, markets, weather feeds and an analytics workspace.</b><br/>Μπάρα ειδήσεων, αγορές, καιρός και περιβάλλον ανάλυσης πληροφοριών.</p>
 <p><sub>C# · .NET 11</sub></p>
-<p><a href="https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest"><b>Download / Λήψη · v0.30.0</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisNewsCrawler">Source / Κώδικας</a></p>
+<p><a href="https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisNewsCrawler">Source / Κώδικας</a> &nbsp;·&nbsp; <a href="assets/showcase/crawler.mp4">30s tour</a></p>
+<p><a href="https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisNewsCrawler?label=release"/></a></p>
 </td>
 </tr>
 <tr>
@@ -71,18 +81,35 @@ Six public software projects with published releases. Choose a product to explor
 <a href="https://github.com/gs-applabs/Kombos"><img width="100%" src="assets/projects/kombos.svg" alt="Kombos"/></a>
 <p><b>A Windows hub for AI agents, tool discovery, projects, prompts and local gateway workflows.</b><br/>Κόμβος AI agents, εργαλείων, projects, prompts και τοπικής διασύνδεσης.</p>
 <p><sub>C# · WPF · .NET 11</sub></p>
-<p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><b>Download / Λήψη · v4.9.9</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos">Source / Κώδικας</a></p>
+<p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos">Source / Κώδικας</a> &nbsp;·&nbsp; <a href="assets/showcase/kombos.mp4">30s tour</a></p>
+<p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/Kombos?label=release"/></a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/gs-applabs/san-shmera"><img width="100%" src="assets/projects/chronikologio.svg" alt="Chronikologio"/></a>
 <p><b>Name days, holidays and historical events for Greece and Cyprus, with Opsis integration.</b><br/>Εορτολόγιο, αργίες και ιστορικά γεγονότα για Ελλάδα και Κύπρο, με διασύνδεση Opsis.</p>
 <p><sub>C# · WinForms · .NET 11</sub></p>
-<p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><b>Download / Λήψη · v1.2.1</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera">Source / Κώδικας</a></p>
+<p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera">Source / Κώδικας</a> &nbsp;·&nbsp; <a href="assets/showcase/chronikologio.mp4">30s tour</a></p>
+<p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/san-shmera?label=release"/></a></p>
 </td>
 </tr>
 </table>
 
-<sub>Versions shown were verified against published GitHub releases on 27 November 2026. Download links always point to the latest published release.</sub>
+<sub>Release badges and download links point to current GitHub release information. Third-party badge caching may delay updates.</sub>
+
+## Video tours / Βίντεο παρουσίασης
+
+Silent, 30-second tours of real application screenshots. These are slideshows, not recordings of live interactions. / Παρουσιάσεις πραγματικών στιγμιοτύπων 30 δευτερολέπτων, χωρίς ήχο.
+
+| Application / Εφαρμογή | Preview | Video |
+|---|---|---|
+| [OPSIS](https://github.com/gs-applabs/Opsis) | [GIF](assets/showcase/opsis.gif) | [MP4](assets/showcase/opsis.mp4) |
+| [GearWin](https://github.com/gs-applabs/GearWin) | [GIF](assets/showcase/gearwin.gif) | [MP4](assets/showcase/gearwin.mp4) |
+| [OPSIS Media Suite](https://github.com/gs-applabs/OpsisMediaSuite) | [GIF](assets/showcase/media.gif) | [MP4](assets/showcase/media.mp4) |
+| [OPSIS News Crawler](https://github.com/gs-applabs/OpsisNewsCrawler) | [GIF](assets/showcase/crawler.gif) | [MP4](assets/showcase/crawler.mp4) |
+| [Kombos](https://github.com/gs-applabs/Kombos) | [GIF](assets/showcase/kombos.gif) | [MP4](assets/showcase/kombos.mp4) |
+| [Χρονικολόγιο](https://github.com/gs-applabs/san-shmera) | [GIF](assets/showcase/chronikologio.gif) | [MP4](assets/showcase/chronikologio.mp4) |
+
+[All media and social artwork / Όλα τα πολυμέσα](assets/showcase/README.md)
 
 ## Product showcase / Στιγμιότυπα εφαρμογών
 

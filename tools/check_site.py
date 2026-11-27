@@ -20,7 +20,7 @@ class Check(HTMLParser):
         if "id" in attrs:
             assert attrs["id"] not in self.ids,attrs["id"]
             self.ids.add(attrs["id"])
-        for attr in ("src","href","data-image"):
+        for attr in ("src","href","data-image","poster"):
             val=attrs.get(attr)
             if not val:continue
             u=urlsplit(val)
