@@ -1,0 +1,39 @@
+name: Create public multimedia showcase
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/create_showcase.py','.github/workflows/multimedia-showcase.yml']
+permissions:
+  contents: write
+concurrency:
+  group: gs-multimedia
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - run: ffmpeg -version
+      - run: python tools/create_showcase.py
+      - run: python tools/check_site.py
+      - name: Save validated media
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/showcase *.html
+          git diff --cached --quiet && exit 0
+          git commit -m 'docs: publish actual screenshot tours and social preview artwork'
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gs-multimedia-showcase
+          path: assets/showcase/
+          if-no-files-found: warn
