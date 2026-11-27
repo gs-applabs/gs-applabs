@@ -87,11 +87,15 @@ Fresh interface snapshots rendered by the real applications in isolated Windows 
 <td width="50%" valign="top"><a href="https://github.com/gs-applabs/Opsis/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/Opsis/main/docs/product-snapshots/page-Wallpaper.png" alt="OPSIS · Wallpaper gallery" width="100%"/></a><br/><sub>OPSIS · Wallpaper gallery</sub></td>
 </tr>
 <tr>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/GearWin/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/product-snapshots/0-Home-0.png" alt="GearWin · System dashboard" width="100%"/></a><br/><sub>GearWin · System dashboard</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/GearWin/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/product-snapshots/1-System-1.png" alt="GearWin · System tools" width="100%"/></a><br/><sub>GearWin · System tools</sub></td>
+</tr>
+<tr>
 <td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisMediaSuite/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/0-midnight-player.png" alt="Media Suite · Player" width="100%"/></a><br/><sub>Media Suite · Player</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisMediaSuite/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png" alt="Media Suite · Audio enhancement" width="100%"/></a><br/><sub>Media Suite · Audio enhancement</sub></td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisNewsCrawler/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-analytics/analytics-00.png" alt="News Crawler · Analytics" width="100%"/></a><br/><sub>News Crawler · Analytics</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisNewsCrawler/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-portfolio/snapshot-portfolio.png" alt="News Crawler · Portfolio" width="100%"/></a><br/><sub>News Crawler · Portfolio</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/gs-applabs/san-shmera/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png" alt="Chronikologio · Calendar" width="100%"/></a><br/><sub>Chronikologio · Calendar</sub></td>
 </tr>
 </table>
