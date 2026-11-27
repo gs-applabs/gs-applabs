@@ -1,0 +1,23 @@
+# Draft for local validation only. Not submitted or accepted by WinGet.
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+PackageIdentifier: GSAppLabs.Kombos
+PackageVersion: "4.9.9"
+PackageLocale: en-US
+Publisher: "gs-applabs"
+PublisherUrl: https://github.com/gs-applabs
+PublisherSupportUrl: https://github.com/gs-applabs/Kombos/issues
+PackageName: "Κόμβος"
+PackageUrl: https://github.com/gs-applabs/Kombos
+License: MIT
+LicenseUrl: https://github.com/gs-applabs/Kombos/blob/v4.9.9/LICENSE
+ShortDescription: "Windows workspace for AI agents, tools and projects."
+ReleaseNotesUrl: https://github.com/gs-applabs/Kombos/releases/tag/v4.9.9
+InstallerType: inno
+Scope: machine
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/gs-applabs/Kombos/releases/download/v4.9.9/KombosSetup-4.9.9.exe
+    InstallerSha256: 2FAC2D8132C5115A6475D5CE2FDE598142A57CF6F2380113505EC75B1009F39C
+    ProductCode: "{B3D8F2A1-6C4E-4A9F-9D2B-1E7F5C8A3B60}_is1"
+ManifestType: singleton
+ManifestVersion: 1.6.0

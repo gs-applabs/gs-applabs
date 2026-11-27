@@ -1,0 +1,27 @@
+name: Public release and WinGet draft audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['distribution/release-specs.json','tools/create_winget_drafts.py','tools/audit_release_drafts.ps1','.github/workflows/release-distribution-audit.yml']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/create_winget_drafts.py
+      - name: Verify published installer bytes and inspect metadata
+        shell: pwsh
+        run: ./tools/audit_release_drafts.ps1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-distribution-audit
+          path: ${{ runner.temp }}/gs-release-audit/
+          if-no-files-found: warn

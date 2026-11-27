@@ -1,0 +1,23 @@
+# Draft for local validation only. Not submitted or accepted by WinGet.
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+PackageIdentifier: GSAppLabs.OpsisNewsCrawler
+PackageVersion: "0.30.0"
+PackageLocale: en-US
+Publisher: "gs-applabs"
+PublisherUrl: https://github.com/gs-applabs
+PublisherSupportUrl: https://github.com/gs-applabs/OpsisNewsCrawler/issues
+PackageName: "Opsis News Crawler"
+PackageUrl: https://github.com/gs-applabs/OpsisNewsCrawler
+License: MIT
+LicenseUrl: https://github.com/gs-applabs/OpsisNewsCrawler/blob/v0.30.0/LICENSE
+ShortDescription: "News and market tickers, weather and analytics."
+ReleaseNotesUrl: https://github.com/gs-applabs/OpsisNewsCrawler/releases/tag/v0.30.0
+InstallerType: inno
+Scope: machine
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/gs-applabs/OpsisNewsCrawler/releases/download/v0.30.0/OpsisNewsCrawler-Setup.exe
+    InstallerSha256: D027FE8EC07474D6A957EA2D42634E7F51429D1E2805F4C0E1F3E2F03DCA5A1A
+    ProductCode: "{B7E3C9A2-5D41-4F68-9A0E-3C1D7F52A8B4}_is1"
+ManifestType: singleton
+ManifestVersion: 1.6.0

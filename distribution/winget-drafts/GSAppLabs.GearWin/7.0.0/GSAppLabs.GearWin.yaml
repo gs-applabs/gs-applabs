@@ -1,0 +1,23 @@
+# Draft for local validation only. Not submitted or accepted by WinGet.
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+PackageIdentifier: GSAppLabs.GearWin
+PackageVersion: "7.0.0"
+PackageLocale: en-US
+Publisher: "gs-applabs"
+PublisherUrl: https://github.com/gs-applabs
+PublisherSupportUrl: https://github.com/gs-applabs/GearWin/issues
+PackageName: "GearWin - Complete PC Care"
+PackageUrl: https://github.com/gs-applabs/GearWin
+License: MIT
+LicenseUrl: https://github.com/gs-applabs/GearWin/blob/v7.0.0/LICENSE
+ShortDescription: "Windows maintenance, diagnostics, backup and migration."
+ReleaseNotesUrl: https://github.com/gs-applabs/GearWin/releases/tag/v7.0.0
+InstallerType: inno
+Scope: machine
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/gs-applabs/GearWin/releases/download/v7.0.0/GearWin-Setup-7.0.0.exe
+    InstallerSha256: C2CD4AD1094AB24D6C6E0C3F178D2652D95ABE573156C92FE0D4A47E26CD7276
+    ProductCode: "{B7B4D3B0-7B2A-4B0C-9D5A-2F6C9A1E4D2A}_is1"
+ManifestType: singleton
+ManifestVersion: 1.6.0

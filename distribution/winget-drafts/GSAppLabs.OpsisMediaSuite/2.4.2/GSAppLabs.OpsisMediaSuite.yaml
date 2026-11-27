@@ -1,0 +1,23 @@
+# Draft for local validation only. Not submitted or accepted by WinGet.
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+PackageIdentifier: GSAppLabs.OpsisMediaSuite
+PackageVersion: "2.4.2"
+PackageLocale: en-US
+Publisher: "gs-applabs"
+PublisherUrl: https://github.com/gs-applabs
+PublisherSupportUrl: https://github.com/gs-applabs/OpsisMediaSuite/issues
+PackageName: "Opsis Media Suite"
+PackageUrl: https://github.com/gs-applabs/OpsisMediaSuite
+License: MIT
+LicenseUrl: https://github.com/gs-applabs/OpsisMediaSuite/blob/v2.4.2/LICENSE
+ShortDescription: "Media playback, audio enhancement and conversion."
+ReleaseNotesUrl: https://github.com/gs-applabs/OpsisMediaSuite/releases/tag/v2.4.2
+InstallerType: inno
+Scope: machine
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/gs-applabs/OpsisMediaSuite/releases/download/v2.4.2/OpsisMediaSuite-Setup-2.4.2.exe
+    InstallerSha256: 2E82A1B3BCF5BDC2E80C88BFF29B691FDA03A6D2F288BA1CDE3BC419CBE5AD6C
+    ProductCode: "{6F1D2C84-3B7A-4E59-A0C2-9D4E8B5A17F3}_is1"
+ManifestType: singleton
+ManifestVersion: 1.6.0

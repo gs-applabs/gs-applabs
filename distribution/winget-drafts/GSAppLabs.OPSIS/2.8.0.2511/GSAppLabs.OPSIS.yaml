@@ -1,0 +1,23 @@
+# Draft for local validation only. Not submitted or accepted by WinGet.
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+PackageIdentifier: GSAppLabs.OPSIS
+PackageVersion: "2.8.0.2511"
+PackageLocale: en-US
+Publisher: "gs-applabs"
+PublisherUrl: https://github.com/gs-applabs
+PublisherSupportUrl: https://github.com/gs-applabs/Opsis/issues
+PackageName: "Opsis - Desktop Customization"
+PackageUrl: https://github.com/gs-applabs/Opsis
+License: MIT
+LicenseUrl: https://github.com/gs-applabs/Opsis/blob/v2.8.0.2511/LICENSE
+ShortDescription: "Windows desktop customization, wallpapers and widgets."
+ReleaseNotesUrl: https://github.com/gs-applabs/Opsis/releases/tag/v2.8.0.2511
+InstallerType: inno
+Scope: machine
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/gs-applabs/Opsis/releases/download/v2.8.0.2511/OpsisSetup.exe
+    InstallerSha256: EA3BC042D0EDC98C530FC0C3C9312C49FA612FACE406A5B920829F7BE398837B
+    ProductCode: "{A9E8F765-1234-4567-89AB-CDEF01234567}_is1"
+ManifestType: singleton
+ManifestVersion: 1.6.0
