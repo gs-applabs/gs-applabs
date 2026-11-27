@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="#applications--εφαρμογές"><b>Applications / Εφαρμογές</b></a> &nbsp;·&nbsp;
+  <a href="#product-showcase--στιγμιότυπα-εφαρμογών"><b>Screenshots / Στιγμιότυπα</b></a> &nbsp;·&nbsp;
   <a href="#ecosystem--οικοσύστημα"><b>Ecosystem / Οικοσύστημα</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/gs-applabs?tab=repositories"><b>Repositories</b></a>
 </p>
@@ -97,6 +98,10 @@ Fresh interface snapshots rendered by the real applications in isolated Windows 
 <tr>
 <td width="50%" valign="top"><a href="https://github.com/gs-applabs/OpsisNewsCrawler/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-portfolio/snapshot-portfolio.png" alt="News Crawler · Portfolio" width="100%"/></a><br/><sub>News Crawler · Portfolio</sub></td>
 <td width="50%" valign="top"><a href="https://github.com/gs-applabs/san-shmera/tree/main/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png" alt="Chronikologio · Calendar" width="100%"/></a><br/><sub>Chronikologio · Calendar</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/Kombos/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/product-snapshots/0-catalog-agents.png" alt="Kombos · Agents and automation" width="100%"/></a><br/><sub>Kombos · Agents &amp; automation</sub></td>
+<td width="50%" valign="top"><a href="https://github.com/gs-applabs/Kombos/tree/master/docs/product-snapshots"><img src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/product-snapshots/1-catalog-text.png" alt="Kombos · AI workspace in dark mode" width="100%"/></a><br/><sub>Kombos · AI workspace / Dark mode</sub></td>
 </tr>
 </table>
 
