@@ -12,6 +12,12 @@
 
 ---
 
+## Website & support / Ιστότοπος και υποστήριξη
+
+[Website source / Πηγαίος κώδικας ιστοτόπου](index.html) · [FAQ, security and roadmap / Συχνές ερωτήσεις, ασφάλεια και πορεία](support.html) · [Visual showcase / Οπτική παρουσίαση](showcase.html)
+
+The standalone static website source is maintained here. A live hosting URL will be added only after deployment is verified.
+
 ## Find the right app / Βρες την εφαρμογή σου
 
 | I want to… / Θέλω να… | Start here / Επιλογή |

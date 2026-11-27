@@ -1,0 +1,29 @@
+name: Refresh public download catalogue
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 5 * * 1,4'
+permissions:
+  contents: write
+concurrency:
+  group: release-catalogue
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python tools/refresh_releases.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add release-data.js
+          git diff --cached --quiet && exit 0
+          git commit -m 'docs: refresh verified public release metadata'
+          git push origin HEAD:main
