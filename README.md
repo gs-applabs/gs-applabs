@@ -2,12 +2,11 @@
 
 <p align="center">
   <a href="#applications--εφαρμογές"><b>Applications / Εφαρμογές</b></a> &nbsp;·&nbsp;
-  <a href="#in-development--υπό-ανάπτυξη"><b>In development / Υπό ανάπτυξη</b></a> &nbsp;·&nbsp;
   <a href="#ecosystem--οικοσύστημα"><b>Ecosystem / Οικοσύστημα</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/gs-applabs?tab=repositories"><b>Repositories</b></a>
 </p>
 
-<p align="center"><b>Windows desktop software · AI tools · Media · Digital libraries</b><br/>
+<p align="center"><b>Windows desktop software · AI tools · Media · Digital culture</b><br/>
 Ανεξάρτητη ανάπτυξη λογισμικού, με έμφαση στη χρηστικότητα, την εμφάνιση και την καθημερινή παραγωγικότητα.</p>
 
 ---
@@ -78,21 +77,6 @@ Six public software projects with published releases. Choose a product to explor
 
 <sub>Existing project screenshots; they illustrate the interfaces and may depict earlier builds.</sub>
 
-## In development / Υπό ανάπτυξη
-
-Projects and initiatives without a public download listed here. / Έργα χωρίς δημόσιο σύνδεσμο λήψης στην παρούσα σελίδα.
-
-| Project / Έργο | Focus / Αντικείμενο |
-| :--- | :--- |
-| **OPSIS 3.0 & wallpaper collections** | Next-generation desktop personalization and animated backgrounds / Επόμενη γενιά εξατομίκευσης και κινούμενων φόντων |
-| **OPSIS UI** | Shared visual components and design system / Κοινά στοιχεία διεπαφής και ενιαία σχεδιαστική ταυτότητα |
-| **ENFIA Pro** | Property-tax software / Εφαρμογή φορολογίας ακινήτων |
-| **HELLENIKA — Ελληνική Γραμματεία** | Digital library of ancient Greek texts and translations / Ψηφιακή βιβλιοθήκη αρχαίας ελληνικής γραμματείας |
-| **Παγκόσμια Λογοτεχνία — World Literature** | Digital literary library and Greek translations / Ψηφιακή βιβλιοθήκη και ελληνικές μεταφράσεις λογοτεχνίας |
-| **Patchback** | Game modification and patch management / Διαχείριση mods και patches παιχνιδιών |
-
-The projects above are presented as portfolio initiatives, not as announcements of completed builds or available public downloads. Private source code and internal project details are not linked here.
-
 ## Ecosystem / Οικοσύστημα
 
 **OPSIS** connects desktop personalization with related applications through its plugin ecosystem. News Crawler, Media Suite and Chronikologio also have their own standalone roles.
@@ -121,9 +105,9 @@ Other public material: [Educational seminar / Σεμινάριο](https://github
 
 ## About / Σχετικά
 
-**GS App Labs** is the independent software portfolio of Giorgos Stergiopoulos. It brings together public open-source Windows applications, experimental projects and digital culture initiatives.
+**GS App Labs** is the independent software portfolio of Giorgos Stergiopoulos. It brings together public open-source Windows applications and digital culture projects.
 
-Το **GS App Labs** συγκεντρώνει τις εφαρμογές και τα έργα του Γιώργου Στεργιόπουλου, από εργαλεία Windows και τεχνητής νοημοσύνης έως ψηφιακές βιβλιοθήκες. Οι άδειες χρήσης και οι οδηγίες εγκατάστασης περιγράφονται στα αντίστοιχα αποθετήρια.
+Το **GS App Labs** συγκεντρώνει τις εφαρμογές και τα έργα του Γιώργου Στεργιόπουλου, από εργαλεία Windows και τεχνητής νοημοσύνης έως εφαρμογές πολυμέσων και πολιτισμού. Οι άδειες χρήσης και οι οδηγίες εγκατάστασης περιγράφονται στα αντίστοιχα αποθετήρια.
 
 For support and feedback, use the relevant public project's Issues page. / Για υποστήριξη και προτάσεις, χρησιμοποιήστε τα Issues του αντίστοιχου δημόσιου έργου.
 
