@@ -11,6 +11,19 @@
 
 ---
 
+## Find the right app / Βρες την εφαρμογή σου
+
+| I want to… / Θέλω να… | Start here / Επιλογή |
+|---|---|
+| Personalize my desktop / Εξατομικεύσω την επιφάνεια εργασίας | [OPSIS](https://github.com/gs-applabs/Opsis) |
+| Maintain and recover my PC / Συντηρήσω τον υπολογιστή μου | [GearWin](https://github.com/gs-applabs/GearWin) |
+| Play and enhance media / Αναπαράγω και βελτιώσω πολυμέσα | [OPSIS Media Suite](https://github.com/gs-applabs/OpsisMediaSuite) |
+| Follow news, markets and weather / Παρακολουθώ ειδήσεις, αγορές και καιρό | [OPSIS News Crawler](https://github.com/gs-applabs/OpsisNewsCrawler) |
+| Work with AI agents / Εργαστώ με εργαλεία AI | [Kombos](https://github.com/gs-applabs/Kombos) |
+| Explore history and name days / Εξερευνώ την ιστορία και το εορτολόγιο | [Chronikologio](https://github.com/gs-applabs/san-shmera) |
+
+Each application page includes its purpose, installer and checksum links, requirements, release highlights and known limits. / Κάθε σελίδα εφαρμογής περιλαμβάνει δυνατότητες, λήψη, SHA-256, απαιτήσεις, αλλαγές έκδοσης και γνωστούς περιορισμούς.
+
 ## Applications / Εφαρμογές
 
 Six public software projects with published releases. Choose a product to explore its source, or visit its latest release for downloads.
@@ -101,7 +114,7 @@ Six public software projects with published releases. Choose a product to explor
 | [OPSIS Appearance](https://github.com/gs-applabs/OpsisAppearance) | [OPSIS Desktop Customization](https://github.com/gs-applabs/Opsis) |
 | [OPSIS Media Player Pro](https://github.com/gs-applabs/OpsisMediaPlayerPro) | [OPSIS Media Suite](https://github.com/gs-applabs/OpsisMediaSuite) |
 
-Other public material: [Educational seminar / Σεμινάριο](https://github.com/gs-applabs/-).
+Other public material (introductory repository, not a released application): [Educational seminar / Σεμινάριο](https://github.com/gs-applabs/-).
 
 ## About / Σχετικά
 
