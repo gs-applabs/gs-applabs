@@ -1,18 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1120"/><stop offset="1" stop-color="#1E293B"/></linearGradient>
-    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#334155" stroke-width="1" opacity=".35"/></pattern>
-  </defs>
-  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
-  <g transform="translate(70,60)">
-    <rect width="180" height="180" rx="36" fill="#0B1120" stroke="url(#ac)" stroke-width="6"/>
-    <text x="90" y="112" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="700" font-size="76" letter-spacing="-3" fill="#F8FAFC">GS</text>
-    <text x="90" y="146" text-anchor="middle" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="700" font-size="17" letter-spacing="4" fill="#38BDF8">APPLABS</text>
-  </g>
-  <text x="300" y="138" font-family="Segoe UI, Inter, Arial, sans-serif" font-weight="700" font-size="64" fill="#F8FAFC">GS <tspan fill="url(#ac)">AppLabs</tspan></text>
-  <text x="302" y="184" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="24" fill="#CBD5E1">Free &amp; open-source Windows apps · Δωρεάν εφαρμογές ανοιχτού κώδικα</text>
-  <text x="302" y="226" font-family="Consolas, Menlo, monospace" font-size="20" fill="#64748B">.NET · C# · WPF · Electron · AI tooling — by Giorgos Stergiopoulos</text>
-  <rect x="300" y="250" width="160" height="5" rx="2.5" fill="url(#ac)"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">GS App Labs — Software Development Studio</title><desc id="desc">Independent software, built in Greece. Windows tools, AI, media and digital culture.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#18243c"/></linearGradient><linearGradient id="spectrum" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset=".5" stop-color="#60a5fa"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient><radialGradient id="glow"><stop stop-color="#2563eb" stop-opacity=".35"/><stop offset="1" stop-color="#2563eb" stop-opacity="0"/></radialGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#64748b" stroke-opacity=".12"/></pattern><clipPath id="clip"><rect x="1" y="1" width="1198" height="338" rx="26"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="340" fill="url(#bg)"/><rect width="1200" height="340" fill="url(#grid)"/><ellipse cx="1040" cy="142" rx="410" ry="290" fill="url(#glow)"/>
+<g fill="none" stroke="url(#spectrum)"><ellipse cx="1018" cy="165" rx="220" ry="82" transform="rotate(-28 1018 165)" opacity=".42"/><ellipse cx="1018" cy="165" rx="220" ry="82" transform="rotate(32 1018 165)" opacity=".30"/><circle cx="1018" cy="165" r="115" opacity=".21"/><circle cx="1018" cy="165" r="80" opacity=".15"/></g><g fill="#a5f3fc"><circle cx="895" cy="93" r="4"/><circle cx="1115" cy="90" r="5"/><circle cx="1154" cy="235" r="4"/></g>
+<rect x="58" y="75" width="162" height="162" rx="32" fill="#0b1628" stroke="url(#spectrum)" stroke-width="2"/><rect x="69" y="86" width="140" height="140" rx="24" fill="#14233a"/><text x="139" y="167" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="67" font-weight="750" letter-spacing="-5">GS</text><text x="139" y="194" text-anchor="middle" fill="#a5f3fc" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">APP LABS</text>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="258" y="71" font-size="15" font-weight="600" letter-spacing="3.3" fill="#93c5fd">INDEPENDENT SOFTWARE STUDIO</text><text x="254" y="145" font-size="73" font-weight="750" letter-spacing="-2" fill="#f8fafc">GS <tspan fill="url(#spectrum)">App Labs</tspan></text><text x="258" y="190" font-size="26" fill="#e2e8f0">Practical software. Thoughtful design.</text><text x="258" y="223" font-size="18" fill="#a8bbd4">Windows tools  /  AI  /  Media  /  Digital culture</text></g>
+<rect x="258" y="252" width="114" height="4" rx="2" fill="url(#spectrum)"/><path d="M58 288H1142" stroke="#64748b" opacity=".35"/><text x="58" y="314" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="14" letter-spacing="1.3">DESIGNED &amp; DEVELOPED IN GREECE</text><text x="1142" y="314" text-anchor="end" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="14">by Giorgos Stergiopoulos</text></g><rect x="1" y="1" width="1198" height="338" rx="26" fill="none" stroke="#344762"/></svg>
