@@ -1,0 +1,33 @@
+name: Branding validation
+on:
+  push:
+    paths:
+      - 'README.md'
+      - '*.html'
+      - 'catalog.js'
+      - 'assets/**'
+      - 'tools/*branding*.py'
+      - 'tools/*seasonal*.py'
+      - '.github/workflows/branding-validation.yml'
+  pull_request:
+    paths:
+      - 'README.md'
+      - '*.html'
+      - 'catalog.js'
+      - 'assets/**'
+      - 'tools/*branding*.py'
+      - 'tools/*seasonal*.py'
+      - '.github/workflows/branding-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tools -p 'test_seasonal_banner.py' -v
+      - run: python3 tools/check_branding.py
