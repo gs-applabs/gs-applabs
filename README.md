@@ -38,7 +38,7 @@ Explore six applications with published releases. Two additional public beta pro
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/gs-applabs/OpsisMediaSuite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/media-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/media-light.svg"/><img src="assets/projects/media-light.svg" width="100%" alt="OPSIS Media Suite"/></picture></a>
-<p><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/img/icon.png" width="24" height="24" alt="OpsisMediaSuite original icon"/> <sub>MEDIA · ΠΟΛΥΜΕΣΑ</sub></p>
+<p><img src="assets/projects/media-official-icon.svg" width="24" height="24" alt="OPSIS Media Suite new development icon"/> <sub>MEDIA · ΠΟΛΥΜΕΣΑ</sub></p>
 <a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/0-midnight-enhance.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png" alt="OPSIS Media Suite — development interface preview"/></picture></a>
 <p><b>Listen. Watch. Create.</b><br/>Αναπαραγωγή, ενίσχυση ήχου, πολυμέσα και μετατροπές.</p>
 <p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisMediaSuite?label=release"/></a></p>
