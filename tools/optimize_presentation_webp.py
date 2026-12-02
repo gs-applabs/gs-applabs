@@ -36,5 +36,11 @@ for f in set(files):
     if changed!=s:f.write_text(changed,encoding='utf-8')
 totals={'count':len(report),'png_bytes':sum(r['png_bytes'] for r in report),'webp_bytes':sum(r['webp_bytes'] for r in report),'source_commit':__import__('os').environ.get('GITHUB_SHA'),'pixel_comparison':'exact RGBA equality','legacy_png_retained':True,'files':report}
 dest=root/'docs/WEBP-REPORT.json';dest.parent.mkdir(exist_ok=True)
-dest.write_text(json.dumps(totals,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+if dest.exists():
+    previous=json.loads(dest.read_text(encoding='utf-8'))
+    if {k:v for k,v in previous.items() if k!='source_commit'}=={k:v for k,v in totals.items() if k!='source_commit'}:
+        totals=previous
+output=json.dumps(totals,ensure_ascii=False,indent=2)+'\n'
+if not dest.exists() or dest.read_text(encoding='utf-8')!=output:
+    dest.write_text(output,encoding='utf-8')
 print(json.dumps({k:v for k,v in totals.items() if k!='files'}))
