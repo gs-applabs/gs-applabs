@@ -24,12 +24,12 @@ window.GS_APPS = [
       "Windows x64 · .NET 11 Desktop Runtime · WebView2"
     ],
     "shots": [
-      "page-Wallpaper.png",
-      "page-Dashboard.png",
-      "page-Personalization.png",
-      "page-Widgets.png",
-      "page-DeskZones.png",
-      "page-Theme.png"
+      "page-Wallpaper.webp",
+      "page-Dashboard.webp",
+      "page-Personalization.webp",
+      "page-Widgets.webp",
+      "page-DeskZones.webp",
+      "page-Theme.webp"
     ]
   },
   {
@@ -57,10 +57,10 @@ window.GS_APPS = [
       "Windows 11 x64 · αυτόνομος εγκαταστάτης"
     ],
     "shots": [
-      "0-Home-0.png",
-      "1-System-1.png",
-      "0-Health-0.png",
-      "1-Network-0.png"
+      "0-Home-0.webp",
+      "1-System-1.webp",
+      "0-Health-0.webp",
+      "1-Network-0.webp"
     ]
   },
   {
@@ -88,11 +88,11 @@ window.GS_APPS = [
       "Windows 10/11 · Electron"
     ],
     "shots": [
-      "demo-visualizer-bars.png",
-      "0-midnight-enhance.png",
-      "1-light-video.png",
-      "demo-visualizer-kaleidoscope.png",
-      "0-midnight-converter.png"
+      "demo-visualizer-bars.webp",
+      "0-midnight-enhance.webp",
+      "1-light-video.webp",
+      "demo-visualizer-kaleidoscope.webp",
+      "0-midnight-converter.webp"
     ]
   },
   {
@@ -120,10 +120,10 @@ window.GS_APPS = [
       "Windows 11 · .NET 11 Desktop Runtime"
     ],
     "shots": [
-      "snapshot-portfolio/snapshot-portfolio.png",
-      "snapshot-bar/snapshot-bar.png",
-      "snapshot-analytics/analytics-00.png",
-      "hazards/snapshot-hazard-icons.png"
+      "snapshot-portfolio/snapshot-portfolio.webp",
+      "snapshot-bar/snapshot-bar.webp",
+      "snapshot-analytics/analytics-00.webp",
+      "hazards/snapshot-hazard-icons.webp"
     ]
   },
   {
@@ -151,10 +151,10 @@ window.GS_APPS = [
       "Windows · .NET 11 Desktop Runtime · κλειδιά παρόχων για online υπηρεσίες"
     ],
     "shots": [
-      "1-catalog-text.png",
-      "0-catalog-agents.png",
-      "1-focus.png",
-      "settings-SettingsWindow.png"
+      "1-catalog-text.webp",
+      "0-catalog-agents.webp",
+      "1-focus.webp",
+      "settings-SettingsWindow.webp"
     ]
   },
   {
@@ -182,10 +182,10 @@ window.GS_APPS = [
       "Windows 11 · .NET 11 Desktop Runtime"
     ],
     "shots": [
-      "window-day-light.png",
-      "window-day-dark.png",
-      "details-dark-0325.png",
-      "panel-light-1206.png"
+      "window-day-light.webp",
+      "window-day-dark.webp",
+      "details-dark-0325.webp",
+      "panel-light-1206.webp"
     ]
   }
 ];
