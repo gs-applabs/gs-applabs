@@ -38,6 +38,13 @@ with sync_playwright() as p:
             page.keyboard.press("Escape")
             assert not page.locator("dialog").is_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
+        page.goto(base+"showcase.html",wait_until="domcontentloaded")
+        assert page.locator("video").count() >= 6
+        for video in page.locator("video").all():
+            poster=video.get_attribute("poster")
+            if poster:
+                assert poster.endswith(".webp"),poster
+                assert page.request.get(base+poster).ok,poster
         page.goto(base+"support.html",wait_until="domcontentloaded")
         page.locator("summary").first.click()
         assert page.locator("details").first.get_attribute("open") is not None
