@@ -6,6 +6,8 @@
 
 ---
 
+<p align="center"><a href="docs/PORTFOLIO-EL.md">Ελληνικά</a> · <a href="docs/PORTFOLIO-EN.md">English</a> · <a href="docs/COMPATIBILITY.md">Compatibility / Συμβατότητα</a> · <a href="docs/PREVIEWS.md">Development previews / Προεπισκοπήσεις</a></p>
+
 ## Applications / Εφαρμογές
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/applications-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/sections/applications-light.svg"/><img src="assets/sections/applications-light.svg" width="100%" alt="Applications / Εφαρμογές"/></picture>
@@ -145,6 +147,8 @@ Two evolving literary projects for Windows. New works, translations, editorial c
 Release badges are dynamic, subject to caching. Beta content totals are not displayed until verified against public data. / Οι ενδείξεις εκδόσεων ενημερώνονται δυναμικά· δεν εμφανίζονται ανεπιβεβαίωτα σύνολα έργων ή μεταφράσεων.
 
 ## Discover more / Ανακάλυψε περισσότερα
+
+[Compatibility guide / Οδηγός συμβατότητας](docs/COMPATIBILITY.md) · [Development previews / Προεπισκοπήσεις](docs/PREVIEWS.md)
 
 [Full media kit / Πλήρης συλλογή πολυμέσων](assets/showcase/README.md) · [Real Media Suite interaction video](https://github.com/gs-applabs/OpsisMediaSuite/tree/master/docs/live-demo) · [Website source / Πηγαίος κώδικας ιστοτόπου](index.html)
 
