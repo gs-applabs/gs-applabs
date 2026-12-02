@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="100%" alt="GS App Labs — Independent Software Studio"/></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"/><img src="assets/banner-light.svg" width="100%" alt="GS App Labs — Independent Software Studio"/></picture></p>
 
 <p align="center"><b>Independent Windows software. Designed &amp; developed in Greece.</b><br/>Εφαρμογές Windows με έμφαση στη χρηστικότητα, την εμφάνιση και την καθημερινή παραγωγικότητα.</p>
 
@@ -8,12 +8,14 @@
 
 ## Applications / Εφαρμογές
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/applications-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/sections/applications-light.svg"/><img src="assets/sections/applications-light.svg" width="100%" alt="Applications / Εφαρμογές"/></picture>
+
 Explore six applications with published releases. Two additional public beta projects are presented in the Digital libraries section. The release badges and download links always refer to the latest published release. / Ανακάλυψε τις έξι εφαρμογές με δημοσιευμένες εκδόσεις και τις δύο επιπλέον δημόσιες βιβλιοθήκες BETA.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/Opsis"><img width="100%" src="assets/projects/opsis.svg" alt="OPSIS Desktop Customization"/></a>
+<a href="https://github.com/gs-applabs/Opsis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/opsis-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/opsis-light.svg"/><img src="assets/projects/opsis-light.svg" width="100%" alt="OPSIS Desktop Customization"/></picture></a>
 <p><sub>DESKTOP PERSONALIZATION · ΕΞΑΤΟΜΙΚΕΥΣΗ</sub></p>
 <a href="https://github.com/gs-applabs/Opsis/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/Opsis/main/docs/product-snapshots/page-Wallpaper.png" alt="OPSIS Desktop Customization — development interface preview"/></a>
 <p><b>Make Windows feel like your own.</b><br/>Κινούμενα φόντα, widgets και οργάνωση της επιφάνειας εργασίας.</p>
@@ -21,7 +23,7 @@ Explore six applications with published releases. Two additional public beta pro
 <p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/GearWin"><img width="100%" src="assets/projects/gearwin.svg" alt="GearWin"/></a>
+<a href="https://github.com/gs-applabs/GearWin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/gearwin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/gearwin-light.svg"/><img src="assets/projects/gearwin-light.svg" width="100%" alt="GearWin"/></picture></a>
 <p><sub>SYSTEM CARE · ΦΡΟΝΤΙΔΑ ΣΥΣΤΗΜΑΤΟΣ</sub></p>
 <a href="https://github.com/gs-applabs/GearWin/blob/master/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/product-snapshots/0-Home-0.png" alt="GearWin — development interface preview"/></a>
 <p><b>Your PC. Under control.</b><br/>Συντήρηση, διαγνωστικά, ασφάλεια, backup και μεταφορά.</p>
@@ -31,15 +33,15 @@ Explore six applications with published releases. Two additional public beta pro
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/OpsisMediaSuite"><img width="100%" src="assets/projects/media.svg" alt="OPSIS Media Suite"/></a>
+<a href="https://github.com/gs-applabs/OpsisMediaSuite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/media-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/media-light.svg"/><img src="assets/projects/media-light.svg" width="100%" alt="OPSIS Media Suite"/></picture></a>
 <p><sub>MEDIA · ΠΟΛΥΜΕΣΑ</sub></p>
-<a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/demo-audio-enhancement.png" alt="OPSIS Media Suite — development interface preview"/></a>
+<a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/0-midnight-enhance.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png" alt="OPSIS Media Suite — development interface preview"/></picture></a>
 <p><b>Listen. Watch. Create.</b><br/>Αναπαραγωγή, ενίσχυση ήχου, πολυμέσα και μετατροπές.</p>
 <p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisMediaSuite?label=release"/></a></p>
 <p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/OpsisNewsCrawler"><img width="100%" src="assets/projects/crawler.svg" alt="OPSIS News Crawler"/></a>
+<a href="https://github.com/gs-applabs/OpsisNewsCrawler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/crawler-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/crawler-light.svg"/><img src="assets/projects/crawler-light.svg" width="100%" alt="OPSIS News Crawler"/></picture></a>
 <p><sub>INFORMATION · ΕΝΗΜΕΡΩΣΗ</sub></p>
 <a href="https://github.com/gs-applabs/OpsisNewsCrawler/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-portfolio/snapshot-portfolio.png" alt="OPSIS News Crawler — development interface preview"/></a>
 <p><b>The world. On your desktop.</b><br/>Ειδήσεις, αγορές, καιρός και εργαλεία ανάλυσης.</p>
@@ -49,7 +51,7 @@ Explore six applications with published releases. Two additional public beta pro
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/Kombos"><img width="100%" src="assets/projects/kombos.svg" alt="Kombos AI"/></a>
+<a href="https://github.com/gs-applabs/Kombos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/kombos-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/kombos-light.svg"/><img src="assets/projects/kombos-light.svg" width="100%" alt="Kombos AI"/></picture></a>
 <p><sub>AI · ΠΑΡΑΓΩΓΙΚΟΤΗΤΑ</sub></p>
 <a href="https://github.com/gs-applabs/Kombos/blob/master/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/product-snapshots/1-catalog-text.png" alt="Kombos AI — development interface preview"/></a>
 <p><b>Many agents. One workspace.</b><br/>Εργαλεία τεχνητής νοημοσύνης, projects και agents.</p>
@@ -57,9 +59,9 @@ Explore six applications with published releases. Two additional public beta pro
 <p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/san-shmera"><img width="100%" src="assets/projects/chronikologio.svg" alt="Chronikologio"/></a>
+<a href="https://github.com/gs-applabs/san-shmera"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/chronikologio-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/chronikologio-light.svg"/><img src="assets/projects/chronikologio-light.svg" width="100%" alt="Chronikologio"/></picture></a>
 <p><sub>CULTURE · ΠΟΛΙΤΙΣΜΟΣ</sub></p>
-<a href="https://github.com/gs-applabs/san-shmera/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png" alt="Chronikologio — development interface preview"/></a>
+<a href="https://github.com/gs-applabs/san-shmera/blob/main/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-dark.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png" alt="Chronikologio — development interface preview"/></picture></a>
 <p><b>Every day has a story.</b><br/>Εορτολόγιο, αργίες και ιστορικά γεγονότα.</p>
 <p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/san-shmera?label=release"/></a></p>
 <p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera">Details / Λεπτομέρειες</a></p>
@@ -71,6 +73,8 @@ Explore six applications with published releases. Two additional public beta pro
 
 ## Digital libraries / Ψηφιακές βιβλιοθήκες
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/libraries-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/sections/libraries-light.svg"/><img src="assets/sections/libraries-light.svg" width="100%" alt="Digital libraries — beta"/></picture>
+
 **BETA · Active development / Ενεργή ανάπτυξη**
 
 Two evolving literary projects for Windows. New works, translations, editorial corrections and library material are being integrated progressively. The collections and features are not final, and public source availability does not imply that the complete corpus or an installable release is available.
@@ -80,20 +84,20 @@ Two evolving literary projects for Windows. New works, translations, editorial c
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/HELLENIKA"><img src="assets/projects/hellenika.svg" width="100%" alt="HELLENIKA — BETA"/></a>
+<a href="https://github.com/gs-applabs/HELLENIKA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/hellenika-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/hellenika-light.svg"/><img src="assets/projects/hellenika-light.svg" width="100%" alt="HELLENIKA — BETA"/></picture></a>
 <p><b>ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ</b><br/>Ancient Greek literature, original texts and modern Greek and English translations where available.</p>
 <p>Αρχαία ελληνικά κείμενα, νεοελληνικές και αγγλικές αποδόσεις, παράλληλη ανάγνωση και εργαλεία έκδοσης βιβλίων.</p>
-<p><a href="https://github.com/gs-applabs/HELLENIKA"><img alt="Beta — content in progress" src="https://img.shields.io/badge/BETA-CONTENT%20IN%20PROGRESS-B7791F"/></a></p>
-<a href="https://github.com/gs-applabs/HELLENIKA/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/HELLENIKA/main/docs/product-snapshots/Parchment-library.png" alt="HELLENIKA interface with synthetic test content"/></a>
+<p><a href="https://github.com/gs-applabs/HELLENIKA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/beta-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/beta-light.svg"/><img src="assets/buttons/beta-light.svg" width="230" alt="Beta — content in progress"/></picture></a></p>
+<a href="https://github.com/gs-applabs/HELLENIKA/blob/main/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/HELLENIKA/main/docs/product-snapshots/Dark-library.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/HELLENIKA/main/docs/product-snapshots/Parchment-library.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/HELLENIKA/main/docs/product-snapshots/Parchment-library.png" alt="HELLENIKA interface with synthetic test content"/></picture></a>
 <p><sub>Development UI preview with synthetic test texts and covers. / Δοκιμαστικό περιεχόμενο στην εικόνα.</sub></p>
 <p><b>Public source · No published release yet.</b><br/>Δημόσιος κώδικας · Δεν έχει δημοσιευτεί ακόμη έκδοση.</p>
 <p><a href="https://github.com/gs-applabs/HELLENIKA"><b>Explore / Εξερεύνηση</b></a> · <a href="https://github.com/gs-applabs/HELLENIKA/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><img src="assets/projects/world-literature.svg" width="100%" alt="World Literature — BETA"/></a>
+<a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/world-literature-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/world-literature-light.svg"/><img src="assets/projects/world-literature-light.svg" width="100%" alt="World Literature — BETA"/></picture></a>
 <p><b>ΠΑΓΚΟΣΜΙΑ ΛΟΓΟΤΕΧΝΙΑ</b><br/>World literature, original texts and Greek translations, parallel reading and book export tools.</p>
 <p>Πρωτότυπα έργα, ελληνικές μεταφράσεις, παράλληλη ανάγνωση, σημειώσεις και εξαγωγές βιβλίων.</p>
-<p><a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><img alt="Beta — content in progress" src="https://img.shields.io/badge/BETA-CONTENT%20IN%20PROGRESS-B7791F"/></a></p>
+<p><a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/beta-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/beta-light.svg"/><img src="assets/buttons/beta-light.svg" width="230" alt="Beta — content in progress"/></picture></a></p>
 <p><b>Public application code only.</b><br/>The books, translations, covers and artwork are not included in this repository. No public release yet.</p>
 <p>Δημόσιος κώδικας εφαρμογής μόνο. Τα έργα, οι μεταφράσεις και οι εικόνες δεν διατίθενται από αυτό το αποθετήριο.</p>
 <p><a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><b>Explore / Εξερεύνηση</b></a> · <a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/blob/main/docs/USER-GUIDE-EL.md">User guide / Οδηγός</a></p>
@@ -105,17 +109,36 @@ Two evolving literary projects for Windows. New works, translations, editorial c
 
 ## Ecosystem / Οικοσύστημα
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-light.svg"/><img src="assets/ecosystem-light.svg" width="100%" alt="OPSIS and related applications"/></picture>
+
 **OPSIS** connects desktop personalization with related standalone applications and optional plugins. Check each published release for compatibility.
 
 Το **OPSIS** συνδέει την εξατομίκευση των Windows με τις εφαρμογές πολυμέσων, ενημέρωσης και ημερολογίου. Η συμβατότητα των προσθέτων τεκμηριώνεται ανά έκδοση.
 
 <table>
 <tr>
-<td align="center" width="33%"><a href="https://github.com/gs-applabs/OpsisMediaSuite"><img src="assets/projects/media.svg" alt="Media Suite" width="100%"/></a><br/><sub>Audio &amp; video / Πολυμέσα</sub></td>
-<td align="center" width="33%"><a href="https://github.com/gs-applabs/OpsisNewsCrawler"><img src="assets/projects/crawler.svg" alt="News Crawler" width="100%"/></a><br/><sub>News &amp; weather / Ενημέρωση</sub></td>
-<td align="center" width="33%"><a href="https://github.com/gs-applabs/san-shmera"><img src="assets/projects/chronikologio.svg" alt="Chronikologio" width="100%"/></a><br/><sub>Calendar &amp; history / Ιστορία</sub></td>
+<td align="center" width="33%"><a href="https://github.com/gs-applabs/OpsisMediaSuite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/media-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/media-light.svg"/><img src="assets/projects/media-light.svg" width="100%" alt="Media Suite"/></picture></a><br/><sub>Audio &amp; video / Πολυμέσα</sub></td>
+<td align="center" width="33%"><a href="https://github.com/gs-applabs/OpsisNewsCrawler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/crawler-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/crawler-light.svg"/><img src="assets/projects/crawler-light.svg" width="100%" alt="News Crawler"/></picture></a><br/><sub>News &amp; weather / Ενημέρωση</sub></td>
+<td align="center" width="33%"><a href="https://github.com/gs-applabs/san-shmera"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/chronikologio-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/chronikologio-light.svg"/><img src="assets/projects/chronikologio-light.svg" width="100%" alt="Chronikologio"/></picture></a><br/><sub>Calendar &amp; history / Ιστορία</sub></td>
 </tr>
 </table>
+
+## Releases / Εκδόσεις
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/releases-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/sections/releases-light.svg"/><img src="assets/sections/releases-light.svg" width="100%" alt="Official releases"/></picture>
+
+| Product / Εφαρμογή | Latest published release | Official link |
+|---|---|---|
+| OPSIS | [![Published release](https://img.shields.io/github/v/release/gs-applabs/Opsis?label=release)](https://github.com/gs-applabs/Opsis/releases/latest) | [Release notes / Λήψεις](https://github.com/gs-applabs/Opsis/releases/latest) |
+| GearWin | [![Published release](https://img.shields.io/github/v/release/gs-applabs/GearWin?label=release)](https://github.com/gs-applabs/GearWin/releases/latest) | [Release notes / Λήψεις](https://github.com/gs-applabs/GearWin/releases/latest) |
+| Media Suite | [![Published release](https://img.shields.io/github/v/release/gs-applabs/OpsisMediaSuite?label=release)](https://github.com/gs-applabs/OpsisMediaSuite/releases/latest) | [Release notes / Λήψεις](https://github.com/gs-applabs/OpsisMediaSuite/releases/latest) |
+| News Crawler | [![Published release](https://img.shields.io/github/v/release/gs-applabs/OpsisNewsCrawler?label=release)](https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest) | [Release notes / Λήψεις](https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest) |
+| Kombos | [![Published release](https://img.shields.io/github/v/release/gs-applabs/Kombos?label=release)](https://github.com/gs-applabs/Kombos/releases/latest) | [Release notes / Λήψεις](https://github.com/gs-applabs/Kombos/releases/latest) |
+| Χρονικολόγιο | [![Published release](https://img.shields.io/github/v/release/gs-applabs/san-shmera?label=release)](https://github.com/gs-applabs/san-shmera/releases/latest) | [Release notes / Λήψεις](https://github.com/gs-applabs/san-shmera/releases/latest) |
+| HELLENIKA | BETA · content in progress | [Source](https://github.com/gs-applabs/HELLENIKA) |
+| World Literature | BETA · code only | [Source](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App) |
+
+Release badges are dynamic, subject to caching. Beta content totals are not displayed until verified against public data. / Οι ενδείξεις εκδόσεων ενημερώνονται δυναμικά· δεν εμφανίζονται ανεπιβεβαίωτα σύνολα έργων ή μεταφράσεων.
 
 ## Discover more / Ανακάλυψε περισσότερα
 
@@ -143,6 +166,13 @@ Other public material: [Educational seminar / Σεμινάριο](https://github
 
 </details>
 
+<details>
+<summary><b>Branding &amp; seasonal artwork / Εταιρική και εποχική αισθητική</b></summary>
+
+[Adaptive branding kit](docs/BRANDING.md) · [Seasonal artwork](assets/seasonal/README.md)
+
+</details>
+
 ## About / Σχετικά
 
 **GS App Labs** is the independent software portfolio of Giorgos Stergiopoulos. It brings together public Windows software and digital culture projects. Each repository documents its own license, installation requirements and known limitations.
@@ -151,4 +181,4 @@ Other public material: [Educational seminar / Σεμινάριο](https://github
 
 ---
 
-<p align="center"><a href="https://github.com/gs-applabs"><img src="assets/logo.svg" width="64" alt="GS App Labs logo"/></a><br/><b>GS App Labs</b><br/><sub>Giorgos Stergiopoulos · Made in Greece</sub></p>
+<p align="center"><a href="https://github.com/gs-applabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg"/><img src="assets/logo-light.svg" width="64" alt="GS App Labs logo"/></picture></a><br/><b>GS App Labs</b><br/><sub>Giorgos Stergiopoulos · Made in Greece</sub></p>
