@@ -6,10 +6,10 @@ p=Path('README.md')
 s=p.read_text(encoding='utf-8')
 for repo,slug,source,sha in specs:
     assert repo in {'Opsis','san-shmera','HELLENIKA','Pagkosmia-Logotechnia-App'}
-    url=f'https://api.github.com/repos/gs-applabs/{repo}/git/blobs/{sha}'
+    refs={'Opsis':'9f38bee94c7622d6812cd653336954f99f686b3c','san-shmera':'5ae6ff100e2f57171264a41b59fa4a37661ba312','HELLENIKA':'f19cf9be75544ef824c227d7be1b9fada7c95dbf','Pagkosmia-Logotechnia-App':'9b91f99076cc4d9107987da481618ce718212191'}
+    url=f'https://raw.githubusercontent.com/gs-applabs/{repo}/{refs[repo]}/{source}'
     req=urllib.request.Request(url,headers={'Accept':'application/vnd.github+json','User-Agent':'GS-App-Labs-branding'})
-    with urllib.request.urlopen(req,timeout=30) as f: data=json.load(f)
-    raw=base64.b64decode(data['content'])
+    with urllib.request.urlopen(req,timeout=30) as f: raw=f.read()
     assert hashlib.sha1(f'blob {len(raw)}\0'.encode()+raw).hexdigest()==sha
     im=Image.open(io.BytesIO(raw))
     size=max(im.ico.sizes(),key=lambda x:x[0]*x[1])
