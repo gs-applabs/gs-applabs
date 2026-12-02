@@ -1,0 +1,74 @@
+"""Validate public profile and site branding without downloading third-party assets."""
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+import json
+import re
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = ['index.html','opsis.html','gearwin.html','media.html','crawler.html','kombos.html','chronikologio.html']
+PRODUCTS = ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature']
+errors = []
+def require(condition, message):
+    if not condition:
+        errors.append(message)
+
+class Images(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.refs = []
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        for key in ('src','srcset','data-image'):
+            if key in attrs:
+                self.refs.append(attrs[key])
+        if tag == 'meta' and attrs.get('property') == 'og:image':
+            self.refs.append(attrs.get('content',''))
+        if tag == 'img':
+            require('alt' in attrs, 'Image missing alt attribute: '+attrs.get('src',''))
+
+def check_ref(ref, page):
+    path = urlsplit(ref).path
+    require(not path.lower().endswith('.png'), f'{page}: legacy PNG {ref}')
+    if not urlsplit(ref).netloc and path and not path.startswith('/'):
+        require((ROOT / unquote(path)).is_file(), f'{page}: missing local {ref}')
+    prefix = 'https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/'
+    if ref.startswith(prefix):
+        require((ROOT / unquote(ref[len(prefix):])).is_file(),f'{page}: missing local raw asset {ref}')
+
+def main():
+    readme = (ROOT/'README.md').read_text(encoding='utf-8')
+    require('prefers-color-scheme: dark' in readme and 'prefers-color-scheme: light' in readme,'README missing adaptive sources')
+    require('BETA' in readme and 'Pagkosmia-Logotechnia-App' in readme and 'HELLENIKA' in readme,'README missing beta projects')
+    for page in ['README.md']+PAGES:
+        parser = Images()
+        parser.feed((ROOT/page).read_text(encoding='utf-8'))
+        for ref in parser.refs:
+            check_ref(ref,page)
+    for base in ['assets/banner','assets/seasonal/christmas','assets/seasonal/easter','assets/seasonal/summer']+['assets/projects/'+p for p in PRODUCTS]:
+        for mode in ('light','dark'):
+            path = ROOT/(base+'-'+mode+'.svg')
+            try:
+                ET.parse(path)
+            except (OSError, ET.ParseError) as error:
+                errors.append(str(error))
+    catalog = (ROOT/'catalog.js').read_text(encoding='utf-8')
+    apps = json.loads(catalog[catalog.index('['):catalog.rindex(']')+1])
+    require(len(apps)==6,'Unexpected released application catalogue count')
+    for app in apps:
+        for shot in app['shots']:
+            require(shot.endswith('.webp'),f"{app['repo']}: non-WebP gallery entry {shot}")
+    for p in ['gs-applabs','opsis','gearwin','media','crawler','kombos','chronikologio']:
+        path = ROOT/'assets/showcase'/(p+'-social.webp')
+        try:
+            head = path.read_bytes()[:12]
+            require(head[:4]==b'RIFF' and head[8:12]==b'WEBP',f'{path}: invalid WebP signature')
+        except OSError as error:
+            errors.append(str(error))
+    if errors:
+        raise SystemExit('\n'.join(errors))
+    print('Branding checks passed: 8 pages, 12 adaptive pairs, 6 galleries, 7 social assets.')
+
+if __name__ == '__main__':
+    main()
