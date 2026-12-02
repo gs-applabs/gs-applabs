@@ -13,7 +13,12 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
+      - name: Test calendar and branding invariants
+        run: |
+          python3 -m unittest discover -s tools -p 'test_seasonal_banner.py' -v
+          python3 tools/check_branding.py
       - run: python3 tools/select_seasonal_banner.py
+      - run: python3 tools/select_seasonal_banner.py --check
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
