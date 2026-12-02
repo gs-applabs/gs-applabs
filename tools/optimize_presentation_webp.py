@@ -5,6 +5,8 @@ import json,re,subprocess
 root=Path.cwd()
 folders=[root/'docs/product-snapshots',root/'docs/img',root/'assets/showcase']
 sources=[p for folder in folders if folder.is_dir() for p in folder.rglob('*.png') if p.is_file()]
+# Existing social PNGs are historical compatibility copies, never the source of newer generated WebP.
+sources=[p for p in sources if not (p.is_relative_to(root/'assets/showcase') and p.with_suffix('.webp').is_file())]
 if not sources:
     print('No scoped presentation PNGs; already migrated.')
     raise SystemExit(0)
