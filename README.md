@@ -19,6 +19,7 @@ Explore six applications with published releases. Two additional public beta pro
 <table>
 <tr>
 <td width="50%" valign="top">
+<p><img src="assets/projects/opsis-official-icon.webp" width="32" height="32" alt="opsis authentic application icon"/></p>
 <a href="https://github.com/gs-applabs/Opsis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/opsis-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/opsis-light.svg"/><img src="assets/projects/opsis-light.svg" width="100%" alt="OPSIS Desktop Customization"/></picture></a>
 <p><sub>DESKTOP PERSONALIZATION · ΕΞΑΤΟΜΙΚΕΥΣΗ</sub></p>
 <a href="https://github.com/gs-applabs/Opsis/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/Opsis/main/docs/product-snapshots/page-Wallpaper.webp" alt="OPSIS Desktop Customization — development interface preview"/></a>
@@ -63,6 +64,7 @@ Explore six applications with published releases. Two additional public beta pro
 <p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
+<p><img src="assets/projects/chronikologio-official-icon.webp" width="32" height="32" alt="chronikologio authentic application icon"/></p>
 <a href="https://github.com/gs-applabs/san-shmera"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/chronikologio-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/chronikologio-light.svg"/><img src="assets/projects/chronikologio-light.svg" width="100%" alt="Chronikologio"/></picture></a>
 <p><sub>CULTURE · ΠΟΛΙΤΙΣΜΟΣ</sub></p>
 <a href="https://github.com/gs-applabs/san-shmera/blob/main/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-dark.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png" alt="Chronikologio — development interface preview"/></picture></a>
@@ -88,6 +90,7 @@ Two evolving literary projects for Windows. New works, translations, editorial c
 <table>
 <tr>
 <td width="50%" valign="top">
+<p><img src="assets/projects/hellenika-official-icon.webp" width="32" height="32" alt="hellenika authentic application icon"/></p>
 <a href="https://github.com/gs-applabs/HELLENIKA"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/hellenika-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/hellenika-light.svg"/><img src="assets/projects/hellenika-light.svg" width="100%" alt="HELLENIKA — BETA"/></picture></a>
 <p><b>ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ</b><br/>Ancient Greek literature, original texts and modern Greek and English translations where available.</p>
 <p>Αρχαία ελληνικά κείμενα, νεοελληνικές και αγγλικές αποδόσεις, παράλληλη ανάγνωση και εργαλεία έκδοσης βιβλίων.</p>
@@ -98,6 +101,7 @@ Two evolving literary projects for Windows. New works, translations, editorial c
 <p><a href="https://github.com/gs-applabs/HELLENIKA"><b>Explore / Εξερεύνηση</b></a> · <a href="https://github.com/gs-applabs/HELLENIKA/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a></p>
 </td>
 <td width="50%" valign="top">
+<p><img src="assets/projects/world-literature-official-icon.webp" width="32" height="32" alt="world-literature authentic application icon"/></p>
 <a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/world-literature-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/world-literature-light.svg"/><img src="assets/projects/world-literature-light.svg" width="100%" alt="World Literature — BETA"/></picture></a>
 <p><b>ΠΑΓΚΟΣΜΙΑ ΛΟΓΟΤΕΧΝΙΑ</b><br/>World literature, original texts and Greek translations, parallel reading and book export tools.</p>
 <p>Πρωτότυπα έργα, ελληνικές μεταφράσεις, παράλληλη ανάγνωση, σημειώσεις και εξαγωγές βιβλίων.</p>
