@@ -8,12 +8,12 @@ The content and media are committed; the GitHub settings interface must be used 
 
 | Repository | Suggested topics | Social preview file in profile repository |
 |---|---|---|
-| Opsis | windows, desktop-customization, live-wallpaper, widgets, windows-11, dotnet | assets/showcase/opsis-social.png |
-| GearWin | windows, system-tools, backup, diagnostics, system-maintenance, wpf | assets/showcase/gearwin-social.png |
-| OpsisMediaSuite | media-player, audio, equalizer, video-player, electron, visualizer | assets/showcase/media-social.png |
-| OpsisNewsCrawler | rss, news, ticker, weather, desktop, dotnet | assets/showcase/crawler-social.png |
-| Kombos | ai, ai-agents, productivity, wpf, ai-tools, windows | assets/showcase/kombos-social.png |
-| san-shmera | history, calendar, namedays, greece, windows, dotnet | assets/showcase/chronikologio-social.png |
+| Opsis | windows, desktop-customization, live-wallpaper, widgets, windows-11, dotnet | assets/showcase/opsis-social.webp |
+| GearWin | windows, system-tools, backup, diagnostics, system-maintenance, wpf | assets/showcase/gearwin-social.webp |
+| OpsisMediaSuite | media-player, audio, equalizer, video-player, electron, visualizer | assets/showcase/media-social.webp |
+| OpsisNewsCrawler | rss, news, ticker, weather, desktop, dotnet | assets/showcase/crawler-social.webp |
+| Kombos | ai, ai-agents, productivity, wpf, ai-tools, windows | assets/showcase/kombos-social.webp |
+| san-shmera | history, calendar, namedays, greece, windows, dotnet | assets/showcase/chronikologio-social.webp |
 
 - Profile: pin the six public applications, without private or archived repositories.
 - Repository Settings > General: upload the corresponding social preview image, review description and enable Discussions if desired. About > Topics: add relevant tags.
