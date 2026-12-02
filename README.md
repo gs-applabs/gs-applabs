@@ -20,43 +20,47 @@ Explore six applications with published releases. Two additional public beta pro
 <a href="https://github.com/gs-applabs/Opsis/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/Opsis/main/docs/product-snapshots/page-Wallpaper.png" alt="OPSIS Desktop Customization — development interface preview"/></a>
 <p><b>Make Windows feel like your own.</b><br/>Κινούμενα φόντα, widgets και οργάνωση της επιφάνειας εργασίας.</p>
 <p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/Opsis?label=release"/></a></p>
-<p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis">Details / Λεπτομέρειες</a></p>
+<p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
+<p><img src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/img/icon.png" width="48" height="48" alt="GearWin original application icon"/></p>
 <a href="https://github.com/gs-applabs/GearWin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/gearwin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/gearwin-light.svg"/><img src="assets/projects/gearwin-light.svg" width="100%" alt="GearWin"/></picture></a>
 <p><sub>SYSTEM CARE · ΦΡΟΝΤΙΔΑ ΣΥΣΤΗΜΑΤΟΣ</sub></p>
 <a href="https://github.com/gs-applabs/GearWin/blob/master/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/product-snapshots/0-Home-0.png" alt="GearWin — development interface preview"/></a>
 <p><b>Your PC. Under control.</b><br/>Συντήρηση, διαγνωστικά, ασφάλεια, backup και μεταφορά.</p>
 <p><a href="https://github.com/gs-applabs/GearWin/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/GearWin?label=release"/></a></p>
-<p><a href="https://github.com/gs-applabs/GearWin/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/GearWin/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/GearWin">Details / Λεπτομέρειες</a></p>
+<p><a href="https://github.com/gs-applabs/GearWin/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/GearWin/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/GearWin">Details / Λεπτομέρειες</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<p><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/img/icon.png" width="48" height="48" alt="OpsisMediaSuite original application icon"/></p>
 <a href="https://github.com/gs-applabs/OpsisMediaSuite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/media-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/media-light.svg"/><img src="assets/projects/media-light.svg" width="100%" alt="OPSIS Media Suite"/></picture></a>
 <p><sub>MEDIA · ΠΟΛΥΜΕΣΑ</sub></p>
 <a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/0-midnight-enhance.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png" alt="OPSIS Media Suite — development interface preview"/></picture></a>
 <p><b>Listen. Watch. Create.</b><br/>Αναπαραγωγή, ενίσχυση ήχου, πολυμέσα και μετατροπές.</p>
 <p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisMediaSuite?label=release"/></a></p>
-<p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite">Details / Λεπτομέρειες</a></p>
+<p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
+<p><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/img/icon.png" width="48" height="48" alt="OpsisNewsCrawler original application icon"/></p>
 <a href="https://github.com/gs-applabs/OpsisNewsCrawler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/crawler-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/crawler-light.svg"/><img src="assets/projects/crawler-light.svg" width="100%" alt="OPSIS News Crawler"/></picture></a>
 <p><sub>INFORMATION · ΕΝΗΜΕΡΩΣΗ</sub></p>
 <a href="https://github.com/gs-applabs/OpsisNewsCrawler/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-portfolio/snapshot-portfolio.png" alt="OPSIS News Crawler — development interface preview"/></a>
 <p><b>The world. On your desktop.</b><br/>Ειδήσεις, αγορές, καιρός και εργαλεία ανάλυσης.</p>
 <p><a href="https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisNewsCrawler?label=release"/></a></p>
-<p><a href="https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisNewsCrawler/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisNewsCrawler">Details / Λεπτομέρειες</a></p>
+<p><a href="https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisNewsCrawler/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisNewsCrawler">Details / Λεπτομέρειες</a></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<p><img src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/img/icon.png" width="48" height="48" alt="Kombos original application icon"/></p>
 <a href="https://github.com/gs-applabs/Kombos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/kombos-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/kombos-light.svg"/><img src="assets/projects/kombos-light.svg" width="100%" alt="Kombos AI"/></picture></a>
 <p><sub>AI · ΠΑΡΑΓΩΓΙΚΟΤΗΤΑ</sub></p>
 <a href="https://github.com/gs-applabs/Kombos/blob/master/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/product-snapshots/1-catalog-text.png" alt="Kombos AI — development interface preview"/></a>
 <p><b>Many agents. One workspace.</b><br/>Εργαλεία τεχνητής νοημοσύνης, projects και agents.</p>
 <p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/Kombos?label=release"/></a></p>
-<p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos">Details / Λεπτομέρειες</a></p>
+<p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Kombos">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/gs-applabs/san-shmera"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/chronikologio-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/chronikologio-light.svg"/><img src="assets/projects/chronikologio-light.svg" width="100%" alt="Chronikologio"/></picture></a>
@@ -64,7 +68,7 @@ Explore six applications with published releases. Two additional public beta pro
 <a href="https://github.com/gs-applabs/san-shmera/blob/main/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-dark.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/san-shmera/main/docs/product-snapshots/window-day-light.png" alt="Chronikologio — development interface preview"/></picture></a>
 <p><b>Every day has a story.</b><br/>Εορτολόγιο, αργίες και ιστορικά γεγονότα.</p>
 <p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/san-shmera?label=release"/></a></p>
-<p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><b>Download / Λήψη</b></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera">Details / Λεπτομέρειες</a></p>
+<p><a href="https://github.com/gs-applabs/san-shmera/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/san-shmera">Details / Λεπτομέρειες</a></p>
 </td>
 </tr>
 </table>
