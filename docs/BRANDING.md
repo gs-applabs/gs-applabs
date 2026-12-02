@@ -28,3 +28,19 @@ Fonts: Segoe UI, Arial, system sans-serif; no downloaded font files. GitHub rend
 Keep screenshots real and unmodified. Match theme only with a verified counterpart; otherwise use the same original. Never copy private artwork, corpus, links or metadata into public media. Keep beta notices and release links distinct. No invented user counts or translation metrics. Maintain original licenses and attribution. Refresh previews after a finalized release.
 
 [README template](templates/PRODUCT-README.md) · [Seasonal artwork](../assets/seasonal/README.md)
+
+## Validation and icon provenance
+
+- Media Suite development artwork: [authoritative SVG](https://github.com/gs-applabs/OpsisMediaSuite/blob/feat/r16-26-numbered-copies/icon.svg), Git blob `b7ce3537a469478af5917a49b874cdd22fc936de`, identical to [the profile copy](../assets/projects/media-official-icon.svg). The master/RC1 purple icon differs; do not describe the new blue mark as the icon in every released installer.
+- All six released-product site galleries use WebP paths. Social preview metadata also uses WebP; platform-specific rendering is not guaranteed until tested.
+- Preserve SVG artwork as vectors and retain any PNG required by installers, compatibility or historical links until its consumers have been audited.
+
+Run from repository root:
+
+```sh
+python3 -m unittest discover -s tools -p 'test_seasonal_banner.py' -v
+python3 tools/check_branding.py
+python3 tools/select_seasonal_banner.py --check
+```
+
+The check command reports stale seasonal artwork without writing. The scheduled workflow runs the tests before changing the README. A passing static audit does not certify external link availability, live browser rendering, social preview support or installed application icons.
