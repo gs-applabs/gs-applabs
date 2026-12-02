@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: presentation-webp
+  group: gs-branding-writers
   cancel-in-progress: false
 jobs:
   convert:
@@ -30,4 +30,5 @@ jobs:
           if test -d assets/showcase; then git add -- assets/showcase; fi
           git diff --cached --quiet && exit 0
           git commit -m 'docs: use pixel-identical WebP presentation images'
+          git pull --rebase origin main
           git push origin HEAD:main
