@@ -1,4 +1,4 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"/><img src="assets/banner-light.svg" width="100%" alt="GS App Labs — Independent Software Studio"/></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/seasonal/christmas-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/seasonal/christmas-light.svg"/><img src="assets/seasonal/christmas-light.svg" width="100%" alt="GS App Labs — Independent Software Studio"/></picture></p>
 
 <p align="center"><b>Independent Windows software. Designed &amp; developed in Greece.</b><br/>Εφαρμογές Windows με έμφαση στη χρηστικότητα, την εμφάνιση και την καθημερινή παραγωγικότητα.</p>
 

@@ -1,6 +1,6 @@
 # Seasonal banners / Εποχικά banners
 
-Ready-to-use opt-in pairs. The standard profile stays active by default; no scheduled changes or new workflows.
+The profile selects matching Light/Dark artwork using the Athens calendar. Christmas: December 1–January 6; Orthodox Easter: seven days before and after Easter Sunday; summer: June–August. Otherwise the standard Spectrum banner is used. A daily public GitHub Actions workflow updates only the first line of the profile README; GitHub may delay scheduled runs. No application builds or private assets are involved.
 
 | Season | Light | Dark |
 |---|---|---|
