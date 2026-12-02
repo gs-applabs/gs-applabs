@@ -6,6 +6,8 @@
 
 ---
 
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-counts-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/portfolio-counts-light.svg"/><img src="assets/portfolio-counts-light.svg" width="100%" alt="8 public products; 6 with published releases; 2 beta libraries"/></picture></p>
+
 <p align="center"><a href="docs/PORTFOLIO-EL.md">Ελληνικά</a> · <a href="docs/PORTFOLIO-EN.md">English</a> · <a href="docs/COMPATIBILITY.md">Compatibility / Συμβατότητα</a> · <a href="docs/PREVIEWS.md">Development previews / Προεπισκοπήσεις</a></p>
 
 ## Applications / Εφαρμογές
@@ -25,9 +27,8 @@ Explore six applications with published releases. Two additional public beta pro
 <p><a href="https://github.com/gs-applabs/Opsis/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/Opsis">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
-<p><img src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/img/icon.png" width="48" height="48" alt="GearWin original application icon"/></p>
 <a href="https://github.com/gs-applabs/GearWin"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/gearwin-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/gearwin-light.svg"/><img src="assets/projects/gearwin-light.svg" width="100%" alt="GearWin"/></picture></a>
-<p><sub>SYSTEM CARE · ΦΡΟΝΤΙΔΑ ΣΥΣΤΗΜΑΤΟΣ</sub></p>
+<p><img src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/img/icon.png" width="24" height="24" alt="GearWin original icon"/> <sub>SYSTEM CARE · ΦΡΟΝΤΙΔΑ ΣΥΣΤΗΜΑΤΟΣ</sub></p>
 <a href="https://github.com/gs-applabs/GearWin/blob/master/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/product-snapshots/0-Home-0.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/product-snapshots/1-Home-0.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/GearWin/master/docs/product-snapshots/1-Home-0.png" alt="GearWin — development interface preview"/></picture></a>
 <p><b>Your PC. Under control.</b><br/>Συντήρηση, διαγνωστικά, ασφάλεια, backup και μεταφορά.</p>
 <p><a href="https://github.com/gs-applabs/GearWin/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/GearWin?label=release"/></a></p>
@@ -36,18 +37,16 @@ Explore six applications with published releases. Two additional public beta pro
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/img/icon.png" width="48" height="48" alt="OpsisMediaSuite original application icon"/></p>
 <a href="https://github.com/gs-applabs/OpsisMediaSuite"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/media-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/media-light.svg"/><img src="assets/projects/media-light.svg" width="100%" alt="OPSIS Media Suite"/></picture></a>
-<p><sub>MEDIA · ΠΟΛΥΜΕΣΑ</sub></p>
+<p><img src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/img/icon.png" width="24" height="24" alt="OpsisMediaSuite original icon"/> <sub>MEDIA · ΠΟΛΥΜΕΣΑ</sub></p>
 <a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/0-midnight-enhance.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisMediaSuite/master/docs/product-snapshots/1-light-enhance.png" alt="OPSIS Media Suite — development interface preview"/></picture></a>
 <p><b>Listen. Watch. Create.</b><br/>Αναπαραγωγή, ενίσχυση ήχου, πολυμέσα και μετατροπές.</p>
 <p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisMediaSuite?label=release"/></a></p>
 <p><a href="https://github.com/gs-applabs/OpsisMediaSuite/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/buttons/download-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/buttons/download-light.svg"/><img src="assets/buttons/download-light.svg" width="130" alt="Download / Λήψη"/></picture></a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite/blob/master/docs/SHOWCASE.md">Gallery / Συλλογή</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs/OpsisMediaSuite">Details / Λεπτομέρειες</a></p>
 </td>
 <td width="50%" valign="top">
-<p><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/img/icon.png" width="48" height="48" alt="OpsisNewsCrawler original application icon"/></p>
 <a href="https://github.com/gs-applabs/OpsisNewsCrawler"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/crawler-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/crawler-light.svg"/><img src="assets/projects/crawler-light.svg" width="100%" alt="OPSIS News Crawler"/></picture></a>
-<p><sub>INFORMATION · ΕΝΗΜΕΡΩΣΗ</sub></p>
+<p><img src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/img/icon.png" width="24" height="24" alt="OpsisNewsCrawler original icon"/> <sub>INFORMATION · ΕΝΗΜΕΡΩΣΗ</sub></p>
 <a href="https://github.com/gs-applabs/OpsisNewsCrawler/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/OpsisNewsCrawler/main/docs/product-snapshots/snapshot-portfolio/snapshot-portfolio.png" alt="OPSIS News Crawler — development interface preview"/></a>
 <p><b>The world. On your desktop.</b><br/>Ειδήσεις, αγορές, καιρός και εργαλεία ανάλυσης.</p>
 <p><a href="https://github.com/gs-applabs/OpsisNewsCrawler/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/OpsisNewsCrawler?label=release"/></a></p>
@@ -56,9 +55,8 @@ Explore six applications with published releases. Two additional public beta pro
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><img src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/img/icon.png" width="48" height="48" alt="Kombos original application icon"/></p>
 <a href="https://github.com/gs-applabs/Kombos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/kombos-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/projects/kombos-light.svg"/><img src="assets/projects/kombos-light.svg" width="100%" alt="Kombos AI"/></picture></a>
-<p><sub>AI · ΠΑΡΑΓΩΓΙΚΟΤΗΤΑ</sub></p>
+<p><img src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/img/icon.png" width="24" height="24" alt="Kombos original icon"/> <sub>AI · ΠΑΡΑΓΩΓΙΚΟΤΗΤΑ</sub></p>
 <a href="https://github.com/gs-applabs/Kombos/blob/master/docs/SHOWCASE.md"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/product-snapshots/1-catalog-text.png"/><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/product-snapshots/0-catalog-text.png"/><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/Kombos/master/docs/product-snapshots/0-catalog-text.png" alt="Kombos AI — development interface preview"/></picture></a>
 <p><b>Many agents. One workspace.</b><br/>Εργαλεία τεχνητής νοημοσύνης, projects και agents.</p>
 <p><a href="https://github.com/gs-applabs/Kombos/releases/latest"><img alt="Latest published release" src="https://img.shields.io/github/v/release/gs-applabs/Kombos?label=release"/></a></p>
