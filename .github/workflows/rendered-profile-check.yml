@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['tools/check_rendered_profile.py','.github/workflows/rendered-profile-check.yml']
+    paths: ['README.md','assets/**','tools/check_rendered_profile.py','.github/workflows/rendered-profile-check.yml']
 permissions:
   contents: read
 jobs:
