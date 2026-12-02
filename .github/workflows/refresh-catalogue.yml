@@ -2,7 +2,7 @@ name: GS App Labs site - validate and publish
 on:
   push:
     branches: [main]
-    paths: ['*.html', '*.js', 'site.css', 'assets/**', 'tools/check_site.py', 'tools/refresh_releases.py', '.github/workflows/refresh-catalogue.yml']
+    paths: ['*.html', '*.js', 'site.css', 'assets/**', 'tools/check_site.py', 'tools/browser_test.py', 'tools/refresh_releases.py', '.github/workflows/refresh-catalogue.yml']
   workflow_dispatch:
   schedule:
     - cron: '21 5 * * 1,4'
