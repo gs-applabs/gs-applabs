@@ -5,7 +5,9 @@ import json,re,subprocess
 root=Path.cwd()
 folders=[root/'docs/product-snapshots',root/'docs/img',root/'assets/showcase']
 sources=[p for folder in folders if folder.is_dir() for p in folder.rglob('*.png') if p.is_file()]
-if not sources: raise RuntimeError('No scoped presentation PNGs')
+if not sources:
+    print('No scoped presentation PNGs; already migrated.')
+    raise SystemExit(0)
 mapping={}
 report=[]
 for p in sorted(sources):
