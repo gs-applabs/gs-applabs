@@ -7,7 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index.html','opsis.html','gearwin.html','media.html','crawler.html','kombos.html','chronikologio.html']
+PAGES = ['index.html','opsis.html','gearwin.html','media.html','crawler.html','kombos.html','chronikologio.html','showcase.html','support.html']
 PRODUCTS = ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature']
 errors = []
 def require(condition, message):
@@ -20,9 +20,11 @@ class Images(HTMLParser):
         self.refs = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        for key in ('src','srcset','data-image'):
+        for key in ('src','srcset','data-image','poster'):
             if key in attrs:
                 self.refs.append(attrs[key])
+        if tag == 'a' and attrs.get('href','').lower().endswith('.png'):
+            self.refs.append(attrs['href'])
         if tag == 'meta' and attrs.get('property') == 'og:image':
             self.refs.append(attrs.get('content',''))
         if tag == 'img':
@@ -68,7 +70,7 @@ def main():
             errors.append(str(error))
     if errors:
         raise SystemExit('\n'.join(errors))
-    print('Branding checks passed: 8 pages, 12 adaptive pairs, 6 galleries, 7 social assets.')
+    print('Branding checks passed: 10 pages, 12 adaptive pairs, 6 galleries, 7 social assets.')
 
 if __name__ == '__main__':
     main()
