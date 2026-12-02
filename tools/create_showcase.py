@@ -68,7 +68,7 @@ def social(a,im):
 for a in apps:
     imgs=[get(a,f) for f in a["shots"][:6]]
     frames=[frame(a,im,i+1,len(imgs)) for i,im in enumerate(imgs)]
-    slug=a["id"];social(a,imgs[0]).save(out/(slug+"-social.png"),optimize=True)
+    slug=a["id"];social(a,imgs[0]).save(out/(slug+"-social.webp"),format="WEBP",lossless=True,method=6,exact=True)
     # GIF is a compact preview, MP4 is a 30-second silent screenshot tour.
     gif=[f.resize((640,360),Image.Resampling.LANCZOS).convert("P",palette=Image.Palette.ADAPTIVE,colors=96) for f in frames]
     gif[0].save(out/(slug+".gif"),save_all=True,append_images=gif[1:],duration=1800,loop=0,optimize=True)
@@ -79,7 +79,7 @@ for a in apps:
         listing.append(f"file '{path}'")
         concat=td/"concat.txt";concat.write_text("\n".join(listing))
         subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i",str(concat),"-t","30","-vf","fps=24,format=yuv420p","-c:v","libx264","-preset","fast","-crf","23","-movflags","+faststart","-an",str(out/(slug+".mp4"))],check=True)
-    for suffix in ("-social.png",".gif",".mp4"):
+    for suffix in ("-social.webp",".gif",".mp4"):
         if (out/(slug+suffix)).stat().st_size<1000:raise ValueError("Invalid output "+slug+suffix)
     print("Created:",slug)
 # Brand preview uses the same genuine screenshots, not new fictional application mockups.
@@ -92,7 +92,7 @@ for i,a in enumerate(apps):
     brand.paste(im,(x+(386-im.width)//2,y+(178-im.height)//2))
     d.rectangle((x,y+178,x+386,y+205),fill="#16263b")
     d.text((x+10,y+182),a["name"],font=font(13,True),fill=a["color"])
-brand.save(out/"gs-applabs-social.png",optimize=True)
+brand.save(out/"gs-applabs-social.webp",format="WEBP",lossless=True,method=6,exact=True)
 # Make an optional animated studio showcase, distinct from the existing static accessible banner.
 slides=[]
 for a in apps:
@@ -104,15 +104,15 @@ page=root/"showcase.html";s=page.read_text(encoding="utf-8")
 for a in apps:
     slug=a["id"];marker=f'<section class="section" id="{slug}">'
     start=s.index(marker);end=s.index("</section>",start)
-    item=f'<div class="media-tour"><video controls preload="none" poster="assets/showcase/{slug}-social.png" width="1280" height="720"><source src="assets/showcase/{slug}.mp4" type="video/mp4"></video><p class="fine">30-second silent screenshot slideshow / Παρουσίαση στιγμιοτύπων 30 δευτερολέπτων, χωρίς ήχο.</p><p><a href="assets/showcase/{slug}.gif">Animated GIF</a> · <a href="assets/showcase/{slug}-social.png">Social preview PNG</a></p></div>'
+    item=f'<div class="media-tour"><video controls preload="none" poster="assets/showcase/{slug}-social.webp" width="1280" height="720"><source src="assets/showcase/{slug}.mp4" type="video/mp4"></video><p class="fine">30-second silent screenshot slideshow / Παρουσίαση στιγμιοτύπων 30 δευτερολέπτων, χωρίς ήχο.</p><p><a href="assets/showcase/{slug}.gif">Animated GIF</a> · <a href="assets/showcase/{slug}-social.webp">Social preview WebP</a></p></div>'
     if f'assets/showcase/{slug}.mp4' not in s[start:end]:s=s[:end]+item+s[end:]
 page.write_text(s,encoding="utf-8")
 for a in apps:
     page=root/(a["id"]+".html");s=page.read_text(encoding="utf-8")
-    url=f'https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/showcase/{a["id"]}-social.png'
+    url=f'https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/showcase/{a["id"]}-social.webp'
     s=re.sub(r'(<meta property="og:image" content=")[^"]+(")',lambda m:m[1]+url+m[2],s)
     page.write_text(s,encoding="utf-8")
 page=root/"index.html";s=page.read_text(encoding="utf-8")
-s=re.sub(r'(<meta property="og:image" content=")[^"]+(")',lambda m:m[1]+"https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/showcase/gs-applabs-social.png"+m[2],s)
+s=re.sub(r'(<meta property="og:image" content=")[^"]+(")',lambda m:m[1]+"https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/assets/showcase/gs-applabs-social.webp"+m[2],s)
 page.write_text(s,encoding="utf-8")
 print("Created 6 GIFs, 6 silent MP4 tours, 7 social previews and animated studio gallery.")
