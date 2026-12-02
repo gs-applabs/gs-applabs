@@ -2,13 +2,13 @@
 
 <p align="center"><b>Independent Windows software. Designed &amp; developed in Greece.</b><br/>Εφαρμογές Windows με έμφαση στη χρηστικότητα, την εμφάνιση και την καθημερινή παραγωγικότητα.</p>
 
-<p align="center"><a href="#applications--εφαρμογές"><b>Explore apps / Εφαρμογές</b></a> &nbsp;·&nbsp; <a href="#ecosystem--οικοσύστημα">Ecosystem / Οικοσύστημα</a> &nbsp;·&nbsp; <a href="assets/showcase/README.md">Media kit / Πολυμέσα</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs?tab=repositories">Repositories</a></p>
+<p align="center"><a href="#applications--εφαρμογές"><b>Explore apps / Εφαρμογές</b></a> &nbsp;·&nbsp; <a href="#digital-libraries--ψηφιακές-βιβλιοθήκες"><b>Digital libraries / Βιβλιοθήκες</b></a> &nbsp;·&nbsp; <a href="#ecosystem--οικοσύστημα">Ecosystem / Οικοσύστημα</a> &nbsp;·&nbsp; <a href="assets/showcase/README.md">Media kit / Πολυμέσα</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs?tab=repositories">Repositories</a></p>
 
 ---
 
 ## Applications / Εφαρμογές
 
-Explore six public applications for your Windows desktop. The release badges and download links always refer to the latest published release. / Ανακάλυψε τις έξι δημόσιες εφαρμογές και τις επίσημες λήψεις τους.
+Explore six applications with published releases. Two additional public beta projects are presented in the Digital libraries section. The release badges and download links always refer to the latest published release. / Ανακάλυψε τις έξι εφαρμογές με δημοσιευμένες εκδόσεις και τις δύο επιπλέον δημόσιες βιβλιοθήκες BETA.
 
 <table>
 <tr>
@@ -68,6 +68,40 @@ Explore six public applications for your Windows desktop. The release badges and
 </table>
 
 <sub>Real UI previews from development builds; some screens contain demonstration data. They may differ from the latest published installer. Each gallery identifies its capture source. / Πραγματικές εικόνες από builds ανάπτυξης, ενίοτε με δοκιμαστικά δεδομένα. Ενδέχεται να διαφέρουν από τη δημοσιευμένη έκδοση.</sub>
+
+## Digital libraries / Ψηφιακές βιβλιοθήκες
+
+**BETA · Active development / Ενεργή ανάπτυξη**
+
+Two evolving literary projects for Windows. New works, translations, editorial corrections and library material are being integrated progressively. The collections and features are not final, and public source availability does not imply that the complete corpus or an installable release is available.
+
+Δύο εξελισσόμενες ψηφιακές βιβλιοθήκες για Windows. Νέα έργα, μεταφράσεις, φιλολογικές διορθώσεις και υλικό βιβλιοθήκης ενσωματώνονται συνεχώς και σταδιακά. Το περιεχόμενο και οι λειτουργίες δεν έχουν οριστικοποιηθεί.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/gs-applabs/HELLENIKA"><img src="assets/projects/hellenika.svg" width="100%" alt="HELLENIKA — BETA"/></a>
+<p><b>ΕΛΛΗΝΙΚΗ ΓΡΑΜΜΑΤΕΙΑ</b><br/>Ancient Greek literature, original texts and modern Greek and English translations where available.</p>
+<p>Αρχαία ελληνικά κείμενα, νεοελληνικές και αγγλικές αποδόσεις, παράλληλη ανάγνωση και εργαλεία έκδοσης βιβλίων.</p>
+<p><a href="https://github.com/gs-applabs/HELLENIKA"><img alt="Beta — content in progress" src="https://img.shields.io/badge/BETA-CONTENT%20IN%20PROGRESS-B7791F"/></a></p>
+<a href="https://github.com/gs-applabs/HELLENIKA/blob/main/docs/SHOWCASE.md"><img width="100%" src="https://raw.githubusercontent.com/gs-applabs/HELLENIKA/main/docs/product-snapshots/Parchment-library.png" alt="HELLENIKA interface with synthetic test content"/></a>
+<p><sub>Development UI preview with synthetic test texts and covers. / Δοκιμαστικό περιεχόμενο στην εικόνα.</sub></p>
+<p><b>Public source · No published release yet.</b><br/>Δημόσιος κώδικας · Δεν έχει δημοσιευτεί ακόμη έκδοση.</p>
+<p><a href="https://github.com/gs-applabs/HELLENIKA"><b>Explore / Εξερεύνηση</b></a> · <a href="https://github.com/gs-applabs/HELLENIKA/blob/main/docs/SHOWCASE.md">Gallery / Συλλογή</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><img src="assets/projects/world-literature.svg" width="100%" alt="World Literature — BETA"/></a>
+<p><b>ΠΑΓΚΟΣΜΙΑ ΛΟΓΟΤΕΧΝΙΑ</b><br/>World literature, original texts and Greek translations, parallel reading and book export tools.</p>
+<p>Πρωτότυπα έργα, ελληνικές μεταφράσεις, παράλληλη ανάγνωση, σημειώσεις και εξαγωγές βιβλίων.</p>
+<p><a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><img alt="Beta — content in progress" src="https://img.shields.io/badge/BETA-CONTENT%20IN%20PROGRESS-B7791F"/></a></p>
+<p><b>Public application code only.</b><br/>The books, translations, covers and artwork are not included in this repository. No public release yet.</p>
+<p>Δημόσιος κώδικας εφαρμογής μόνο. Τα έργα, οι μεταφράσεις και οι εικόνες δεν διατίθενται από αυτό το αποθετήριο.</p>
+<p><a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App"><b>Explore / Εξερεύνηση</b></a> · <a href="https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/blob/main/docs/USER-GUIDE-EL.md">User guide / Οδηγός</a></p>
+</td>
+</tr>
+</table>
+
+<sub>Both projects remain in beta. The code license does not grant rights to third-party texts, translations or illustrations. / Και τα δύο έργα βρίσκονται σε BETA. Η άδεια κώδικα δεν εκχωρεί δικαιώματα σε έργα, μεταφράσεις ή εικόνες τρίτων.</sub>
 
 ## Ecosystem / Οικοσύστημα
 
