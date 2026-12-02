@@ -6,7 +6,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: seasonal-profile
+  group: gs-branding-writers
   cancel-in-progress: false
 jobs:
   update:
@@ -25,4 +25,5 @@ jobs:
           git add README.md
           git diff --cached --quiet && exit 0
           git commit -m 'docs: select seasonal profile artwork'
+          git pull --rebase origin main
           git push origin HEAD:main
