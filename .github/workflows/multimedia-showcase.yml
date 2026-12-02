@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: gs-multimedia
+  group: gs-branding-writers
   cancel-in-progress: false
 jobs:
   generate:
@@ -34,6 +34,7 @@ jobs:
           git add assets/showcase *.html
           git diff --cached --quiet && exit 0
           git commit -m 'docs: publish actual screenshot tours and social preview artwork'
+          git pull --rebase origin main
           git push origin HEAD:main
       - uses: actions/upload-artifact@v4
         if: always()
