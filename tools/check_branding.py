@@ -68,6 +68,7 @@ def main():
             require(head[:4]==b'RIFF' and head[8:12]==b'WEBP',f'{path}: invalid WebP signature')
         except OSError as error:
             errors.append(str(error))
+    require(not list((ROOT/'assets').rglob('*.png')), 'Legacy PNG present in public branding assets')
     if errors:
         raise SystemExit('\n'.join(errors))
     print('Branding checks passed: 10 pages, 12 adaptive pairs, 6 galleries, 7 social assets.')

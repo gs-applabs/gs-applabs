@@ -1,6 +1,9 @@
 name: Seasonal profile artwork
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['tools/select_seasonal_banner.py','tools/test_seasonal_banner.py','.github/workflows/seasonal-profile.yml']
   schedule:
     - cron: '17 4 * * *'
 permissions:
@@ -10,6 +13,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4

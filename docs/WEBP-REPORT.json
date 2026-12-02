@@ -4,7 +4,7 @@
   "webp_bytes": 657774,
   "source_commit": "2699a2502904375077fa438bf67838d7712f1e5a",
   "pixel_comparison": "exact RGBA equality",
-  "legacy_png_retained": true,
+  "legacy_png_retained": false,
   "files": [
     {
       "source": "assets/showcase/chronikologio-social.png",
@@ -48,5 +48,7 @@
       "png_bytes": 233731,
       "webp_bytes": 165120
     }
-  ]
+  ],
+  "legacy_png_archive_commit": "fd20de6ac0a8e4aea0eee9faf679bdf7a58b8105",
+  "legacy_png_removed_bytes": 1023741
 }

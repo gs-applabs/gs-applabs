@@ -44,3 +44,7 @@ python3 tools/select_seasonal_banner.py --check
 ```
 
 The check command reports stale seasonal artwork without writing. The scheduled workflow runs the tests before changing the README. A passing static audit does not certify external link availability, live browser rendering, social preview support or installed application icons.
+
+## Final media cleanup
+
+The seven obsolete social-preview PNGs were removed from the current public branding tree after migration to pixel-identical WebP and review of the public profile, website and product README references. Historical originals remain available at commit `fd20de6ac0a8e4aea0eee9faf679bdf7a58b8105`. Old external URLs pointing to `main` and the deleted filenames may cease to resolve. The branding check now rejects PNG assets in the profile repository. This policy does not alter application installer assets or temporary browser-test captures.
