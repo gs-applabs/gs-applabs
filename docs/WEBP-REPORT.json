@@ -1,0 +1,52 @@
+{
+  "count": 7,
+  "png_bytes": 1023741,
+  "webp_bytes": 657774,
+  "source_commit": "2699a2502904375077fa438bf67838d7712f1e5a",
+  "pixel_comparison": "exact RGBA equality",
+  "legacy_png_retained": true,
+  "files": [
+    {
+      "source": "assets/showcase/chronikologio-social.png",
+      "webp": "assets/showcase/chronikologio-social.webp",
+      "png_bytes": 170416,
+      "webp_bytes": 122720
+    },
+    {
+      "source": "assets/showcase/crawler-social.png",
+      "webp": "assets/showcase/crawler-social.webp",
+      "png_bytes": 70586,
+      "webp_bytes": 43948
+    },
+    {
+      "source": "assets/showcase/gearwin-social.png",
+      "webp": "assets/showcase/gearwin-social.webp",
+      "png_bytes": 142272,
+      "webp_bytes": 86410
+    },
+    {
+      "source": "assets/showcase/gs-applabs-social.png",
+      "webp": "assets/showcase/gs-applabs-social.webp",
+      "png_bytes": 197326,
+      "webp_bytes": 132392
+    },
+    {
+      "source": "assets/showcase/kombos-social.png",
+      "webp": "assets/showcase/kombos-social.webp",
+      "png_bytes": 145718,
+      "webp_bytes": 69136
+    },
+    {
+      "source": "assets/showcase/media-social.png",
+      "webp": "assets/showcase/media-social.webp",
+      "png_bytes": 63692,
+      "webp_bytes": 38048
+    },
+    {
+      "source": "assets/showcase/opsis-social.png",
+      "webp": "assets/showcase/opsis-social.webp",
+      "png_bytes": 233731,
+      "webp_bytes": 165120
+    }
+  ]
+}
