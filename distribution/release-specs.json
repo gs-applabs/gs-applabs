@@ -4,28 +4,52 @@
     "packageId": "GSAppLabs.OPSIS",
     "packageName": "Opsis - Desktop Customization",
     "publisher": "gs-applabs",
-    "version": "2.8.0.2511",
+    "version": "3.0.0.3600",
     "asset": "OpsisSetup.exe",
-    "sha256": "EA3BC042D0EDC98C530FC0C3C9312C49FA612FACE406A5B920829F7BE398837B",
+    "sha256": "6197A6262146C46F4C9E1D3B4FF3D8299EE602ADFD1542D9F8757EAF2C614544",
     "appId": "{A9E8F765-1234-4567-89AB-CDEF01234567}_is1",
     "description": "Windows desktop customization, wallpapers and widgets.",
     "slug": "opsis",
-    "url": "https://github.com/gs-applabs/Opsis/releases/download/v2.8.0.2511/OpsisSetup.exe",
-    "status": "draft"
+    "url": "https://github.com/gs-applabs/Opsis/releases/download/v3.0.0.3600/OpsisSetup.exe",
+    "status": "draft",
+    "provenance": {
+      "releaseId": 474653083,
+      "tag": "v3.0.0.3600",
+      "sourceCommit": "49ca631da8d9ea7b982b773c389a197aae858717",
+      "tagCommitSignatureVerified": false,
+      "assetId": 853594892,
+      "assetBytes": 133412006,
+      "checksumAssetId": 853594895,
+      "checksumAssetBytes": 81,
+      "checksumAssetSha256": "AF3388101CA15BB7407B9D6CEDB1A36E0DBD15A68C094CCF91FD4C6BF49E610E",
+      "source": "official GitHub Release API; downloaded-byte, Authenticode and runtime audit separate"
+    }
   },
   {
     "repo": "GearWin",
     "packageId": "GSAppLabs.GearWin",
     "packageName": "GearWin - Complete PC Care",
     "publisher": "gs-applabs",
-    "version": "7.0.0",
-    "asset": "GearWin-Setup-7.0.0.exe",
-    "sha256": "C2CD4AD1094AB24D6C6E0C3F178D2652D95ABE573156C92FE0D4A47E26CD7276",
+    "version": "7.1.0",
+    "asset": "GearWin-Setup-7.1.0.exe",
+    "sha256": "DF69DBE79499A3F8F2E1F33DCBCB072023B305D1D732CD3343E2799346D623A4",
     "appId": "{B7B4D3B0-7B2A-4B0C-9D5A-2F6C9A1E4D2A}_is1",
     "description": "Windows maintenance, diagnostics, backup and migration.",
     "slug": "gearwin",
-    "url": "https://github.com/gs-applabs/GearWin/releases/download/v7.0.0/GearWin-Setup-7.0.0.exe",
-    "status": "draft"
+    "url": "https://github.com/gs-applabs/GearWin/releases/download/v7.1.0/GearWin-Setup-7.1.0.exe",
+    "status": "draft",
+    "provenance": {
+      "releaseId": 471793499,
+      "tag": "v7.1.0",
+      "sourceCommit": "4c9b3ad21bd8d0c265611e29354770145918d207",
+      "tagCommitSignatureVerified": false,
+      "assetId": 853743135,
+      "assetBytes": 102403500,
+      "checksumAssetId": 853743136,
+      "checksumAssetBytes": 90,
+      "checksumAssetSha256": "F589189C0456763479AA6E6B1795DAB179CD917C96156F21D2A75D94DA992525",
+      "source": "official GitHub Release API; downloaded-byte, Authenticode and runtime audit separate"
+    }
   },
   {
     "repo": "OpsisMediaSuite",
@@ -39,21 +63,45 @@
     "description": "Media playback, audio enhancement and conversion.",
     "slug": "opsis-media-suite",
     "url": "https://github.com/gs-applabs/OpsisMediaSuite/releases/download/v2.4.2/OpsisMediaSuite-Setup-2.4.2.exe",
-    "status": "draft"
+    "status": "draft",
+    "provenance": {
+      "releaseId": 458916624,
+      "tag": "v2.4.2",
+      "sourceCommit": "a898bb02fc117d837bb5808170b55a42416bc767",
+      "tagCommitSignatureVerified": false,
+      "assetId": 794163807,
+      "assetBytes": 83905997,
+      "checksumAssetId": 794163810,
+      "checksumAssetBytes": 98,
+      "checksumAssetSha256": "5A22DBB121ABA34674433A8E66229554E0BE1E613DBCE25A4806A44B5AABE199",
+      "source": "official GitHub Release API; downloaded-byte, Authenticode and runtime audit separate"
+    }
   },
   {
     "repo": "OpsisNewsCrawler",
     "packageId": "GSAppLabs.OpsisNewsCrawler",
     "packageName": "Opsis News Crawler",
     "publisher": "gs-applabs",
-    "version": "0.30.0",
+    "version": "0.31.0",
     "asset": "OpsisNewsCrawler-Setup.exe",
-    "sha256": "D027FE8EC07474D6A957EA2D42634E7F51429D1E2805F4C0E1F3E2F03DCA5A1A",
+    "sha256": "4718CB73AF484D9728E9DFE63A2D240FA1745858CAD998C85FDCF660D3CF71E3",
     "appId": "{B7E3C9A2-5D41-4F68-9A0E-3C1D7F52A8B4}_is1",
     "description": "News and market tickers, weather and analytics.",
     "slug": "opsis-news-crawler",
-    "url": "https://github.com/gs-applabs/OpsisNewsCrawler/releases/download/v0.30.0/OpsisNewsCrawler-Setup.exe",
-    "status": "draft"
+    "url": "https://github.com/gs-applabs/OpsisNewsCrawler/releases/download/v0.31.0/OpsisNewsCrawler-Setup.exe",
+    "status": "draft",
+    "provenance": {
+      "releaseId": 470893003,
+      "tag": "v0.31.0",
+      "sourceCommit": "920affa2ec68b73f008da816a7991dc28c37dd0d",
+      "tagCommitSignatureVerified": true,
+      "assetId": 839448874,
+      "assetBytes": 13527888,
+      "checksumAssetId": 839448884,
+      "checksumAssetBytes": 93,
+      "checksumAssetSha256": "5AC5709B744D087F1CDB3259EE9BE4BB4E49067B810469E190547B7878B071DA",
+      "source": "official GitHub Release API; downloaded-byte, Authenticode and runtime audit separate"
+    }
   },
   {
     "repo": "Kombos",
@@ -67,7 +115,19 @@
     "description": "Windows workspace for AI agents, tools and projects.",
     "slug": "kombos",
     "url": "https://github.com/gs-applabs/Kombos/releases/download/v4.9.9/KombosSetup-4.9.9.exe",
-    "status": "draft"
+    "status": "draft",
+    "provenance": {
+      "releaseId": 458915832,
+      "tag": "v4.9.9",
+      "sourceCommit": "489d4433b6ebdc9025eea8638aad02cea2d8c83d",
+      "tagCommitSignatureVerified": false,
+      "assetId": 794160922,
+      "assetBytes": 3304703,
+      "checksumAssetId": 794160917,
+      "checksumAssetBytes": 89,
+      "checksumAssetSha256": "7C58D57CF2E7431D4D7771E039D6BD6771C16851E1F7D4B443E44A5CE256D887",
+      "source": "official GitHub Release API; downloaded-byte, Authenticode and runtime audit separate"
+    }
   },
   {
     "repo": "san-shmera",
@@ -81,6 +141,18 @@
     "description": "Greek and Cypriot name days, holidays and history.",
     "slug": "chronikologio",
     "url": "https://github.com/gs-applabs/san-shmera/releases/download/v1.2.1/ChronikologioSetup.exe",
-    "status": "draft"
+    "status": "draft",
+    "provenance": {
+      "releaseId": 459746107,
+      "tag": "v1.2.1",
+      "sourceCommit": "36e7f043f58104b7a9b3a28309b817d42cd5b455",
+      "tagCommitSignatureVerified": true,
+      "assetId": 797074565,
+      "assetBytes": 416112442,
+      "checksumAssetId": 797074564,
+      "checksumAssetBytes": 90,
+      "checksumAssetSha256": "1F25BCCD8E63054A7D29FF5AC68E9623D9521EC19CAD247A2A0251396400D5FF",
+      "source": "official GitHub Release API; downloaded-byte, Authenticode and runtime audit separate"
+    }
   }
 ]

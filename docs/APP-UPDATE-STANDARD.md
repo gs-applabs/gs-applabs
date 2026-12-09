@@ -19,3 +19,7 @@ Every active application has exactly one self-update owner. Use existing updater
 
 ## Mandatory completion gate
 For each exact candidate: build; parser tests (same/older/newer, malformed, missing release, duplicate/wrong asset and checksum); transport/offline/cancel; verify rejection of tampered payload; one active operation; check settings UI at light/dark and scaling; real Windows installer upgrade and rollback or recoverable failure; verify application data retained. Do not mark draft PRs or code-only changes as certified. Align remaining legacy dialogs visually to GearWin while keeping their original updater owners. No PowerShell 7 requirement. Archived repositories are outside scope.
+
+## Exact release identity and distribution evidence
+
+Use the existing public-only `distribution/release-specs.json` and `tools/audit_release_drafts.ps1` for the six public installer products. The frozen draft records tag commit, release/asset IDs, exact bytes and API SHA256 for installer and sidecar. The audit rechecks official tag and asset identity and downloads both files before checking bytes. Tag commit signature, Authenticode, WinGet validation and actual install/upgrade/uninstall/rollback are separate evidence. No automatic promotion/submission. Private products and beta-only readers remain outside public distribution; their private candidate manifests must not be copied here. No new updater or installer engine.
