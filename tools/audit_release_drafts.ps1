@@ -1,7 +1,9 @@
 param([string]$OutDir = "$env:RUNNER_TEMP/gs-release-audit")
 $ErrorActionPreference = 'Stop'
 New-Item -ItemType Directory -Force $OutDir | Out-Null
-$specs = @(Get-Content distribution/release-specs.json -Raw | ConvertFrom-Json)
+# Windows PowerShell 5.1 emits a JSON top-level array as one pipeline object.
+# Assign directly rather than wrapping that object in a second array.
+$specs = Get-Content distribution/release-specs.json -Raw -Encoding UTF8 | ConvertFrom-Json
 if ($specs.Count -ne 6) { throw 'Unexpected public catalogue size' }
 $allowed = @('Opsis','GearWin','OpsisMediaSuite','OpsisNewsCrawler','Kombos','san-shmera')
 $results = @()
