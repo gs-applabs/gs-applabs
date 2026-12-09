@@ -1,5 +1,14 @@
 # GS App Labs — application self-update standard (GearWin reference)
 
+## Mandatory R3 execution priority — development first (owner correction, 2026-12-09)
+
+- Always discover and reconcile the newest active development versions, branches, stacked PRs, integration candidates and exact HEADs for every non-archived application before selecting work. The default branch or latest published release is NOT the development baseline when a newer active development line exists. Determine the canonical candidate from ancestry, declared scope and evidence, not merely timestamps or version names.
+- OPSIS 3.6.0.3750 development, Chronikologio 2.0 Heritage WPF, Media Suite 3.0 / unified A3, current Opsis.UI development, current News Crawler development, and the newest active candidates of GearWin, Kombos, ENFIA, HELLENIKA and PGK are the priority. Recheck their current heads; this list is not a permanent source pin.
+- Published releases are immutable regression/upgrade/compatibility baselines only. Do not start a legacy hotfix or a new release candidate from a published version if a newer active development line exists, unless the owner explicitly requests that maintenance work. Do not duplicate fixes already present in the newer development version.
+- Suspend further 1.2.2 legacy calendar release promotion (PR #39) and 3600 published-release repair work as primary R3 tasks. Keep existing commits, evidence and running CI intact; no deletion or unauthorized release. Carry unique validated corrections forward to the active development line only after exact comparison.
+- Maintain 104-ID R3 scoring; only count actual evidence on the relevant development candidate and its acceptance gates. Legacy compatibility evidence is not final certification of the new version. Archived repositories remain untouched.
+
+
 2026-12-09 · rollout candidates, not published binaries.
 
 Every active application has exactly one self-update owner. Use existing updater where present; do not introduce a competing download, notification or installer engine. Settings or About show current version, optional periodic notification (offline/private readers opt in only after release-channel approval), Check now, distinct Download and install / What's new, progress and cancellation. Never install without explicit consent. Stable release only, exact official repository/tag/asset and published SHA-256, bounded payload, persisted verification and safe process launch, preserve settings/data. No source credentials, private corpus, CI installer or automatic plugin installation. OPSIS owns hosted plugin maintenance. ENFIA legal-content refresh is separate. Libraries, portfolio website and placeholder repositories do not have standalone runtime updaters.
