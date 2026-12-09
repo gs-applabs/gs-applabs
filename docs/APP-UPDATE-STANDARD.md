@@ -23,3 +23,6 @@ For each exact candidate: build; parser tests (same/older/newer, malformed, miss
 ## Exact release identity and distribution evidence
 
 Use the existing public-only `distribution/release-specs.json` and `tools/audit_release_drafts.ps1` for the six public installer products. The frozen draft records tag commit, release/asset IDs, exact bytes and API SHA256 for installer and sidecar. The audit rechecks official tag and asset identity and downloads both files before checking bytes. Tag commit signature, Authenticode, WinGet validation and actual install/upgrade/uninstall/rollback are separate evidence. No automatic promotion/submission. Private products and beta-only readers remain outside public distribution; their private candidate manifests must not be copied here. No new updater or installer engine.
+
+## Shared distribution preflight (NEXT-07)
+The existing release audit and published-installer smoke now call the same `tools/release-preflight.ps1` for the six stable public products: exact source, duplicate and path rejection, tag/asset provenance and downloaded-byte/sidecar verification. Windows PowerShell 5.1 fixture tests exercise tampering and malformed identities. Smoke must use a clean isolated directory and the exact registered uninstaller; no new runtime updater. A green public smoke does not certify private apps, upgrades or rollback.
