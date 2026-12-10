@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "R3-NEXT-24",
+  "checkpoint": "R3-NEXT-25",
   "published": {
     "version": "3.0.0.3625",
     "tag": "v3.0.0.3625",
@@ -66,7 +66,7 @@
   },
   "development": {
     "version": "3.6.0.3750",
-    "commit": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+    "commit": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
     "branch": "develop/3.6.0.3750"
   },
   "commit_count": 31,
@@ -199,12 +199,12 @@
   "file_count": 117,
   "dispositions": {
     "review_version_or_release_specific_do_not_copy_blindly": 27,
-    "review_and_integrate_unique_changes": 45,
+    "review_and_integrate_unique_changes": 28,
     "same_blob_or_same_absence": 30,
-    "forwarded_exact_ci_pending": 3,
-    "forwarded_exact_prior_ci_pass": 9,
+    "forwarded_exact_ci_pending": 14,
+    "forwarded_exact_prior_ci_pass": 12,
     "targeted_adaptation_prior_ci_pass": 2,
-    "targeted_adaptation_ci_pending": 1
+    "targeted_adaptation_ci_pending": 4
   },
   "files": [
     {
@@ -799,9 +799,9 @@
       "change": "modified",
       "baseline_blob": "e2d1f6d0e895c163b5e9234e31ba084683b7f3dd",
       "published_blob": "d7fc30543edf16f7f15127db4a5e4388c11805d6",
-      "development_blob": "e2d1f6d0e895c163b5e9234e31ba084683b7f3dd",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "d7fc30543edf16f7f15127db4a5e4388c11805d6",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -812,9 +812,9 @@
       "change": "modified",
       "baseline_blob": "88b66b045976fd9b9709d751d56cfb5dd1b19359",
       "published_blob": "d8e75af3a9f78d3a71a7afb261b1ae796e7568ed",
-      "development_blob": "88b66b045976fd9b9709d751d56cfb5dd1b19359",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "d8e75af3a9f78d3a71a7afb261b1ae796e7568ed",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -825,9 +825,9 @@
       "change": "modified",
       "baseline_blob": "75b19d49f75da7bb14b9f7757bb70ed63a7b447d",
       "published_blob": "0da988e2f88fb80324a53a23d557e97f369a8627",
-      "development_blob": "75b19d49f75da7bb14b9f7757bb70ed63a7b447d",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "0da988e2f88fb80324a53a23d557e97f369a8627",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -838,9 +838,9 @@
       "change": "modified",
       "baseline_blob": "9b91774b1983efc75d124359c60b7f77e7b958fc",
       "published_blob": "f3ed79f714be28df6755ac4d943b8c2d11a9874c",
-      "development_blob": "9b91774b1983efc75d124359c60b7f77e7b958fc",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "f3ed79f714be28df6755ac4d943b8c2d11a9874c",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -851,9 +851,9 @@
       "change": "modified",
       "baseline_blob": "2aa327866c8beec453a67d18181ee47a91aecf87",
       "published_blob": "18f8c1c2e410135b7e6e0ae5b697dff93b67d25d",
-      "development_blob": "2aa327866c8beec453a67d18181ee47a91aecf87",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "18f8c1c2e410135b7e6e0ae5b697dff93b67d25d",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -864,9 +864,9 @@
       "change": "modified",
       "baseline_blob": "af73757f5e07161c981d2549373662d37ab700cb",
       "published_blob": "9bb0e137f0e0f9fcba8f880a1aee5f19176391e0",
-      "development_blob": "af73757f5e07161c981d2549373662d37ab700cb",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "9bb0e137f0e0f9fcba8f880a1aee5f19176391e0",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -877,9 +877,9 @@
       "change": "modified",
       "baseline_blob": "d2858dd3d50758d1a322b50f61faa2bede65c89a",
       "published_blob": "2fb4518e88992aa0589fffa04d0f5bbc72046009",
-      "development_blob": "d2858dd3d50758d1a322b50f61faa2bede65c89a",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "2fb4518e88992aa0589fffa04d0f5bbc72046009",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -890,9 +890,9 @@
       "change": "modified",
       "baseline_blob": "18c5cd73c53f056d563b2890b4f9c6289d76a4db",
       "published_blob": "637ab9f0ff0b90d80d688c9a729902bbed9f7398",
-      "development_blob": "18c5cd73c53f056d563b2890b4f9c6289d76a4db",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "637ab9f0ff0b90d80d688c9a729902bbed9f7398",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -903,9 +903,9 @@
       "change": "modified",
       "baseline_blob": "245428cb637ae3b743e02b3c61e657d2dc64fa3c",
       "published_blob": "5c793f5f50166d43219b1e1dffc97b998b4de4e3",
-      "development_blob": "245428cb637ae3b743e02b3c61e657d2dc64fa3c",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "5c793f5f50166d43219b1e1dffc97b998b4de4e3",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -916,9 +916,9 @@
       "change": "modified",
       "baseline_blob": "aec562eb31f4938b8fda1254f5538be1a2cd49d7",
       "published_blob": "ce84232a1307d3c8b77092aefcb2fcd439e063f6",
-      "development_blob": "aec562eb31f4938b8fda1254f5538be1a2cd49d7",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "ce84232a1307d3c8b77092aefcb2fcd439e063f6",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -929,9 +929,9 @@
       "change": "modified",
       "baseline_blob": "fb9528f72aefaf88ca653ac09b21b714430f527f",
       "published_blob": "e972cb16b1c58f63b5147f2ded8d2cbee92926d5",
-      "development_blob": "fb9528f72aefaf88ca653ac09b21b714430f527f",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "e972cb16b1c58f63b5147f2ded8d2cbee92926d5",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -942,9 +942,9 @@
       "change": "modified",
       "baseline_blob": "66376a433f7b001a1e22f10181cf918fa8b15847",
       "published_blob": "51ec0510d307ace10789a17fff278840ddbf9ded",
-      "development_blob": "66376a433f7b001a1e22f10181cf918fa8b15847",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "51ec0510d307ace10789a17fff278840ddbf9ded",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -955,9 +955,9 @@
       "change": "modified",
       "baseline_blob": "89f4a1783a99336c2da18e8d3b42985dfaca237b",
       "published_blob": "35fbac73a838a544ea8bd7a2fc25df72aeb53d2a",
-      "development_blob": "89f4a1783a99336c2da18e8d3b42985dfaca237b",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "35fbac73a838a544ea8bd7a2fc25df72aeb53d2a",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -968,9 +968,9 @@
       "change": "modified",
       "baseline_blob": "eb1210b3aecb245a8df8e4eb0a1e5f34c3a41085",
       "published_blob": "8b680c273b0ad3009f60f710e7eb95a9c65b23a5",
-      "development_blob": "eb1210b3aecb245a8df8e4eb0a1e5f34c3a41085",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "8b680c273b0ad3009f60f710e7eb95a9c65b23a5",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
@@ -1024,7 +1024,7 @@
       "published_blob": "d2c99595190e2c4d50faada32e23b3ede29306d6",
       "development_blob": "d2c99595190e2c4d50faada32e23b3ede29306d6",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O02",
         "GS3-O24"
@@ -1037,7 +1037,7 @@
       "published_blob": "8dde2762cc3cec2a2d17a75e9cbcc17ad730c401",
       "development_blob": "8dde2762cc3cec2a2d17a75e9cbcc17ad730c401",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS3-O27"
       ]
@@ -1049,7 +1049,7 @@
       "published_blob": "a6e4d7f0695bc30adfa75482b76e8dad0dd589b7",
       "development_blob": "a6e4d7f0695bc30adfa75482b76e8dad0dd589b7",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS3-O27"
       ]
@@ -1195,13 +1195,14 @@
       "change": "modified",
       "baseline_blob": "90b1f7e8ff6d32d42b1cf032a131b70218973603",
       "published_blob": "7ebe36af4a96ca99e768315608d3c3b407224c45",
-      "development_blob": "90b1f7e8ff6d32d42b1cf032a131b70218973603",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "56039ed46c93484a6ca15be2e3278b56ed6285b4",
+      "relation": "divergent",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
-      ]
+      ],
+      "reconciliation_note": "Relevant help and visualizer smoke adjusted; other unrelated changes not blindly merged."
     },
     {
       "path": "src/Services/UpdateCheckService.cs",
@@ -1247,13 +1248,14 @@
       "change": "modified",
       "baseline_blob": "df85365d8cb143ab01b9085817725df0f867970d",
       "published_blob": "8d75ebb288bec662ebe4e3105b3ea5bc0da93cb1",
-      "development_blob": "df85365d8cb143ab01b9085817725df0f867970d",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "2085a372f9dc5a62f37d9eb057255ae2bf572217",
+      "relation": "divergent",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
-      ]
+      ],
+      "reconciliation_note": "Unified help/history/license ported; welcome guide action deferred until lifecycle reconciliation."
     },
     {
       "path": "src/UI/InstallerIntro.cs",
@@ -1312,15 +1314,16 @@
       "change": "modified",
       "baseline_blob": "de8267201cf94e27a4b87484bd5d986de79a779c",
       "published_blob": "3984ed19ac7f517e1da7748a87c480307347602b",
-      "development_blob": "44ffe7d0d5662c6e566f1fa35b1e4cc380e73234",
+      "development_blob": "7e42a3ddbd13c80443a6c2fea330e2c7f80516fc",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS3-O18",
         "GS3-O19",
         "GS3-O21",
         "GS3-O26"
-      ]
+      ],
+      "reconciliation_note": "Published version history integrated, other divergent MainWindow changes remain."
     },
     {
       "path": "src/UI/StartupSplash.cs",
@@ -1498,7 +1501,7 @@
       "change": "modified",
       "baseline_blob": "0beb37ef2dc25db3ec7e307d8e1212bf5ba4289d",
       "published_blob": "57693d5f99507f38aa716d62e5a6a6bfd008c874",
-      "development_blob": "12bab18c1f287effcc0a5dce285c13bd841b2ffc",
+      "development_blob": "be44dd43a02911ecddc26ba9914b998fccfd2562",
       "relation": "divergent",
       "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
@@ -1512,14 +1515,15 @@
       "change": "modified",
       "baseline_blob": "219f6fabe0d9a99942a403be765752ace2a41038",
       "published_blob": "93ad0e0f709ce4fba6c80f5b130e13c6f2f9e3be",
-      "development_blob": "25c6b7b31fde6653bb07633e429a571aad403f78",
+      "development_blob": "64b60aab83cacd928095485bcbe454d0a4fe096d",
       "relation": "divergent",
       "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O15",
         "GS2-G04",
         "GS2-G06"
-      ]
+      ],
+      "reconciliation_note": "Relevant help and visualizer smoke adjusted; other unrelated changes not blindly merged."
     },
     {
       "path": "tests/PluginCompatibility.test.cjs",
@@ -1765,11 +1769,11 @@
   ],
   "policy": "Every path changed since the published 3600 tag is enumerated from full trees; clean_delta means non-overlap with 3600 blob, not verified compatibility. Mapping may span existing work packages without adding IDs. Source matches are not CI/physical certification. Preserve 3750 version, Core and ownership. No published binary replacement or automatic release promotion.",
   "previous_certified_subset": {
-    "commit": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+    "commit": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
     "runs": [
-      48481478348,
-      48481478352,
-      48481478362
+      48482761370,
+      48482761269,
+      48482761278
     ],
     "conclusion": "success",
     "scope": "Foundation, actual installer upgrade, plugin compatibility; not final physical or release certification."

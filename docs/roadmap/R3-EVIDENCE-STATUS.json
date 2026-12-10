@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "roadmap": "GS-APPLABS-2026-12-07-R3",
-  "checkpoint": "NEXT-24",
+  "checkpoint": "NEXT-25",
   "as_of": "2026-12-10",
-  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only. NEXT-24 adds narrow explicit legacy registry cleanup within existing recovery owner, UI access, and further 3625 control reconciliation. No new IDs or full certifications.",
+  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only. NEXT-24 adds narrow explicit legacy registry cleanup within existing recovery owner, UI access, and further 3625 control reconciliation. No new IDs or full certifications. NEXT-25 expands legacy registry safety, reconciles historical locale/help source and authenticates PGK base archives before extraction. No new IDs or full acceptance claimed.",
   "historical_checkpoint": {
     "partial": 67,
     "planned": 35,
@@ -358,11 +358,17 @@
         "mapped_paths": 2,
         "scope": "Reconciliation only; no full acceptance inferred."
       },
-      "evidence_history": [],
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+          "scope": "Explicit original-user legacy startup alias cleanup uses existing RecoveryHub typed rollback transaction; CLI and UI, backup before write, disposable HKCU tests; final CI pending."
+        }
+      ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
-        "scope": "Explicit original-user legacy startup alias cleanup uses existing RecoveryHub typed rollback transaction; CLI and UI, backup before write, disposable HKCU tests; final CI pending."
+        "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
+        "scope": "Expanded Legacy Registry Cleanup admits only exact quoted same-executable aliases with optional known background argument; original-user HKCU and canonical startup retained. Windows 2022/2025 core CI 48485397681 passed on 61c5be83."
       }
     },
     {
@@ -1049,9 +1055,16 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "ref": "48305294134",
-        "scope": "Canonical public app source projection merged and fixture CI passed; full historical migration incomplete."
-      }
+        "ref": "e6fc90c88ae171ccc8e031b5c962b58878bab727",
+        "scope": "PGK public branch 532a6951 enables existing canonical branch CI under Windows PowerShell 5.1; e6fc90c8 authenticates full or text R260 archive before ZIP parsing, verifies member hashes; real R376 bytes still unavailable."
+      },
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "ref": "48305294134",
+          "scope": "Canonical public app source projection merged and fixture CI passed; full historical migration incomplete."
+        }
+      ]
     },
     {
       "id": "GS2-L06",
@@ -1272,11 +1285,17 @@
         "mapped_paths": 2,
         "scope": "Reconciliation only; no full acceptance inferred."
       },
-      "evidence_history": [],
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+          "scope": "Legacy Registry Cleanup restricted to exact redundant HKCU Run aliases, current canonical command and SID; SHA256-bound preview, durable backup, readback and rollback. No HKLM or shell/screen saver changes, no automatic cleanup; broader ownership and physical UI gates remain open."
+        }
+      ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
-        "scope": "Legacy Registry Cleanup restricted to exact redundant HKCU Run aliases, current canonical command and SID; SHA256-bound preview, durable backup, readback and rollback. No HKLM or shell/screen saver changes, no automatic cleanup; broader ownership and physical UI gates remain open."
+        "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
+        "scope": "Read-only StartupApproved Run/Run32 guard rejects disabled or unknown canonical approval; guard rechecked before writes, SHA256 preview and backup, typed rollback retained; final 2fad9796 CI pending."
       }
     },
     {
@@ -1297,11 +1316,17 @@
         "mapped_paths": 8,
         "scope": "Reconciliation only; no full acceptance inferred."
       },
-      "evidence_history": [],
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+          "scope": "Recovery & safety UI exposes same cleanup/rollback API and explicit confirmation; CLI remains available; no duplicate recovery owner."
+        }
+      ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
-        "scope": "Recovery & safety UI exposes same cleanup/rollback API and explicit confirmation; CLI remains available; no duplicate recovery owner."
+        "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
+        "scope": "Existing Recovery & safety UI and explicit CLI share one owner. Focused actual UI CI now exercises the exposed actions without real registry writes; final CI pending."
       }
     },
     {
@@ -1371,11 +1396,17 @@
         "mapped_paths": 25,
         "scope": "Reconciliation only; no full acceptance inferred."
       },
-      "evidence_history": [],
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+          "scope": "3625 container title/rename alignment transferred and common UI controls preserved; full DPI and all-theme acceptance pending."
+        }
+      ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
-        "scope": "3625 container title/rename alignment transferred and common UI controls preserved; full DPI and all-theme acceptance pending."
+        "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
+        "scope": "14 exact published locale packs, unified Help/history/license and published 3625 history integrated; no separate help engine. Welcome guide lifecycle remains pending."
       }
     },
     {
@@ -1403,12 +1434,18 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 27,
         "scope": "Reconciliation only; no full acceptance inferred."
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
+        "scope": "Actual source Help/history/license reconciliation with existing 3750 lifecycle; 14 locale packs copied only on exact base blob match; focused UI acceptance added, pending."
       }
     },
     {
@@ -1673,9 +1710,16 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "ref": "48304615491",
-        "scope": "Public projection WPF installer/reader and editorial fixture tests; actual permitted corpus pending."
-      }
+        "ref": "e6fc90c88ae171ccc8e031b5c962b58878bab727",
+        "scope": "Public PGK existing consolidation/materialization tools use same exact archive admission; official text zip lock and tampering tests added, new CI pending; no full corpus or publication."
+      },
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "ref": "48304615491",
+          "scope": "Public projection WPF installer/reader and editorial fixture tests; actual permitted corpus pending."
+        }
+      ]
     },
     {
       "id": "GS3-D03",
@@ -1690,7 +1734,7 @@
     }
   ],
   "previous_checkpoint": {
-    "checkpoint": "NEXT-23",
+    "checkpoint": "NEXT-24",
     "counts": {
       "blocked_original_files": 1,
       "partial": 84,
@@ -1703,7 +1747,7 @@
     "file": "docs/roadmap/OPSIS-3625-DELTA.json",
     "published_version": "3.0.0.3625",
     "published_commit": "340465f088af108d43f6fa1c4c78e897d20a5083",
-    "development_commit": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+    "development_commit": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
     "files": 117
   },
   "legacy_registry_cleanup": {
@@ -1715,16 +1759,20 @@
       "GS3-O20",
       "GS3-O21"
     ],
-    "scope": "Redundant original-user HKCU Run aliases with exact same live canonical Opsis.exe --background command only.",
-    "status": "source_implemented_ci_pending",
+    "scope": "Redundant original-user HKCU Run aliases with exact quoted installed Opsis.exe command, with --background or historical no-argument form. Canonical Opsis --background required; StartupApproved disabled/unknown blocks cleanup.",
+    "status": "extension_core_ci_pass_latest_candidate_pending",
     "excluded": [
       "HKLM",
       "Windows and third-party keys",
       "unknown stale executable paths",
       "subtree deletion",
       "automatic execution",
-      "screensaver and shell registration cleanup"
+      "screensaver and shell registration cleanup",
+      "StartupApproved writes"
     ],
-    "docs": "https://github.com/gs-applabs/Opsis/blob/develop/3.6.0.3750/docs/LEGACY-REGISTRY-CLEANUP.md"
+    "docs": "https://github.com/gs-applabs/Opsis/blob/develop/3.6.0.3750/docs/LEGACY-REGISTRY-CLEANUP.md",
+    "extension_commit": "61c5be83876dab5588876b8e6096dc6e09cc733e",
+    "latest_commit": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
+    "core_ci": 48485397681
   }
 }
