@@ -192,3 +192,11 @@ Other public material: [Educational seminar / Σεμινάριο](https://github
 ---
 
 <p align="center"><a href="https://github.com/gs-applabs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg"/><img src="assets/logo-light.svg" width="64" alt="GS App Labs logo"/></picture></a><br/><b>GS App Labs</b><br/><sub>Giorgos Stergiopoulos · Made in Greece</sub></p>
+
+## R3 NEXT-26 — verified prior scoped gates, 3630 candidate and responsive navigation
+
+- OPSIS 2fad9796: core 48485943080, actual upgrade 48485943097 and compatibility 48485943081 PASS; actual scoped UI step on Windows 2025. Physical QA skipped, not certified. Previous legacy registry scope unchanged. Central 48486447715 PASS.
+- cd2e14c2016a819cc50c60ac994f67935ca84490: 3625 container captions use per-label sizing, bounded initial expansion and multiline fallback; 3630 late plugin sidebar navigation uses existing admitted navigation items and lifecycle. New 48489590104/48489590279/48489590151 pending. No new engine. Remaining full 3630 admission/family routing needs separate lifecycle reconciliation.
+- 3630 candidate 3fc1dd30de05821304ced62d4b571f4ebec5653a, 3 commits / 18 paths since 3625, actual installer and Crawler family navigation 48485335253 PASS; test artifact 16373255428. Candidate only, no release promotion. Separate inventory preserves the 117-path 3625 denominator.
+- PGK public e6fc90c8 48486273921/48486267038 PASS (synthetic reader, editorial and Windows gates), actual permitted R376 corpus remains unavailable. GearWin 7.3.0 9b71f743 focused 48485570466 and installer 48485570461 PASS, certification 48485570414 FAIL on both Windows versions: localized catalog/literal completion status lost on language change. Existing parallel owner handles repair, no competing writes.
+- R3 weighted source indicator remains 40.38% (84 partial / 18 planned / 1 failed / 1 blocked; no certified package). 104 IDs and 238 edges retained. 3625 dispositions {"review_version_or_release_specific_do_not_copy_blindly":27,"review_and_integrate_unique_changes":27,"same_blob_or_same_absence":30,"forwarded_exact_prior_ci_pass":26,"targeted_adaptation_ci_pending":2,"targeted_adaptation_prior_ci_pass":5}. CI evidence is scoped, not full package completion.
