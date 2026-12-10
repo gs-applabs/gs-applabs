@@ -2764,7 +2764,7 @@
     "policy": "Mandatory for every new session and every active development/compatibility check: resolve current branch HEAD, pin exact commit for CI, never use main, 1.x, alpha or latest public release as replacement. Historical evidence only. Drafts must not be automatically installed; exact certified published v2.0.0 only for production.",
     "checked_source": "b34296bbf798bec98cddb85540207994719727a3",
     "opsis_3645_enforcement": "d009295dc7f2ceb44353ad647128469e66cd3b46",
-    "status": "Exact standalone and hosted 2.0.0 source compatibility passed (48502458184, 48517715826). Installed endurance and final release gates remain open."
+    "status": "Exact standalone and hosted 2.0.0 source compatibility passed (48502458184, 48517715826). Installed Crawler endurance passed separately; full production gates remain open."
   },
   "opsis_3645_certification": {
     "branch": "fix/3.0.1.3645-crawler-tray",
@@ -2778,8 +2778,8 @@
     "chronikologio_source": "b34296bbf798bec98cddb85540207994719727a3",
     "chronikologio_ci": 48502458184,
     "host_installer_ci": 48516124296,
-    "host_installer_artifact": 16388382240,
-    "host_installer_status": "built; actual install and 60 minute host endurance pending; unverified test artifact",
+    "host_installer_artifact": 16397300848,
+    "host_installer_status": "PASS actual Windows installation, 60 minutes Crawler endurance, single owner, broad resource limits, existing profile, stable tray; frozen test installer certified within scope.",
     "compatibility_failure": {
       "run": 48516124121,
       "scope": "stale hardcoded host version check after successful host compile and node source tests"
@@ -2794,7 +2794,16 @@
     "release_approval": false,
     "progress_credit": 0,
     "integrated_head": "ee84ec7d6b7675850f58f70ba88aaacb0029e3c6",
-    "integration_policy": "CI-only tested changes and readiness metadata integrated, frozen installer source unchanged; skip redundant push CI, retain in-flight exact installer run"
+    "integration_policy": "CI-only tested changes and readiness metadata integrated, frozen installer source unchanged; skip redundant push CI, retain in-flight exact installer run",
+    "host_installer_evidence": 16397945969,
+    "secondary_installer_run": 48515890998,
+    "delivery": {
+      "tag": "v3.0.1.3645-rc.1",
+      "scope": "prerelease only; production approval remains blocked",
+      "source": "9f00cff67a838c77f9963d34aa9dd2956e68d387",
+      "publicationRun": 48529996971,
+      "status": "queued; publication not yet verified"
+    }
   },
   "opsis_mass_implementation": {
     "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
