@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "roadmap": "GS-APPLABS-2026-12-07-R3",
-  "checkpoint": "NEXT-26",
+  "checkpoint": "NEXT-27",
   "as_of": "2026-12-10",
-  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only. NEXT-24 adds narrow explicit legacy registry cleanup within existing recovery owner, UI access, and further 3625 control reconciliation. No new IDs or full certifications. NEXT-25 expands legacy registry safety, reconciles historical locale/help source and authenticates PGK base archives before extraction. No new IDs or full acceptance claimed. NEXT-26 verifies prior scoped CI and records new 3630 candidate separately; targeted container/nav code pending; no full certifications.",
+  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only. NEXT-24 adds narrow explicit legacy registry cleanup within existing recovery owner, UI access, and further 3625 control reconciliation. No new IDs or full certifications. NEXT-25 expands legacy registry safety, reconciles historical locale/help source and authenticates PGK base archives before extraction. No new IDs or full acceptance claimed. NEXT-26 verifies prior scoped CI and records new 3630 candidate separately; targeted container/nav code pending; no full certifications. NEXT-27 adds current-only Crawler admission, integrated family/About/Settings activation, scoped approval and existing-profile regression; prior 3750 CI passed, new CI pending; no full certifications.",
   "historical_checkpoint": {
     "partial": 67,
     "planned": 35,
@@ -477,12 +477,18 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 9,
         "scope": "Reconciliation only; no full acceptance inferred."
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
+        "scope": "Known Crawler identity, version and ABI validation before admission, current owner prevents duplicate, SDK2 worker contract preserved; CI pending."
       }
     },
     {
@@ -1421,12 +1427,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
           "scope": "14 exact published locale packs, unified Help/history/license and published 3625 history integrated; no separate help engine. Welcome guide lifecycle remains pending."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "cd2e14c2016a819cc50c60ac994f67935ca84490",
+          "scope": "Previous locale/help/UI smoke passed 48485943080; responsive container tabs now adapted with wrapping fallback, new CI pending."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "cd2e14c2016a819cc50c60ac994f67935ca84490",
-        "scope": "Previous locale/help/UI smoke passed 48485943080; responsive container tabs now adapted with wrapping fallback, new CI pending."
+        "ref": "48489590104",
+        "scope": "Exact previous candidate responsive container tabs and late navigation compiled and prior focused foundation passed; physical visual acceptance still open."
       }
     },
     {
@@ -1466,12 +1477,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
           "scope": "Actual source Help/history/license reconciliation with existing 3750 lifecycle; 14 locale packs copied only on exact base blob match; focused UI acceptance added, pending."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "cd2e14c2016a819cc50c60ac994f67935ca84490",
+          "scope": "Prior help/history pass; late plugin navigation from 3630 reuses existing sidebar and plugin lifecycle; new CI pending."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "cd2e14c2016a819cc50c60ac994f67935ca84490",
-        "scope": "Prior help/history pass; late plugin navigation from 3630 reuses existing sidebar and plugin lifecycle; new CI pending."
+        "ref": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
+        "scope": "Previous cd2e14c2 three CI passed; integrated Crawler Family/About/Settings action reuses existing host and consent; new CI pending."
       }
     },
     {
@@ -1517,11 +1533,17 @@
         "mapped_paths": 9,
         "scope": "Reconciliation only; no full acceptance inferred."
       },
-      "evidence_history": [],
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "48485335253",
+          "scope": "3630 exact candidate actual integrated Crawler install/navigation passed; 3750 full admission and single-owner reconciliation pending, no version or SDK2 overwrite."
+        }
+      ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "48485335253",
-        "scope": "3630 exact candidate actual integrated Crawler install/navigation passed; 3750 full admission and single-owner reconciliation pending, no version or SDK2 overwrite."
+        "ref": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
+        "scope": "3630 current-only Crawler admission and persisted excluded/disabled profile handling adapted into existing SDK1/SDK2 host, one owner, scoped hash-bound approval; actual compatibility regression added, CI pending."
       }
     },
     {
@@ -1770,12 +1792,12 @@
       "basis": "recovered_snapshot_only"
     }
   ],
-  "previous_checkpoint": "NEXT-25",
+  "previous_checkpoint": "NEXT-26",
   "release_delta": {
     "file": "docs/roadmap/OPSIS-3625-DELTA.json",
     "published_version": "3.0.0.3625",
     "published_commit": "340465f088af108d43f6fa1c4c78e897d20a5083",
-    "development_commit": "cd2e14c2016a819cc50c60ac994f67935ca84490",
+    "development_commit": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
     "files": 117
   },
   "legacy_registry_cleanup": {
@@ -1803,16 +1825,16 @@
     "latest_commit": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
     "core_ci": 48485943080,
     "verified_commit": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
-    "latest_branch_commit": "cd2e14c2016a819cc50c60ac994f67935ca84490",
+    "latest_branch_commit": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
     "upgrade_ci": 48485943097,
     "compatibility_ci": 48485943081
   },
   "subsequent_candidate": {
     "version": "3.0.0.3630",
-    "source_commit": "3fc1dd30de05821304ced62d4b571f4ebec5653a",
-    "ci": 48485335253,
+    "source_commit": "dd0c04c7147b5838bb8e8dcb3dfcbb2ccbbdaa6a",
+    "ci": 48490940658,
     "inventory": "docs/roadmap/OPSIS-3625-DELTA.json#subsequent_candidate",
-    "status": "focused actual installer regression passed; candidate only, not publication or full physical QA"
+    "status": "Latest 3630 existing-profile fix CI pending; earlier 3630 installer regression passed. Targeted functionality adapted to 3750; 3750 exact CI pending."
   },
   "latest_gearwin_failure": {
     "branch": "dev/gearwin-7.3.0",
@@ -1822,6 +1844,13 @@
       148944887782,
       148944888310
     ],
-    "scope": "UI sweep status completion language switch: catalog completion replaced or stale; literal completion replaced. Focused 48485570466 and installer E2E 48485570461 passed. Existing parallel GearWin owner retains repair; no competing writes."
+    "scope": "UI sweep status completion language switch: catalog completion replaced or stale; literal completion replaced. Focused 48485570466 and installer E2E 48485570461 passed. Existing parallel GearWin owner retains repair; no competing writes.",
+    "latest_commit": "612d0f19ec8cbb19581536b4c7b626956786f15a",
+    "latest_ci": [
+      48489736613,
+      48489736531,
+      48489736492
+    ],
+    "repair_scope": "Parallel GearWin PASS12 preserves explicit foreground status during background reads; prior UI language-switch failure pending exact native rerun."
   }
 }

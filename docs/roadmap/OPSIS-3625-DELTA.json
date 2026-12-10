@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "R3-NEXT-26",
+  "checkpoint": "R3-NEXT-27",
   "published": {
     "version": "3.0.0.3625",
     "tag": "v3.0.0.3625",
@@ -66,7 +66,7 @@
   },
   "development": {
     "version": "3.6.0.3750",
-    "commit": "cd2e14c2016a819cc50c60ac994f67935ca84490",
+    "commit": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
     "branch": "develop/3.6.0.3750"
   },
   "commit_count": 31,
@@ -198,11 +198,11 @@
   ],
   "file_count": 117,
   "dispositions": {
-    "review_version_or_release_specific_do_not_copy_blindly": 27,
-    "review_and_integrate_unique_changes": 27,
-    "same_blob_or_same_absence": 30,
+    "review_version_or_release_specific_do_not_copy_blindly": 26,
+    "targeted_adaptation_ci_pending": 8,
+    "review_and_integrate_unique_changes": 23,
+    "same_blob_or_same_absence": 29,
     "forwarded_exact_prior_ci_pass": 26,
-    "targeted_adaptation_ci_pending": 2,
     "targeted_adaptation_prior_ci_pass": 5
   },
   "files": [
@@ -308,13 +308,14 @@
       "change": "modified",
       "baseline_blob": "0d946db2f1fc70a8205099944f241d9f75aeaeeb",
       "published_blob": "6f417fd55764b09fc874dcb4b90de46b2a6b5a78",
-      "development_blob": "068d19f8bac603308debbce612c7e951e4289c64",
+      "development_blob": "d71d7e0528ef18f59c0d29d3bda2da755f4a8f72",
       "relation": "divergent",
-      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O10",
         "GS3-O28"
-      ]
+      ],
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": ".github/workflows/sdk2-worker-vm.yml",
@@ -1010,7 +1011,7 @@
       "published_blob": "a7418cf838a3a4969dc72f57a8d48bab1c5ddb93",
       "development_blob": "9542b5174b6df6c586671ed423e30a1dbe7e16c2",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS2-O02",
         "GS3-O24"
@@ -1128,41 +1129,44 @@
       "change": "modified",
       "baseline_blob": "fc15b8605d99c34255c023f19781be32f0f27a1d",
       "published_blob": "3540decdff8d9df575534f00725bc19e6d4e3a05",
-      "development_blob": "759983a0192869dee351752c09447551aeaaaaf3",
+      "development_blob": "4d1fff32aefcd81d32df37174b1a095bd52d2d86",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS3-O18",
         "GS3-O19",
         "GS3-O21",
         "GS3-O26"
-      ]
+      ],
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": "src/Services/PluginCompatibilityCatalog.cs",
       "change": "modified",
       "baseline_blob": "b8ba01e05fadc8fae9661b3d09ab29ed18c59ebd",
       "published_blob": "3c3c17ff06f84dd06d4f408f01a7a597a5386730",
-      "development_blob": "3c3c17ff06f84dd06d4f408f01a7a597a5386730",
-      "relation": "exact_match",
-      "disposition": "same_blob_or_same_absence",
+      "development_blob": "e6bb426551e8846292dfcc7b7543875fd4a49bbf",
+      "relation": "divergent",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O10",
         "GS3-O28"
-      ]
+      ],
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": "src/Services/PluginHost.cs",
       "change": "modified",
       "baseline_blob": "ceb5f08991d085c6ac79c530654d8a34638905b9",
       "published_blob": "7def82d3cae20616a964b3b9ef54d26dfe54dc4e",
-      "development_blob": "6e32616f0587b7b64866368aea9008b25b2caa6a",
+      "development_blob": "05c39e193fe69f6c455258fd53d6ca7a0559bea5",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O10",
         "GS3-O28"
-      ]
+      ],
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": "src/Services/PluginPackageMaintenance.cs",
@@ -1314,7 +1318,7 @@
       "change": "modified",
       "baseline_blob": "de8267201cf94e27a4b87484bd5d986de79a779c",
       "published_blob": "3984ed19ac7f517e1da7748a87c480307347602b",
-      "development_blob": "8e2178ae7a9b3b558c9fd100dc5ddf83ae6c0952",
+      "development_blob": "407d37e30f4d90f27fab8dfe769d194b382176da",
       "relation": "divergent",
       "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
@@ -1323,7 +1327,7 @@
         "GS3-O21",
         "GS3-O26"
       ],
-      "reconciliation_note": "Prior history integration passed 48485943080; subsequent 3630 late plugin navigation adapted, CI pending; remaining divergent changes not closed."
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": "src/UI/StartupSplash.cs",
@@ -1356,28 +1360,30 @@
       "change": "modified",
       "baseline_blob": "d5296ea7d3a0ccdcf8aba39b787843bb757114a0",
       "published_blob": "6995da66c0557f2e655b786abda68a1a67167325",
-      "development_blob": "a80d4a86f4923a57e4ad24156edb1e3c78cc0aa8",
+      "development_blob": "7bfaa6ea3b3c71bc568572053d51f546fac36767",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
-      ]
+      ],
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": "src/Widgets/TrayApplicationContext.cs",
       "change": "modified",
       "baseline_blob": "e96e9376fabc07b088f650eb9e7e2299109912d6",
       "published_blob": "5ee9a1400b772fdfe435ddbde4f04b7a2f9000c4",
-      "development_blob": "3bb17894d5765f7b2f19e664ca5cf1364981d1f3",
+      "development_blob": "14890e28772066825989c1f965bbb29b0bcc4975",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS3-O18",
         "GS3-O19",
         "GS3-O21",
         "GS3-O26"
-      ]
+      ],
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": "src/Widgets/wallpaper/index.html",
@@ -1501,14 +1507,15 @@
       "change": "modified",
       "baseline_blob": "0beb37ef2dc25db3ec7e307d8e1212bf5ba4289d",
       "published_blob": "57693d5f99507f38aa716d62e5a6a6bfd008c874",
-      "development_blob": "be44dd43a02911ecddc26ba9914b998fccfd2562",
+      "development_blob": "aba80fba8d5bb52f348b75b98afa3e29a466afa4",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_prior_ci_pass",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O15",
         "GS2-G04",
         "GS2-G06"
-      ]
+      ],
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
     },
     {
       "path": "tests/Opsis.RcUiSmoke/Program.cs",
@@ -1781,33 +1788,33 @@
   "subsequent_candidate": {
     "version": "3.0.0.3630",
     "branch": "fix/3.0.0.3630-crawler-current-only",
-    "source_commit": "3fc1dd30de05821304ced62d4b571f4ebec5653a",
+    "source_commit": "dd0c04c7147b5838bb8e8dcb3dfcbb2ccbbdaa6a",
     "base_commit": "340465f088af108d43f6fa1c4c78e897d20a5083",
-    "commits": 3,
-    "file_count": 18,
-    "ci": 48485335253,
+    "commits": 4,
+    "file_count": 19,
+    "ci": 48490940658,
     "artifact_id": 16373255428,
-    "status": "focused actual installer regression passed; candidate only, not publication or full physical QA",
+    "status": "Latest 3630 existing-profile fix CI pending; earlier 3630 installer regression passed. Targeted functionality adapted to 3750; 3750 exact CI pending.",
     "files": [
       {
         "path": ".github/workflows/3600-provider-detection.yml",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
       },
       {
         "path": "RELEASE-NOTES-3.0.0.3630.md",
         "change": "added",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "release_specific_preserve_3750_identity"
       },
       {
         "path": "Version.props",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "release_specific_preserve_3750_identity"
       },
       {
         "path": "docs/OPSIS-3.0.0.3630-SETTINGS-DELTA.json",
         "change": "added",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "release_specific_preserve_3750_identity"
       },
       {
         "path": "installer.iss",
@@ -1827,47 +1834,52 @@
       {
         "path": "release/3.0.0.3630-readiness.json",
         "change": "added",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "release_specific_preserve_3750_identity"
       },
       {
         "path": "src/Services/DesktopDiagnostics.cs",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
       },
       {
         "path": "src/Services/PluginCompatibilityCatalog.cs",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
       },
       {
         "path": "src/Services/PluginHost.cs",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
       },
       {
         "path": "src/UI/MainWindow.cs",
         "change": "modified",
-        "disposition": "late_navigation_hunk_adapted_ci_pending_other_hunks_open"
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
       },
       {
         "path": "src/Widgets/FamilyWindow.cs",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+      },
+      {
+        "path": "src/Widgets/TrayApplicationContext.cs",
+        "change": "modified",
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
       },
       {
         "path": "suite/apps.json",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "release_specific_preserve_3750_identity"
       },
       {
         "path": "suite/plugin-compatibility.json",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "release_specific_preserve_3750_identity"
       },
       {
         "path": "tests/Opsis.ExperienceSmoke/Program.cs",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
       },
       {
         "path": "tests/PluginCompatibility.test.cjs",
@@ -1877,8 +1889,10 @@
       {
         "path": "tests/integration/check_baseline_and_release.py",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "release_specific_preserve_3750_identity"
       }
-    ]
+    ],
+    "prior_tested_commit": "3fc1dd30de05821304ced62d4b571f4ebec5653a",
+    "prior_ci": 48485335253
   }
 }
