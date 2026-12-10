@@ -96,7 +96,23 @@
       ],
       "acceptance": "Complete tiles/folders/pins, keyboard search, drag/reorder, accessibility and persistence; expose the same launcher surface to Start replacement, no second launcher.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "core_completion_history": [
+        {
+          "id": "start.launcher",
+          "package": "GS2-O04",
+          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
+          "scope": "Existing Start Studio keyboard flow: search Down to results, Enter launches indexed shortcut, Escape clears query or closes. Not full Windows Start replacement.",
+          "head": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+          "runs": [
+            48533965036,
+            48533965061,
+            48533965004
+          ],
+          "status": "implemented_pending_exact_ci",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "start.native-preferences",
@@ -255,7 +271,23 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
-      }
+      },
+      "core_completion_history": [
+        {
+          "id": "explorer.advanced",
+          "package": "GS2-O04",
+          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
+          "scope": "Named session duplication under existing SessionGate, preserves ordered folders, no native launch, collision rejection, snapshot, UI button. Preserves prior parallel portable JSON implementation.",
+          "head": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+          "runs": [
+            48533965036,
+            48533965061,
+            48533965004
+          ],
+          "status": "implemented_pending_exact_ci",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "explorer.context-menu",
@@ -578,7 +610,23 @@
       ],
       "acceptance": "Deliver online Theme Marketplace inside existing unified Gallery: trusted GS App Labs catalog with versioned declarative manifests, search/filter, screenshots, preview, consent, download/cache, SHA-256 verification, compatibility, transactional install/update/remove and rollback. Offline catalog remains usable; reject executable/script content, links/traversal, invalid hashes and untrusted publishers. Use existing theme bundle and updater ownership; no separate store or theme engine.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "core_completion_history": [
+        {
+          "id": "theme.gallery-marketplace",
+          "package": "GS2-O05",
+          "commit": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+          "scope": "Existing Gallery and Command Palette review exact bounded data-only theme bytes, display package identity and digest before consent and import same immutable snapshot; no auto-apply or publisher trust inferred. Online catalog remains outstanding.",
+          "head": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+          "runs": [
+            48533965036,
+            48533965061,
+            48533965004
+          ],
+          "status": "implemented_pending_exact_ci",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "theme.pack-export",
@@ -737,7 +785,23 @@
       ],
       "acceptance": "Deliver advanced Rainmeter-format conversion by extending the existing importer, not creating an independent runtime: multi-meter String/Image/Shape/Bar and supported safe built-in measures, declarative variables/styles/layout, local safe resources, preview and explicit unsupported-feature report. Convert to native Opsis widget format, preserve backups and test actual fixtures, size/path/recursion/CPU limits. Never execute Bangs, Lua, DLL/plugin measures or arbitrary commands; document unsupported syntax instead of claiming full Rainmeter runtime compatibility.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "core_completion_history": [
+        {
+          "id": "widgets.rainmeter-bridge",
+          "package": "GS2-O04",
+          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
+          "scope": "Existing importer combines up to eight static shapes across Shape meters, absolute X/Y offsets and INI paint order; rejects mixed meter types and out-of-bounds/clipped composite rows. Existing native shape renderer only.",
+          "head": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+          "runs": [
+            48533965036,
+            48533965061,
+            48533965004
+          ],
+          "status": "implemented_pending_exact_ci",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "widgets.rainmeter-ini-import",
@@ -934,5 +998,44 @@
         "scope": "Portable visualizer style: strict schema and bounded JSON, preset/palette/size/position review, atomic persistence; retains current display, input consent, enabled and privacy settings."
       }
     ]
-  }
+  },
+  "core_completion_history": [
+    {
+      "pass": "CORE-COMPLETION-01",
+      "head": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+      "changes": [
+        {
+          "id": "explorer.advanced",
+          "package": "GS2-O04",
+          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
+          "scope": "Named session duplication under existing SessionGate, preserves ordered folders, no native launch, collision rejection, snapshot, UI button. Preserves prior parallel portable JSON implementation."
+        },
+        {
+          "id": "start.launcher",
+          "package": "GS2-O04",
+          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
+          "scope": "Existing Start Studio keyboard flow: search Down to results, Enter launches indexed shortcut, Escape clears query or closes. Not full Windows Start replacement."
+        },
+        {
+          "id": "widgets.rainmeter-bridge",
+          "package": "GS2-O04",
+          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
+          "scope": "Existing importer combines up to eight static shapes across Shape meters, absolute X/Y offsets and INI paint order; rejects mixed meter types and out-of-bounds/clipped composite rows. Existing native shape renderer only."
+        },
+        {
+          "id": "theme.gallery-marketplace",
+          "package": "GS2-O05",
+          "commit": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+          "scope": "Existing Gallery and Command Palette review exact bounded data-only theme bytes, display package identity and digest before consent and import same immutable snapshot; no auto-apply or publisher trust inferred. Online catalog remains outstanding."
+        }
+      ],
+      "runs": [
+        48533965036,
+        48533965061,
+        48533965004
+      ],
+      "status": "source committed; exact CI queued; no whole module or package verified",
+      "progress_credit": 0
+    }
+  ]
 }
