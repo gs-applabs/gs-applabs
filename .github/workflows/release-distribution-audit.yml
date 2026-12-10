@@ -2,8 +2,8 @@ name: Public release and WinGet draft audit
 on:
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ['distribution/release-specs.json','tools/create_winget_drafts.py','tools/audit_release_drafts.ps1','.github/workflows/release-distribution-audit.yml']
+    branches: [main, 'docs/gearwin-updater-standard']
+    paths: ['distribution/release-specs.json','tools/create_winget_drafts.py','tools/audit_release_drafts.ps1','tools/release-preflight.ps1','tools/test_release_preflight.ps1','.github/workflows/release-distribution-audit.yml']
 permissions:
   contents: read
 jobs:
@@ -16,8 +16,13 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tools/create_winget_drafts.py
+      - name: Test release preflight rejection fixtures
+        shell: powershell
+        run: ./tools/test_release_preflight.ps1
       - name: Verify published installer bytes and inspect metadata
-        shell: pwsh
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: ./tools/audit_release_drafts.ps1
       - uses: actions/upload-artifact@v4
         if: always()

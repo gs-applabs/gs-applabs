@@ -1,23 +1,20 @@
 param([string]$OutDir = "$env:RUNNER_TEMP/gs-release-audit")
 $ErrorActionPreference = 'Stop'
 New-Item -ItemType Directory -Force $OutDir | Out-Null
-$specs = @(Get-Content distribution/release-specs.json -Raw | ConvertFrom-Json)
-if ($specs.Count -ne 6) { throw 'Unexpected public catalogue size' }
-$allowed = @('Opsis','GearWin','OpsisMediaSuite','OpsisNewsCrawler','Kombos','san-shmera')
+. (Join-Path $PSScriptRoot 'release-preflight.ps1')
+$specs = @(Read-GsPublicReleaseSpecs)
 $results = @()
 foreach ($app in $specs) {
-  if ($app.repo -notin $allowed -or !$app.url.StartsWith("https://github.com/gs-applabs/$($app.repo)/releases/download/v$($app.version)/")) { throw 'Invalid public asset source' }
+  $p = $app.provenance
+  $commit = Confirm-GsReleaseProvenance $app
   $temp = Join-Path $OutDir $app.repo
   New-Item -ItemType Directory -Force $temp | Out-Null
   $exe = Join-Path $temp $app.asset
   $sum = "$exe.sha256"
   try {
-    Invoke-WebRequest -Uri $app.url -OutFile $exe
-    Invoke-WebRequest -Uri ($app.url + '.sha256') -OutFile $sum
-    $expected = $app.sha256.ToUpperInvariant()
-    $sidecar = [regex]::Match((Get-Content $sum -Raw),'(?i)\b[0-9a-f]{64}\b').Value.ToUpperInvariant()
-    $actual = (Get-FileHash $exe -Algorithm SHA256).Hash
-    if ($expected -ne $actual -or $sidecar -ne $actual) { throw "SHA-256 mismatch: $($app.repo)" }
+    Invoke-WebRequest -Uri $app.url -OutFile $exe -UseBasicParsing -TimeoutSec 600
+    Invoke-WebRequest -Uri ($app.url + '.sha256') -OutFile $sum -UseBasicParsing -TimeoutSec 60
+    $actual = Confirm-GsReleaseBytes $app $exe $sum
     $version = [Diagnostics.FileVersionInfo]::GetVersionInfo($exe)
     $signature = Get-AuthenticodeSignature -FilePath $exe
     $schema = 'not-run: winget CLI unavailable'
@@ -30,6 +27,7 @@ foreach ($app in $specs) {
     }
     $results += [ordered]@{
       repo=$app.repo; release=$app.version; asset=$app.asset; sha256=$actual
+      releaseId=$p.releaseId; tagCommit=$p.sourceCommit; assetId=$p.assetId; checksumAssetId=$p.checksumAssetId; tagCommitSignatureVerified=$commit.commit.verification.verified
       integrity='matched binary, release API digest and published SHA-256 sidecar'
       fileCompanyName=$version.CompanyName; fileProductName=$version.ProductName; fileVersion=$version.FileVersion
       signatureStatus=$signature.Status.ToString(); signer=if($signature.SignerCertificate){$signature.SignerCertificate.Subject}else{$null}

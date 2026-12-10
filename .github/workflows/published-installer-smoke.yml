@@ -2,8 +2,8 @@ name: Published installer clean install and uninstall
 on:
   workflow_dispatch:
   push:
-    branches: [main]
-    paths: ['tools/test_published_installer.ps1','.github/workflows/published-installer-smoke.yml']
+    branches: [main, 'docs/gearwin-updater-standard']
+    paths: ['distribution/release-specs.json','tools/release-preflight.ps1','tools/test_release_preflight.ps1','tools/test_published_installer.ps1','.github/workflows/published-installer-smoke.yml']
 permissions:
   contents: read
 jobs:
@@ -21,7 +21,9 @@ jobs:
         with:
           dotnet-version: '11.0.x'
       - name: Test actual public installer in clean VM
-        shell: pwsh
+        shell: powershell
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: ./tools/test_published_installer.ps1 -Repository '${{ matrix.app }}'
       - uses: actions/upload-artifact@v4
         if: always()
