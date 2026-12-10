@@ -556,8 +556,8 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
-        "scope": "Automation Studio: WeekendAt schedule through existing scheduler; select/load/edit existing rules with stable ID and stale-rule guard, explicit confirmation for active changes; enable/remove also check identity."
+        "ref": "94972fa1bcf46e13acc580093789f76a9196e161",
+        "scope": "Automation Studio: selected weekdays bitmask and UI, backward-compatible default, portable JSON export and reviewed disabled-only import with fresh IDs, size/count and path checks; existing scheduler and action owner retained."
       },
       "evidence_history": [
         {
@@ -569,14 +569,19 @@
           "repo": "gs-applabs/Opsis",
           "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
           "scope": "Automation Hot Corners action uses serialized settings update and avoids redundant writes; prior workspace cancellation and profile gate retained."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
+          "scope": "Automation Studio: WeekendAt schedule through existing scheduler; select/load/edit existing rules with stable ID and stale-rule guard, explicit confirmation for active changes; enable/remove also check identity."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+        "head": "94972fa1bcf46e13acc580093789f76a9196e161",
         "ci": [
-          48527526116,
-          48527526141,
-          48527526389
+          48531425683,
+          48531425679,
+          48531425569
         ],
         "status": "pending_ci"
       }
@@ -641,8 +646,8 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
-        "scope": "Wallpaper Studio: installed add-on title/category search with paging reset, clear/Enter/Escape and distinct no-match message. UI-only source change, not playback or admission verification."
+        "ref": "94972fa1bcf46e13acc580093789f76a9196e161",
+        "scope": "Weather Scene Composer: complete editor for all existing scene fields; load, update with recovery snapshot, save new, validated portable JSON review and export; existing Weather renderer unchanged."
       },
       "release_delta": {
         "version": "3.0.0.3625",
@@ -655,14 +660,19 @@
           "repo": "gs-applabs/Opsis",
           "ref": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
           "scope": "Published weather sky precision, archive admission and conversion fixes; exact weather and media service deltas forwarded to 3750, CI pending."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
+          "scope": "Wallpaper Studio: installed add-on title/category search with paging reset, clear/Enter/Escape and distinct no-match message. UI-only source change, not playback or admission verification."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+        "head": "94972fa1bcf46e13acc580093789f76a9196e161",
         "ci": [
-          48527526116,
-          48527526141,
-          48527526389
+          48531425683,
+          48531425679,
+          48531425569
         ],
         "status": "pending_ci"
       }
@@ -1806,12 +1816,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "98128d469078d1de19838230c4abbfb2200d5d50",
           "scope": "Universal search popup bounds follow DPI and client size; no full locale/DPI certification."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "scope": "Shared UI: bilingual searchable container and widget controls, selected identity preservation, theme review, launch group ordering."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "scope": "Shared UI: bilingual searchable container and widget controls, selected identity preservation, theme review, launch group ordering."
+        "ref": "94972fa1bcf46e13acc580093789f76a9196e161",
+        "scope": "Scene editor and automation review UI wired to existing validation and persistence; native DPI/accessibility acceptance not yet tested."
       },
       "pending_3645_reconciliation": {
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
@@ -1828,11 +1843,11 @@
         "scope_completed": "Existing Opsis.UI tray renderer now applied to DeskStrip context menu and initially empty dynamic submenus; same live palette, native controls and high contrast. Visual acceptance deferred."
       },
       "mass_implementation_candidate": {
-        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "head": "94972fa1bcf46e13acc580093789f76a9196e161",
         "ci": [
-          48529949059,
-          48529948983,
-          48529949058
+          48531425683,
+          48531425679,
+          48531425569
         ],
         "status": "pending_ci"
       }
@@ -2838,46 +2853,37 @@
     }
   },
   "opsis_mass_implementation": {
-    "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+    "head": "94972fa1bcf46e13acc580093789f76a9196e161",
     "branch": "develop/3.6.0.3750",
     "commits": [
-      "8bcd7e29c1aea4f84228b8336defc54dd7540bf7"
+      "a1cd147e898e98f3ea346be5234556d92ed20913",
+      "94972fa1bcf46e13acc580093789f76a9196e161"
     ],
     "packages": [
-      "GS2-O04",
-      "GS2-O05",
-      "GS2-O07",
-      "GS3-O24",
-      "GS3-O27"
+      "GS2-O08",
+      "GS2-O11",
+      "GS3-O24"
     ],
     "changes": [
       {
-        "id": "GS2-O04",
-        "scope": "DeskStrip: create/edit/rename/delete launch groups and reorder selected apps; collision rejection, group cap and existing ordered launch owner. Widget catalog search and source filter, validated layout duplication."
+        "id": "GS2-O08",
+        "scope": "Automation Studio: selected weekdays bitmask and UI, backward-compatible default, portable JSON export and reviewed disabled-only import with fresh IDs, size/count and path checks; existing scheduler and action owner retained."
       },
       {
-        "id": "GS2-O05",
-        "scope": "Appearance: theme selection summary for dark mode, transparency, accent, effects and wallpaper; explicit confirmation before existing apply operation."
-      },
-      {
-        "id": "GS2-O07",
-        "scope": "DeskContainers: find next by title across existing workspace list and canvas, keyboard Enter, direct rename via existing host."
+        "id": "GS2-O11",
+        "scope": "Weather Scene Composer: complete editor for all existing scene fields; load, update with recovery snapshot, save new, validated portable JSON review and export; existing Weather renderer unchanged."
       },
       {
         "id": "GS3-O24",
-        "scope": "Shared UI: bilingual searchable container and widget controls, selected identity preservation, theme review, launch group ordering."
-      },
-      {
-        "id": "GS3-O27",
-        "scope": "Audio Visualizer: copy active palette to selected other preset in a single existing controller update without changing current preset or audio input."
+        "scope": "Scene editor and automation review UI wired to existing validation and persistence; native DPI/accessibility acceptance not yet tested."
       }
     ],
     "ci": [
-      48529949059,
-      48529948983,
-      48529949058
+      48531425683,
+      48531425679,
+      48531425569
     ],
-    "scope": "Mass implementation II: seven existing source files changed; prior exact candidate CI passed. No new full criterion or original package certification; extended native acceptance deferred; latest CI pending. No 3.0 changes."
+    "scope": "ULTRA implementation: scene editor and automation portable library source changes. Previous candidate 3/3 CI succeeded. No complete original package or additional criterion verified; final native tests deferred; 3.0 excluded."
   },
   "opsis_mass_implementation_history": [
     {
@@ -2927,6 +2933,54 @@
         48527526116,
         48527526141,
         48527526389
+      ]
+    },
+    {
+      "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+      "branch": "develop/3.6.0.3750",
+      "commits": [
+        "8bcd7e29c1aea4f84228b8336defc54dd7540bf7"
+      ],
+      "packages": [
+        "GS2-O04",
+        "GS2-O05",
+        "GS2-O07",
+        "GS3-O24",
+        "GS3-O27"
+      ],
+      "changes": [
+        {
+          "id": "GS2-O04",
+          "scope": "DeskStrip: create/edit/rename/delete launch groups and reorder selected apps; collision rejection, group cap and existing ordered launch owner. Widget catalog search and source filter, validated layout duplication."
+        },
+        {
+          "id": "GS2-O05",
+          "scope": "Appearance: theme selection summary for dark mode, transparency, accent, effects and wallpaper; explicit confirmation before existing apply operation."
+        },
+        {
+          "id": "GS2-O07",
+          "scope": "DeskContainers: find next by title across existing workspace list and canvas, keyboard Enter, direct rename via existing host."
+        },
+        {
+          "id": "GS3-O24",
+          "scope": "Shared UI: bilingual searchable container and widget controls, selected identity preservation, theme review, launch group ordering."
+        },
+        {
+          "id": "GS3-O27",
+          "scope": "Audio Visualizer: copy active palette to selected other preset in a single existing controller update without changing current preset or audio input."
+        }
+      ],
+      "ci": [
+        48529949059,
+        48529948983,
+        48529949058
+      ],
+      "scope": "Mass implementation II: seven existing source files changed; prior exact candidate CI passed. No new full criterion or original package certification; extended native acceptance deferred; latest CI pending. No 3.0 changes.",
+      "ci_status": "All three exact candidate workflows succeeded",
+      "verified_runs": [
+        48529949059,
+        48529949058,
+        48529948983
       ]
     }
   ]
