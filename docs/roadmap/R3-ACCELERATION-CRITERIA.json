@@ -682,8 +682,15 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "task": "Reconcile preview-only 250 ms full guard-check cadence, immediate runtime/session holds, final strict admission, single magnetic overlay render and timer exception cleanup; investigate AutoTile synchronous enumeration and Window Rules process access.",
         "acceptance": "No per-frame file reads; no native move when held; mixed DPI/monitor drag and tiling, frame-time trace and no competing window manager.",
-        "state": "queued",
-        "evidence": "48499493846 pending at transfer"
+        "state": "partial_code_pending_ci",
+        "evidence": "48499493846 pending at transfer",
+        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
+        "target_ci": [
+          48503954968,
+          48503954988,
+          48503954946
+        ],
+        "scope_completed": "DeskZones preview throttle, single magnetic overlay rendering and exception cleanup implemented; AutoTile/Window Rules audit and physical drag remain open."
       }
     },
     {
@@ -2521,8 +2528,15 @@
         "source": "0b4a885c3824884a0420824fd10a0bfda365be69",
         "task": "Reconcile exact hold diagnostics, direct recovery navigation, persisted approval readback and explicit restart guidance with existing compatibility/recovery owner.",
         "acceptance": "Unapproved build stays held; explicit approval persists exact fingerprint and shell stamp; process latch survives until restart; malformed or failed writes remain held.",
-        "state": "queued",
-        "evidence": "48498710770; local incident UBR 10075→10248, SafeMode false"
+        "state": "partial_code_pending_ci",
+        "evidence": "48498710770; local incident UBR 10075→10248, SafeMode false",
+        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
+        "target_ci": [
+          48503954968,
+          48503954988,
+          48503954946
+        ],
+        "scope_completed": "Readback verification and explicit approval UI implemented; direct recovery route and physical Windows-update acceptance remain open."
       }
     },
     {
@@ -2794,8 +2808,15 @@
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
         "task": "Use existing Opsis.UI tokens in tray and submenus, reuse cached plugin descriptors and guarded dispatch; retain high contrast, keyboard and DPI support; avoid synchronous plugin queries on opening.",
         "acceptance": "Actual tray interaction across supported themes/DPI and slow plugin, no stale callbacks or duplicate menu entries; visual verification remains open.",
-        "state": "queued",
-        "evidence": "48498710770 scoped smoke"
+        "state": "partial_code_pending_ci",
+        "evidence": "48498710770 scoped smoke",
+        "target_commit": "0d612c027221292f3a28299bfb3a0838b537a137",
+        "target_ci": [
+          48503954968,
+          48503954988,
+          48503954946
+        ],
+        "scope_completed": "Tray descriptors snapshot and renderer implemented; physical visual and legacy slow-start/dynamic descriptors acceptance remain open."
       }
     },
     {
@@ -3593,7 +3614,7 @@
     "target_branch": "develop/3.6.0.3750",
     "target_roadmap_commit": "de23a066f1c5746f5110bcd5caac38e12845bd5a",
     "document": "docs/3750-3645-STABILITY-RECONCILIATION.md",
-    "status": "queued_reconciliation",
+    "status": "partial_code_pending_ci",
     "user_authorized": true,
     "items": [
       {
@@ -3610,7 +3631,10 @@
         "source": "0b4a885c3824884a0420824fd10a0bfda365be69",
         "evidence": "48498710770; local incident UBR 10075→10248, SafeMode false",
         "task": "Reconcile exact hold diagnostics, direct recovery navigation, persisted approval readback and explicit restart guidance with existing compatibility/recovery owner.",
-        "accept": "Unapproved build stays held; explicit approval persists exact fingerprint and shell stamp; process latch survives until restart; malformed or failed writes remain held."
+        "accept": "Unapproved build stays held; explicit approval persists exact fingerprint and shell stamp; process latch survives until restart; malformed or failed writes remain held.",
+        "state": "partial_code_pending_ci",
+        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
+        "scope_completed": "Readback verification and explicit approval UI implemented; direct recovery route and physical Windows-update acceptance remain open."
       },
       {
         "area": "Tray theme and UI responsiveness",
@@ -3618,7 +3642,10 @@
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
         "evidence": "48498710770 scoped smoke",
         "task": "Use existing Opsis.UI tokens in tray and submenus, reuse cached plugin descriptors and guarded dispatch; retain high contrast, keyboard and DPI support; avoid synchronous plugin queries on opening.",
-        "accept": "Actual tray interaction across supported themes/DPI and slow plugin, no stale callbacks or duplicate menu entries; visual verification remains open."
+        "accept": "Actual tray interaction across supported themes/DPI and slow plugin, no stale callbacks or duplicate menu entries; visual verification remains open.",
+        "state": "partial_code_pending_ci",
+        "target_commit": "0d612c027221292f3a28299bfb3a0838b537a137",
+        "scope_completed": "Tray descriptors snapshot and renderer implemented; physical visual and legacy slow-start/dynamic descriptors acceptance remain open."
       },
       {
         "area": "DeskZones preview and AutoTile",
@@ -3626,7 +3653,10 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "evidence": "48499493846 pending at transfer",
         "task": "Reconcile preview-only 250 ms full guard-check cadence, immediate runtime/session holds, final strict admission, single magnetic overlay render and timer exception cleanup; investigate AutoTile synchronous enumeration and Window Rules process access.",
-        "accept": "No per-frame file reads; no native move when held; mixed DPI/monitor drag and tiling, frame-time trace and no competing window manager."
+        "accept": "No per-frame file reads; no native move when held; mixed DPI/monitor drag and tiling, frame-time trace and no competing window manager.",
+        "state": "partial_code_pending_ci",
+        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
+        "scope_completed": "DeskZones preview throttle, single magnetic overlay rendering and exception cleanup implemented; AutoTile/Window Rules audit and physical drag remain open."
       },
       {
         "area": "System lag, stutter and resource budgets",
@@ -3652,6 +3682,17 @@
         "task": "Reconcile existing guard-state preservation regression, finish-page guidance and exact installer identity with 3750 installer; preserve Spectrum intro, explicit consent and approved dependency contract.",
         "accept": "Upgrade existing profile without altering approval or settings; explicit compatibility hold, correct payload and rollback; exact 3750 CI."
       }
-    ]
+    ],
+    "latest_target_commit": "0d612c027221292f3a28299bfb3a0838b537a137",
+    "target_ci": [
+      48503954968,
+      48503954988,
+      48503954946
+    ],
+    "maintenance_performance_ci": {
+      "id": 48499493846,
+      "conclusion": "success",
+      "target_credit": false
+    }
   }
 }
