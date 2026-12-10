@@ -454,13 +454,12 @@
         "acceptance": "No per-frame file reads; no native move when held; mixed DPI/monitor drag and tiling, frame-time trace and no competing window manager.",
         "state": "partial_code_pending_ci",
         "evidence": "48499493846 pending at transfer",
-        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
+        "target_commit": "837060b3cadba4663f6c83dd85798ad23bcd24df",
         "target_ci": [
-          48503954968,
-          48503954988,
-          48503954946
+          48504600054,
+          48504600108
         ],
-        "scope_completed": "DeskZones preview throttle, single magnetic overlay rendering and exception cleanup implemented; AutoTile/Window Rules audit and physical drag remain open."
+        "scope_completed": "DeskZones preview throttle and single overlay render ported; shared WinApi enumeration resolves image path once per process per scan; AutoTile skips identical geometry. AutoTile UI enumeration and Window Rules still require measured remediation."
       }
     },
     {
@@ -1445,8 +1444,14 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "task": "Audit animated wallpapers/GPU, DeskStrip/Taskbar, Explorer/hooks, Crawler background work, widgets/timers, CPU idle, SSD I/O, memory/GDI/USER/handles and startup/shutdown using existing resource owner, paired baseline and soak harness. Preserve existing TaskWindowSnapshot and provider owners.",
         "acceptance": "Exact paired 2022/2025 VM and physical AMD/mixed-DPI measurements, frame-time p95/p99 and dropped frames, UI latency, resource deltas and leak slopes; no inferred performance certification.",
-        "state": "queued",
-        "evidence": "source audit; physical measurements not yet available"
+        "state": "partial_code_pending_ci",
+        "evidence": "source audit; physical measurements not yet available",
+        "target_commit": "837060b3cadba4663f6c83dd85798ad23bcd24df",
+        "scope_completed": "Wallpaper settle timer stops while its native attach runs, stale callbacks cannot restart disposed timer; WebView2 pointer messages single-flight. Shared window enumeration process image path reuse. Explorer bounded worker, audio capture disposal and paired resource harness reviewed; no duplicate engine. Physical GPU/AMD/frame-time/CPU/IO/GDI/USER/handles/soak and further synchronous UI operations remain open.",
+        "target_ci": [
+          48504600054,
+          48504600108
+        ]
       }
     },
     {
@@ -1470,13 +1475,12 @@
         "acceptance": "Unapproved build stays held; explicit approval persists exact fingerprint and shell stamp; process latch survives until restart; malformed or failed writes remain held.",
         "state": "partial_code_pending_ci",
         "evidence": "48498710770; local incident UBR 10075→10248, SafeMode false",
-        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
+        "target_commit": "5dfeaca4c563b0dd02e7028ab4f314e2e73bbd71",
         "target_ci": [
-          48503954968,
-          48503954988,
-          48503954946
+          48504600054,
+          48504600108
         ],
-        "scope_completed": "Readback verification and explicit approval UI implemented; direct recovery route and physical Windows-update acceptance remain open."
+        "scope_completed": "Explicit verified approval and recovery route; exact safety-hold diagnostics, no bypass. Physical Windows update gate open."
       }
     },
     {
@@ -1680,11 +1684,10 @@
         "evidence": "48498710770 scoped smoke",
         "target_commit": "0d612c027221292f3a28299bfb3a0838b537a137",
         "target_ci": [
-          48503954968,
-          48503954988,
-          48503954946
+          48504600054,
+          48504600108
         ],
-        "scope_completed": "Tray descriptors snapshot and renderer implemented; physical visual and legacy slow-start/dynamic descriptors acceptance remain open."
+        "scope_completed": "Live tray palette and cached descriptors implemented; exact prior Core CI passed; plugin and visual acceptance pending."
       }
     },
     {
@@ -1701,8 +1704,14 @@
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
         "task": "Reconcile existing current-only Crawler host, activation snapshot and family/settings navigation; retain 3750 supported provider versions, SDK2 and Core lifecycle. No downgrade or hard-coded 0.31.0 pin for 3750.",
         "acceptance": "Single active owner, correct tab and menu, stale package rejected before consent; activation under disabled/excluded/held profiles and both SDK paths.",
-        "state": "queued",
-        "evidence": "48498710770; user confirmed Crawler visible after explicit Windows approval"
+        "state": "partial_code_pending_ci",
+        "evidence": "48498710770; user confirmed Crawler visible after explicit Windows approval",
+        "target_commit": "5dfeaca4c563b0dd02e7028ab4f314e2e73bbd71",
+        "scope_completed": "Existing current-only Crawler activation now surfaces hold reason and routes to recovery; existing SDK2/Core maintained. Exact hosted acceptance pending.",
+        "target_ci": [
+          48504600054,
+          48504600108
+        ]
       },
       "evidence_history": [],
       "evidence": {
@@ -1776,8 +1785,13 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "task": "Profile current shared audio capture, repaint cadence, device change and teardown; no duplicate capture engine.",
         "acceptance": "Physical audio/device-change and frame-time acceptance; no persistent GDI/handle growth.",
-        "state": "queued",
-        "evidence": "audit queue only"
+        "state": "audit_pending",
+        "evidence": "audit queue only",
+        "scope_completed": "Reviewed shared FFT and endpoint disposal/retry; frame buffers still allocate per visualizer request, physical profiling required before modifying shared capture.",
+        "target_ci": [
+          48504600054,
+          48504600108
+        ]
       }
     },
     {
@@ -1851,8 +1865,14 @@
         "source": "f6df5999633ae53927f4c39344378dbb3674e885",
         "task": "Reconcile existing guard-state preservation regression, finish-page guidance and exact installer identity with 3750 installer; preserve Spectrum intro, explicit consent and approved dependency contract.",
         "acceptance": "Upgrade existing profile without altering approval or settings; explicit compatibility hold, correct payload and rollback; exact 3750 CI.",
-        "state": "queued",
-        "evidence": "48498710770 PASS for 3645 only"
+        "state": "partial_code_pending_ci",
+        "evidence": "48498710770 PASS for 3645 only",
+        "target_commit": "5dfeaca4c563b0dd02e7028ab4f314e2e73bbd71",
+        "scope_completed": "Installer finish-page compatibility guidance reconciled; exact upgrade/preservation and rollback certification remains pending.",
+        "target_ci": [
+          48504600054,
+          48504600108
+        ]
       }
     },
     {
@@ -2386,7 +2406,10 @@
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
         "evidence": "48498710770; user confirmed Crawler visible after explicit Windows approval",
         "task": "Reconcile existing current-only Crawler host, activation snapshot and family/settings navigation; retain 3750 supported provider versions, SDK2 and Core lifecycle. No downgrade or hard-coded 0.31.0 pin for 3750.",
-        "accept": "Single active owner, correct tab and menu, stale package rejected before consent; activation under disabled/excluded/held profiles and both SDK paths."
+        "accept": "Single active owner, correct tab and menu, stale package rejected before consent; activation under disabled/excluded/held profiles and both SDK paths.",
+        "target_commit": "5dfeaca4c563b0dd02e7028ab4f314e2e73bbd71",
+        "scope_completed": "Existing current-only Crawler activation now surfaces hold reason and routes to recovery; existing SDK2/Core maintained. Exact hosted acceptance pending.",
+        "state": "partial_code_pending_ci"
       },
       {
         "area": "Windows compatibility approval",
@@ -2396,8 +2419,8 @@
         "task": "Reconcile exact hold diagnostics, direct recovery navigation, persisted approval readback and explicit restart guidance with existing compatibility/recovery owner.",
         "accept": "Unapproved build stays held; explicit approval persists exact fingerprint and shell stamp; process latch survives until restart; malformed or failed writes remain held.",
         "state": "partial_code_pending_ci",
-        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
-        "scope_completed": "Readback verification and explicit approval UI implemented; direct recovery route and physical Windows-update acceptance remain open."
+        "target_commit": "5dfeaca4c563b0dd02e7028ab4f314e2e73bbd71",
+        "scope_completed": "Explicit verified approval and recovery route; exact safety-hold diagnostics, no bypass. Physical Windows update gate open."
       },
       {
         "area": "Tray theme and UI responsiveness",
@@ -2408,7 +2431,7 @@
         "accept": "Actual tray interaction across supported themes/DPI and slow plugin, no stale callbacks or duplicate menu entries; visual verification remains open.",
         "state": "partial_code_pending_ci",
         "target_commit": "0d612c027221292f3a28299bfb3a0838b537a137",
-        "scope_completed": "Tray descriptors snapshot and renderer implemented; physical visual and legacy slow-start/dynamic descriptors acceptance remain open."
+        "scope_completed": "Live tray palette and cached descriptors implemented; exact prior Core CI passed; plugin and visual acceptance pending."
       },
       {
         "area": "DeskZones preview and AutoTile",
@@ -2418,8 +2441,8 @@
         "task": "Reconcile preview-only 250 ms full guard-check cadence, immediate runtime/session holds, final strict admission, single magnetic overlay render and timer exception cleanup; investigate AutoTile synchronous enumeration and Window Rules process access.",
         "accept": "No per-frame file reads; no native move when held; mixed DPI/monitor drag and tiling, frame-time trace and no competing window manager.",
         "state": "partial_code_pending_ci",
-        "target_commit": "5c6d14c2b6c9cab3d5bbda9f56232fe9c62871c0",
-        "scope_completed": "DeskZones preview throttle, single magnetic overlay rendering and exception cleanup implemented; AutoTile/Window Rules audit and physical drag remain open."
+        "target_commit": "837060b3cadba4663f6c83dd85798ad23bcd24df",
+        "scope_completed": "DeskZones preview throttle and single overlay render ported; shared WinApi enumeration resolves image path once per process per scan; AutoTile skips identical geometry. AutoTile UI enumeration and Window Rules still require measured remediation."
       },
       {
         "area": "System lag, stutter and resource budgets",
@@ -2427,7 +2450,10 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "evidence": "source audit; physical measurements not yet available",
         "task": "Audit animated wallpapers/GPU, DeskStrip/Taskbar, Explorer/hooks, Crawler background work, widgets/timers, CPU idle, SSD I/O, memory/GDI/USER/handles and startup/shutdown using existing resource owner, paired baseline and soak harness. Preserve existing TaskWindowSnapshot and provider owners.",
-        "accept": "Exact paired 2022/2025 VM and physical AMD/mixed-DPI measurements, frame-time p95/p99 and dropped frames, UI latency, resource deltas and leak slopes; no inferred performance certification."
+        "accept": "Exact paired 2022/2025 VM and physical AMD/mixed-DPI measurements, frame-time p95/p99 and dropped frames, UI latency, resource deltas and leak slopes; no inferred performance certification.",
+        "target_commit": "837060b3cadba4663f6c83dd85798ad23bcd24df",
+        "scope_completed": "Wallpaper settle timer stops while its native attach runs, stale callbacks cannot restart disposed timer; WebView2 pointer messages single-flight. Shared window enumeration process image path reuse. Explorer bounded worker, audio capture disposal and paired resource harness reviewed; no duplicate engine. Physical GPU/AMD/frame-time/CPU/IO/GDI/USER/handles/soak and further synchronous UI operations remain open.",
+        "state": "partial_code_pending_ci"
       },
       {
         "area": "Audio visualizer stutter",
@@ -2435,7 +2461,9 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "evidence": "audit queue only",
         "task": "Profile current shared audio capture, repaint cadence, device change and teardown; no duplicate capture engine.",
-        "accept": "Physical audio/device-change and frame-time acceptance; no persistent GDI/handle growth."
+        "accept": "Physical audio/device-change and frame-time acceptance; no persistent GDI/handle growth.",
+        "scope_completed": "Reviewed shared FFT and endpoint disposal/retry; frame buffers still allocate per visualizer request, physical profiling required before modifying shared capture.",
+        "state": "audit_pending"
       },
       {
         "area": "Installer preservation",
@@ -2443,19 +2471,36 @@
         "source": "f6df5999633ae53927f4c39344378dbb3674e885",
         "evidence": "48498710770 PASS for 3645 only",
         "task": "Reconcile existing guard-state preservation regression, finish-page guidance and exact installer identity with 3750 installer; preserve Spectrum intro, explicit consent and approved dependency contract.",
-        "accept": "Upgrade existing profile without altering approval or settings; explicit compatibility hold, correct payload and rollback; exact 3750 CI."
+        "accept": "Upgrade existing profile without altering approval or settings; explicit compatibility hold, correct payload and rollback; exact 3750 CI.",
+        "target_commit": "5dfeaca4c563b0dd02e7028ab4f314e2e73bbd71",
+        "scope_completed": "Installer finish-page compatibility guidance reconciled; exact upgrade/preservation and rollback certification remains pending.",
+        "state": "partial_code_pending_ci"
       }
     ],
-    "latest_target_commit": "0d612c027221292f3a28299bfb3a0838b537a137",
+    "latest_target_commit": "837060b3cadba4663f6c83dd85798ad23bcd24df",
     "target_ci": [
-      48503954968,
-      48503954988,
-      48503954946
+      48504600054,
+      48504600108
     ],
     "maintenance_performance_ci": {
       "id": 48499493846,
       "conclusion": "success",
       "target_credit": false
-    }
+    },
+    "prior_target_ci": [
+      {
+        "id": 48503954988,
+        "conclusion": "success",
+        "sha": "0d612c027221292f3a28299bfb3a0838b537a137"
+      },
+      {
+        "id": 48503954968,
+        "status": "in_progress"
+      },
+      {
+        "id": 48503954946,
+        "status": "in_progress"
+      }
+    ]
   }
 }
