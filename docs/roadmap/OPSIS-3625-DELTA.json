@@ -1,0 +1,1765 @@
+{
+  "schema": 1,
+  "checkpoint": "R3-NEXT-23",
+  "published": {
+    "version": "3.0.0.3625",
+    "tag": "v3.0.0.3625",
+    "commit": "340465f088af108d43f6fa1c4c78e897d20a5083",
+    "release_id": 476171407,
+    "published_at": "2026-12-10T04:26:30Z",
+    "assets": [
+      {
+        "name": "Opsis-3.0.0.3625-Source.zip",
+        "id": 858651160,
+        "bytes": 112406254,
+        "sha256": "5c44a916d8ac378dae35d684d346732ed3a7bcc326c84d0bac5a8c3411768628",
+        "url": "https://github.com/gs-applabs/Opsis/releases/download/v3.0.0.3625/Opsis-3.0.0.3625-Source.zip"
+      },
+      {
+        "name": "OpsisSetup.exe",
+        "id": 858651159,
+        "bytes": 133001570,
+        "sha256": "7f97c6e224b1ca5deb53de0e4985243d4472d8c4532b6891a10aada8190b0d14",
+        "url": "https://github.com/gs-applabs/Opsis/releases/download/v3.0.0.3625/OpsisSetup.exe"
+      },
+      {
+        "name": "OpsisSetup.exe.sha256",
+        "id": 858651166,
+        "bytes": 81,
+        "sha256": "931b170540e19022df8c8911578977b51122c44741c0a9abdeef45e86428f9c7",
+        "url": "https://github.com/gs-applabs/Opsis/releases/download/v3.0.0.3625/OpsisSetup.exe.sha256"
+      }
+    ],
+    "release_gate_status": "Published but automated exact final release gates not run, per release notes; physical tests and Chronikologio published plugin compatibility remain open.",
+    "release_notes": "# Opsis - Desktop Customization 3.0.0.3625\n\nRequires Windows 10/11 x64 and the .NET 11 Desktop Runtime. The installer is **not code-signed**, so Windows SmartScreen may ask for confirmation.\n\n## Αλλαγές από την 3.0.0.3620\n- Οθόνη εκκίνησης και οδηγός καλωσορίσματος με τις βασικές λειτουργίες (14 γλώσσες).\n- Νέο παράθυρο «Οδηγίες, ιστορικό & άδεια χρήσης»· το ιστορικό δεν κυλά πια μόνο του.\n- Καρτέλες ως στρογγυλά κουμπιά· «Οικογένεια Opsis» με 4 εφαρμογές ανά σειρά.\n- Οπτικοποίηση ήχου με διακόπτες και λίστες OpsisUI και ευανάγνωστα κουμπιά θέσης.\n- Ζωντανός καιρός: χωρίς ανοιχτό περίγραμμα πάνω από τα βουνά στις φωτογραφίες.\n- Νέο τέλος στο intro εγκατάστασης: το εικονίδιο Spectrum ως το τέλος.\n\n## Changes since 3.0.0.3620\n- Start screen and a welcome guide with the main features (14 languages).\n- New \"Help, history & license\" window; the version history no longer scrolls by itself.\n- Pill-style tabs; the Opsis family window shows four apps per row.\n- Audio visualizer with OpsisUI switches and lists, and readable position buttons.\n- Live weather: no pale rim above the mountains in the landscape photos.\n- New ending of the installer intro: the Spectrum icon stays to the end.\n\n## Known limitations\n- The automated GitHub release gates did not run for this version; it was checked with local builds, tests and screenshots.\n- The published Chronikologio 1.2.1 plugin does not match plugin contract 1.0.0.0 with this host; an updated Chronikologio release is needed.\n- Not verified on physical hardware: installation, upgrade, multi-monitor/DPI, audio endpoint behaviour.\n",
+    "readiness_manifest": "release/3.0.0.3625-readiness.json still records releaseBlocked=true, 14 pending gates and stale currentPublishedVersion=3.0.0.3620/channel=RC3620; settings-delta target also stale. Do not rewrite published tag."
+  },
+  "historical_distribution_baseline": {
+    "repo": "Opsis",
+    "packageId": "GSAppLabs.OPSIS",
+    "packageName": "Opsis - Desktop Customization",
+    "publisher": "gs-applabs",
+    "version": "3.0.0.3600",
+    "asset": "OpsisSetup.exe",
+    "sha256": "6197A6262146C46F4C9E1D3B4FF3D8299EE602ADFD1542D9F8757EAF2C614544",
+    "appId": "{A9E8F765-1234-4567-89AB-CDEF01234567}_is1",
+    "description": "Windows desktop customization, wallpapers and widgets.",
+    "slug": "opsis",
+    "url": "https://github.com/gs-applabs/Opsis/releases/download/v3.0.0.3600/OpsisSetup.exe",
+    "status": "draft",
+    "provenance": {
+      "releaseId": 474653083,
+      "tag": "v3.0.0.3600",
+      "sourceCommit": "49ca631da8d9ea7b982b773c389a197aae858717",
+      "tagCommitSignatureVerified": false,
+      "assetId": 853594892,
+      "assetBytes": 133412006,
+      "checksumAssetId": 853594895,
+      "checksumAssetBytes": 81,
+      "checksumAssetSha256": "AF3388101CA15BB7407B9D6CEDB1A36E0DBD15A68C094CCF91FD4C6BF49E610E",
+      "source": "official GitHub Release API; downloaded-byte, Authenticode and runtime audit separate"
+    }
+  },
+  "baseline": {
+    "version": "3.0.0.3600",
+    "commit": "49ca631da8d9ea7b982b773c389a197aae858717"
+  },
+  "development": {
+    "version": "3.6.0.3750",
+    "commit": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+    "branch": "develop/3.6.0.3750"
+  },
+  "commit_count": 31,
+  "commits": [
+    {
+      "sha": "b22d0e3777e2bbbc2acab73a5913af0f1b8d1775",
+      "subject": "Restore About update actions for OPSIS and installed plugins"
+    },
+    {
+      "sha": "75ae47aa0f34dda2d4aa5324695135a7ccc4cc2c",
+      "subject": "Backport GearWin update controls and update reliability fixes to published 3600 source"
+    },
+    {
+      "sha": "c0d7ae6faa0a7b389a7e29c72a82fc6d4704f625",
+      "subject": "Backport updater regression checks and responsive controls to 3600"
+    },
+    {
+      "sha": "9b1b99d6564d85021646ed3ff5068117a736b678",
+      "subject": "3600 release audit: fix dependency detection, media conversion, archive admission and corrupt command history"
+    },
+    {
+      "sha": "d83af602e18ac3146ef3f7bca756a359386a6e4b",
+      "subject": "Publish only complete playlist extractions and add 3600 release regression gates"
+    },
+    {
+      "sha": "4dfd83f95fe1e6a766fb3e3630ae659099efe195",
+      "subject": "Restore GearWin-style optional OPSIS update notifications using existing tray cadence"
+    },
+    {
+      "sha": "bcae63191254f5ff781d5a6cc686159ca0702936",
+      "subject": "Enable official Crawler plugin ZIP with product-version and downgrade admission gates"
+    },
+    {
+      "sha": "ff3bf831bbf68ff2007854894e3472f50d9de3ed",
+      "subject": "Expose installed but unloaded plugin state and reuse approval UI; certify current Crawler and calendar candidates"
+    },
+    {
+      "sha": "796626603cb2b91e8d5856d0e283eccd84363bd7",
+      "subject": "Fix provider development pin drift without promoting untested releases"
+    },
+    {
+      "sha": "197251fb738a8bae0d6a268f658ba950215752ee",
+      "subject": "Separate standalone calendar updater from exact compatible hosted/WPF provider pin"
+    },
+    {
+      "sha": "7fb71b73a9e935ad68d2ad545e51649e50b656e9",
+      "subject": "Certify actual .NET 11 patch upgrade using unchanged host and plugin payload"
+    },
+    {
+      "sha": "0a71e70adbca708ca8cdea3f457dc5517d6287db",
+      "subject": "Repair YAML interpolation in isolated runtime patch validation"
+    },
+    {
+      "sha": "e2387591908d1c6a4b4eecc1d9eb4406af48d2b2",
+      "subject": "Run existing exact-source installer and release acceptance gates on 3600 bugfix"
+    },
+    {
+      "sha": "f657a8d67640d6b3e7bd2bf920b0c77f7290d334",
+      "subject": "R3 NEXT-11: exercise exact certified calendar repair in existing full-family matrix; keep published gate independent"
+    },
+    {
+      "sha": "ce7c71d3a53cf768ab864fd2967e6e8734f980f4",
+      "subject": "R3 NEXT-11: evidence retired Appearance at discovery and refuse direct admission before approval"
+    },
+    {
+      "sha": "d2d10169bf9a2e583917c94fae08447178ef63a8",
+      "subject": "OPSIS 3.0.0.3620: unified corrective version, all 14 history locales and exact published upgrade acceptance"
+    },
+    {
+      "sha": "84a653fecb8c6969f9c3f663876284edd5e8087d",
+      "subject": "RC3620: correct version-derived downgrade fixture and canonical source handoff"
+    },
+    {
+      "sha": "d2212b7f6981036c1c9a10d5cde0ae3b53debef1",
+      "subject": "Installer: dark wizard with the current OPSIS product artwork and Spectrum icon (ported from develop/3.6.0.3750)"
+    },
+    {
+      "sha": "357e716f923df324ee7ff5c0dea03b10daa587f6",
+      "subject": "Start screen and installer intro as in the other GS App Labs apps"
+    },
+    {
+      "sha": "47b5da7989e6fa606442a60dc3062344f6506b43",
+      "subject": "Installer requires the MP4 intro"
+    },
+    {
+      "sha": "4a3fa27fd881e37eca0d6228d0f6b568f0765b9e",
+      "subject": "Welcome guide per the shared GS App Labs spec; intro fallback and WebM cleanup"
+    },
+    {
+      "sha": "d4afd5463b8793ffb190a0f973749f0c97ad38be",
+      "subject": "Welcome guide logo no longer flickers; large logos use the full-size artwork (seasonal when a season is on, otherwise the normal icon)"
+    },
+    {
+      "sha": "b7f1ada5d61405957d4aae977d0593d6904bd449",
+      "subject": "Welcome guide with feature bullets and help window, both laid out like GearWin"
+    },
+    {
+      "sha": "27ee0c8703200641182782e839973d7bbd09c0a3",
+      "subject": "Pill tabs on every tabbed window; family window locked to four cards per row"
+    },
+    {
+      "sha": "7400490e0a69b609ebbe67648239592b2f9c1c53",
+      "subject": "Installer intro shows only the Spectrum artwork, with the sound of the approved intro (from b5f951f5, on the MP4)"
+    },
+    {
+      "sha": "2d65d1c412b8c436bb176ae6cde90872d56ea93d",
+      "subject": "Fixes from the pre-release check"
+    },
+    {
+      "sha": "556b17bb6b77dbf73699d0bc08f2c505b02539fa",
+      "subject": "3.0.0.3621: start screen, welcome guide, help window, pill tabs, Spectrum installer intro"
+    },
+    {
+      "sha": "5629039a3f62f33d2bb1ece19a99ab4cceca8a12",
+      "subject": "Installer intro: the R5 video with the ending edit (Spectrum icon to the end), replacing the still-icon player"
+    },
+    {
+      "sha": "de5cebf2f5ba23ffd20b0b413250b28b4014ed76",
+      "subject": "3.0.0.3625: the help pages open without scrolling by themselves"
+    },
+    {
+      "sha": "c7903f9ba0aecc9993724d576482d12ea0194607",
+      "subject": "Audio visualizer: OpsisUI switches and drop-downs; position pills wide enough for their text"
+    },
+    {
+      "sha": "340465f088af108d43f6fa1c4c78e897d20a5083",
+      "subject": "Weather landscapes: precise sky outlines, no pale rim above the ridges"
+    }
+  ],
+  "file_count": 117,
+  "dispositions": {
+    "review_version_or_release_specific_do_not_copy_blindly": 27,
+    "review_and_integrate_unique_changes": 49,
+    "same_blob_or_same_absence": 30,
+    "forwarded_exact_ci_pending": 9,
+    "targeted_adaptation_ci_pending": 2
+  },
+  "files": [
+    {
+      "path": ".github/workflows/3.0-integration.yml",
+      "change": "modified",
+      "baseline_blob": "21c955067e2db7b2be5a7eaa6b7f93c6aa04e959",
+      "published_blob": "c3b48ad9e5879e9bf36ea663aa92c6a0cda3028a",
+      "development_blob": "73cc2aa8321f80775a85684b29f89221233d2a51",
+      "relation": "divergent",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": ".github/workflows/3.0-rc-installer-e2e.yml",
+      "change": "modified",
+      "baseline_blob": "23ffe11a9bf0a02d5aaa6d680e159db397de8aee",
+      "published_blob": "eceeeaaa20f3a711df13cadc0092e79890f1acc1",
+      "development_blob": "23ffe11a9bf0a02d5aaa6d680e159db397de8aee",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": ".github/workflows/3.0-rc-performance-compare.yml",
+      "change": "modified",
+      "baseline_blob": "c67564f07f75688cdf4c1109570c6f2015a2da76",
+      "published_blob": "abc379e93563428bdb6b401752768912ff17c005",
+      "development_blob": "c67564f07f75688cdf4c1109570c6f2015a2da76",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": ".github/workflows/3.0-rc-vm-audit.yml",
+      "change": "modified",
+      "baseline_blob": "5de8798a0146c3eca3e1af8d5a6e7167628d345e",
+      "published_blob": "6edbc27f9d200878e5d08f80558aa610780cf0f2",
+      "development_blob": "a65bfee09bad971eb58a8f3aba6b8589efc0427c",
+      "relation": "divergent",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": ".github/workflows/3.0-source-handoff.yml",
+      "change": "modified",
+      "baseline_blob": "dee063792bba716d701d7250c433440143770302",
+      "published_blob": "f8db29ba9361fb4a3142ce5f613a3230c5bce3aa",
+      "development_blob": "dee063792bba716d701d7250c433440143770302",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": ".github/workflows/3600-container-recovery-gate.yml",
+      "change": "modified",
+      "baseline_blob": "7b482ab923d7db9c8fce3f31cba5c9edd9ec509b",
+      "published_blob": "4956429050590b64e60350d6ca26e8df68cf7846",
+      "development_blob": "7b482ab923d7db9c8fce3f31cba5c9edd9ec509b",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": ".github/workflows/3600-family-validation.yml",
+      "change": "modified",
+      "baseline_blob": "48f186915a52e31bc87c844b9eee498ca194bfcb",
+      "published_blob": "5868cd60639ffd931713bbae16fbcede97be1512",
+      "development_blob": "48f186915a52e31bc87c844b9eee498ca194bfcb",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": ".github/workflows/plugin-compatibility.yml",
+      "change": "modified",
+      "baseline_blob": "0d946db2f1fc70a8205099944f241d9f75aeaeeb",
+      "published_blob": "6f417fd55764b09fc874dcb4b90de46b2a6b5a78",
+      "development_blob": "068d19f8bac603308debbce612c7e951e4289c64",
+      "relation": "divergent",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": ".github/workflows/sdk2-worker-vm.yml",
+      "change": "modified",
+      "baseline_blob": "082154aefd08ccb96eb09ec73a27ad93159886b5",
+      "published_blob": "46aeabac253fa1c0034f7c8e0fe542dfee50d001",
+      "development_blob": "082154aefd08ccb96eb09ec73a27ad93159886b5",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": ".github/workflows/u142-final-release-evidence.yml",
+      "change": "modified",
+      "baseline_blob": "9b7e3ed57d5886c83426f5cf6440ce71497eea7b",
+      "published_blob": "d5e5680c7409a4524547f1ba6150e776ff063339",
+      "development_blob": "9b7e3ed57d5886c83426f5cf6440ce71497eea7b",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "CLAUDE.md",
+      "change": "modified",
+      "baseline_blob": "a832cf0b58d4f84c79cac76d925f6f9012bc5bfe",
+      "published_blob": "76a0d671d1b88b3f04252c1b1e01123979ecfabd",
+      "development_blob": "a832cf0b58d4f84c79cac76d925f6f9012bc5bfe",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "Opsis.csproj",
+      "change": "modified",
+      "baseline_blob": "96634888eb4645dee79a7e2bb1e60aadd6fb2e9b",
+      "published_blob": "e9b5a51775b2765b47ff51ab4d0d75670502e917",
+      "development_blob": "a7a492db2662f95270d5748d0fad7fa598a91af9",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "RELEASE-NOTES-3.0.0.3620.md",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "0f30e0f16e80b329d8b38dea54fdd2765f0a1ccf",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "RELEASE-NOTES-3.0.0.3625.md",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "76489ebad75ce44ae117f2f6156a9d1d597de15d",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "Version.props",
+      "change": "modified",
+      "baseline_blob": "b8cbe55d3d7bdc7077282f7020f3136078a1ac28",
+      "published_blob": "b4bda7df021738c93cbf83f234f03c3787b0a090",
+      "development_blob": "798eaa9e3db2637369b086fdc1479b8373fef4cc",
+      "relation": "divergent",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "assets/Opsis.ico",
+      "change": "modified",
+      "baseline_blob": "a78ac20257311a8d72e3d463b2e7257e2f594624",
+      "published_blob": "d3a9d59db71cc931aac7e4fdacec8722e72c95b0",
+      "development_blob": "d3a9d59db71cc931aac7e4fdacec8722e72c95b0",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "assets/intro/index.html",
+      "change": "modified",
+      "baseline_blob": "5b12d7902d10a5ad4e877f2c6e814b7fd30b9504",
+      "published_blob": "762f28a27ade0611b34a4daa551b36deb74f3a13",
+      "development_blob": "0165130c709156014657f08c9cb4eb8142e8e533",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "assets/intro/intro.js",
+      "change": "modified",
+      "baseline_blob": "fb4a312bcfce4cff8579290fb6837db091448ddc",
+      "published_blob": "574b847886a55c65986187f6321b0c2af06d319a",
+      "development_blob": "016f232d1dbe6b4b862f80accd6e59f047a7b808",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "assets/intro/poster-clean.png",
+      "change": "modified",
+      "baseline_blob": "046635551f6149a0bb3dab8124e2cfac946bbaaa",
+      "published_blob": "fc741297ebbf4ada25b2246a910ab766dfe23d79",
+      "development_blob": "fc741297ebbf4ada25b2246a910ab766dfe23d79",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "docs/OPSIS-3.0.0.3625-SETTINGS-DELTA.json",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "6f649f8a9fb38ccbe9a879494e2f5e0b5e72b836",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "docs/SOURCE-CONSOLIDATION.json",
+      "change": "modified",
+      "baseline_blob": "df631b548e86ea9f223175c64ea53e0ccaebd29a",
+      "published_blob": "92523c34e51b817c2d493d4d91111c3181ae69e2",
+      "development_blob": "df631b548e86ea9f223175c64ea53e0ccaebd29a",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "docs/UPDATE-CONTRACT.md",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "3ca6ca9f4288acfdc5097e9057e7bab6c206b281",
+      "development_blob": "3ca6ca9f4288acfdc5097e9057e7bab6c206b281",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS3-O21",
+        "GS2-G07"
+      ]
+    },
+    {
+      "path": "installer.iss",
+      "change": "modified",
+      "baseline_blob": "d72f8efeed09d8c2cbde9460f2091769cb6b52fb",
+      "published_blob": "da143f7cdc48fd5c311705d196f5ddfe3b3ec64b",
+      "development_blob": "1f98f0843f02c93ea0cfeb46d68939ffb508a241",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/build.ps1",
+      "change": "modified",
+      "baseline_blob": "deabee9f50e6e5ba63fc9aa2a9a856a275af2903",
+      "published_blob": "61eeb4c11efa08721aa5ceede4a22963aa939738",
+      "development_blob": "deabee9f50e6e5ba63fc9aa2a9a856a275af2903",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/explorer/Assets/Store.png",
+      "change": "modified",
+      "baseline_blob": "64d2e7127344f1fc47d4841621ca7185493b2133",
+      "published_blob": "c03d22dec636af77baa3971cba72de15b36b487f",
+      "development_blob": "c03d22dec636af77baa3971cba72de15b36b487f",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/explorer/Assets/Tile150.png",
+      "change": "modified",
+      "baseline_blob": "b1da5722b869234317a66d24c58130a531d1a820",
+      "published_blob": "39c2e84f2d76c4296a06432a34eb2870bba1f93a",
+      "development_blob": "39c2e84f2d76c4296a06432a34eb2870bba1f93a",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/explorer/Assets/Tile44.png",
+      "change": "modified",
+      "baseline_blob": "935730004c0c54c4c667f2dff5515007c14674dd",
+      "published_blob": "b720eb4b5257920ec72b5fafa1c6eb36353d485e",
+      "development_blob": "b720eb4b5257920ec72b5fafa1c6eb36353d485e",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/make-wizard-art.py",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "5d143fe55ed59db2b84f39d97df65d098046c0b8",
+      "development_blob": "5d143fe55ed59db2b84f39d97df65d098046c0b8",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-100.bmp",
+      "change": "removed",
+      "baseline_blob": "24416e37c80e8b6c00192797a906673112ec40b0",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-100.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "9e540ae6762ad3b56594b88c4174d1edca7bcf8d",
+      "development_blob": "9e540ae6762ad3b56594b88c4174d1edca7bcf8d",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-125.bmp",
+      "change": "removed",
+      "baseline_blob": "97106e95cf4052a895b4b934b73092a8e5121ee4",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-125.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "6ae9251eb502a73e0b3e36bdc4d4eb7e985f2686",
+      "development_blob": "6ae9251eb502a73e0b3e36bdc4d4eb7e985f2686",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-150.bmp",
+      "change": "removed",
+      "baseline_blob": "59200bc3d335e8f051b3d3c11f0048a58953d583",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-150.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "0f9e85869727b1f4f9a392294845c73499c9d693",
+      "development_blob": "0f9e85869727b1f4f9a392294845c73499c9d693",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-200.bmp",
+      "change": "removed",
+      "baseline_blob": "0528481e4c9d96aaf24d047b44a134fe3f30397a",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/large-200.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "be375acf8efd825e14c7c8ebcc5b17fd60b28faa",
+      "development_blob": "be375acf8efd825e14c7c8ebcc5b17fd60b28faa",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-100.bmp",
+      "change": "removed",
+      "baseline_blob": "66193b13fcfef69e56517b37ab6270a5f2b954ab",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-100.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "4bbfb238ffa7b50874c5ff4dd9f056fbc3ec65e3",
+      "development_blob": "4bbfb238ffa7b50874c5ff4dd9f056fbc3ec65e3",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-125.bmp",
+      "change": "removed",
+      "baseline_blob": "ce2b851afa1e1b419c95bfeba71b6e8618716f70",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-125.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "6dd4768c25d0671de6f041494b7aa0a3a215f06c",
+      "development_blob": "6dd4768c25d0671de6f041494b7aa0a3a215f06c",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-150.bmp",
+      "change": "removed",
+      "baseline_blob": "ec6b076920eadb0894e4a29a6ab7bdf94d75e4d8",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-150.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "97690ab2a65027b97d45123b1765bd165b45a89e",
+      "development_blob": "97690ab2a65027b97d45123b1765bd165b45a89e",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-200.bmp",
+      "change": "removed",
+      "baseline_blob": "2f5d95c08738a7b83b20d68cbeb9e2cde633cf46",
+      "published_blob": null,
+      "development_blob": null,
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "installer/wizard/small-200.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "dbd2feccbc9b48e0d31486b76f44f8bf89c528f2",
+      "development_blob": "dbd2feccbc9b48e0d31486b76f44f8bf89c528f2",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "locales/ar-SA.json",
+      "change": "modified",
+      "baseline_blob": "e2d1f6d0e895c163b5e9234e31ba084683b7f3dd",
+      "published_blob": "d7fc30543edf16f7f15127db4a5e4388c11805d6",
+      "development_blob": "e2d1f6d0e895c163b5e9234e31ba084683b7f3dd",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/de-DE.json",
+      "change": "modified",
+      "baseline_blob": "88b66b045976fd9b9709d751d56cfb5dd1b19359",
+      "published_blob": "d8e75af3a9f78d3a71a7afb261b1ae796e7568ed",
+      "development_blob": "88b66b045976fd9b9709d751d56cfb5dd1b19359",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/el-GR.json",
+      "change": "modified",
+      "baseline_blob": "75b19d49f75da7bb14b9f7757bb70ed63a7b447d",
+      "published_blob": "0da988e2f88fb80324a53a23d557e97f369a8627",
+      "development_blob": "75b19d49f75da7bb14b9f7757bb70ed63a7b447d",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/en-US.json",
+      "change": "modified",
+      "baseline_blob": "9b91774b1983efc75d124359c60b7f77e7b958fc",
+      "published_blob": "f3ed79f714be28df6755ac4d943b8c2d11a9874c",
+      "development_blob": "9b91774b1983efc75d124359c60b7f77e7b958fc",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/es-ES.json",
+      "change": "modified",
+      "baseline_blob": "2aa327866c8beec453a67d18181ee47a91aecf87",
+      "published_blob": "18f8c1c2e410135b7e6e0ae5b697dff93b67d25d",
+      "development_blob": "2aa327866c8beec453a67d18181ee47a91aecf87",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/fr-FR.json",
+      "change": "modified",
+      "baseline_blob": "af73757f5e07161c981d2549373662d37ab700cb",
+      "published_blob": "9bb0e137f0e0f9fcba8f880a1aee5f19176391e0",
+      "development_blob": "af73757f5e07161c981d2549373662d37ab700cb",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/hi-IN.json",
+      "change": "modified",
+      "baseline_blob": "d2858dd3d50758d1a322b50f61faa2bede65c89a",
+      "published_blob": "2fb4518e88992aa0589fffa04d0f5bbc72046009",
+      "development_blob": "d2858dd3d50758d1a322b50f61faa2bede65c89a",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/it-IT.json",
+      "change": "modified",
+      "baseline_blob": "18c5cd73c53f056d563b2890b4f9c6289d76a4db",
+      "published_blob": "637ab9f0ff0b90d80d688c9a729902bbed9f7398",
+      "development_blob": "18c5cd73c53f056d563b2890b4f9c6289d76a4db",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/ja-JP.json",
+      "change": "modified",
+      "baseline_blob": "245428cb637ae3b743e02b3c61e657d2dc64fa3c",
+      "published_blob": "5c793f5f50166d43219b1e1dffc97b998b4de4e3",
+      "development_blob": "245428cb637ae3b743e02b3c61e657d2dc64fa3c",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/ko-KR.json",
+      "change": "modified",
+      "baseline_blob": "aec562eb31f4938b8fda1254f5538be1a2cd49d7",
+      "published_blob": "ce84232a1307d3c8b77092aefcb2fcd439e063f6",
+      "development_blob": "aec562eb31f4938b8fda1254f5538be1a2cd49d7",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/pt-PT.json",
+      "change": "modified",
+      "baseline_blob": "fb9528f72aefaf88ca653ac09b21b714430f527f",
+      "published_blob": "e972cb16b1c58f63b5147f2ded8d2cbee92926d5",
+      "development_blob": "fb9528f72aefaf88ca653ac09b21b714430f527f",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/ru-RU.json",
+      "change": "modified",
+      "baseline_blob": "66376a433f7b001a1e22f10181cf918fa8b15847",
+      "published_blob": "51ec0510d307ace10789a17fff278840ddbf9ded",
+      "development_blob": "66376a433f7b001a1e22f10181cf918fa8b15847",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/tr-TR.json",
+      "change": "modified",
+      "baseline_blob": "89f4a1783a99336c2da18e8d3b42985dfaca237b",
+      "published_blob": "35fbac73a838a544ea8bd7a2fc25df72aeb53d2a",
+      "development_blob": "89f4a1783a99336c2da18e8d3b42985dfaca237b",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "locales/zh-CN.json",
+      "change": "modified",
+      "baseline_blob": "eb1210b3aecb245a8df8e4eb0a1e5f34c3a41085",
+      "published_blob": "8b680c273b0ad3009f60f710e7eb95a9c65b23a5",
+      "development_blob": "eb1210b3aecb245a8df8e4eb0a1e5f34c3a41085",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "release/3.0.0.3620-readiness.json",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "c7f87a51ec3b81c13615d72966e92c9522be216a",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "release/3.0.0.3625-readiness.json",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "4119b7fd2d27478e23bf27e087b4bc8f86e0832c",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "src/Containers/ContainerSettingsForm.cs",
+      "change": "modified",
+      "baseline_blob": "3eafaf6e2f4cfc7f0e50ebba0bae5a74bccdc680",
+      "published_blob": "a7418cf838a3a4969dc72f57a8d48bab1c5ddb93",
+      "development_blob": "3eafaf6e2f4cfc7f0e50ebba0bae5a74bccdc680",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O02",
+        "GS3-O24"
+      ]
+    },
+    {
+      "path": "src/Containers/ContainerSettingsPanel.cs",
+      "change": "modified",
+      "baseline_blob": "3e0ef422fbb6c092a01dbeb5b8b00f9a6ed68b70",
+      "published_blob": "d2c99595190e2c4d50faada32e23b3ede29306d6",
+      "development_blob": "3e0ef422fbb6c092a01dbeb5b8b00f9a6ed68b70",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O02",
+        "GS3-O24"
+      ]
+    },
+    {
+      "path": "src/Music/MusicInputs.cs",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "8dde2762cc3cec2a2d17a75e9cbcc17ad730c401",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O27"
+      ]
+    },
+    {
+      "path": "src/Music/MusicOverlayPage.cs",
+      "change": "modified",
+      "baseline_blob": "02442f423d2fde3996707a9a4965caf9607c80e6",
+      "published_blob": "a6e4d7f0695bc30adfa75482b76e8dad0dd589b7",
+      "development_blob": "02442f423d2fde3996707a9a4965caf9607c80e6",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O27"
+      ]
+    },
+    {
+      "path": "src/Program.cs",
+      "change": "modified",
+      "baseline_blob": "987ce2d87859d6a94fe24cf22ba464a653a698a2",
+      "published_blob": "9579666865d3896f8c3e685ca9682a4bced830c1",
+      "development_blob": "13e8ec50f582a7280f079d064117eb007775f6e7",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O18",
+        "GS3-O19",
+        "GS3-O21",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/Services/AppSettings.cs",
+      "change": "modified",
+      "baseline_blob": "eadb2d0cde250b1ef3cf721ce838b1421d229b7a",
+      "published_blob": "10272f900ff0b404d5a4d18111690ee1ec46c423",
+      "development_blob": "d275aeead0185c4711359a8018b3a954e00f1ad0",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O18",
+        "GS3-O19",
+        "GS3-O21",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/Services/ArchivePlaylistService.cs",
+      "change": "modified",
+      "baseline_blob": "b96546ca8fe55e8bb012c7cdac4b8a8a5154f444",
+      "published_blob": "5fc88cacc54036e7c5af4c825abf16af4ee28f97",
+      "development_blob": "5fc88cacc54036e7c5af4c825abf16af4ee28f97",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O11",
+        "GS2-O13"
+      ]
+    },
+    {
+      "path": "src/Services/CommandHistoryStore.cs",
+      "change": "modified",
+      "baseline_blob": "c57b065c6f6cfb2f2598c288749f44840d8178c3",
+      "published_blob": "50ee420a579c191169aaa9f9b6dead08c67a3a12",
+      "development_blob": "50ee420a579c191169aaa9f9b6dead08c67a3a12",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O06",
+        "GS3-O24"
+      ]
+    },
+    {
+      "path": "src/Services/DependencyManagerService.cs",
+      "change": "modified",
+      "baseline_blob": "f97dfa1a9254b9b28a17c7412ecd759e6713b7b2",
+      "published_blob": "baa1164ceac8dbac06484f2a065ba1cdaa2a5b48",
+      "development_blob": "0e9f839b9f765148fd98834a2dd19427820e493f",
+      "relation": "divergent",
+      "disposition": "targeted_adaptation_ci_pending",
+      "work_packages": [
+        "GS3-O17",
+        "GS3-O20"
+      ]
+    },
+    {
+      "path": "src/Services/DesktopDiagnostics.cs",
+      "change": "modified",
+      "baseline_blob": "fc15b8605d99c34255c023f19781be32f0f27a1d",
+      "published_blob": "3540decdff8d9df575534f00725bc19e6d4e3a05",
+      "development_blob": "759983a0192869dee351752c09447551aeaaaaf3",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O18",
+        "GS3-O19",
+        "GS3-O21",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/Services/PluginCompatibilityCatalog.cs",
+      "change": "modified",
+      "baseline_blob": "b8ba01e05fadc8fae9661b3d09ab29ed18c59ebd",
+      "published_blob": "3c3c17ff06f84dd06d4f408f01a7a597a5386730",
+      "development_blob": "3c3c17ff06f84dd06d4f408f01a7a597a5386730",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "src/Services/PluginHost.cs",
+      "change": "modified",
+      "baseline_blob": "ceb5f08991d085c6ac79c530654d8a34638905b9",
+      "published_blob": "7def82d3cae20616a964b3b9ef54d26dfe54dc4e",
+      "development_blob": "6e32616f0587b7b64866368aea9008b25b2caa6a",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "src/Services/PluginPackageMaintenance.cs",
+      "change": "modified",
+      "baseline_blob": "5eecb5ebdea65ac94aa91b7c6591234ccf1a46f3",
+      "published_blob": "077a1ea15a500b806f4529a898ad92b6c729238e",
+      "development_blob": "6aa331481cadfc1919153ff83f617f6d5a5710b6",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "src/Services/SafeZip.cs",
+      "change": "modified",
+      "baseline_blob": "6949f4759af2feb0722e263485a9a3c612a82167",
+      "published_blob": "1f85bd14707e05389a572c1ae129d1f1e58aab14",
+      "development_blob": "1f85bd14707e05389a572c1ae129d1f1e58aab14",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS3-O20",
+        "GS2-O11"
+      ]
+    },
+    {
+      "path": "src/Services/UiAudit.cs",
+      "change": "modified",
+      "baseline_blob": "90b1f7e8ff6d32d42b1cf032a131b70218973603",
+      "published_blob": "7ebe36af4a96ca99e768315608d3c3b407224c45",
+      "development_blob": "90b1f7e8ff6d32d42b1cf032a131b70218973603",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/Services/UpdateCheckService.cs",
+      "change": "modified",
+      "baseline_blob": "dd8d64627ec597ee217e4ed6f0749c6eda3a6fc5",
+      "published_blob": "ba43aadd327aab1f5a0129939d9c50cc1bf553fa",
+      "development_blob": "ac4f0b7157df429ce9be9ff5b3a5d5436c95b9a6",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O21",
+        "GS2-G07"
+      ]
+    },
+    {
+      "path": "src/Services/WmvConversionService.cs",
+      "change": "modified",
+      "baseline_blob": "e761bd80bfad85ffca9ecb09f03c2db3a2daafb2",
+      "published_blob": "e20dc6227e1579df050045e8d68eb1f498de69b2",
+      "development_blob": "e20dc6227e1579df050045e8d68eb1f498de69b2",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O11",
+        "GS2-O13"
+      ]
+    },
+    {
+      "path": "src/UI/AppWindowIcon.cs",
+      "change": "modified",
+      "baseline_blob": "48c09041249db579a93c9bcd437d5b1d571dbd90",
+      "published_blob": "bc21e0a2a62f815a15586b3b4ada6a1dcef9022b",
+      "development_blob": "1adbf675f70917f3f3f53df1e30362f98fede4c5",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/UI/HelpForm.cs",
+      "change": "modified",
+      "baseline_blob": "df85365d8cb143ab01b9085817725df0f867970d",
+      "published_blob": "8d75ebb288bec662ebe4e3105b3ea5bc0da93cb1",
+      "development_blob": "df85365d8cb143ab01b9085817725df0f867970d",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/UI/InstallerIntro.cs",
+      "change": "modified",
+      "baseline_blob": "cba2589708f1af0709f64ea2231263a5e85c51b9",
+      "published_blob": "77a6a8690ccdf52300906c161034d25c82774b72",
+      "development_blob": "d1205943ba343d2e5b631d6b8ee9dc1e09ed5889",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "src/UI/MainWindow.Splash.cs",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "fdedd6d71c6fc0567295d0ac624ec140cc9aaad2",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/UI/MainWindow.Studio.cs",
+      "change": "modified",
+      "baseline_blob": "f0bcfb38a8545e7039f2ed2720bb9b522b650553",
+      "published_blob": "9027aafc434212aff3b611191c1e6e7352decec0",
+      "development_blob": "c42dde94a0b0e348c1de66478273c24b6c1fc314",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/UI/MainWindow.Updates.cs",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "08019f2a6383433d4c85aaeee771fc4ec85c5383",
+      "development_blob": "43486d6c1254d49bf8f7c7b8d6c24e8d777cc086",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O21",
+        "GS2-G07"
+      ]
+    },
+    {
+      "path": "src/UI/MainWindow.cs",
+      "change": "modified",
+      "baseline_blob": "de8267201cf94e27a4b87484bd5d986de79a779c",
+      "published_blob": "3984ed19ac7f517e1da7748a87c480307347602b",
+      "development_blob": "44ffe7d0d5662c6e566f1fa35b1e4cc380e73234",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O18",
+        "GS3-O19",
+        "GS3-O21",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/UI/StartupSplash.cs",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "05008289c040629ba30893fbb285ed32707ceea4",
+      "development_blob": "d9dd1b738e894136544fb3347050090eae72ffad",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/UI/WelcomeGuide.cs",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "601aee24f6059f1c3f7b9350ab2885a1b4159d9b",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/Widgets/FamilyWindow.cs",
+      "change": "modified",
+      "baseline_blob": "d5296ea7d3a0ccdcf8aba39b787843bb757114a0",
+      "published_blob": "6995da66c0557f2e655b786abda68a1a67167325",
+      "development_blob": "a80d4a86f4923a57e4ad24156edb1e3c78cc0aa8",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O24",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/Widgets/TrayApplicationContext.cs",
+      "change": "modified",
+      "baseline_blob": "e96e9376fabc07b088f650eb9e7e2299109912d6",
+      "published_blob": "5ee9a1400b772fdfe435ddbde4f04b7a2f9000c4",
+      "development_blob": "3bb17894d5765f7b2f19e664ca5cf1364981d1f3",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS3-O18",
+        "GS3-O19",
+        "GS3-O21",
+        "GS3-O26"
+      ]
+    },
+    {
+      "path": "src/Widgets/wallpaper/index.html",
+      "change": "modified",
+      "baseline_blob": "961238f494fb7efdd02d5ae50e339071df1f0119",
+      "published_blob": "b397164ee7607d195e710b85f577025c74dc92e5",
+      "development_blob": "b397164ee7607d195e710b85f577025c74dc92e5",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O11",
+        "GS2-O13"
+      ]
+    },
+    {
+      "path": "src/Widgets/wallpaper/scene-sky-fine.js",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "a6af8b816932de17ee42770493e59f729bc43266",
+      "development_blob": "a6af8b816932de17ee42770493e59f729bc43266",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O11",
+        "GS2-O13"
+      ]
+    },
+    {
+      "path": "src/Widgets/wallpaper/sky-mask.js",
+      "change": "modified",
+      "baseline_blob": "722a5e96130b1f2f671a655fb7fb6262bdb7900a",
+      "published_blob": "5b236804a337ce3d01aebfc3ee08addff621484f",
+      "development_blob": "5b236804a337ce3d01aebfc3ee08addff621484f",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O11",
+        "GS2-O13"
+      ]
+    },
+    {
+      "path": "src/Widgets/wallpaper/weather.js",
+      "change": "modified",
+      "baseline_blob": "be769075b2c0a62a640d3abfdd1620d7125ebc78",
+      "published_blob": "13209a9b625615ce4a77e17456277fe19f6e48c5",
+      "development_blob": "13209a9b625615ce4a77e17456277fe19f6e48c5",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O11",
+        "GS2-O13"
+      ]
+    },
+    {
+      "path": "suite/development-lock.json",
+      "change": "modified",
+      "baseline_blob": "3b3dec8724df0e377adf401f859bf6819c1a740d",
+      "published_blob": "48f960e19a05bd09aace48fe38516e91ed489d15",
+      "development_blob": "3b3dec8724df0e377adf401f859bf6819c1a740d",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "suite/ecosystem-lock.json",
+      "change": "modified",
+      "baseline_blob": "113d75fa4912724acabeb317d04f4f24d979c716",
+      "published_blob": "bfdf90473fc4d10cd95642ccf06f286a63c9b8e1",
+      "development_blob": "905779961815ae850d7c062ffb1ab3833c215b9f",
+      "relation": "divergent",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "suite/icons/opsis.ico",
+      "change": "modified",
+      "baseline_blob": "0d7d6b7cd62a3c08537e814d2a0f7b83d3a5ac70",
+      "published_blob": "d3a9d59db71cc931aac7e4fdacec8722e72c95b0",
+      "development_blob": "d3a9d59db71cc931aac7e4fdacec8722e72c95b0",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "suite/plugin-compatibility.json",
+      "change": "modified",
+      "baseline_blob": "46b4b50b557e1ae38ca37ac2d3cf743d31bb17e1",
+      "published_blob": "9a171f52d11b2f8bb249a68356afc79bc6a9049b",
+      "development_blob": "46b4b50b557e1ae38ca37ac2d3cf743d31bb17e1",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "tests/IntroAsset.test.cjs",
+      "change": "modified",
+      "baseline_blob": "3a52c27dcec85d78ad97302f33fb327542272d66",
+      "published_blob": "e626dd2e4f1d14f083b06d894bd3f12f0729a80c",
+      "development_blob": "4390701453381b99afb3de0560c3ee7606cdcffb",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tests/Opsis.ExperienceSmoke/Program.cs",
+      "change": "modified",
+      "baseline_blob": "0beb37ef2dc25db3ec7e307d8e1212bf5ba4289d",
+      "published_blob": "57693d5f99507f38aa716d62e5a6a6bfd008c874",
+      "development_blob": "0de6569ad87380b603774b5579b60201f28f5680",
+      "relation": "divergent",
+      "disposition": "targeted_adaptation_ci_pending",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tests/Opsis.RcUiSmoke/Program.cs",
+      "change": "modified",
+      "baseline_blob": "219f6fabe0d9a99942a403be765752ace2a41038",
+      "published_blob": "93ad0e0f709ce4fba6c80f5b130e13c6f2f9e3be",
+      "development_blob": "119626572f9bb5de54d912bdfa77ed59e2ed10ec",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tests/PluginCompatibility.test.cjs",
+      "change": "modified",
+      "baseline_blob": "74bb0b0ae091ab4ba27588d05f7959eadeb4f152",
+      "published_blob": "5fbeb38afbb1e05a72556236a176947ba5f241a1",
+      "development_blob": "c651cd6d40d0435926829d708409b80a20787dfa",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O10",
+        "GS3-O28"
+      ]
+    },
+    {
+      "path": "tests/Version3620Identity.test.cjs",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "0ccd82a95b8467a7f8d84a9bafa8941e0a75697c",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tests/WeatherSkyMask.test.cjs",
+      "change": "modified",
+      "baseline_blob": "d4e4e73c01bb8828dccd9168af4be6ff32ae394b",
+      "published_blob": "e7ff229bb06e20fe9c88a8b6385e330df99bd4b8",
+      "development_blob": "e7ff229bb06e20fe9c88a8b6385e330df99bd4b8",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
+      "work_packages": [
+        "GS2-O11",
+        "GS2-O13"
+      ]
+    },
+    {
+      "path": "tests/integration/Test-InstallerUpgradeMatrix.ps1",
+      "change": "modified",
+      "baseline_blob": "18b09fc02b87d2a7fde7e7ecf7bb96cf1a6d9313",
+      "published_blob": "75d8900da758037a0aefaec885dc0fd53a584dcc",
+      "development_blob": "b8227c6a156660bdba179ae8b89221f3e6e3b768",
+      "relation": "divergent",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tests/integration/check_baseline_and_release.py",
+      "change": "modified",
+      "baseline_blob": "f0fdc4a1a4c9deefb8f52c0f8258a95c1e852fda",
+      "published_blob": "fb63c61a94d1efc7e196ace15bf3a81372ef37d9",
+      "development_blob": "f0fdc4a1a4c9deefb8f52c0f8258a95c1e852fda",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tools/amd-final-qa/README-EL.md",
+      "change": "modified",
+      "baseline_blob": "1bfd1e66d08b845e0da98898ed835b69a3391202",
+      "published_blob": "73c9637b06d467388bc63b01934e0676f5a86b89",
+      "development_blob": "dda648505f1311755595e6a8fb02873f3615f87f",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tools/amd-final-qa/gate-matrix.json",
+      "change": "modified",
+      "baseline_blob": "24400ffd196d910beb87f8d689e20399c535069f",
+      "published_blob": "4ee524113fe2c17e014628dd1ab55ddec1c3212b",
+      "development_blob": "63da97f086234faf8078642ae706d012f5d238ba",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tools/branding/build-spectrum-icons.cjs",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "bbe047c0b97dc004775a99955cff02a4156d43fb",
+      "development_blob": "bbe047c0b97dc004775a99955cff02a4156d43fb",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tools/build_source_handoff.py",
+      "change": "modified",
+      "baseline_blob": "c791420499f285e41b6d39596dfbd1f74ef75268",
+      "published_blob": "02b7c476d3029815305c503db7509286f7b02cdf",
+      "development_blob": "c791420499f285e41b6d39596dfbd1f74ef75268",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tools/collect-final-release-evidence.py",
+      "change": "modified",
+      "baseline_blob": "f3dbe5861d2a2ce9fe185bd98538dc01d849590e",
+      "published_blob": "6130a3c206bb56abf3235e156d3022085e8b4a64",
+      "development_blob": "f3dbe5861d2a2ce9fe185bd98538dc01d849590e",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "tools/intro/history/poster-clean-legacy.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "046635551f6149a0bb3dab8124e2cfac946bbaaa",
+      "development_blob": "046635551f6149a0bb3dab8124e2cfac946bbaaa",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tools/intro/icons/spectrum-glass-transparent.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "ff6275e2ebe9e30f9b575ef1d34d304c03a558cc",
+      "development_blob": "ff6275e2ebe9e30f9b575ef1d34d304c03a558cc",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tools/intro/r5/IntroR5.targets",
+      "change": "modified",
+      "baseline_blob": "8997ef46e990987d1df5ddd9168bd87462711e5c",
+      "published_blob": "c8a67e1807e6438939657a1a964981fdbd81794b",
+      "development_blob": "49ded7542a8f99fb286a038c2f067e5901456f21",
+      "relation": "divergent",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tools/intro/r5/README.md",
+      "change": "modified",
+      "baseline_blob": "701d047fa20a6088ff14ff91fd65014fbc53d06d",
+      "published_blob": "078b8c1c659e0d70fba4962d150e14a0f8f1d1af",
+      "development_blob": "701d047fa20a6088ff14ff91fd65014fbc53d06d",
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tools/intro/r5/intro.mp4",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "724c24a83e91c18fff9a4b07a05f0a0ab848825a",
+      "development_blob": null,
+      "relation": "clean_delta",
+      "disposition": "review_and_integrate_unique_changes",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "tools/record-physical-acceptance.ps1",
+      "change": "modified",
+      "baseline_blob": "aecb89e8d15f9decbe116a0c6411134b71aa3ba7",
+      "published_blob": "f032c6056c559d31f211a3d75f7b6a817f3f7f35",
+      "development_blob": "aecb89e8d15f9decbe116a0c6411134b71aa3ba7",
+      "relation": "clean_delta",
+      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "work_packages": [
+        "GS2-O15",
+        "GS2-G04",
+        "GS2-G06"
+      ]
+    },
+    {
+      "path": "wizard-product-dark.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "b1d33a96773023bf7d11f1bda185ef83ffaf2a10",
+      "development_blob": "b1d33a96773023bf7d11f1bda185ef83ffaf2a10",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    },
+    {
+      "path": "wizard-product-light.png",
+      "change": "added",
+      "baseline_blob": null,
+      "published_blob": "5cbe05a0904a6a85d0c00611aba1bc8ac0cad251",
+      "development_blob": "5cbe05a0904a6a85d0c00611aba1bc8ac0cad251",
+      "relation": "exact_match",
+      "disposition": "same_blob_or_same_absence",
+      "work_packages": [
+        "GS2-O14",
+        "GS3-O29"
+      ]
+    }
+  ],
+  "policy": "Every path changed since the published 3600 tag is enumerated from full trees; clean_delta means non-overlap with 3600 blob, not verified compatibility. Mapping may span existing work packages without adding IDs. Source matches are not CI/physical certification. Preserve 3750 version, Core and ownership. No published binary replacement or automatic release promotion."
+}

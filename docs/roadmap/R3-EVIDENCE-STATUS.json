@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "roadmap": "GS-APPLABS-2026-12-07-R3",
-  "checkpoint": "NEXT-22",
+  "checkpoint": "NEXT-23",
   "as_of": "2026-12-10",
-  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred.",
+  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only.",
   "historical_checkpoint": {
     "partial": 67,
     "planned": 35,
@@ -23,11 +23,11 @@
   "dependency_count": 238,
   "counts": {
     "blocked_original_files": 1,
-    "partial": 82,
-    "planned": 20,
+    "partial": 84,
+    "planned": 18,
     "failed_ci": 1
   },
-  "weighted_percent": 39.42,
+  "weighted_percent": 40.38,
   "by_owner": {
     "governance": {
       "total": 9,
@@ -66,7 +66,7 @@
     },
     "Opsis": {
       "total": 29,
-      "partial": 24,
+      "partial": 26,
       "certified": 0
     },
     "OpsisMediaSuite": {
@@ -155,6 +155,12 @@
         "repo": "gs-applabs/gs-applabs",
         "ref": "48275446952",
         "scope": "Frozen six-product release metadata, source and digest audit; family-wide release contracts remain open."
+      },
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 26,
+        "scope": "Reconciliation only; no full acceptance inferred."
       }
     },
     {
@@ -186,6 +192,12 @@
         "repo": "gs-applabs/Kombos",
         "ref": "48465404322",
         "scope": "Exact-hash clean Windows E2E matrix and explicit physical limitations; common full QA policy not fully certified."
+      },
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 26,
+        "scope": "Reconciliation only; no full acceptance inferred."
       }
     },
     {
@@ -202,6 +214,12 @@
         "repo": "gs-applabs/gs-applabs",
         "ref": "334de64702aeb23f8421c8478d199a08519a8366",
         "scope": "Shared release preflight and updater standard merged, individual rollout and rollback still open."
+      },
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 3,
+        "scope": "Reconciliation only; no full acceptance inferred."
       }
     },
     {
@@ -333,7 +351,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 2,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS2-O03",
@@ -377,8 +401,19 @@
         "GS3-O24"
       ],
       "baseline_status": "planned",
-      "status": "planned",
-      "basis": "recovered_snapshot_only"
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+        "scope": "Published responsive search and command-history null-entry fix; exact history guard and regression forward-ported."
+      },
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 1,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS2-O07",
@@ -425,7 +460,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 9,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS2-O11",
@@ -435,8 +476,19 @@
         "GS3-O18"
       ],
       "baseline_status": "planned",
-      "status": "planned",
-      "basis": "recovered_snapshot_only"
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+        "scope": "Published weather sky precision, archive admission and conversion fixes; exact weather and media service deltas forwarded to 3750, CI pending."
+      },
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 8,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS2-O12",
@@ -457,7 +509,13 @@
       ],
       "baseline_status": "planned",
       "status": "planned",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 7,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS2-O14",
@@ -468,7 +526,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 38,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS2-O15",
@@ -479,7 +543,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 26,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS2-M01",
@@ -1139,7 +1209,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 1,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O18",
@@ -1150,7 +1226,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 5,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O19",
@@ -1160,7 +1242,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 5,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O20",
@@ -1171,7 +1259,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 2,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O21",
@@ -1184,7 +1278,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 8,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O22",
@@ -1246,7 +1346,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 25,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O25",
@@ -1273,7 +1379,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 27,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O27",
@@ -1284,7 +1396,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 2,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O28",
@@ -1299,7 +1417,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 9,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-O29",
@@ -1311,7 +1435,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "recovered_snapshot_only",
+      "release_delta": {
+        "version": "3.0.0.3625",
+        "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
+        "mapped_paths": 38,
+        "scope": "Reconciliation only; no full acceptance inferred."
+      }
     },
     {
       "id": "GS3-N06",
@@ -1528,5 +1658,22 @@
       "status": "planned",
       "basis": "recovered_snapshot_only"
     }
-  ]
+  ],
+  "previous_checkpoint": {
+    "checkpoint": "NEXT-22",
+    "counts": {
+      "blocked_original_files": 1,
+      "partial": 82,
+      "planned": 20,
+      "failed_ci": 1
+    },
+    "weighted_percent": 39.42
+  },
+  "release_delta": {
+    "file": "docs/roadmap/OPSIS-3625-DELTA.json",
+    "published_version": "3.0.0.3625",
+    "published_commit": "340465f088af108d43f6fa1c4c78e897d20a5083",
+    "development_commit": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+    "files": 117
+  }
 }
