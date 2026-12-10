@@ -3290,8 +3290,13 @@
         48538010323,
         48538010428
       ],
-      "status": "source committed; exact CI queued; no whole module or package verified",
-      "progress_credit": 0
+      "status": "All three exact CORE03 workflows PASS; headless core/installer/plugin compatibility only; physical and complete module acceptance open.",
+      "progress_credit": 0,
+      "verified_runs": [
+        48538010305,
+        48538010323,
+        48538010428
+      ]
     },
     "recovered_legacy_aliases": {
       "count": 21,
@@ -3311,52 +3316,55 @@
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
         "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
-        "status": "core passed; installer/plugin in progress",
+        "status": "all three exact workflows PASS",
         "ci": [
           48538010305,
-          48538010428,
-          48538010323
+          48538010323,
+          48538010428
         ]
       },
       {
         "repo": "gs-applabs/GearWin",
-        "branch": "dev/gearwin-7.3.0",
-        "head": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
-        "status": "five successful runs; certification in progress",
+        "branch": "fix/gearwin-7.3-responsiveness",
+        "head": "868018c1b7574490d9143612af4f146f0a06bab4",
+        "status": "focused failure: AccessibleNamesTests.EveryTabButtonAndMainWindowControlHasAnAccessibleName; parallel owner; frozen acceptance not touched",
         "ci": [
-          48533491564,
-          48533471626,
-          48533471548,
-          48533471690,
-          48533471615,
-          48533491744
+          48537386992
         ]
       },
       {
         "repo": "gs-applabs/Opsis.UI-public",
-        "branch": "candidate/ui-0.7.0",
-        "head": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
-        "status": "candidate CI passed; delivery branch has no push CI",
+        "branch": "candidate/wpf-0.6.1-net11",
+        "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+        "status": "frozen WPF candidate certification PASS; separate from 0.7.0",
         "ci": [
-          48502087703
+          48530352569
         ]
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
-        "branch": "master",
-        "head": "89b717245ac00768e2c3f6a05b9cfc10d16ca6d5",
-        "status": "CI passed",
+        "branch": "integration/collage-advanced-a3",
+        "head": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
+        "status": "seven recent CI pass, native strict real audio output gate failed; no bypass; diagnosis incomplete",
         "ci": [
-          48037404620
+          48498935292,
+          48498935283,
+          48498935209,
+          48498935206,
+          48498935202,
+          48498935182,
+          48498935172,
+          48498935295
         ]
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
-        "branch": "develop/031-giga1-reliability",
-        "head": "101558a1bf660328dc8c09620d63db4cd7d46dbc",
-        "status": "development branch CI passed; verify current compatibility before integration",
+        "branch": "main",
+        "head": "f405e945c65a1ee95b1dc9951aaea396f2dab391",
+        "status": "current main exact Windows build and installer PASS; distinct older dev branch retained",
         "ci": [
-          46410518050
+          48515779295,
+          48515779603
         ]
       },
       {
@@ -3370,12 +3378,12 @@
       },
       {
         "repo": "gs-applabs/Kombos",
-        "branch": "master",
-        "head": "4d703357ee2d1333ed7d147575bb89cc5c102257",
-        "status": "build passed; installer from-latest Windows 2022 failed",
+        "branch": "integration/opsis-wpf061-net11",
+        "head": "86cd53ecf8c101a5f6cd845d40d953e772048638",
+        "status": "source committed; exact CI in progress",
         "ci": [
-          48037439634,
-          48037439673
+          48539838251,
+          48539838340
         ]
       },
       {
@@ -3393,17 +3401,17 @@
       {
         "repo": "gs-applabs/EnfiaPro",
         "branch": "main",
-        "head": "703593203efbcc195d236fca6e43b782e0ac51e0",
-        "status": "corrected candidate in progress",
+        "head": "8eeaa8d5d989707c8886c80104ac144caf711ee8",
+        "status": "source committed; exact CI in progress",
         "ci": [
-          48539293612
+          48539968646
         ]
       },
       {
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
         "branch": "main",
         "head": "fb8c675170e5b6ba3251acacc274fce9e5d04ffc",
-        "status": "reader candidate in progress",
+        "status": "exact WPF CI PASS; full permitted production corpus open",
         "ci": [
           48539112042
         ]
@@ -3430,14 +3438,191 @@
         "ci": [
           48539112042
         ]
+      },
+      {
+        "id": "GS2-K03",
+        "repo": "gs-applabs/Kombos",
+        "branch": "integration/opsis-wpf061-net11",
+        "head": "86cd53ecf8c101a5f6cd845d40d953e772048638",
+        "scope": "Existing AnywhereBar cancels request on close, disposes owned CTS after completion, ignores late response, prevents duplicate submission/append, avoids raw exception text, closes before activating owner. Full shell lifecycle acceptance remains open.",
+        "ci": [
+          48539838251,
+          48539838340
+        ],
+        "status": "source committed; exact CI in progress",
+        "progress_credit": 0
+      },
+      {
+        "id": "GS2-E04",
+        "repo": "gs-applabs/EnfiaPro",
+        "branch": "main",
+        "head": "8eeaa8d5d989707c8886c80104ac144caf711ee8",
+        "scope": "Exact failed round-trip reproduced in CI 48539293612 (865 pass, 1 fail). ClosedXML 0.105.1 WorkbookPartWriter emits literal relative print-title rows; existing guard accepts only literal relative/absolute rows, still rejects arbitrary defined names, formulas and external references. Added repeated header regression fixture; no tax rules changed.",
+        "ci": [
+          48539968646
+        ],
+        "previous_failed_ci": 48539293612,
+        "status": "source committed; exact CI in progress",
+        "progress_credit": 0
       }
     ],
     "open": [
-      "Kombos installer upgrade failure: diagnose actual Windows 2022 from-latest job",
-      "Opsis.UI private master CI failed; reconcile ownership against public 0.7.0 before modifying, no duplicate library",
-      "ENFIA original failed CI logs unavailable; latest corrected candidate not certified",
-      "PGK full permitted production corpus acceptance not inferred from WPF CI"
+      "GearWin responsiveness accessibility regression under parallel owner; preserve frozen certification",
+      "Media Suite native strict audio output gate remains failed; no bypass",
+      "Kombos new AnywhereBar CI pending; full shell lifecycle unverified",
+      "ENFIA new print-title CI pending; preserve historical evidence separately",
+      "PGK full permitted production corpus acceptance not inferred from WPF CI",
+      "Original full R3 package requirements unavailable; no new weight credit"
     ],
-    "credit": "No new certified criteria or packages; source only, CI pending."
+    "credit": "CORE04: two real source commits; exact CI pending. No new whole operational criterion or original package credited.",
+    "history": [
+      {
+        "pass": "pre-CORE04",
+        "candidates": [
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
+            "status": "core passed; installer/plugin in progress",
+            "ci": [
+              48538010305,
+              48538010428,
+              48538010323
+            ]
+          },
+          {
+            "repo": "gs-applabs/GearWin",
+            "branch": "dev/gearwin-7.3.0",
+            "head": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+            "status": "five successful runs; certification in progress",
+            "ci": [
+              48533491564,
+              48533471626,
+              48533471548,
+              48533471690,
+              48533471615,
+              48533491744
+            ]
+          },
+          {
+            "repo": "gs-applabs/Opsis.UI-public",
+            "branch": "candidate/ui-0.7.0",
+            "head": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+            "status": "candidate CI passed; delivery branch has no push CI",
+            "ci": [
+              48502087703
+            ]
+          },
+          {
+            "repo": "gs-applabs/OpsisMediaSuite",
+            "branch": "master",
+            "head": "89b717245ac00768e2c3f6a05b9cfc10d16ca6d5",
+            "status": "CI passed",
+            "ci": [
+              48037404620
+            ]
+          },
+          {
+            "repo": "gs-applabs/OpsisNewsCrawler",
+            "branch": "develop/031-giga1-reliability",
+            "head": "101558a1bf660328dc8c09620d63db4cd7d46dbc",
+            "status": "development branch CI passed; verify current compatibility before integration",
+            "ci": [
+              46410518050
+            ]
+          },
+          {
+            "repo": "gs-applabs/san-shmera",
+            "branch": "release/2.0.0",
+            "head": "b34296bbf798bec98cddb85540207994719727a3",
+            "status": "2.0.0 candidate passed; no 1.x work",
+            "ci": [
+              48502458184
+            ]
+          },
+          {
+            "repo": "gs-applabs/Kombos",
+            "branch": "master",
+            "head": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+            "status": "build passed; installer from-latest Windows 2022 failed",
+            "ci": [
+              48037439634,
+              48037439673
+            ]
+          },
+          {
+            "repo": "gs-applabs/HELLENIKA",
+            "branch": "main",
+            "head": "7e8a9afdd9fae963f60111fe83667adc892c4e62",
+            "status": "four workflows passed; no independent editorial credit",
+            "ci": [
+              48494440683,
+              48494440680,
+              48494440645,
+              48494440669
+            ]
+          },
+          {
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "head": "703593203efbcc195d236fca6e43b782e0ac51e0",
+            "status": "corrected candidate in progress",
+            "ci": [
+              48539293612
+            ]
+          },
+          {
+            "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "branch": "main",
+            "head": "fb8c675170e5b6ba3251acacc274fce9e5d04ffc",
+            "status": "reader candidate in progress",
+            "ci": [
+              48539112042
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "id": "GS2-E04",
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "head": "703593203efbcc195d236fca6e43b782e0ac51e0",
+            "scope": "Data-only E9 XLSX admission with size/expanded/archive and worksheet bounds, active/external/formula rejection, three safety fixtures. First CI 865 passed, one failed on own exporter print-title range; scoped correction committed, new CI pending.",
+            "ci": [
+              48539293612
+            ],
+            "previous_failed_ci": 48538865587
+          },
+          {
+            "id": "GS3-L12",
+            "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "branch": "main",
+            "head": "fb8c675170e5b6ba3251acacc274fce9e5d04ffc",
+            "scope": "Bounded reader profile load/save, recover valid backup, refuse oversized overwrite, existing reader smoke fixture. Full corpus and final release acceptance remain separate.",
+            "ci": [
+              48539112042
+            ]
+          }
+        ],
+        "open": [
+          "Kombos installer upgrade failure: diagnose actual Windows 2022 from-latest job",
+          "Opsis.UI private master CI failed; reconcile ownership against public 0.7.0 before modifying, no duplicate library",
+          "ENFIA original failed CI logs unavailable; latest corrected candidate not certified",
+          "PGK full permitted production corpus acceptance not inferred from WPF CI"
+        ],
+        "credit": "No new certified criteria or packages; source only, CI pending."
+      }
+    ],
+    "latest_pass": "CORE-COMPLETION-04",
+    "exact_opsis_ci": {
+      "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
+      "runs": [
+        48538010305,
+        48538010323,
+        48538010428
+      ],
+      "conclusion": "success",
+      "scope": "All three exact CORE03 workflows PASS; headless core/installer/plugin compatibility only; physical and complete module acceptance open."
+    }
   }
 }

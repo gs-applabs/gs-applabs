@@ -1328,7 +1328,24 @@
         48538010323,
         48538010428
       ],
-      "status": "source committed; exact CI queued; no whole module or package verified",
+      "status": "All three exact CORE03 workflows PASS; headless core/installer/plugin compatibility only; physical and complete module acceptance open.",
+      "progress_credit": 0,
+      "verified_runs": [
+        48538010305,
+        48538010323,
+        48538010428
+      ]
+    },
+    {
+      "pass": "CORE-COMPLETION-04",
+      "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
+      "scope": "Exact CORE03 CI readback; multi-application implementation in existing owners Kombos and ENFIA; no OPSIS source modification in this pass.",
+      "runs": [
+        48538010305,
+        48538010323,
+        48538010428
+      ],
+      "status": "All three exact CORE03 workflows PASS; headless core/installer/plugin compatibility only; physical and complete module acceptance open.",
       "progress_credit": 0
     }
   ],
