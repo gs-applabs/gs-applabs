@@ -11,7 +11,17 @@
       "tests": 15,
       "docs": 5
     },
-    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger. ACC02 distinguishes re-assessed historical exact scoped CI from newly implemented criteria. An operational criteria-complete row does not certify the unrecovered original package. ACC03: candidate UI 0.7.0 is a development branch of canonical public source with stable ABI, not a second producer or release. Original R3 package certification still unavailable. Explicit 3645 stability transfer queued; criterion states/counts unchanged. ACC04: exact public 0.7 binary adopted in 3750 source only; WPF and standalone consumer release pins retained. Scope evidence includes successful individual CI steps where workflow remains pending. Original package definitions not recovered."
+    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger. ACC02 distinguishes re-assessed historical exact scoped CI from newly implemented criteria. An operational criteria-complete row does not certify the unrecovered original package. ACC03: candidate UI 0.7.0 is a development branch of canonical public source with stable ABI, not a second producer or release. Original R3 package certification still unavailable. Explicit 3645 stability transfer queued; criterion states/counts unchanged. ACC04: exact public 0.7 binary adopted in 3750 source only; WPF and standalone consumer release pins retained. Scope evidence includes successful individual CI steps where workflow remains pending. Original package definitions not recovered.",
+    "chronikologio": {
+      "repository": "gs-applabs/san-shmera",
+      "active_branch": "release/2.0.0",
+      "product_version": "2.0.0",
+      "plugin_abi": "1.0.0.0",
+      "policy": "Mandatory for every new session and every active development/compatibility check: resolve current branch HEAD, pin exact commit for CI, never use main, 1.x, alpha or latest public release as replacement. Historical evidence only. Drafts must not be automatically installed; exact certified published v2.0.0 only for production.",
+      "checked_source": "b34296bbf798bec98cddb85540207994719727a3",
+      "opsis_3645_enforcement": "d009295dc7f2ceb44353ad647128469e66cd3b46",
+      "status": "source enforcement committed; new CI and runtime pending; no progress credit"
+    }
   },
   "package_count": 104,
   "criterion_count": 312,

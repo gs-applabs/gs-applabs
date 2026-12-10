@@ -2639,5 +2639,15 @@
       "GS3-O27"
     ],
     "scope": "Concrete source changes only. No original full package or native acceptance certified; extended tests deferred by user."
+  },
+  "chronikologio_source_policy": {
+    "repository": "gs-applabs/san-shmera",
+    "active_branch": "release/2.0.0",
+    "product_version": "2.0.0",
+    "plugin_abi": "1.0.0.0",
+    "policy": "Mandatory for every new session and every active development/compatibility check: resolve current branch HEAD, pin exact commit for CI, never use main, 1.x, alpha or latest public release as replacement. Historical evidence only. Drafts must not be automatically installed; exact certified published v2.0.0 only for production.",
+    "checked_source": "b34296bbf798bec98cddb85540207994719727a3",
+    "opsis_3645_enforcement": "d009295dc7f2ceb44353ad647128469e66cd3b46",
+    "status": "source enforcement committed; new CI and runtime pending; no progress credit"
   }
 }
