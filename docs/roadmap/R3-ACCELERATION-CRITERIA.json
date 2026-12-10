@@ -682,15 +682,16 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "task": "Reconcile preview-only 250 ms full guard-check cadence, immediate runtime/session holds, final strict admission, single magnetic overlay render and timer exception cleanup; investigate AutoTile synchronous enumeration and Window Rules process access.",
         "acceptance": "No per-frame file reads; no native move when held; mixed DPI/monitor drag and tiling, frame-time trace and no competing window manager.",
-        "state": "partial_code_pending_ci",
+        "state": "scoped_ci_pass_physical_open",
         "evidence": "48499493846 pending at transfer",
         "target_commit": "48dafddac05300ca77ffd568a9c65c3a837faf17",
         "target_ci": [
-          48506680653,
-          48506680785,
-          48506680936
+          48507673389,
+          48507673497,
+          48507673503,
+          48507673481
         ],
-        "scope_completed": "Automatic AutoTile now consumes the existing background TaskWindowSnapshot; maximum age two seconds from scan start, PID/thread and visibility checked before mutation, failures do not commit signature, shared snapshot demand includes AutoTile. DeskZones prior improvements passed Core. Explicit manual preview still synchronous; mixed DPI and physical drag remain open."
+        "scope_completed": "Automatic AutoTile shared background snapshot and stale/identity checks passed exact 60189b2a Core, installer and plugin CI; 48dafdda Core passed. Manual path and physical mixed-DPI acceptance remain open."
       }
     },
     {
@@ -2496,12 +2497,13 @@
         "acceptance": "Exact paired 2022/2025 VM and physical AMD/mixed-DPI measurements, frame-time p95/p99 and dropped frames, UI latency, resource deltas and leak slopes; no inferred performance certification.",
         "state": "partial_code_pending_ci",
         "evidence": "source audit; physical measurements not yet available",
-        "target_commit": "48dafddac05300ca77ffd568a9c65c3a837faf17",
-        "scope_completed": "Prior wallpaper pointer and settle backpressure, WinApi process path reuse passed Core/installer/plugin CI. Display change debounce now discards obsolete timer callbacks and disposes completed timer; added source regression. Automatic AutoTile reuses shared snapshot. GPU/AMD frame-time, CPU/IO, GDI/USER/handle and long soak not certified.",
+        "target_commit": "6442aa8acb5c811e1f9de81d4293706d96f5b20f",
+        "scope_completed": "DeskStrip invalid layered surface retires its repaint timer; movement/size invalidation reschedules painting. Wallpaper audio rounding buffer reused. Existing paired resource audit enabled for develop with exact 837060b3 baseline and identical UiAudit and UiResourceAudit blobs; four VM jobs queued; historical 3600 harness mismatch retained as limitation. Physical AMD/GPU and frame-time not measured.",
         "target_ci": [
-          48506680653,
-          48506680785,
-          48506680936
+          48507673389,
+          48507673497,
+          48507673503,
+          48507673481
         ]
       }
     },
@@ -2949,14 +2951,16 @@
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "task": "Profile current shared audio capture, repaint cadence, device change and teardown; no duplicate capture engine.",
         "acceptance": "Physical audio/device-change and frame-time acceptance; no persistent GDI/handle growth.",
-        "state": "audit_pending",
+        "state": "partial_code_pending_ci",
         "evidence": "audit queue only",
-        "scope_completed": "Reviewed existing shared capture, FFT, device retry and release path; no new capture engine. Frame allocation and physical device/latency tests remain open.",
+        "scope_completed": "Wallpaper bridge reuses 24-band rounding buffer with unchanged shared FFT/capture owner. Full visualizer allocation and physical device/latency tests remain open.",
         "target_ci": [
-          48506680653,
-          48506680785,
-          48506680936
-        ]
+          48507673389,
+          48507673497,
+          48507673503,
+          48507673481
+        ],
+        "target_commit": "6442aa8acb5c811e1f9de81d4293706d96f5b20f"
       }
     },
     {
@@ -3049,11 +3053,12 @@
         "state": "partial_code_pending_ci",
         "evidence": "48498710770 PASS for 3645 only",
         "target_commit": "48dafddac05300ca77ffd568a9c65c3a837faf17",
-        "scope_completed": "Prior installer guidance passed exact Windows 2022/2025 upgrade CI; added pending guard JSON fixture to existing rollback, interrupted copy, upgrade and uninstall byte-tree preservation test. Latest matrix pending; no release promotion.",
+        "scope_completed": "60189b2a installer upgrade passed; 48dafdda Core passed, exact installer fixture for pending guard still running. No release promotion.",
         "target_ci": [
-          48506680653,
-          48506680785,
-          48506680936
+          48507673389,
+          48507673497,
+          48507673503,
+          48507673481
         ]
       }
     },
@@ -3684,9 +3689,9 @@
         "evidence": "48499493846 pending at transfer",
         "task": "Reconcile preview-only 250 ms full guard-check cadence, immediate runtime/session holds, final strict admission, single magnetic overlay render and timer exception cleanup; investigate AutoTile synchronous enumeration and Window Rules process access.",
         "accept": "No per-frame file reads; no native move when held; mixed DPI/monitor drag and tiling, frame-time trace and no competing window manager.",
-        "state": "partial_code_pending_ci",
+        "state": "scoped_ci_pass_physical_open",
         "target_commit": "48dafddac05300ca77ffd568a9c65c3a837faf17",
-        "scope_completed": "Automatic AutoTile now consumes the existing background TaskWindowSnapshot; maximum age two seconds from scan start, PID/thread and visibility checked before mutation, failures do not commit signature, shared snapshot demand includes AutoTile. DeskZones prior improvements passed Core. Explicit manual preview still synchronous; mixed DPI and physical drag remain open."
+        "scope_completed": "Automatic AutoTile shared background snapshot and stale/identity checks passed exact 60189b2a Core, installer and plugin CI; 48dafdda Core passed. Manual path and physical mixed-DPI acceptance remain open."
       },
       {
         "area": "System lag, stutter and resource budgets",
@@ -3695,8 +3700,8 @@
         "evidence": "source audit; physical measurements not yet available",
         "task": "Audit animated wallpapers/GPU, DeskStrip/Taskbar, Explorer/hooks, Crawler background work, widgets/timers, CPU idle, SSD I/O, memory/GDI/USER/handles and startup/shutdown using existing resource owner, paired baseline and soak harness. Preserve existing TaskWindowSnapshot and provider owners.",
         "accept": "Exact paired 2022/2025 VM and physical AMD/mixed-DPI measurements, frame-time p95/p99 and dropped frames, UI latency, resource deltas and leak slopes; no inferred performance certification.",
-        "target_commit": "48dafddac05300ca77ffd568a9c65c3a837faf17",
-        "scope_completed": "Prior wallpaper pointer and settle backpressure, WinApi process path reuse passed Core/installer/plugin CI. Display change debounce now discards obsolete timer callbacks and disposes completed timer; added source regression. Automatic AutoTile reuses shared snapshot. GPU/AMD frame-time, CPU/IO, GDI/USER/handle and long soak not certified.",
+        "target_commit": "6442aa8acb5c811e1f9de81d4293706d96f5b20f",
+        "scope_completed": "DeskStrip invalid layered surface retires its repaint timer; movement/size invalidation reschedules painting. Wallpaper audio rounding buffer reused. Existing paired resource audit enabled for develop with exact 837060b3 baseline and identical UiAudit and UiResourceAudit blobs; four VM jobs queued; historical 3600 harness mismatch retained as limitation. Physical AMD/GPU and frame-time not measured.",
         "state": "partial_code_pending_ci"
       },
       {
@@ -3706,8 +3711,9 @@
         "evidence": "audit queue only",
         "task": "Profile current shared audio capture, repaint cadence, device change and teardown; no duplicate capture engine.",
         "accept": "Physical audio/device-change and frame-time acceptance; no persistent GDI/handle growth.",
-        "scope_completed": "Reviewed existing shared capture, FFT, device retry and release path; no new capture engine. Frame allocation and physical device/latency tests remain open.",
-        "state": "audit_pending"
+        "scope_completed": "Wallpaper bridge reuses 24-band rounding buffer with unchanged shared FFT/capture owner. Full visualizer allocation and physical device/latency tests remain open.",
+        "state": "partial_code_pending_ci",
+        "target_commit": "6442aa8acb5c811e1f9de81d4293706d96f5b20f"
       },
       {
         "area": "Installer preservation",
@@ -3717,15 +3723,16 @@
         "task": "Reconcile existing guard-state preservation regression, finish-page guidance and exact installer identity with 3750 installer; preserve Spectrum intro, explicit consent and approved dependency contract.",
         "accept": "Upgrade existing profile without altering approval or settings; explicit compatibility hold, correct payload and rollback; exact 3750 CI.",
         "target_commit": "48dafddac05300ca77ffd568a9c65c3a837faf17",
-        "scope_completed": "Prior installer guidance passed exact Windows 2022/2025 upgrade CI; added pending guard JSON fixture to existing rollback, interrupted copy, upgrade and uninstall byte-tree preservation test. Latest matrix pending; no release promotion.",
+        "scope_completed": "60189b2a installer upgrade passed; 48dafdda Core passed, exact installer fixture for pending guard still running. No release promotion.",
         "state": "partial_code_pending_ci"
       }
     ],
-    "latest_target_commit": "48dafddac05300ca77ffd568a9c65c3a837faf17",
+    "latest_target_commit": "6442aa8acb5c811e1f9de81d4293706d96f5b20f",
     "target_ci": [
-      48506680653,
-      48506680785,
-      48506680936
+      48507673389,
+      48507673497,
+      48507673503,
+      48507673481
     ],
     "maintenance_performance_ci": {
       "id": 48499493846,
@@ -3766,6 +3773,28 @@
         "conclusion": "success"
       }
     ],
-    "prior_verified_head": "837060b3cadba4663f6c83dd85798ad23bcd24df"
+    "prior_verified_head": "837060b3cadba4663f6c83dd85798ad23bcd24df",
+    "resource_comparison": {
+      "baseline": "837060b3cadba4663f6c83dd85798ad23bcd24df",
+      "candidate": "6442aa8acb5c811e1f9de81d4293706d96f5b20f",
+      "run": 48507673503,
+      "status": "queued",
+      "matrix": [
+        "windows-2022 baseline-first",
+        "windows-2022 candidate-first",
+        "windows-2025 baseline-first",
+        "windows-2025 candidate-first"
+      ],
+      "cycles": 6,
+      "soak_minutes": 8,
+      "identical_harness": true,
+      "scope": "host and tracked WebView2; not physical GPU certification"
+    },
+    "additional_verified_ci": [
+      48506490881,
+      48506490867,
+      48506490858,
+      48506680785
+    ]
   }
 }
