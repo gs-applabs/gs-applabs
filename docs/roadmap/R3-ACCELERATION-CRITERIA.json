@@ -627,13 +627,13 @@
       },
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "note": "DeskStrip: create/edit/rename/delete launch groups and reorder selected apps; collision rejection, group cap and existing ordered launch owner. Widget catalog search and source filter, validated layout duplication.",
+        "commit": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "note": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import.",
         "ci": [
-          48529949059,
-          48529948983,
-          48529949058
+          48533481780,
+          48533481821,
+          48533481737
         ],
         "status": "source_only_pending_ci"
       },
@@ -647,6 +647,18 @@
             48527526116,
             48527526141,
             48527526389
+          ],
+          "status": "source_only_pending_ci"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "note": "DeskStrip: create/edit/rename/delete launch groups and reorder selected apps; collision rejection, group cap and existing ordered launch owner. Widget catalog search and source filter, validated layout duplication.",
+          "ci": [
+            48529949059,
+            48529948983,
+            48529949058
           ],
           "status": "source_only_pending_ci"
         }
@@ -821,13 +833,13 @@
       },
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "note": "DeskContainers: find next by title across existing workspace list and canvas, keyboard Enter, direct rename via existing host.",
+        "commit": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "note": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview.",
         "ci": [
-          48529949059,
-          48529948983,
-          48529949058
+          48533481780,
+          48533481821,
+          48533481737
         ],
         "status": "source_only_pending_ci"
       },
@@ -841,6 +853,18 @@
             48527526116,
             48527526141,
             48527526389
+          ],
+          "status": "source_only_pending_ci"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "note": "DeskContainers: find next by title across existing workspace list and canvas, keyboard Enter, direct rename via existing host.",
+          "ci": [
+            48529949059,
+            48529948983,
+            48529949058
           ],
           "status": "source_only_pending_ci"
         }
@@ -893,13 +917,13 @@
       },
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "94972fa1bcf46e13acc580093789f76a9196e161",
-        "head": "94972fa1bcf46e13acc580093789f76a9196e161",
-        "note": "Automation Studio: selected weekdays bitmask and UI, backward-compatible default, portable JSON export and reviewed disabled-only import with fresh IDs, size/count and path checks; existing scheduler and action owner retained.",
+        "commit": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "note": "Workspace profiles: copy saved metadata, explicit replace/delete with recovery snapshot, reserved profile protection and scheduled activation via existing scheduler and profile transaction. Cross-trigger conflict policy and runtime acceptance open.",
         "ci": [
-          48531425683,
-          48531425679,
-          48531425569
+          48533481780,
+          48533481821,
+          48533481737
         ],
         "status": "source_only_pending_ci"
       },
@@ -913,6 +937,18 @@
             48527526116,
             48527526141,
             48527526389
+          ],
+          "status": "source_only_pending_ci"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "94972fa1bcf46e13acc580093789f76a9196e161",
+          "head": "94972fa1bcf46e13acc580093789f76a9196e161",
+          "note": "Automation Studio: selected weekdays bitmask and UI, backward-compatible default, portable JSON export and reviewed disabled-only import with fresh IDs, size/count and path checks; existing scheduler and action owner retained.",
+          "ci": [
+            48531425683,
+            48531425679,
+            48531425569
           ],
           "status": "source_only_pending_ci"
         }
@@ -3265,16 +3301,30 @@
       },
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "note": "Audio Visualizer: copy active palette to selected other preset in a single existing controller update without changing current preset or audio input.",
+        "commit": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "note": "Portable visualizer style: strict schema and bounded JSON, preset/palette/size/position review, atomic persistence; retains current display, input consent, enabled and privacy settings.",
         "ci": [
-          48529949059,
-          48529948983,
-          48529949058
+          48533481780,
+          48533481821,
+          48533481737
         ],
         "status": "source_only_pending_ci"
-      }
+      },
+      "mass_implementation_evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "note": "Audio Visualizer: copy active palette to selected other preset in a single existing controller update without changing current preset or audio input.",
+          "ci": [
+            48529949059,
+            48529948983,
+            48529949058
+          ],
+          "status": "source_only_pending_ci"
+        }
+      ]
     },
     {
       "id": "GS3-O28",
@@ -4136,37 +4186,46 @@
     "scope": "Concrete source changes only. No original full package or native acceptance certified; extended tests deferred by user."
   },
   "opsis_mass_implementation": {
-    "head": "94972fa1bcf46e13acc580093789f76a9196e161",
+    "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
     "branch": "develop/3.6.0.3750",
     "commits": [
-      "a1cd147e898e98f3ea346be5234556d92ed20913",
-      "94972fa1bcf46e13acc580093789f76a9196e161"
+      "e87c6a37f45b394ad78d18f44773f24586a95daf",
+      "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0"
     ],
     "packages": [
       "GS2-O08",
-      "GS2-O11",
-      "GS3-O24"
+      "GS2-O04",
+      "GS2-O07",
+      "GS3-O27"
     ],
     "changes": [
       {
         "id": "GS2-O08",
-        "scope": "Automation Studio: selected weekdays bitmask and UI, backward-compatible default, portable JSON export and reviewed disabled-only import with fresh IDs, size/count and path checks; existing scheduler and action owner retained."
+        "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+        "scope": "Workspace profiles: copy saved metadata, explicit replace/delete with recovery snapshot, reserved profile protection and scheduled activation via existing scheduler and profile transaction. Cross-trigger conflict policy and runtime acceptance open."
       },
       {
-        "id": "GS2-O11",
-        "scope": "Weather Scene Composer: complete editor for all existing scene fields; load, update with recovery snapshot, save new, validated portable JSON review and export; existing Weather renderer unchanged."
+        "id": "GS2-O04",
+        "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+        "scope": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import."
       },
       {
-        "id": "GS3-O24",
-        "scope": "Scene editor and automation review UI wired to existing validation and persistence; native DPI/accessibility acceptance not yet tested."
+        "id": "GS2-O07",
+        "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "scope": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview."
+      },
+      {
+        "id": "GS3-O27",
+        "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "scope": "Portable visualizer style: strict schema and bounded JSON, preset/palette/size/position review, atomic persistence; retains current display, input consent, enabled and privacy settings."
       }
     ],
     "ci": [
-      48531425683,
-      48531425679,
-      48531425569
+      48533481780,
+      48533481821,
+      48533481737
     ],
-    "scope": "ULTRA implementation: scene editor and automation portable library source changes. Previous candidate 3/3 CI succeeded. No complete original package or additional criterion verified; final native tests deferred; 3.0 excluded."
+    "scope": "ULTRA II: 10 existing source files changed; prior exact candidate CI passed. New candidate CI pending; no full original package certified. DeskContainers, DeskZones, DeskStrip and Appearance unchanged this pass; native tests deferred; 3.0 excluded."
   },
   "opsis_mass_implementation_history": [
     {
@@ -4264,6 +4323,45 @@
         48529949059,
         48529949058,
         48529948983
+      ]
+    },
+    {
+      "head": "94972fa1bcf46e13acc580093789f76a9196e161",
+      "branch": "develop/3.6.0.3750",
+      "commits": [
+        "a1cd147e898e98f3ea346be5234556d92ed20913",
+        "94972fa1bcf46e13acc580093789f76a9196e161"
+      ],
+      "packages": [
+        "GS2-O08",
+        "GS2-O11",
+        "GS3-O24"
+      ],
+      "changes": [
+        {
+          "id": "GS2-O08",
+          "scope": "Automation Studio: selected weekdays bitmask and UI, backward-compatible default, portable JSON export and reviewed disabled-only import with fresh IDs, size/count and path checks; existing scheduler and action owner retained."
+        },
+        {
+          "id": "GS2-O11",
+          "scope": "Weather Scene Composer: complete editor for all existing scene fields; load, update with recovery snapshot, save new, validated portable JSON review and export; existing Weather renderer unchanged."
+        },
+        {
+          "id": "GS3-O24",
+          "scope": "Scene editor and automation review UI wired to existing validation and persistence; native DPI/accessibility acceptance not yet tested."
+        }
+      ],
+      "ci": [
+        48531425683,
+        48531425679,
+        48531425569
+      ],
+      "scope": "ULTRA implementation: scene editor and automation portable library source changes. Previous candidate 3/3 CI succeeded. No complete original package or additional criterion verified; final native tests deferred; 3.0 excluded.",
+      "ci_status": "All three exact candidate workflows succeeded",
+      "verified_runs": [
+        48531425679,
+        48531425683,
+        48531425569
       ]
     }
   ],
