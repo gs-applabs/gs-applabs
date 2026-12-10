@@ -698,7 +698,7 @@
       "evidence": {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "ref": "0211aeae97ecd9612c1621e9eff3c84e3c479646",
-        "scope": "Shared provider-wide request limits across parallel refresh and manual tests, first-failure age; exact build/test CI 48493779912 PASS. Installer CI pending; live provider cadence open."
+        "scope": "Shared provider-wide request limits across parallel refresh and manual tests, first-failure age; exact build/test CI 48493779912 PASS. Installer CI pending; live provider cadence open. Exact installer E2E 48493779856 also PASS."
       },
       "evidence_history": [
         {
@@ -889,7 +889,7 @@
       "evidence": {
         "repo": "gs-applabs/Kombos",
         "ref": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
-        "scope": "Strict HTTP and message admission, redacted provider failures. Actual 48493517251 failed one MIME parameter test; corrected without deleting assertion. Exact new CI pending."
+        "scope": "Strict HTTP and message admission, redacted provider failures. Actual 48493517251 failed one MIME parameter test; corrected without deleting assertion. Exact new CI pending. Corrected exact 48494199521 and 48494199548 PASS."
       },
       "evidence_history": [
         {
@@ -912,7 +912,7 @@
       "evidence": {
         "repo": "gs-applabs/Kombos",
         "ref": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
-        "scope": "Gateway restart, bounded cancellation and no fallback after successful paid response; exact current CI pending."
+        "scope": "Gateway restart, bounded cancellation and no fallback after successful paid response; exact current CI pending. Corrected exact 48494199521 and 48494199548 PASS; specific cancellation/provider-failure acceptance remains open."
       },
       "evidence_history": [
         {
@@ -1277,7 +1277,7 @@
       "evidence": {
         "repo": "gs-applabs/Opsis",
         "ref": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
-        "scope": "Existing CoreStartupScope rejects duplicate owner registration and compensates once; focused regression added. Exact CI pending."
+        "scope": "Existing CoreStartupScope rejects duplicate owner registration and compensates once; focused regression added. Exact CI pending. Exact 48493964202 PASS."
       }
     },
     {
@@ -1318,7 +1318,7 @@
       "evidence": {
         "repo": "gs-applabs/Opsis",
         "ref": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
-        "scope": "Existing ResourceEvidence treats nonfinite/out-of-range limits and invalid margin as unknown instead of calm. Exact CI pending."
+        "scope": "Existing ResourceEvidence treats nonfinite/out-of-range limits and invalid margin as unknown instead of calm. Exact CI pending. Exact 48493964202 PASS."
       }
     },
     {
@@ -1635,7 +1635,7 @@
       "evidence": {
         "repo": "gs-applabs/Opsis",
         "ref": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
-        "scope": "Actual prior installer CI 48492191352 and 48492191308 Windows 2025 failed stale intro.webm check; exact guard fixed to shipped MP4; compatibility prior 48492191248 PASS. Current CI pending."
+        "scope": "Actual prior installer CI 48492191352 and 48492191308 Windows 2025 failed stale intro.webm check; exact guard fixed to shipped MP4; compatibility prior 48492191248 PASS. Current CI pending. Exact core and actual installer upgrade 48493964202/48493964147 PASS; Windows 2022/2025."
       }
     },
     {
@@ -1813,7 +1813,7 @@
       "evidence": {
         "repo": "gs-applabs/HELLENIKA",
         "ref": "7e8a9afdd9fae963f60111fe83667adc892c4e62",
-        "scope": "Bounded local profile load and stale-write prevention in existing ReaderStateStore; no corpus changes, exact CI pending."
+        "scope": "Bounded local profile load and stale-write prevention in existing ReaderStateStore; no corpus changes, exact CI pending. Exact WPF 48494440680 and reader safety step PASS; full corpus and installer pending."
       },
       "evidence_history": [
         {
@@ -1940,12 +1940,139 @@
     "ledger": "docs/roadmap/R3-ACCELERATION-CRITERIA.json",
     "counts": {
       "unassessed": 300,
-      "verified": 3,
-      "implemented": 9
+      "verified": 8,
+      "implemented": 4
     },
     "criterion_count": 312,
     "original_scope_recovered": false,
     "opsis_branch": "develop/3.6.0.3750",
-    "maintenance_policy": "Do not inspect or reconcile 3.0 unless owner explicitly requests."
+    "maintenance_policy": "Do not inspect or reconcile 3.0 unless owner explicitly requests.",
+    "verified_by_owner": {
+      "governance": {
+        "total": 27,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 27
+      },
+      "Opsis.UI": {
+        "total": 12,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 12
+      },
+      "GearWin": {
+        "total": 18,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 18
+      },
+      "Kombos": {
+        "total": 18,
+        "verified": 1,
+        "implemented": 4,
+        "unassessed": 13
+      },
+      "EnfiaPro": {
+        "total": 24,
+        "verified": 1,
+        "implemented": 0,
+        "unassessed": 23
+      },
+      "Pagkosmia-Logotechnia-App": {
+        "total": 21,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 21
+      },
+      "Opsis.UI-public": {
+        "total": 6,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 6
+      },
+      "Opsis": {
+        "total": 87,
+        "verified": 3,
+        "implemented": 0,
+        "unassessed": 84
+      },
+      "OpsisMediaSuite": {
+        "total": 24,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 24
+      },
+      "OpsisNewsCrawler": {
+        "total": 21,
+        "verified": 2,
+        "implemented": 0,
+        "unassessed": 19
+      },
+      "san-shmera": {
+        "total": 18,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 18
+      },
+      "HELLENIKA": {
+        "total": 18,
+        "verified": 1,
+        "implemented": 0,
+        "unassessed": 17
+      },
+      "gs-applabs": {
+        "total": 9,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 9
+      },
+      "OpsisAppearance": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      },
+      "OpsisMediaPlayerPro": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      },
+      "-": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      }
+    },
+    "ci_snapshot": {
+      "opsis": {
+        "core": 48493964202,
+        "upgrade": 48493964147,
+        "compatibility": 48493964103,
+        "compatibility_status": "in_progress"
+      },
+      "kombos": {
+        "build": 48494199521,
+        "installer": 48494199548,
+        "result": "success"
+      },
+      "crawler": {
+        "build": 48493779912,
+        "installer": 48493779856,
+        "result": "success"
+      },
+      "enfia": {
+        "acceptance": 48493611330,
+        "ci": 48493611336,
+        "result": "success"
+      },
+      "hellenika": {
+        "wpf": 48494440680,
+        "source": 48494440683,
+        "result": "success",
+        "other_gates": "in_progress"
+      }
+    }
   }
 }

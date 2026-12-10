@@ -17,8 +17,8 @@
   "criterion_count": 312,
   "counts": {
     "unassessed": 300,
-    "verified": 3,
-    "implemented": 9
+    "verified": 8,
+    "implemented": 4
   },
   "packages": [
     {
@@ -1067,7 +1067,8 @@
           "repo": "gs-applabs/OpsisNewsCrawler",
           "commit": "0211aeae97ecd9612c1621e9eff3c84e3c479646",
           "runs": [
-            48493779912
+            48493779912,
+            48493779856
           ],
           "note": "Shared provider budget regression passed; host stripe collisions may throttle unrelated hosts conservatively."
         },
@@ -1426,10 +1427,14 @@
         {
           "id": "GS2-K01.2",
           "title": "Reject malformed HTTP content and message payloads",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Kombos",
           "commit": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
-          "note": "Strict JSON and media parameter admission; exact CI pending."
+          "note": "Exact corrected strict MIME and JSON tests PASS; installed candidate E2E PASS.",
+          "runs": [
+            48494199521,
+            48494199548
+          ]
         },
         {
           "id": "GS2-K01.3",
@@ -1458,7 +1463,7 @@
           "state": "implemented",
           "repo": "gs-applabs/Kombos",
           "commit": "33ae7bc1e77cb68adf716a010eb8f93fe0c0f790",
-          "note": "Bounded request lifetime and restart fixture; latest corrected CI pending."
+          "note": "Bounded request lifetime and restart fixture; latest corrected CI pending. Latest exact Windows tests and installer pass; direct cancellation timeout fixture still required."
         },
         {
           "id": "GS2-K02.2",
@@ -2122,10 +2127,13 @@
         {
           "id": "GS3-O16.1",
           "title": "Reject duplicate lifecycle owner registration and rollback once",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Opsis",
           "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
-          "note": "Duplicate owner regression added, exact CI pending."
+          "note": "Exact foundation 2022 and 2025 PASS, duplicate owner rollback regression.",
+          "runs": [
+            48493964202
+          ]
         },
         {
           "id": "GS3-O16.2",
@@ -2182,10 +2190,13 @@
         {
           "id": "GS3-O18.1",
           "title": "Reject malformed resource configuration without releasing safety hold",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Opsis",
           "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
-          "note": "Invalid threshold and margin regression added, exact CI pending."
+          "note": "Exact foundation 2022 and 2025 PASS, invalid threshold and margin regression.",
+          "runs": [
+            48493964202
+          ]
         },
         {
           "id": "GS3-O18.2",
@@ -2562,10 +2573,14 @@
         {
           "id": "GS3-O29.1",
           "title": "Verify installer resource identity and exact MP4 asset compile gate",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Opsis",
           "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
-          "note": "Actual previous compiler failed on intro.webm; guard corrected, exact CI pending."
+          "note": "Exact installer compiler and actual upgrade matrix PASS on both Windows runners.",
+          "runs": [
+            48493964202,
+            48493964147
+          ]
         },
         {
           "id": "GS3-O29.2",
@@ -2907,10 +2922,13 @@
         {
           "id": "GS3-L10.1",
           "title": "Protect reader profile against stale overwrites and oversized input",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/HELLENIKA",
           "commit": "7e8a9afdd9fae963f60111fe83667adc892c4e62",
-          "note": "Stale instance and oversize fixtures added; exact CI pending."
+          "note": "Exact WPF CI PASS, Reader profile safety tests step PASS; broader real corpus and installer gates remain separate.",
+          "runs": [
+            48494440680
+          ]
         },
         {
           "id": "GS3-L10.2",
@@ -3007,5 +3025,103 @@
         }
       ]
     }
-  ]
+  ],
+  "verified_by_owner": {
+    "governance": {
+      "total": 27,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 27
+    },
+    "Opsis.UI": {
+      "total": 12,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 12
+    },
+    "GearWin": {
+      "total": 18,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 18
+    },
+    "Kombos": {
+      "total": 18,
+      "verified": 1,
+      "implemented": 4,
+      "unassessed": 13
+    },
+    "EnfiaPro": {
+      "total": 24,
+      "verified": 1,
+      "implemented": 0,
+      "unassessed": 23
+    },
+    "Pagkosmia-Logotechnia-App": {
+      "total": 21,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 21
+    },
+    "Opsis.UI-public": {
+      "total": 6,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 6
+    },
+    "Opsis": {
+      "total": 87,
+      "verified": 3,
+      "implemented": 0,
+      "unassessed": 84
+    },
+    "OpsisMediaSuite": {
+      "total": 24,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 24
+    },
+    "OpsisNewsCrawler": {
+      "total": 21,
+      "verified": 2,
+      "implemented": 0,
+      "unassessed": 19
+    },
+    "san-shmera": {
+      "total": 18,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 18
+    },
+    "HELLENIKA": {
+      "total": 18,
+      "verified": 1,
+      "implemented": 0,
+      "unassessed": 17
+    },
+    "gs-applabs": {
+      "total": 9,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 9
+    },
+    "OpsisAppearance": {
+      "total": 3,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 3
+    },
+    "OpsisMediaPlayerPro": {
+      "total": 3,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 3
+    },
+    "-": {
+      "total": 3,
+      "verified": 0,
+      "implemented": 0,
+      "unassessed": 3
+    }
+  }
 }
