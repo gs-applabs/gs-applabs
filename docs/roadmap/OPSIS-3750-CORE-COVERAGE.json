@@ -360,6 +360,22 @@
           ],
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "explorer.advanced",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "19ca3efc95d581fcbc3d9f9f4e8aa2aa5c408a14",
+          "scope": "Existing Explorer session editor appends a saved session to current review list, preserves order and checked status, deduplicates case-insensitively, rejects invalid local folder syntax and >64 entries before mutation; explicit save or restore remains separate. Three smoke assertions.",
+          "ci": [
+            48543940214,
+            48543940255,
+            48543940282
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-06"
         }
       ],
       "scoped_implementation_history": [
@@ -980,6 +996,22 @@
           ],
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "19ca3efc95d581fcbc3d9f9f4e8aa2aa5c408a14",
+          "scope": "Existing Rainmeter data-only constant Calc imports literal user-defined variables through existing expansion allowlist and bounded integer parser. No dynamic evaluation or new engine; smoke assertion.",
+          "ci": [
+            48543940214,
+            48543940255,
+            48543940282
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-06"
         }
       ],
       "latest_scoped_implementation": {
@@ -1346,6 +1378,49 @@
         48538010428
       ],
       "status": "All three exact CORE03 workflows PASS; headless core/installer/plugin compatibility only; physical and complete module acceptance open.",
+      "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-06",
+      "head": "19ca3efc95d581fcbc3d9f9f4e8aa2aa5c408a14",
+      "changes": [
+        {
+          "id": "GS2-O04",
+          "module": "explorer.advanced",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "19ca3efc95d581fcbc3d9f9f4e8aa2aa5c408a14",
+          "scope": "Existing Explorer session editor appends a saved session to current review list, preserves order and checked status, deduplicates case-insensitively, rejects invalid local folder syntax and >64 entries before mutation; explicit save or restore remains separate. Three smoke assertions.",
+          "ci": [
+            48543940214,
+            48543940255,
+            48543940282
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "19ca3efc95d581fcbc3d9f9f4e8aa2aa5c408a14",
+          "scope": "Existing Rainmeter data-only constant Calc imports literal user-defined variables through existing expansion allowlist and bounded integer parser. No dynamic evaluation or new engine; smoke assertion.",
+          "ci": [
+            48543940214,
+            48543940255,
+            48543940282
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        }
+      ],
+      "runs": [
+        48543940214,
+        48543940255,
+        48543940282
+      ],
+      "status": "exact CI in progress; no full module credit",
       "progress_credit": 0
     }
   ],
