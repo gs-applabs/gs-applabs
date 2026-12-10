@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "roadmap": "GS-APPLABS-2026-12-07-R3",
-  "checkpoint": "ACC03",
+  "checkpoint": "ACC04",
   "as_of": "2026-12-10",
-  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only. NEXT-24 adds narrow explicit legacy registry cleanup within existing recovery owner, UI access, and further 3625 control reconciliation. No new IDs or full certifications. NEXT-25 expands legacy registry safety, reconciles historical locale/help source and authenticates PGK base archives before extraction. No new IDs or full acceptance claimed. NEXT-26 verifies prior scoped CI and records new 3630 candidate separately; targeted container/nav code pending; no full certifications. NEXT-27 adds current-only Crawler admission, integrated family/About/Settings activation, scoped approval and existing-profile regression; prior 3750 CI passed, new CI pending; no full certifications. NEXT-28 verifies exact prior core, upgrade and hosted Crawler regression; aligns updater/maintenance with host admission and reconciles exact 3625 MP4 as soundtrack in Spectrum-only automatic interactive setup intro. Current exact gates pending, no full certifications. ACC01: 3.0 entirely excluded from execution; new operational criterion ledger, original requirements still unavailable. Scoped verified code on ENFIA and Crawler; further exact CI pending. No historical percentages reweighted. ACC02: code across 5 priority applications plus Kombos; native and installer evidence re-assessed, original scope missing. No automatic 3.0 checks or reconciliation. ACC03: actual code/tests in seven active applications and shared library. Prior ACC02 workflows all pass; exact UI 0.7 candidate source/renderer staged, consumer gate corrected; no 3.0 inspection or reconciliation. User-authorized 3645 stability delta mapped to seven existing Opsis packages; documentation only, no progress credited or automatic maintenance execution.",
+  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only. NEXT-24 adds narrow explicit legacy registry cleanup within existing recovery owner, UI access, and further 3625 control reconciliation. No new IDs or full certifications. NEXT-25 expands legacy registry safety, reconciles historical locale/help source and authenticates PGK base archives before extraction. No new IDs or full acceptance claimed. NEXT-26 verifies prior scoped CI and records new 3630 candidate separately; targeted container/nav code pending; no full certifications. NEXT-27 adds current-only Crawler admission, integrated family/About/Settings activation, scoped approval and existing-profile regression; prior 3750 CI passed, new CI pending; no full certifications. NEXT-28 verifies exact prior core, upgrade and hosted Crawler regression; aligns updater/maintenance with host admission and reconciles exact 3625 MP4 as soundtrack in Spectrum-only automatic interactive setup intro. Current exact gates pending, no full certifications. ACC01: 3.0 entirely excluded from execution; new operational criterion ledger, original requirements still unavailable. Scoped verified code on ENFIA and Crawler; further exact CI pending. No historical percentages reweighted. ACC02: code across 5 priority applications plus Kombos; native and installer evidence re-assessed, original scope missing. No automatic 3.0 checks or reconciliation. ACC03: actual code/tests in seven active applications and shared library. Prior ACC02 workflows all pass; exact UI 0.7 candidate source/renderer staged, consumer gate corrected; no 3.0 inspection or reconciliation. User-authorized 3645 stability delta mapped to seven existing Opsis packages; documentation only, no progress credited or automatic maintenance execution. ACC04: exact certified public UI 0.7 candidate delivered and pinned only to 3750 development, native/managed producer evidence and actual host step verified; first duplicate-local smoke compilation fixed, current exact workflows pending. Independent ENFIA, Chronikologio, Kombos and module core changes. No 3.0 branch inspection, mutation or automatic reconciliation.",
   "historical_checkpoint": {
     "partial": 67,
     "planned": 35,
@@ -341,7 +341,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "scoped_evidence",
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "365eedb13425c9780126cb254bd2628887f9187b",
+        "scope": "Existing canonical catalog kept; duplicate JSON properties rejected and independent Safe Mode reduction allowed. Full mapping of all module IDs to actual runtime owners still open. First test compile failure duplicate local corrected without removing assertion; current CI pending."
+      }
     },
     {
       "id": "GS2-O02",
@@ -496,12 +502,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
           "scope": "Known Crawler identity, version and ABI validation before admission, current owner prevents duplicate, SDK2 worker contract preserved; CI pending."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "940bdbb2b312cabbc39f53a6f487d18cda72258a",
+          "scope": "Prior fe0ce509 hosted Crawler/Chronikologio compatibility job passed; official updater and staged local replacement now share current-only admission. New regression and exact CI pending."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "940bdbb2b312cabbc39f53a6f487d18cda72258a",
-        "scope": "Prior fe0ce509 hosted Crawler/Chronikologio compatibility job passed; official updater and staged local replacement now share current-only admission. New regression and exact CI pending."
+        "ref": "de23a066f1c5746f5110bcd5caac38e12845bd5a",
+        "scope": "Exact host and both plugin assembly identities, product admission and shared hash checks, invalid/duplicate Crawler fixtures and real loader passed. Latest full CI in progress. Exact core actual SDK2 worker protocol/lifecycle and real plugin host approval/load passed. Scoped trust fixtures and distinct provider ownership verified; 0.7 current rerun separate. Exact supported provider matrix and live four-app coexistence PASS; 0.7 candidate test on pinned development providers separately PASS. Not all latest standalone releases or physical hardware."
       }
     },
     {
@@ -801,14 +812,19 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/san-shmera",
-        "ref": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
-        "scope": "Exact final Core suite includes personal and advanced ICS import recurrence and exception tests. Exact Core suite includes full ICS export/read round-trip and combined backup merge tests."
+        "ref": "b34296bbf798bec98cddb85540207994719727a3",
+        "scope": "Exact core and plugin test step passed in job 148999871559: canonical wire payload compared to both regional stores and both languages for 366 dates, with UTF8 bound. Remaining installer job still running; independent historical source rights not certified."
       },
       "evidence_history": [
         {
           "repo": "gs-applabs/san-shmera",
           "ref": "48459096225",
           "scope": "Focused ICS regression passed; canonical feed and personal-model completeness not established."
+        },
+        {
+          "repo": "gs-applabs/san-shmera",
+          "ref": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
+          "scope": "Exact final Core suite includes personal and advanced ICS import recurrence and exception tests. Exact Core suite includes full ICS export/read round-trip and combined backup merge tests."
         }
       ]
     },
@@ -842,9 +858,16 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/san-shmera",
-        "ref": "48463163605",
-        "scope": "Merged 2.0 actual Hybrid-31 candidate/plugin and installer upgrade passed; no release promotion."
-      }
+        "ref": "478603493fde3811668ad9ab3073ea3576fa5a57",
+        "scope": "Exact final 2.0 candidate passed existing plugin package and standalone WPF candidate workflow; draft publication skipped."
+      },
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/san-shmera",
+          "ref": "48463163605",
+          "scope": "Merged 2.0 actual Hybrid-31 candidate/plugin and installer upgrade passed; no release promotion."
+        }
+      ]
     },
     {
       "id": "GS2-W01",
@@ -884,14 +907,19 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/GearWin",
-        "ref": "7152b619dcf77a7ef128fafa36e463131d03c3a0",
-        "scope": "Parallel owner exact UI sweep Windows 2022/2025 and focused checks PASS; endurance and some separate native gates skipped."
+        "ref": "bfb5ff66a8501ad144a1211f93ac87783e4c55a8",
+        "scope": "Parallel active development owner's focused checks PASS; no frozen release or competing branch edited by ACC04."
       },
       "evidence_history": [
         {
           "repo": "gs-applabs/GearWin",
           "ref": "48306371341",
           "scope": "Focused maintenance regression at frozen 7.1.0.2 candidate; complete closure queue not established."
+        },
+        {
+          "repo": "gs-applabs/GearWin",
+          "ref": "7152b619dcf77a7ef128fafa36e463131d03c3a0",
+          "scope": "Parallel owner exact UI sweep Windows 2022/2025 and focused checks PASS; endurance and some separate native gates skipped."
         }
       ]
     },
@@ -966,8 +994,8 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Kombos",
-        "ref": "807482a259f6de0f48f0797f10397c8900fca2eb",
-        "scope": "Actual loopback successful-provider response-failure injection asserts one call and redacted 500; exact CI pending. Exact build/test 48499294847 PASS; installer pending."
+        "ref": "7135b37899d0bb0ed8fe89e772138aa36df4271e",
+        "scope": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending."
       },
       "evidence_history": [
         {
@@ -984,6 +1012,11 @@
           "repo": "gs-applabs/Kombos",
           "ref": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
           "scope": "Actual loopback deadline cancels injected provider and prevents fallback test added; exact CI pending. Exact build/tests 48496192799 passed 174/174; installer pending."
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "ref": "807482a259f6de0f48f0797f10397c8900fca2eb",
+          "scope": "Actual loopback successful-provider response-failure injection asserts one call and redacted 500; exact CI pending. Exact build/test 48499294847 PASS; installer pending."
         }
       ]
     },
@@ -1082,8 +1115,8 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/EnfiaPro",
-        "ref": "fa2137d03117f63634b3d699703c30746f626364",
-        "scope": "Exact exported/imported E9 field fixture, stable identity, area/ownership, irrigation change and duplicate refusal regression; both CI PASS. No legal certification. CSV draft text quoting and formula neutralization tests PASS, ambiguous comparison shown in existing UI; full UI accessibility/privacy gate remains open."
+        "ref": "5c3310aea586c3341247d455f585e963bbcc7952",
+        "scope": "Both exact CI PASS. E9 controls carry automation names/labels, AFM mask and explicit clipboard consent; STA test checks names and masking. Physical screen-reader and broad privacy review remain separate."
       },
       "evidence_history": [
         {
@@ -1095,6 +1128,11 @@
           "repo": "gs-applabs/EnfiaPro",
           "ref": "4352587be8731e438fa64321129e491cb9b12de6",
           "scope": "E9 literal-value safety and bounded input tests; both exact CI 48493611330 and 48493611336 PASS. Remaining UI and valid round-trip scope open."
+        },
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "ref": "fa2137d03117f63634b3d699703c30746f626364",
+          "scope": "Exact exported/imported E9 field fixture, stable identity, area/ownership, irrigation change and duplicate refusal regression; both CI PASS. No legal certification. CSV draft text quoting and formula neutralization tests PASS, ambiguous comparison shown in existing UI; full UI accessibility/privacy gate remains open."
         }
       ]
     },
@@ -1575,7 +1613,13 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "scoped_evidence",
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "6007432f31f97f3dfa0b3c6b91e040bc5fbe1bdc",
+        "scope": "Exact hosted plugin job passed ABI, shared byte checks, live load and actual default load context single DLL steps; remaining workflow still running at snapshot. Exact source artifact downloaded and SHA256 verified locally, Git blob 0e6df660cb4aa8369982c26fa86cc60453104ecc, 240640 bytes. Producer gate previously passed, exact adopted binary committed to development 3750; real live host gate step passed. No production release."
+      }
     },
     {
       "id": "GS3-O24",
@@ -1631,13 +1675,19 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "pending_3645_reconciliation": {
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
         "task": "Reconcile existing current-only Crawler host, activation snapshot and family/settings navigation; retain 3750 supported provider versions, SDK2 and Core lifecycle. No downgrade or hard-coded 0.31.0 pin for 3750.",
         "acceptance": "Single active owner, correct tab and menu, stale package rejected before consent; activation under disabled/excluded/held profiles and both SDK paths.",
         "state": "queued",
         "evidence": "48498710770; user confirmed Crawler visible after explicit Windows approval"
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "de23a066f1c5746f5110bcd5caac38e12845bd5a",
+        "scope": "Exact hosted job passed actual Crawler family active/installed/nonstandalone/navigation key/single owner validation, with invalid/duplicate staged fixtures. Actual SDK2 worker protocol and real supported hosted provider matrix passed; 0.7 live load step also passed on subsequent 6007432f."
       }
     },
     {
@@ -1874,7 +1924,7 @@
       "evidence": {
         "repo": "gs-applabs/san-shmera",
         "ref": "478603493fde3811668ad9ab3073ea3576fa5a57",
-        "scope": "Exact Core/plugin final-version tests including GEDCOM graph bounds and private local graph traversal PASS; rights and broader privacy gate separate. Existing local ICS archive refuses linked ancestors before creating private storage, new Windows junction fixture; exact CI pending."
+        "scope": "Exact full CI PASS for private ICS archive linked-ancestor rejection; broad GEDCOM import/export consent and privacy matrix not yet closed."
       },
       "evidence_history": [
         {
@@ -1886,6 +1936,11 @@
           "repo": "gs-applabs/san-shmera",
           "ref": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
           "scope": "Private GEDCOM graph edge budget and deduplication implemented; actual test CI pending at record."
+        },
+        {
+          "repo": "gs-applabs/san-shmera",
+          "ref": "478603493fde3811668ad9ab3073ea3576fa5a57",
+          "scope": "Exact Core/plugin final-version tests including GEDCOM graph bounds and private local graph traversal PASS; rights and broader privacy gate separate. Existing local ICS archive refuses linked ancestors before creating private storage, new Windows junction fixture; exact CI pending."
         }
       ]
     },
@@ -2036,12 +2091,12 @@
       "basis": "recovered_snapshot_only"
     }
   ],
-  "previous_checkpoint": "ACC02",
+  "previous_checkpoint": "ACC03",
   "release_delta": {
     "file": "docs/roadmap/OPSIS-3625-DELTA.json",
     "published_version": "3.0.0.3625",
     "published_commit": "340465f088af108d43f6fa1c4c78e897d20a5083",
-    "development_commit": "f2b30c95381424a9e81e095a3e02feaf4763c8eb",
+    "development_commit": "365eedb13425c9780126cb254bd2628887f9187b",
     "files": 117,
     "status": "frozen historical inventory; no further automatic reconciliation"
   },
@@ -2102,9 +2157,9 @@
   "acceleration": {
     "ledger": "docs/roadmap/R3-ACCELERATION-CRITERIA.json",
     "counts": {
-      "unassessed": 266,
-      "verified": 42,
-      "implemented": 4
+      "unassessed": 254,
+      "verified": 53,
+      "implemented": 5
     },
     "criterion_count": 312,
     "original_scope_recovered": false,
@@ -2125,20 +2180,20 @@
       },
       "GearWin": {
         "total": 18,
-        "verified": 2,
+        "verified": 3,
         "implemented": 0,
-        "unassessed": 16
+        "unassessed": 15
       },
       "Kombos": {
         "total": 18,
         "verified": 5,
-        "implemented": 0,
-        "unassessed": 13
+        "implemented": 1,
+        "unassessed": 12
       },
       "EnfiaPro": {
         "total": 24,
-        "verified": 4,
-        "implemented": 1,
+        "verified": 5,
+        "implemented": 0,
         "unassessed": 19
       },
       "Pagkosmia-Logotechnia-App": {
@@ -2155,9 +2210,9 @@
       },
       "Opsis": {
         "total": 87,
-        "verified": 13,
-        "implemented": 0,
-        "unassessed": 74
+        "verified": 20,
+        "implemented": 1,
+        "unassessed": 66
       },
       "OpsisMediaSuite": {
         "total": 24,
@@ -2173,9 +2228,9 @@
       },
       "san-shmera": {
         "total": 18,
-        "verified": 3,
+        "verified": 5,
         "implemented": 1,
-        "unassessed": 14
+        "unassessed": 12
       },
       "HELLENIKA": {
         "total": 18,
@@ -2210,15 +2265,17 @@
     },
     "ci_snapshot": {
       "opsis": {
-        "core": 48498450752,
-        "upgrade": 48498450765,
-        "compatibility": 48498450726,
-        "status": "all_three_workflows_pass"
+        "core": 48502719875,
+        "upgrade": 48502719474,
+        "compatibility": 48502719463,
+        "prior_adoption_compatibility": 48502038392,
+        "status": "live_0.7_host_and_runtime_patch_steps_pass_current_workflows_pending",
+        "fixed_failure": 48502038432
       },
       "kombos": {
-        "build": 48499294847,
-        "installer": 48499294818,
-        "status": "build_tests_pass_installer_pending"
+        "build": 48502609561,
+        "installer": 48502609298,
+        "status": "176_tests_pass_installer_pending"
       },
       "crawler": {
         "build": 48498236574,
@@ -2226,8 +2283,8 @@
         "status": "success"
       },
       "enfia": {
-        "ci": 48498664117,
-        "acceptance": 48498664100,
+        "ci": 48501584891,
+        "acceptance": 48501584830,
         "status": "success"
       },
       "hellenika": {
@@ -2243,16 +2300,17 @@
         "status": "success"
       },
       "chronikologio": {
-        "ci": 48499131828,
-        "prior": 48495644243,
-        "status": "in_progress"
+        "ci": 48502458184,
+        "prior": 48499131828,
+        "status": "core_plugin_steps_pass_installer_pending"
       },
       "public_ui": {
         "candidate": "candidate/ui-0.7.0",
-        "commit": "d075624cb47569686459fda89041e76fe21461db",
-        "ci": 48498804439,
-        "native": 48498097388,
-        "status": "candidate_managed_native_and_live_3750_compatibility_pass_no_release"
+        "commit": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+        "producer": 48498804439,
+        "delivery": 48501438662,
+        "ci": 48502087703,
+        "status": "sealed_exact_candidate_temporary_write_job_removed"
       },
       "pgk": {
         "ci": 48495828542,
@@ -2261,20 +2319,36 @@
         "status": "success_synthetic_only"
       },
       "gearwin": {
-        "commit": "7152b619dcf77a7ef128fafa36e463131d03c3a0",
+        "commit": "bfb5ff66a8501ad144a1211f93ac87783e4c55a8",
         "ci": [
-          48494778546,
-          48494778660,
-          48494778665,
-          48494778572
+          48499863938,
+          48499863802,
+          48499863779,
+          48499863770
         ],
-        "status": "all_workflows_pass_some_certification_jobs_skipped"
+        "status": "all_workflows_pass_parallel_owner"
       }
     },
     "operational_criteria_complete": [
+      "GS2-O10",
+      "GS2-C02",
       "GS2-K01",
+      "GS2-E04",
       "GS3-O16"
-    ]
+    ],
+    "ui070_adoption": {
+      "source": "d075624cb47569686459fda89041e76fe21461db",
+      "producer_run": 48498804439,
+      "artifact": 16379571172,
+      "delivery": "eeef4920ebf569e3d5433bda35e8f9c0d7d0b75d",
+      "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
+      "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
+      "bytes": 240640,
+      "host_adoption": "6007432f31f97f3dfa0b3c6b91e040bc5fbe1bdc",
+      "current_host": "365eedb13425c9780126cb254bd2628887f9187b",
+      "temporary_job_removed": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+      "scope": "3750 only; candidate source and delivered exact artifact; live host steps passed; full exact newer CI pending; no release"
+    }
   },
   "opsis_3645_stability_transfer": {
     "source_version": "3.0.1.3645",

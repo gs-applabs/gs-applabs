@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "ACC03",
+  "checkpoint": "ACC04",
   "policy": {
     "opsis_branch": "develop/3.6.0.3750",
     "maintenance_3_0": "owner-controlled; no automatic reads, merges, comparisons or writes",
@@ -11,14 +11,14 @@
       "tests": 15,
       "docs": 5
     },
-    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger. ACC02 distinguishes re-assessed historical exact scoped CI from newly implemented criteria. An operational criteria-complete row does not certify the unrecovered original package. ACC03: candidate UI 0.7.0 is a development branch of canonical public source with stable ABI, not a second producer or release. Original R3 package certification still unavailable. Explicit 3645 stability transfer queued; criterion states/counts unchanged."
+    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger. ACC02 distinguishes re-assessed historical exact scoped CI from newly implemented criteria. An operational criteria-complete row does not certify the unrecovered original package. ACC03: candidate UI 0.7.0 is a development branch of canonical public source with stable ABI, not a second producer or release. Original R3 package certification still unavailable. Explicit 3645 stability transfer queued; criterion states/counts unchanged. ACC04: exact public 0.7 binary adopted in 3750 source only; WPF and standalone consumer release pins retained. Scope evidence includes successful individual CI steps where workflow remains pending. Original package definitions not recovered."
   },
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 266,
-    "verified": 42,
-    "implemented": 4
+    "unassessed": 254,
+    "verified": 53,
+    "implemented": 5
   },
   "packages": [
     {
@@ -473,7 +473,15 @@
         {
           "id": "GS2-O01.1",
           "title": "Inventory Opsis module identities and owners",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "365eedb13425c9780126cb254bd2628887f9187b",
+          "runs": [
+            48502719875
+          ],
+          "note": "Existing canonical catalog kept; duplicate JSON properties rejected and independent Safe Mode reduction allowed. Full mapping of all module IDs to actual runtime owners still open. First test compile failure duplicate local corrected without removing assertion; current CI pending.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-O01.2",
@@ -751,17 +759,44 @@
         {
           "id": "GS2-O10.1",
           "title": "Validate plugin identity ABI and product compatibility",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "6007432f31f97f3dfa0b3c6b91e040bc5fbe1bdc",
+          "runs": [
+            48502038392,
+            48499849090
+          ],
+          "note": "Exact host and both plugin assembly identities, product admission and shared hash checks, invalid/duplicate Crawler fixtures and real loader passed. Latest full CI in progress.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-O10.2",
           "title": "Verify shared lifecycle and scoped trust approval",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "de23a066f1c5746f5110bcd5caac38e12845bd5a",
+          "runs": [
+            48499849120,
+            48499849090
+          ],
+          "note": "Exact core actual SDK2 worker protocol/lifecycle and real plugin host approval/load passed. Scoped trust fixtures and distinct provider ownership verified; 0.7 current rerun separate.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-O10.3",
           "title": "Pass actual current hosted provider matrix",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "de23a066f1c5746f5110bcd5caac38e12845bd5a",
+          "runs": [
+            48499849090,
+            48498804439
+          ],
+          "note": "Exact supported provider matrix and live four-app coexistence PASS; 0.7 candidate test on pinned development providers separately PASS. Not all latest standalone releases or physical hardware.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         }
       ]
     },
@@ -1331,7 +1366,15 @@
         {
           "id": "GS2-C02.3",
           "title": "Validate canonical feed data",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "b34296bbf798bec98cddb85540207994719727a3",
+          "runs": [
+            48502458184
+          ],
+          "note": "Exact core and plugin test step passed in job 148999871559: canonical wire payload compared to both regional stores and both languages for 366 dates, with UTF8 bound. Remaining installer job still running; independent historical source rights not certified.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         }
       ]
     },
@@ -1379,7 +1422,15 @@
         {
           "id": "GS2-C04.1",
           "title": "Verify hosted plugin and standalone 2.0 candidate",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "478603493fde3811668ad9ab3073ea3576fa5a57",
+          "runs": [
+            48499131828
+          ],
+          "note": "Exact final 2.0 candidate passed existing plugin package and standalone WPF candidate workflow; draft publication skipped.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-C04.2",
@@ -1462,7 +1513,15 @@
         {
           "id": "GS2-W03.1",
           "title": "Run focused maintenance regression without touching frozen release",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "bfb5ff66a8501ad144a1211f93ac87783e4c55a8",
+          "runs": [
+            48499863770
+          ],
+          "note": "Parallel active development owner's focused checks PASS; no frozen release or competing branch edited by ACC04.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-W03.2",
@@ -1616,7 +1675,16 @@
         {
           "id": "GS2-K02.3",
           "title": "Run cross-app permission and provider fallback tests",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Kombos",
+          "commit": "7135b37899d0bb0ed8fe89e772138aa36df4271e",
+          "runs": [
+            48502609561,
+            48502609298
+          ],
+          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation"
         }
       ]
     },
@@ -1803,16 +1871,16 @@
         {
           "id": "GS2-E04.3",
           "title": "Verify privacy and accessibility in E9 UI",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/EnfiaPro",
-          "commit": "fa2137d03117f63634b3d699703c30746f626364",
+          "commit": "5c3310aea586c3341247d455f585e963bbcc7952",
           "runs": [
-            48498664117,
-            48498664100
+            48501584891,
+            48501584830
           ],
-          "note": "CSV draft text quoting and formula neutralization tests PASS, ambiguous comparison shown in existing UI; full UI accessibility/privacy gate remains open.",
-          "assessed_in": "ACC03",
-          "evidence_kind": "scoped_current_implementation"
+          "note": "Both exact CI PASS. E9 controls carry automation names/labels, AFM mask and explicit clipboard consent; STA test checks names and masking. Physical screen-reader and broad privacy review remain separate.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         }
       ]
     },
@@ -2665,12 +2733,29 @@
         {
           "id": "GS3-O23.1",
           "title": "Verify existing 3750 consumer UI contracts",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "6007432f31f97f3dfa0b3c6b91e040bc5fbe1bdc",
+          "runs": [
+            48502038392
+          ],
+          "note": "Exact hosted plugin job passed ABI, shared byte checks, live load and actual default load context single DLL steps; remaining workflow still running at snapshot.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-O23.2",
           "title": "Integrate certified UI version only after producer gate",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "6007432f31f97f3dfa0b3c6b91e040bc5fbe1bdc",
+          "runs": [
+            48498804439,
+            48502038392
+          ],
+          "note": "Exact source artifact downloaded and SHA256 verified locally, Git blob 0e6df660cb4aa8369982c26fa86cc60453104ecc, 240640 bytes. Producer gate previously passed, exact adopted binary committed to development 3750; real live host gate step passed. No production release.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-O23.3",
@@ -2727,7 +2812,15 @@
         {
           "id": "GS3-O25.1",
           "title": "Verify plugin navigation and active owner mapping",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "6007432f31f97f3dfa0b3c6b91e040bc5fbe1bdc",
+          "runs": [
+            48502038392
+          ],
+          "note": "Exact hosted job passed actual Crawler family active/installed/nonstandalone/navigation key/single owner validation, with invalid/duplicate staged fixtures.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-O25.2",
@@ -2737,7 +2830,16 @@
         {
           "id": "GS3-O25.3",
           "title": "Run actual host integration with supported SDK",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "de23a066f1c5746f5110bcd5caac38e12845bd5a",
+          "runs": [
+            48499849120,
+            48499849090
+          ],
+          "note": "Actual SDK2 worker protocol and real supported hosted provider matrix passed; 0.7 live load step also passed on subsequent 6007432f.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci"
         }
       ],
       "pending_3645_reconciliation": {
@@ -3092,8 +3194,8 @@
           "runs": [
             48499131828
           ],
-          "note": "Existing local ICS archive refuses linked ancestors before creating private storage, new Windows junction fixture; exact CI pending.",
-          "assessed_in": "ACC03",
+          "note": "Exact full CI PASS for private ICS archive linked-ancestor rejection; broad GEDCOM import/export consent and privacy matrix not yet closed.",
+          "assessed_in": "ACC04",
           "evidence_kind": "scoped_current_implementation"
         }
       ]
@@ -3386,20 +3488,20 @@
     },
     "GearWin": {
       "total": 18,
-      "verified": 2,
+      "verified": 3,
       "implemented": 0,
-      "unassessed": 16
+      "unassessed": 15
     },
     "Kombos": {
       "total": 18,
       "verified": 5,
-      "implemented": 0,
-      "unassessed": 13
+      "implemented": 1,
+      "unassessed": 12
     },
     "EnfiaPro": {
       "total": 24,
-      "verified": 4,
-      "implemented": 1,
+      "verified": 5,
+      "implemented": 0,
       "unassessed": 19
     },
     "Pagkosmia-Logotechnia-App": {
@@ -3416,9 +3518,9 @@
     },
     "Opsis": {
       "total": 87,
-      "verified": 13,
-      "implemented": 0,
-      "unassessed": 74
+      "verified": 20,
+      "implemented": 1,
+      "unassessed": 66
     },
     "OpsisMediaSuite": {
       "total": 24,
@@ -3434,9 +3536,9 @@
     },
     "san-shmera": {
       "total": 18,
-      "verified": 3,
+      "verified": 5,
       "implemented": 1,
-      "unassessed": 14
+      "unassessed": 12
     },
     "HELLENIKA": {
       "total": 18,
@@ -3479,7 +3581,10 @@
     }
   ],
   "operational_criteria_complete": [
+    "GS2-O10",
+    "GS2-C02",
     "GS2-K01",
+    "GS2-E04",
     "GS3-O16"
   ],
   "opsis_3645_stability_transfer": {
