@@ -2987,7 +2987,8 @@
       48537788450,
       48537788461
     ],
-    "scope": "ULTRA IV: 3 commits, 14 files, 361 added lines, 4 priority modules extended, plus existing widget editor and recovery. No complete original package or additional criterion verified; final CI/native acceptance pending. 3.0 excluded."
+    "scope": "ULTRA IV: 3 commits, 14 files, 361 added lines, 4 priority modules extended, plus existing widget editor and recovery. No complete original package or additional criterion verified; final CI/native acceptance pending. 3.0 excluded.",
+    "ci_status": "All three workflows in progress at final readback; no acceptance credit."
   },
   "opsis_mass_implementation_history": [
     {
@@ -3226,12 +3227,10 @@
         48535674271
       ],
       "scope": "ULTRA III: scoped implementation across all eight requested areas, 3 authored commits and 2 preserved concurrent commits. Previous candidate 3/3 CI succeeded; latest candidate pending. No new complete original package or criterion verified. 3.0 excluded.",
-      "ci_status": "Two previous exact candidate workflows succeeded; plugin compatibility in progress at review",
+      "ci_status": "All three exact previous candidate workflows succeeded",
       "verified_runs": [
         48535674231,
-        48535674271
-      ],
-      "pending_runs": [
+        48535674271,
         48535674226
       ]
     }
