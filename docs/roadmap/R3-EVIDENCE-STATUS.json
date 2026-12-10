@@ -1,0 +1,1532 @@
+{
+  "schema": 1,
+  "roadmap": "GS-APPLABS-2026-12-07-R3",
+  "checkpoint": "NEXT-22",
+  "as_of": "2026-12-10",
+  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred.",
+  "historical_checkpoint": {
+    "partial": 67,
+    "planned": 35,
+    "failed_ci": 1,
+    "blocked_original_files": 1,
+    "certified": 0,
+    "weighted_percent": 32.21,
+    "per_id_overlay_available": false
+  },
+  "baseline": {
+    "partial": 33,
+    "planned": 63,
+    "failed_ci": 7,
+    "blocked_original_files": 1
+  },
+  "package_count": 104,
+  "dependency_count": 238,
+  "counts": {
+    "blocked_original_files": 1,
+    "partial": 82,
+    "planned": 20,
+    "failed_ci": 1
+  },
+  "weighted_percent": 39.42,
+  "by_owner": {
+    "governance": {
+      "total": 9,
+      "partial": 8,
+      "certified": 0
+    },
+    "Opsis.UI": {
+      "total": 4,
+      "partial": 4,
+      "certified": 0
+    },
+    "GearWin": {
+      "total": 6,
+      "partial": 5,
+      "certified": 0
+    },
+    "Kombos": {
+      "total": 6,
+      "partial": 5,
+      "certified": 0
+    },
+    "EnfiaPro": {
+      "total": 8,
+      "partial": 6,
+      "certified": 0
+    },
+    "Pagkosmia-Logotechnia-App": {
+      "total": 7,
+      "partial": 4,
+      "certified": 0
+    },
+    "Opsis.UI-public": {
+      "total": 2,
+      "partial": 1,
+      "certified": 0
+    },
+    "Opsis": {
+      "total": 29,
+      "partial": 24,
+      "certified": 0
+    },
+    "OpsisMediaSuite": {
+      "total": 8,
+      "partial": 8,
+      "certified": 0
+    },
+    "OpsisNewsCrawler": {
+      "total": 7,
+      "partial": 5,
+      "certified": 0
+    },
+    "san-shmera": {
+      "total": 6,
+      "partial": 5,
+      "certified": 0
+    },
+    "HELLENIKA": {
+      "total": 6,
+      "partial": 5,
+      "certified": 0
+    },
+    "gs-applabs": {
+      "total": 3,
+      "partial": 2,
+      "certified": 0
+    },
+    "OpsisAppearance": {
+      "total": 1,
+      "partial": 0,
+      "certified": 0
+    },
+    "OpsisMediaPlayerPro": {
+      "total": 1,
+      "partial": 0,
+      "certified": 0
+    },
+    "-": {
+      "total": 1,
+      "partial": 0,
+      "certified": 0
+    }
+  },
+  "packages": [
+    {
+      "id": "GS2-G01",
+      "owner": "governance",
+      "depends_on": [],
+      "baseline_status": "blocked_original_files",
+      "status": "blocked_original_files",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-G02",
+      "owner": "governance",
+      "depends_on": [],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-G03",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/gs-applabs",
+        "ref": "NEXT-22",
+        "scope": "Reconciled immutable-ID status overlay and graph validator; atomic file-scope leases not implemented."
+      }
+    },
+    {
+      "id": "GS2-G04",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/gs-applabs",
+        "ref": "48275446952",
+        "scope": "Frozen six-product release metadata, source and digest audit; family-wide release contracts remain open."
+      }
+    },
+    {
+      "id": "GS2-G05",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48463997822",
+        "scope": "Defender, secrets, dependency and private-data trace scans; threat models and SBOMs for every repository remain open."
+      }
+    },
+    {
+      "id": "GS2-G06",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "48465404322",
+        "scope": "Exact-hash clean Windows E2E matrix and explicit physical limitations; common full QA policy not fully certified."
+      }
+    },
+    {
+      "id": "GS2-G07",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/gs-applabs",
+        "ref": "334de64702aeb23f8421c8478d199a08519a8366",
+        "scope": "Shared release preflight and updater standard merged, individual rollout and rollback still open."
+      }
+    },
+    {
+      "id": "GS2-U01",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-U02",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-G04"
+      ],
+      "baseline_status": "failed_ci",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis.UI-public",
+        "ref": "48283155646",
+        "scope": "Exact public WPF producer ZIP and DLL plus consumer jobs; stable promotion and full private history remain open."
+      }
+    },
+    {
+      "id": "GS2-U03",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "baseline_status": "failed_ci",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/GearWin",
+        "ref": "48465369202",
+        "scope": "Original DeferredRowsGetRealStateAfterDetection explicitly passed; complete DLL/native matrix remains open."
+      }
+    },
+    {
+      "id": "GS2-U04",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "baseline_status": "failed_ci",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis.UI-public",
+        "ref": "48283155646",
+        "scope": "Kombos consumer job 148231680035: 156/156 tests and deployed DLL hash; candidate publication not authorized."
+      }
+    },
+    {
+      "id": "GS2-U05",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "baseline_status": "failed_ci",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "48464399288",
+        "scope": "Merged exact WPF acceptance, 869-test candidate and deployed hash; production pin not promoted."
+      }
+    },
+    {
+      "id": "GS2-U06",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "baseline_status": "failed_ci",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "ref": "48304615491",
+        "scope": "Exact WPF reader runtime and synthetic fixture passed; real R376 not certified."
+      }
+    },
+    {
+      "id": "GS2-U07",
+      "owner": "Opsis.UI-public",
+      "depends_on": [
+        "GS2-U01",
+        "GS2-U02",
+        "GS2-U03",
+        "GS2-U04",
+        "GS2-U05",
+        "GS2-U06"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-U08",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-U01",
+        "GS3-G09"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O01",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O02",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O01"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O03",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O18",
+        "GS3-O20",
+        "GS2-G04"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O04",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O05",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O06",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O07",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O08",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O09",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS2-G05",
+        "GS3-O24"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O10",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-U01",
+        "GS3-G09",
+        "GS3-O16"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O11",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O02",
+        "GS3-O18"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O12",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O11",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O13",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O11"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O14",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O10",
+        "GS2-G07"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-O15",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O29",
+        "GS2-G06"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-M01",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-M02",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01",
+        "GS3-G09"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-M03",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48463997757",
+        "scope": "Real FFmpeg conversion and native DSP integration tests; physical audio output remains blocked."
+      }
+    },
+    {
+      "id": "GS2-M04",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "932a3928a1cb6b50e898a8952d53f3f60a2a697f",
+        "scope": "Unified Collage A3 source integrated; full creative/print acceptance not claimed."
+      }
+    },
+    {
+      "id": "GS2-M05",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48463997757",
+        "scope": "Dependency audit and renderer security/IPC tests on unified updater candidate."
+      }
+    },
+    {
+      "id": "GS2-M06",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M02",
+        "GS2-M03",
+        "GS2-M04",
+        "GS2-M05",
+        "GS3-M08",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48463997822",
+        "scope": "RC package and installer lifecycle accepted in VM; physical audio/native and release gates open."
+      }
+    },
+    {
+      "id": "GS2-N01",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-U01",
+        "GS3-G09"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-N02",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N01",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "ref": "48465295678",
+        "scope": "Integrated feed engine, weather and economic provider code and regression tests; full provider budgets and cadence verification open."
+      }
+    },
+    {
+      "id": "GS2-N03",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N02",
+        "GS2-C02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "48459096196",
+        "scope": "Real News Crawler feed contract passed on 2.0 integration; full alert lifecycle remains open."
+      }
+    },
+    {
+      "id": "GS2-N04",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N02",
+        "GS2-K02"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-N05",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N01",
+        "GS2-N02",
+        "GS2-N03",
+        "GS3-N07",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "ref": "48465295632",
+        "scope": "Merged standalone/host integrated installer matrix including update helper; release publication not done."
+      }
+    },
+    {
+      "id": "GS2-C01",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-G05",
+        "GS2-G02"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-C02",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C01",
+        "GS2-G04"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "48459096225",
+        "scope": "Focused ICS regression passed; canonical feed and personal-model completeness not established."
+      }
+    },
+    {
+      "id": "GS2-C03",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C02",
+        "GS2-U07",
+        "GS3-C06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "48459096231",
+        "scope": "WPF preview and genealogy integration; all-culture native accessibility and rights gates open."
+      }
+    },
+    {
+      "id": "GS2-C04",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C03",
+        "GS3-G09",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "48463163605",
+        "scope": "Merged 2.0 actual Hybrid-31 candidate/plugin and installer upgrade passed; no release promotion."
+      }
+    },
+    {
+      "id": "GS2-W01",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-G05",
+        "GS3-G09"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-W02",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-W01"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/GearWin",
+        "ref": "48465369202",
+        "scope": "117 migration regression tests passed; native migration/restore acceptance remains open."
+      }
+    },
+    {
+      "id": "GS2-W03",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-U03",
+        "GS2-W01"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/GearWin",
+        "ref": "48306371341",
+        "scope": "Focused maintenance regression at frozen 7.1.0.2 candidate; complete closure queue not established."
+      }
+    },
+    {
+      "id": "GS2-W04",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-W02",
+        "GS2-W03",
+        "GS3-W05",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/GearWin",
+        "ref": "48306371330",
+        "scope": "Frozen installer E2E passed; full final certification and intro acceptance not established."
+      }
+    },
+    {
+      "id": "GS2-K01",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-G05",
+        "GS2-U04"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "48465400819",
+        "scope": "PluginTrustTests and GatewaySafetyTests present in exact green source; complete privacy/provider review open."
+      }
+    },
+    {
+      "id": "GS2-K02",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K01",
+        "GS2-G04"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "da23ec3ea327b6752b1531ff8a69c6291fe63897",
+        "scope": "Existing GatewayServer and safety tests (origin/body/content checks); full cross-app permission and fallback acceptance open."
+      }
+    },
+    {
+      "id": "GS2-K03",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K02",
+        "GS3-G09"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "da23ec3ea327b6752b1531ff8a69c6291fe63897",
+        "scope": "Existing AnywhereBarWindow in exact green candidate; optional shell negotiation still not verified."
+      }
+    },
+    {
+      "id": "GS2-K04",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K02",
+        "GS2-K03",
+        "GS3-K05",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "48465404322",
+        "scope": "Exact installer lifecycle five jobs pass; full physical and rollback acceptance not claimed."
+      }
+    },
+    {
+      "id": "GS2-E01",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-G02",
+        "GS2-U05"
+      ],
+      "baseline_status": "failed_ci",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "48464399302",
+        "scope": "Postmerge regular test baseline passed; legal correctness remains separate."
+      }
+    },
+    {
+      "id": "GS2-E02",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E01",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "cb4f297e9748382dc1eac9a5628a651d3d993f6e",
+        "scope": "LawWatchRepoTests cover official FEK intake, gap fallback, missing PDF scan and memory; full official pipeline remains open."
+      }
+    },
+    {
+      "id": "GS2-E03",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E02",
+        "GS3-E06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "48463780933",
+        "scope": "Calculation and rules regressions among 869/869 tests; tax-year human review not certified."
+      }
+    },
+    {
+      "id": "GS2-E04",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E01",
+        "GS2-U07"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "cb4f297e9748382dc1eac9a5628a651d3d993f6e",
+        "scope": "E9Import/E9Audit/E9CheckWindow existing source; privacy/accessibility and full import acceptance open."
+      }
+    },
+    {
+      "id": "GS2-E05",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E03",
+        "GS2-E04",
+        "GS3-E07",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-L01",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-G03"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-L02",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L01",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/HELLENIKA",
+        "ref": "47780346744",
+        "scope": "Canonical offline corpus and provenance audit; independent passage-level philological review incomplete."
+      }
+    },
+    {
+      "id": "GS2-L03",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-G02",
+        "GS2-G05"
+      ],
+      "baseline_status": "failed_ci",
+      "status": "failed_ci",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-L04",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L03",
+        "GS2-G03"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "ref": "ba9ffdf98b1655eeede986c2403f7283bfb78bb5",
+        "scope": "Translation batching and illustration integration tools in public canonical source; actual approved artwork and materialization not verified."
+      }
+    },
+    {
+      "id": "GS2-L05",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L03",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "ref": "48305294134",
+        "scope": "Canonical public app source projection merged and fixture CI passed; full historical migration incomplete."
+      }
+    },
+    {
+      "id": "GS2-L06",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L01",
+        "GS2-U07",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-L07",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L02",
+        "GS3-L09",
+        "GS3-L10",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/HELLENIKA",
+        "ref": "47780346744",
+        "scope": "Actual prior offline reader and installer acceptance; new exact production corpus acceptance after merge pending."
+      }
+    },
+    {
+      "id": "GS2-L08",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L04",
+        "GS2-L05",
+        "GS3-L11",
+        "GS3-L12",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-D01",
+      "owner": "gs-applabs",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/gs-applabs",
+        "ref": "48275446952",
+        "scope": "Six exact stable public products in release-spec audit; broader approved catalog open."
+      }
+    },
+    {
+      "id": "GS2-D02",
+      "owner": "gs-applabs",
+      "depends_on": [
+        "GS2-D01",
+        "GS3-D03",
+        "GS2-G07",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/gs-applabs",
+        "ref": "48465185356",
+        "scope": "Six-product clean install/uninstall public distribution postmerge; full upgrade, rollback and signing not covered."
+      }
+    },
+    {
+      "id": "GS2-A01",
+      "owner": "OpsisAppearance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-A02",
+      "owner": "OpsisMediaPlayerPro",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS2-A03",
+      "owner": "-",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-G08",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "48465404322",
+        "scope": "Existing installer build and E2E executed with Windows PowerShell 5.1; broader environment preflight open."
+      }
+    },
+    {
+      "id": "GS3-G09",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "48293913520",
+        "scope": "Four-app coexistence and live media transport under existing host contract; capability coverage remains partial."
+      }
+    },
+    {
+      "id": "GS3-O16",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O01",
+        "GS2-G02"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O17",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O16",
+        "GS3-G08",
+        "GS2-G05"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O18",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O17",
+        "GS3-G09"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O19",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O18"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O20",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O18",
+        "GS2-O02"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O21",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O19",
+        "GS3-O20",
+        "GS2-O10",
+        "GS2-G07"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O22",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O21",
+        "GS2-O03",
+        "GS2-G06"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-U09",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-U08",
+        "GS3-G09",
+        "GS3-G08"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis.UI-public",
+        "ref": "48281937652",
+        "scope": "Composition smoke on public glass development branch; exact 0.7 package and physical compatibility not certified."
+      }
+    },
+    {
+      "id": "GS3-U10",
+      "owner": "Opsis.UI-public",
+      "depends_on": [
+        "GS3-U09",
+        "GS2-U01",
+        "GS2-G06"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O23",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O22",
+        "GS3-U10"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O24",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O23"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O25",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O24",
+        "GS2-O10"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O26",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O04",
+        "GS2-O05",
+        "GS2-O06",
+        "GS2-O07",
+        "GS2-O08",
+        "GS2-O09",
+        "GS3-O24"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O27",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O25",
+        "GS3-G09"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O28",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O26",
+        "GS3-O27",
+        "GS3-N06",
+        "GS3-M07",
+        "GS3-C05",
+        "GS2-G06"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-O29",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O28",
+        "GS2-O14",
+        "GS2-G07"
+      ],
+      "baseline_status": "partial",
+      "status": "partial",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-N06",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N01",
+        "GS3-U10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-N07",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N02",
+        "GS2-N03"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "ref": "48465295678",
+        "scope": "Economic calendar, feed activity/deadline and price/weather alert regressions in exact source; live coverage remains partial."
+      }
+    },
+    {
+      "id": "GS3-M07",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M02",
+        "GS3-U10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "48293913520",
+        "scope": "Real media transport and family compatibility; final 0.7 extension acceptance open."
+      }
+    },
+    {
+      "id": "GS3-M08",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M03",
+        "GS2-M04",
+        "GS2-M05"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48298132193",
+        "scope": "Native MF playback and actual frame advancement passed before strict output gate blocked on missing render endpoint."
+      }
+    },
+    {
+      "id": "GS3-C05",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C02",
+        "GS2-O10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-C06",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C02",
+        "GS2-C01"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "7e533d7a3b6736a0451b71b1c9dbe3df5caf756d",
+        "scope": "Private GEDCOM graph integration and offline data preservation; full atlas/rights acceptance open."
+      }
+    },
+    {
+      "id": "GS3-W05",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-W01",
+        "GS2-W02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/GearWin",
+        "ref": "48306371369",
+        "scope": "Recovery VM gate on maintenance candidate; broader privilege/physical acceptance not certified."
+      }
+    },
+    {
+      "id": "GS3-K05",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K01",
+        "GS2-K02"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-E06",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "cb4f297e9748382dc1eac9a5628a651d3d993f6e",
+        "scope": "RulesUpdateSafetyTests reject corrupt hash, malformed manifest, oversize and redirect without replacement; editorial/legal review workflow remains open."
+      }
+    },
+    {
+      "id": "GS3-E07",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E03",
+        "GS2-E04"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-L09",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L01",
+        "GS2-L02"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/HELLENIKA",
+        "ref": "cf6c6e04370fcef90d56f9b5905240780f452981",
+        "scope": "91 staged internally reviewed sections in exact prior source; independent philological certification open."
+      }
+    },
+    {
+      "id": "GS3-L10",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L06",
+        "GS2-U07"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/HELLENIKA",
+        "ref": "48466769668",
+        "scope": "Exact postmerge reader/profile/print/export smoke tests; fixture scope only."
+      }
+    },
+    {
+      "id": "GS3-L11",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L04"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    },
+    {
+      "id": "GS3-L12",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L05",
+        "GS2-U07"
+      ],
+      "baseline_status": "planned",
+      "status": "partial",
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "ref": "48304615491",
+        "scope": "Public projection WPF installer/reader and editorial fixture tests; actual permitted corpus pending."
+      }
+    },
+    {
+      "id": "GS3-D03",
+      "owner": "gs-applabs",
+      "depends_on": [
+        "GS2-D01",
+        "GS2-G07"
+      ],
+      "baseline_status": "planned",
+      "status": "planned",
+      "basis": "recovered_snapshot_only"
+    }
+  ]
+}
