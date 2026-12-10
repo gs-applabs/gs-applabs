@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "ACC02",
+  "checkpoint": "ACC03",
   "policy": {
     "opsis_branch": "develop/3.6.0.3750",
     "maintenance_3_0": "owner-controlled; no automatic reads, merges, comparisons or writes",
@@ -11,14 +11,14 @@
       "tests": 15,
       "docs": 5
     },
-    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger. ACC02 distinguishes re-assessed historical exact scoped CI from newly implemented criteria. An operational criteria-complete row does not certify the unrecovered original package."
+    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger. ACC02 distinguishes re-assessed historical exact scoped CI from newly implemented criteria. An operational criteria-complete row does not certify the unrecovered original package. ACC03: candidate UI 0.7.0 is a development branch of canonical public source with stable ABI, not a second producer or release. Original R3 package certification still unavailable."
   },
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 281,
-    "verified": 25,
-    "implemented": 6
+    "unassessed": 266,
+    "verified": 39,
+    "implemented": 7
   },
   "packages": [
     {
@@ -1026,19 +1026,35 @@
           "runs": [
             48496009494
           ],
-          "note": "Existing renderer media ticket bound to selected file identity; strict GET/HEAD and replacement rejection regression. This is a scoped IPC capability fix, not full audit.",
-          "assessed_in": "ACC02",
+          "note": "Existing renderer IPC and navigation static security gates PASS and selected file ticket regression PASS; broad audit of remaining channels not closed.",
+          "assessed_in": "ACC03",
           "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-M05.2",
           "title": "Run dependency and local-path security tests",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "7a8b9654158eaa76440b39221abcd11a3ed18fb8",
+          "runs": [
+            48496009494
+          ],
+          "note": "Exact dependency audit and security/unit/local path tests PASS, including new stream identity test; renderer self-test also PASS.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-M05.3",
           "title": "Resolve remaining confirmed security findings",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
+          "runs": [
+            48498929825
+          ],
+          "note": "Existing local media grant invalidates changed file identity and rechecks consent snapshot. Exact CI pending; native open remains path-based, no complete TOCTOU guarantee.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "scoped_current_implementation"
         }
       ]
     },
@@ -1140,7 +1156,16 @@
         {
           "id": "GS2-N02.3",
           "title": "Verify real provider cadence and cancellation matrix",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "c73823dc251ca404d37bce46b9a30f9653066f93",
+          "runs": [
+            48498236574,
+            48498236501
+          ],
+          "note": "Exact source refresh serialization, reuse and cancellation tests with injected HTTP provider PASS; live external provider cadence remains unverified.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "scoped_current_implementation"
         }
       ]
     },
@@ -1273,12 +1298,28 @@
         {
           "id": "GS2-C02.1",
           "title": "Verify ICS parse import recurrence and exception handling",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
+          "runs": [
+            48495644243
+          ],
+          "note": "Exact final Core suite includes personal and advanced ICS import recurrence and exception tests.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-C02.2",
           "title": "Exercise export round-trip and personal models",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
+          "runs": [
+            48495644243
+          ],
+          "note": "Exact Core suite includes full ICS export/read round-trip and combined backup merge tests.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-C02.3",
@@ -1419,7 +1460,16 @@
         {
           "id": "GS2-W03.2",
           "title": "Verify UI localization and status consistency",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "7152b619dcf77a7ef128fafa36e463131d03c3a0",
+          "runs": [
+            48494778660,
+            48494778665
+          ],
+          "note": "Parallel owner exact UI sweep Windows 2022/2025 and focused checks PASS; endurance and some separate native gates skipped.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-W03.3",
@@ -1450,7 +1500,15 @@
         {
           "id": "GS2-W04.2",
           "title": "Run installation and rollback matrix",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "7152b619dcf77a7ef128fafa36e463131d03c3a0",
+          "runs": [
+            48494778572
+          ],
+          "note": "Parallel owner exact installer E2E six Windows 2022/2025 fresh/from-latest/in-app jobs PASS; physical recovery remains open.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-W04.3",
@@ -1473,10 +1531,16 @@
         {
           "id": "GS2-K01.1",
           "title": "Verify plugin trust and loopback request admission",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Kombos",
-          "commit": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
-          "note": "Loopback admission and malformed MIME guard; exact corrected CI pending."
+          "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
+          "note": "Exact 174/174 tests including existing PluginTrust and GatewaySafety plus installer PASS; no full privacy certification.",
+          "runs": [
+            48496192799,
+            48496192843
+          ],
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-K01.2",
@@ -1534,8 +1598,14 @@
           "title": "Prevent duplicate paid fallback after response failure",
           "state": "implemented",
           "repo": "gs-applabs/Kombos",
-          "commit": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
-          "note": "Response write outside provider fallback catch; dedicated response failure fixture still open."
+          "commit": "807482a259f6de0f48f0797f10397c8900fca2eb",
+          "note": "Actual loopback successful-provider response-failure injection asserts one call and redacted 500; exact CI pending.",
+          "runs": [
+            48499294847,
+            48499294818
+          ],
+          "assessed_in": "ACC03",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-K02.3",
@@ -1713,12 +1783,30 @@
         {
           "id": "GS2-E04.2",
           "title": "Exercise actual E9 import and audit round-trip with valid fixtures",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "fa2137d03117f63634b3d699703c30746f626364",
+          "runs": [
+            48498664117,
+            48498664100
+          ],
+          "note": "Exact exported/imported E9 field fixture, stable identity, area/ownership, irrigation change and duplicate refusal regression; both CI PASS. No legal certification.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-E04.3",
           "title": "Verify privacy and accessibility in E9 UI",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "fa2137d03117f63634b3d699703c30746f626364",
+          "runs": [
+            48498664117,
+            48498664100
+          ],
+          "note": "CSV draft text quoting and formula neutralization tests PASS, ambiguous comparison shown in existing UI; full UI accessibility/privacy gate remains open.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "scoped_current_implementation"
         }
       ]
     },
@@ -2258,7 +2346,15 @@
         {
           "id": "GS3-O17.1",
           "title": "Verify dependency manifest and runtime version admission",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "f2b30c95381424a9e81e095a3e02feaf4763c8eb",
+          "runs": [
+            48498450752
+          ],
+          "note": "Exact Windows 2022 job 148986492030 logged manifest runtime identity and R118 runtime dependency identity/version PASS; no physical dependency environment inference.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-O17.2",
@@ -2385,21 +2481,28 @@
         {
           "id": "GS3-O21.1",
           "title": "Verify shared updater transaction and compatibility admission",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "f2b30c95381424a9e81e095a3e02feaf4763c8eb",
+          "runs": [
+            48498450752
+          ],
+          "note": "Exact Windows 2022 job 148986492030 logged official update eligibility runtime product pin and maintenance invalid Crawler identity regression PASS.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-O21.2",
           "title": "Inject package replacement interruption and recovery",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Opsis",
-          "commit": "8f36a955e869d2f5c685fe6c02c8664eeb984eaf",
+          "commit": "f2b30c95381424a9e81e095a3e02feaf4763c8eb",
           "runs": [
-            48495914993,
-            48495914966
+            48498450752
           ],
-          "note": "Existing journal validates exact phase and rechecks host policy before both renames; pure phase regressions added; actual interruption test not yet proven.",
-          "assessed_in": "ACC02",
-          "evidence_kind": "scoped_current_implementation"
+          "note": "Exact Windows 2022 job logged PASS for actual primary journal and filesystem recovery phases 0/1/2, idempotency, and tampered bytes refusal. Interrupted phases constructed explicitly, not killed process.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-O21.3",
@@ -2452,20 +2555,28 @@
         {
           "id": "GS3-U09.1",
           "title": "Verify canonical composition and glass source",
-          "state": "unassessed"
-        },
-        {
-          "id": "GS3-U09.2",
-          "title": "Run reduced-motion high-contrast and fallback smoke",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
           "runs": [
             48496061206
           ],
-          "note": "Canonical composition native dispatch rejects invalid styles; failed render cache corrected; exact native smoke pending, reduced motion/high contrast acceptance broader.",
-          "assessed_in": "ACC02",
-          "evidence_kind": "scoped_current_implementation"
+          "note": "Canonical public native/managed composition source compiled and lifecycle smoke passed. Private producer unchanged.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
+        },
+        {
+          "id": "GS3-U09.2",
+          "title": "Run reduced-motion high-contrast and fallback smoke",
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "08457a7f24bb011de9e084cc6a1d2af390f17b37",
+          "runs": [
+            48498097388
+          ],
+          "note": "Exact native composition lifecycle smoke with actual GlassState reduced-effects/high-contrast/safe-mode/battery fallback tests PASS. Environment overrides are simulated, physical display not certified.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-U09.3",
@@ -2489,12 +2600,29 @@
         {
           "id": "GS3-U10.1",
           "title": "Build and hash single public 0.7 provider",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "d075624cb47569686459fda89041e76fe21461db",
+          "runs": [
+            48498097388,
+            48498804439
+          ],
+          "note": "Public 0.7.0 candidate managed DLL identity/hash job 148987671700 PASS; native/managed companion manifest on 08457a7f PASS. d075624c changes CI only. No package published; consumer gate still open.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-U10.2",
           "title": "Test consumer compatibility without duplicate UI engine",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "d075624cb47569686459fda89041e76fe21461db",
+          "runs": [
+            48498804439
+          ],
+          "note": "Exact 3750 and pinned Crawler/Chronikologio candidate tests; previous attempt blocked by old hash gate. CI-only exact candidate digest passed to existing MSBuild gates, no consumer pins or release changed. Current CI pending.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS3-U10.3",
@@ -2892,15 +3020,15 @@
         {
           "id": "GS3-C06.1",
           "title": "Verify private GEDCOM graph and offline preservation",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/san-shmera",
           "commit": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
           "runs": [
             48495644243
           ],
-          "note": "Private GEDCOM graph edge budget and deduplication implemented; actual test CI pending at record.",
-          "assessed_in": "ACC02",
-          "evidence_kind": "scoped_current_implementation"
+          "note": "Exact Core/plugin final-version tests including GEDCOM graph bounds and private local graph traversal PASS; rights and broader privacy gate separate.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-C06.2",
@@ -2910,7 +3038,15 @@
         {
           "id": "GS3-C06.3",
           "title": "Test import and export with consent and privacy",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "478603493fde3811668ad9ab3073ea3576fa5a57",
+          "runs": [
+            48499131828
+          ],
+          "note": "Existing local ICS archive refuses linked ancestors before creating private storage, new Windows junction fixture; exact CI pending.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "scoped_current_implementation"
         }
       ]
     },
@@ -3196,27 +3332,27 @@
     },
     "Opsis.UI": {
       "total": 12,
-      "verified": 0,
-      "implemented": 1,
-      "unassessed": 11
+      "verified": 2,
+      "implemented": 0,
+      "unassessed": 10
     },
     "GearWin": {
       "total": 18,
-      "verified": 0,
+      "verified": 2,
       "implemented": 0,
-      "unassessed": 18
+      "unassessed": 16
     },
     "Kombos": {
       "total": 18,
-      "verified": 3,
-      "implemented": 2,
+      "verified": 4,
+      "implemented": 1,
       "unassessed": 13
     },
     "EnfiaPro": {
       "total": 24,
-      "verified": 3,
-      "implemented": 0,
-      "unassessed": 21
+      "verified": 4,
+      "implemented": 1,
+      "unassessed": 19
     },
     "Pagkosmia-Logotechnia-App": {
       "total": 21,
@@ -3226,33 +3362,33 @@
     },
     "Opsis.UI-public": {
       "total": 6,
-      "verified": 0,
-      "implemented": 0,
-      "unassessed": 6
+      "verified": 1,
+      "implemented": 1,
+      "unassessed": 4
     },
     "Opsis": {
       "total": 87,
-      "verified": 10,
-      "implemented": 1,
-      "unassessed": 76
+      "verified": 13,
+      "implemented": 0,
+      "unassessed": 74
     },
     "OpsisMediaSuite": {
       "total": 24,
-      "verified": 0,
-      "implemented": 1,
-      "unassessed": 23
+      "verified": 1,
+      "implemented": 2,
+      "unassessed": 21
     },
     "OpsisNewsCrawler": {
       "total": 21,
       "verified": 2,
-      "implemented": 0,
-      "unassessed": 19
+      "implemented": 1,
+      "unassessed": 18
     },
     "san-shmera": {
       "total": 18,
-      "verified": 0,
+      "verified": 3,
       "implemented": 1,
-      "unassessed": 17
+      "unassessed": 14
     },
     "HELLENIKA": {
       "total": 18,
@@ -3295,6 +3431,7 @@
     }
   ],
   "operational_criteria_complete": [
+    "GS2-K01",
     "GS3-O16"
   ]
 }
