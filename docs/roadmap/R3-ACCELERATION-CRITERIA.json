@@ -1,0 +1,3011 @@
+{
+  "schema": 1,
+  "checkpoint": "ACC01",
+  "policy": {
+    "opsis_branch": "develop/3.6.0.3750",
+    "maintenance_3_0": "owner-controlled; no automatic reads, merges, comparisons or writes",
+    "retired": "read-only",
+    "one_owner": true,
+    "effort_target": {
+      "code": 80,
+      "tests": 15,
+      "docs": 5
+    },
+    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger."
+  },
+  "package_count": 104,
+  "criterion_count": 312,
+  "counts": {
+    "unassessed": 300,
+    "verified": 3,
+    "implemented": 9
+  },
+  "packages": [
+    {
+      "id": "GS2-G01",
+      "owner": "governance",
+      "depends_on": [],
+      "original_status": "blocked_original_files",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-G01.1",
+          "title": "Recover immutable original R3 JSON and Markdown",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G01.2",
+          "title": "Verify SHA256 and all 104 original titles and acceptance requirements",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G01.3",
+          "title": "Compare exact recovered registry to overlay and resolve differences",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-G02",
+      "owner": "governance",
+      "depends_on": [],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-G02.1",
+          "title": "Validate canonical repository and owner inventory",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G02.2",
+          "title": "Record one active owner and branch per function",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G02.3",
+          "title": "Check no retired repo write or duplicate engine",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-G03",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Reconciled immutable-ID status overlay and graph validator; atomic file-scope leases not implemented.",
+      "criteria": [
+        {
+          "id": "GS2-G03.1",
+          "title": "Validate all IDs and dependency edges",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G03.2",
+          "title": "Implement atomic file-scope ownership leases",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G03.3",
+          "title": "Test concurrent claims and stale lease recovery",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-G04",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Frozen six-product release metadata, source and digest audit; family-wide release contracts remain open.",
+      "criteria": [
+        {
+          "id": "GS2-G04.1",
+          "title": "Validate exact release source and asset digests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G04.2",
+          "title": "Extend release contract to active product catalog",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G04.3",
+          "title": "Reject missing or inconsistent manifest in CI",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-G05",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Defender, secrets, dependency and private-data trace scans; threat models and SBOMs for every repository remain open.",
+      "criteria": [
+        {
+          "id": "GS2-G05.1",
+          "title": "Produce per-app threat model and SBOM",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G05.2",
+          "title": "Run secrets dependency and private-data audits",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G05.3",
+          "title": "Resolve verified findings with exact CI",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-G06",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact-hash clean Windows E2E matrix and explicit physical limitations; common full QA policy not fully certified.",
+      "criteria": [
+        {
+          "id": "GS2-G06.1",
+          "title": "Run clean install upgrade uninstall rollback matrices",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G06.2",
+          "title": "Record exact hash and VM evidence per product",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G06.3",
+          "title": "Record independent physical acceptance or explicit block",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-G07",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Shared release preflight and updater standard merged, individual rollout and rollback still open.",
+      "criteria": [
+        {
+          "id": "GS2-G07.1",
+          "title": "Maintain one release preflight and updater standard",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G07.2",
+          "title": "Exercise interruption rollback and invalid payload rejection",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G07.3",
+          "title": "Verify adoption in each active product",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U01",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-U01.1",
+          "title": "Inventory common WinForms UI ABI and canonical assembly source",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U01.2",
+          "title": "Verify exact shared DLL and host load context",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U01.3",
+          "title": "Exercise existing consumer contract regression",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U02",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-G04"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact public WPF producer ZIP and DLL plus consumer jobs; stable promotion and full private history remain open.",
+      "criteria": [
+        {
+          "id": "GS2-U02.1",
+          "title": "Build reproducible public WPF package",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U02.2",
+          "title": "Verify DLL identity and package hashes",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U02.3",
+          "title": "Complete independent WPF producer acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U03",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Original DeferredRowsGetRealStateAfterDetection explicitly passed; complete DLL/native matrix remains open.",
+      "criteria": [
+        {
+          "id": "GS2-U03.1",
+          "title": "Pin GearWin WPF dependency and installed hash",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U03.2",
+          "title": "Pass deferred row detection regression",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U03.3",
+          "title": "Run all-language native UI matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U04",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Kombos consumer job 148231680035: 156/156 tests and deployed DLL hash; candidate publication not authorized.",
+      "criteria": [
+        {
+          "id": "GS2-U04.1",
+          "title": "Pin Kombos WPF dependency and installed hash",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U04.2",
+          "title": "Pass exact WPF consumer build and tests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U04.3",
+          "title": "Certify candidate lifecycle without publication",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U05",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Merged exact WPF acceptance, 869-test candidate and deployed hash; production pin not promoted.",
+      "criteria": [
+        {
+          "id": "GS2-U05.1",
+          "title": "Pin ENFIA WPF dependency and deployed hash",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U05.2",
+          "title": "Pass exact WPF consumer tests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U05.3",
+          "title": "Certify upgrade and rollback against candidate",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U06",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-U02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact WPF reader runtime and synthetic fixture passed; real R376 not certified.",
+      "criteria": [
+        {
+          "id": "GS2-U06.1",
+          "title": "Pin PGK WPF dependency and deployed hash",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U06.2",
+          "title": "Exercise real reader corpus in WPF",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U06.3",
+          "title": "Verify installer acceptance with permitted corpus",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U07",
+      "owner": "Opsis.UI-public",
+      "depends_on": [
+        "GS2-U01",
+        "GS2-U02",
+        "GS2-U03",
+        "GS2-U04",
+        "GS2-U05",
+        "GS2-U06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-U07.1",
+          "title": "Verify one canonical WPF producer and consumer pins",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U07.2",
+          "title": "Remove redundant producer dependencies",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U07.3",
+          "title": "Pass all five consumer integration gates",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-U08",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-U01",
+        "GS3-G09"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-U08.1",
+          "title": "Inventory common UI composition API",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U08.2",
+          "title": "Verify versioned ABI and compatibility with existing apps",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U08.3",
+          "title": "Test reduced-motion and fallback",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O01",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O01.1",
+          "title": "Inventory Opsis module identities and owners",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O01.2",
+          "title": "Validate dependency graph and registration invariants",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O01.3",
+          "title": "Exercise module registry on actual host",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O02",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O01"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Latest previous 2fad9796 core on Windows 2022/2025 passed; scoped recovery UI on 2025, no real registry UI write; physical gate open.",
+      "criteria": [
+        {
+          "id": "GS2-O02.1",
+          "title": "Exercise recovery UI and journal on real profile",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O02.2",
+          "title": "Inject failed writes and verify rollback",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O02.3",
+          "title": "Verify native registry recovery with approved test profile",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O03",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O18",
+        "GS3-O20",
+        "GS2-G04"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O03.1",
+          "title": "Validate shell feature admission and dependencies",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O03.2",
+          "title": "Test compatibility hold and owner isolation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O03.3",
+          "title": "Run native desktop feature acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O04",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O04.1",
+          "title": "Audit existing desktop feature controls and wiring",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O04.2",
+          "title": "Implement missing confirmed behavior in existing owner",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O04.3",
+          "title": "Run focused native UI tests",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O05",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O05.1",
+          "title": "Audit existing appearance controls and settings persistence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O05.2",
+          "title": "Implement missing confirmed behavior without parallel owner",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O05.3",
+          "title": "Run theme and rollback acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O06",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Published responsive search and command-history null-entry fix; exact history guard and regression forward-ported.",
+      "criteria": [
+        {
+          "id": "GS2-O06.1",
+          "title": "Validate command search and history input",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O06.2",
+          "title": "Test command routing and restart persistence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O06.3",
+          "title": "Exercise keyboard navigation and accessibility",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O07",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O07.1",
+          "title": "Inventory existing desktop layout behavior",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O07.2",
+          "title": "Close confirmed feature gaps in existing modules",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O07.3",
+          "title": "Verify mixed DPI multi-monitor behavior",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O08",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS3-O24"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O08.1",
+          "title": "Inventory existing workspace and automation settings",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O08.2",
+          "title": "Implement confirmed missing behavior in current engines",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O08.3",
+          "title": "Test session changes and cancellation",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O09",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O03",
+        "GS2-G05",
+        "GS3-O24"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O09.1",
+          "title": "Recover exact original scope before coding",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O09.2",
+          "title": "Implement only approved behavior in existing owner",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O09.3",
+          "title": "Run security and native acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O10",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-U01",
+        "GS3-G09",
+        "GS3-O16"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Prior fe0ce509 hosted Crawler/Chronikologio compatibility job passed; official updater and staged local replacement now share current-only admission. New regression and exact CI pending.",
+      "criteria": [
+        {
+          "id": "GS2-O10.1",
+          "title": "Validate plugin identity ABI and product compatibility",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O10.2",
+          "title": "Verify shared lifecycle and scoped trust approval",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O10.3",
+          "title": "Pass actual current hosted provider matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O11",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O02",
+        "GS3-O18"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Published weather sky precision, archive admission and conversion fixes; exact weather and media service deltas forwarded to 3750, CI pending.",
+      "criteria": [
+        {
+          "id": "GS2-O11.1",
+          "title": "Validate weather and media source admission",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O11.2",
+          "title": "Test resource bounds and fallback",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O11.3",
+          "title": "Run actual weather and wallpaper playback matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O12",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O11",
+        "GS2-G05"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O12.1",
+          "title": "Recover exact wallpaper/security requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O12.2",
+          "title": "Implement missing safety checks in existing wallpaper engine",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O12.3",
+          "title": "Run malformed asset and native acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O13",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O11"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O13.1",
+          "title": "Recover exact wallpaper follow-on requirements",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O13.2",
+          "title": "Implement approved scene functions in existing renderer",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O13.3",
+          "title": "Verify resource and visual acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O14",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O10",
+        "GS2-G07"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact published 3625 MP4 copied as soundtrack under existing Spectrum-only presentation; interactive intro mandatory, silent remains silent, bounded poster fallback; new source/digest and installed intro CI pending.",
+      "criteria": [
+        {
+          "id": "GS2-O14.1",
+          "title": "Verify exact setup intro asset identity",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O14.2",
+          "title": "Exercise interactive and silent setup intro behavior",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O14.3",
+          "title": "Verify poster fallback and install launch order",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-O15",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O29",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-O15.1",
+          "title": "Run complete exact 3750 installer matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O15.2",
+          "title": "Verify recovery and unchanged user settings",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O15.3",
+          "title": "Complete physical acceptance or record explicit block",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-M01",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-M01.1",
+          "title": "Inventory unified player and converter ownership",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M01.2",
+          "title": "Verify single lifecycle and configuration path",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M01.3",
+          "title": "Exercise unified startup and shutdown",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-M02",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01",
+        "GS3-G09"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-M02.1",
+          "title": "Verify shared media transport contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M02.2",
+          "title": "Test host commands and identity checks",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M02.3",
+          "title": "Run native SMTC integration",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-M03",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Real FFmpeg conversion and native DSP integration tests; physical audio output remains blocked.",
+      "criteria": [
+        {
+          "id": "GS2-M03.1",
+          "title": "Run real FFmpeg conversion fixtures",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M03.2",
+          "title": "Verify DSP and native playback behavior",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M03.3",
+          "title": "Verify physical audio output and device changes",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-M04",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Unified Collage A3 source integrated; full creative/print acceptance not claimed.",
+      "criteria": [
+        {
+          "id": "GS2-M04.1",
+          "title": "Verify unified Collage A3 document persistence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M04.2",
+          "title": "Test export dimensions and failure recovery",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M04.3",
+          "title": "Run real print and creative output acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-M05",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M01",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Dependency audit and renderer security/IPC tests on unified updater candidate.",
+      "criteria": [
+        {
+          "id": "GS2-M05.1",
+          "title": "Audit renderer IPC and navigation privileges",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M05.2",
+          "title": "Run dependency and local-path security tests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M05.3",
+          "title": "Resolve remaining confirmed security findings",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-M06",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M02",
+        "GS2-M03",
+        "GS2-M04",
+        "GS2-M05",
+        "GS3-M08",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "RC package and installer lifecycle accepted in VM; physical audio/native and release gates open.",
+      "criteria": [
+        {
+          "id": "GS2-M06.1",
+          "title": "Verify RC package and exact installer payload",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M06.2",
+          "title": "Exercise install upgrade uninstall and rollback",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M06.3",
+          "title": "Complete physical audio and native release gates",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-N01",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-U01",
+        "GS3-G09"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-N01.1",
+          "title": "Verify single Crawler integration identity and package contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N01.2",
+          "title": "Exercise hosted and standalone modes independently",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N01.3",
+          "title": "Pass exact current provider integration matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-N02",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N01",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Integrated feed engine, weather and economic provider code and regression tests; full provider budgets and cadence verification open.",
+      "criteria": [
+        {
+          "id": "GS2-N02.1",
+          "title": "Enforce shared provider request budgets across parallel refreshes",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "0211aeae97ecd9612c1621e9eff3c84e3c479646",
+          "runs": [
+            48493779912
+          ],
+          "note": "Shared provider budget regression passed; host stripe collisions may throttle unrelated hosts conservatively."
+        },
+        {
+          "id": "GS2-N02.2",
+          "title": "Track first failure and dormant classification across retries",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "0211aeae97ecd9612c1621e9eff3c84e3c479646",
+          "runs": [
+            48493779912
+          ],
+          "note": "First-failure time and dormant classification tested."
+        },
+        {
+          "id": "GS2-N02.3",
+          "title": "Verify real provider cadence and cancellation matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-N03",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N02",
+        "GS2-C02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Real News Crawler feed contract passed on 2.0 integration; full alert lifecycle remains open.",
+      "criteria": [
+        {
+          "id": "GS2-N03.1",
+          "title": "Verify calendar feed contract and alert lifecycle",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N03.2",
+          "title": "Exercise duplicate alert prevention and settings persistence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N03.3",
+          "title": "Run actual cross-app feed test",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-N04",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N02",
+        "GS2-K02"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-N04.1",
+          "title": "Recover exact cross-app provider requirements",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N04.2",
+          "title": "Implement approved permission and fallback bridge",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N04.3",
+          "title": "Test host and gateway interoperability",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-N05",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N01",
+        "GS2-N02",
+        "GS2-N03",
+        "GS3-N07",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Merged standalone/host integrated installer matrix including update helper; release publication not done.",
+      "criteria": [
+        {
+          "id": "GS2-N05.1",
+          "title": "Verify standalone and integrated installer payloads",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N05.2",
+          "title": "Test update helper and rollback",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N05.3",
+          "title": "Pass final packaging gate without publication",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-C01",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-G05",
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-C01.1",
+          "title": "Inventory calendar sources and rights",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C01.2",
+          "title": "Validate offline source provenance and data safety",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C01.3",
+          "title": "Close confirmed missing rights and coverage",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-C02",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C01",
+        "GS2-G04"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Focused ICS regression passed; canonical feed and personal-model completeness not established.",
+      "criteria": [
+        {
+          "id": "GS2-C02.1",
+          "title": "Verify ICS parse import recurrence and exception handling",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C02.2",
+          "title": "Exercise export round-trip and personal models",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C02.3",
+          "title": "Validate canonical feed data",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-C03",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C02",
+        "GS2-U07",
+        "GS3-C06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "WPF preview and genealogy integration; all-culture native accessibility and rights gates open.",
+      "criteria": [
+        {
+          "id": "GS2-C03.1",
+          "title": "Verify WPF navigation and genealogy integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C03.2",
+          "title": "Exercise all-culture accessibility and theme matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C03.3",
+          "title": "Validate rights and preview resources",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-C04",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C03",
+        "GS3-G09",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Merged 2.0 actual Hybrid-31 candidate/plugin and installer upgrade passed; no release promotion.",
+      "criteria": [
+        {
+          "id": "GS2-C04.1",
+          "title": "Verify hosted plugin and standalone 2.0 candidate",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C04.2",
+          "title": "Run exact upgrade and uninstall matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C04.3",
+          "title": "Complete production acceptance before promotion",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-W01",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-G05",
+        "GS3-G09"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-W01.1",
+          "title": "Audit maintenance privilege and feature admission",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W01.2",
+          "title": "Test explicit consent and fail-closed policy",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W01.3",
+          "title": "Validate native safety matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-W02",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-W01"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "117 migration regression tests passed; native migration/restore acceptance remains open.",
+      "criteria": [
+        {
+          "id": "GS2-W02.1",
+          "title": "Verify migration data and application identity",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W02.2",
+          "title": "Test actual restore and interrupted migration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W02.3",
+          "title": "Run native clean destination acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-W03",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-U03",
+        "GS2-W01"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Focused maintenance regression at frozen 7.1.0.2 candidate; complete closure queue not established.",
+      "criteria": [
+        {
+          "id": "GS2-W03.1",
+          "title": "Run focused maintenance regression without touching frozen release",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W03.2",
+          "title": "Verify UI localization and status consistency",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W03.3",
+          "title": "Complete confirmed defect queue",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-W04",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-W02",
+        "GS2-W03",
+        "GS3-W05",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Frozen installer E2E passed; full final certification and intro acceptance not established.",
+      "criteria": [
+        {
+          "id": "GS2-W04.1",
+          "title": "Verify exact installer intro and deployed files",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W04.2",
+          "title": "Run installation and rollback matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W04.3",
+          "title": "Complete native final certification",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-K01",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-G05",
+        "GS2-U04"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "PluginTrustTests and GatewaySafetyTests present in exact green source; complete privacy/provider review open.",
+      "criteria": [
+        {
+          "id": "GS2-K01.1",
+          "title": "Verify plugin trust and loopback request admission",
+          "state": "implemented",
+          "repo": "gs-applabs/Kombos",
+          "commit": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
+          "note": "Loopback admission and malformed MIME guard; exact corrected CI pending."
+        },
+        {
+          "id": "GS2-K01.2",
+          "title": "Reject malformed HTTP content and message payloads",
+          "state": "implemented",
+          "repo": "gs-applabs/Kombos",
+          "commit": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
+          "note": "Strict JSON and media parameter admission; exact CI pending."
+        },
+        {
+          "id": "GS2-K01.3",
+          "title": "Prevent provider error secrets leaking to client or diagnostics",
+          "state": "implemented",
+          "repo": "gs-applabs/Kombos",
+          "commit": "33ae7bc1e77cb68adf716a010eb8f93fe0c0f790",
+          "note": "Provider failures redacted; full privacy audit pending."
+        }
+      ]
+    },
+    {
+      "id": "GS2-K02",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K01",
+        "GS2-G04"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Existing GatewayServer and safety tests (origin/body/content checks); full cross-app permission and fallback acceptance open.",
+      "criteria": [
+        {
+          "id": "GS2-K02.1",
+          "title": "Bound gateway cancellation and listener restart",
+          "state": "implemented",
+          "repo": "gs-applabs/Kombos",
+          "commit": "33ae7bc1e77cb68adf716a010eb8f93fe0c0f790",
+          "note": "Bounded request lifetime and restart fixture; latest corrected CI pending."
+        },
+        {
+          "id": "GS2-K02.2",
+          "title": "Prevent duplicate paid fallback after response failure",
+          "state": "implemented",
+          "repo": "gs-applabs/Kombos",
+          "commit": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
+          "note": "Response write outside provider fallback catch; dedicated response failure fixture still open."
+        },
+        {
+          "id": "GS2-K02.3",
+          "title": "Run cross-app permission and provider fallback tests",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-K03",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K02",
+        "GS3-G09"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Existing AnywhereBarWindow in exact green candidate; optional shell negotiation still not verified.",
+      "criteria": [
+        {
+          "id": "GS2-K03.1",
+          "title": "Verify existing AnywhereBar and shell integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K03.2",
+          "title": "Exercise optional shell negotiation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K03.3",
+          "title": "Test visibility and fallback under host shutdown",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-K04",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K02",
+        "GS2-K03",
+        "GS3-K05",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact installer lifecycle five jobs pass; full physical and rollback acceptance not claimed.",
+      "criteria": [
+        {
+          "id": "GS2-K04.1",
+          "title": "Verify exact WPF installer and update payload",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K04.2",
+          "title": "Run clean lifecycle and rollback acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K04.3",
+          "title": "Complete physical usability gates",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-E01",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-G02",
+        "GS2-U05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Postmerge regular test baseline passed; legal correctness remains separate.",
+      "criteria": [
+        {
+          "id": "GS2-E01.1",
+          "title": "Verify exact WPF runtime and core test baseline",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E01.2",
+          "title": "Audit supported tax-year rule inputs",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E01.3",
+          "title": "Separate legal review from software certification",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-E02",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E01",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "LawWatchRepoTests cover official FEK intake, gap fallback, missing PDF scan and memory; full official pipeline remains open.",
+      "criteria": [
+        {
+          "id": "GS2-E02.1",
+          "title": "Verify official FEK intake and provenance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E02.2",
+          "title": "Exercise missing PDF and gap recovery",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E02.3",
+          "title": "Run automated editorial review queue",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-E03",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E02",
+        "GS3-E06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Calculation and rules regressions among 869/869 tests; tax-year human review not certified.",
+      "criteria": [
+        {
+          "id": "GS2-E03.1",
+          "title": "Verify calculation and rounding fixtures",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E03.2",
+          "title": "Cross-check rules against official legal source",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E03.3",
+          "title": "Record human-reviewed tax-year acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-E04",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E01",
+        "GS2-U07"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "E9Import/E9Audit/E9CheckWindow existing source; privacy/accessibility and full import acceptance open.",
+      "criteria": [
+        {
+          "id": "GS2-E04.1",
+          "title": "Reject oversized external-link macro and formula E9 workbook inputs",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4352587be8731e438fa64321129e491cb9b12de6",
+          "runs": [
+            48493611330,
+            48493611336
+          ],
+          "note": "Archive admission, formula and sparse-sheet tests passed; not complete E9 UI acceptance."
+        },
+        {
+          "id": "GS2-E04.2",
+          "title": "Exercise actual E9 import and audit round-trip with valid fixtures",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E04.3",
+          "title": "Verify privacy and accessibility in E9 UI",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-E05",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E03",
+        "GS2-E04",
+        "GS3-E07",
+        "GS2-G06"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-E05.1",
+          "title": "Verify all tax rule and E9 prerequisites",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E05.2",
+          "title": "Run exact final candidate build and installer",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E05.3",
+          "title": "Record legal and release acceptance separately",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L01",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-G03"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-L01.1",
+          "title": "Inventory canonical works and immutable identifiers",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L01.2",
+          "title": "Validate corpus references and deduplicate work",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L01.3",
+          "title": "Verify recovered source and editorial inventory",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L02",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L01",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Canonical offline corpus and provenance audit; independent passage-level philological review incomplete.",
+      "criteria": [
+        {
+          "id": "GS2-L02.1",
+          "title": "Verify provenance and offline corpus checks",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L02.2",
+          "title": "Track passage-level translation and editorial review",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L02.3",
+          "title": "Complete independent philological acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L03",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-G02",
+        "GS2-G05"
+      ],
+      "original_status": "failed_ci",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-L03.1",
+          "title": "Recover real permitted PGK corpus bytes",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L03.2",
+          "title": "Verify exact archive hashes before materialization",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L03.3",
+          "title": "Run public reader against full actual corpus",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L04",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L03",
+        "GS2-G03"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Translation batching and illustration integration tools in public canonical source; actual approved artwork and materialization not verified.",
+      "criteria": [
+        {
+          "id": "GS2-L04.1",
+          "title": "Verify translation and illustration integration tools",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L04.2",
+          "title": "Materialize approved art and translated content",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L04.3",
+          "title": "Run editorial review of actual works",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L05",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L03",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Archive admission and editorial tests pass, actual R376 bytes unavailable; no corpus completion.",
+      "criteria": [
+        {
+          "id": "GS2-L05.1",
+          "title": "Verify archive admission and tampering rejection",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L05.2",
+          "title": "Recover R376 real permitted archive",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L05.3",
+          "title": "Run complete corpus consistency and reader checks",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L06",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L01",
+        "GS2-U07",
+        "GS2-G05"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-L06.1",
+          "title": "Recover original reader scope and verify WPF contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L06.2",
+          "title": "Implement confirmed reader gaps using existing WPF owner",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L06.3",
+          "title": "Run privacy and accessibility acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L07",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L02",
+        "GS3-L09",
+        "GS3-L10",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Actual prior offline reader and installer acceptance; new exact production corpus acceptance after merge pending.",
+      "criteria": [
+        {
+          "id": "GS2-L07.1",
+          "title": "Verify exact offline reader and installer on actual corpus",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L07.2",
+          "title": "Run current translation and editorial acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L07.3",
+          "title": "Verify final export and production corpus identity",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-L08",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L04",
+        "GS2-L05",
+        "GS3-L11",
+        "GS3-L12",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-L08.1",
+          "title": "Verify actual corpus translation and illustration gates",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L08.2",
+          "title": "Run exact WPF package and installer",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L08.3",
+          "title": "Complete release acceptance without duplicate repository",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-D01",
+      "owner": "gs-applabs",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Six exact stable public products in release-spec audit; broader approved catalog open.",
+      "criteria": [
+        {
+          "id": "GS2-D01.1",
+          "title": "Verify stable public product catalog and identities",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D01.2",
+          "title": "Expand verified catalog to approved applications",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D01.3",
+          "title": "Audit asset and manifest consistency",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-D02",
+      "owner": "gs-applabs",
+      "depends_on": [
+        "GS2-D01",
+        "GS3-D03",
+        "GS2-G07",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Six-product clean install/uninstall public distribution postmerge; full upgrade, rollback and signing not covered.",
+      "criteria": [
+        {
+          "id": "GS2-D02.1",
+          "title": "Verify clean public installer lifecycle",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D02.2",
+          "title": "Test upgrade rollback and tampered package rejection",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D02.3",
+          "title": "Complete approved distribution matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-A01",
+      "owner": "OpsisAppearance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-A01.1",
+          "title": "Read-only verify retired Appearance ownership",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A01.2",
+          "title": "Record canonical built-in replacement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A01.3",
+          "title": "No archived repository modifications",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-A02",
+      "owner": "OpsisMediaPlayerPro",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-A02.1",
+          "title": "Read-only verify retired media player ownership",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A02.2",
+          "title": "Record Media Suite successor",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A02.3",
+          "title": "No archived repository modifications",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS2-A03",
+      "owner": "-",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS2-A03.1",
+          "title": "Read-only verify placeholder repository disposition",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A03.2",
+          "title": "Record owner decision before any migration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A03.3",
+          "title": "No placeholder repository modifications",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-G08",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Existing installer build and E2E executed with Windows PowerShell 5.1; broader environment preflight open.",
+      "criteria": [
+        {
+          "id": "GS3-G08.1",
+          "title": "Verify Windows PowerShell 5.1 environment preflight",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G08.2",
+          "title": "Test clean machine dependencies and failure diagnostics",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G08.3",
+          "title": "Apply preflight across active apps",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-G09",
+      "owner": "governance",
+      "depends_on": [
+        "GS2-G04",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Four-app coexistence and live media transport under existing host contract; capability coverage remains partial.",
+      "criteria": [
+        {
+          "id": "GS3-G09.1",
+          "title": "Verify cross-app capability ownership and negotiation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G09.2",
+          "title": "Run live four-app coexistence and transport",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G09.3",
+          "title": "Complete capability and safety matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O16",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O01",
+        "GS2-G02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-O16.1",
+          "title": "Reject duplicate lifecycle owner registration and rollback once",
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "note": "Duplicate owner regression added, exact CI pending."
+        },
+        {
+          "id": "GS3-O16.2",
+          "title": "Verify dependency-ordered start stop and cancellation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O16.3",
+          "title": "Exercise existing host lifecycle on exact Windows build",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O17",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O16",
+        "GS3-G08",
+        "GS2-G05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-O17.1",
+          "title": "Verify dependency manifest and runtime version admission",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O17.2",
+          "title": "Test missing and corrupt dependency fallback",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O17.3",
+          "title": "Validate installer and runtime contract match",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O18",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O17",
+        "GS3-G09"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-O18.1",
+          "title": "Reject malformed resource configuration without releasing safety hold",
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "note": "Invalid threshold and margin regression added, exact CI pending."
+        },
+        {
+          "id": "GS3-O18.2",
+          "title": "Verify fair budgeted batches and resource events",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O18.3",
+          "title": "Run exact long-running resource and physical hardware acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O19",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O18"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-O19.1",
+          "title": "Verify existing security compatibility and recovery owner coordination",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O19.2",
+          "title": "Inject startup and shutdown failure",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O19.3",
+          "title": "Run real Windows update and safe-mode acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O20",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O18",
+        "GS2-O02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Read-only StartupApproved Run/Run32 guard rejects disabled or unknown canonical approval; guard rechecked before writes, SHA256 preview and backup, typed rollback retained; final 2fad9796 CI pending.",
+      "criteria": [
+        {
+          "id": "GS3-O20.1",
+          "title": "Verify shell authority and exact owner handoff",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O20.2",
+          "title": "Test Explorer restart and rollback journal",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O20.3",
+          "title": "Complete native original-user registry recovery gate",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O21",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O19",
+        "GS3-O20",
+        "GS2-O10",
+        "GS2-G07"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Shared host policy gates verified official plugin update offers and transactional local staging before commit; no new updater or journal; exact CI pending.",
+      "criteria": [
+        {
+          "id": "GS3-O21.1",
+          "title": "Verify shared updater transaction and compatibility admission",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O21.2",
+          "title": "Inject package replacement interruption and recovery",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O21.3",
+          "title": "Run exact update lifecycle acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O22",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O21",
+        "GS2-O03",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-O22.1",
+          "title": "Verify combined Core and shell platform gates",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O22.2",
+          "title": "Run exact clean Windows native integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O22.3",
+          "title": "Record full release acceptance limitations",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-U09",
+      "owner": "Opsis.UI",
+      "depends_on": [
+        "GS2-U08",
+        "GS3-G09",
+        "GS3-G08"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Composition smoke on public glass development branch; exact 0.7 package and physical compatibility not certified.",
+      "criteria": [
+        {
+          "id": "GS3-U09.1",
+          "title": "Verify canonical composition and glass source",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-U09.2",
+          "title": "Run reduced-motion high-contrast and fallback smoke",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-U09.3",
+          "title": "Complete exact 0.7 package and physical compatibility",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-U10",
+      "owner": "Opsis.UI-public",
+      "depends_on": [
+        "GS3-U09",
+        "GS2-U01",
+        "GS2-G06"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-U10.1",
+          "title": "Build and hash single public 0.7 provider",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-U10.2",
+          "title": "Test consumer compatibility without duplicate UI engine",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-U10.3",
+          "title": "Publish only after approved acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O23",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O22",
+        "GS3-U10"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-O23.1",
+          "title": "Verify existing 3750 consumer UI contracts",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O23.2",
+          "title": "Integrate certified UI version only after producer gate",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O23.3",
+          "title": "Run mixed theme and DPI integration",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O24",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O23"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact previous candidate responsive container tabs and late navigation compiled and prior focused foundation passed; physical visual acceptance still open.",
+      "criteria": [
+        {
+          "id": "GS3-O24.1",
+          "title": "Verify responsive layout and theme controls",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O24.2",
+          "title": "Run complete locale DPI and keyboard matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O24.3",
+          "title": "Complete physical visual acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O25",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O24",
+        "GS2-O10"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-O25.1",
+          "title": "Verify plugin navigation and active owner mapping",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O25.2",
+          "title": "Exercise install activation and shutdown",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O25.3",
+          "title": "Run actual host integration with supported SDK",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O26",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS2-O04",
+        "GS2-O05",
+        "GS2-O06",
+        "GS2-O07",
+        "GS2-O08",
+        "GS2-O09",
+        "GS3-O24"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Previous cd2e14c2 three CI passed; integrated Crawler Family/About/Settings action reuses existing host and consent; new CI pending.",
+      "criteria": [
+        {
+          "id": "GS3-O26.1",
+          "title": "Verify existing Help and feature navigation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O26.2",
+          "title": "Exercise welcome guide and main UI lifecycle",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O26.3",
+          "title": "Run full all-theme all-language UX gate",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O27",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O25",
+        "GS3-G09"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "3625 visualizer FlatToggle/FlatComboBox and nine position pills forwarded with same pinned shared UI binary; existing native audio and visual acceptance remain open.",
+      "criteria": [
+        {
+          "id": "GS3-O27.1",
+          "title": "Verify visualizer and shared native media routing",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O27.2",
+          "title": "Test controls across display and device changes",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O27.3",
+          "title": "Complete physical audio and visual acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O28",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O26",
+        "GS3-O27",
+        "GS3-N06",
+        "GS3-M07",
+        "GS3-C05",
+        "GS2-G06"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact fe0ce509 real hosted Crawler/Chronikologio job PASS, existing profile 3630 CI 48490940658 PASS; full physical and broader integration acceptance remain open.",
+      "criteria": [
+        {
+          "id": "GS3-O28.1",
+          "title": "Run actual hosted Crawler and Chronikologio",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O28.2",
+          "title": "Run integrated Media Suite transport and device tests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O28.3",
+          "title": "Complete supported suite coexistence acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-O29",
+      "owner": "Opsis",
+      "depends_on": [
+        "GS3-O28",
+        "GS2-O14",
+        "GS2-G07"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Installer numeric/text resource identity aligned and existing upgrade matrix now verifies MP4 hash; prior 48491233920 passed both Windows runners on fe0ce509, current candidate pending.",
+      "criteria": [
+        {
+          "id": "GS3-O29.1",
+          "title": "Verify installer resource identity and exact MP4 asset compile gate",
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "note": "Actual previous compiler failed on intro.webm; guard corrected, exact CI pending."
+        },
+        {
+          "id": "GS3-O29.2",
+          "title": "Exercise actual upgrade rollback and installed payload",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O29.3",
+          "title": "Complete distribution acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-N06",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N01",
+        "GS3-U10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-N06.1",
+          "title": "Recover exact SDK/UI extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N06.2",
+          "title": "Integrate Crawler capability using existing host contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N06.3",
+          "title": "Verify provider acceptance without parallel engine",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-N07",
+      "owner": "OpsisNewsCrawler",
+      "depends_on": [
+        "GS2-N02",
+        "GS2-N03"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Economic calendar, feed activity/deadline and price/weather alert regressions in exact source; live coverage remains partial.",
+      "criteria": [
+        {
+          "id": "GS3-N07.1",
+          "title": "Verify economic calendar and price weather alert rules",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N07.2",
+          "title": "Exercise retry cadence and resource limits",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N07.3",
+          "title": "Validate live provider coverage",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-M07",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M02",
+        "GS3-U10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Real media transport and family compatibility; final 0.7 extension acceptance open.",
+      "criteria": [
+        {
+          "id": "GS3-M07.1",
+          "title": "Verify media transport under shared host contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-M07.2",
+          "title": "Integrate certified 0.7 extension when available",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-M07.3",
+          "title": "Test suite coexistence and fallback",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-M08",
+      "owner": "OpsisMediaSuite",
+      "depends_on": [
+        "GS2-M03",
+        "GS2-M04",
+        "GS2-M05"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Native MF playback and actual frame advancement passed before strict output gate blocked on missing render endpoint.",
+      "criteria": [
+        {
+          "id": "GS3-M08.1",
+          "title": "Verify real native playback and frame advancement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-M08.2",
+          "title": "Verify strict physical audio output evidence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-M08.3",
+          "title": "Run creative and codec regression matrix",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-C05",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C02",
+        "GS2-O10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-C05.1",
+          "title": "Recover exact calendar host extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C05.2",
+          "title": "Implement approved capability in existing plugin",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C05.3",
+          "title": "Run actual host coexistence acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-C06",
+      "owner": "san-shmera",
+      "depends_on": [
+        "GS2-C02",
+        "GS2-C01"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Private GEDCOM graph integration and offline data preservation; full atlas/rights acceptance open.",
+      "criteria": [
+        {
+          "id": "GS3-C06.1",
+          "title": "Verify private GEDCOM graph and offline preservation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C06.2",
+          "title": "Validate atlas and rights records",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C06.3",
+          "title": "Test import and export with consent and privacy",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-W05",
+      "owner": "GearWin",
+      "depends_on": [
+        "GS2-W01",
+        "GS2-W02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Recovery VM gate on maintenance candidate; broader privilege/physical acceptance not certified.",
+      "criteria": [
+        {
+          "id": "GS3-W05.1",
+          "title": "Verify recovery transaction fixtures",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-W05.2",
+          "title": "Exercise interruption and privilege failure on native VM",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-W05.3",
+          "title": "Complete physical recovery acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-K05",
+      "owner": "Kombos",
+      "depends_on": [
+        "GS2-K01",
+        "GS2-K02"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-K05.1",
+          "title": "Recover exact gateway follow-on requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-K05.2",
+          "title": "Implement approved permission fallback in existing gateway",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-K05.3",
+          "title": "Verify cross-app acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-E06",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "RulesUpdateSafetyTests reject corrupt hash, malformed manifest, oversize and redirect without replacement; editorial/legal review workflow remains open.",
+      "criteria": [
+        {
+          "id": "GS3-E06.1",
+          "title": "Verify rules update digest manifest and size",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E06.2",
+          "title": "Test corruption and redirect rejection without replacement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E06.3",
+          "title": "Complete editorial and legal review workflow",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-E07",
+      "owner": "EnfiaPro",
+      "depends_on": [
+        "GS2-E03",
+        "GS2-E04"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-E07.1",
+          "title": "Recover exact final E9 calculation extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E07.2",
+          "title": "Implement only legally validated rules and UI",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E07.3",
+          "title": "Run reviewed tax-year and accessibility acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-L09",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L01",
+        "GS2-L02"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "91 staged internally reviewed sections in exact prior source; independent philological certification open.",
+      "criteria": [
+        {
+          "id": "GS3-L09.1",
+          "title": "Inventory staged reviewed sections and exact refs",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L09.2",
+          "title": "Verify independent philological review per section",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L09.3",
+          "title": "Integrate only approved translations",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-L10",
+      "owner": "HELLENIKA",
+      "depends_on": [
+        "GS2-L06",
+        "GS2-U07"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact postmerge reader/profile/print/export smoke tests; fixture scope only.",
+      "criteria": [
+        {
+          "id": "GS3-L10.1",
+          "title": "Protect reader profile against stale overwrites and oversized input",
+          "state": "implemented",
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "7e8a9afdd9fae963f60111fe83667adc892c4e62",
+          "note": "Stale instance and oversize fixtures added; exact CI pending."
+        },
+        {
+          "id": "GS3-L10.2",
+          "title": "Verify current reader print and export behavior",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L10.3",
+          "title": "Run exact production corpus accessibility acceptance",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-L11",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L04"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-L11.1",
+          "title": "Recover exact illustration and translation follow-on scope",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L11.2",
+          "title": "Implement approved art and editorial integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L11.3",
+          "title": "Verify real materialized corpus",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-L12",
+      "owner": "Pagkosmia-Logotechnia-App",
+      "depends_on": [
+        "GS2-L05",
+        "GS2-U07"
+      ],
+      "original_status": "partial",
+      "original_scope_available": false,
+      "scope_basis": "Exact WPF/reader synthetic fixture and editorial CI passed on e6fc90c8; real permitted corpus not certified.",
+      "criteria": [
+        {
+          "id": "GS3-L12.1",
+          "title": "Verify public WPF reader and editorial regression",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L12.2",
+          "title": "Run actual permitted full corpus",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L12.3",
+          "title": "Verify production package and export identity",
+          "state": "unassessed"
+        }
+      ]
+    },
+    {
+      "id": "GS3-D03",
+      "owner": "gs-applabs",
+      "depends_on": [
+        "GS2-D01",
+        "GS2-G07"
+      ],
+      "original_status": "planned",
+      "original_scope_available": false,
+      "scope_basis": "Recovered ID and dependencies only; proposed scope requires original source confirmation.",
+      "criteria": [
+        {
+          "id": "GS3-D03.1",
+          "title": "Recover exact distribution extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-D03.2",
+          "title": "Implement approved release manifest and updater policy",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-D03.3",
+          "title": "Verify final cross-app distribution acceptance",
+          "state": "unassessed"
+        }
+      ]
+    }
+  ]
+}
