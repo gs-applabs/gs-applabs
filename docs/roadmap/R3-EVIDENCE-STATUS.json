@@ -403,7 +403,12 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Hot Corners tracks display and configured action as well as corner, rechecks admission immediately before activation and delegates Task View to existing VirtualWorkspaces owner."
+      }
     },
     {
       "id": "GS2-O05",
@@ -414,7 +419,12 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Appearance preset preview includes current/target mappings, edge and fullscreen pause; writes only owned fields via existing serialized settings update."
+      }
     },
     {
       "id": "GS2-O06",
@@ -454,7 +464,7 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "pending_3645_reconciliation": {
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
         "task": "Reconcile preview-only 250 ms full guard-check cadence, immediate runtime/session holds, final strict admission, single magnetic overlay render and timer exception cleanup; investigate AutoTile synchronous enumeration and Window Rules process access.",
@@ -469,6 +479,11 @@
           48507673481
         ],
         "scope_completed": "Window Rules early exits skip process opens and duplicate owner query for already recorded windows or no actionable rules; existing foreground-only owner retained. Prior AutoTile reconciliation remains scoped CI-pass; physical mixed-DPI acceptance deferred."
+      },
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "98128d469078d1de19838230c4abbfb2200d5d50",
+        "scope": "AutoTile manual approval stores PID/thread, refuses safety hold, uses exact preview instead of enumerating again, undo skips changed geometry and wrong owner."
       }
     },
     {
@@ -483,9 +498,16 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "16d7228c6e1a921cdead264b885af166387f44c9",
-        "scope": "Workspace profile single-flight activation, virtual desktop switch cancellation and stale callback rejection, explicit cancel control and manual navigation supersedes queued switch. Full session and cancellation acceptance deferred."
-      }
+        "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Automation Hot Corners action uses serialized settings update and avoids redundant writes; prior workspace cancellation and profile gate retained."
+      },
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "16d7228c6e1a921cdead264b885af166387f44c9",
+          "scope": "Workspace profile single-flight activation, virtual desktop switch cancellation and stale callback rejection, explicit cancel control and manual navigation supersedes queued switch. Full session and cancellation acceptance deferred."
+        }
+      ]
     },
     {
       "id": "GS2-O09",
@@ -1686,12 +1708,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "cd2e14c2016a819cc50c60ac994f67935ca84490",
           "scope": "Previous locale/help/UI smoke passed 48485943080; responsive container tabs now adapted with wrapping fallback, new CI pending."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "48489590104",
+          "scope": "Exact previous candidate responsive container tabs and late navigation compiled and prior focused foundation passed; physical visual acceptance still open."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "48489590104",
-        "scope": "Exact previous candidate responsive container tabs and late navigation compiled and prior focused foundation passed; physical visual acceptance still open."
+        "ref": "98128d469078d1de19838230c4abbfb2200d5d50",
+        "scope": "Universal search popup bounds follow DPI and client size; no full locale/DPI certification."
       },
       "pending_3645_reconciliation": {
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
@@ -1775,12 +1802,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
           "scope": "Previous cd2e14c2 three CI passed; integrated Crawler Family/About/Settings action reuses existing host and consent; new CI pending."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+          "scope": "Native module commands now route to existing pages/categories rather than generic personalization page; no activation or consent bypass. Full Help/UX gate deferred."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "10071a738cf8775907dfc382feee5a9d3f5f5531",
-        "scope": "Native module commands now route to existing pages/categories rather than generic personalization page; no activation or consent bypass. Full Help/UX gate deferred."
+        "ref": "98128d469078d1de19838230c4abbfb2200d5d50",
+        "scope": "Greek/English contextual Help extended for recovery, explicit visualizer display, stop preview and cancelable workspace navigation."
       }
     },
     {
@@ -1799,11 +1831,17 @@
         "mapped_paths": 2,
         "scope": "Reconciliation only; no full acceptance inferred."
       },
-      "evidence_history": [],
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+          "scope": "3625 visualizer FlatToggle/FlatComboBox and nine position pills forwarded with same pinned shared UI binary; existing native audio and visual acceptance remain open."
+        }
+      ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
-        "scope": "3625 visualizer FlatToggle/FlatComboBox and nine position pills forwarded with same pinned shared UI binary; existing native audio and visual acceptance remain open."
+        "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Existing visualizer preserves explicit missing display choice rather than fallback, adds stop preview, clears on display change, uses reusable frequency/waveform buffers; media-read exceptions contained. Physical audio/device-change acceptance open."
       },
       "pending_3645_reconciliation": {
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
@@ -2586,17 +2624,20 @@
     }
   },
   "opsis_implementation_first": {
-    "head": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+    "head": "98128d469078d1de19838230c4abbfb2200d5d50",
     "commits": [
-      "b6d257cd268ade375dadaf623a537da55a14e050",
-      "16d7228c6e1a921cdead264b885af166387f44c9",
-      "10071a738cf8775907dfc382feee5a9d3f5f5531"
+      "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+      "98128d469078d1de19838230c4abbfb2200d5d50"
     ],
     "packages": [
-      "GS2-O06",
+      "GS2-O04",
+      "GS2-O05",
+      "GS2-O07",
       "GS2-O08",
-      "GS3-O26"
+      "GS3-O24",
+      "GS3-O26",
+      "GS3-O27"
     ],
-    "scope": "Implementation first; extended tests deferred, no original package certified. Original R3 scope unavailable for some rows; only concrete gaps in existing owners changed."
+    "scope": "Concrete source changes only. No original full package or native acceptance certified; extended tests deferred by user."
   }
 }

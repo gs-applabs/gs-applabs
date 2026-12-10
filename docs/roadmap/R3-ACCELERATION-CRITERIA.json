@@ -16,9 +16,9 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 252,
+    "unassessed": 249,
     "verified": 53,
-    "implemented": 7
+    "implemented": 10
   },
   "packages": [
     {
@@ -586,14 +586,25 @@
         {
           "id": "GS2-O04.2",
           "title": "Implement missing confirmed behavior in existing owner",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+          "note": "Hot Corners tracks display and configured action as well as corner, rechecks admission immediately before activation and delegates Task View to existing VirtualWorkspaces owner.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-O04.3",
           "title": "Run focused native UI tests",
           "state": "unassessed"
         }
-      ]
+      ],
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Hot Corners tracks display and configured action as well as corner, rechecks admission immediately before activation and delegates Task View to existing VirtualWorkspaces owner.",
+        "state": "implemented_pending_ci"
+      }
     },
     {
       "id": "GS2-O05",
@@ -614,14 +625,25 @@
         {
           "id": "GS2-O05.2",
           "title": "Implement missing confirmed behavior without parallel owner",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+          "note": "Appearance preset preview includes current/target mappings, edge and fullscreen pause; writes only owned fields via existing serialized settings update.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-O05.3",
           "title": "Run theme and rollback acceptance",
           "state": "unassessed"
         }
-      ]
+      ],
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Appearance preset preview includes current/target mappings, edge and fullscreen pause; writes only owned fields via existing serialized settings update.",
+        "state": "implemented_pending_ci"
+      }
     },
     {
       "id": "GS2-O06",
@@ -681,7 +703,12 @@
         {
           "id": "GS2-O07.2",
           "title": "Close confirmed feature gaps in existing modules",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "98128d469078d1de19838230c4abbfb2200d5d50",
+          "note": "AutoTile manual approval stores PID/thread, refuses safety hold, uses exact preview instead of enumerating again, undo skips changed geometry and wrong owner.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-O07.3",
@@ -703,6 +730,12 @@
           48507673481
         ],
         "scope_completed": "Window Rules early exits skip process opens and duplicate owner query for already recorded windows or no actionable rules; existing foreground-only owner retained. Prior AutoTile reconciliation remains scoped CI-pass; physical mixed-DPI acceptance deferred."
+      },
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "98128d469078d1de19838230c4abbfb2200d5d50",
+        "scope": "AutoTile manual approval stores PID/thread, refuses safety hold, uses exact preview instead of enumerating again, undo skips changed geometry and wrong owner.",
+        "state": "implemented_pending_ci"
       }
     },
     {
@@ -739,8 +772,8 @@
       ],
       "implementation_first_delta": {
         "repo": "gs-applabs/Opsis",
-        "commit": "16d7228c6e1a921cdead264b885af166387f44c9",
-        "scope": "Workspace profile single-flight activation, virtual desktop switch cancellation and stale callback rejection, explicit cancel control and manual navigation supersedes queued switch. Full session and cancellation acceptance deferred.",
+        "commit": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Automation Hot Corners action uses serialized settings update and avoids redundant writes; prior workspace cancellation and profile gate retained.",
         "state": "implemented_pending_ci"
       }
     },
@@ -2848,6 +2881,12 @@
           48506680936
         ],
         "scope_completed": "Existing Opsis.UI tray renderer now applied to DeskStrip context menu and initially empty dynamic submenus; same live palette, native controls and high contrast. Visual acceptance deferred."
+      },
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "98128d469078d1de19838230c4abbfb2200d5d50",
+        "scope": "Universal search popup bounds follow DPI and client size; no full locale/DPI certification.",
+        "state": "implemented_pending_ci"
       }
     },
     {
@@ -2943,8 +2982,8 @@
       ],
       "implementation_first_delta": {
         "repo": "gs-applabs/Opsis",
-        "commit": "10071a738cf8775907dfc382feee5a9d3f5f5531",
-        "scope": "Native module commands now route to existing pages/categories rather than generic personalization page; no activation or consent bypass. Full Help/UX gate deferred.",
+        "commit": "98128d469078d1de19838230c4abbfb2200d5d50",
+        "scope": "Greek/English contextual Help extended for recovery, explicit visualizer display, stop preview and cancelable workspace navigation.",
         "state": "implemented_pending_ci"
       }
     },
@@ -2989,6 +3028,12 @@
           48507673481
         ],
         "target_commit": "6442aa8acb5c811e1f9de81d4293706d96f5b20f"
+      },
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+        "scope": "Existing visualizer preserves explicit missing display choice rather than fallback, adds stop preview, clears on display change, uses reusable frequency/waveform buffers; media-read exceptions contained. Physical audio/device-change acceptance open.",
+        "state": "implemented_pending_ci"
       }
     },
     {
@@ -3600,8 +3645,8 @@
     "Opsis": {
       "total": 87,
       "verified": 20,
-      "implemented": 3,
-      "unassessed": 64
+      "implemented": 6,
+      "unassessed": 61
     },
     "OpsisMediaSuite": {
       "total": 24,
@@ -3834,17 +3879,20 @@
     }
   },
   "opsis_implementation_first": {
-    "head": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+    "head": "98128d469078d1de19838230c4abbfb2200d5d50",
     "commits": [
-      "b6d257cd268ade375dadaf623a537da55a14e050",
-      "16d7228c6e1a921cdead264b885af166387f44c9",
-      "10071a738cf8775907dfc382feee5a9d3f5f5531"
+      "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+      "98128d469078d1de19838230c4abbfb2200d5d50"
     ],
     "packages": [
-      "GS2-O06",
+      "GS2-O04",
+      "GS2-O05",
+      "GS2-O07",
       "GS2-O08",
-      "GS3-O26"
+      "GS3-O24",
+      "GS3-O26",
+      "GS3-O27"
     ],
-    "scope": "Implementation first; extended tests deferred, no original package certified. Original R3 scope unavailable for some rows; only concrete gaps in existing owners changed."
+    "scope": "Concrete source changes only. No original full package or native acceptance certified; extended tests deferred by user."
   }
 }
