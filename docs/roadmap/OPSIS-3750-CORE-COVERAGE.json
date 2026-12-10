@@ -223,6 +223,23 @@
           "status": "exact CI in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-07"
+        },
+        {
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+          "scope": "Existing DesktopLauncher Start folder selector combines exact folder filter, search and pinned filter, no secondary index or new launcher. Windows key remains native.",
+          "ci": [
+            48552683239,
+            48552682836,
+            48552682893
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-08"
         }
       ]
     },
@@ -394,6 +411,23 @@
           "status": "exact CORE06 workflows PASS; no full module certification",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-06"
+        },
+        {
+          "id": "GS2-O04",
+          "module": "explorer.advanced",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+          "scope": "Existing named session editor previews ordered saved contents before overwrite and checks reviewed snapshot under existing SessionGate; stale replacement refused, regression added. Process-local owner only, no claim of cross-process CAS.",
+          "ci": [
+            48552683239,
+            48552682836,
+            48552682893
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-08"
         }
       ],
       "scoped_implementation_history": [
@@ -794,6 +828,23 @@
           "status": "exact CI in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-07"
+        },
+        {
+          "id": "GS2-O05",
+          "module": "theme.gallery-marketplace",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+          "scope": "Existing ThemeBundle rejects ambiguous duplicate JSON before deserialization; idempotent install remains available even at managed receipt quota. No production marketplace release.",
+          "ci": [
+            48552683239,
+            48552682836,
+            48552682893
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-08"
         }
       ],
       "latest_scoped_implementation": {
@@ -1062,6 +1113,21 @@
           "status": "exact CI in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-07"
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "scope": "Existing literal variable allowlist supports X/Y for Shape meters only, using existing native geometry and clipping bounds, regression verifies absolute offset and bounded arithmetic. Mixed arbitrary positioning and runtime expressions unsupported.",
+          "ci": [
+            48553039086,
+            48553039562
+          ],
+          "status": "exact CI in progress; core workflow not yet listed",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-08"
         }
       ],
       "latest_scoped_implementation": {
@@ -1528,7 +1594,77 @@
         48549860756,
         48549860775
       ],
-      "status": "exact CI pending; no full module credit",
+      "status": "all six exact CI PASS for two commits; no full module certification",
+      "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-08",
+      "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+      "changes": [
+        {
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+          "scope": "Existing DesktopLauncher Start folder selector combines exact folder filter, search and pinned filter, no secondary index or new launcher. Windows key remains native.",
+          "ci": [
+            48552683239,
+            48552682836,
+            48552682893
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "explorer.advanced",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+          "scope": "Existing named session editor previews ordered saved contents before overwrite and checks reviewed snapshot under existing SessionGate; stale replacement refused, regression added. Process-local owner only, no claim of cross-process CAS.",
+          "ci": [
+            48552683239,
+            48552682836,
+            48552682893
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O05",
+          "module": "theme.gallery-marketplace",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+          "scope": "Existing ThemeBundle rejects ambiguous duplicate JSON before deserialization; idempotent install remains available even at managed receipt quota. No production marketplace release.",
+          "ci": [
+            48552683239,
+            48552682836,
+            48552682893
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+          "scope": "Existing literal variable allowlist supports X/Y for Shape meters only, using existing native geometry and clipping bounds, regression verifies absolute offset and bounded arithmetic. Mixed arbitrary positioning and runtime expressions unsupported.",
+          "ci": [
+            48553039086,
+            48553039562
+          ],
+          "status": "exact CI in progress; core workflow not yet listed",
+          "progress_credit": 0
+        }
+      ],
+      "status": "exact CI pending",
       "progress_credit": 0
     }
   ],
