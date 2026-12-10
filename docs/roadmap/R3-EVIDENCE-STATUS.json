@@ -896,7 +896,7 @@
       "evidence": {
         "repo": "gs-applabs/Kombos",
         "ref": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
-        "scope": "Injected provider error and failing diagnostic callback regression validates redaction and successful fallback; exact CI pending."
+        "scope": "Injected provider error and failing diagnostic callback regression validates redaction and successful fallback; exact CI pending. Exact build/tests 48496192799 passed 174/174; installer pending."
       },
       "evidence_history": [
         {
@@ -924,7 +924,7 @@
       "evidence": {
         "repo": "gs-applabs/Kombos",
         "ref": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
-        "scope": "Actual loopback deadline cancels injected provider and prevents fallback test added; exact CI pending."
+        "scope": "Actual loopback deadline cancels injected provider and prevents fallback test added; exact CI pending. Exact build/tests 48496192799 passed 174/174; installer pending."
       },
       "evidence_history": [
         {
@@ -1882,7 +1882,7 @@
       "evidence": {
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
         "ref": "980742d0a2a22b3cdbb1e303ee23bb90ec8808fe",
-        "scope": "Reader profile safety, stale and oversize checks added; exact WPF and editorial jobs pass; synthetic only, production corpus remains unavailable."
+        "scope": "Reader profile safety, stale and oversize checks added; exact WPF and editorial jobs pass; synthetic only, production corpus remains unavailable. All three exact CI jobs PASS (synthetic only)."
       },
       "evidence_history": [
         {
@@ -1981,8 +1981,8 @@
     "ledger": "docs/roadmap/R3-ACCELERATION-CRITERIA.json",
     "counts": {
       "unassessed": 281,
-      "verified": 23,
-      "implemented": 8
+      "verified": 25,
+      "implemented": 6
     },
     "criterion_count": 312,
     "original_scope_recovered": false,
@@ -2009,8 +2009,8 @@
       },
       "Kombos": {
         "total": 18,
-        "verified": 1,
-        "implemented": 4,
+        "verified": 3,
+        "implemented": 2,
         "unassessed": 13
       },
       "EnfiaPro": {
@@ -2096,7 +2096,7 @@
       "kombos": {
         "build": 48496192799,
         "installer": 48496192843,
-        "status": "pending"
+        "status": "build_tests_174_pass_installer_pending"
       },
       "crawler": {
         "build": 48493779912,
@@ -2132,7 +2132,7 @@
         "ci": 48495828542,
         "exact_wpf_job": 148977745858,
         "editorial_job": 148977745473,
-        "status": "scoped_jobs_success"
+        "status": "success_synthetic_only"
       }
     },
     "operational_criteria_complete": [

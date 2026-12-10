@@ -17,8 +17,8 @@
   "criterion_count": 312,
   "counts": {
     "unassessed": 281,
-    "verified": 23,
-    "implemented": 8
+    "verified": 25,
+    "implemented": 6
   },
   "packages": [
     {
@@ -1493,10 +1493,10 @@
         {
           "id": "GS2-K01.3",
           "title": "Prevent provider error secrets leaking to client or diagnostics",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Kombos",
           "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
-          "note": "Injected provider error and failing diagnostic callback regression validates redaction and successful fallback; exact CI pending.",
+          "note": "Exact Windows CI 174/174 PASS, including provider redaction and broken logger/fallback fixture; does not establish full privacy audit.",
           "runs": [
             48496192799
           ],
@@ -1519,13 +1519,12 @@
         {
           "id": "GS2-K02.1",
           "title": "Bound gateway cancellation and listener restart",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Kombos",
           "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
-          "note": "Actual loopback deadline cancels injected provider and prevents fallback test added; exact CI pending.",
+          "note": "Exact Windows CI 174/174 PASS, including new loopback provider deadline and prior restart fixtures; installer E2E remains independent.",
           "runs": [
-            48496192799,
-            48496192843
+            48496192799
           ],
           "assessed_in": "ACC02",
           "evidence_kind": "scoped_current_implementation"
@@ -3143,7 +3142,7 @@
           "runs": [
             48495828542
           ],
-          "note": "Exact editorial-contracts and exact-wpf-candidate jobs 148977745473/148977745858 passed; synthetic fixture, full workflow still running.",
+          "note": "Exact editorial-contracts and exact-wpf-candidate jobs 148977745473/148977745858 passed; synthetic fixture, full workflow still running. All three exact workflow jobs including windows-build completed successfully. Production corpus remains blocked.",
           "assessed_in": "ACC02",
           "evidence_kind": "current_exact_scoped_job"
         },
@@ -3209,8 +3208,8 @@
     },
     "Kombos": {
       "total": 18,
-      "verified": 1,
-      "implemented": 4,
+      "verified": 3,
+      "implemented": 2,
       "unassessed": 13
     },
     "EnfiaPro": {
