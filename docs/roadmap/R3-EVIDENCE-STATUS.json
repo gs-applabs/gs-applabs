@@ -3345,7 +3345,7 @@
         "repo": "gs-applabs/OpsisMediaSuite",
         "branch": "integration/collage-advanced-a3",
         "head": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
-        "status": "seven recent CI pass, native strict real audio output gate failed; no bypass; diagnosis incomplete",
+        "status": "Strict audio output blocked: no active Windows render endpoint (job 148988112829); earlier native decode/frame tests pass; physical output not certified",
         "ci": [
           48498935292,
           48498935283,
@@ -3380,7 +3380,7 @@
         "repo": "gs-applabs/Kombos",
         "branch": "integration/opsis-wpf061-net11",
         "head": "86cd53ecf8c101a5f6cd845d40d953e772048638",
-        "status": "source committed; exact CI in progress",
+        "status": "Exact Windows build/tests PASS 48539838251; installer 48539838340 in progress; full shell acceptance open",
         "ci": [
           48539838251,
           48539838340
@@ -3449,7 +3449,7 @@
           48539838251,
           48539838340
         ],
-        "status": "source committed; exact CI in progress",
+        "status": "Exact Windows build/tests PASS 48539838251; installer 48539838340 in progress; full shell acceptance open",
         "progress_credit": 0
       },
       {
@@ -3468,13 +3468,13 @@
     ],
     "open": [
       "GearWin responsiveness accessibility regression under parallel owner; preserve frozen certification",
-      "Media Suite native strict audio output gate remains failed; no bypass",
-      "Kombos new AnywhereBar CI pending; full shell lifecycle unverified",
+      "Media Suite strict audio output gate blocked by no active Windows render endpoint, requires genuine render endpoint; no bypass",
+      "Kombos exact build/tests PASS, installer pending; full shell lifecycle unverified",
       "ENFIA new print-title CI pending; preserve historical evidence separately",
       "PGK full permitted production corpus acceptance not inferred from WPF CI",
       "Original full R3 package requirements unavailable; no new weight credit"
     ],
-    "credit": "CORE04: two real source commits; exact CI pending. No new whole operational criterion or original package credited.",
+    "credit": "CORE04: two real source commits; Kombos build/tests PASS, installer and ENFIA pending. No new whole operational criterion or original package credited.",
     "history": [
       {
         "pass": "pre-CORE04",
