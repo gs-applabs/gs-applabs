@@ -2372,7 +2372,17 @@
           "assessed_in": "ACC04",
           "evidence_kind": "exact_scoped_ci"
         }
-      ]
+      ],
+      "cross_app_implementation_evidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "branch": "main",
+        "head": "703593203efbcc195d236fca6e43b782e0ac51e0",
+        "scope": "Data-only E9 XLSX admission with size/expanded/archive and worksheet bounds, active/external/formula rejection, three safety fixtures. First CI 865 passed, one failed on own exporter print-title range; scoped correction committed, new CI pending.",
+        "ci": [
+          48539293612
+        ],
+        "status": "source_only_pending_ci"
+      }
     },
     {
       "id": "GS2-E05",
@@ -4095,7 +4105,17 @@
           "title": "Verify production package and export identity",
           "state": "unassessed"
         }
-      ]
+      ],
+      "cross_app_implementation_evidence": {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "head": "fb8c675170e5b6ba3251acacc274fce9e5d04ffc",
+        "scope": "Bounded reader profile load/save, recover valid backup, refuse oversized overwrite, existing reader smoke fixture. Full corpus and final release acceptance remain separate.",
+        "ci": [
+          48539112042
+        ],
+        "status": "source_only_pending_ci"
+      }
     },
     {
       "id": "GS3-D03",
@@ -4761,5 +4781,145 @@
       "source_ref": "236dc7892983eabfa8a892c1b50596e454187cf1",
       "progress_credit": 0
     }
+  },
+  "cross_app_implementation": {
+    "scope": "All active applications, not OPSIS alone. Prefer newest verified development branch/candidate, preserve parallel work, avoid releases and archived repos, use existing owners. No changes to OPSIS 3.0. Each pass should distribute work across independent active applications where actionable and close full criteria only with evidence.",
+    "excluded_archived": [
+      "OpsisAppearance",
+      "OpsisMediaPlayerPro"
+    ],
+    "candidates": [
+      {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
+        "status": "core passed; installer/plugin in progress",
+        "ci": [
+          48538010305,
+          48538010428,
+          48538010323
+        ]
+      },
+      {
+        "repo": "gs-applabs/GearWin",
+        "branch": "dev/gearwin-7.3.0",
+        "head": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+        "status": "five successful runs; certification in progress",
+        "ci": [
+          48533491564,
+          48533471626,
+          48533471548,
+          48533471690,
+          48533471615,
+          48533491744
+        ]
+      },
+      {
+        "repo": "gs-applabs/Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+        "status": "candidate CI passed; delivery branch has no push CI",
+        "ci": [
+          48502087703
+        ]
+      },
+      {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "branch": "master",
+        "head": "89b717245ac00768e2c3f6a05b9cfc10d16ca6d5",
+        "status": "CI passed",
+        "ci": [
+          48037404620
+        ]
+      },
+      {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "branch": "develop/031-giga1-reliability",
+        "head": "101558a1bf660328dc8c09620d63db4cd7d46dbc",
+        "status": "development branch CI passed; verify current compatibility before integration",
+        "ci": [
+          46410518050
+        ]
+      },
+      {
+        "repo": "gs-applabs/san-shmera",
+        "branch": "release/2.0.0",
+        "head": "b34296bbf798bec98cddb85540207994719727a3",
+        "status": "2.0.0 candidate passed; no 1.x work",
+        "ci": [
+          48502458184
+        ]
+      },
+      {
+        "repo": "gs-applabs/Kombos",
+        "branch": "master",
+        "head": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+        "status": "build passed; installer from-latest Windows 2022 failed",
+        "ci": [
+          48037439634,
+          48037439673
+        ]
+      },
+      {
+        "repo": "gs-applabs/HELLENIKA",
+        "branch": "main",
+        "head": "7e8a9afdd9fae963f60111fe83667adc892c4e62",
+        "status": "four workflows passed; no independent editorial credit",
+        "ci": [
+          48494440683,
+          48494440680,
+          48494440645,
+          48494440669
+        ]
+      },
+      {
+        "repo": "gs-applabs/EnfiaPro",
+        "branch": "main",
+        "head": "703593203efbcc195d236fca6e43b782e0ac51e0",
+        "status": "corrected candidate in progress",
+        "ci": [
+          48539293612
+        ]
+      },
+      {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "head": "fb8c675170e5b6ba3251acacc274fce9e5d04ffc",
+        "status": "reader candidate in progress",
+        "ci": [
+          48539112042
+        ]
+      }
+    ],
+    "changes": [
+      {
+        "id": "GS2-E04",
+        "repo": "gs-applabs/EnfiaPro",
+        "branch": "main",
+        "head": "703593203efbcc195d236fca6e43b782e0ac51e0",
+        "scope": "Data-only E9 XLSX admission with size/expanded/archive and worksheet bounds, active/external/formula rejection, three safety fixtures. First CI 865 passed, one failed on own exporter print-title range; scoped correction committed, new CI pending.",
+        "ci": [
+          48539293612
+        ],
+        "previous_failed_ci": 48538865587
+      },
+      {
+        "id": "GS3-L12",
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "head": "fb8c675170e5b6ba3251acacc274fce9e5d04ffc",
+        "scope": "Bounded reader profile load/save, recover valid backup, refuse oversized overwrite, existing reader smoke fixture. Full corpus and final release acceptance remain separate.",
+        "ci": [
+          48539112042
+        ]
+      }
+    ],
+    "open": [
+      "Kombos installer upgrade failure: diagnose actual Windows 2022 from-latest job",
+      "Opsis.UI private master CI failed; reconcile ownership against public 0.7.0 before modifying, no duplicate library",
+      "ENFIA original failed CI logs unavailable; latest corrected candidate not certified",
+      "PGK full permitted production corpus acceptance not inferred from WPF CI"
+    ],
+    "credit": "No new certified criteria or packages; source only, CI pending."
   }
 }
