@@ -845,6 +845,22 @@
           "status": "exact CI in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-08"
+        },
+        {
+          "id": "GS2-O05",
+          "module": "theme.gallery-marketplace",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
+          "scope": "Existing official catalog cache falls back to the existing bounded valid AtomicFile backup for browsing; both invalid expose no entries. Review still checks exact live publisher catalog and asset bytes. Two smoke assertions. No release or offline install bypass.",
+          "ci": [
+            48556164466,
+            48556164521,
+            48556164350
+          ],
+          "status": "exact CI in progress/queued",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-09"
         }
       ],
       "latest_scoped_implementation": {
@@ -1661,6 +1677,29 @@
             48553039562
           ],
           "status": "exact CI in progress; core workflow not yet listed",
+          "progress_credit": 0
+        }
+      ],
+      "status": "all six exact OPSIS CI PASS; no full module certification",
+      "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-09",
+      "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
+      "changes": [
+        {
+          "id": "GS2-O05",
+          "module": "theme.gallery-marketplace",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
+          "scope": "Existing official catalog cache falls back to the existing bounded valid AtomicFile backup for browsing; both invalid expose no entries. Review still checks exact live publisher catalog and asset bytes. Two smoke assertions. No release or offline install bypass.",
+          "ci": [
+            48556164466,
+            48556164521,
+            48556164350
+          ],
+          "status": "exact CI in progress/queued",
           "progress_credit": 0
         }
       ],
