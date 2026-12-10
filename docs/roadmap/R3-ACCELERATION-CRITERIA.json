@@ -479,7 +479,7 @@
           "runs": [
             48502719875
           ],
-          "note": "Existing canonical catalog kept; duplicate JSON properties rejected and independent Safe Mode reduction allowed. Full mapping of all module IDs to actual runtime owners still open. First test compile failure duplicate local corrected without removing assertion; current CI pending.",
+          "note": "Existing canonical catalog kept; duplicate JSON properties rejected and independent Safe Mode reduction allowed. Full mapping of all module IDs to actual runtime owners still open. First test compile failure duplicate local corrected without removing assertion; current CI pending. Corrected Windows 2022 core job 149000772744 PASS; Windows 2025 and installer acceptance pending.",
           "assessed_in": "ACC04",
           "evidence_kind": "scoped_current_implementation"
         },
@@ -766,7 +766,7 @@
             48502038392,
             48499849090
           ],
-          "note": "Exact host and both plugin assembly identities, product admission and shared hash checks, invalid/duplicate Crawler fixtures and real loader passed. Latest full CI in progress.",
+          "note": "Exact host and both plugin assembly identities, product admission and shared hash checks, invalid/duplicate Crawler fixtures and real loader passed. Latest full CI in progress. Exact adoption compatibility workflow 48502038392 subsequently completed PASS, including .NET runtime patch and live four-app gate.",
           "assessed_in": "ACC04",
           "evidence_kind": "exact_scoped_ci"
         },
@@ -1682,7 +1682,7 @@
             48502609561,
             48502609298
           ],
-          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending.",
+          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending. Exact installer-e2e 48502609298 subsequently PASS; wider actual cross-app client permissions remain open.",
           "assessed_in": "ACC04",
           "evidence_kind": "scoped_current_implementation"
         }
@@ -2739,7 +2739,7 @@
           "runs": [
             48502038392
           ],
-          "note": "Exact hosted plugin job passed ABI, shared byte checks, live load and actual default load context single DLL steps; remaining workflow still running at snapshot.",
+          "note": "Exact hosted plugin job passed ABI, shared byte checks, live load and actual default load context single DLL steps; remaining workflow still running at snapshot. Exact adoption compatibility workflow 48502038392 subsequently completed PASS, including .NET runtime patch and live four-app gate.",
           "assessed_in": "ACC04",
           "evidence_kind": "exact_scoped_ci"
         },
@@ -2753,7 +2753,7 @@
             48498804439,
             48502038392
           ],
-          "note": "Exact source artifact downloaded and SHA256 verified locally, Git blob 0e6df660cb4aa8369982c26fa86cc60453104ecc, 240640 bytes. Producer gate previously passed, exact adopted binary committed to development 3750; real live host gate step passed. No production release.",
+          "note": "Exact source artifact downloaded and SHA256 verified locally, Git blob 0e6df660cb4aa8369982c26fa86cc60453104ecc, 240640 bytes. Producer gate previously passed, exact adopted binary committed to development 3750; real live host gate step passed. No production release. Exact adoption compatibility workflow 48502038392 subsequently completed PASS, including .NET runtime patch and live four-app gate.",
           "assessed_in": "ACC04",
           "evidence_kind": "exact_scoped_ci"
         },
@@ -2818,7 +2818,7 @@
           "runs": [
             48502038392
           ],
-          "note": "Exact hosted job passed actual Crawler family active/installed/nonstandalone/navigation key/single owner validation, with invalid/duplicate staged fixtures.",
+          "note": "Exact hosted job passed actual Crawler family active/installed/nonstandalone/navigation key/single owner validation, with invalid/duplicate staged fixtures. Exact adoption compatibility workflow 48502038392 subsequently completed PASS, including .NET runtime patch and live four-app gate.",
           "assessed_in": "ACC04",
           "evidence_kind": "exact_scoped_ci"
         },
