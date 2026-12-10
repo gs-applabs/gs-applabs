@@ -2648,7 +2648,7 @@
     "policy": "Mandatory for every new session and every active development/compatibility check: resolve current branch HEAD, pin exact commit for CI, never use main, 1.x, alpha or latest public release as replacement. Historical evidence only. Drafts must not be automatically installed; exact certified published v2.0.0 only for production.",
     "checked_source": "b34296bbf798bec98cddb85540207994719727a3",
     "opsis_3645_enforcement": "d009295dc7f2ceb44353ad647128469e66cd3b46",
-    "status": "Exact 2.0.0 standalone candidate CI passed; combined OPSIS 3645 host pending; no progress credit"
+    "status": "Exact standalone and hosted 2.0.0 source compatibility passed (48502458184, 48517715826). Installed endurance and final release gates remain open."
   },
   "opsis_3645_certification": {
     "branch": "fix/3.0.1.3645-crawler-tray",
@@ -2672,9 +2672,12 @@
       "branch": "qa/3645-plugin-compatibility",
       "commit": "d5d571e26d507a5ec9a51f8443064d09ff4e2c6c",
       "run": 48517715826,
-      "status": "in progress; exact same application source as installer candidate; CI-only changes; no overlapping installer execution triggered"
+      "status": "PASS both jobs; 1573/1573 enumerated checks; actual two plugins loaded and calendar feed; .NET 11.0.0/11.0.1 and shared UI single load passed",
+      "artifact": 16390737735
     },
     "release_approval": false,
-    "progress_credit": 0
+    "progress_credit": 0,
+    "integrated_head": "ee84ec7d6b7675850f58f70ba88aaacb0029e3c6",
+    "integration_policy": "CI-only tested changes and readiness metadata integrated, frozen installer source unchanged; skip redundant push CI, retain in-flight exact installer run"
   }
 }
