@@ -428,15 +428,22 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
-        "scope": "Published responsive search and command-history null-entry fix; exact history guard and regression forward-ported."
+        "ref": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+        "scope": "Bound command history input, filter application IDs and control characters, explicit clear/remove with error feedback, direct catalog feature routing, keyboard result actions. Full restart and accessibility acceptance deferred."
       },
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 1,
         "scope": "Reconciliation only; no full acceptance inferred."
-      }
+      },
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+          "scope": "Published responsive search and command-history null-entry fix; exact history guard and regression forward-ported."
+        }
+      ]
     },
     {
       "id": "GS2-O07",
@@ -473,7 +480,12 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only"
+      "basis": "scoped_evidence",
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "16d7228c6e1a921cdead264b885af166387f44c9",
+        "scope": "Workspace profile single-flight activation, virtual desktop switch cancellation and stale callback rejection, explicit cancel control and manual navigation supersedes queued switch. Full session and cancellation acceptance deferred."
+      }
     },
     {
       "id": "GS2-O09",
@@ -1758,12 +1770,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "cd2e14c2016a819cc50c60ac994f67935ca84490",
           "scope": "Prior help/history pass; late plugin navigation from 3630 reuses existing sidebar and plugin lifecycle; new CI pending."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
+          "scope": "Previous cd2e14c2 three CI passed; integrated Crawler Family/About/Settings action reuses existing host and consent; new CI pending."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
-        "scope": "Previous cd2e14c2 three CI passed; integrated Crawler Family/About/Settings action reuses existing host and consent; new CI pending."
+        "ref": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+        "scope": "Native module commands now route to existing pages/categories rather than generic personalization page; no activation or consent bypass. Full Help/UX gate deferred."
       }
     },
     {
@@ -2567,5 +2584,19 @@
       "physical_acceptance": "deferred, not waived",
       "legacy_evidence": "3.0 results are reused as prior evidence, not automatic 3750 certification"
     }
+  },
+  "opsis_implementation_first": {
+    "head": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+    "commits": [
+      "b6d257cd268ade375dadaf623a537da55a14e050",
+      "16d7228c6e1a921cdead264b885af166387f44c9",
+      "10071a738cf8775907dfc382feee5a9d3f5f5531"
+    ],
+    "packages": [
+      "GS2-O06",
+      "GS2-O08",
+      "GS3-O26"
+    ],
+    "scope": "Implementation first; extended tests deferred, no original package certified. Original R3 scope unavailable for some rows; only concrete gaps in existing owners changed."
   }
 }

@@ -16,9 +16,9 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 254,
+    "unassessed": 252,
     "verified": 53,
-    "implemented": 5
+    "implemented": 7
   },
   "packages": [
     {
@@ -637,7 +637,12 @@
         {
           "id": "GS2-O06.1",
           "title": "Validate command search and history input",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+          "note": "Bound command history input, filter application IDs and control characters, explicit clear/remove with error feedback, direct catalog feature routing, keyboard result actions. Full restart and accessibility acceptance deferred.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-O06.2",
@@ -649,7 +654,13 @@
           "title": "Exercise keyboard navigation and accessibility",
           "state": "unassessed"
         }
-      ]
+      ],
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+        "scope": "Bound command history input, filter application IDs and control characters, explicit clear/remove with error feedback, direct catalog feature routing, keyboard result actions. Full restart and accessibility acceptance deferred.",
+        "state": "implemented_pending_ci"
+      }
     },
     {
       "id": "GS2-O07",
@@ -713,14 +724,25 @@
         {
           "id": "GS2-O08.2",
           "title": "Implement confirmed missing behavior in current engines",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "16d7228c6e1a921cdead264b885af166387f44c9",
+          "note": "Workspace profile single-flight activation, virtual desktop switch cancellation and stale callback rejection, explicit cancel control and manual navigation supersedes queued switch. Full session and cancellation acceptance deferred.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-O08.3",
           "title": "Test session changes and cancellation",
           "state": "unassessed"
         }
-      ]
+      ],
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "16d7228c6e1a921cdead264b885af166387f44c9",
+        "scope": "Workspace profile single-flight activation, virtual desktop switch cancellation and stale callback rejection, explicit cancel control and manual navigation supersedes queued switch. Full session and cancellation acceptance deferred.",
+        "state": "implemented_pending_ci"
+      }
     },
     {
       "id": "GS2-O09",
@@ -2918,7 +2940,13 @@
           "title": "Run full all-theme all-language UX gate",
           "state": "unassessed"
         }
-      ]
+      ],
+      "implementation_first_delta": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+        "scope": "Native module commands now route to existing pages/categories rather than generic personalization page; no activation or consent bypass. Full Help/UX gate deferred.",
+        "state": "implemented_pending_ci"
+      }
     },
     {
       "id": "GS3-O27",
@@ -3572,8 +3600,8 @@
     "Opsis": {
       "total": 87,
       "verified": 20,
-      "implemented": 1,
-      "unassessed": 66
+      "implemented": 3,
+      "unassessed": 64
     },
     "OpsisMediaSuite": {
       "total": 24,
@@ -3804,5 +3832,19 @@
       "physical_acceptance": "deferred, not waived",
       "legacy_evidence": "3.0 results are reused as prior evidence, not automatic 3750 certification"
     }
+  },
+  "opsis_implementation_first": {
+    "head": "10071a738cf8775907dfc382feee5a9d3f5f5531",
+    "commits": [
+      "b6d257cd268ade375dadaf623a537da55a14e050",
+      "16d7228c6e1a921cdead264b885af166387f44c9",
+      "10071a738cf8775907dfc382feee5a9d3f5f5531"
+    ],
+    "packages": [
+      "GS2-O06",
+      "GS2-O08",
+      "GS3-O26"
+    ],
+    "scope": "Implementation first; extended tests deferred, no original package certified. Original R3 scope unavailable for some rows; only concrete gaps in existing owners changed."
   }
 }
