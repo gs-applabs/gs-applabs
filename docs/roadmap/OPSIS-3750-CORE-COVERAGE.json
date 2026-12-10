@@ -1,0 +1,874 @@
+{
+  "schema": 1,
+  "target": "3.6.0.3750",
+  "active_branch": "develop/3.6.0.3750",
+  "source_audit": {
+    "maintenance_read_only": {
+      "ref": "ee84ec7d6b7675850f58f70ba88aaacb0029e3c6",
+      "path": "src/Services/OpsisModCore.cs"
+    },
+    "development": {
+      "ref": "94972fa1bcf46e13acc580093789f76a9196e161",
+      "path": "src/Services/OpsisModCore.cs"
+    },
+    "catalogs_equal": true,
+    "legacy_gap_reference": "docs/OPSIS-UNIFIED-P3-P5-FEATURES.md",
+    "note": "Catalog flags and file existence verified; this is a scope and ownership audit, not a complete runtime or code-quality certification. Historical documentation is not used as proof that later implemented work is missing."
+  },
+  "policy": {
+    "authority": "Existing R3 package IDs are the sole planning/weight owners. Every module has exactly one primary package. Supporting packages are dependency/acceptance references only; never count them again.",
+    "coverage": "All 48 module IDs, including 4 planned registry rows and 44 native-declared rows. Native flag is admission metadata, not completion. No original R3 package title or acceptance definition reconstructed as fact.",
+    "scope": "User-approved 3750 obligations; existing engine reuse, no 3.0 writes, no second Start/Explorer/theme/Rainmeter engine, no unsafe shell patching or third-party code execution. No new weighted packages or operational criteria; attach obligations to existing packages.",
+    "release_gate": "All listed obligations must have exact source and runtime evidence before verified; safety or unsupported platform gaps remain explicit, never simulated. Preserve original package gates and R3 baseline. No PowerShell 7 requirement."
+  },
+  "summary": {
+    "catalog_modules": 48,
+    "native_declared": 44,
+    "registry_planned": 4,
+    "full_replacement_planned": 1,
+    "planned_with_partial_foundation": 3,
+    "verified_by_this_audit": 0
+  },
+  "modules": [
+    {
+      "id": "safety.compat-guard",
+      "group": "Safety",
+      "catalog_label": "Windows Compatibility Guard",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS3-O19",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/WindowsUpdateGuard.cs",
+        "src/Services/OpsisModCompatibility.cs"
+      ],
+      "acceptance": "Verify fingerprint change, explicit approval, independent holds, restart and restore; unknown builds fail closed; no automatic trust.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "safety.recovery-hub",
+      "group": "Safety",
+      "catalog_label": "Opsis Recovery Hub",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O02",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisRecoveryHub.cs",
+        "src/Services/OpsisRecoveryHub.SettingsJournal.cs"
+      ],
+      "acceptance": "Complete scoped backups, exact-value restore, corruption/partial-write recovery and user-authorized System Restore; Windows originals remain diagnostic only.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "system.diagnostics",
+      "group": "Safety",
+      "catalog_label": "Desktop Diagnostics",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS3-O18",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/DesktopDiagnostics.cs",
+        "src/Services/ResourceEvidence.cs"
+      ],
+      "acceptance": "Unified diagnostic export, per-owner resource sampling, bounded logs, privacy review and long-running Windows hardware matrix.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "start.launcher",
+      "group": "Start",
+      "catalog_label": "Start Studio with tiles/folders/pins",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O04",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/UI/StartStudioForm.cs",
+        "src/Services/StartStudioPreferences.cs"
+      ],
+      "acceptance": "Complete tiles/folders/pins, keyboard search, drag/reorder, accessibility and persistence; expose the same launcher surface to Start replacement, no second launcher.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "start.native-preferences",
+      "group": "Start",
+      "catalog_label": "Native Windows Start preferences (current user)",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O03",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/NativeStartPreferences.cs",
+        "src/UI/NativeStartSettingsForm.cs"
+      ],
+      "acceptance": "Verify supported HKCU preferences, exact original restoration and unsupported build refusal; distinguish native configuration from custom Start.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "start.shell-replacement",
+      "group": "Start",
+      "catalog_label": "Custom Windows Start replacement (planned)",
+      "native_implementation_flag": false,
+      "registry_state": "planned",
+      "delivery_state": "planned_full_replacement",
+      "primary_package": "GS3-O20",
+      "supporting_packages": [
+        "GS2-O03",
+        "GS2-O04",
+        "GS3-O19"
+      ],
+      "existing_source_paths": [
+        "src/UI/StartStudioForm.cs",
+        "src/Services/StartStudioPreferences.cs",
+        "src/Services/ShellAuthorityManager.cs",
+        "src/Services/WindowsUpdateGuard.cs"
+      ],
+      "acceptance": "Deliver an opt-in complete custom Start experience using the existing Start Studio and authority owner: Start button and supported keyboard invocation, search, pins/folders, apps, power actions, focus/escape, taskbar positioning, all displays and DPI. Transactional handoff, external replacement conflict detection, restart/Explorer recovery and immediate native Start fallback. No protected binary patching, injection or unsupported interception; if complete takeover cannot be made safe on a build, keep that build explicitly unsupported and do not close this item.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "taskbar.native",
+      "group": "Taskbar",
+      "catalog_label": "Windows Taskbar options",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O03",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/TaskbarViewProfiles.cs",
+        "src/Services/ShellAuthorityManager.cs"
+      ],
+      "acceptance": "Complete supported native preferences and undo, verify no changes to unsupported values or competing shell owners.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "taskbar.opsis-replacement",
+      "group": "Taskbar",
+      "catalog_label": "Opsis Replacement Taskbar",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS3-O20",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/ReplacementTaskbar.cs",
+        "src/Services/ShellAuthorityManager.cs"
+      ],
+      "acceptance": "Complete taskbar ownership, native restore, Explorer restart, pinned/running app behavior, tray and multi-monitor; verify atomic switch and no double owner.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "taskbar.designer",
+      "group": "Taskbar",
+      "catalog_label": "Opsis Taskbar Visual Designer",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisTaskbarDesigner.cs",
+        "src/UI/OpsisTaskbarDesignerForm.cs"
+      ],
+      "acceptance": "Finish pixel-accurate live preview, sizing/alignment, item spacing and material controls on existing replacement only; persistent themes and DPI acceptance.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "taskbar.animation",
+      "group": "Taskbar",
+      "catalog_label": "Low-frequency active app pulse",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisTaskbarDesigner.cs",
+        "src/Widgets/ReplacementTaskbar.cs"
+      ],
+      "acceptance": "Expand native existing pulse with bounded per-element Acrylic/Mica-style motion and reduced-motion/energy fallback; no second animation loop.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "explorer.native",
+      "group": "Explorer",
+      "catalog_label": "Explorer view preferences",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O03",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/ExplorerViewProfiles.cs",
+        "src/UI/OpsisExplorerStudioForm.cs"
+      ],
+      "acceptance": "Verify supported view preferences, exact snapshot, typed restore and read-only unsupported values.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "explorer.advanced",
+      "group": "Explorer",
+      "catalog_label": "Explorer Studio 2.0 extensions (planned)",
+      "native_implementation_flag": false,
+      "registry_state": "planned",
+      "delivery_state": "partial_reuse_existing_owner",
+      "primary_package": "GS2-O04",
+      "supporting_packages": [
+        "GS3-O20",
+        "GS2-O07"
+      ],
+      "existing_source_paths": [
+        "src/UI/OpsisExplorerStudioForm.cs",
+        "src/Services/ExplorerNativeTabs.cs",
+        "src/Services/ExplorerSessionStore.cs",
+        "src/Services/ExplorerTabLifecycle.cs"
+      ],
+      "acceptance": "Complete Explorer Studio 2.0: existing actual native tab observation/create/select/close, named ordered sessions, safe restore, folder views, supported command bar and toolbar actions, keyboard/DPI/accessibility, context-menu integration through its existing owner. Verify Explorer restart, stale handles, unknown/multiple strips, original-user rollback and real Windows desktop; never replace protected Explorer binaries or inject hooks. Do not mark generic toolbar replacement supported unless verified.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "explorer.context-menu",
+      "group": "Explorer",
+      "catalog_label": "HKCU-owned Opsis Context Menu Studio",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O03",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisContextMenuStudio.cs",
+        "src/Services/OpsisRecoveryHub.LegacyRegistry.cs"
+      ],
+      "acceptance": "Complete scoped reversible Opsis-owned entries, owner validation, legacy cleanup and safe restore; reject foreign/universal registry edits and verify Windows 11 behavior.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "windows.hot-corners",
+      "group": "Desktop",
+      "catalog_label": "Hot Corners",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O08",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/HotCornersService.cs",
+        "src/Services/OpsisAutomationStudio.cs"
+      ],
+      "acceptance": "Complete per-monitor actions, fullscreen suppression, debounce, opt-in and stop/restart; reuse existing automation actions.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "windows.window-rules",
+      "group": "Desktop",
+      "catalog_label": "Window Rules",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O08",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/WindowRulesEngine.cs"
+      ],
+      "acceptance": "Complete rule review, matching, monitor-aware placement/topmost, exact rollback, conflicting-rule precedence, and protected window refusal.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "desktop.snap-layouts",
+      "group": "Desktop",
+      "catalog_label": "Desktop Snap Layouts and AutoTile",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O07",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/ZoneSnapEngine.cs",
+        "src/Widgets/ZoneLayoutStore.cs",
+        "src/Services/AutoTileService.cs"
+      ],
+      "acceptance": "Complete custom layout editor, mixed-DPI placement, occupancy and reset, keyboard controls and existing AutoTile/zone coordination.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "desktop.window-switcher",
+      "group": "Desktop",
+      "catalog_label": "DeskFlip window switcher and visual layouts",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O07",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/DeskFlipEngine.cs",
+        "src/Widgets/DeskFlipReservedShortcuts.cs"
+      ],
+      "acceptance": "Complete layout/keyboard and monitor switching, focus restoration, safe hotkey coexistence and native visual/performance acceptance.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "desktop.spaces",
+      "group": "Desktop",
+      "catalog_label": "Virtual Workspaces",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O08",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/VirtualWorkspaces.cs",
+        "src/Services/WorkspaceProfileService.cs"
+      ],
+      "acceptance": "Complete named workspace lifecycle, session changes, monitor mapping, restoration and interrupted switch recovery.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "desktop.multi-monitor",
+      "group": "Desktop",
+      "catalog_label": "Per-monitor profiles and wallpaper",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O07",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/MonitorTopologyService.cs",
+        "src/Services/WorkspaceProfileService.cs",
+        "src/UI/ProfileMonitorMappingDialog.cs"
+      ],
+      "acceptance": "Verify hotplug, mixed DPI/orientations, detached-display recovery and persistent mapping across wallpaper, widgets and shell.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "desktop.command-palette",
+      "group": "Desktop",
+      "catalog_label": "Opsis Command Palette",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O06",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/UI/MainWindow.UniversalSearch.cs",
+        "src/Services/CommandHistoryStore.cs",
+        "src/Services/OpsisEcosystemGallery.cs"
+      ],
+      "acceptance": "Complete cross-plugin approved command indexing, history, keyboard and accessibility, stale navigation handling; no arbitrary script execution.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "desktop.lock-screen",
+      "group": "Desktop",
+      "catalog_label": "Lock Screen settings",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/LockScreenEngine.cs",
+        "src/UI/LockScreenFrameDialog.cs"
+      ],
+      "acceptance": "Finish safe advanced visual content and preview, policy-aware supported settings, exact restore and no protected sign-in UI replacement.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "cursor.trails",
+      "group": "Mouse",
+      "catalog_label": "Native pointer trails",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/DeskCursorsEngine.cs",
+        "src/Services/WindowsSystemSettings.cs"
+      ],
+      "acceptance": "Verify native pointer trail setting roundtrip, original-value restore and Windows version compatibility.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "cursor.effects",
+      "group": "Mouse",
+      "catalog_label": "Cursor Halo/Ripple FX overlay",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/UI/OpsisCursorFx.cs",
+        "src/Widgets/DeskCursorsEngine.cs"
+      ],
+      "acceptance": "Finish visual FX controls, click ripple and halo, mixed DPI, reduced motion/fullscreen/battery pause and bounded resources; one overlay owner.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "screensaver.native",
+      "group": "Desktop",
+      "catalog_label": "Windows Screen Saver controls",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O03",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/UI/OpsisScreensaverSettingsForm.cs",
+        "src/Services/OpsisScreensaverHost.cs"
+      ],
+      "acceptance": "Verify native screen saver controls, current-user registration, timeout and exact previous settings restoration.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "screensaver.creator",
+      "group": "Desktop",
+      "catalog_label": "Built-in Windows .scr host and opt-in selection",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O04",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisScreensaverHost.cs",
+        "src/Services/OpsisScreensaverStudio.cs"
+      ],
+      "acceptance": "Verify actual installed .scr lifecycle, safe opt-in selection and all supported scene types; advance scene authoring within existing host, no standalone competing runtime.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "screensaver.preview",
+      "group": "Desktop",
+      "catalog_label": "Native clock/image screensaver scene preview",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O04",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/UI/OpsisScreensaverPreviewForm.cs",
+        "src/Services/OpsisScreensaverStudio.cs"
+      ],
+      "acceptance": "Complete preview parity with installed host, monitor sizing, supported image formats, cancellation and resource cleanup.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "theme.appearance-presets",
+      "group": "Themes",
+      "catalog_label": "Appearance Presets",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/AppearancePresets.cs",
+        "src/UI/MainWindow.Appearance.cs"
+      ],
+      "acceptance": "Finish live preview, all existing theme tokens/materials, portable presets and atomic rollback across dark/light and custom skins.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "theme.icon-atlas",
+      "group": "Themes",
+      "catalog_label": "IconAtlas role packs, exact-value recovery and folder colours",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/IconAtlasEngine.cs"
+      ],
+      "acceptance": "Complete role packs, folder colours, asset validation, exact-value recovery and appearance acceptance across supported Explorer builds.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "theme.dynamic-accent",
+      "group": "Themes",
+      "catalog_label": "Opt-in wallpaper-derived Opsis accents",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/WallpaperAccentEngine.cs",
+        "src/Services/ThemeService.cs"
+      ],
+      "acceptance": "Verify wallpaper/scene color sources, contrast, refresh throttling, opt-in and restore without extra polling or Windows-wide mutation.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "theme.gallery-marketplace",
+      "group": "Themes",
+      "catalog_label": "Theme Marketplace (planned)",
+      "native_implementation_flag": false,
+      "registry_state": "planned",
+      "delivery_state": "partial_reuse_existing_owner",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [
+        "GS3-O21",
+        "GS2-O10"
+      ],
+      "existing_source_paths": [
+        "src/Services/OpsisEcosystemGallery.cs",
+        "src/Services/OpsisThemeBundle.cs",
+        "src/Widgets/ThemePackageEngine.cs"
+      ],
+      "acceptance": "Deliver online Theme Marketplace inside existing unified Gallery: trusted GS App Labs catalog with versioned declarative manifests, search/filter, screenshots, preview, consent, download/cache, SHA-256 verification, compatibility, transactional install/update/remove and rollback. Offline catalog remains usable; reject executable/script content, links/traversal, invalid hashes and untrusted publishers. Use existing theme bundle and updater ownership; no separate store or theme engine.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "theme.pack-export",
+      "group": "Themes",
+      "catalog_label": "Safe .opsis-theme pack import/export",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O05",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisThemeBundle.cs",
+        "src/Widgets/ThemePackageEngine.cs"
+      ],
+      "acceptance": "Complete data-only roundtrip, schema/version migration, package hash/path limits, collision review and recovery; marketplace delegates installation to this engine.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "wallpaper.weather",
+      "group": "Wallpaper",
+      "catalog_label": "Live Weather Wallpaper",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O11",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/WallpaperWindow.cs",
+        "src/Widgets/WeatherService.cs",
+        "src/Widgets/WeatherProviders.cs"
+      ],
+      "acceptance": "Complete provider/cache/offline weather, all existing scene presets, smooth playback, visibility and pause lifecycle; native GPU/VM visual acceptance.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "wallpaper.scene-composer",
+      "group": "Wallpaper",
+      "catalog_label": "Weather Scene Composer",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O11",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/WeatherSceneComposer.cs",
+        "src/UI/MainWindow.WallpaperMedia.cs"
+      ],
+      "acceptance": "Complete all existing scene parameters, validation, portable library, preview and rollback using existing renderer; verify saved scene parity and real desktop interaction.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "wallpaper.scene-rules",
+      "group": "Wallpaper",
+      "catalog_label": "Weather Scene scheduled rules",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O08",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisAutomationStudio.cs",
+        "src/Services/WeatherSceneComposer.cs"
+      ],
+      "acceptance": "Complete schedule conditions, weekdays, import review, duplicate/conflict handling, time changes and cancellation; delegate render to weather owner.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "wallpaper.scene-3d",
+      "group": "Wallpaper",
+      "catalog_label": "Spatial 2.5D/WebGL2 weather overlays with 2D fallback",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O13",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/WallpaperWindow.cs",
+        "src/Widgets/WallpaperManifest.cs"
+      ],
+      "acceptance": "Complete existing spatial renderer and approved 3D landmark/scene gaps, realistic motion and occlusion, 2D fallback, resource constraints; no new renderer.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "wallpaper.performance",
+      "group": "Wallpaper",
+      "catalog_label": "Adaptive wallpaper performance profiles",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS3-O18",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/PerformanceProfile.cs",
+        "src/Widgets/WallpaperWindow.cs"
+      ],
+      "acceptance": "Complete adaptive per-subsystem limits, pause/resume, hardware tier decisions, resource telemetry and endurance; reuse existing resource manager.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "wallpaper.gpu-manager",
+      "group": "Wallpaper",
+      "catalog_label": "GPU rendering controls",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS3-O18",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/GpuMonitorService.cs",
+        "src/UI/MainWindow.Performance.cs"
+      ],
+      "acceptance": "Complete per-effect tuning, device/driver changes, GPU selection and fallback; bounded renderer budgets and native AMD/Intel/NVIDIA evidence where available.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "widgets.opsis",
+      "group": "Widgets",
+      "catalog_label": "Opsis native widget engine",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O04",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Widgets/WidgetEngine.cs",
+        "src/UI/OpsisCustomWidgetWindow.cs"
+      ],
+      "acceptance": "Complete one native widget lifecycle, host placement, pause/recovery, resource limits and safe declarative rendering across themes and monitors.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "widgets.rainmeter-bridge",
+      "group": "Widgets",
+      "catalog_label": "Independent advanced Rainmeter-format conversion (planned)",
+      "native_implementation_flag": false,
+      "registry_state": "planned",
+      "delivery_state": "partial_reuse_existing_owner",
+      "primary_package": "GS2-O04",
+      "supporting_packages": [
+        "GS2-O07",
+        "GS3-O18"
+      ],
+      "existing_source_paths": [
+        "src/Services/OpsisRainmeterSkinImporter.cs",
+        "src/Services/WidgetPackageFormat.cs",
+        "src/Services/OpsisWidgetDesigner.cs",
+        "src/Widgets/WidgetEngine.cs"
+      ],
+      "acceptance": "Deliver advanced Rainmeter-format conversion by extending the existing importer, not creating an independent runtime: multi-meter String/Image/Shape/Bar and supported safe built-in measures, declarative variables/styles/layout, local safe resources, preview and explicit unsupported-feature report. Convert to native Opsis widget format, preserve backups and test actual fixtures, size/path/recursion/CPU limits. Never execute Bangs, Lua, DLL/plugin measures or arbitrary commands; document unsupported syntax instead of claiming full Rainmeter runtime compatibility.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "widgets.rainmeter-ini-import",
+      "group": "Widgets",
+      "catalog_label": "Built-in Rainmeter-format String/Time/CPU/RAM conversion",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O04",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisRainmeterSkinImporter.cs"
+      ],
+      "acceptance": "Maintain existing supported subset and regression fixtures as the same importer owner; advanced bridge extends it and does not duplicate parsing or rendering.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "widgets.designer",
+      "group": "Widgets",
+      "catalog_label": "Native drag-and-drop Widget Visual Designer",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O07",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisWidgetDesigner.cs",
+        "src/UI/OpsisWidgetVisualDesignerForm.cs"
+      ],
+      "acceptance": "Complete free-position editing, geometry, alignment, selection, live bindings, undo/restore and responsive DPI; same declarative widget schema.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "widgets.layout-studio",
+      "group": "Widgets",
+      "catalog_label": "Native Clock/Date/Text Widget Layout Studio",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O07",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisWidgetDesigner.cs",
+        "src/UI/MainWindow.WidgetCatalog.cs"
+      ],
+      "acceptance": "Complete layout preset workflows, grouping, portability and validation in existing designer; no second layout engine.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "widgets.data-sources",
+      "group": "Widgets",
+      "catalog_label": "Widget Data Sources and Plugin feeds",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O10",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/WidgetCatalog.cs",
+        "src/Services/WidgetConsentStore.cs",
+        "src/Widgets/WidgetSdkView.cs"
+      ],
+      "acceptance": "Complete approved built-in and plugin data bindings, bounded refresh, cached fallback, consent and richer trusted online sources; no arbitrary code/network execution.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "automation.studio",
+      "group": "Automation",
+      "catalog_label": "Opsis Automation Studio",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O08",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisAutomationStudio.cs",
+        "src/Services/AutomationService.cs"
+      ],
+      "acceptance": "Complete reviewed rule library, supported triggers/conditions/actions, dry-run, conflict policy, limits, cancellation and recovery; existing scheduler only.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "automation.profile-scheduler",
+      "group": "Automation",
+      "catalog_label": "Scheduled appearance and scene profiles",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O08",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisAutomationStudio.cs",
+        "src/Services/WorkspaceProfileService.cs"
+      ],
+      "acceptance": "Complete appearance/scene/profile schedules, weekday/timezone/DST transitions, resume and conflict resolution through the existing scheduler.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "plugin.sdk",
+      "group": "Plugins",
+      "catalog_label": "Opsis Plugin SDK and ABI",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O10",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/PluginHost.cs",
+        "src/Services/PluginCapabilityManifest.cs",
+        "src/Services/PluginTrust.cs"
+      ],
+      "acceptance": "Complete SDK permissions, contribution ABI, isolation, trust, lifecycle and exact current Crawler/Chronikologio 2.0.0 compatibility; reject unsupported providers.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "plugin.gallery",
+      "group": "Plugins",
+      "catalog_label": "Unified contribution Gallery",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS2-O10",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/Services/OpsisEcosystemGallery.cs",
+        "src/Services/PluginPackageMaintenance.cs"
+      ],
+      "acceptance": "Complete typed contribution catalog, permissions and safe discovery/update/restore; Theme Marketplace adds a source/type view to this same gallery.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    },
+    {
+      "id": "control.opsis-center",
+      "group": "Control Center",
+      "catalog_label": "Unified Opsis Control Center",
+      "native_implementation_flag": true,
+      "registry_state": "native_declared",
+      "delivery_state": "existing_implementation_scope_and_acceptance_open",
+      "primary_package": "GS3-O24",
+      "supporting_packages": [],
+      "existing_source_paths": [
+        "src/UI/MainWindow.cs",
+        "src/Services/OpsisFeatureSwitcher.cs",
+        "src/Services/OpsisModCore.cs"
+      ],
+      "acceptance": "Complete unified navigation, per-module state with evidence-based Planned/Partial/Implemented/Verified presentation, disabled unsupported operations, all languages/themes/accessibility and no duplicate settings. Keep native admission separate from UI maturity.",
+      "verification": "pending_exact_feature_evidence",
+      "progress_credit": 0
+    }
+  ]
+}

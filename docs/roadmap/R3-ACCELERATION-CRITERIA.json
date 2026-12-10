@@ -546,6 +546,9 @@
           "title": "Verify native registry recovery with approved test profile",
           "state": "unassessed"
         }
+      ],
+      "core_3750_module_obligations": [
+        "safety.recovery-hub"
       ]
     },
     {
@@ -575,6 +578,13 @@
           "title": "Run native desktop feature acceptance",
           "state": "unassessed"
         }
+      ],
+      "core_3750_module_obligations": [
+        "start.native-preferences",
+        "taskbar.native",
+        "explorer.native",
+        "explorer.context-menu",
+        "screensaver.native"
       ]
     },
     {
@@ -640,6 +650,15 @@
           ],
           "status": "source_only_pending_ci"
         }
+      ],
+      "core_3750_module_obligations": [
+        "start.launcher",
+        "explorer.advanced",
+        "screensaver.creator",
+        "screensaver.preview",
+        "widgets.opsis",
+        "widgets.rainmeter-bridge",
+        "widgets.rainmeter-ini-import"
       ]
     },
     {
@@ -691,7 +710,19 @@
           48529949058
         ],
         "status": "source_only_pending_ci"
-      }
+      },
+      "core_3750_module_obligations": [
+        "taskbar.designer",
+        "taskbar.animation",
+        "desktop.lock-screen",
+        "cursor.trails",
+        "cursor.effects",
+        "theme.appearance-presets",
+        "theme.icon-atlas",
+        "theme.dynamic-accent",
+        "theme.gallery-marketplace",
+        "theme.pack-export"
+      ]
     },
     {
       "id": "GS2-O06",
@@ -730,7 +761,10 @@
         "commit": "10071a738cf8775907dfc382feee5a9d3f5f5531",
         "scope": "Bound command history input, filter application IDs and control characters, explicit clear/remove with error feedback, direct catalog feature routing, keyboard result actions. Full restart and accessibility acceptance deferred.",
         "state": "implemented_pending_ci"
-      }
+      },
+      "core_3750_module_obligations": [
+        "desktop.command-palette"
+      ]
     },
     {
       "id": "GS2-O07",
@@ -810,6 +844,13 @@
           ],
           "status": "source_only_pending_ci"
         }
+      ],
+      "core_3750_module_obligations": [
+        "desktop.snap-layouts",
+        "desktop.window-switcher",
+        "desktop.multi-monitor",
+        "widgets.designer",
+        "widgets.layout-studio"
       ]
     },
     {
@@ -875,6 +916,14 @@
           ],
           "status": "source_only_pending_ci"
         }
+      ],
+      "core_3750_module_obligations": [
+        "windows.hot-corners",
+        "windows.window-rules",
+        "desktop.spaces",
+        "wallpaper.scene-rules",
+        "automation.studio",
+        "automation.profile-scheduler"
       ]
     },
     {
@@ -961,6 +1010,11 @@
           "assessed_in": "ACC04",
           "evidence_kind": "exact_scoped_ci"
         }
+      ],
+      "core_3750_module_obligations": [
+        "widgets.data-sources",
+        "plugin.sdk",
+        "plugin.gallery"
       ]
     },
     {
@@ -1015,6 +1069,10 @@
           ],
           "status": "source_only_pending_ci"
         }
+      ],
+      "core_3750_module_obligations": [
+        "wallpaper.weather",
+        "wallpaper.scene-composer"
       ]
     },
     {
@@ -1070,6 +1128,9 @@
           "title": "Verify resource and visual acceptance",
           "state": "unassessed"
         }
+      ],
+      "core_3750_module_obligations": [
+        "wallpaper.scene-3d"
       ]
     },
     {
@@ -2686,7 +2747,12 @@
           48507673503,
           48507673481
         ]
-      }
+      },
+      "core_3750_module_obligations": [
+        "system.diagnostics",
+        "wallpaper.performance",
+        "wallpaper.gpu-manager"
+      ]
     },
     {
       "id": "GS3-O19",
@@ -2727,7 +2793,10 @@
           48506680936
         ],
         "scope_completed": "Persisted approval readback, exact hold reason and direct recovery route passed prior Core/installer/plugin CI; physical Windows update gate remains open."
-      }
+      },
+      "core_3750_module_obligations": [
+        "safety.compat-guard"
+      ]
     },
     {
       "id": "GS3-O20",
@@ -2755,6 +2824,10 @@
           "title": "Complete native original-user registry recovery gate",
           "state": "unassessed"
         }
+      ],
+      "core_3750_module_obligations": [
+        "start.shell-replacement",
+        "taskbar.opsis-replacement"
       ]
     },
     {
@@ -3039,6 +3112,9 @@
           ],
           "status": "source_only_pending_ci"
         }
+      ],
+      "core_3750_module_obligations": [
+        "control.opsis-center"
       ]
     },
     {
@@ -4190,5 +4266,22 @@
         48529948983
       ]
     }
-  ]
+  ],
+  "opsis_3750_core_coverage": {
+    "path": "docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
+    "source_3_0": "ee84ec7d6b7675850f58f70ba88aaacb0029e3c6",
+    "source_3750": "94972fa1bcf46e13acc580093789f76a9196e161",
+    "module_count": 48,
+    "planned_registry_count": 4,
+    "native_declared_count": 44,
+    "primary_package_count": 14,
+    "mandatory_planned_ids": [
+      "start.shell-replacement",
+      "explorer.advanced",
+      "theme.gallery-marketplace",
+      "widgets.rainmeter-bridge"
+    ],
+    "status": "user-approved scope mapped; implementation and exact verification not credited",
+    "progress_credit": 0
+  }
 }

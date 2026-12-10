@@ -2983,5 +2983,22 @@
         48529948983
       ]
     }
-  ]
+  ],
+  "opsis_3750_core_coverage": {
+    "path": "docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
+    "source_3_0": "ee84ec7d6b7675850f58f70ba88aaacb0029e3c6",
+    "source_3750": "94972fa1bcf46e13acc580093789f76a9196e161",
+    "module_count": 48,
+    "planned_registry_count": 4,
+    "native_declared_count": 44,
+    "primary_package_count": 14,
+    "mandatory_planned_ids": [
+      "start.shell-replacement",
+      "explorer.advanced",
+      "theme.gallery-marketplace",
+      "widgets.rainmeter-bridge"
+    ],
+    "status": "user-approved scope mapped; implementation and exact verification not credited",
+    "progress_credit": 0
+  }
 }
