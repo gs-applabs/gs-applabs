@@ -206,6 +206,24 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
+      ],
+      "core_completion_history": [
+        {
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+          "scope": "Existing Start Studio and live DesktopLauncher search across application name and folder terms using existing Greek/Greeklish language policy; ranked group matches, alias-only matches retained. No Windows key interception or complete replacement claimed.",
+          "ci": [
+            48549860640,
+            48549860756,
+            48549860775
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-07"
+        }
       ]
     },
     {
@@ -373,7 +391,7 @@
             48543940255,
             48543940282
           ],
-          "status": "exact CI in progress",
+          "status": "exact CORE06 workflows PASS; no full module certification",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-06"
         }
@@ -760,6 +778,22 @@
           ],
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
+        },
+        {
+          "id": "GS2-O05",
+          "module": "theme.gallery-marketplace",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+          "scope": "Resolve selected official compatible theme from one immutable cache snapshot before live verification; concurrent catalog refresh cannot replace selected version or metadata. No new store or auto-apply.",
+          "ci": [
+            48549860640,
+            48549860756,
+            48549860775
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-07"
         }
       ],
       "latest_scoped_implementation": {
@@ -1012,6 +1046,22 @@
           "status": "exact CI in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-06"
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+          "scope": "Constant integer Calc supports literal prefix/suffix around one %1 placeholder via existing bounded parser, refuses additional/ambiguous numbered tokens and unresolved references. No runtime engine.",
+          "ci": [
+            48549860640,
+            48549860756,
+            48549860775
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-07"
         }
       ],
       "latest_scoped_implementation": {
@@ -1420,7 +1470,65 @@
         48543940255,
         48543940282
       ],
-      "status": "exact CI in progress; no full module credit",
+      "status": "all three exact workflows PASS; no full module certification",
+      "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-07",
+      "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+      "changes": [
+        {
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+          "scope": "Existing Start Studio and live DesktopLauncher search across application name and folder terms using existing Greek/Greeklish language policy; ranked group matches, alias-only matches retained. No Windows key interception or complete replacement claimed.",
+          "ci": [
+            48549860640,
+            48549860756,
+            48549860775
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O05",
+          "module": "theme.gallery-marketplace",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+          "scope": "Resolve selected official compatible theme from one immutable cache snapshot before live verification; concurrent catalog refresh cannot replace selected version or metadata. No new store or auto-apply.",
+          "ci": [
+            48549860640,
+            48549860756,
+            48549860775
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+          "scope": "Constant integer Calc supports literal prefix/suffix around one %1 placeholder via existing bounded parser, refuses additional/ambiguous numbered tokens and unresolved references. No runtime engine.",
+          "ci": [
+            48549860640,
+            48549860756,
+            48549860775
+          ],
+          "status": "exact CI in progress",
+          "progress_credit": 0
+        }
+      ],
+      "runs": [
+        48549860640,
+        48549860756,
+        48549860775
+      ],
+      "status": "exact CI pending; no full module credit",
       "progress_credit": 0
     }
   ],
