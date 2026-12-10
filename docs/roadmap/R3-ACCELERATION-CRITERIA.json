@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "ACC01",
+  "checkpoint": "ACC02",
   "policy": {
     "opsis_branch": "develop/3.6.0.3750",
     "maintenance_3_0": "owner-controlled; no automatic reads, merges, comparisons or writes",
@@ -11,14 +11,14 @@
       "tests": 15,
       "docs": 5
     },
-    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger."
+    "progress": "New operational criteria, not recovered original acceptance. Do not equate this new indicator with previous 40.38%. Unassessed is unknown, not zero implementation. Verification requires exact evidence. No original full package closed by this ledger. ACC02 distinguishes re-assessed historical exact scoped CI from newly implemented criteria. An operational criteria-complete row does not certify the unrecovered original package."
   },
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 300,
-    "verified": 8,
-    "implemented": 4
+    "unassessed": 281,
+    "verified": 23,
+    "implemented": 8
   },
   "packages": [
     {
@@ -84,7 +84,13 @@
         {
           "id": "GS2-G03.1",
           "title": "Validate all IDs and dependency edges",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/gs-applabs",
+          "commit": "c6080f63e1c5eb732e17316d15ded9b876dafac2",
+          "runs": [],
+          "note": "104 unique IDs, 312 criterion IDs, 238 valid dependency edges, topological order covers 104; connector readback validated.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS2-G03.2",
@@ -329,12 +335,28 @@
         {
           "id": "GS2-U05.1",
           "title": "Pin ENFIA WPF dependency and deployed hash",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4352587be8731e438fa64321129e491cb9b12de6",
+          "runs": [
+            48493611330
+          ],
+          "note": "Exact pinned public WPF candidate and deployed DLL verified.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS2-U05.2",
           "title": "Pass exact WPF consumer tests",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4352587be8731e438fa64321129e491cb9b12de6",
+          "runs": [
+            48493611330
+          ],
+          "note": "Existing EnfiaPro test suite passed on exact WPF candidate.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS2-U05.3",
@@ -356,7 +378,15 @@
         {
           "id": "GS2-U06.1",
           "title": "Pin PGK WPF dependency and deployed hash",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "e6fc90c88ae171ccc8e031b5c962b58878bab727",
+          "runs": [
+            48486267038
+          ],
+          "note": "Exact WPF candidate and deployed DLL hash verified; synthetic fixture only.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS2-U06.2",
@@ -448,12 +478,28 @@
         {
           "id": "GS2-O01.2",
           "title": "Validate dependency graph and registration invariants",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964202
+          ],
+          "note": "Pure graph tests and existing module registry integration passed both Windows runners.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS2-O01.3",
           "title": "Exercise module registry on actual host",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964202
+          ],
+          "note": "Actual existing module registry integration step PASS on both runners.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         }
       ]
     },
@@ -974,7 +1020,15 @@
         {
           "id": "GS2-M05.1",
           "title": "Audit renderer IPC and navigation privileges",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "7a8b9654158eaa76440b39221abcd11a3ed18fb8",
+          "runs": [
+            48496009494
+          ],
+          "note": "Existing renderer media ticket bound to selected file identity; strict GET/HEAD and replacement rejection regression. This is a scoped IPC capability fix, not full audit.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-M05.2",
@@ -1441,8 +1495,13 @@
           "title": "Prevent provider error secrets leaking to client or diagnostics",
           "state": "implemented",
           "repo": "gs-applabs/Kombos",
-          "commit": "33ae7bc1e77cb68adf716a010eb8f93fe0c0f790",
-          "note": "Provider failures redacted; full privacy audit pending."
+          "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
+          "note": "Injected provider error and failing diagnostic callback regression validates redaction and successful fallback; exact CI pending.",
+          "runs": [
+            48496192799
+          ],
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation"
         }
       ]
     },
@@ -1462,8 +1521,14 @@
           "title": "Bound gateway cancellation and listener restart",
           "state": "implemented",
           "repo": "gs-applabs/Kombos",
-          "commit": "33ae7bc1e77cb68adf716a010eb8f93fe0c0f790",
-          "note": "Bounded request lifetime and restart fixture; latest corrected CI pending. Latest exact Windows tests and installer pass; direct cancellation timeout fixture still required."
+          "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
+          "note": "Actual loopback deadline cancels injected provider and prevents fallback test added; exact CI pending.",
+          "runs": [
+            48496192799,
+            48496192843
+          ],
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-K02.2",
@@ -1873,7 +1938,15 @@
         {
           "id": "GS2-L07.1",
           "title": "Verify exact offline reader and installer on actual corpus",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "7e8a9afdd9fae963f60111fe83667adc892c4e62",
+          "runs": [
+            48494440645
+          ],
+          "note": "Production workflow validates committed translation snapshot and installs actual integrated offline reader; no independent philological claim.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS2-L07.2",
@@ -2104,7 +2177,15 @@
         {
           "id": "GS3-G09.2",
           "title": "Run live four-app coexistence and transport",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964103
+          ],
+          "note": "Real four-app coexistence and live Media Suite transport step PASS; physical audio output remains separate.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS3-G09.3",
@@ -2138,12 +2219,28 @@
         {
           "id": "GS3-O16.2",
           "title": "Verify dependency-ordered start stop and cancellation",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964202
+          ],
+          "note": "Pure core policies and real SDK2 worker protocol/lifecycle steps PASS on both runners.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS3-O16.3",
           "title": "Exercise existing host lifecycle on exact Windows build",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964202
+          ],
+          "note": "Actual published executable startup and graceful shutdown step PASS on both runners.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         }
       ]
     },
@@ -2172,7 +2269,15 @@
         {
           "id": "GS3-O17.3",
           "title": "Validate installer and runtime contract match",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964202
+          ],
+          "note": "Installer/runtime dependency manifest projection verification PASS on both runners.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         }
       ]
     },
@@ -2286,7 +2391,16 @@
         {
           "id": "GS3-O21.2",
           "title": "Inject package replacement interruption and recovery",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8f36a955e869d2f5c685fe6c02c8664eeb984eaf",
+          "runs": [
+            48495914993,
+            48495914966
+          ],
+          "note": "Existing journal validates exact phase and rechecks host policy before both renames; pure phase regressions added; actual interruption test not yet proven.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS3-O21.3",
@@ -2344,7 +2458,15 @@
         {
           "id": "GS3-U09.2",
           "title": "Run reduced-motion high-contrast and fallback smoke",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+          "runs": [
+            48496061206
+          ],
+          "note": "Canonical composition native dispatch rejects invalid styles; failed render cache corrected; exact native smoke pending, reduced motion/high contrast acceptance broader.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS3-U09.3",
@@ -2544,7 +2666,15 @@
         {
           "id": "GS3-O28.1",
           "title": "Run actual hosted Crawler and Chronikologio",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964103
+          ],
+          "note": "Load both plugins inside Opsis and verify calendar + feeds step PASS.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS3-O28.2",
@@ -2585,7 +2715,15 @@
         {
           "id": "GS3-O29.2",
           "title": "Exercise actual upgrade rollback and installed payload",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "8939d1a4fb99de4e0e9632b3a0ae6fe0d2233f19",
+          "runs": [
+            48493964147
+          ],
+          "note": "Actual upgrade rollback interrupted copy settings and uninstall passed on Windows 2022 and 2025.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS3-O29.3",
@@ -2755,7 +2893,15 @@
         {
           "id": "GS3-C06.1",
           "title": "Verify private GEDCOM graph and offline preservation",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
+          "runs": [
+            48495644243
+          ],
+          "note": "Private GEDCOM graph edge budget and deduplication implemented; actual test CI pending at record.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS3-C06.2",
@@ -2933,7 +3079,15 @@
         {
           "id": "GS3-L10.2",
           "title": "Verify current reader print and export behavior",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "7e8a9afdd9fae963f60111fe83667adc892c4e62",
+          "runs": [
+            48494440680
+          ],
+          "note": "Exact WPF CI print paginator, polytonic alphabet, page numbering, clickable TOC and back cover steps passed.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci"
         },
         {
           "id": "GS3-L10.3",
@@ -2983,7 +3137,15 @@
         {
           "id": "GS3-L12.1",
           "title": "Verify public WPF reader and editorial regression",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "980742d0a2a22b3cdbb1e303ee23bb90ec8808fe",
+          "runs": [
+            48495828542
+          ],
+          "note": "Exact editorial-contracts and exact-wpf-candidate jobs 148977745473/148977745858 passed; synthetic fixture, full workflow still running.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "current_exact_scoped_job"
         },
         {
           "id": "GS3-L12.2",
@@ -3029,15 +3191,15 @@
   "verified_by_owner": {
     "governance": {
       "total": 27,
-      "verified": 0,
+      "verified": 2,
       "implemented": 0,
-      "unassessed": 27
+      "unassessed": 25
     },
     "Opsis.UI": {
       "total": 12,
       "verified": 0,
-      "implemented": 0,
-      "unassessed": 12
+      "implemented": 1,
+      "unassessed": 11
     },
     "GearWin": {
       "total": 18,
@@ -3053,15 +3215,15 @@
     },
     "EnfiaPro": {
       "total": 24,
-      "verified": 1,
+      "verified": 3,
       "implemented": 0,
-      "unassessed": 23
+      "unassessed": 21
     },
     "Pagkosmia-Logotechnia-App": {
       "total": 21,
-      "verified": 0,
+      "verified": 2,
       "implemented": 0,
-      "unassessed": 21
+      "unassessed": 19
     },
     "Opsis.UI-public": {
       "total": 6,
@@ -3071,15 +3233,15 @@
     },
     "Opsis": {
       "total": 87,
-      "verified": 3,
-      "implemented": 0,
-      "unassessed": 84
+      "verified": 10,
+      "implemented": 1,
+      "unassessed": 76
     },
     "OpsisMediaSuite": {
       "total": 24,
       "verified": 0,
-      "implemented": 0,
-      "unassessed": 24
+      "implemented": 1,
+      "unassessed": 23
     },
     "OpsisNewsCrawler": {
       "total": 21,
@@ -3090,14 +3252,14 @@
     "san-shmera": {
       "total": 18,
       "verified": 0,
-      "implemented": 0,
-      "unassessed": 18
+      "implemented": 1,
+      "unassessed": 17
     },
     "HELLENIKA": {
       "total": 18,
-      "verified": 1,
+      "verified": 3,
       "implemented": 0,
-      "unassessed": 17
+      "unassessed": 15
     },
     "gs-applabs": {
       "total": 9,
@@ -3123,5 +3285,17 @@
       "implemented": 0,
       "unassessed": 3
     }
-  }
+  },
+  "scoped_changes": [
+    {
+      "checkpoint": "ACC02",
+      "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "commit": "980742d0a2a22b3cdbb1e303ee23bb90ec8808fe",
+      "criterion": "GS3-L12.1",
+      "scope": "Existing reader profile compare-before-write, bounded load, valid backup recovery and real WPF smoke. Exact WPF synthetic job pass; production corpus blocked."
+    }
+  ],
+  "operational_criteria_complete": [
+    "GS3-O16"
+  ]
 }
