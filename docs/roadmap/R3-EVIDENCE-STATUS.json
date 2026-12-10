@@ -2648,6 +2648,33 @@
     "policy": "Mandatory for every new session and every active development/compatibility check: resolve current branch HEAD, pin exact commit for CI, never use main, 1.x, alpha or latest public release as replacement. Historical evidence only. Drafts must not be automatically installed; exact certified published v2.0.0 only for production.",
     "checked_source": "b34296bbf798bec98cddb85540207994719727a3",
     "opsis_3645_enforcement": "d009295dc7f2ceb44353ad647128469e66cd3b46",
-    "status": "source enforcement committed; new CI and runtime pending; no progress credit"
+    "status": "Exact 2.0.0 standalone candidate CI passed; combined OPSIS 3645 host pending; no progress credit"
+  },
+  "opsis_3645_certification": {
+    "branch": "fix/3.0.1.3645-crawler-tray",
+    "source": "9f00cff67a838c77f9963d34aa9dd2956e68d387",
+    "runtime_crawler_source": "5326fe784a7ed8531032ffa01e507e13184c1482",
+    "crawler_ci_only_revision": "f405e945c65a1ee95b1dc9951aaea396f2dab391",
+    "crawler_windows_ci": 48515779295,
+    "crawler_installer_ci": 48515779603,
+    "crawler_installer_jobs_passed": 11,
+    "chronikologio_branch": "release/2.0.0",
+    "chronikologio_source": "b34296bbf798bec98cddb85540207994719727a3",
+    "chronikologio_ci": 48502458184,
+    "host_installer_ci": 48516124296,
+    "host_installer_artifact": 16388382240,
+    "host_installer_status": "built; actual install and 60 minute host endurance pending; unverified test artifact",
+    "compatibility_failure": {
+      "run": 48516124121,
+      "scope": "stale hardcoded host version check after successful host compile and node source tests"
+    },
+    "compatibility_repair": {
+      "branch": "qa/3645-plugin-compatibility",
+      "commit": "d5d571e26d507a5ec9a51f8443064d09ff4e2c6c",
+      "run": 48517715826,
+      "status": "in progress; exact same application source as installer candidate; CI-only changes; no overlapping installer execution triggered"
+    },
+    "release_approval": false,
+    "progress_credit": 0
   }
 }
