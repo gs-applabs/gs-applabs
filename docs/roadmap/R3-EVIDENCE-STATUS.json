@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "roadmap": "GS-APPLABS-2026-12-07-R3",
-  "checkpoint": "NEXT-23",
+  "checkpoint": "NEXT-24",
   "as_of": "2026-12-10",
-  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only.",
+  "scope": "Sanitized status/evidence overlay only; original registry remains the source of IDs and requirements. Independent reconstruction from the recovered 3750-30 snapshot, not an exact recovery of NEXT-15 overlay. Unreviewed rows retain historical baseline, not a claim of latest state. All partial entries carry half weight; no full certifications inferred. NEXT-23 includes complete published 3625 file/commit inventory in sibling OPSIS-3625-DELTA.json. New statuses reflect scoped evidence only. NEXT-24 adds narrow explicit legacy registry cleanup within existing recovery owner, UI access, and further 3625 control reconciliation. No new IDs or full certifications.",
   "historical_checkpoint": {
     "partial": 67,
     "planned": 35,
@@ -351,12 +351,18 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 2,
         "scope": "Reconciliation only; no full acceptance inferred."
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+        "scope": "Explicit original-user legacy startup alias cleanup uses existing RecoveryHub typed rollback transaction; CLI and UI, backup before write, disposable HKCU tests; final CI pending."
       }
     },
     {
@@ -1259,12 +1265,18 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 2,
         "scope": "Reconciliation only; no full acceptance inferred."
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+        "scope": "Legacy Registry Cleanup restricted to exact redundant HKCU Run aliases, current canonical command and SID; SHA256-bound preview, durable backup, readback and rollback. No HKLM or shell/screen saver changes, no automatic cleanup; broader ownership and physical UI gates remain open."
       }
     },
     {
@@ -1278,12 +1290,18 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 8,
         "scope": "Reconciliation only; no full acceptance inferred."
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+        "scope": "Recovery & safety UI exposes same cleanup/rollback API and explicit confirmation; CLI remains available; no duplicate recovery owner."
       }
     },
     {
@@ -1346,12 +1364,18 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 25,
         "scope": "Reconciliation only; no full acceptance inferred."
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+        "scope": "3625 container title/rename alignment transferred and common UI controls preserved; full DPI and all-theme acceptance pending."
       }
     },
     {
@@ -1396,12 +1420,18 @@
       ],
       "baseline_status": "partial",
       "status": "partial",
-      "basis": "recovered_snapshot_only",
+      "basis": "scoped_evidence",
       "release_delta": {
         "version": "3.0.0.3625",
         "inventory": "docs/roadmap/OPSIS-3625-DELTA.json",
         "mapped_paths": 2,
         "scope": "Reconciliation only; no full acceptance inferred."
+      },
+      "evidence_history": [],
+      "evidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
+        "scope": "3625 visualizer FlatToggle/FlatComboBox and nine position pills forwarded with same pinned shared UI binary; existing native audio and visual acceptance remain open."
       }
     },
     {
@@ -1660,20 +1690,41 @@
     }
   ],
   "previous_checkpoint": {
-    "checkpoint": "NEXT-22",
+    "checkpoint": "NEXT-23",
     "counts": {
       "blocked_original_files": 1,
-      "partial": 82,
-      "planned": 20,
+      "partial": 84,
+      "planned": 18,
       "failed_ci": 1
     },
-    "weighted_percent": 39.42
+    "weighted_percent": 40.38
   },
   "release_delta": {
     "file": "docs/roadmap/OPSIS-3625-DELTA.json",
     "published_version": "3.0.0.3625",
     "published_commit": "340465f088af108d43f6fa1c4c78e897d20a5083",
-    "development_commit": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+    "development_commit": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
     "files": 117
+  },
+  "legacy_registry_cleanup": {
+    "owner": "OpsisRecoveryHub",
+    "source_commit": "1a31c6c31c9d7c0f11f3bf90b22dc50a2229ef16",
+    "ui_commit": "a76d2622523ad10891fe634ca586373316e1e60c",
+    "work_packages": [
+      "GS2-O02",
+      "GS3-O20",
+      "GS3-O21"
+    ],
+    "scope": "Redundant original-user HKCU Run aliases with exact same live canonical Opsis.exe --background command only.",
+    "status": "source_implemented_ci_pending",
+    "excluded": [
+      "HKLM",
+      "Windows and third-party keys",
+      "unknown stale executable paths",
+      "subtree deletion",
+      "automatic execution",
+      "screensaver and shell registration cleanup"
+    ],
+    "docs": "https://github.com/gs-applabs/Opsis/blob/develop/3.6.0.3750/docs/LEGACY-REGISTRY-CLEANUP.md"
   }
 }

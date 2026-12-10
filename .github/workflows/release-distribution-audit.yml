@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main, 'docs/gearwin-updater-standard']
-    paths: ['distribution/release-specs.json','tools/create_winget_drafts.py','tools/audit_release_drafts.ps1','tools/release-preflight.ps1','tools/test_release_preflight.ps1','tools/validate_r3_status.py','.github/workflows/release-distribution-audit.yml']
+    paths: ['distribution/release-specs.json','tools/create_winget_drafts.py','tools/audit_release_drafts.ps1','tools/release-preflight.ps1','tools/test_release_preflight.ps1','tools/validate_r3_status.py','docs/roadmap/R3-EVIDENCE-STATUS.json','docs/roadmap/OPSIS-3625-DELTA.json','.github/workflows/release-distribution-audit.yml']
 permissions:
   contents: read
 jobs:

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "R3-NEXT-23",
+  "checkpoint": "R3-NEXT-24",
   "published": {
     "version": "3.0.0.3625",
     "tag": "v3.0.0.3625",
@@ -66,7 +66,7 @@
   },
   "development": {
     "version": "3.6.0.3750",
-    "commit": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+    "commit": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
     "branch": "develop/3.6.0.3750"
   },
   "commit_count": 31,
@@ -199,10 +199,12 @@
   "file_count": 117,
   "dispositions": {
     "review_version_or_release_specific_do_not_copy_blindly": 27,
-    "review_and_integrate_unique_changes": 49,
+    "review_and_integrate_unique_changes": 45,
     "same_blob_or_same_absence": 30,
-    "forwarded_exact_ci_pending": 9,
-    "targeted_adaptation_ci_pending": 2
+    "forwarded_exact_ci_pending": 3,
+    "forwarded_exact_prior_ci_pass": 9,
+    "targeted_adaptation_prior_ci_pass": 2,
+    "targeted_adaptation_ci_pending": 1
   },
   "files": [
     {
@@ -1020,9 +1022,9 @@
       "change": "modified",
       "baseline_blob": "3e0ef422fbb6c092a01dbeb5b8b00f9a6ed68b70",
       "published_blob": "d2c99595190e2c4d50faada32e23b3ede29306d6",
-      "development_blob": "3e0ef422fbb6c092a01dbeb5b8b00f9a6ed68b70",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "d2c99595190e2c4d50faada32e23b3ede29306d6",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS2-O02",
         "GS3-O24"
@@ -1033,9 +1035,9 @@
       "change": "added",
       "baseline_blob": null,
       "published_blob": "8dde2762cc3cec2a2d17a75e9cbcc17ad730c401",
-      "development_blob": null,
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "8dde2762cc3cec2a2d17a75e9cbcc17ad730c401",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O27"
       ]
@@ -1045,9 +1047,9 @@
       "change": "modified",
       "baseline_blob": "02442f423d2fde3996707a9a4965caf9607c80e6",
       "published_blob": "a6e4d7f0695bc30adfa75482b76e8dad0dd589b7",
-      "development_blob": "02442f423d2fde3996707a9a4965caf9607c80e6",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "a6e4d7f0695bc30adfa75482b76e8dad0dd589b7",
+      "relation": "exact_match",
+      "disposition": "forwarded_exact_ci_pending",
       "work_packages": [
         "GS3-O27"
       ]
@@ -1057,7 +1059,7 @@
       "change": "modified",
       "baseline_blob": "987ce2d87859d6a94fe24cf22ba464a653a698a2",
       "published_blob": "9579666865d3896f8c3e685ca9682a4bced830c1",
-      "development_blob": "13e8ec50f582a7280f079d064117eb007775f6e7",
+      "development_blob": "aa81828329a79f7c83258758d2d15f0c6f025c7c",
       "relation": "divergent",
       "disposition": "review_and_integrate_unique_changes",
       "work_packages": [
@@ -1089,7 +1091,7 @@
       "published_blob": "5fc88cacc54036e7c5af4c825abf16af4ee28f97",
       "development_blob": "5fc88cacc54036e7c5af4c825abf16af4ee28f97",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O11",
         "GS2-O13"
@@ -1102,7 +1104,7 @@
       "published_blob": "50ee420a579c191169aaa9f9b6dead08c67a3a12",
       "development_blob": "50ee420a579c191169aaa9f9b6dead08c67a3a12",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O06",
         "GS3-O24"
@@ -1115,7 +1117,7 @@
       "published_blob": "baa1164ceac8dbac06484f2a065ba1cdaa2a5b48",
       "development_blob": "0e9f839b9f765148fd98834a2dd19427820e493f",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS3-O17",
         "GS3-O20"
@@ -1182,7 +1184,7 @@
       "published_blob": "1f85bd14707e05389a572c1ae129d1f1e58aab14",
       "development_blob": "1f85bd14707e05389a572c1ae129d1f1e58aab14",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS3-O20",
         "GS2-O11"
@@ -1221,7 +1223,7 @@
       "published_blob": "e20dc6227e1579df050045e8d68eb1f498de69b2",
       "development_blob": "e20dc6227e1579df050045e8d68eb1f498de69b2",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O11",
         "GS2-O13"
@@ -1381,7 +1383,7 @@
       "published_blob": "b397164ee7607d195e710b85f577025c74dc92e5",
       "development_blob": "b397164ee7607d195e710b85f577025c74dc92e5",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O11",
         "GS2-O13"
@@ -1394,7 +1396,7 @@
       "published_blob": "a6af8b816932de17ee42770493e59f729bc43266",
       "development_blob": "a6af8b816932de17ee42770493e59f729bc43266",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O11",
         "GS2-O13"
@@ -1407,7 +1409,7 @@
       "published_blob": "5b236804a337ce3d01aebfc3ee08addff621484f",
       "development_blob": "5b236804a337ce3d01aebfc3ee08addff621484f",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O11",
         "GS2-O13"
@@ -1420,7 +1422,7 @@
       "published_blob": "13209a9b625615ce4a77e17456277fe19f6e48c5",
       "development_blob": "13209a9b625615ce4a77e17456277fe19f6e48c5",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O11",
         "GS2-O13"
@@ -1496,9 +1498,9 @@
       "change": "modified",
       "baseline_blob": "0beb37ef2dc25db3ec7e307d8e1212bf5ba4289d",
       "published_blob": "57693d5f99507f38aa716d62e5a6a6bfd008c874",
-      "development_blob": "0de6569ad87380b603774b5579b60201f28f5680",
+      "development_blob": "12bab18c1f287effcc0a5dce285c13bd841b2ffc",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS2-O15",
         "GS2-G04",
@@ -1510,9 +1512,9 @@
       "change": "modified",
       "baseline_blob": "219f6fabe0d9a99942a403be765752ace2a41038",
       "published_blob": "93ad0e0f709ce4fba6c80f5b130e13c6f2f9e3be",
-      "development_blob": "119626572f9bb5de54d912bdfa77ed59e2ed10ec",
+      "development_blob": "25c6b7b31fde6653bb07633e429a571aad403f78",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O15",
         "GS2-G04",
@@ -1553,7 +1555,7 @@
       "published_blob": "e7ff229bb06e20fe9c88a8b6385e330df99bd4b8",
       "development_blob": "e7ff229bb06e20fe9c88a8b6385e330df99bd4b8",
       "relation": "exact_match",
-      "disposition": "forwarded_exact_ci_pending",
+      "disposition": "forwarded_exact_prior_ci_pass",
       "work_packages": [
         "GS2-O11",
         "GS2-O13"
@@ -1761,5 +1763,15 @@
       ]
     }
   ],
-  "policy": "Every path changed since the published 3600 tag is enumerated from full trees; clean_delta means non-overlap with 3600 blob, not verified compatibility. Mapping may span existing work packages without adding IDs. Source matches are not CI/physical certification. Preserve 3750 version, Core and ownership. No published binary replacement or automatic release promotion."
+  "policy": "Every path changed since the published 3600 tag is enumerated from full trees; clean_delta means non-overlap with 3600 blob, not verified compatibility. Mapping may span existing work packages without adding IDs. Source matches are not CI/physical certification. Preserve 3750 version, Core and ownership. No published binary replacement or automatic release promotion.",
+  "previous_certified_subset": {
+    "commit": "7f8b9b73c56fcf48c43da35764769ca610e8a395",
+    "runs": [
+      48481478348,
+      48481478352,
+      48481478362
+    ],
+    "conclusion": "success",
+    "scope": "Foundation, actual installer upgrade, plugin compatibility; not final physical or release certification."
+  }
 }
