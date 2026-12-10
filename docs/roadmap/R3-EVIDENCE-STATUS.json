@@ -406,22 +406,27 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "93fd6ead71d0076288ff2abaebb3b367faf11e46",
-        "scope": "Explorer Studio: atomic named-session rename, preserves ordered folder list; rejects collisions; recovery snapshot and explicit rename dialog. No native shell changes."
+        "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "scope": "DeskStrip: create/edit/rename/delete launch groups and reorder selected apps; collision rejection, group cap and existing ordered launch owner. Widget catalog search and source filter, validated layout duplication."
       },
       "evidence_history": [
         {
           "repo": "gs-applabs/Opsis",
           "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
           "scope": "Hot Corners tracks display and configured action as well as corner, rechecks admission immediately before activation and delegates Task View to existing VirtualWorkspaces owner."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "93fd6ead71d0076288ff2abaebb3b367faf11e46",
+          "scope": "Explorer Studio: atomic named-session rename, preserves ordered folder list; rejects collisions; recovery snapshot and explicit rename dialog. No native shell changes."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
         "ci": [
-          48527526116,
-          48527526141,
-          48527526389
+          48529949059,
+          48529948983,
+          48529949058
         ],
         "status": "pending_ci"
       }
@@ -438,8 +443,24 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
-        "scope": "Appearance preset preview includes current/target mappings, edge and fullscreen pause; writes only owned fields via existing serialized settings update."
+        "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "scope": "Appearance: theme selection summary for dark mode, transparency, accent, effects and wallpaper; explicit confirmation before existing apply operation."
+      },
+      "evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+          "scope": "Appearance preset preview includes current/target mappings, edge and fullscreen pause; writes only owned fields via existing serialized settings update."
+        }
+      ],
+      "mass_implementation_candidate": {
+        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "ci": [
+          48529949059,
+          48529948983,
+          48529949058
+        ],
+        "status": "pending_ci"
       }
     },
     {
@@ -498,22 +519,27 @@
       },
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
-        "scope": "DeskZones: exact persisted geometry retained when opening editor or switching monitor; cross-monitor copy uses validated portable layout, previews only until Apply; wrapped action row."
+        "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "scope": "DeskContainers: find next by title across existing workspace list and canvas, keyboard Enter, direct rename via existing host."
       },
       "evidence_history": [
         {
           "repo": "gs-applabs/Opsis",
           "ref": "98128d469078d1de19838230c4abbfb2200d5d50",
           "scope": "AutoTile manual approval stores PID/thread, refuses safety hold, uses exact preview instead of enumerating again, undo skips changed geometry and wrong owner."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+          "scope": "DeskZones: exact persisted geometry retained when opening editor or switching monitor; cross-monitor copy uses validated portable layout, previews only until Apply; wrapped action row."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
         "ci": [
-          48527526116,
-          48527526141,
-          48527526389
+          48529949059,
+          48529948983,
+          48529949058
         ],
         "status": "pending_ci"
       }
@@ -1775,12 +1801,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "48489590104",
           "scope": "Exact previous candidate responsive container tabs and late navigation compiled and prior focused foundation passed; physical visual acceptance still open."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "98128d469078d1de19838230c4abbfb2200d5d50",
+          "scope": "Universal search popup bounds follow DPI and client size; no full locale/DPI certification."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "98128d469078d1de19838230c4abbfb2200d5d50",
-        "scope": "Universal search popup bounds follow DPI and client size; no full locale/DPI certification."
+        "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "scope": "Shared UI: bilingual searchable container and widget controls, selected identity preservation, theme review, launch group ordering."
       },
       "pending_3645_reconciliation": {
         "source": "8dc23fb3389eb2115dd51e94ab4abbd765b222f8",
@@ -1795,6 +1826,15 @@
           48506680936
         ],
         "scope_completed": "Existing Opsis.UI tray renderer now applied to DeskStrip context menu and initially empty dynamic submenus; same live palette, native controls and high contrast. Visual acceptance deferred."
+      },
+      "mass_implementation_candidate": {
+        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "ci": [
+          48529949059,
+          48529948983,
+          48529949058
+        ],
+        "status": "pending_ci"
       }
     },
     {
@@ -1898,12 +1938,17 @@
           "repo": "gs-applabs/Opsis",
           "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
           "scope": "3625 visualizer FlatToggle/FlatComboBox and nine position pills forwarded with same pinned shared UI binary; existing native audio and visual acceptance remain open."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
+          "scope": "Existing visualizer preserves explicit missing display choice rather than fallback, adds stop preview, clears on display change, uses reusable frequency/waveform buffers; media-read exceptions contained. Physical audio/device-change acceptance open."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
-        "scope": "Existing visualizer preserves explicit missing display choice rather than fallback, adds stop preview, clears on display change, uses reusable frequency/waveform buffers; media-read exceptions contained. Physical audio/device-change acceptance open."
+        "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "scope": "Audio Visualizer: copy active palette to selected other preset in a single existing controller update without changing current preset or audio input."
       },
       "pending_3645_reconciliation": {
         "source": "02203484d05cd9b30ceeb235027f6af214fcc0f7",
@@ -1919,6 +1964,15 @@
           48507673481
         ],
         "target_commit": "6442aa8acb5c811e1f9de81d4293706d96f5b20f"
+      },
+      "mass_implementation_candidate": {
+        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "ci": [
+          48529949059,
+          48529948983,
+          48529949058
+        ],
+        "status": "pending_ci"
       }
     },
     {
@@ -2743,46 +2797,96 @@
     "integration_policy": "CI-only tested changes and readiness metadata integrated, frozen installer source unchanged; skip redundant push CI, retain in-flight exact installer run"
   },
   "opsis_mass_implementation": {
-    "head": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+    "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
     "branch": "develop/3.6.0.3750",
     "commits": [
-      "93fd6ead71d0076288ff2abaebb3b367faf11e46",
-      "868f0b88feec1b54d67e30f28250f19f23cf271b",
-      "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6"
+      "8bcd7e29c1aea4f84228b8336defc54dd7540bf7"
     ],
     "packages": [
       "GS2-O04",
-      "GS2-O08",
+      "GS2-O05",
       "GS2-O07",
-      "GS2-O11"
+      "GS3-O24",
+      "GS3-O27"
     ],
     "changes": [
       {
         "id": "GS2-O04",
-        "ref": "93fd6ead71d0076288ff2abaebb3b367faf11e46",
-        "scope": "Explorer Studio: atomic named-session rename, preserves ordered folder list; rejects collisions; recovery snapshot and explicit rename dialog. No native shell changes."
+        "scope": "DeskStrip: create/edit/rename/delete launch groups and reorder selected apps; collision rejection, group cap and existing ordered launch owner. Widget catalog search and source filter, validated layout duplication."
       },
       {
-        "id": "GS2-O08",
-        "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
-        "scope": "Automation Studio: WeekendAt schedule through existing scheduler; select/load/edit existing rules with stable ID and stale-rule guard, explicit confirmation for active changes; enable/remove also check identity."
+        "id": "GS2-O05",
+        "scope": "Appearance: theme selection summary for dark mode, transparency, accent, effects and wallpaper; explicit confirmation before existing apply operation."
       },
       {
         "id": "GS2-O07",
-        "ref": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
-        "scope": "DeskZones: exact persisted geometry retained when opening editor or switching monitor; cross-monitor copy uses validated portable layout, previews only until Apply; wrapped action row."
+        "scope": "DeskContainers: find next by title across existing workspace list and canvas, keyboard Enter, direct rename via existing host."
       },
       {
-        "id": "GS2-O11",
-        "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
-        "scope": "Wallpaper Studio: installed add-on title/category search with paging reset, clear/Enter/Escape and distinct no-match message. UI-only source change, not playback or admission verification."
+        "id": "GS3-O24",
+        "scope": "Shared UI: bilingual searchable container and widget controls, selected identity preservation, theme review, launch group ordering."
+      },
+      {
+        "id": "GS3-O27",
+        "scope": "Audio Visualizer: copy active palette to selected other preset in a single existing controller update without changing current preset or audio input."
       }
     ],
     "ci": [
-      48527526116,
-      48527526141,
-      48527526389
+      48529949059,
+      48529948983,
+      48529949058
     ],
-    "scope": "Source implementations committed; no new verified criterion, no original package certified. Existing criteria state and weighted percentage unchanged. Extended native, mixed DPI and installer tests deferred; exact candidate workflows pending. 3.0 excluded."
-  }
+    "scope": "Mass implementation II: seven existing source files changed; prior exact candidate CI passed. No new full criterion or original package certification; extended native acceptance deferred; latest CI pending. No 3.0 changes."
+  },
+  "opsis_mass_implementation_history": [
+    {
+      "head": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+      "branch": "develop/3.6.0.3750",
+      "commits": [
+        "93fd6ead71d0076288ff2abaebb3b367faf11e46",
+        "868f0b88feec1b54d67e30f28250f19f23cf271b",
+        "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6"
+      ],
+      "packages": [
+        "GS2-O04",
+        "GS2-O08",
+        "GS2-O07",
+        "GS2-O11"
+      ],
+      "changes": [
+        {
+          "id": "GS2-O04",
+          "ref": "93fd6ead71d0076288ff2abaebb3b367faf11e46",
+          "scope": "Explorer Studio: atomic named-session rename, preserves ordered folder list; rejects collisions; recovery snapshot and explicit rename dialog. No native shell changes."
+        },
+        {
+          "id": "GS2-O08",
+          "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
+          "scope": "Automation Studio: WeekendAt schedule through existing scheduler; select/load/edit existing rules with stable ID and stale-rule guard, explicit confirmation for active changes; enable/remove also check identity."
+        },
+        {
+          "id": "GS2-O07",
+          "ref": "4e05ac0180c3e5c2920ff6d05f8572fb34fc01a6",
+          "scope": "DeskZones: exact persisted geometry retained when opening editor or switching monitor; cross-monitor copy uses validated portable layout, previews only until Apply; wrapped action row."
+        },
+        {
+          "id": "GS2-O11",
+          "ref": "868f0b88feec1b54d67e30f28250f19f23cf271b",
+          "scope": "Wallpaper Studio: installed add-on title/category search with paging reset, clear/Enter/Escape and distinct no-match message. UI-only source change, not playback or admission verification."
+        }
+      ],
+      "ci": [
+        48527526116,
+        48527526141,
+        48527526389
+      ],
+      "scope": "Source implementations committed; no new verified criterion, no original package certified. Existing criteria state and weighted percentage unchanged. Extended native, mixed DPI and installer tests deferred; exact candidate workflows pending. 3.0 excluded.",
+      "ci_status": "All three exact candidate workflows succeeded",
+      "verified_runs": [
+        48527526116,
+        48527526141,
+        48527526389
+      ]
+    }
+  ]
 }
