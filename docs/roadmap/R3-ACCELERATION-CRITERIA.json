@@ -741,6 +741,36 @@
             48533965004
           ],
           "progress_credit": 0
+        },
+        {
+          "pass": "CORE-COMPLETION-03",
+          "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
+          "change": {
+            "id": "widgets.rainmeter-bridge",
+            "legacy_id": "DEV-D02",
+            "package": "GS2-O04",
+            "scope": "Constant integer Calc String measures convert at import to native static text using existing bounded arithmetic; four additional date/time formats use shared validation/editor/renderer allowlist. Six smoke assertions added; no dynamic Calc or arbitrary execution."
+          },
+          "parallel_reused": [
+            "f985b1667b2ef11a608f48f306548b208122aca1",
+            "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
+            "33835695998731ef19f12cdb2bce5859912b3444"
+          ],
+          "runs": [
+            48538010305,
+            48538010323,
+            48538010428
+          ],
+          "status": "source committed; exact CI queued; no whole module or package verified",
+          "progress_credit": 0,
+          "changes": [
+            {
+              "id": "widgets.rainmeter-bridge",
+              "legacy_id": "DEV-D02",
+              "package": "GS2-O04",
+              "scope": "Constant integer Calc String measures convert at import to native static text using existing bounded arithmetic; four additional date/time formats use shared validation/editor/renderer allowlist. Six smoke assertions added; no dynamic Calc or arbitrary execution."
+            }
+          ]
         }
       ],
       "core_3750_legacy_aliases": [
@@ -4704,23 +4734,23 @@
     "status": "user-approved scope mapped; implementation and exact verification not credited",
     "progress_credit": 0,
     "latest_core_completion": {
-      "pass": "CORE-COMPLETION-02-SOURCE-RECOVERY",
-      "head": "ee32be30f8d30aa0a2dfb213bd1af091b6c4dc8c",
-      "source_recovery_count": 21,
+      "pass": "CORE-COMPLETION-03",
+      "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
       "change": {
         "id": "widgets.rainmeter-bridge",
-        "legacy_id": "DEV-D03",
+        "legacy_id": "DEV-D02",
         "package": "GS2-O04",
-        "scope": "Literal parenthesized arithmetic in visual geometry and font sizes with precedence, bounded depth/length/intermediate values and integer output; seven smoke assertions added; not dynamic Calc measures."
+        "scope": "Constant integer Calc String measures convert at import to native static text using existing bounded arithmetic; four additional date/time formats use shared validation/editor/renderer allowlist. Six smoke assertions added; no dynamic Calc or arbitrary execution."
       },
       "parallel_reused": [
-        "236dc7892983eabfa8a892c1b50596e454187cf1",
-        "b9cbeddd9141f7961ebff553cdb51cdae8a244bd"
+        "f985b1667b2ef11a608f48f306548b208122aca1",
+        "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
+        "33835695998731ef19f12cdb2bce5859912b3444"
       ],
       "runs": [
-        48535600419,
-        48535600398,
-        48535600186
+        48538010305,
+        48538010323,
+        48538010428
       ],
       "status": "source committed; exact CI queued; no whole module or package verified",
       "progress_credit": 0

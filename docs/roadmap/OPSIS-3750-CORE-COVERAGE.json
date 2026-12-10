@@ -966,6 +966,20 @@
           ],
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
+        },
+        {
+          "id": "widgets.rainmeter-bridge",
+          "legacy_id": "DEV-D02",
+          "package": "GS2-O04",
+          "scope": "Constant integer Calc String measures convert at import to native static text using existing bounded arithmetic; four additional date/time formats use shared validation/editor/renderer allowlist. Six smoke assertions added; no dynamic Calc or arbitrary execution.",
+          "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
+          "runs": [
+            48538010305,
+            48538010323,
+            48538010428
+          ],
+          "status": "implemented_pending_exact_ci",
+          "progress_credit": 0
         }
       ],
       "latest_scoped_implementation": {
@@ -1294,6 +1308,28 @@
       ],
       "status": "source committed; exact CI queued; no whole module or package verified",
       "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-03",
+      "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
+      "change": {
+        "id": "widgets.rainmeter-bridge",
+        "legacy_id": "DEV-D02",
+        "package": "GS2-O04",
+        "scope": "Constant integer Calc String measures convert at import to native static text using existing bounded arithmetic; four additional date/time formats use shared validation/editor/renderer allowlist. Six smoke assertions added; no dynamic Calc or arbitrary execution."
+      },
+      "parallel_reused": [
+        "f985b1667b2ef11a608f48f306548b208122aca1",
+        "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
+        "33835695998731ef19f12cdb2bce5859912b3444"
+      ],
+      "runs": [
+        48538010305,
+        48538010323,
+        48538010428
+      ],
+      "status": "source committed; exact CI queued; no whole module or package verified",
+      "progress_credit": 0
     }
   ],
   "recovered_legacy_core_requirements": {
@@ -1331,7 +1367,7 @@
         "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
         "primary_module": "widgets.rainmeter-bridge",
         "primary_package": "GS2-O04",
-        "current_scope": "Time/CPU/RAM subset exists; additional safe declarative measures open.",
+        "current_scope": "Time, CPU, RAM and bounded constant integer Calc String conversion; four additional temporal formats implemented. Broader declarative measures and runtime certification remain open.",
         "status": "reconciled_partial_or_open_not_certified",
         "progress_credit": 0
       },
