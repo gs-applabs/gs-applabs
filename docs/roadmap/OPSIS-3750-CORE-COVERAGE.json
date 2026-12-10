@@ -164,7 +164,11 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
-      }
+      },
+      "recovered_legacy_aliases": [
+        "DEV-D07",
+        "DEV-E01"
+      ]
     },
     {
       "id": "taskbar.native",
@@ -181,7 +185,10 @@
       ],
       "acceptance": "Complete supported native preferences and undo, verify no changes to unsupported values or competing shell owners.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "recovered_legacy_aliases": [
+        "DEV-E02"
+      ]
     },
     {
       "id": "taskbar.opsis-replacement",
@@ -198,7 +205,12 @@
       ],
       "acceptance": "Complete taskbar ownership, native restore, Explorer restart, pinned/running app behavior, tray and multi-monitor; verify atomic switch and no double owner.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "recovered_legacy_aliases": [
+        "DEV-E05",
+        "DEV-E06",
+        "DEV-E07"
+      ]
     },
     {
       "id": "taskbar.designer",
@@ -313,6 +325,10 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
+      ],
+      "recovered_legacy_aliases": [
+        "DEV-E03",
+        "DEV-E04"
       ]
     },
     {
@@ -480,7 +496,10 @@
       ],
       "acceptance": "Finish safe advanced visual content and preview, policy-aware supported settings, exact restore and no protected sign-in UI replacement.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "recovered_legacy_aliases": [
+        "DEV-E08"
+      ]
     },
     {
       "id": "cursor.trails",
@@ -676,7 +695,14 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
-      }
+      },
+      "recovered_legacy_aliases": [
+        "DEV-I01",
+        "DEV-I02",
+        "DEV-I03",
+        "DEV-I04",
+        "DEV-I06"
+      ]
     },
     {
       "id": "theme.pack-export",
@@ -850,6 +876,20 @@
           ],
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
+        },
+        {
+          "id": "widgets.rainmeter-bridge",
+          "legacy_id": "DEV-D03",
+          "package": "GS2-O04",
+          "scope": "Literal parenthesized arithmetic in visual geometry and font sizes with precedence, bounded depth/length/intermediate values and integer output; seven smoke assertions added; not dynamic Calc measures.",
+          "head": "ee32be30f8d30aa0a2dfb213bd1af091b6c4dc8c",
+          "runs": [
+            48535600419,
+            48535600398,
+            48535600186
+          ],
+          "status": "implemented_pending_exact_ci",
+          "progress_credit": 0
         }
       ],
       "latest_scoped_implementation": {
@@ -863,7 +903,14 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
-      }
+      },
+      "recovered_legacy_aliases": [
+        "DEV-D01",
+        "DEV-D02",
+        "DEV-D03",
+        "DEV-D04",
+        "DEV-D05"
+      ]
     },
     {
       "id": "widgets.rainmeter-ini-import",
@@ -1019,7 +1066,11 @@
       ],
       "acceptance": "Complete SDK permissions, contribution ABI, isolation, trust, lifecycle and exact current Crawler/Chronikologio 2.0.0 compatibility; reject unsupported providers.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "recovered_legacy_aliases": [
+        "DEV-D06",
+        "DEV-I05"
+      ]
     },
     {
       "id": "plugin.gallery",
@@ -1103,6 +1154,303 @@
       ],
       "status": "source committed; exact CI queued; no whole module or package verified",
       "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-02-SOURCE-RECOVERY",
+      "head": "ee32be30f8d30aa0a2dfb213bd1af091b6c4dc8c",
+      "source_recovery_count": 21,
+      "change": {
+        "id": "widgets.rainmeter-bridge",
+        "legacy_id": "DEV-D03",
+        "package": "GS2-O04",
+        "scope": "Literal parenthesized arithmetic in visual geometry and font sizes with precedence, bounded depth/length/intermediate values and integer output; seven smoke assertions added; not dynamic Calc measures."
+      },
+      "parallel_reused": [
+        "236dc7892983eabfa8a892c1b50596e454187cf1",
+        "b9cbeddd9141f7961ebff553cdb51cdae8a244bd"
+      ],
+      "runs": [
+        48535600419,
+        48535600398,
+        48535600186
+      ],
+      "status": "source committed; exact CI queued; no whole module or package verified",
+      "progress_credit": 0
     }
-  ]
+  ],
+  "recovered_legacy_core_requirements": {
+    "source_repository": "gs-applabs/Opsis",
+    "source_ref": "236dc7892983eabfa8a892c1b50596e454187cf1",
+    "source_paths": [
+      "docs/SOURCE-CONSOLIDATION.json",
+      "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+      "docs/OPSIS-UNIFIED-P3-P5-FEATURES.md"
+    ],
+    "historical_groups": [
+      "G10",
+      "G16",
+      "G17"
+    ],
+    "note": "Exact recovered DEV-D/E/I labels; old statuses and target historical only. Some security items cross G14/G18; existing primary package owner retained. No claim these are missing full original R3 definitions.",
+    "aliases": [
+      {
+        "id": "DEV-D01",
+        "original_requirement": "Rainmeter image meters",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "widgets.rainmeter-bridge",
+        "primary_package": "GS2-O04",
+        "current_scope": "Image meter local WebP/PNG/JPEG subset exists; mixed layouts and fidelity open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-D02",
+        "original_requirement": "More declarative measures",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "widgets.rainmeter-bridge",
+        "primary_package": "GS2-O04",
+        "current_scope": "Time/CPU/RAM subset exists; additional safe declarative measures open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-D03",
+        "original_requirement": "Math expressions",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "widgets.rainmeter-bridge",
+        "primary_package": "GS2-O04",
+        "current_scope": "Literal bounded visual geometry arithmetic implemented at ee32be30; dynamic declarative measure expressions still open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-D04",
+        "original_requirement": "Complex layouts",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "widgets.rainmeter-bridge",
+        "primary_package": "GS2-O04",
+        "current_scope": "Multi-shape and stacked rows exist; mixed type geometry and complex layouts open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-D05",
+        "original_requirement": "Font support",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "widgets.rainmeter-bridge",
+        "primary_package": "GS2-O04",
+        "current_scope": "Font family/style/alignment and MeterStyle subset exist; broader fidelity and runtime acceptance open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-D06",
+        "original_requirement": "Mod-by-mod compatibility audit",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "plugin.sdk",
+        "primary_package": "GS2-O10",
+        "current_scope": "Existing OpsisModCompatibility read-only inventory; audit individual mods; no external engine prerequisite.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-D07",
+        "original_requirement": "Native equivalents only for actual gaps",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "start.shell-replacement",
+        "primary_package": "GS3-O20",
+        "current_scope": "Self-contained native equivalents only for actual gaps; cross-link existing owners, no second host.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E01",
+        "original_requirement": "Full native Start replacement",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "start.shell-replacement",
+        "primary_package": "GS3-O20",
+        "current_scope": "Companion Start and native fallback are present; complete native replacement still open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E02",
+        "original_requirement": "Native taskbar advanced styling beyond companion",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "taskbar.native",
+        "primary_package": "GS2-O03",
+        "current_scope": "Native Windows taskbar style beyond Opsis replacement remains distinct.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E03",
+        "original_requirement": "Native Explorer command bar",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "explorer.advanced",
+        "primary_package": "GS2-O04",
+        "current_scope": "Safe native command bar observation/operations exist; full supported behavior and physical evidence open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E04",
+        "original_requirement": "Advanced Explorer appearance",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "explorer.advanced",
+        "primary_package": "GS2-O04",
+        "current_scope": "Native preferences, tabs and sessions exist; advanced native appearance open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E05",
+        "original_requirement": "Notification Center",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "taskbar.opsis-replacement",
+        "primary_package": "GS3-O20",
+        "current_scope": "Native Notification Center beyond companion opening is open; use existing shell authority.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E06",
+        "original_requirement": "Quick Settings",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "taskbar.opsis-replacement",
+        "primary_package": "GS3-O20",
+        "current_scope": "Native Quick Settings beyond companion opening is open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E07",
+        "original_requirement": "Native Volume Flyout beyond companion",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "taskbar.opsis-replacement",
+        "primary_package": "GS3-O20",
+        "current_scope": "Native Volume Flyout beyond companion is open; GS3-O27 shared audio transport supports.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-E08",
+        "original_requirement": "Spotlight/lockscreen advanced",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "desktop.lock-screen",
+        "primary_package": "GS2-O05",
+        "current_scope": "Existing LockScreenEngine; advanced Spotlight/native appearance remains open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-I01",
+        "original_requirement": "Online marketplace",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "theme.gallery-marketplace",
+        "primary_package": "GS2-O05",
+        "current_scope": "Official development catalog and verified download/review route exist; complete UI/content/acceptance open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-I02",
+        "original_requirement": "Online version management",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "theme.gallery-marketplace",
+        "primary_package": "GS2-O05",
+        "current_scope": "Official catalog versions and minimum host version exist; update/remove lifecycle open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-I03",
+        "original_requirement": "Safe online distribution",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "theme.gallery-marketplace",
+        "primary_package": "GS2-O05",
+        "current_scope": "Existing official HTTPS source, bounded package and digest checks; production distribution trust and full acceptance open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-I04",
+        "original_requirement": "Rollback provenance",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "theme.gallery-marketplace",
+        "primary_package": "GS2-O05",
+        "current_scope": "Existing recovery/transaction owner; version-specific rollback provenance open.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-I05",
+        "original_requirement": "Transitive/bundled dependency review",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "plugin.sdk",
+        "primary_package": "GS2-O10",
+        "current_scope": "Review existing transitive/bundled dependency evidence; common dependency and security gates linked.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      },
+      {
+        "id": "DEV-I06",
+        "original_requirement": "Complex transaction crash recovery",
+        "historical_status": "OPEN_OR_REVIEW",
+        "original_source": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+        "source_path": "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "primary_module": "theme.gallery-marketplace",
+        "primary_package": "GS2-O05",
+        "current_scope": "Complex transaction crash recovery must use existing theme/recovery owner.",
+        "status": "reconciled_partial_or_open_not_certified",
+        "progress_credit": 0
+      }
+    ],
+    "mandatory_constraints": [
+      "Self-contained core; no separately installed Windhawk/Rainmeter/StartAllBack prerequisite.",
+      "Native shell parity is not companion UI or shortcut; unsupported builds stay unavailable.",
+      "Reuse one active engine and existing recovery/compatibility owner.",
+      "No protected Windows shell injection or arbitrary script execution."
+    ]
+  }
 }

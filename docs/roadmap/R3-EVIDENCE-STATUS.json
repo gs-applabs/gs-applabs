@@ -3162,40 +3162,31 @@
     "status": "user-approved scope mapped; implementation and exact verification not credited",
     "progress_credit": 0,
     "latest_core_completion": {
-      "pass": "CORE-COMPLETION-01",
-      "head": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
-      "changes": [
-        {
-          "id": "explorer.advanced",
-          "package": "GS2-O04",
-          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
-          "scope": "Named session duplication under existing SessionGate, preserves ordered folders, no native launch, collision rejection, snapshot, UI button. Preserves prior parallel portable JSON implementation."
-        },
-        {
-          "id": "start.launcher",
-          "package": "GS2-O04",
-          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
-          "scope": "Existing Start Studio keyboard flow: search Down to results, Enter launches indexed shortcut, Escape clears query or closes. Not full Windows Start replacement."
-        },
-        {
-          "id": "widgets.rainmeter-bridge",
-          "package": "GS2-O04",
-          "commit": "32c56c7658ba3498fe50e98f7cac2d0c9f543468",
-          "scope": "Existing importer combines up to eight static shapes across Shape meters, absolute X/Y offsets and INI paint order; rejects mixed meter types and out-of-bounds/clipped composite rows. Existing native shape renderer only."
-        },
-        {
-          "id": "theme.gallery-marketplace",
-          "package": "GS2-O05",
-          "commit": "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
-          "scope": "Existing Gallery and Command Palette review exact bounded data-only theme bytes, display package identity and digest before consent and import same immutable snapshot; no auto-apply or publisher trust inferred. Online catalog remains outstanding."
-        }
+      "pass": "CORE-COMPLETION-02-SOURCE-RECOVERY",
+      "head": "ee32be30f8d30aa0a2dfb213bd1af091b6c4dc8c",
+      "source_recovery_count": 21,
+      "change": {
+        "id": "widgets.rainmeter-bridge",
+        "legacy_id": "DEV-D03",
+        "package": "GS2-O04",
+        "scope": "Literal parenthesized arithmetic in visual geometry and font sizes with precedence, bounded depth/length/intermediate values and integer output; seven smoke assertions added; not dynamic Calc measures."
+      },
+      "parallel_reused": [
+        "236dc7892983eabfa8a892c1b50596e454187cf1",
+        "b9cbeddd9141f7961ebff553cdb51cdae8a244bd"
       ],
       "runs": [
-        48533965036,
-        48533965061,
-        48533965004
+        48535600419,
+        48535600398,
+        48535600186
       ],
       "status": "source committed; exact CI queued; no whole module or package verified",
+      "progress_credit": 0
+    },
+    "recovered_legacy_aliases": {
+      "count": 21,
+      "path": "docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
+      "source_ref": "236dc7892983eabfa8a892c1b50596e454187cf1",
       "progress_credit": 0
     }
   }
