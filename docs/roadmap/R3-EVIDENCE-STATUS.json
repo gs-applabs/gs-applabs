@@ -406,8 +406,8 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
-        "scope": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import."
+        "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open."
       },
       "evidence_history": [
         {
@@ -424,14 +424,19 @@
           "repo": "gs-applabs/Opsis",
           "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
           "scope": "DeskStrip: create/edit/rename/delete launch groups and reorder selected apps; collision rejection, group cap and existing ordered launch owner. Widget catalog search and source filter, validated layout duplication."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+          "scope": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
         "ci": [
-          48533481780,
-          48533481821,
-          48533481737
+          48535674231,
+          48535674226,
+          48535674271
         ],
         "status": "pending_ci"
       }
@@ -448,22 +453,27 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
-        "scope": "Appearance: theme selection summary for dark mode, transparency, accent, effects and wallpaper; explicit confirmation before existing apply operation."
+        "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open."
       },
       "evidence_history": [
         {
           "repo": "gs-applabs/Opsis",
           "ref": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
           "scope": "Appearance preset preview includes current/target mappings, edge and fullscreen pause; writes only owned fields via existing serialized settings update."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+          "scope": "Appearance: theme selection summary for dark mode, transparency, accent, effects and wallpaper; explicit confirmation before existing apply operation."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
         "ci": [
-          48529949059,
-          48529948983,
-          48529949058
+          48535674231,
+          48535674226,
+          48535674271
         ],
         "status": "pending_ci"
       }
@@ -524,8 +534,8 @@
       },
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
-        "scope": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview."
+        "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+        "scope": "DeskZones named reusable layout library with reviewed overwrite/delete and preview-only loading; DeskContainers cross-workspace reference copy through existing owner and confirmed destination."
       },
       "evidence_history": [
         {
@@ -542,14 +552,19 @@
           "repo": "gs-applabs/Opsis",
           "ref": "8bcd7e29c1aea4f84228b8336defc54dd7540bf7",
           "scope": "DeskContainers: find next by title across existing workspace list and canvas, keyboard Enter, direct rename via existing host."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+          "scope": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
         "ci": [
-          48533481780,
-          48533481821,
-          48533481737
+          48535674231,
+          48535674226,
+          48535674271
         ],
         "status": "pending_ci"
       }
@@ -566,8 +581,8 @@
       "basis": "scoped_evidence",
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
-        "scope": "Workspace profiles: copy saved metadata, explicit replace/delete with recovery snapshot, reserved profile protection and scheduled activation via existing scheduler and profile transaction. Cross-trigger conflict policy and runtime acceptance open."
+        "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+        "scope": "DeskStrip ordered group launches now single-flight across monitors with cancellation, admission checks and truthful request/skip/failure counts."
       },
       "evidence_history": [
         {
@@ -589,14 +604,19 @@
           "repo": "gs-applabs/Opsis",
           "ref": "94972fa1bcf46e13acc580093789f76a9196e161",
           "scope": "Automation Studio: selected weekdays bitmask and UI, backward-compatible default, portable JSON export and reviewed disabled-only import with fresh IDs, size/count and path checks; existing scheduler and action owner retained."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+          "scope": "Workspace profiles: copy saved metadata, explicit replace/delete with recovery snapshot, reserved profile protection and scheduled activation via existing scheduler and profile transaction. Cross-trigger conflict policy and runtime acceptance open."
         }
       ],
       "mass_implementation_candidate": {
-        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
         "ci": [
-          48533481780,
-          48533481821,
-          48533481737
+          48535674231,
+          48535674226,
+          48535674271
         ],
         "status": "pending_ci"
       }
@@ -1656,12 +1676,26 @@
           "repo": "gs-applabs/Opsis",
           "ref": "63ed3d4b1a7dcd4a8d3da3ae442e8dcee6fe06dc",
           "scope": "Legacy Registry Cleanup restricted to exact redundant HKCU Run aliases, current canonical command and SID; SHA256-bound preview, durable backup, readback and rollback. No HKLM or shell/screen saver changes, no automatic cleanup; broader ownership and physical UI gates remain open."
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
+          "scope": "Read-only StartupApproved Run/Run32 guard rejects disabled or unknown canonical approval; guard rechecked before writes, SHA256 preview and backup, typed rollback retained; final 2fad9796 CI pending."
         }
       ],
       "evidence": {
         "repo": "gs-applabs/Opsis",
-        "ref": "2fad9796e2d638a4bf6fdc1885db6629fbd6fa25",
-        "scope": "Read-only StartupApproved Run/Run32 guard rejects disabled or unknown canonical approval; guard rechecked before writes, SHA256 preview and backup, typed rollback retained; final 2fad9796 CI pending."
+        "ref": "236dc7892983eabfa8a892c1b50596e454187cf1",
+        "scope": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed."
+      },
+      "mass_implementation_candidate": {
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "ci": [
+          48535674231,
+          48535674226,
+          48535674271
+        ],
+        "status": "pending_ci"
       }
     },
     {
@@ -2873,46 +2907,57 @@
     }
   },
   "opsis_mass_implementation": {
-    "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+    "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
     "branch": "develop/3.6.0.3750",
     "commits": [
-      "e87c6a37f45b394ad78d18f44773f24586a95daf",
-      "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0"
+      "236dc7892983eabfa8a892c1b50596e454187cf1",
+      "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+      "d8a30e82dca46e695879130ff55f8efc4935d925"
+    ],
+    "concurrent_preserved": [
+      "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+      "ee32be30f8d30aa0a2dfb213bd1af091b6c4dc8c"
     ],
     "packages": [
-      "GS2-O08",
+      "GS3-O20",
       "GS2-O04",
+      "GS2-O05",
       "GS2-O07",
-      "GS3-O27"
+      "GS2-O08"
     ],
     "changes": [
       {
-        "id": "GS2-O08",
-        "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
-        "scope": "Workspace profiles: copy saved metadata, explicit replace/delete with recovery snapshot, reserved profile protection and scheduled activation via existing scheduler and profile transaction. Cross-trigger conflict policy and runtime acceptance open."
+        "id": "GS3-O20",
+        "ref": "236dc7892983eabfa8a892c1b50596e454187cf1",
+        "scope": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed."
       },
       {
         "id": "GS2-O04",
-        "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
-        "scope": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import."
+        "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open."
+      },
+      {
+        "id": "GS2-O05",
+        "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open."
       },
       {
         "id": "GS2-O07",
-        "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
-        "scope": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview."
+        "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+        "scope": "DeskZones named reusable layout library with reviewed overwrite/delete and preview-only loading; DeskContainers cross-workspace reference copy through existing owner and confirmed destination."
       },
       {
-        "id": "GS3-O27",
-        "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
-        "scope": "Portable visualizer style: strict schema and bounded JSON, preset/palette/size/position review, atomic persistence; retains current display, input consent, enabled and privacy settings."
+        "id": "GS2-O08",
+        "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+        "scope": "DeskStrip ordered group launches now single-flight across monitors with cancellation, admission checks and truthful request/skip/failure counts."
       }
     ],
     "ci": [
-      48533481780,
-      48533481821,
-      48533481737
+      48535674231,
+      48535674226,
+      48535674271
     ],
-    "scope": "ULTRA II: 10 existing source files changed; prior exact candidate CI passed. New candidate CI pending; no full original package certified. DeskContainers, DeskZones, DeskStrip and Appearance unchanged this pass; native tests deferred; 3.0 excluded."
+    "scope": "ULTRA III: scoped implementation across all eight requested areas, 3 authored commits and 2 preserved concurrent commits. Previous candidate 3/3 CI succeeded; latest candidate pending. No new complete original package or criterion verified. 3.0 excluded."
   },
   "opsis_mass_implementation_history": [
     {
@@ -3049,6 +3094,54 @@
         48531425679,
         48531425683,
         48531425569
+      ]
+    },
+    {
+      "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+      "branch": "develop/3.6.0.3750",
+      "commits": [
+        "e87c6a37f45b394ad78d18f44773f24586a95daf",
+        "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0"
+      ],
+      "packages": [
+        "GS2-O08",
+        "GS2-O04",
+        "GS2-O07",
+        "GS3-O27"
+      ],
+      "changes": [
+        {
+          "id": "GS2-O08",
+          "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+          "scope": "Workspace profiles: copy saved metadata, explicit replace/delete with recovery snapshot, reserved profile protection and scheduled activation via existing scheduler and profile transaction. Cross-trigger conflict policy and runtime acceptance open."
+        },
+        {
+          "id": "GS2-O04",
+          "ref": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+          "scope": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import."
+        },
+        {
+          "id": "GS2-O07",
+          "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+          "scope": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview."
+        },
+        {
+          "id": "GS3-O27",
+          "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+          "scope": "Portable visualizer style: strict schema and bounded JSON, preset/palette/size/position review, atomic persistence; retains current display, input consent, enabled and privacy settings."
+        }
+      ],
+      "ci": [
+        48533481780,
+        48533481821,
+        48533481737
+      ],
+      "scope": "ULTRA II: 10 existing source files changed; prior exact candidate CI passed. New candidate CI pending; no full original package certified. DeskContainers, DeskZones, DeskStrip and Appearance unchanged this pass; native tests deferred; 3.0 excluded.",
+      "ci_status": "All three exact previous candidate workflows succeeded",
+      "verified_runs": [
+        48533481780,
+        48533481821,
+        48533481737
       ]
     }
   ],

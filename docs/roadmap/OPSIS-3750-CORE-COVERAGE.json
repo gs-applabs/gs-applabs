@@ -152,7 +152,19 @@
       ],
       "acceptance": "Deliver an opt-in complete custom Start experience using the existing Start Studio and authority owner: Start button and supported keyboard invocation, search, pins/folders, apps, power actions, focus/escape, taskbar positioning, all displays and DPI. Transactional handoff, external replacement conflict detection, restart/Explorer recovery and immediate native Start fallback. No protected binary patching, injection or unsupported interception; if complete takeover cannot be made safe on a build, keep that build explicitly unsupported and do not close this item.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "latest_scoped_implementation": {
+        "commit": "236dc7892983eabfa8a892c1b50596e454187cf1",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed.",
+        "ci": [
+          48535674231,
+          48535674226,
+          48535674271
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "taskbar.native",
@@ -261,13 +273,13 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "e87c6a37f45b394ad78d18f44773f24586a95daf",
-        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
-        "scope": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import.",
+        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
         "ci": [
-          48533481780,
-          48533481821,
-          48533481737
+          48535674231,
+          48535674226,
+          48535674271
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
@@ -285,6 +297,20 @@
             48533965004
           ],
           "status": "implemented_pending_exact_ci",
+          "progress_credit": 0
+        }
+      ],
+      "scoped_implementation_history": [
+        {
+          "commit": "e87c6a37f45b394ad78d18f44773f24586a95daf",
+          "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+          "scope": "Explorer advanced: bounded validated portable ordered named session JSON, review in existing folder editor, explicit save, no shell execution at import.",
+          "ci": [
+            48533481780,
+            48533481821,
+            48533481737
+          ],
+          "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
       ]
@@ -556,7 +582,19 @@
       ],
       "acceptance": "Finish live preview, all existing theme tokens/materials, portable presets and atomic rollback across dark/light and custom skins.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "latest_scoped_implementation": {
+        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open.",
+        "ci": [
+          48535674231,
+          48535674226,
+          48535674271
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "theme.icon-atlas",
@@ -626,7 +664,19 @@
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
         }
-      ]
+      ],
+      "latest_scoped_implementation": {
+        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open.",
+        "ci": [
+          48535674231,
+          48535674226,
+          48535674271
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "theme.pack-export",
@@ -801,7 +851,19 @@
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
         }
-      ]
+      ],
+      "latest_scoped_implementation": {
+        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+        "ci": [
+          48535674231,
+          48535674226,
+          48535674271
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "widgets.rainmeter-ini-import",
@@ -817,7 +879,19 @@
       ],
       "acceptance": "Maintain existing supported subset and regression fixtures as the same importer owner; advanced bridge extends it and does not duplicate parsing or rendering.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "latest_scoped_implementation": {
+        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+        "ci": [
+          48535674231,
+          48535674226,
+          48535674271
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "widgets.designer",
@@ -984,20 +1058,13 @@
     }
   ],
   "latest_implementation": {
-    "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+    "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
     "ci": [
-      48533481780,
-      48533481821,
-      48533481737
+      48535674231,
+      48535674226,
+      48535674271
     ],
-    "scope": "Scoped source only; registry flags and acceptance remain unchanged.",
-    "additional_non_counting_package_evidence": [
-      {
-        "id": "GS3-O27",
-        "ref": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
-        "scope": "Portable visualizer style: strict schema and bounded JSON, preset/palette/size/position review, atomic persistence; retains current display, input consent, enabled and privacy settings."
-      }
-    ]
+    "scope": "ULTRA III: source evidence only; original registry flags, owners, acceptance and progress credits unchanged."
   },
   "core_completion_history": [
     {
