@@ -650,7 +650,7 @@
       "evidence": {
         "repo": "gs-applabs/OpsisMediaSuite",
         "ref": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
-        "scope": "Exact dependency audit and security/unit/local path tests PASS, including new stream identity test; renderer self-test also PASS. Existing renderer IPC and navigation static security gates PASS and selected file ticket regression PASS; broad audit of remaining channels not closed. Existing local media grant invalidates changed file identity and rechecks consent snapshot. Exact CI pending; native open remains path-based, no complete TOCTOU guarantee."
+        "scope": "Exact dependency audit and security/unit/local path tests PASS, including new stream identity test; renderer self-test also PASS. Existing renderer IPC and navigation static security gates PASS and selected file ticket regression PASS; broad audit of remaining channels not closed. Existing local media grant invalidates changed file identity and rechecks consent snapshot. Exact CI pending; native open remains path-based, no complete TOCTOU guarantee. Exact latest 48498929825 PASS."
       },
       "evidence_history": [
         {
@@ -960,7 +960,7 @@
       "evidence": {
         "repo": "gs-applabs/Kombos",
         "ref": "807482a259f6de0f48f0797f10397c8900fca2eb",
-        "scope": "Actual loopback successful-provider response-failure injection asserts one call and redacted 500; exact CI pending."
+        "scope": "Actual loopback successful-provider response-failure injection asserts one call and redacted 500; exact CI pending. Exact build/test 48499294847 PASS; installer pending."
       },
       "evidence_history": [
         {
@@ -1483,7 +1483,7 @@
       "evidence": {
         "repo": "gs-applabs/Opsis",
         "ref": "f2b30c95381424a9e81e095a3e02feaf4763c8eb",
-        "scope": "Exact Windows 2022 job 148986492030 logged official update eligibility runtime product pin and maintenance invalid Crawler identity regression PASS. Exact Windows 2022 job logged PASS for actual primary journal and filesystem recovery phases 0/1/2, idempotency, and tampered bytes refusal. Interrupted phases constructed explicitly, not killed process."
+        "scope": "Exact Windows 2022 job 148986492030 logged official update eligibility runtime product pin and maintenance invalid Crawler identity regression PASS. Exact Windows 2022 job logged PASS for actual primary journal and filesystem recovery phases 0/1/2, idempotency, and tampered bytes refusal. Interrupted phases constructed explicitly, not killed process. All three exact 3750 workflows 48498450726/752/765 PASS."
       }
     },
     {
@@ -1542,7 +1542,7 @@
       "evidence": {
         "repo": "gs-applabs/Opsis.UI-public",
         "ref": "d075624cb47569686459fda89041e76fe21461db",
-        "scope": "Public 0.7.0 candidate managed DLL identity/hash job 148987671700 PASS; native/managed companion manifest on 08457a7f PASS. d075624c changes CI only. No package published; consumer gate still open. Exact 3750 and pinned Crawler/Chronikologio candidate tests; previous attempt blocked by old hash gate. CI-only exact candidate digest passed to existing MSBuild gates, no consumer pins or release changed. Current CI pending."
+        "scope": "Public 0.7.0 candidate managed DLL identity/hash job 148987671700 PASS; native/managed companion manifest on 08457a7f PASS. d075624c changes CI only. No package published; consumer gate still open. Exact 3750 and pinned Crawler/Chronikologio candidate tests; previous attempt blocked by old hash gate. CI-only exact candidate digest passed to existing MSBuild gates, no consumer pins or release changed. Current CI pending. Exact corrected 48498804439 PASS including actual host and two plugins."
       }
     },
     {
@@ -2054,8 +2054,8 @@
     "ledger": "docs/roadmap/R3-ACCELERATION-CRITERIA.json",
     "counts": {
       "unassessed": 266,
-      "verified": 39,
-      "implemented": 7
+      "verified": 42,
+      "implemented": 4
     },
     "criterion_count": 312,
     "original_scope_recovered": false,
@@ -2082,8 +2082,8 @@
       },
       "Kombos": {
         "total": 18,
-        "verified": 4,
-        "implemented": 1,
+        "verified": 5,
+        "implemented": 0,
         "unassessed": 13
       },
       "EnfiaPro": {
@@ -2100,8 +2100,8 @@
       },
       "Opsis.UI-public": {
         "total": 6,
-        "verified": 1,
-        "implemented": 1,
+        "verified": 2,
+        "implemented": 0,
         "unassessed": 4
       },
       "Opsis": {
@@ -2112,8 +2112,8 @@
       },
       "OpsisMediaSuite": {
         "total": 24,
-        "verified": 1,
-        "implemented": 2,
+        "verified": 2,
+        "implemented": 1,
         "unassessed": 21
       },
       "OpsisNewsCrawler": {
@@ -2164,12 +2164,12 @@
         "core": 48498450752,
         "upgrade": 48498450765,
         "compatibility": 48498450726,
-        "status": "win2022_core_pass_other_gates_in_progress"
+        "status": "all_three_workflows_pass"
       },
       "kombos": {
         "build": 48499294847,
         "installer": 48499294818,
-        "status": "pending"
+        "status": "build_tests_pass_installer_pending"
       },
       "crawler": {
         "build": 48498236574,
@@ -2191,7 +2191,7 @@
       "media": {
         "ci": 48498929825,
         "prior": 48496009494,
-        "status": "in_progress"
+        "status": "success"
       },
       "chronikologio": {
         "ci": 48499131828,
@@ -2203,7 +2203,7 @@
         "commit": "d075624cb47569686459fda89041e76fe21461db",
         "ci": 48498804439,
         "native": 48498097388,
-        "status": "native_and_managed_test_pass_consumer_pending"
+        "status": "candidate_managed_native_and_live_3750_compatibility_pass_no_release"
       },
       "pgk": {
         "ci": 48495828542,

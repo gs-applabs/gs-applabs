@@ -17,8 +17,8 @@
   "criterion_count": 312,
   "counts": {
     "unassessed": 266,
-    "verified": 39,
-    "implemented": 7
+    "verified": 42,
+    "implemented": 4
   },
   "packages": [
     {
@@ -1046,15 +1046,15 @@
         {
           "id": "GS2-M05.3",
           "title": "Resolve remaining confirmed security findings",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/OpsisMediaSuite",
           "commit": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
           "runs": [
             48498929825
           ],
-          "note": "Existing local media grant invalidates changed file identity and rechecks consent snapshot. Exact CI pending; native open remains path-based, no complete TOCTOU guarantee.",
+          "note": "Exact scoped confirmed local media grant replacement finding fixed and regression passes with dependency, unit/security and actual Electron renderer CI. This does not claim exhaustive security audit.",
           "assessed_in": "ACC03",
-          "evidence_kind": "scoped_current_implementation"
+          "evidence_kind": "exact_scoped_ci"
         }
       ]
     },
@@ -1596,16 +1596,15 @@
         {
           "id": "GS2-K02.2",
           "title": "Prevent duplicate paid fallback after response failure",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Kombos",
           "commit": "807482a259f6de0f48f0797f10397c8900fca2eb",
-          "note": "Actual loopback successful-provider response-failure injection asserts one call and redacted 500; exact CI pending.",
+          "note": "Exact build/tests pass including response failure after successful provider call fixture, one call, redacted 500. Installer pending.",
           "runs": [
-            48499294847,
-            48499294818
+            48499294847
           ],
           "assessed_in": "ACC03",
-          "evidence_kind": "scoped_current_implementation"
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-K02.3",
@@ -2500,7 +2499,7 @@
           "runs": [
             48498450752
           ],
-          "note": "Exact Windows 2022 job logged PASS for actual primary journal and filesystem recovery phases 0/1/2, idempotency, and tampered bytes refusal. Interrupted phases constructed explicitly, not killed process.",
+          "note": "Exact Windows 2022 job logged PASS for actual primary journal and filesystem recovery phases 0/1/2, idempotency, and tampered bytes refusal. Interrupted phases constructed explicitly, not killed process. Entire core workflow now PASS on both Windows runners; upgrade and compatibility workflows also PASS.",
           "assessed_in": "ACC03",
           "evidence_kind": "exact_scoped_ci"
         },
@@ -2614,15 +2613,15 @@
         {
           "id": "GS3-U10.2",
           "title": "Test consumer compatibility without duplicate UI engine",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "d075624cb47569686459fda89041e76fe21461db",
           "runs": [
             48498804439
           ],
-          "note": "Exact 3750 and pinned Crawler/Chronikologio candidate tests; previous attempt blocked by old hash gate. CI-only exact candidate digest passed to existing MSBuild gates, no consumer pins or release changed. Current CI pending.",
+          "note": "Exact current candidate passes library tests and live one canonical 0.7.0 DLL in actual 3750 host with pinned Crawler and Chronikologio; no production consumer pin changed. Electron Media Suite does not load WinForms DLL; wider coexistence separate.",
           "assessed_in": "ACC03",
-          "evidence_kind": "scoped_current_implementation"
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-U10.3",
@@ -3344,8 +3343,8 @@
     },
     "Kombos": {
       "total": 18,
-      "verified": 4,
-      "implemented": 1,
+      "verified": 5,
+      "implemented": 0,
       "unassessed": 13
     },
     "EnfiaPro": {
@@ -3362,8 +3361,8 @@
     },
     "Opsis.UI-public": {
       "total": 6,
-      "verified": 1,
-      "implemented": 1,
+      "verified": 2,
+      "implemented": 0,
       "unassessed": 4
     },
     "Opsis": {
@@ -3374,8 +3373,8 @@
     },
     "OpsisMediaSuite": {
       "total": 24,
-      "verified": 1,
-      "implemented": 2,
+      "verified": 2,
+      "implemented": 1,
       "unassessed": 21
     },
     "OpsisNewsCrawler": {
