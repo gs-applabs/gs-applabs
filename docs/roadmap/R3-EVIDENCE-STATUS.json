@@ -2802,7 +2802,39 @@
       "scope": "prerelease only; production approval remains blocked",
       "source": "9f00cff67a838c77f9963d34aa9dd2956e68d387",
       "publicationRun": 48529996971,
-      "status": "queued; publication not yet verified"
+      "status": "Publication blocked: HTTP 403 Resource not accessible by integration; source hash and recorded resource evidence verification passed; no release created.",
+      "metrics": {
+        "private_bytes": {
+          "warmup": 44752896,
+          "final": 61706240,
+          "peak_after_warmup": 61706240
+        },
+        "working_set_bytes": {
+          "warmup": 122355712,
+          "final": 62185472,
+          "peak_after_warmup": 122355712
+        },
+        "handles": {
+          "warmup": 695,
+          "final": 667,
+          "peak_after_warmup": 704
+        },
+        "gdi": {
+          "warmup": 29,
+          "final": 29,
+          "peak_after_warmup": 29
+        },
+        "user": {
+          "warmup": 45,
+          "final": 46,
+          "peak_after_warmup": 47
+        },
+        "managed_bytes": {
+          "warmup": 10748288,
+          "final": 16382544,
+          "peak_after_warmup": 25373304
+        }
+      }
     }
   },
   "opsis_mass_implementation": {
