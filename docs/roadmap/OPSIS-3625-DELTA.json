@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "checkpoint": "R3-NEXT-27",
+  "checkpoint": "R3-NEXT-28",
   "published": {
     "version": "3.0.0.3625",
     "tag": "v3.0.0.3625",
@@ -66,7 +66,7 @@
   },
   "development": {
     "version": "3.6.0.3750",
-    "commit": "fe0ce509c2c4363448a54aa54ec2fe618ecab0cf",
+    "commit": "940bdbb2b312cabbc39f53a6f487d18cda72258a",
     "branch": "develop/3.6.0.3750"
   },
   "commit_count": 31,
@@ -198,12 +198,12 @@
   ],
   "file_count": 117,
   "dispositions": {
-    "review_version_or_release_specific_do_not_copy_blindly": 26,
-    "targeted_adaptation_ci_pending": 8,
-    "review_and_integrate_unique_changes": 23,
+    "review_version_or_release_specific_do_not_copy_blindly": 25,
+    "targeted_adaptation_prior_ci_pass": 10,
+    "review_and_integrate_unique_changes": 13,
     "same_blob_or_same_absence": 29,
-    "forwarded_exact_prior_ci_pass": 26,
-    "targeted_adaptation_prior_ci_pass": 5
+    "targeted_adaptation_ci_pending": 14,
+    "forwarded_exact_prior_ci_pass": 26
   },
   "files": [
     {
@@ -310,12 +310,12 @@
       "published_blob": "6f417fd55764b09fc874dcb4b90de46b2a6b5a78",
       "development_blob": "d71d7e0528ef18f59c0d29d3bda2da755f4a8f72",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS2-O10",
         "GS3-O28"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending. Prior fe0ce509 core/upgrade on 2022 and 2025 and hosted Crawler/Chronikologio job passed; remaining distinct hunks and full acceptance not inferred."
     },
     {
       "path": ".github/workflows/sdk2-worker-vm.yml",
@@ -433,13 +433,14 @@
       "change": "modified",
       "baseline_blob": "5b12d7902d10a5ad4e877f2c6e814b7fd30b9504",
       "published_blob": "762f28a27ade0611b34a4daa551b36deb74f3a13",
-      "development_blob": "0165130c709156014657f08c9cb4eb8142e8e533",
+      "development_blob": "ce14ab67f1216ca3f175988c12431ee52d36916f",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "assets/intro/intro.js",
@@ -513,26 +514,28 @@
       "change": "modified",
       "baseline_blob": "d72f8efeed09d8c2cbde9460f2091769cb6b52fb",
       "published_blob": "da143f7cdc48fd5c311705d196f5ddfe3b3ec64b",
-      "development_blob": "1f98f0843f02c93ea0cfeb46d68939ffb508a241",
+      "development_blob": "a3bd2c7f451770522abba1574c40483dbf34f852",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "installer/build.ps1",
       "change": "modified",
       "baseline_blob": "deabee9f50e6e5ba63fc9aa2a9a856a275af2903",
       "published_blob": "61eeb4c11efa08721aa5ceede4a22963aa939738",
-      "development_blob": "deabee9f50e6e5ba63fc9aa2a9a856a275af2903",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "61eeb4c11efa08721aa5ceede4a22963aa939738",
+      "relation": "exact_match",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "installer/explorer/Assets/Store.png",
@@ -1131,14 +1134,14 @@
       "published_blob": "3540decdff8d9df575534f00725bc19e6d4e3a05",
       "development_blob": "4d1fff32aefcd81d32df37174b1a095bd52d2d86",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS3-O18",
         "GS3-O19",
         "GS3-O21",
         "GS3-O26"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending. Prior fe0ce509 core/upgrade on 2022 and 2025 and hosted Crawler/Chronikologio job passed; remaining distinct hunks and full acceptance not inferred."
     },
     {
       "path": "src/Services/PluginCompatibilityCatalog.cs",
@@ -1147,39 +1150,40 @@
       "published_blob": "3c3c17ff06f84dd06d4f408f01a7a597a5386730",
       "development_blob": "e6bb426551e8846292dfcc7b7543875fd4a49bbf",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS2-O10",
         "GS3-O28"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending. Prior fe0ce509 core/upgrade on 2022 and 2025 and hosted Crawler/Chronikologio job passed; remaining distinct hunks and full acceptance not inferred."
     },
     {
       "path": "src/Services/PluginHost.cs",
       "change": "modified",
       "baseline_blob": "ceb5f08991d085c6ac79c530654d8a34638905b9",
       "published_blob": "7def82d3cae20616a964b3b9ef54d26dfe54dc4e",
-      "development_blob": "05c39e193fe69f6c455258fd53d6ca7a0559bea5",
+      "development_blob": "adc9314f6fc5469dca0c348332960b81b274740d",
       "relation": "divergent",
       "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O10",
         "GS3-O28"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "src/Services/PluginPackageMaintenance.cs",
       "change": "modified",
       "baseline_blob": "5eecb5ebdea65ac94aa91b7c6591234ccf1a46f3",
       "published_blob": "077a1ea15a500b806f4529a898ad92b6c729238e",
-      "development_blob": "6aa331481cadfc1919153ff83f617f6d5a5710b6",
+      "development_blob": "d69198118c5bf4c654222b99810c7b503c874386",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O10",
         "GS3-O28"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "src/Services/SafeZip.cs",
@@ -1266,13 +1270,14 @@
       "change": "modified",
       "baseline_blob": "cba2589708f1af0709f64ea2231263a5e85c51b9",
       "published_blob": "77a6a8690ccdf52300906c161034d25c82774b72",
-      "development_blob": "d1205943ba343d2e5b631d6b8ee9dc1e09ed5889",
+      "development_blob": "ed2f4b693f2cd3dc38c8e1a3f7dd4dd95a365863",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "src/UI/MainWindow.Splash.cs",
@@ -1305,20 +1310,21 @@
       "change": "added",
       "baseline_blob": null,
       "published_blob": "08019f2a6383433d4c85aaeee771fc4ec85c5383",
-      "development_blob": "43486d6c1254d49bf8f7c7b8d6c24e8d777cc086",
+      "development_blob": "adcd34910edf653d844773e6eebc78253a421a78",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS3-O21",
         "GS2-G07"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "src/UI/MainWindow.cs",
       "change": "modified",
       "baseline_blob": "de8267201cf94e27a4b87484bd5d986de79a779c",
       "published_blob": "3984ed19ac7f517e1da7748a87c480307347602b",
-      "development_blob": "407d37e30f4d90f27fab8dfe769d194b382176da",
+      "development_blob": "a194107159191b3195030bcc2351da13689671cc",
       "relation": "divergent",
       "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
@@ -1327,7 +1333,7 @@
         "GS3-O21",
         "GS3-O26"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "src/UI/StartupSplash.cs",
@@ -1362,12 +1368,12 @@
       "published_blob": "6995da66c0557f2e655b786abda68a1a67167325",
       "development_blob": "7bfaa6ea3b3c71bc568572053d51f546fac36767",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS3-O24",
         "GS3-O26"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending. Prior fe0ce509 core/upgrade on 2022 and 2025 and hosted Crawler/Chronikologio job passed; remaining distinct hunks and full acceptance not inferred."
     },
     {
       "path": "src/Widgets/TrayApplicationContext.cs",
@@ -1376,14 +1382,14 @@
       "published_blob": "5ee9a1400b772fdfe435ddbde4f04b7a2f9000c4",
       "development_blob": "14890e28772066825989c1f965bbb29b0bcc4975",
       "relation": "divergent",
-      "disposition": "targeted_adaptation_ci_pending",
+      "disposition": "targeted_adaptation_prior_ci_pass",
       "work_packages": [
         "GS3-O18",
         "GS3-O19",
         "GS3-O21",
         "GS3-O26"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending. Prior fe0ce509 core/upgrade on 2022 and 2025 and hosted Crawler/Chronikologio job passed; remaining distinct hunks and full acceptance not inferred."
     },
     {
       "path": "src/Widgets/wallpaper/index.html",
@@ -1494,20 +1500,21 @@
       "change": "modified",
       "baseline_blob": "3a52c27dcec85d78ad97302f33fb327542272d66",
       "published_blob": "e626dd2e4f1d14f083b06d894bd3f12f0729a80c",
-      "development_blob": "4390701453381b99afb3de0560c3ee7606cdcffb",
+      "development_blob": "a016250b48c389387a3c2baf295856ed7d81be96",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "tests/Opsis.ExperienceSmoke/Program.cs",
       "change": "modified",
       "baseline_blob": "0beb37ef2dc25db3ec7e307d8e1212bf5ba4289d",
       "published_blob": "57693d5f99507f38aa716d62e5a6a6bfd008c874",
-      "development_blob": "aba80fba8d5bb52f348b75b98afa3e29a466afa4",
+      "development_blob": "ce499e66cfe0f73dfdbe45810df0aeeb17bb5f68",
       "relation": "divergent",
       "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
@@ -1515,7 +1522,7 @@
         "GS2-G04",
         "GS2-G06"
       ],
-      "reconciliation_note": "Targeted 3630 current-only Crawler / existing-profile integration, prior divergent 3625 hunks remain subject to review; latest CI pending."
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "tests/Opsis.RcUiSmoke/Program.cs",
@@ -1577,13 +1584,14 @@
       "change": "modified",
       "baseline_blob": "18b09fc02b87d2a7fde7e7ecf7bb96cf1a6d9313",
       "published_blob": "75d8900da758037a0aefaec885dc0fd53a584dcc",
-      "development_blob": "b8227c6a156660bdba179ae8b89221f3e6e3b768",
+      "development_blob": "1280b8523558ac83ed1b28d4b988ebdaa3065074",
       "relation": "divergent",
-      "disposition": "review_version_or_release_specific_do_not_copy_blindly",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "tests/integration/check_baseline_and_release.py",
@@ -1699,39 +1707,42 @@
       "change": "modified",
       "baseline_blob": "8997ef46e990987d1df5ddd9168bd87462711e5c",
       "published_blob": "c8a67e1807e6438939657a1a964981fdbd81794b",
-      "development_blob": "49ded7542a8f99fb286a038c2f067e5901456f21",
+      "development_blob": "fb96bdb0868591855b8267071e7938f5cbd49eaa",
       "relation": "divergent",
-      "disposition": "review_and_integrate_unique_changes",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "tools/intro/r5/README.md",
       "change": "modified",
       "baseline_blob": "701d047fa20a6088ff14ff91fd65014fbc53d06d",
       "published_blob": "078b8c1c659e0d70fba4962d150e14a0f8f1d1af",
-      "development_blob": "701d047fa20a6088ff14ff91fd65014fbc53d06d",
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "6ae084c9c0b6a40e978e15497f0ee74f8e534a2f",
+      "relation": "divergent",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Targeted updater/maintenance or Spectrum-only MP4 and interactive installer reconciliation; exact current CI pending; remaining divergent hunks not necessarily closed."
     },
     {
       "path": "tools/intro/r5/intro.mp4",
       "change": "added",
       "baseline_blob": null,
       "published_blob": "724c24a83e91c18fff9a4b07a05f0a0ab848825a",
-      "development_blob": null,
-      "relation": "clean_delta",
-      "disposition": "review_and_integrate_unique_changes",
+      "development_blob": "724c24a83e91c18fff9a4b07a05f0a0ab848825a",
+      "relation": "exact_match",
+      "disposition": "targeted_adaptation_ci_pending",
       "work_packages": [
         "GS2-O14",
         "GS3-O29"
-      ]
+      ],
+      "reconciliation_note": "Exact published blob copied, independent SHA-256 CI pending."
     },
     {
       "path": "tools/record-physical-acceptance.ps1",
@@ -1794,12 +1805,12 @@
     "file_count": 19,
     "ci": 48490940658,
     "artifact_id": 16373255428,
-    "status": "Latest 3630 existing-profile fix CI pending; earlier 3630 installer regression passed. Targeted functionality adapted to 3750; 3750 exact CI pending.",
+    "status": "Exact dd0c04c7 3630 existing-profile regression 48490940658 PASS. fe0ce509 prior 3750 hosted Crawler/Chronikologio job 148962358388 PASS; additional 3750 updater/maintenance and version identity reconciliation pending current CI.",
     "files": [
       {
         "path": ".github/workflows/3600-provider-detection.yml",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_adapted_prior_scoped_ci_pass_not_whole_file"
       },
       {
         "path": "RELEASE-NOTES-3.0.0.3630.md",
@@ -1819,7 +1830,7 @@
       {
         "path": "installer.iss",
         "change": "modified",
-        "disposition": "review_for_3750_no_blind_copy"
+        "disposition": "targeted_version_resource_adapted_ci_pending_preserve_3750_identity"
       },
       {
         "path": "locales/el-GR.json",
@@ -1839,32 +1850,32 @@
       {
         "path": "src/Services/DesktopDiagnostics.cs",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_adapted_prior_scoped_ci_pass_not_whole_file"
       },
       {
         "path": "src/Services/PluginCompatibilityCatalog.cs",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_adapted_prior_scoped_ci_pass_not_whole_file"
       },
       {
         "path": "src/Services/PluginHost.cs",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_extended_ci_pending_not_whole_file"
       },
       {
         "path": "src/UI/MainWindow.cs",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_extended_ci_pending_not_whole_file"
       },
       {
         "path": "src/Widgets/FamilyWindow.cs",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_adapted_prior_scoped_ci_pass_not_whole_file"
       },
       {
         "path": "src/Widgets/TrayApplicationContext.cs",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_adapted_prior_scoped_ci_pass_not_whole_file"
       },
       {
         "path": "suite/apps.json",
@@ -1879,7 +1890,7 @@
       {
         "path": "tests/Opsis.ExperienceSmoke/Program.cs",
         "change": "modified",
-        "disposition": "targeted_functionality_adapted_ci_pending_not_whole_file"
+        "disposition": "targeted_functionality_adapted_prior_scoped_ci_pass_not_whole_file"
       },
       {
         "path": "tests/PluginCompatibility.test.cjs",
