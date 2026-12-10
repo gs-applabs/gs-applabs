@@ -62,7 +62,19 @@
       ],
       "acceptance": "Complete scoped backups, exact-value restore, corruption/partial-write recovery and user-authorized System Restore; Windows originals remain diagnostic only.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "latest_scoped_implementation": {
+        "commit": "f985b1667b2ef11a608f48f306548b208122aca1",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Recovery Hub allowlist and snapshot include managed-theme receipts and DeskZones preset library.",
+        "ci": [
+          48537788409,
+          48537788450,
+          48537788461
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "system.diagnostics",
@@ -112,7 +124,19 @@
           "status": "implemented_pending_exact_ci",
           "progress_credit": 0
         }
-      ]
+      ],
+      "latest_scoped_implementation": {
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed.",
+        "ci": [
+          48537788409,
+          48537788450,
+          48537788461
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "start.native-preferences",
@@ -154,13 +178,13 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "236dc7892983eabfa8a892c1b50596e454187cf1",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "scope": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed.",
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
@@ -168,6 +192,20 @@
       "recovered_legacy_aliases": [
         "DEV-D07",
         "DEV-E01"
+      ],
+      "scoped_implementation_history": [
+        {
+          "commit": "236dc7892983eabfa8a892c1b50596e454187cf1",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "scope": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
       ]
     },
     {
@@ -210,7 +248,19 @@
         "DEV-E05",
         "DEV-E06",
         "DEV-E07"
-      ]
+      ],
+      "latest_scoped_implementation": {
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed.",
+        "ci": [
+          48537788409,
+          48537788450,
+          48537788461
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "taskbar.designer",
@@ -285,13 +335,13 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
@@ -321,6 +371,18 @@
             48533481780,
             48533481821,
             48533481737
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        },
+        {
+          "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
           ],
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
@@ -685,13 +747,13 @@
         }
       ],
       "latest_scoped_implementation": {
-        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open.",
+        "commit": "f985b1667b2ef11a608f48f306548b208122aca1",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Official theme versions managed by existing bundle owner, side-by-side update, idempotent install, version receipts and digest validation, refuse removal of edited presets, compensating removal rollback and recovery snapshot. No automatic apply or active-setting rollback. Screenshots, crash recovery and production catalog still open.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
@@ -702,6 +764,20 @@
         "DEV-I03",
         "DEV-I04",
         "DEV-I06"
+      ],
+      "scoped_implementation_history": [
+        {
+          "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
       ]
     },
     {
@@ -893,13 +969,13 @@
         }
       ],
       "latest_scoped_implementation": {
-        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
@@ -910,6 +986,20 @@
         "DEV-D03",
         "DEV-D04",
         "DEV-D05"
+      ],
+      "scoped_implementation_history": [
+        {
+          "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
       ]
     },
     {
@@ -928,17 +1018,31 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
-      }
+      },
+      "scoped_implementation_history": [
+        {
+          "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "widgets.designer",
@@ -957,17 +1061,31 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
-        "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
-        "scope": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview.",
+        "commit": "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Composite native widget editor preserves visual row payloads across reordering, revert, preview and save; strict serialized size limit.",
         "ci": [
-          48533481780,
-          48533481821,
-          48533481737
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
-      }
+      },
+      "scoped_implementation_history": [
+        {
+          "commit": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+          "head": "c33dd73ca3d2df8e96bd3e183cffcf5600b67ae0",
+          "scope": "Widget designer: size/topmost controls, center placement, discard editable changes for single/composite forms and copy-isolated modal preview.",
+          "ci": [
+            48533481780,
+            48533481821,
+            48533481737
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "widgets.layout-studio",
@@ -1109,13 +1227,13 @@
     }
   ],
   "latest_implementation": {
-    "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+    "head": "33835695998731ef19f12cdb2bce5859912b3444",
     "ci": [
-      48535674231,
-      48535674226,
-      48535674271
+      48537788409,
+      48537788450,
+      48537788461
     ],
-    "scope": "ULTRA III: source evidence only; original registry flags, owners, acceptance and progress credits unchanged."
+    "scope": "ULTRA IV: scoped source evidence only, no registry promotion or progress credits."
   },
   "core_completion_history": [
     {

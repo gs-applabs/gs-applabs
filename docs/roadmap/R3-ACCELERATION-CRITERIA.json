@@ -549,7 +549,19 @@
       ],
       "core_3750_module_obligations": [
         "safety.recovery-hub"
-      ]
+      ],
+      "mass_implementation_evidence": {
+        "repo": "gs-applabs/Opsis",
+        "commit": "f985b1667b2ef11a608f48f306548b208122aca1",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "note": "Recovery Hub allowlist and snapshot include managed-theme receipts and DeskZones preset library.",
+        "ci": [
+          48537788409,
+          48537788450,
+          48537788461
+        ],
+        "status": "source_only_pending_ci"
+      }
     },
     {
       "id": "GS2-O03",
@@ -630,13 +642,13 @@
       },
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "note": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "note": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "status": "source_only_pending_ci"
       },
@@ -674,6 +686,18 @@
             48533481780,
             48533481821,
             48533481737
+          ],
+          "status": "source_only_pending_ci"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "note": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
           ],
           "status": "source_only_pending_ci"
         }
@@ -769,13 +793,13 @@
       },
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "note": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open.",
+        "commit": "f985b1667b2ef11a608f48f306548b208122aca1",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "note": "Official theme versions managed by existing bundle owner, side-by-side update, idempotent install, version receipts and digest validation, refuse removal of edited presets, compensating removal rollback and recovery snapshot. No automatic apply or active-setting rollback. Screenshots, crash recovery and production catalog still open.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "status": "source_only_pending_ci"
       },
@@ -821,6 +845,18 @@
             48529949059,
             48529948983,
             48529949058
+          ],
+          "status": "source_only_pending_ci"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "note": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
           ],
           "status": "source_only_pending_ci"
         }
@@ -931,13 +967,13 @@
       },
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "note": "DeskZones named reusable layout library with reviewed overwrite/delete and preview-only loading; DeskContainers cross-workspace reference copy through existing owner and confirmed destination.",
+        "commit": "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "note": "Composite native widget editor preserves visual row payloads across reordering, revert, preview and save; strict serialized size limit.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "status": "source_only_pending_ci"
       },
@@ -975,6 +1011,18 @@
             48533481780,
             48533481821,
             48533481737
+          ],
+          "status": "source_only_pending_ci"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "note": "DeskZones named reusable layout library with reviewed overwrite/delete and preview-only loading; DeskContainers cross-workspace reference copy through existing owner and confirmed destination.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
           ],
           "status": "source_only_pending_ci"
         }
@@ -2993,13 +3041,13 @@
       ],
       "mass_implementation_evidence": {
         "repo": "gs-applabs/Opsis",
-        "commit": "236dc7892983eabfa8a892c1b50596e454187cf1",
-        "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "note": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed.",
+        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+        "head": "33835695998731ef19f12cdb2bce5859912b3444",
+        "note": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed.",
         "ci": [
-          48535674231,
-          48535674226,
-          48535674271
+          48537788409,
+          48537788450,
+          48537788461
         ],
         "status": "source_only_pending_ci"
       },
@@ -3009,6 +3057,20 @@
         "DEV-E05",
         "DEV-E06",
         "DEV-E07"
+      ],
+      "mass_implementation_evidence_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "236dc7892983eabfa8a892c1b50596e454187cf1",
+          "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "note": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed.",
+          "ci": [
+            48535674231,
+            48535674226,
+            48535674271
+          ],
+          "status": "source_only_pending_ci"
+        }
       ]
     },
     {
@@ -4331,57 +4393,53 @@
     "scope": "Concrete source changes only. No original full package or native acceptance certified; extended tests deferred by user."
   },
   "opsis_mass_implementation": {
-    "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+    "head": "33835695998731ef19f12cdb2bce5859912b3444",
     "branch": "develop/3.6.0.3750",
     "commits": [
-      "236dc7892983eabfa8a892c1b50596e454187cf1",
-      "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
-      "d8a30e82dca46e695879130ff55f8efc4935d925"
-    ],
-    "concurrent_preserved": [
-      "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
-      "ee32be30f8d30aa0a2dfb213bd1af091b6c4dc8c"
+      "f985b1667b2ef11a608f48f306548b208122aca1",
+      "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
+      "33835695998731ef19f12cdb2bce5859912b3444"
     ],
     "packages": [
       "GS3-O20",
       "GS2-O04",
       "GS2-O05",
       "GS2-O07",
-      "GS2-O08"
+      "GS2-O02"
     ],
     "changes": [
       {
         "id": "GS3-O20",
-        "ref": "236dc7892983eabfa8a892c1b50596e454187cf1",
-        "scope": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed."
+        "ref": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed."
       },
       {
         "id": "GS2-O04",
-        "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open."
+        "ref": "33835695998731ef19f12cdb2bce5859912b3444",
+        "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported."
       },
       {
         "id": "GS2-O05",
-        "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
-        "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open."
+        "ref": "f985b1667b2ef11a608f48f306548b208122aca1",
+        "scope": "Official theme versions managed by existing bundle owner, side-by-side update, idempotent install, version receipts and digest validation, refuse removal of edited presets, compensating removal rollback and recovery snapshot. No automatic apply or active-setting rollback. Screenshots, crash recovery and production catalog still open."
       },
       {
         "id": "GS2-O07",
-        "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
-        "scope": "DeskZones named reusable layout library with reviewed overwrite/delete and preview-only loading; DeskContainers cross-workspace reference copy through existing owner and confirmed destination."
+        "ref": "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
+        "scope": "Composite native widget editor preserves visual row payloads across reordering, revert, preview and save; strict serialized size limit."
       },
       {
-        "id": "GS2-O08",
-        "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
-        "scope": "DeskStrip ordered group launches now single-flight across monitors with cancellation, admission checks and truthful request/skip/failure counts."
+        "id": "GS2-O02",
+        "ref": "f985b1667b2ef11a608f48f306548b208122aca1",
+        "scope": "Recovery Hub allowlist and snapshot include managed-theme receipts and DeskZones preset library."
       }
     ],
     "ci": [
-      48535674231,
-      48535674226,
-      48535674271
+      48537788409,
+      48537788450,
+      48537788461
     ],
-    "scope": "ULTRA III: scoped implementation across all eight requested areas, 3 authored commits and 2 preserved concurrent commits. Previous candidate 3/3 CI succeeded; latest candidate pending. No new complete original package or criterion verified. 3.0 excluded."
+    "scope": "ULTRA IV: 3 commits, 14 files, 361 added lines, 4 priority modules extended, plus existing widget editor and recovery. No complete original package or additional criterion verified; final CI/native acceptance pending. 3.0 excluded."
   },
   "opsis_mass_implementation_history": [
     {
@@ -4566,6 +4624,67 @@
         48533481780,
         48533481821,
         48533481737
+      ]
+    },
+    {
+      "head": "d8a30e82dca46e695879130ff55f8efc4935d925",
+      "branch": "develop/3.6.0.3750",
+      "commits": [
+        "236dc7892983eabfa8a892c1b50596e454187cf1",
+        "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+        "d8a30e82dca46e695879130ff55f8efc4935d925"
+      ],
+      "concurrent_preserved": [
+        "62cdb2df1d09d4f59a86027a60259ebc4d5f6ce5",
+        "ee32be30f8d30aa0a2dfb213bd1af091b6c4dc8c"
+      ],
+      "packages": [
+        "GS3-O20",
+        "GS2-O04",
+        "GS2-O05",
+        "GS2-O07",
+        "GS2-O08"
+      ],
+      "changes": [
+        {
+          "id": "GS3-O20",
+          "ref": "236dc7892983eabfa8a892c1b50596e454187cf1",
+          "scope": "Existing replacement taskbar Start invocation now rechecks shell admission and compatibility, offers native Windows Start fallback and closes Start on shell owner release or Explorer identity change. No Windows-key interception or complete native takeover claimed."
+        },
+        {
+          "id": "GS2-O04",
+          "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "scope": "Explorer native tab capture saves default or named ordered sessions; restore selects checked folders within native lifecycle cap. Rainmeter adds declarative MeterStyle inheritance and reviewed native preview; concurrent importer extension ee32be30 retained. Mixed visual types and unsupported provider semantics remain open."
+        },
+        {
+          "id": "GS2-O05",
+          "ref": "d8a30e82dca46e695879130ff55f8efc4935d925",
+          "scope": "Official online Gallery catalog and sample theme, bounded HTTPS downloads, fresh catalog verification and SHA256, immutable reviewed theme import through existing owner; appearance preset portable review, duplicate and exact reviewed apply. Screenshots, managed update/remove, production catalog and Windows acceptance remain open."
+        },
+        {
+          "id": "GS2-O07",
+          "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+          "scope": "DeskZones named reusable layout library with reviewed overwrite/delete and preview-only loading; DeskContainers cross-workspace reference copy through existing owner and confirmed destination."
+        },
+        {
+          "id": "GS2-O08",
+          "ref": "b9cbeddd9141f7961ebff553cdb51cdae8a244bd",
+          "scope": "DeskStrip ordered group launches now single-flight across monitors with cancellation, admission checks and truthful request/skip/failure counts."
+        }
+      ],
+      "ci": [
+        48535674231,
+        48535674226,
+        48535674271
+      ],
+      "scope": "ULTRA III: scoped implementation across all eight requested areas, 3 authored commits and 2 preserved concurrent commits. Previous candidate 3/3 CI succeeded; latest candidate pending. No new complete original package or criterion verified. 3.0 excluded.",
+      "ci_status": "Two previous exact candidate workflows succeeded; plugin compatibility in progress at review",
+      "verified_runs": [
+        48535674231,
+        48535674271
+      ],
+      "pending_runs": [
+        48535674226
       ]
     }
   ],
