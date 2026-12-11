@@ -7815,7 +7815,7 @@
     ]
   },
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-12",
+    "pass": "ROLLING-GIGA-PASS-13",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
     "paused": {
       "effective": "ROLLING-GIGA-PASS-04",
@@ -7853,7 +7853,13 @@
         }
       ]
     },
-    "scope": "ULTRA MASS IMPLEMENTATION & INTEGRATION. Reconcile ROLLING11, integrate Media PR54 exact passing SHA, extend existing workspace recovery, browser bookmark export and Anywhere quick-capture workflows. No OPSIS 3.0, GearWin or Chronikologio changes.",
+    "scope": "OPSIS 3750 ULTRA MASS ACCELERATION, implementation first, target effort split 75/15/5/5, strategic Opsis target >60% (53/87). Actual production concentrated in Opsis; Media CI read-only during soak, Kombos PASS only, NewsCrawler actual Greek UI regression corrected. No excluded application inspection or modifications.",
+    "allocation_target": {
+      "Opsis": 75,
+      "OpsisMediaSuite": 15,
+      "OpsisNewsCrawler": 5,
+      "Kombos": 5
+    },
     "counts": {
       "unassessed": 203,
       "verified": 98,
@@ -7864,6 +7870,12 @@
       "percent": 35,
       "minimum_verified": 110,
       "remaining": 12
+    },
+    "opsis_goal": {
+      "verified": 28,
+      "total": 87,
+      "minimum_for_above_60": 53,
+      "remaining": 25
     },
     "verified_criteria": [],
     "operational_packages_completed": [],
@@ -7876,106 +7888,104 @@
     },
     "changes": [
       {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "branch": "integration/collage-advanced-a3",
-        "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
-        "pr": 54,
-        "scope": "PR54 integrated by non-forced fast-forward with exact base lease and comparison ahead 4 behind 0. GitHub reports merged=true, closed, merge_commit_sha equals exact tested head. Custom audio sleep, per-video bookmark navigation/cleanup, coordinated suite cancellation and exclusive verified download ownership now in integration candidate. All four PR CI PASS, prior hour soak PASS on base; new integration general push CI queued. No final release.",
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
+        "scope": "Explorer Studio full named-session library export and checked, non-destructive import with schema/quota/duplicate validation, existing names retained, single atomic existing store update and Recovery Hub backup, no Explorer launch. Start Studio full pin organizer independent of current page, can reorder/remove unavailable pins, stale-review and injection protection, one atomic settings update and recovery snapshot. Seven smoke assertions added; not full shell takeover.",
         "ci": [
-          48763806603
+          48766259228,
+          48766259301,
+          48766259442
         ],
-        "status": "merged exact SHA; push CI queued"
+        "status": "3 queued"
       },
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "cc688b423f3ab843a7f332783bce77af0080ffd7",
-        "scope": "Workspace-specific snapshot captures selected profile JSON and backup via existing Recovery Hub, restore safety snapshot targets actual affected files; reviewed delete and replace use profile-specific snapshots; no unrelated setting restore. Isolated child-process regression verifies deleted profile and backup restoration without unrelated settings change. Existing per-file quota retained; large profile operation fails safely. No actual user profile/GUI test.",
+        "head": "938654b61fcb787bbac118b4240d8eefcc71e3fb",
+        "scope": "DeskContainers multi-selection create-new-workspace workflow uses same owner and package, deep-copy only metadata and references, original files and active layout unchanged, bounded selection and missing/duplicate ID rejection. Existing single-copy delegates to same owner. Two smoke assertions. Inherits Explorer and Start commit.",
         "ci": [
-          48763493859,
-          48763493852,
-          48763493862
+          48766619024,
+          48766618820,
+          48766618817
         ],
-        "status": "3 running"
+        "status": "3 queued"
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "branch": "main",
-        "head": "25e4f65e3e28706d872d7df7eaa915469b79bac1",
-        "scope": "Read Later selected articles can export static Netscape HTML bookmarks from existing store and writer. HTTP(S) validation, HTML escaping, byte cap, no scripts, protect live store, bilingual UI and regression for selected scope, malicious title/link and unchanged existing file/store.",
+        "head": "cbe8ecc5c787f2d90523a9c44b03d5fae47f1862",
+        "scope": "Actual Greek layout regression from bookmark export: bound backup toolbar width to 740px so wrapping occurs; unchanged layout audit now PASS exact Windows build. Installer queued.",
         "ci": [
-          48763591346,
-          48763591282
+          48765990634,
+          48765990702
         ],
-        "status": "2 running"
-      },
-      {
-        "repo": "gs-applabs/Kombos",
-        "branch": "integration/opsis-wpf061-net11",
-        "head": "ed68d54cf8a4179522eeb2138bcd717d0e81773d",
-        "scope": "Anywhere quick capture gains in-place cancel and copy successful reply; existing CTS and QuickAsk owner reused, no change to main chat, stale result denied, clipboard error and cancelled status localized in existing four languages. Windows build pending, actual hotkey/clipboard UI acceptance deferred.",
-        "ci": [
-          48763726131,
-          48763726449
-        ],
-        "status": "2 running"
+        "status": "1 PASS, 1 queued"
       }
     ],
     "ci_evidence": [
       {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
-        "runs": [
-          48759972585,
-          48759972652,
-          48759972578,
-          48759972608
-        ],
-        "status": "4/4 PASS exact PR head"
-      },
-      {
         "repo": "gs-applabs/Opsis",
-        "head": "be80d0a5c39a85d96a43b31fffd4b2a1e2f75639",
+        "head": "cc688b423f3ab843a7f332783bce77af0080ffd7",
         "runs": [
-          48760560855,
-          48760560852,
-          48760561111
+          48763493852,
+          48763493859,
+          48763493862
         ],
         "status": "3/3 PASS"
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "890cefe3aa0776bfce7fc6014c5594255fd79f37",
+        "head": "25e4f65e3e28706d872d7df7eaa915469b79bac1",
         "runs": [
-          48760468952,
-          48760468792
+          48763591346,
+          48763591282
         ],
-        "status": "2/2 PASS"
+        "status": "installer PASS; build 849 core +112 plugin tests PASS but Greek audit-layout failed 893px vs 785px. Fixed in cbe8ecc5; exact corrected Windows workflow PASS."
       },
       {
         "repo": "gs-applabs/Kombos",
-        "head": "ac10219e7712abbff96ea4a4d2ed6ca47c419844",
+        "head": "ed68d54cf8a4179522eeb2138bcd717d0e81773d",
         "runs": [
-          48760475888,
-          48760475438
+          48763726449,
+          48763726131
         ],
         "status": "2/2 PASS"
       },
       {
-        "repo": "gs-applabs/gs-applabs",
-        "head": "6f6cc374e62459efb5cf2fee36cdfebf039899e3",
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
         "runs": [
-          48760706466
+          48763814778,
+          48763814726,
+          48763814808,
+          48763814736,
+          48763814935,
+          48763814692,
+          48763814640,
+          48763814568,
+          48763814656,
+          48763814582,
+          48763814654,
+          48763814746,
+          48763806603
         ],
-        "status": "in progress at observation"
+        "status": "10 PASS; installer and hour soak running; native playback physical audio gate FAIL with explicit no active Windows render endpoint. No rerun or weakening."
+      },
+      {
+        "repo": "gs-applabs/gs-applabs",
+        "head": "0181af1ded1f85f0e2c18af2465b64fe3bcfa0d9",
+        "runs": [
+          48763944797
+        ],
+        "status": "PASS"
       }
     ],
     "open": [
-      "98/312 unchanged; 12 additional criteria for >35%. No complete additional operational criteria proven; original 104 package acceptance scope unavailable.",
-      "Media GS2-M01.2 full configuration consolidation and exact integration runtime evidence still open; strict physical audio gate remains blocked on hosted runner. Prior soak does not certify new code.",
-      "OPSIS GS2-O02.1 actual recovery GUI and real profile not exercised; workspace-specific implementation CI pending.",
-      "NewsCrawler live provider cadence/coverage and Kombos actual cross-app permission and physical quick capture not certified.",
-      "No manual cancellation, no paused app or OPSIS 3.0 source changes. Final local QA remains deferred."
+      "98/312 unchanged; 12 additional criteria for >35%. OPSIS 28/87; 25 additional for >60%. No full new criterion claimed. Prior 3/3 Recovery Hub exact tests do not certify physical UI.",
+      "48-module central registry and historical requirements G10/G16/G17, 21 aliases recovered from existing recorded references; not full original R3 acceptance text. Four planned flags unchanged.",
+      "Remaining full Start replacement requires safe native takeover; Explorer full native acceptance, theme marketplace, Rainmeter, appearance, widgets, visualizer, DeskZones/DeskStrip and workspace scope remain open. No new implementation claimed for these in this pass.",
+      "No Media or Kombos source modifications in this pass; target allocations not measured effort. Preserve soak and installer; no forced rerun. Physical tests deferred."
     ]
   },
   "paused_applications": {

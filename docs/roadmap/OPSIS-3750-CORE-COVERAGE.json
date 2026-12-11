@@ -126,17 +126,31 @@
         }
       ],
       "latest_scoped_implementation": {
-        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
-        "head": "33835695998731ef19f12cdb2bce5859912b3444",
-        "scope": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed.",
+        "pass": "ROLLING-GIGA-PASS-13",
+        "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
         "ci": [
-          48537788409,
-          48537788450,
-          48537788461
+          48766259228,
+          48766259301,
+          48766259442
         ],
+        "scope": "Full Start pin organizer across pages, including unavailable pins, order/removal, stale-review and no new shortcut admission. No full shell takeover.",
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
-      }
+      },
+      "rolling_implementation_history": [
+        {
+          "pass": "ROLLING-GIGA-PASS-13",
+          "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
+          "ci": [
+            48766259228,
+            48766259301,
+            48766259442
+          ],
+          "scope": "Full Start pin organizer across pages, including unavailable pins, order/removal, stale-review and no new shortcut admission. No full shell takeover.",
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "start.native-preferences",
@@ -178,14 +192,14 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "461abd5bee8d4271161041f6111863e4037885b4",
-        "head": "461abd5bee8d4271161041f6111863e4037885b4",
-        "scope": "Existing Start Studio pin/unpin current results page, explicit confirmation, canonical shortcut validation, preserve off-page pins and 250 limit, single atomic settings write and three smoke checks. No shell takeover or original whole module credit.",
+        "pass": "ROLLING-GIGA-PASS-13",
+        "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
         "ci": [
-          48734909328,
-          48734909379,
-          48734909345
+          48766259228,
+          48766259301,
+          48766259442
         ],
+        "scope": "Full Start pin organizer across pages, including unavailable pins, order/removal, stale-review and no new shortcut admission. No full shell takeover.",
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
       },
@@ -315,6 +329,18 @@
           ],
           "status": "exact CI in progress/queued",
           "pass": "ROLLING-GIGA-PASS-07",
+          "progress_credit": 0
+        },
+        {
+          "pass": "ROLLING-GIGA-PASS-13",
+          "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
+          "ci": [
+            48766259228,
+            48766259301,
+            48766259442
+          ],
+          "scope": "Full Start pin organizer across pages, including unavailable pins, order/removal, stale-review and no new shortcut admission. No full shell takeover.",
+          "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
       ]
@@ -446,14 +472,14 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
-        "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
-        "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
+        "pass": "ROLLING-GIGA-PASS-13",
+        "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
         "ci": [
-          48748803759,
-          48748803928,
-          48748803966
+          48766259228,
+          48766259301,
+          48766259442
         ],
+        "scope": "Named Explorer session library export and checked, non-destructive atomic import through existing owner.",
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
       },
@@ -595,6 +621,18 @@
           "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
           "status": "exact CI in progress",
           "pass": "ROLLING-GIGA-PASS-08",
+          "progress_credit": 0
+        },
+        {
+          "pass": "ROLLING-GIGA-PASS-13",
+          "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
+          "ci": [
+            48766259228,
+            48766259301,
+            48766259442
+          ],
+          "scope": "Named Explorer session library export and checked, non-destructive atomic import through existing owner.",
+          "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
       ]
@@ -2356,16 +2394,49 @@
   "latest_rolling_implementation": {
     "repo": "gs-applabs/Opsis",
     "branch": "develop/3.6.0.3750",
-    "head": "763874a3157f51babbee79533c53f5cc84e19ad9",
+    "head": "938654b61fcb787bbac118b4240d8eefcc71e3fb",
+    "scope": "DeskContainers multi-selection create-new-workspace workflow uses same owner and package, deep-copy only metadata and references, original files and active layout unchanged, bounded selection and missing/duplicate ID rejection. Existing single-copy delegates to same owner. Two smoke assertions. Inherits Explorer and Start commit.",
     "ci": [
-      48753864328,
-      48753864444,
-      48753864353
+      48766619024,
+      48766618820,
+      48766618817
     ],
-    "scope": "Command Palette reuses existing bounded Start scanner asynchronously; cancellation on dialog close, no late UI update, keep selected command, pinned shortcut priority and duplicate/reserved/uninstall/relative exclusions. One pure smoke regression. Existing SafeLaunch admission retained.",
-    "status": "3 exact workflows in progress",
-    "pass": "ROLLING-GIGA-PASS-09",
-    "progress_credit": 0
+    "status": "pending exact CI",
+    "pass": "ROLLING-GIGA-PASS-13",
+    "progress_credit": 0,
+    "prior": {
+      "repo": "gs-applabs/Opsis",
+      "branch": "develop/3.6.0.3750",
+      "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
+      "scope": "Explorer Studio full named-session library export and checked, non-destructive import with schema/quota/duplicate validation, existing names retained, single atomic existing store update and Recovery Hub backup, no Explorer launch. Start Studio full pin organizer independent of current page, can reorder/remove unavailable pins, stale-review and injection protection, one atomic settings update and recovery snapshot. Seven smoke assertions added; not full shell takeover.",
+      "ci": [
+        48766259228,
+        48766259301,
+        48766259442
+      ],
+      "status": "3 queued"
+    },
+    "source_reconciliation": {
+      "modules": 48,
+      "legacy_groups": [
+        "G10",
+        "G16",
+        "G17"
+      ],
+      "aliases": 21,
+      "source_paths": [
+        "docs/SOURCE-CONSOLIDATION.json",
+        "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "docs/OPSIS-UNIFIED-P3-P5-FEATURES.md"
+      ],
+      "full_original_r3_acceptance_recovered": false
+    },
+    "allocation_target": {
+      "Opsis": 75,
+      "OpsisMediaSuite": 15,
+      "OpsisNewsCrawler": 5,
+      "Kombos": 5
+    }
   },
   "latest_static_inventory": {
     "path": "docs/roadmap/OPSIS-3750-MODULE-SOURCE-INVENTORY-R09.json",
