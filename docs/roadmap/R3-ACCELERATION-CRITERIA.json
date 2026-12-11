@@ -63,8 +63,8 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 204,
-    "verified": 95,
+    "unassessed": 203,
+    "verified": 96,
     "implemented": 13
   },
   "packages": [
@@ -379,16 +379,16 @@
         {
           "id": "GS2-U04.1",
           "title": "Pin Kombos WPF dependency and installed hash",
-          "state": "implemented",
+          "state": "verified",
           "repo": "gs-applabs/Kombos",
           "commit": "360daee697cb1a5713c94cd63c13c3259d65322e",
           "runs": [
             48714164806,
             48714164821
           ],
-          "note": "ROLLING03: Existing MSBuild pin retained; release and installer e2e now verify published/installed Opsis.UI.Wpf.dll exact SHA256 and assembly identity against existing manifest. No new CI result yet. ROLLING04 exact installer build failed with PowerShell parser error due to source transformation interpreting regex $ anchor as replacement suffix. Both scripts reconstructed from prior baseline preserving literal anchor and all digest checks; exact new CI pending. ROLLING05 corrected 360daee build/tests PASS; installed DLL gate pending.",
-          "assessed_in": "ROLLING03",
-          "evidence_kind": "scoped_current_implementation"
+          "note": "ROLLING03: Existing MSBuild pin retained; release and installer e2e now verify published/installed Opsis.UI.Wpf.dll exact SHA256 and assembly identity against existing manifest. No new CI result yet. ROLLING04 exact installer build failed with PowerShell parser error due to source transformation interpreting regex $ anchor as replacement suffix. Both scripts reconstructed from prior baseline preserving literal anchor and all digest checks; exact new CI pending. ROLLING05 corrected 360daee build/tests PASS; installed DLL gate pending. ROLLING06: exact build and installer both completed success. Inspected tools/release.ps1 and tools/e2e-installer.ps1 at this SHA: published and installed Opsis.UI.Wpf.dll must match canonical manifest SHA256 and assembly name/version. Build setup and all four e2e scenarios passed (jobs 149746371707, 149746371748, 149746371755, 149746371772). Distinct installed pin check, not re-crediting previous consumer build or lifecycle. GS2-U04 operational criteria complete; original full scope unavailable.",
+          "assessed_in": "ROLLING06",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-U04.2",
@@ -1900,12 +1900,13 @@
           "title": "Exercise install upgrade uninstall and rollback",
           "state": "implemented",
           "repo": "gs-applabs/OpsisMediaSuite",
-          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "commit": "fdb2b7b7594bd418b8fdf14c96befa5aee5049a2",
           "runs": [
-            48542380369
+            48707955473,
+            48723993933
           ],
-          "note": "Previously existing installer work reconciled: exact 48542380369 job 149137535680 log proves install, synthetic 2.4.2 to 3.0.0 upgrade, uninstall, reinstall, repair and profile preservation; explicit rollback is not tested, so only partial implementation credited. FOCUS04 implements explicit recovery rollback CI: uninstall candidate, reinstall exact synthetic 2.4.2 ASAR (SHA256 equality), verify profile marker and packaged selftest, then reinstall candidate. Pending exact CI; interrupted transaction rollback not covered. FOCUS05 adds a CI-only separately compiled fault fixture (missing external payload after normal payload files), requires nonzero 4/5 exit, injected fault log, unchanged base ASAR SHA256, executable/profile preservation and packaged selftest. No claim of transactional rollback implementation or certification until this runs; fixture never staged as release.",
-          "assessed_in": "MEDIA-FOCUS-03",
+          "note": "Previously existing installer work reconciled: exact 48542380369 job 149137535680 log proves install, synthetic 2.4.2 to 3.0.0 upgrade, uninstall, reinstall, repair and profile preservation; explicit rollback is not tested, so only partial implementation credited. FOCUS04 implements explicit recovery rollback CI: uninstall candidate, reinstall exact synthetic 2.4.2 ASAR (SHA256 equality), verify profile marker and packaged selftest, then reinstall candidate. Pending exact CI; interrupted transaction rollback not covered. FOCUS05 adds a CI-only separately compiled fault fixture (missing external payload after normal payload files), requires nonzero 4/5 exit, injected fault log, unchanged base ASAR SHA256, executable/profile preservation and packaged selftest. No claim of transactional rollback implementation or certification until this runs; fixture never staged as release. ROLLING06 exact f11e76a installer lifecycle job 149723773762 failed at line 42: previous ASAR bytes not restored after injected fault. Added same-product ASAR backup/hash and graceful failed-setup restoration to existing installer; other overwritten files, legacy migration, registry recovery and abrupt termination not covered. Exact new installer lifecycle in progress. Full criterion remains implemented, not verified.",
+          "assessed_in": "ROLLING06",
           "evidence_kind": "scoped_current_implementation"
         },
         {
@@ -3353,7 +3354,17 @@
         {
           "id": "GS3-O17.2",
           "title": "Test missing and corrupt dependency fallback",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/Opsis",
+          "commit": "9a999e4788bfae9ed6ca35ee31b36eab57eec8ac",
+          "runs": [
+            48724225148,
+            48724225130,
+            48724225158
+          ],
+          "assessed_in": "ROLLING06",
+          "evidence_kind": "scoped_current_implementation",
+          "note": "Existing FFmpeg detection now skips missing, duplicate and failed candidates, restricts WinGet package and bounds traversal depth/probe count; tests in ExperienceSmoke cover injected fallback and actual corrupt executable rejection. Exact Windows tests and full original dependency fallback scope pending; no certification."
         },
         {
           "id": "GS3-O17.3",
@@ -4695,8 +4706,8 @@
     "Kombos": {
       "total": 18,
       "unassessed": 8,
-      "verified": 8,
-      "implemented": 2
+      "verified": 9,
+      "implemented": 1
     },
     "EnfiaPro": {
       "total": 24,
@@ -4718,9 +4729,9 @@
     },
     "Opsis": {
       "total": 87,
-      "unassessed": 54,
+      "unassessed": 53,
       "verified": 27,
-      "implemented": 6
+      "implemented": 7
     },
     "OpsisMediaSuite": {
       "total": 24,
@@ -4781,6 +4792,7 @@
     }
   ],
   "operational_criteria_complete": [
+    "GS2-U04",
     "GS2-O10",
     "GS2-M02",
     "GS2-N05",
@@ -11692,12 +11704,225 @@
         "Private producer not separately audited; original package scopes unavailable; no full original package closure.",
         "No work or monitoring for paused applications."
       ]
+    },
+    {
+      "pass": "ROLLING-GIGA-PASS-06",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Mass core and creative implementation: eight registered active candidates checked plus private UI producer run metadata; GearWin and Chronikologio excluded; archived Appearance/MediaPlayerPro untouched; no OPSIS 3.0 branch inspection or changes.",
+      "paused": {
+        "effective": "ROLLING-GIGA-PASS-04",
+        "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
+        "repos": [
+          "gs-applabs/GearWin",
+          "gs-applabs/san-shmera"
+        ],
+        "last_observed": [
+          {
+            "repo": "gs-applabs/GearWin",
+            "branch": "fix/gearwin-7.3-responsiveness",
+            "head": "0306dffab0c1302ae0feb2957af7dd8b815b1daf",
+            "ci": [
+              48713634279,
+              48713634287
+            ],
+            "status": "queued at last user-requested check",
+            "other_heads": {
+              "development": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+              "visual_performance": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
+              "board_scan": "efee075febebd2b708ea8e5e7dc4ed2e9a968618"
+            },
+            "note": "PASS20 follow-through; 7.3 independent roadmap denominator not confirmed; prior public 7.1.0.2 preserved."
+          },
+          {
+            "repo": "gs-applabs/san-shmera",
+            "branch": "release/2.0.0",
+            "head": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
+            "ci": [
+              48701562607
+            ],
+            "status": "success; 559/559; draft v2.0.0 with existing assets; public v1.2.1 unchanged",
+            "note": "Build file version 2.0.0.4 per draft metadata; distribution, rights and physical acceptance not certified."
+          }
+        ]
+      },
+      "verified_criteria": [
+        "GS2-U04.1"
+      ],
+      "operational_packages_completed": [
+        "GS2-U04"
+      ],
+      "counts": {
+        "unassessed": 203,
+        "verified": 96,
+        "implemented": 13
+      },
+      "verified_percent": 30.76923076923077,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 14
+      },
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "9a999e4788bfae9ed6ca35ee31b36eab57eec8ac",
+          "ci": [
+            48724225148,
+            48724225130,
+            48724225158
+          ],
+          "scope": "Existing FFmpeg fallback through missing/corrupt candidates, bounded probes and smoke regressions; no legacy branch changes; exact CI in progress/queued."
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "branch": "integration/collage-advanced-a3",
+          "head": "fdb2b7b7594bd418b8fdf14c96befa5aee5049a2",
+          "ci": [
+            48723994036,
+            48723994080,
+            48723994022,
+            48723994091,
+            48723993933,
+            48723994062,
+            48723993975,
+            48723993990,
+            48723994299,
+            48723993953,
+            48723994041,
+            48723994038,
+            48723986595
+          ],
+          "scope": "Same-product ASAR recovery on graceful failure with digest guard. Exact source CI green; native physical gate red; lifecycle, resource soak and DSP pending. No claim of whole rollback or creative package closure."
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "branch": "main",
+          "head": "ec55e991a813f72cfcd1be48690d0b5ee987d441",
+          "ci": [
+            48724479942,
+            48724479952
+          ],
+          "scope": "Portable versioned JSON saved-article backup and non-destructive merge in existing store and bilingual UI; validation, persistence and capacity regressions; exact CI pending. No additional roadmap criterion claimed."
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "branch": "fix/rolling06-readlater-validation",
+          "head": "304fffe75ed38fe97af2dc3a5d235b1fd93f93b4",
+          "ci": [
+            48724658534
+          ],
+          "scope": "Explicitly catch InvalidDataException from backup validation in UI. Descendant follow-up branch preserves original main candidate; not merged or certified. Extra automatically triggered duplicate run 48724654598 was observed cancelled; original main runs remain active. No manual cancellation."
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
+          "runs": [
+            48715509847,
+            48715509844,
+            48715509821
+          ],
+          "status": "3/3 success; Start Studio candidate; not whole module certification"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+          "runs": [
+            48707955679,
+            48707955626,
+            48707955623,
+            48707955593,
+            48707955585,
+            48707955550,
+            48707955535,
+            48707955526,
+            48707955499,
+            48707955488,
+            48707955473,
+            48707955471,
+            48707950399
+          ],
+          "status": "11 success, 2 failure; lifecycle ASAR rollback and strict physical endpoint"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "f2a98d97b040f7804a875ebd24baeff921359d91",
+          "runs": [
+            48715996133,
+            48715996148
+          ],
+          "status": "2/2 success; prior fixture failure repaired"
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+          "runs": [
+            48714164806,
+            48714164821
+          ],
+          "status": "2/2 success; installed WPF hash and identity verified"
+        },
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+          "runs": [
+            48713574009
+          ],
+          "status": "success"
+        },
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "head": "6aab587535043745aae340b2bb347c2bfd484976",
+          "runs": [
+            48713736787,
+            48713736791,
+            48713736766,
+            48713736989
+          ],
+          "status": "4/4 success"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
+          "runs": [
+            48715860637
+          ],
+          "status": "success"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+          "runs": [
+            48530352569
+          ],
+          "status": "success"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI",
+          "head": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+          "runs": [
+            47690070801
+          ],
+          "status": "latest private producer run failure; older independent producer, not same as public candidate; metadata only, no repair or new credit"
+        }
+      ],
+      "open": [
+        "35% threshold not achieved (96/312). 14 more verified required.",
+        "Original R3 full acceptance scopes still unavailable; 11 operational packages complete, not original package certification.",
+        "Media physical audio and full transactional rollback remain open; current candidate lifecycle still running.",
+        "New OPSIS and NewsCrawler changes pending exact CI; UI rejection follow-up branch not merged.",
+        "No new whole creative Photo Studio, Collage, Audio Studio, Video Player, Converter, Kombos functional package beyond scoped GS2-U04; do not claim new criteria for existing creative CI.",
+        "Private UI independent failure not separately investigated.",
+        "Paused applications not checked or modified; no manual cancellation or release publication."
+      ]
     }
   ],
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-05",
+    "pass": "ROLLING-GIGA-PASS-06",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Eight registered active candidate branches checked; owner pauses retained; OPSIS 3.0 untouched.",
+    "scope": "Mass core and creative implementation: eight registered active candidates checked plus private UI producer run metadata; GearWin and Chronikologio excluded; archived Appearance/MediaPlayerPro untouched; no OPSIS 3.0 branch inspection or changes.",
     "paused": {
       "effective": "ROLLING-GIGA-PASS-04",
       "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
@@ -11735,70 +11960,114 @@
       ]
     },
     "verified_criteria": [
-      "GS2-L04.1"
+      "GS2-U04.1"
     ],
+    "operational_packages_completed": [
+      "GS2-U04"
+    ],
+    "counts": {
+      "unassessed": 203,
+      "verified": 96,
+      "implemented": 13
+    },
+    "verified_percent": 30.76923076923077,
+    "goal": {
+      "percent": 35,
+      "minimum_verified": 110,
+      "remaining": 14
+    },
     "changes": [
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
+        "head": "9a999e4788bfae9ed6ca35ee31b36eab57eec8ac",
         "ci": [
-          48715509821,
-          48715509844,
-          48715509847
+          48724225148,
+          48724225130,
+          48724225158
         ],
-        "scope": "Start Studio group filter and 150-item pages across full bounded index, visible pin reorder, existing scan and launch owner; tests pending."
+        "scope": "Existing FFmpeg fallback through missing/corrupt candidates, bounded probes and smoke regressions; no legacy branch changes; exact CI in progress/queued."
+      },
+      {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "branch": "integration/collage-advanced-a3",
+        "head": "fdb2b7b7594bd418b8fdf14c96befa5aee5049a2",
+        "ci": [
+          48723994036,
+          48723994080,
+          48723994022,
+          48723994091,
+          48723993933,
+          48723994062,
+          48723993975,
+          48723993990,
+          48723994299,
+          48723993953,
+          48723994041,
+          48723994038,
+          48723986595
+        ],
+        "scope": "Same-product ASAR recovery on graceful failure with digest guard. Exact source CI green; native physical gate red; lifecycle, resource soak and DSP pending. No claim of whole rollback or creative package closure."
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "branch": "main",
-        "head": "f2a98d97b040f7804a875ebd24baeff921359d91",
-        "commits": [
-          "5dad7eda8d06ec5219be7fa5957beacd19460a10",
-          "f2a98d97b040f7804a875ebd24baeff921359d91"
+        "head": "ec55e991a813f72cfcd1be48690d0b5ee987d441",
+        "ci": [
+          48724479942,
+          48724479952
         ],
-        "scope": "ReadLater multi-word title/source/URL search, chronological/source sort, visible-only check actions and selected web link clipboard. Initial build succeeded; 842/843 tests, query matched two items, fixture corrected; new exact CI not retrieved. Old installer queued when repaired."
+        "scope": "Portable versioned JSON saved-article backup and non-destructive merge in existing store and bilingual UI; validation, persistence and capacity regressions; exact CI pending. No additional roadmap criterion claimed."
       },
       {
-        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "branch": "main",
-        "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
-        "scope": "Shared reader results filter by title, author or excerpt, open and selected result copy, keyboard Down/Enter, counts and smoke regression; exact CI not retrieved."
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "branch": "fix/rolling06-readlater-validation",
+        "head": "304fffe75ed38fe97af2dc3a5d235b1fd93f93b4",
+        "ci": [
+          48724658534
+        ],
+        "scope": "Explicitly catch InvalidDataException from backup validation in UI. Descendant follow-up branch preserves original main candidate; not merged or certified. Extra automatically triggered duplicate run 48724654598 was observed cancelled; original main runs remain active. No manual cancellation."
       }
     ],
     "ci_evidence": [
       {
         "repo": "gs-applabs/Opsis",
-        "head": "e18db8f4bf89267c0193d03b115fd43404d86059",
+        "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
         "runs": [
-          48711391369,
-          48711391416,
-          48711391700
+          48715509847,
+          48715509844,
+          48715509821
         ],
-        "status": "3/3 success"
-      },
-      {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "a322d93f2523fa61e0db495b308589acc47116ce",
-        "runs": [
-          48708791044,
-          48708791024
-        ],
-        "status": "2/2 success; 953 tests"
-      },
-      {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "5dad7eda8d06ec5219be7fa5957beacd19460a10",
-        "runs": [
-          48715593900,
-          48715593987
-        ],
-        "status": "842/843, installer queued before fixture repair"
+        "status": "3/3 success; Start Studio candidate; not whole module certification"
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
-        "status": "last snapshot 10 success, 2 in progress, 1 failure (physical audio endpoint)"
+        "runs": [
+          48707955679,
+          48707955626,
+          48707955623,
+          48707955593,
+          48707955585,
+          48707955550,
+          48707955535,
+          48707955526,
+          48707955499,
+          48707955488,
+          48707955473,
+          48707955471,
+          48707950399
+        ],
+        "status": "11 success, 2 failure; lifecycle ASAR rollback and strict physical endpoint"
+      },
+      {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "head": "f2a98d97b040f7804a875ebd24baeff921359d91",
+        "runs": [
+          48715996133,
+          48715996148
+        ],
+        "status": "2/2 success; prior fixture failure repaired"
       },
       {
         "repo": "gs-applabs/Kombos",
@@ -11807,7 +12076,7 @@
           48714164806,
           48714164821
         ],
-        "status": "build PASS, installer queued"
+        "status": "2/2 success; installed WPF hash and identity verified"
       },
       {
         "repo": "gs-applabs/EnfiaPro",
@@ -11815,7 +12084,7 @@
         "runs": [
           48713574009
         ],
-        "status": "879/879 PASS"
+        "status": "success"
       },
       {
         "repo": "gs-applabs/HELLENIKA",
@@ -11826,15 +12095,15 @@
           48713736766,
           48713736989
         ],
-        "status": "4/4 PASS; real corpus 4067 works; no new accessibility/philological claim"
+        "status": "4/4 success"
       },
       {
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "head": "327f5805fce76cc6701f2c026a81347360cac453",
+        "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
         "runs": [
-          48713019121
+          48715860637
         ],
-        "status": "3/3 jobs PASS; synthetic reader"
+        "status": "success"
       },
       {
         "repo": "gs-applabs/Opsis.UI-public",
@@ -11843,15 +12112,24 @@
           48530352569
         ],
         "status": "success"
+      },
+      {
+        "repo": "gs-applabs/Opsis.UI",
+        "head": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+        "runs": [
+          47690070801
+        ],
+        "status": "latest private producer run failure; older independent producer, not same as public candidate; metadata only, no repair or new credit"
       }
     ],
     "open": [
-      "35% threshold 110/312 not attained.",
-      "New functional commits pending exact acceptance.",
-      "Media Suite physical render endpoint unavailable; two CI ongoing at last snapshot.",
-      "Kombos installed pin gate pending.",
-      "Private producer not separately audited; original package scopes unavailable; no full original package closure.",
-      "No work or monitoring for paused applications."
+      "35% threshold not achieved (96/312). 14 more verified required.",
+      "Original R3 full acceptance scopes still unavailable; 11 operational packages complete, not original package certification.",
+      "Media physical audio and full transactional rollback remain open; current candidate lifecycle still running.",
+      "New OPSIS and NewsCrawler changes pending exact CI; UI rejection follow-up branch not merged.",
+      "No new whole creative Photo Studio, Collage, Audio Studio, Video Player, Converter, Kombos functional package beyond scoped GS2-U04; do not claim new criteria for existing creative CI.",
+      "Private UI independent failure not separately investigated.",
+      "Paused applications not checked or modified; no manual cancellation or release publication."
     ]
   }
 }
