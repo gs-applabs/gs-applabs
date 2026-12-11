@@ -178,15 +178,15 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
-        "head": "33835695998731ef19f12cdb2bce5859912b3444",
-        "scope": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed.",
+        "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "scope": "Existing Start launcher: Escape clears search before closing and Ctrl+Home/End select first/last result. No Windows key takeover.",
         "ci": [
-          48537788409,
-          48537788450,
-          48537788461
+          48701355767,
+          48701355840,
+          48701355791
         ],
-        "verification": "pending_exact_feature_evidence",
+        "verification": "scoped_ci_pass_full_feature_pending",
         "progress_credit": 0
       },
       "recovered_legacy_aliases": [
@@ -202,6 +202,18 @@
             48535674231,
             48535674226,
             48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        },
+        {
+          "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+          "head": "33835695998731ef19f12cdb2bce5859912b3444",
+          "scope": "Existing Start launcher: screen-work-area clamping and DPI reflow, Ctrl+Alt+Shift+Esc alternative when Ctrl+Esc registration fails, close on workspace change or dock yield. Windows key stays native; full native takeover not claimed.",
+          "ci": [
+            48537788409,
+            48537788450,
+            48537788461
           ],
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
@@ -257,6 +269,23 @@
           "status": "core and installer PASS; compatibility in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-10"
+        },
+        {
+          "id": "GS3-O20",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Start launcher: Escape clears search before closing and Ctrl+Home/End select first/last result. No Windows key takeover.",
+          "module": "start.shell-replacement",
+          "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
         }
       ]
     },
@@ -387,15 +416,15 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
-        "head": "33835695998731ef19f12cdb2bce5859912b3444",
-        "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
+        "commit": "663f8500ce4daeb5bd8b456f22503e70d62dcd5c",
+        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "scope": "Existing Explorer editor captures reviewed session before replacement and checks reviewed rename under process-local SessionGate; regression tests. No cross-process CAS claim.",
         "ci": [
-          48537788409,
-          48537788450,
-          48537788461
+          48701355767,
+          48701355840,
+          48701355791
         ],
-        "verification": "pending_exact_feature_evidence",
+        "verification": "scoped_ci_pass_full_feature_pending",
         "progress_credit": 0
       },
       "core_completion_history": [
@@ -462,6 +491,23 @@
           "status": "core and installer PASS; compatibility in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-10"
+        },
+        {
+          "id": "GS2-O04",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Explorer editor captures reviewed session before replacement and checks reviewed rename under process-local SessionGate; regression tests. No cross-process CAS claim.",
+          "module": "explorer.advanced",
+          "commit": "663f8500ce4daeb5bd8b456f22503e70d62dcd5c",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
         }
       ],
       "scoped_implementation_history": [
@@ -485,6 +531,18 @@
             48535674231,
             48535674226,
             48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        },
+        {
+          "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+          "head": "33835695998731ef19f12cdb2bce5859912b3444",
+          "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
+          "ci": [
+            48537788409,
+            48537788450,
+            48537788461
           ],
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
@@ -895,18 +953,35 @@
           "status": "exact CI in progress/queued",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-09"
+        },
+        {
+          "id": "GS2-O05",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Gallery displays recorded/new/update/other/unknown from receipt and catalog; description and author search, refresh after install/remove, smoke. Browsing status only; existing live verification required.",
+          "module": "theme.gallery-marketplace",
+          "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
         }
       ],
       "latest_scoped_implementation": {
-        "commit": "f985b1667b2ef11a608f48f306548b208122aca1",
-        "head": "33835695998731ef19f12cdb2bce5859912b3444",
-        "scope": "Official theme versions managed by existing bundle owner, side-by-side update, idempotent install, version receipts and digest validation, refuse removal of edited presets, compensating removal rollback and recovery snapshot. No automatic apply or active-setting rollback. Screenshots, crash recovery and production catalog still open.",
+        "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "scope": "Existing Gallery displays recorded/new/update/other/unknown from receipt and catalog; description and author search, refresh after install/remove, smoke. Browsing status only; existing live verification required.",
         "ci": [
-          48537788409,
-          48537788450,
-          48537788461
+          48701355767,
+          48701355840,
+          48701355791
         ],
-        "verification": "pending_exact_feature_evidence",
+        "verification": "scoped_ci_pass_full_feature_pending",
         "progress_credit": 0
       },
       "recovered_legacy_aliases": [
@@ -925,6 +1000,18 @@
             48535674231,
             48535674226,
             48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        },
+        {
+          "commit": "f985b1667b2ef11a608f48f306548b208122aca1",
+          "head": "33835695998731ef19f12cdb2bce5859912b3444",
+          "scope": "Official theme versions managed by existing bundle owner, side-by-side update, idempotent install, version receipts and digest validation, refuse removal of edited presets, compensating removal rollback and recovery snapshot. No automatic apply or active-setting rollback. Screenshots, crash recovery and production catalog still open.",
+          "ci": [
+            48537788409,
+            48537788450,
+            48537788461
           ],
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
@@ -1194,18 +1281,35 @@
           "status": "core PASS; installer and compatibility in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-10"
+        },
+        {
+          "id": "GS2-O04",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Rainmeter native date widget adds three month-name and weekday formats to importer, shared validation and formatting; smoke. No arbitrary runtime execution.",
+          "module": "widgets.rainmeter-bridge",
+          "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
         }
       ],
       "latest_scoped_implementation": {
-        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
-        "head": "33835695998731ef19f12cdb2bce5859912b3444",
-        "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
+        "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "scope": "Existing Rainmeter native date widget adds three month-name and weekday formats to importer, shared validation and formatting; smoke. No arbitrary runtime execution.",
         "ci": [
-          48537788409,
-          48537788450,
-          48537788461
+          48701355767,
+          48701355840,
+          48701355791
         ],
-        "verification": "pending_exact_feature_evidence",
+        "verification": "scoped_ci_pass_full_feature_pending",
         "progress_credit": 0
       },
       "recovered_legacy_aliases": [
@@ -1224,6 +1328,18 @@
             48535674231,
             48535674226,
             48535674271
+          ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        },
+        {
+          "commit": "33835695998731ef19f12cdb2bce5859912b3444",
+          "head": "33835695998731ef19f12cdb2bce5859912b3444",
+          "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
+          "ci": [
+            48537788409,
+            48537788450,
+            48537788461
           ],
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
@@ -1455,13 +1571,13 @@
     }
   ],
   "latest_implementation": {
-    "head": "33835695998731ef19f12cdb2bce5859912b3444",
+    "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
     "ci": [
-      48537788409,
-      48537788450,
-      48537788461
+      48701355767,
+      48701355840,
+      48701355791
     ],
-    "scope": "ULTRA IV: scoped source evidence only, no registry promotion or progress credits."
+    "scope": "CORE11 scoped feature additions, exact three workflows PASS; no whole module promotion."
   },
   "core_completion_history": [
     {
@@ -1809,6 +1925,82 @@
         }
       ],
       "status": "both core PASS; other CI pending; no full module credit",
+      "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-11",
+      "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+      "changes": [
+        {
+          "id": "GS3-O20",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Start launcher: Escape clears search before closing and Ctrl+Home/End select first/last result. No Windows key takeover.",
+          "module": "start.shell-replacement",
+          "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Explorer editor captures reviewed session before replacement and checks reviewed rename under process-local SessionGate; regression tests. No cross-process CAS claim.",
+          "module": "explorer.advanced",
+          "commit": "663f8500ce4daeb5bd8b456f22503e70d62dcd5c",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O05",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Gallery displays recorded/new/update/other/unknown from receipt and catalog; description and author search, refresh after install/remove, smoke. Browsing status only; existing live verification required.",
+          "module": "theme.gallery-marketplace",
+          "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "ci": [
+            48701355767,
+            48701355840,
+            48701355791
+          ],
+          "status": "Exact three workflows PASS",
+          "scope": "Existing Rainmeter native date widget adds three month-name and weekday formats to importer, shared validation and formatting; smoke. No arbitrary runtime execution.",
+          "module": "widgets.rainmeter-bridge",
+          "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+          "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
+        }
+      ],
+      "status": "Exact three workflows PASS; all four modules remain partial; no whole module credit",
       "progress_credit": 0
     }
   ],
