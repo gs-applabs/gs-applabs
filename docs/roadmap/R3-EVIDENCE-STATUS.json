@@ -3208,6 +3208,33 @@
             48713736791
           ],
           "scope": "Rename and independent duplication of personal collections through existing WPF view and state store, preserve selected collection filter, regression for persistence and independent membership."
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "name": "Kombos",
+          "branch": "integration/opsis-wpf061-net11",
+          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+          "runs": [
+            {
+              "id": 48714164806,
+              "name": "Windows build and tests",
+              "status": "queued",
+              "conclusion": null
+            },
+            {
+              "id": 48714164821,
+              "name": "installer-e2e",
+              "status": "queued",
+              "conclusion": null
+            }
+          ],
+          "ci": [
+            48714164806,
+            48714164821
+          ],
+          "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
+          "failed_prior_run": 48712811147,
+          "failed_job": 149740035028
         }
       ],
       "snapshots": [
@@ -3371,25 +3398,28 @@
           "repo": "gs-applabs/Kombos",
           "name": "Kombos",
           "branch": "integration/opsis-wpf061-net11",
-          "head": "cc79a726b4aae9ab6764c1844440ce158f37b6fa",
+          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
           "runs": [
             {
-              "id": 48712811087,
+              "id": 48714164806,
               "name": "Windows build and tests",
-              "status": "completed",
-              "conclusion": "success"
+              "status": "queued",
+              "conclusion": null
             },
             {
-              "id": 48712811147,
+              "id": 48714164821,
               "name": "installer-e2e",
-              "status": "completed",
-              "conclusion": "failure"
+              "status": "queued",
+              "conclusion": null
             }
           ],
           "ci": [
-            48712811087,
-            48712811147
-          ]
+            48714164806,
+            48714164821
+          ],
+          "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
+          "failed_prior_run": 48712811147,
+          "failed_job": 149740035028
         },
         {
           "repo": "gs-applabs/EnfiaPro",
@@ -4229,11 +4259,11 @@
       {
         "repo": "gs-applabs/Kombos",
         "branch": "integration/opsis-wpf061-net11",
-        "head": "cc79a726b4aae9ab6764c1844440ce158f37b6fa",
-        "status": "48712811087:success; 48712811147:failure",
+        "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+        "status": "ROLLING04 parser repair; new exact CI pending",
         "ci": [
-          48712811087,
-          48712811147
+          48714164806,
+          48714164821
         ]
       },
       {
@@ -7652,6 +7682,33 @@
             48713736791
           ],
           "scope": "Rename and independent duplication of personal collections through existing WPF view and state store, preserve selected collection filter, regression for persistence and independent membership."
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "name": "Kombos",
+          "branch": "integration/opsis-wpf061-net11",
+          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+          "runs": [
+            {
+              "id": 48714164806,
+              "name": "Windows build and tests",
+              "status": "queued",
+              "conclusion": null
+            },
+            {
+              "id": 48714164821,
+              "name": "installer-e2e",
+              "status": "queued",
+              "conclusion": null
+            }
+          ],
+          "ci": [
+            48714164806,
+            48714164821
+          ],
+          "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
+          "failed_prior_run": 48712811147,
+          "failed_job": 149740035028
         }
       ],
       "snapshots": [
@@ -7815,25 +7872,28 @@
           "repo": "gs-applabs/Kombos",
           "name": "Kombos",
           "branch": "integration/opsis-wpf061-net11",
-          "head": "cc79a726b4aae9ab6764c1844440ce158f37b6fa",
+          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
           "runs": [
             {
-              "id": 48712811087,
+              "id": 48714164806,
               "name": "Windows build and tests",
-              "status": "completed",
-              "conclusion": "success"
+              "status": "queued",
+              "conclusion": null
             },
             {
-              "id": 48712811147,
+              "id": 48714164821,
               "name": "installer-e2e",
-              "status": "completed",
-              "conclusion": "failure"
+              "status": "queued",
+              "conclusion": null
             }
           ],
           "ci": [
-            48712811087,
-            48712811147
-          ]
+            48714164806,
+            48714164821
+          ],
+          "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
+          "failed_prior_run": 48712811147,
+          "failed_job": 149740035028
         },
         {
           "repo": "gs-applabs/EnfiaPro",
@@ -8325,6 +8385,33 @@
           48713736791
         ],
         "scope": "Rename and independent duplication of personal collections through existing WPF view and state store, preserve selected collection filter, regression for persistence and independent membership."
+      },
+      {
+        "repo": "gs-applabs/Kombos",
+        "name": "Kombos",
+        "branch": "integration/opsis-wpf061-net11",
+        "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+        "runs": [
+          {
+            "id": 48714164806,
+            "name": "Windows build and tests",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48714164821,
+            "name": "installer-e2e",
+            "status": "queued",
+            "conclusion": null
+          }
+        ],
+        "ci": [
+          48714164806,
+          48714164821
+        ],
+        "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
+        "failed_prior_run": 48712811147,
+        "failed_job": 149740035028
       }
     ],
     "snapshots": [
@@ -8488,25 +8575,28 @@
         "repo": "gs-applabs/Kombos",
         "name": "Kombos",
         "branch": "integration/opsis-wpf061-net11",
-        "head": "cc79a726b4aae9ab6764c1844440ce158f37b6fa",
+        "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
         "runs": [
           {
-            "id": 48712811087,
+            "id": 48714164806,
             "name": "Windows build and tests",
-            "status": "completed",
-            "conclusion": "success"
+            "status": "queued",
+            "conclusion": null
           },
           {
-            "id": 48712811147,
+            "id": 48714164821,
             "name": "installer-e2e",
-            "status": "completed",
-            "conclusion": "failure"
+            "status": "queued",
+            "conclusion": null
           }
         ],
         "ci": [
-          48712811087,
-          48712811147
-        ]
+          48714164806,
+          48714164821
+        ],
+        "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
+        "failed_prior_run": 48712811147,
+        "failed_job": 149740035028
       },
       {
         "repo": "gs-applabs/EnfiaPro",
