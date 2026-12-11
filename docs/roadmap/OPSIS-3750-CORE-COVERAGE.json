@@ -178,15 +178,15 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
-        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
-        "scope": "Existing Start launcher: Escape clears search before closing and Ctrl+Home/End select first/last result. No Windows key takeover.",
+        "commit": "461abd5bee8d4271161041f6111863e4037885b4",
+        "head": "461abd5bee8d4271161041f6111863e4037885b4",
+        "scope": "Existing Start Studio pin/unpin current results page, explicit confirmation, canonical shortcut validation, preserve off-page pins and 250 limit, single atomic settings write and three smoke checks. No shell takeover or original whole module credit.",
         "ci": [
-          48701355767,
-          48701355840,
-          48701355791
+          48734909328,
+          48734909379,
+          48734909345
         ],
-        "verification": "scoped_ci_pass_full_feature_pending",
+        "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
       },
       "recovered_legacy_aliases": [
@@ -285,6 +285,36 @@
           "module": "start.shell-replacement",
           "commit": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
           "pass": "CORE-COMPLETION-11",
+          "progress_credit": 0
+        }
+      ],
+      "rolling_implementation_history": [
+        {
+          "pass": "ROLLING-GIGA-PASS-05",
+          "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
+          "ci": [
+            48715509847,
+            48715509844,
+            48715509821
+          ],
+          "scope": "Start Studio group filter and 150-item pages across full bounded index, visible pin reorder, exact CI PASS; no full replacement.",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "461abd5bee8d4271161041f6111863e4037885b4",
+          "commit": "461abd5bee8d4271161041f6111863e4037885b4",
+          "scope": "Existing Start Studio pin/unpin current results page, explicit confirmation, canonical shortcut validation, preserve off-page pins and 250 limit, single atomic settings write and three smoke checks. No shell takeover or original whole module credit.",
+          "ci": [
+            48734909328,
+            48734909379,
+            48734909345
+          ],
+          "status": "exact CI in progress/queued",
+          "pass": "ROLLING-GIGA-PASS-07",
           "progress_credit": 0
         }
       ]
@@ -2278,5 +2308,22 @@
       "Reuse one active engine and existing recovery/compatibility owner.",
       "No protected Windows shell injection or arbitrary script execution."
     ]
+  },
+  "latest_rolling_implementation": {
+    "id": "GS3-O20",
+    "module": "start.shell-replacement",
+    "repo": "gs-applabs/Opsis",
+    "branch": "develop/3.6.0.3750",
+    "head": "461abd5bee8d4271161041f6111863e4037885b4",
+    "commit": "461abd5bee8d4271161041f6111863e4037885b4",
+    "scope": "Existing Start Studio pin/unpin current results page, explicit confirmation, canonical shortcut validation, preserve off-page pins and 250 limit, single atomic settings write and three smoke checks. No shell takeover or original whole module credit.",
+    "ci": [
+      48734909328,
+      48734909379,
+      48734909345
+    ],
+    "status": "exact CI in progress/queued",
+    "pass": "ROLLING-GIGA-PASS-07",
+    "progress_credit": 0
   }
 }
