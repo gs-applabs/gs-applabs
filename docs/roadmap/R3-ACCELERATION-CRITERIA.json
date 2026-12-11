@@ -735,7 +735,7 @@
           "state": "implemented",
           "repo": "gs-applabs/Opsis",
           "commit": "6a6113a1340df49b1c10fdea0e4f6a23249e1d3b",
-          "note": "Hot Corners tracks display and configured action as well as corner, rechecks admission immediately before activation and delegates Task View to existing VirtualWorkspaces owner. ROLLING13 5d56fd60 implements non-destructive Explorer library and full Start pin organizer with review and recovery; CI queued; full module scope remains open.",
+          "note": "Hot Corners tracks display and configured action as well as corner, rechecks admission immediately before activation and delegates Task View to existing VirtualWorkspaces owner. ROLLING13 5d56fd60 implements non-destructive Explorer library and full Start pin organizer with review and recovery; CI queued; full module scope remains open. ROLLING14 17eb2466 batch Rainmeter-to-native widget conversion, exact CI queued. Prior Explorer and Start 3/3 PASS; full module scope still open.",
           "assessed_in": "ACC04",
           "evidence_kind": "scoped_current_implementation"
         },
@@ -1142,7 +1142,7 @@
           "state": "implemented",
           "repo": "gs-applabs/Opsis",
           "commit": "98128d469078d1de19838230c4abbfb2200d5d50",
-          "note": "AutoTile manual approval stores PID/thread, refuses safety hold, uses exact preview instead of enumerating again, undo skips changed geometry and wrong owner. ROLLING02 e18db8f4 extends current owner (safe span undo, fullscreen/minimum-size admission, hot corner rearm and backup-only profile recovery); new CI pending, no additional credit. ROLLING04 exact core both Windows jobs PASS, including 49 layout checks and backup-only profile listing. Native window and full session acceptance remain open; no new credit. ROLLING13 938654b6 adds reviewed DeskContainers batch new workspace from selection; exact CI queued, physical layout acceptance open.",
+          "note": "AutoTile manual approval stores PID/thread, refuses safety hold, uses exact preview instead of enumerating again, undo skips changed geometry and wrong owner. ROLLING02 e18db8f4 extends current owner (safe span undo, fullscreen/minimum-size admission, hot corner rearm and backup-only profile recovery); new CI pending, no additional credit. ROLLING04 exact core both Windows jobs PASS, including 49 layout checks and backup-only profile listing. Native window and full session acceptance remain open; no new credit. ROLLING13 938654b6 adds reviewed DeskContainers batch new workspace from selection; exact CI queued, physical layout acceptance open. ROLLING14 93e08430 adds multi-monitor layout application and DeskStrip group composition; exact CI queued. Prior DeskContainers 3/3 PASS; physical matrix open.",
           "assessed_in": "ACC04",
           "evidence_kind": "scoped_current_implementation"
         },
@@ -4877,6 +4877,20 @@
       "commit": "cbe8ecc5c787f2d90523a9c44b03d5fae47f1862",
       "criterion": "GS2-N05",
       "scope": "Actual Greek layout regression from bookmark export: bound backup toolbar width to 740px so wrapping occurs; unchanged layout audit now PASS exact Windows build. Installer queued. No new verification credit."
+    },
+    {
+      "checkpoint": "ROLLING-GIGA-PASS-14",
+      "repo": "gs-applabs/Opsis",
+      "commit": "93e0843056b04798389a781937951e0a3b56540d",
+      "criterion": "GS2-O07.2",
+      "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions. No new verification credit."
+    },
+    {
+      "checkpoint": "ROLLING-GIGA-PASS-14",
+      "repo": "gs-applabs/Opsis",
+      "commit": "17eb24665fdf6d6602512878ad087029540b3318",
+      "criterion": "GS2-O04.2",
+      "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes. No new verification credit."
     }
   ],
   "operational_criteria_complete": [
@@ -13241,10 +13255,163 @@
         "Remaining full Start replacement requires safe native takeover; Explorer full native acceptance, theme marketplace, Rainmeter, appearance, widgets, visualizer, DeskZones/DeskStrip and workspace scope remain open. No new implementation claimed for these in this pass.",
         "No Media or Kombos source modifications in this pass; target allocations not measured effort. Preserve soak and installer; no forced rerun. Physical tests deferred."
       ]
+    },
+    {
+      "pass": "ROLLING-GIGA-PASS-14",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "paused": {
+        "effective": "ROLLING-GIGA-PASS-04",
+        "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
+        "repos": [
+          "gs-applabs/GearWin",
+          "gs-applabs/san-shmera"
+        ],
+        "last_observed": [
+          {
+            "repo": "gs-applabs/GearWin",
+            "branch": "fix/gearwin-7.3-responsiveness",
+            "head": "0306dffab0c1302ae0feb2957af7dd8b815b1daf",
+            "ci": [
+              48713634279,
+              48713634287
+            ],
+            "status": "queued at last user-requested check",
+            "other_heads": {
+              "development": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+              "visual_performance": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
+              "board_scan": "efee075febebd2b708ea8e5e7dc4ed2e9a968618"
+            },
+            "note": "PASS20 follow-through; 7.3 independent roadmap denominator not confirmed; prior public 7.1.0.2 preserved."
+          },
+          {
+            "repo": "gs-applabs/san-shmera",
+            "branch": "release/2.0.0",
+            "head": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
+            "ci": [
+              48701562607
+            ],
+            "status": "success; 559/559; draft v2.0.0 with existing assets; public v1.2.1 unchanged",
+            "note": "Build file version 2.0.0.4 per draft metadata; distribution, rights and physical acceptance not certified."
+          }
+        ]
+      },
+      "scope": "OPSIS CORE MASS PRODUCTION; target 75% Opsis, actual production entirely Opsis this pass; prior exact CI reconciliation, DeskZones multi-monitor layout application, DeskStrip combined launch groups, Rainmeter batch native conversion and widget preview. Existing owners only.",
+      "allocation_target": {
+        "Opsis": 75,
+        "OpsisMediaSuite": 15,
+        "OpsisNewsCrawler": 5,
+        "Kombos": 5
+      },
+      "counts": {
+        "unassessed": 203,
+        "verified": 98,
+        "implemented": 11
+      },
+      "verified_percent": 31.41025641025641,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12
+      },
+      "opsis_goal": {
+        "verified": 28,
+        "total": 87,
+        "minimum_for_above_60": 53,
+        "remaining": 25
+      },
+      "verified_criteria": [],
+      "operational_packages_completed": [],
+      "physical_qa": {
+        "state": "deferred_to_final_owner_stage",
+        "owner_instruction": "2026-12-11: continue roadmap; Claude Desktop will perform remaining local tests at the end",
+        "handoff": "docs/roadmap/FINAL-PHYSICAL-QA-CLAUDE-DESKTOP.md",
+        "credit": 0,
+        "requires_exact_final_sha": true
+      },
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "93e0843056b04798389a781937951e0a3b56540d",
+          "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions.",
+          "ci": [
+            48768743229,
+            48768743186,
+            48768743205
+          ],
+          "status": "3 queued"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "17eb24665fdf6d6602512878ad087029540b3318",
+          "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes.",
+          "ci": [
+            48769015922,
+            48769016051,
+            48769015842
+          ],
+          "status": "3 queued"
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
+          "runs": [
+            48766259228,
+            48766259301,
+            48766259442
+          ],
+          "status": "3/3 PASS"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "head": "938654b61fcb787bbac118b4240d8eefcc71e3fb",
+          "runs": [
+            48766619024,
+            48766618820,
+            48766618817
+          ],
+          "status": "3/3 PASS"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "cbe8ecc5c787f2d90523a9c44b03d5fae47f1862",
+          "runs": [
+            48765990634,
+            48765990702
+          ],
+          "status": "2/2 PASS"
+        },
+        {
+          "repo": "gs-applabs/gs-applabs",
+          "head": "f41925ebe0be020ae023cbd303523a1a12b3f858",
+          "runs": [
+            48766855975
+          ],
+          "status": "in progress"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
+          "runs": [
+            48763814726,
+            48763814582,
+            48763814568
+          ],
+          "status": "installer PASS; hour soak in progress; native physical audio blocked as previously recorded. No cancellation."
+        }
+      ],
+      "open": [
+        "98/312 and 28/87 unchanged; 25 additional Opsis criteria for >60%; exact acceptance not complete. Prior 6/6 Opsis tests are scoped feature evidence not full module closure.",
+        "Theme Marketplace, Appearance, Audio Visualizer, full native Start takeover and additional Explorer scope not changed in this pass; prioritized DeskZones, DeskStrip, Rainmeter and Widget Studio. Four planned flags unchanged.",
+        "No new source changes Media Suite, NewsCrawler or Kombos; actual time allocation not measured; no excluded application inspection or modifications. Physical QA deferred."
+      ]
     }
   ],
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-13",
+    "pass": "ROLLING-GIGA-PASS-14",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
     "paused": {
       "effective": "ROLLING-GIGA-PASS-04",
@@ -13282,7 +13449,7 @@
         }
       ]
     },
-    "scope": "OPSIS 3750 ULTRA MASS ACCELERATION, implementation first, target effort split 75/15/5/5, strategic Opsis target >60% (53/87). Actual production concentrated in Opsis; Media CI read-only during soak, Kombos PASS only, NewsCrawler actual Greek UI regression corrected. No excluded application inspection or modifications.",
+    "scope": "OPSIS CORE MASS PRODUCTION; target 75% Opsis, actual production entirely Opsis this pass; prior exact CI reconciliation, DeskZones multi-monitor layout application, DeskStrip combined launch groups, Rainmeter batch native conversion and widget preview. Existing owners only.",
     "allocation_target": {
       "Opsis": 75,
       "OpsisMediaSuite": 15,
@@ -13319,102 +13486,81 @@
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
-        "scope": "Explorer Studio full named-session library export and checked, non-destructive import with schema/quota/duplicate validation, existing names retained, single atomic existing store update and Recovery Hub backup, no Explorer launch. Start Studio full pin organizer independent of current page, can reorder/remove unavailable pins, stale-review and injection protection, one atomic settings update and recovery snapshot. Seven smoke assertions added; not full shell takeover.",
+        "head": "93e0843056b04798389a781937951e0a3b56540d",
+        "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions.",
         "ci": [
-          48766259228,
-          48766259301,
-          48766259442
+          48768743229,
+          48768743186,
+          48768743205
         ],
         "status": "3 queued"
       },
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "938654b61fcb787bbac118b4240d8eefcc71e3fb",
-        "scope": "DeskContainers multi-selection create-new-workspace workflow uses same owner and package, deep-copy only metadata and references, original files and active layout unchanged, bounded selection and missing/duplicate ID rejection. Existing single-copy delegates to same owner. Two smoke assertions. Inherits Explorer and Start commit.",
+        "head": "17eb24665fdf6d6602512878ad087029540b3318",
+        "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes.",
         "ci": [
-          48766619024,
-          48766618820,
-          48766618817
+          48769015922,
+          48769016051,
+          48769015842
         ],
         "status": "3 queued"
-      },
-      {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "branch": "main",
-        "head": "cbe8ecc5c787f2d90523a9c44b03d5fae47f1862",
-        "scope": "Actual Greek layout regression from bookmark export: bound backup toolbar width to 740px so wrapping occurs; unchanged layout audit now PASS exact Windows build. Installer queued.",
-        "ci": [
-          48765990634,
-          48765990702
-        ],
-        "status": "1 PASS, 1 queued"
       }
     ],
     "ci_evidence": [
       {
         "repo": "gs-applabs/Opsis",
-        "head": "cc688b423f3ab843a7f332783bce77af0080ffd7",
+        "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
         "runs": [
-          48763493852,
-          48763493859,
-          48763493862
+          48766259228,
+          48766259301,
+          48766259442
+        ],
+        "status": "3/3 PASS"
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "head": "938654b61fcb787bbac118b4240d8eefcc71e3fb",
+        "runs": [
+          48766619024,
+          48766618820,
+          48766618817
         ],
         "status": "3/3 PASS"
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "25e4f65e3e28706d872d7df7eaa915469b79bac1",
+        "head": "cbe8ecc5c787f2d90523a9c44b03d5fae47f1862",
         "runs": [
-          48763591346,
-          48763591282
-        ],
-        "status": "installer PASS; build 849 core +112 plugin tests PASS but Greek audit-layout failed 893px vs 785px. Fixed in cbe8ecc5; exact corrected Windows workflow PASS."
-      },
-      {
-        "repo": "gs-applabs/Kombos",
-        "head": "ed68d54cf8a4179522eeb2138bcd717d0e81773d",
-        "runs": [
-          48763726449,
-          48763726131
+          48765990634,
+          48765990702
         ],
         "status": "2/2 PASS"
+      },
+      {
+        "repo": "gs-applabs/gs-applabs",
+        "head": "f41925ebe0be020ae023cbd303523a1a12b3f858",
+        "runs": [
+          48766855975
+        ],
+        "status": "in progress"
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
         "runs": [
-          48763814778,
           48763814726,
-          48763814808,
-          48763814736,
-          48763814935,
-          48763814692,
-          48763814640,
-          48763814568,
-          48763814656,
           48763814582,
-          48763814654,
-          48763814746,
-          48763806603
+          48763814568
         ],
-        "status": "10 PASS; installer and hour soak running; native playback physical audio gate FAIL with explicit no active Windows render endpoint. No rerun or weakening."
-      },
-      {
-        "repo": "gs-applabs/gs-applabs",
-        "head": "0181af1ded1f85f0e2c18af2465b64fe3bcfa0d9",
-        "runs": [
-          48763944797
-        ],
-        "status": "PASS"
+        "status": "installer PASS; hour soak in progress; native physical audio blocked as previously recorded. No cancellation."
       }
     ],
     "open": [
-      "98/312 unchanged; 12 additional criteria for >35%. OPSIS 28/87; 25 additional for >60%. No full new criterion claimed. Prior 3/3 Recovery Hub exact tests do not certify physical UI.",
-      "48-module central registry and historical requirements G10/G16/G17, 21 aliases recovered from existing recorded references; not full original R3 acceptance text. Four planned flags unchanged.",
-      "Remaining full Start replacement requires safe native takeover; Explorer full native acceptance, theme marketplace, Rainmeter, appearance, widgets, visualizer, DeskZones/DeskStrip and workspace scope remain open. No new implementation claimed for these in this pass.",
-      "No Media or Kombos source modifications in this pass; target allocations not measured effort. Preserve soak and installer; no forced rerun. Physical tests deferred."
+      "98/312 and 28/87 unchanged; 25 additional Opsis criteria for >60%; exact acceptance not complete. Prior 6/6 Opsis tests are scoped feature evidence not full module closure.",
+      "Theme Marketplace, Appearance, Audio Visualizer, full native Start takeover and additional Explorer scope not changed in this pass; prioritized DeskZones, DeskStrip, Rainmeter and Widget Studio. Four planned flags unchanged.",
+      "No new source changes Media Suite, NewsCrawler or Kombos; actual time allocation not measured; no excluded application inspection or modifications. Physical QA deferred."
     ]
   }
 }

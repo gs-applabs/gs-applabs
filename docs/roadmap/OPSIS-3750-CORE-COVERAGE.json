@@ -703,7 +703,33 @@
       ],
       "acceptance": "Complete custom layout editor, mixed-DPI placement, occupancy and reset, keyboard controls and existing AutoTile/zone coordination.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "rolling_implementation_history": [
+        {
+          "pass": "ROLLING-GIGA-PASS-14",
+          "head": "93e0843056b04798389a781937951e0a3b56540d",
+          "ci": [
+            48768743229,
+            48768743186,
+            48768743205
+          ],
+          "scope": "Reviewed batch application of normalized layout to connected monitors, independent geometry and atomic existing store write; no window moves.",
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ],
+      "latest_scoped_implementation": {
+        "pass": "ROLLING-GIGA-PASS-14",
+        "head": "93e0843056b04798389a781937951e0a3b56540d",
+        "ci": [
+          48768743229,
+          48768743186,
+          48768743205
+        ],
+        "scope": "Reviewed batch application of normalized layout to connected monitors, independent geometry and atomic existing store write; no window moves.",
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "desktop.window-switcher",
@@ -767,7 +793,33 @@
       ],
       "acceptance": "Verify hotplug, mixed DPI/orientations, detached-display recovery and persistent mapping across wallpaper, widgets and shell.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "rolling_implementation_history": [
+        {
+          "pass": "ROLLING-GIGA-PASS-14",
+          "head": "93e0843056b04798389a781937951e0a3b56540d",
+          "ci": [
+            48768743229,
+            48768743186,
+            48768743205
+          ],
+          "scope": "Reviewed batch application of normalized layout to connected monitors, independent geometry and atomic existing store write; no window moves.",
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ],
+      "latest_scoped_implementation": {
+        "pass": "ROLLING-GIGA-PASS-14",
+        "head": "93e0843056b04798389a781937951e0a3b56540d",
+        "ci": [
+          48768743229,
+          48768743186,
+          48768743205
+        ],
+        "scope": "Reviewed batch application of normalized layout to connected monitors, independent geometry and atomic existing store write; no window moves.",
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "desktop.command-palette",
@@ -1474,14 +1526,14 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "33835695998731ef19f12cdb2bce5859912b3444",
-        "head": "33835695998731ef19f12cdb2bce5859912b3444",
-        "scope": "Explorer restore: optional explicitly reviewed omission of already open verified local folders, stable owner/layout/selection checks before append. Rainmeter mixed data-only String/Bar/Histogram/Shape/Image stacked rows, using native validated widget renderer; arbitrary mixed placement unsupported.",
+        "pass": "ROLLING-GIGA-PASS-14",
+        "head": "17eb24665fdf6d6602512878ad087029540b3318",
         "ci": [
-          48537788409,
-          48537788450,
-          48537788461
+          48769015922,
+          48769016051,
+          48769015842
         ],
+        "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
       },
@@ -1495,6 +1547,20 @@
             48535674226,
             48535674271
           ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ],
+      "rolling_implementation_history": [
+        {
+          "pass": "ROLLING-GIGA-PASS-14",
+          "head": "17eb24665fdf6d6602512878ad087029540b3318",
+          "ci": [
+            48769015922,
+            48769016051,
+            48769015842
+          ],
+          "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
@@ -1517,14 +1583,14 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "7e8e47c6529b5326bfad44f7cd8b26b57f2a1da9",
-        "head": "33835695998731ef19f12cdb2bce5859912b3444",
-        "scope": "Composite native widget editor preserves visual row payloads across reordering, revert, preview and save; strict serialized size limit.",
+        "pass": "ROLLING-GIGA-PASS-14",
+        "head": "17eb24665fdf6d6602512878ad087029540b3318",
         "ci": [
-          48537788409,
-          48537788450,
-          48537788461
+          48769015922,
+          48769016051,
+          48769015842
         ],
+        "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
       },
@@ -1538,6 +1604,20 @@
             48533481821,
             48533481737
           ],
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ],
+      "rolling_implementation_history": [
+        {
+          "pass": "ROLLING-GIGA-PASS-14",
+          "head": "17eb24665fdf6d6602512878ad087029540b3318",
+          "ci": [
+            48769015922,
+            48769016051,
+            48769015842
+          ],
+          "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
@@ -1558,7 +1638,33 @@
       ],
       "acceptance": "Complete layout preset workflows, grouping, portability and validation in existing designer; no second layout engine.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "rolling_implementation_history": [
+        {
+          "pass": "ROLLING-GIGA-PASS-14",
+          "head": "17eb24665fdf6d6602512878ad087029540b3318",
+          "ci": [
+            48769015922,
+            48769016051,
+            48769015842
+          ],
+          "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
+          "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ],
+      "latest_scoped_implementation": {
+        "pass": "ROLLING-GIGA-PASS-14",
+        "head": "17eb24665fdf6d6602512878ad087029540b3318",
+        "ci": [
+          48769015922,
+          48769016051,
+          48769015842
+        ],
+        "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "widgets.data-sources",
@@ -2394,42 +2500,27 @@
   "latest_rolling_implementation": {
     "repo": "gs-applabs/Opsis",
     "branch": "develop/3.6.0.3750",
-    "head": "938654b61fcb787bbac118b4240d8eefcc71e3fb",
-    "scope": "DeskContainers multi-selection create-new-workspace workflow uses same owner and package, deep-copy only metadata and references, original files and active layout unchanged, bounded selection and missing/duplicate ID rejection. Existing single-copy delegates to same owner. Two smoke assertions. Inherits Explorer and Start commit.",
+    "head": "17eb24665fdf6d6602512878ad087029540b3318",
+    "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes.",
     "ci": [
-      48766619024,
-      48766618820,
-      48766618817
+      48769015922,
+      48769016051,
+      48769015842
     ],
     "status": "pending exact CI",
-    "pass": "ROLLING-GIGA-PASS-13",
+    "pass": "ROLLING-GIGA-PASS-14",
     "progress_credit": 0,
     "prior": {
       "repo": "gs-applabs/Opsis",
       "branch": "develop/3.6.0.3750",
-      "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
-      "scope": "Explorer Studio full named-session library export and checked, non-destructive import with schema/quota/duplicate validation, existing names retained, single atomic existing store update and Recovery Hub backup, no Explorer launch. Start Studio full pin organizer independent of current page, can reorder/remove unavailable pins, stale-review and injection protection, one atomic settings update and recovery snapshot. Seven smoke assertions added; not full shell takeover.",
+      "head": "93e0843056b04798389a781937951e0a3b56540d",
+      "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions.",
       "ci": [
-        48766259228,
-        48766259301,
-        48766259442
+        48768743229,
+        48768743186,
+        48768743205
       ],
       "status": "3 queued"
-    },
-    "source_reconciliation": {
-      "modules": 48,
-      "legacy_groups": [
-        "G10",
-        "G16",
-        "G17"
-      ],
-      "aliases": 21,
-      "source_paths": [
-        "docs/SOURCE-CONSOLIDATION.json",
-        "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
-        "docs/OPSIS-UNIFIED-P3-P5-FEATURES.md"
-      ],
-      "full_original_r3_acceptance_recovered": false
     },
     "allocation_target": {
       "Opsis": 75,
