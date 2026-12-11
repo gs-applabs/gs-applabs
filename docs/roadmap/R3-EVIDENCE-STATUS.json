@@ -7815,7 +7815,7 @@
     ]
   },
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-10",
+    "pass": "ROLLING-GIGA-PASS-11",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
     "paused": {
       "effective": "ROLLING-GIGA-PASS-04",
@@ -7853,7 +7853,7 @@
         }
       ]
     },
-    "scope": "Mass package closure with priority on Media Suite; exact ROLLING09 CI reconciliation. Preserve active integration hour soak and use existing feature branch with independently gated draft PR. No changes to OPSIS 3.0, GearWin or Chronikologio.",
+    "scope": "ULTRA FUNCTIONAL PACKAGE CLOSURE. Exact ROLLING10 CI reconciliation, Media PR repair and three other active app fixes; prioritize recovery, gateway and alert correctness. No changes to OPSIS 3.0, GearWin or Chronikologio.",
     "counts": {
       "unassessed": 203,
       "verified": 98,
@@ -7878,92 +7878,87 @@
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "branch": "feat/rolling08-playback-workflows",
-        "head": "343b753677e4126fb9a2e806e75f17fc5fd81119",
-        "commits": [
-          "7bbeb488066b50cd80eacaaf7f4041505401e05d",
-          "343b753677e4126fb9a2e806e75f17fc5fd81119"
-        ],
+        "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
         "pr": 54,
-        "scope": "Existing suite.js HTTP/verified-download owner gains AbortSignal through redirects, request and body cancellation, pipeline-based size/hash checks, exclusive destination ownership and cleanup after stream close; suite-main.js passes shutdown signal through catalogue, release, checksum and installers; no late shell action/progress after shutdown; existing converter drain includes suite work; tests for aborted streaming, preservation of pre-existing file, pre-aborted HTTP/download. Existing ROLLING08 sleep/bookmarks included in same draft PR. Four changed JS files parsed, no Windows or Node runtime acceptance yet. No second engine or dependency.",
+        "scope": "Fix synchronous aborted event overriding HTTP too-large/timeout code by settling failure before destroying request/response. Existing unchanged regression failed on previous SHA. Syntax parsed. Independent draft PR; integration hour soak passed, but new general/native/installer still pending. No merge.",
         "ci": [
-          48755252928,
-          48755253125,
-          48755253113,
-          48755253407
+          48759972585,
+          48759972652,
+          48759972578,
+          48759972608
         ],
-        "status": "draft PR 54, exact workflows queued at observation; not merged"
+        "status": "1 PASS, 3 running"
       },
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "763874a3157f51babbee79533c53f5cc84e19ad9",
+        "head": "be80d0a5c39a85d96a43b31fffd4b2a1e2f75639",
+        "scope": "Existing RecoveryHub shares bounded snapshot manifest reader between list and restore. Reject malformed, duplicate destinations and JSON duplicate fields before write-ahead intent; enforce manifest creation quotas. Isolated recovery smoke adds valid/invalid/corrected list and actual child restore rejection; no real user profile or GUI test.",
         "ci": [
-          48753864328,
-          48753864444,
-          48753864353
+          48760560855,
+          48760560852,
+          48760561111
         ],
-        "scope": "ROLLING09 exact development candidate: all three workflows success.",
-        "status": "3/3 PASS"
+        "status": "3 queued"
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "branch": "main",
-        "head": "8b29106389f10bc236997e074fa0670c1a2e8f97",
+        "head": "890cefe3aa0776bfce7fc6014c5594255fd79f37",
+        "scope": "PriceAlertCheck session high-water timestamp rejects strictly older valid quotes across successive refreshes, clone preserves session watermark, no persistent schema change; equal-time revisions remain admitted by existing rules. Regression for delayed rearm/refire, clone and serialization.",
         "ci": [
-          48753214929,
-          48753214833
+          48760468952,
+          48760468792
         ],
-        "scope": "ROLLING09 exact build and installer success.",
-        "status": "2/2 PASS"
+        "status": "2 running"
       },
       {
         "repo": "gs-applabs/Kombos",
         "branch": "integration/opsis-wpf061-net11",
-        "head": "153dd2f3a269e3819ad54650e9be8e3f4b40ac81",
+        "head": "ac10219e7712abbff96ea4a4d2ed6ca47c419844",
+        "scope": "Gateway checks deadline before/after provider list and before generic failure logging/fallback and final 502; regression for sole provider throwing transport IOException after deadline, 504 and no false provider failure log. No actual external provider or permission matrix.",
         "ci": [
-          48752988561,
-          48752988503
+          48760475888,
+          48760475438
         ],
-        "scope": "ROLLING09 exact build and installer success.",
-        "status": "2/2 PASS"
+        "status": "2 running"
       }
     ],
     "ci_evidence": [
       {
         "repo": "gs-applabs/OpsisMediaSuite",
+        "head": "343b753677e4126fb9a2e806e75f17fc5fd81119",
+        "runs": [
+          48755252928,
+          48755253125,
+          48755253113,
+          48755253407
+        ],
+        "status": "3 PASS; general test job 149880921383 FAIL: HTTP streamed too-large expected, network actual due to synchronous aborted event; fixed at new SHA."
+      },
+      {
+        "repo": "gs-applabs/OpsisMediaSuite",
         "head": "b02dc907d54ec61bb172a7275854ef98995101c5",
         "runs": [
-          48748140637,
-          48748140606,
-          48748140681,
-          48748140692,
-          48748140723,
-          48748140701,
-          48748140586,
-          48748140720,
-          48748140829,
-          48748140729,
-          48748140790,
-          48748140700,
-          48748130963
+          48748140637
         ],
-        "status": "11 success; native job 149856866081 failed strict audio endpoint gate: no active Windows render endpoint; hour soak 48748140637 in progress. No rerun or cancellation."
+        "status": "hour soak PASS; prior strict native physical audio failure remains separate."
       },
       {
         "repo": "gs-applabs/gs-applabs",
-        "head": "bd1e7dca5e9f416e184bb5b264c2d2304ae071f1",
+        "head": "02f815fa7b8c491216b9f7c9a1df90b8bf330da0",
         "runs": [
-          48754158027
+          48755437574
         ],
-        "status": "in progress; workflow has no cancellation concurrency declaration"
+        "status": "PASS"
       }
     ],
     "open": [
-      "No new verified criteria or whole operational packages claimed: 98/312, 12 additional criteria for >35%; original scope still unavailable.",
-      "GS2-M01.2 single lifecycle/configuration acceptance remains open; new shutdown code is scoped implementation only; full IPC audit and physical output still open.",
-      "PR 54 must pass applicable CI; merge only after exact integration soak completes and branch is rechecked. Do not equate older CI with new source.",
-      "OPSIS 3750, NewsCrawler and Kombos exact PASS09 gates green but no new complete criterion established; no source writes to those repos in PASS10.",
-      "Physical audio/printer/desktop and full cross-app acceptance deferred to final Claude Desktop; no dummy endpoint or relaxed gates."
+      "98/312 unchanged; 12 additional criteria for >35%. Original 104 package acceptance scope unavailable; no new complete operational criterion asserted.",
+      "PR54 is mergeable but must pass exact general/native/installer before integration; physical audio remains deferred.",
+      "GS2-O02.1 actual recovery GUI and real profile acceptance not executed; new isolated smoke pending. GS2-M01.2 full configuration consolidation and final lifecycle evidence incomplete.",
+      "GS2-N01.3 and GS2-N02.3 live provider coverage/cadence not certified; GS2-K02.3 full actual cross-app permission and provider fallback not certified.",
+      "No manual CI cancellation, no paused app inspection or source write; final Claude Desktop local physical acceptance remains deferred."
     ]
   },
   "paused_applications": {
