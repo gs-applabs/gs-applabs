@@ -26,9 +26,9 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 214,
+    "unassessed": 212,
     "verified": 87,
-    "implemented": 11
+    "implemented": 13
   },
   "packages": [
     {
@@ -1595,7 +1595,7 @@
           "runs": [
             48703499793
           ],
-          "note": "Exact 53605d2 General job 149708685267 runs real Electron selftest and three-process queue restart; shutdown FFmpeg cancellation unit test passes. However selftest and queue restart use app.exit, bypassing normal app.quit and before-quit coordination. Normal close/quit integration acceptance still required.",
+          "note": "Exact 53605d2 General job 149708685267 runs real Electron selftest and three-process queue restart; shutdown FFmpeg cancellation unit test passes. However selftest and queue restart use app.exit, bypassing normal app.quit and before-quit coordination. Normal close/quit integration acceptance still required. FOCUS03 source now routes successful actual Electron selftest through app.quit, requires coordinated drain marker in runner, adds busy flags. Exact new head pending; not promoted.",
           "assessed_in": "MEDIA-FOCUS-02",
           "evidence_kind": "scoped_current_implementation"
         }
@@ -1763,7 +1763,7 @@
           "runs": [
             48496009494
           ],
-          "note": "Existing renderer IPC and navigation static security gates PASS and selected file ticket regression PASS; broad audit of remaining channels not closed.",
+          "note": "Existing renderer IPC and navigation static security gates PASS and selected file ticket regression PASS; broad audit of remaining channels not closed. FOCUS02 exact 3e9e834 passed 556/556 including isolated print/intro restrictions. FOCUS03 restricts Help preload and main-only suite mutations; real renderer check added. New tests pending and broad channel audit not complete.",
           "assessed_in": "ACC03",
           "evidence_kind": "scoped_current_implementation"
         },
@@ -1827,7 +1827,15 @@
         {
           "id": "GS2-M06.2",
           "title": "Exercise install upgrade uninstall and rollback",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380369
+          ],
+          "note": "Previously existing installer work reconciled: exact 48542380369 job 149137535680 log proves install, synthetic 2.4.2 to 3.0.0 upgrade, uninstall, reinstall, repair and profile preservation; explicit rollback is not tested, so only partial implementation credited.",
+          "assessed_in": "MEDIA-FOCUS-03",
+          "evidence_kind": "scoped_current_implementation"
         },
         {
           "id": "GS2-M06.3",
@@ -4132,7 +4140,16 @@
         {
           "id": "GS3-M07.3",
           "title": "Test suite coexistence and fallback",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
+          "runs": [
+            48549860756,
+            48701355791
+          ],
+          "note": "Previously existing coexistence work reconciled, no new verification credit: pinned Media Suite real four-app live coexistence in host 48549860756, latest host da94eca8 compatibility 48701355791 repeats real four-app coexistence PASS job 149701479948. Standalone fallback tests are not host-specific fallback evidence. Scope remains partial; native SMTC already counted elsewhere.",
+          "assessed_in": "MEDIA-FOCUS-03",
+          "evidence_kind": "scoped_current_implementation"
         }
       ]
     },
@@ -4599,9 +4616,9 @@
     },
     "OpsisMediaSuite": {
       "total": 24,
-      "unassessed": 9,
+      "unassessed": 7,
       "verified": 13,
-      "implemented": 2
+      "implemented": 4
     },
     "OpsisNewsCrawler": {
       "total": 21,
@@ -5282,22 +5299,22 @@
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "branch": "integration/collage-advanced-a3",
-        "head": "3e9e834e349afed100f3bf20997822da39aa2e1f",
-        "status": "MEDIA-FOCUS-02 transport and security source committed; exact CI pending",
+        "head": "50494740bc676ecbf455562058538954bc400093",
+        "status": "MEDIA-FOCUS-03 source committed; exact CI pending",
         "ci": [
-          48704462948,
-          48704462790,
-          48704462895,
-          48704462701,
-          48704462755,
-          48704462837,
-          48704463092,
-          48704463194,
-          48704462941,
-          48704463043,
-          48704462766,
-          48704462797,
-          48704457378
+          48706452494,
+          48706452447,
+          48706452616,
+          48706452458,
+          48706452470,
+          48706452578,
+          48706452468,
+          48706452444,
+          48706452529,
+          48706452686,
+          48706452678,
+          48706452443,
+          48706446502
         ]
       },
       {
@@ -5560,6 +5577,31 @@
         "scope": "Serial playback commands, stale command rejection and tracked disposal barrier; isolated print/intro deny redirects, webviews and permissions; three regression tests; isolated V8 command ordering PASS. No dependency or new engine.",
         "pass": "MEDIA-FOCUS-02",
         "progress_credit": 2
+      },
+      {
+        "id": "GS2-M01",
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "branch": "integration/collage-advanced-a3",
+        "head": "50494740bc676ecbf455562058538954bc400093",
+        "ci": [
+          48706452494,
+          48706452447,
+          48706452616,
+          48706452458,
+          48706452470,
+          48706452578,
+          48706452468,
+          48706452444,
+          48706452529,
+          48706452686,
+          48706452678,
+          48706452443,
+          48706446502
+        ],
+        "status": "Normal quit, Help privileges, converter cancellation and collage color editing implemented; exact CI pending",
+        "scope": "Normal quit selftest requires coordinated drain; existing shutdown busy set expanded; Help preload least privilege; main-only suite mutations; audio/video converter preflight cancellation; all-cell color adjustments with scene undo and 20 locales; actual renderer regressions and V8 parse/isolated look test.",
+        "pass": "MEDIA-FOCUS-03",
+        "progress_credit": 0
       }
     ],
     "open": [
@@ -5568,7 +5610,7 @@
       "Media Suite initial locale test failure repaired in 08a8eba0; corrected CI and Chronikologio/PGK exact CI pending. Physical native audio endpoint unavailable; full print and production corpus gates remain.",
       "GearWin and UI frozen parallel candidates left intact, HELLENIKA source unchanged; no archived or OPSIS 3.0 source changes. No release promotion."
     ],
-    "credit": "CORE11: six additional scoped operational criteria; 84/312 verified (26.92%); 94/312 verified or implemented. 7 apps, 9 source commits, 24 distinct files. Historical weighted R3 unchanged. No original full package or whole module certification inferred. MEDIA-FOCUS-01: one independently verified scoped host-command/identity criterion, 85/312 verified, 27.24%; 95/312 verified or implemented. New collage edits pending, no whole package credit. MEDIA-FOCUS-02: two scoped criteria verified, one implemented, 87/312 verified, 27.88%; 98/312 verified or implemented. GS2-M02 operationally complete; no physical output or release certification.",
+    "credit": "CORE11: six additional scoped operational criteria; 84/312 verified (26.92%); 94/312 verified or implemented. 7 apps, 9 source commits, 24 distinct files. Historical weighted R3 unchanged. No original full package or whole module certification inferred. MEDIA-FOCUS-01: one independently verified scoped host-command/identity criterion, 85/312 verified, 27.24%; 95/312 verified or implemented. New collage edits pending, no whole package credit. MEDIA-FOCUS-02: two scoped criteria verified, one implemented, 87/312 verified, 27.88%; 98/312 verified or implemented. GS2-M02 operationally complete; no physical output or release certification. MEDIA-FOCUS-03: no new verified criteria; two previously existing partial criteria reconciled, 87/312 verified, 27.88%; 100/312 verified or implemented. Media Suite 13/24 verified, 4 partial, 7 unassessed.",
     "history": [
       {
         "pass": "pre-CORE04",
@@ -8416,45 +8458,177 @@
       }
     ],
     "media_suite_focused_pass": {
-      "pass": "MEDIA-FOCUS-02",
+      "pass": "MEDIA-FOCUS-03",
       "repo": "gs-applabs/OpsisMediaSuite",
       "branch": "integration/collage-advanced-a3",
-      "head": "3e9e834e349afed100f3bf20997822da39aa2e1f",
+      "head": "50494740bc676ecbf455562058538954bc400093",
       "commits": [
-        "3e9e834e349afed100f3bf20997822da39aa2e1f"
+        "04db641e4ed5f7e908f02ad24eaddb5bd4646df0",
+        "66978f0f2a7efc8d3883926b5bf4233977e8b129",
+        "d85edc275495208f1875e6ee068f7599b832aba2",
+        "50494740bc676ecbf455562058538954bc400093"
       ],
-      "scope": "Serial playback commands, stale command rejection and tracked disposal barrier; isolated print/intro deny redirects, webviews and permissions; three regression tests; isolated V8 command ordering PASS. No dependency or new engine.",
+      "scope": "Normal quit selftest requires coordinated drain; existing shutdown busy set expanded; Help preload least privilege; main-only suite mutations; audio/video converter preflight cancellation; all-cell color adjustments with scene undo and 20 locales; actual renderer regressions and V8 parse/isolated look test.",
       "ci": [
-        48704462948,
-        48704462790,
-        48704462895,
-        48704462701,
-        48704462755,
-        48704462837,
-        48704463092,
-        48704463194,
-        48704462941,
-        48704463043,
-        48704462766,
-        48704462797,
-        48704457378
+        48706452494,
+        48706452447,
+        48706452616,
+        48706452458,
+        48706452470,
+        48706452578,
+        48706452468,
+        48706452444,
+        48706452529,
+        48706452686,
+        48706452678,
+        48706452443,
+        48706446502
       ],
       "current_ci": [
         {
-          "id": 48704462948,
+          "id": 48706452494,
+          "name": "R16.9 dependency security resolution (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452447,
+          "name": "Experimental AudioWorklet DSP CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452616,
           "name": "Native playback host CI",
           "status": "queued",
           "conclusion": null
         },
         {
-          "id": 48704462790,
+          "id": 48706452458,
+          "name": "CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452470,
+          "name": "Hour-long resource soak (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452578,
+          "name": "Installer lifecycle CI (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452468,
+          "name": "Real subtitle RAR CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452444,
           "name": "Opsis plugin build and contract CI",
           "status": "queued",
           "conclusion": null
         },
         {
+          "id": 48706452529,
+          "name": "Packaged native candidate (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452686,
+          "name": "Public subtitle HTTPS and renderer CI",
+          "status": "pending",
+          "conclusion": null
+        },
+        {
+          "id": 48706452678,
+          "name": "K-Lite Mega isolated codec CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706452443,
+          "name": "OPSIS Audio DSP CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48706446502,
+          "name": "CI",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "prior_head": "3e9e834e349afed100f3bf20997822da39aa2e1f",
+      "prior_ci": [
+        {
+          "id": 48704462797,
+          "name": "R16.9 dependency security resolution (test only)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48704462766,
+          "name": "Public subtitle HTTPS and renderer CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48704463194,
+          "name": "Hour-long resource soak (test only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48704462790,
+          "name": "Opsis plugin build and contract CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48704462837,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
           "id": 48704462895,
           "name": "Real subtitle RAR CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48704462948,
+          "name": "Native playback host CI",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 48704462755,
+          "name": "OPSIS Audio DSP CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48704463043,
+          "name": "Packaged native candidate (test only)",
+          "status": "completed",
+          "conclusion": "cancelled"
+        },
+        {
+          "id": 48704462941,
+          "name": "K-Lite Mega isolated codec CI",
+          "status": "completed",
+          "conclusion": "cancelled"
+        },
+        {
+          "id": 48704463092,
+          "name": "Experimental AudioWorklet DSP CI",
           "status": "queued",
           "conclusion": null
         },
@@ -8465,200 +8639,202 @@
           "conclusion": null
         },
         {
-          "id": 48704462755,
-          "name": "OPSIS Audio DSP CI",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48704462837,
-          "name": "CI",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48704463092,
-          "name": "Experimental AudioWorklet DSP CI",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48704463194,
-          "name": "Hour-long resource soak (test only)",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48704462941,
-          "name": "K-Lite Mega isolated codec CI",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48704463043,
-          "name": "Packaged native candidate (test only)",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48704462766,
-          "name": "Public subtitle HTTPS and renderer CI",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 48704462797,
-          "name": "R16.9 dependency security resolution (test only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
           "id": 48704457378,
           "name": "CI",
-          "status": "queued",
-          "conclusion": null
-        }
-      ],
-      "prior_head": "53605d2b5c7cd5fc8f8274284e197ab0f8657377",
-      "prior_ci": [
-        {
-          "id": 48703507438,
-          "name": "Installer lifecycle CI (test only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 48703507314,
-          "name": "Hour-long resource soak (test only)",
-          "status": "in_progress",
-          "conclusion": null
-        },
-        {
-          "id": 48703507457,
-          "name": "Native playback host CI",
-          "status": "completed",
-          "conclusion": "failure"
-        },
-        {
-          "id": 48703507320,
-          "name": "Opsis plugin build and contract CI",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507360,
-          "name": "OPSIS Audio DSP CI",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507266,
-          "name": "R16.9 dependency security resolution (test only)",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507309,
-          "name": "Real subtitle RAR CI",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507261,
-          "name": "Experimental AudioWorklet DSP CI",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507451,
-          "name": "Public subtitle HTTPS and renderer CI",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507273,
-          "name": "CI",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507346,
-          "name": "K-Lite Mega isolated codec CI",
-          "status": "completed",
-          "conclusion": "success"
-        },
-        {
-          "id": 48703507349,
-          "name": "Packaged native candidate (test only)",
-          "status": "completed",
-          "conclusion": "cancelled"
-        },
-        {
-          "id": 48703499793,
-          "name": "CI",
           "status": "completed",
           "conclusion": "success"
         }
       ],
-      "verified_criteria": [
-        "GS2-M01.1",
-        "GS2-M02.1"
+      "verified_criteria": [],
+      "reconciled_partial_criteria": [
+        "GS2-M06.2",
+        "GS3-M07.3"
       ],
-      "implemented_criteria": [
-        "GS2-M01.3"
-      ],
-      "progress_credit": 2,
+      "progress_credit": 0,
       "open": [
-        "New exact CI pending",
+        "New exact CI pending; no new verified criterion",
         "Strict physical audio output lacks active Windows render endpoint",
-        "Normal app.quit startup/shutdown acceptance: existing test uses app.exit",
+        "Normal app.quit integration acceptance pending",
+        "Active-work shutdown and full lifecycle/configuration acceptance open",
         "Physical printer/creative acceptance",
-        "Installer rollback beyond reinstall/repair not exercised",
+        "Explicit installer rollback not exercised",
         "Exhaustive IPC audit and certified 0.7 extension still open",
         "No release or changes to other application repositories"
       ]
     }
   },
   "media_suite_focused_pass": {
-    "pass": "MEDIA-FOCUS-02",
+    "pass": "MEDIA-FOCUS-03",
     "repo": "gs-applabs/OpsisMediaSuite",
     "branch": "integration/collage-advanced-a3",
-    "head": "3e9e834e349afed100f3bf20997822da39aa2e1f",
+    "head": "50494740bc676ecbf455562058538954bc400093",
     "commits": [
-      "3e9e834e349afed100f3bf20997822da39aa2e1f"
+      "04db641e4ed5f7e908f02ad24eaddb5bd4646df0",
+      "66978f0f2a7efc8d3883926b5bf4233977e8b129",
+      "d85edc275495208f1875e6ee068f7599b832aba2",
+      "50494740bc676ecbf455562058538954bc400093"
     ],
-    "scope": "Serial playback commands, stale command rejection and tracked disposal barrier; isolated print/intro deny redirects, webviews and permissions; three regression tests; isolated V8 command ordering PASS. No dependency or new engine.",
+    "scope": "Normal quit selftest requires coordinated drain; existing shutdown busy set expanded; Help preload least privilege; main-only suite mutations; audio/video converter preflight cancellation; all-cell color adjustments with scene undo and 20 locales; actual renderer regressions and V8 parse/isolated look test.",
     "ci": [
-      48704462948,
-      48704462790,
-      48704462895,
-      48704462701,
-      48704462755,
-      48704462837,
-      48704463092,
-      48704463194,
-      48704462941,
-      48704463043,
-      48704462766,
-      48704462797,
-      48704457378
+      48706452494,
+      48706452447,
+      48706452616,
+      48706452458,
+      48706452470,
+      48706452578,
+      48706452468,
+      48706452444,
+      48706452529,
+      48706452686,
+      48706452678,
+      48706452443,
+      48706446502
     ],
     "current_ci": [
       {
-        "id": 48704462948,
+        "id": 48706452494,
+        "name": "R16.9 dependency security resolution (test only)",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452447,
+        "name": "Experimental AudioWorklet DSP CI",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452616,
         "name": "Native playback host CI",
         "status": "queued",
         "conclusion": null
       },
       {
-        "id": 48704462790,
+        "id": 48706452458,
+        "name": "CI",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452470,
+        "name": "Hour-long resource soak (test only)",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452578,
+        "name": "Installer lifecycle CI (test only)",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452468,
+        "name": "Real subtitle RAR CI",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452444,
         "name": "Opsis plugin build and contract CI",
         "status": "queued",
         "conclusion": null
       },
       {
+        "id": 48706452529,
+        "name": "Packaged native candidate (test only)",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452686,
+        "name": "Public subtitle HTTPS and renderer CI",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "id": 48706452678,
+        "name": "K-Lite Mega isolated codec CI",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706452443,
+        "name": "OPSIS Audio DSP CI",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48706446502,
+        "name": "CI",
+        "status": "queued",
+        "conclusion": null
+      }
+    ],
+    "prior_head": "3e9e834e349afed100f3bf20997822da39aa2e1f",
+    "prior_ci": [
+      {
+        "id": 48704462797,
+        "name": "R16.9 dependency security resolution (test only)",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48704462766,
+        "name": "Public subtitle HTTPS and renderer CI",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48704463194,
+        "name": "Hour-long resource soak (test only)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48704462790,
+        "name": "Opsis plugin build and contract CI",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48704462837,
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
         "id": 48704462895,
         "name": "Real subtitle RAR CI",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48704462948,
+        "name": "Native playback host CI",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 48704462755,
+        "name": "OPSIS Audio DSP CI",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48704463043,
+        "name": "Packaged native candidate (test only)",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 48704462941,
+        "name": "K-Lite Mega isolated codec CI",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 48704463092,
+        "name": "Experimental AudioWorklet DSP CI",
         "status": "queued",
         "conclusion": null
       },
@@ -8669,155 +8845,25 @@
         "conclusion": null
       },
       {
-        "id": 48704462755,
-        "name": "OPSIS Audio DSP CI",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48704462837,
-        "name": "CI",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48704463092,
-        "name": "Experimental AudioWorklet DSP CI",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48704463194,
-        "name": "Hour-long resource soak (test only)",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48704462941,
-        "name": "K-Lite Mega isolated codec CI",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48704463043,
-        "name": "Packaged native candidate (test only)",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48704462766,
-        "name": "Public subtitle HTTPS and renderer CI",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 48704462797,
-        "name": "R16.9 dependency security resolution (test only)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
         "id": 48704457378,
         "name": "CI",
-        "status": "queued",
-        "conclusion": null
-      }
-    ],
-    "prior_head": "53605d2b5c7cd5fc8f8274284e197ab0f8657377",
-    "prior_ci": [
-      {
-        "id": 48703507438,
-        "name": "Installer lifecycle CI (test only)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 48703507314,
-        "name": "Hour-long resource soak (test only)",
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 48703507457,
-        "name": "Native playback host CI",
-        "status": "completed",
-        "conclusion": "failure"
-      },
-      {
-        "id": 48703507320,
-        "name": "Opsis plugin build and contract CI",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507360,
-        "name": "OPSIS Audio DSP CI",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507266,
-        "name": "R16.9 dependency security resolution (test only)",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507309,
-        "name": "Real subtitle RAR CI",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507261,
-        "name": "Experimental AudioWorklet DSP CI",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507451,
-        "name": "Public subtitle HTTPS and renderer CI",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507273,
-        "name": "CI",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507346,
-        "name": "K-Lite Mega isolated codec CI",
-        "status": "completed",
-        "conclusion": "success"
-      },
-      {
-        "id": 48703507349,
-        "name": "Packaged native candidate (test only)",
-        "status": "completed",
-        "conclusion": "cancelled"
-      },
-      {
-        "id": 48703499793,
-        "name": "CI",
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "verified_criteria": [
-      "GS2-M01.1",
-      "GS2-M02.1"
+    "verified_criteria": [],
+    "reconciled_partial_criteria": [
+      "GS2-M06.2",
+      "GS3-M07.3"
     ],
-    "implemented_criteria": [
-      "GS2-M01.3"
-    ],
-    "progress_credit": 2,
+    "progress_credit": 0,
     "open": [
-      "New exact CI pending",
+      "New exact CI pending; no new verified criterion",
       "Strict physical audio output lacks active Windows render endpoint",
-      "Normal app.quit startup/shutdown acceptance: existing test uses app.exit",
+      "Normal app.quit integration acceptance pending",
+      "Active-work shutdown and full lifecycle/configuration acceptance open",
       "Physical printer/creative acceptance",
-      "Installer rollback beyond reinstall/repair not exercised",
+      "Explicit installer rollback not exercised",
       "Exhaustive IPC audit and certified 0.7 extension still open",
       "No release or changes to other application repositories"
     ]
@@ -9017,6 +9063,209 @@
         "Exact new source and renderer tests pending",
         "No active Windows physical audio endpoint; strict gate not bypassed",
         "Physical printer/creative acceptance and full shared transport ownership remain open",
+        "No release or changes to other application repositories"
+      ]
+    },
+    {
+      "pass": "MEDIA-FOCUS-02",
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "branch": "integration/collage-advanced-a3",
+      "head": "3e9e834e349afed100f3bf20997822da39aa2e1f",
+      "commits": [
+        "3e9e834e349afed100f3bf20997822da39aa2e1f"
+      ],
+      "scope": "Serial playback commands, stale command rejection and tracked disposal barrier; isolated print/intro deny redirects, webviews and permissions; three regression tests; isolated V8 command ordering PASS. No dependency or new engine.",
+      "ci": [
+        48704462948,
+        48704462790,
+        48704462895,
+        48704462701,
+        48704462755,
+        48704462837,
+        48704463092,
+        48704463194,
+        48704462941,
+        48704463043,
+        48704462766,
+        48704462797,
+        48704457378
+      ],
+      "current_ci": [
+        {
+          "id": 48704462948,
+          "name": "Native playback host CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704462790,
+          "name": "Opsis plugin build and contract CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704462895,
+          "name": "Real subtitle RAR CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704462701,
+          "name": "Installer lifecycle CI (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704462755,
+          "name": "OPSIS Audio DSP CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704462837,
+          "name": "CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704463092,
+          "name": "Experimental AudioWorklet DSP CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704463194,
+          "name": "Hour-long resource soak (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704462941,
+          "name": "K-Lite Mega isolated codec CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704463043,
+          "name": "Packaged native candidate (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48704462766,
+          "name": "Public subtitle HTTPS and renderer CI",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48704462797,
+          "name": "R16.9 dependency security resolution (test only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48704457378,
+          "name": "CI",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "prior_head": "53605d2b5c7cd5fc8f8274284e197ab0f8657377",
+      "prior_ci": [
+        {
+          "id": 48703507438,
+          "name": "Installer lifecycle CI (test only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48703507314,
+          "name": "Hour-long resource soak (test only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 48703507457,
+          "name": "Native playback host CI",
+          "status": "completed",
+          "conclusion": "failure"
+        },
+        {
+          "id": 48703507320,
+          "name": "Opsis plugin build and contract CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507360,
+          "name": "OPSIS Audio DSP CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507266,
+          "name": "R16.9 dependency security resolution (test only)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507309,
+          "name": "Real subtitle RAR CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507261,
+          "name": "Experimental AudioWorklet DSP CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507451,
+          "name": "Public subtitle HTTPS and renderer CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507273,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507346,
+          "name": "K-Lite Mega isolated codec CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48703507349,
+          "name": "Packaged native candidate (test only)",
+          "status": "completed",
+          "conclusion": "cancelled"
+        },
+        {
+          "id": 48703499793,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "verified_criteria": [
+        "GS2-M01.1",
+        "GS2-M02.1"
+      ],
+      "implemented_criteria": [
+        "GS2-M01.3"
+      ],
+      "progress_credit": 2,
+      "open": [
+        "New exact CI pending",
+        "Strict physical audio output lacks active Windows render endpoint",
+        "Normal app.quit startup/shutdown acceptance: existing test uses app.exit",
+        "Physical printer/creative acceptance",
+        "Installer rollback beyond reinstall/repair not exercised",
+        "Exhaustive IPC audit and certified 0.7 extension still open",
         "No release or changes to other application repositories"
       ]
     }
