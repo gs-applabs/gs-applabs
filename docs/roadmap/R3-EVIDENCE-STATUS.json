@@ -3110,7 +3110,7 @@
       ]
     },
     "rolling_giga_pass": {
-      "pass": "ROLLING-GIGA-PASS-08",
+      "pass": "ROLLING-GIGA-PASS-09",
       "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
       "paused": {
         "effective": "ROLLING-GIGA-PASS-04",
@@ -3148,7 +3148,7 @@
           }
         ]
       },
-      "scope": "Owner instructed defer physical PC/Sandbox acceptance to final Claude Desktop stage; continue implementation-first across active applications. No release or certification relaxation.",
+      "scope": "Implementation-first, exact ROLLING08 CI reconciliation, continue active four applications; preserve running hour-soak, defer physical PC acceptance as owner instructed. No OPSIS 3.0 changes.",
       "counts": {
         "unassessed": 203,
         "verified": 98,
@@ -3173,14 +3173,36 @@
         {
           "repo": "gs-applabs/Opsis",
           "branch": "develop/3.6.0.3750",
-          "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+          "head": "763874a3157f51babbee79533c53f5cc84e19ad9",
           "ci": [
-            48748803759,
-            48748803928,
-            48748803966
+            48753864328,
+            48753864444,
+            48753864353
           ],
-          "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
-          "status": "exact CI in progress"
+          "scope": "Command Palette reuses existing bounded Start scanner asynchronously; cancellation on dialog close, no late UI update, keep selected command, pinned shortcut priority and duplicate/reserved/uninstall/relative exclusions. One pure smoke regression. Existing SafeLaunch admission retained.",
+          "status": "3 exact workflows in progress"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "branch": "main",
+          "head": "8b29106389f10bc236997e074fa0670c1a2e8f97",
+          "ci": [
+            48753214929,
+            48753214833
+          ],
+          "scope": "ReadLater selected JSON backup via existing schema/writer; typed add result for duplicate/invalid/write failure with actual ticker feedback; validates HTTP(S) URL and field limits, test verifies subset export, duplicate, invalid and failed write without losing saved items.",
+          "status": "build/tests PASS; installer in progress"
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "branch": "integration/opsis-wpf061-net11",
+          "head": "153dd2f3a269e3819ad54650e9be8e3f4b40ac81",
+          "ci": [
+            48752988561,
+            48752988503
+          ],
+          "scope": "Suite download cancellation on actual host exit; cancellation tokens flow through release lookup/checksum resolution; no stale progress/dialog/explorer launch after cancellation; update watcher stop; four policy cases.",
+          "status": "2/2 exact CI PASS; no whole cross-app permission or physical shell criterion credit"
         },
         {
           "repo": "gs-applabs/OpsisMediaSuite",
@@ -3201,68 +3223,62 @@
             48748140700,
             48748130963
           ],
-          "scope": "Fast-forward localization-gate correction after all exact 04130242 runs completed. Latest observed exact run snapshot 7 success, 1 native failure, 5 pending; no criterion credit.",
-          "status": "7 success, 1 failure, 5 pending at last snapshot"
+          "scope": "Exact locale correction PASS in both general workflows; installer and packaged native PASS; native physical output failure remains; long soak still in progress. Do not fast-forward 904cc4bb while this run active.",
+          "status": "11 success, 1 failure, 1 active"
         },
         {
           "repo": "gs-applabs/OpsisMediaSuite",
           "branch": "feat/rolling08-playback-workflows",
           "head": "904cc4bb1022dab0ca1c4b490231105147441891",
-          "scope": "Custom Audio Studio sleep time 0-480 minutes via existing timer and fade, reset/cancel, real DOM selftest; previous/next Video Player bookmark within media duration and confirmed per-file clear, pure unit regression. JS syntax and focused bookmark checks pass in tool isolate. Branch kept separate to avoid cancelling integration soak/lifecycle; no CI returned yet.",
-          "status": "implemented scoped features, awaiting Windows CI"
+          "scope": "Existing custom audio sleep and video bookmark branch retained; no workflow returned; fast-forward only after active integration soak finishes and branch unchanged.",
+          "status": "awaiting safe integration; no new Media code in this pass"
         },
         {
-          "repo": "gs-applabs/OpsisNewsCrawler",
-          "branch": "main",
-          "head": "a24bfb31b01c979a2834db2195c99bb2bfdc2103",
-          "ci": [
-            48748597986,
-            48748598094
-          ],
-          "scope": "ReadLater Add/Remove commit disk before memory/event; preserve existing API, report selected-removal failure, explicit confirmation, regression on blocked persistence then successful retry.",
-          "status": "exact CI in progress"
+          "repo": "gs-applabs/gs-applabs",
+          "scope": "Exact 48-module static source inventory with blob identities, no missing paths. Full actual owner review incomplete; no new criterion credit.",
+          "path": "docs/roadmap/OPSIS-3750-MODULE-SOURCE-INVENTORY-R09.json",
+          "status": "static inventory verified, full ownership open"
         }
       ],
       "ci_evidence": [
         {
           "repo": "gs-applabs/Opsis",
-          "head": "461abd5bee8d4271161041f6111863e4037885b4",
+          "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
           "runs": [
-            48734909328,
-            48734909379,
-            48734909345
+            48748803759,
+            48748803928,
+            48748803966
           ],
           "status": "3/3 success"
         },
         {
           "repo": "gs-applabs/OpsisMediaSuite",
-          "head": "0413024218f7d98d193a342da22b959fccce65ec",
+          "head": "b02dc907d54ec61bb172a7275854ef98995101c5",
           "runs": [
-            48734453088,
-            48734453133,
-            48734453057,
-            48734453137,
-            48734453143,
-            48734453040,
-            48734453109,
-            48734453055,
-            48734453130,
-            48734453091,
-            48734453119,
-            48734453131,
-            48734446657
+            48748140637,
+            48748140606,
+            48748140681,
+            48748140692,
+            48748140723,
+            48748140701,
+            48748140586,
+            48748140720,
+            48748140829,
+            48748140729,
+            48748140790,
+            48748140700,
+            48748130963
           ],
-          "status": "10/13 success including lifecycle and hour soak; two duplicate general locale count failures and native audio failure"
+          "status": "11 success, 1 physical audio failure, 1 soak in progress"
         },
         {
           "repo": "gs-applabs/OpsisNewsCrawler",
-          "head": "304fffe75ed38fe97af2dc3a5d235b1fd93f93b4",
+          "head": "a24bfb31b01c979a2834db2195c99bb2bfdc2103",
           "runs": [
-            48734482266,
-            48734482232,
-            48724658534
+            48748597986,
+            48748598094
           ],
-          "status": "3/3 success"
+          "status": "2/2 success"
         },
         {
           "repo": "gs-applabs/Kombos",
@@ -3271,22 +3287,23 @@
             48734730811,
             48734730875
           ],
-          "status": "2/2 success; no physical shell or cross-app acceptance claim"
+          "status": "2/2 success"
         },
         {
           "repo": "gs-applabs/gs-applabs",
-          "head": "e9e98a00bef131c5c802120b309a955b77cf1796",
+          "head": "65581ef2ed0173619d669cce245bab115b835a2e",
           "runs": [
-            48735325549
+            48749039922
           ],
           "status": "release and WinGet draft audit PASS"
         }
       ],
       "open": [
-        "35% threshold not achieved; 98/312, 12 additional criteria. No original full scope reconstruction.",
-        "Physical audio (including native endpoints and actual audible output), print, mixed DPI/themes, live shell/driver/external provider acceptance: retain blockers; final exact SHA handoff. No claim Windows Sandbox was successfully executed.",
-        "Media 904cc4bb branch not merged; no new CI yet. Integration b02dc907 active workflows preserved.",
-        "No new whole operational packages verified; no new Kombos code in this pass. Private UI failure remains open. GearWin/Chronikologio excluded; no OPSIS 3.0 writes or manual CI cancellation."
+        "35% threshold not achieved; 98/312, 12 additional criteria. No complete additional operational packages or original scope recovery.",
+        "Media integration must wait for active soak; do not cancel. 904cc4bb branch has no CI. Physical audio and other local acceptance deferred to final Claude Desktop with exact SHA.",
+        "Full 48-module runtime owner review incomplete (connector ref read errors after first 12 primary source entries); exact path inventory alone not evidence of runtime integration.",
+        "New Opsis CI and NewsCrawler installer pending. Kombos scoped CI PASS, but full cross-app acceptance not demonstrated.",
+        "GearWin and Chronikologio excluded; OPSIS 3.0 not inspected or modified; no manual CI cancellations."
       ]
     }
   },
@@ -7798,7 +7815,7 @@
     ]
   },
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-08",
+    "pass": "ROLLING-GIGA-PASS-09",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
     "paused": {
       "effective": "ROLLING-GIGA-PASS-04",
@@ -7836,7 +7853,7 @@
         }
       ]
     },
-    "scope": "Owner instructed defer physical PC/Sandbox acceptance to final Claude Desktop stage; continue implementation-first across active applications. No release or certification relaxation.",
+    "scope": "Implementation-first, exact ROLLING08 CI reconciliation, continue active four applications; preserve running hour-soak, defer physical PC acceptance as owner instructed. No OPSIS 3.0 changes.",
     "counts": {
       "unassessed": 203,
       "verified": 98,
@@ -7861,14 +7878,36 @@
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+        "head": "763874a3157f51babbee79533c53f5cc84e19ad9",
         "ci": [
-          48748803759,
-          48748803928,
-          48748803966
+          48753864328,
+          48753864444,
+          48753864353
         ],
-        "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
-        "status": "exact CI in progress"
+        "scope": "Command Palette reuses existing bounded Start scanner asynchronously; cancellation on dialog close, no late UI update, keep selected command, pinned shortcut priority and duplicate/reserved/uninstall/relative exclusions. One pure smoke regression. Existing SafeLaunch admission retained.",
+        "status": "3 exact workflows in progress"
+      },
+      {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "branch": "main",
+        "head": "8b29106389f10bc236997e074fa0670c1a2e8f97",
+        "ci": [
+          48753214929,
+          48753214833
+        ],
+        "scope": "ReadLater selected JSON backup via existing schema/writer; typed add result for duplicate/invalid/write failure with actual ticker feedback; validates HTTP(S) URL and field limits, test verifies subset export, duplicate, invalid and failed write without losing saved items.",
+        "status": "build/tests PASS; installer in progress"
+      },
+      {
+        "repo": "gs-applabs/Kombos",
+        "branch": "integration/opsis-wpf061-net11",
+        "head": "153dd2f3a269e3819ad54650e9be8e3f4b40ac81",
+        "ci": [
+          48752988561,
+          48752988503
+        ],
+        "scope": "Suite download cancellation on actual host exit; cancellation tokens flow through release lookup/checksum resolution; no stale progress/dialog/explorer launch after cancellation; update watcher stop; four policy cases.",
+        "status": "2/2 exact CI PASS; no whole cross-app permission or physical shell criterion credit"
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
@@ -7889,68 +7928,62 @@
           48748140700,
           48748130963
         ],
-        "scope": "Fast-forward localization-gate correction after all exact 04130242 runs completed. Latest observed exact run snapshot 7 success, 1 native failure, 5 pending; no criterion credit.",
-        "status": "7 success, 1 failure, 5 pending at last snapshot"
+        "scope": "Exact locale correction PASS in both general workflows; installer and packaged native PASS; native physical output failure remains; long soak still in progress. Do not fast-forward 904cc4bb while this run active.",
+        "status": "11 success, 1 failure, 1 active"
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "branch": "feat/rolling08-playback-workflows",
         "head": "904cc4bb1022dab0ca1c4b490231105147441891",
-        "scope": "Custom Audio Studio sleep time 0-480 minutes via existing timer and fade, reset/cancel, real DOM selftest; previous/next Video Player bookmark within media duration and confirmed per-file clear, pure unit regression. JS syntax and focused bookmark checks pass in tool isolate. Branch kept separate to avoid cancelling integration soak/lifecycle; no CI returned yet.",
-        "status": "implemented scoped features, awaiting Windows CI"
+        "scope": "Existing custom audio sleep and video bookmark branch retained; no workflow returned; fast-forward only after active integration soak finishes and branch unchanged.",
+        "status": "awaiting safe integration; no new Media code in this pass"
       },
       {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "branch": "main",
-        "head": "a24bfb31b01c979a2834db2195c99bb2bfdc2103",
-        "ci": [
-          48748597986,
-          48748598094
-        ],
-        "scope": "ReadLater Add/Remove commit disk before memory/event; preserve existing API, report selected-removal failure, explicit confirmation, regression on blocked persistence then successful retry.",
-        "status": "exact CI in progress"
+        "repo": "gs-applabs/gs-applabs",
+        "scope": "Exact 48-module static source inventory with blob identities, no missing paths. Full actual owner review incomplete; no new criterion credit.",
+        "path": "docs/roadmap/OPSIS-3750-MODULE-SOURCE-INVENTORY-R09.json",
+        "status": "static inventory verified, full ownership open"
       }
     ],
     "ci_evidence": [
       {
         "repo": "gs-applabs/Opsis",
-        "head": "461abd5bee8d4271161041f6111863e4037885b4",
+        "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
         "runs": [
-          48734909328,
-          48734909379,
-          48734909345
+          48748803759,
+          48748803928,
+          48748803966
         ],
         "status": "3/3 success"
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
-        "head": "0413024218f7d98d193a342da22b959fccce65ec",
+        "head": "b02dc907d54ec61bb172a7275854ef98995101c5",
         "runs": [
-          48734453088,
-          48734453133,
-          48734453057,
-          48734453137,
-          48734453143,
-          48734453040,
-          48734453109,
-          48734453055,
-          48734453130,
-          48734453091,
-          48734453119,
-          48734453131,
-          48734446657
+          48748140637,
+          48748140606,
+          48748140681,
+          48748140692,
+          48748140723,
+          48748140701,
+          48748140586,
+          48748140720,
+          48748140829,
+          48748140729,
+          48748140790,
+          48748140700,
+          48748130963
         ],
-        "status": "10/13 success including lifecycle and hour soak; two duplicate general locale count failures and native audio failure"
+        "status": "11 success, 1 physical audio failure, 1 soak in progress"
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "304fffe75ed38fe97af2dc3a5d235b1fd93f93b4",
+        "head": "a24bfb31b01c979a2834db2195c99bb2bfdc2103",
         "runs": [
-          48734482266,
-          48734482232,
-          48724658534
+          48748597986,
+          48748598094
         ],
-        "status": "3/3 success"
+        "status": "2/2 success"
       },
       {
         "repo": "gs-applabs/Kombos",
@@ -7959,22 +7992,23 @@
           48734730811,
           48734730875
         ],
-        "status": "2/2 success; no physical shell or cross-app acceptance claim"
+        "status": "2/2 success"
       },
       {
         "repo": "gs-applabs/gs-applabs",
-        "head": "e9e98a00bef131c5c802120b309a955b77cf1796",
+        "head": "65581ef2ed0173619d669cce245bab115b835a2e",
         "runs": [
-          48735325549
+          48749039922
         ],
         "status": "release and WinGet draft audit PASS"
       }
     ],
     "open": [
-      "35% threshold not achieved; 98/312, 12 additional criteria. No original full scope reconstruction.",
-      "Physical audio (including native endpoints and actual audible output), print, mixed DPI/themes, live shell/driver/external provider acceptance: retain blockers; final exact SHA handoff. No claim Windows Sandbox was successfully executed.",
-      "Media 904cc4bb branch not merged; no new CI yet. Integration b02dc907 active workflows preserved.",
-      "No new whole operational packages verified; no new Kombos code in this pass. Private UI failure remains open. GearWin/Chronikologio excluded; no OPSIS 3.0 writes or manual CI cancellation."
+      "35% threshold not achieved; 98/312, 12 additional criteria. No complete additional operational packages or original scope recovery.",
+      "Media integration must wait for active soak; do not cancel. 904cc4bb branch has no CI. Physical audio and other local acceptance deferred to final Claude Desktop with exact SHA.",
+      "Full 48-module runtime owner review incomplete (connector ref read errors after first 12 primary source entries); exact path inventory alone not evidence of runtime integration.",
+      "New Opsis CI and NewsCrawler installer pending. Kombos scoped CI PASS, but full cross-app acceptance not demonstrated.",
+      "GearWin and Chronikologio excluded; OPSIS 3.0 not inspected or modified; no manual CI cancellations."
     ]
   },
   "paused_applications": {

@@ -747,7 +747,35 @@
       ],
       "acceptance": "Complete cross-plugin approved command indexing, history, keyboard and accessibility, stale navigation handling; no arbitrary script execution.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "rolling_implementation_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "763874a3157f51babbee79533c53f5cc84e19ad9",
+          "ci": [
+            48753864328,
+            48753864444,
+            48753864353
+          ],
+          "scope": "Command Palette reuses existing bounded Start scanner asynchronously; cancellation on dialog close, no late UI update, keep selected command, pinned shortcut priority and duplicate/reserved/uninstall/relative exclusions. One pure smoke regression. Existing SafeLaunch admission retained.",
+          "status": "3 exact workflows in progress",
+          "pass": "ROLLING-GIGA-PASS-09",
+          "progress_credit": 0
+        }
+      ],
+      "latest_scoped_implementation": {
+        "commit": "763874a3157f51babbee79533c53f5cc84e19ad9",
+        "head": "763874a3157f51babbee79533c53f5cc84e19ad9",
+        "scope": "Command Palette reuses existing bounded Start scanner asynchronously; cancellation on dialog close, no late UI update, keep selected command, pinned shortcut priority and duplicate/reserved/uninstall/relative exclusions. One pure smoke regression. Existing SafeLaunch admission retained.",
+        "ci": [
+          48753864328,
+          48753864444,
+          48753864353
+        ],
+        "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      }
     },
     {
       "id": "desktop.lock-screen",
@@ -2328,15 +2356,22 @@
   "latest_rolling_implementation": {
     "repo": "gs-applabs/Opsis",
     "branch": "develop/3.6.0.3750",
-    "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+    "head": "763874a3157f51babbee79533c53f5cc84e19ad9",
     "ci": [
-      48748803759,
-      48748803928,
-      48748803966
+      48753864328,
+      48753864444,
+      48753864353
     ],
-    "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
-    "status": "exact CI in progress",
-    "pass": "ROLLING-GIGA-PASS-08",
+    "scope": "Command Palette reuses existing bounded Start scanner asynchronously; cancellation on dialog close, no late UI update, keep selected command, pinned shortcut priority and duplicate/reserved/uninstall/relative exclusions. One pure smoke regression. Existing SafeLaunch admission retained.",
+    "status": "3 exact workflows in progress",
+    "pass": "ROLLING-GIGA-PASS-09",
     "progress_credit": 0
+  },
+  "latest_static_inventory": {
+    "path": "docs/roadmap/OPSIS-3750-MODULE-SOURCE-INVENTORY-R09.json",
+    "source_commit": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+    "rows": 48,
+    "missing_paths": 0,
+    "scope": "Exact static catalog and source reference integrity; not full runtime owner/lifecycle wiring. Twelve primary source entries read; remaining full owner audit not complete after connector ref errors. No criterion promotion."
   }
 }

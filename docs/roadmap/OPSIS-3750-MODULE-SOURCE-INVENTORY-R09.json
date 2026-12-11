@@ -1,0 +1,782 @@
+{
+  "schema": 1,
+  "source_repo": "gs-applabs/Opsis",
+  "source_branch": "develop/3.6.0.3750",
+  "source_commit": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+  "catalog_path": "src/Services/OpsisModCore.cs",
+  "catalog_blob": "0c91de0c23c383ccc4a4359458dd615654f10c17",
+  "rows": [
+    {
+      "id": "safety.compat-guard",
+      "primary_package": "GS3-O19",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/WindowsUpdateGuard.cs",
+          "blob": "d366833aaf2a71043640ae32e6c3517b5ad9be22"
+        },
+        {
+          "path": "src/Services/OpsisModCompatibility.cs",
+          "blob": "91b03030369e0dad6470e97cf6407cdbd3373411"
+        }
+      ]
+    },
+    {
+      "id": "safety.recovery-hub",
+      "primary_package": "GS2-O02",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisRecoveryHub.cs",
+          "blob": "9d65047a64ad2e74521ab615f5ddfdbc653c3a12"
+        },
+        {
+          "path": "src/Services/OpsisRecoveryHub.SettingsJournal.cs",
+          "blob": "88b04d69e7443f11ca4bf13dc1cfca29e06bc5ce"
+        }
+      ]
+    },
+    {
+      "id": "system.diagnostics",
+      "primary_package": "GS3-O18",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/DesktopDiagnostics.cs",
+          "blob": "4d1fff32aefcd81d32df37174b1a095bd52d2d86"
+        },
+        {
+          "path": "src/Services/ResourceEvidence.cs",
+          "blob": "036481ffb24ce344d09466288443a4609da2681b"
+        }
+      ]
+    },
+    {
+      "id": "start.launcher",
+      "primary_package": "GS2-O04",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/UI/StartStudioForm.cs",
+          "blob": "3e95eadffcdf65ed65f13c51e543d4ec91a0f2b9"
+        },
+        {
+          "path": "src/Services/StartStudioPreferences.cs",
+          "blob": "6f52cb503c3217629d9b51e70f19ea0ea7ddf8c6"
+        }
+      ]
+    },
+    {
+      "id": "start.native-preferences",
+      "primary_package": "GS2-O03",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/NativeStartPreferences.cs",
+          "blob": "64e2b412da07455431450c934df6cba9fd08f203"
+        },
+        {
+          "path": "src/UI/NativeStartSettingsForm.cs",
+          "blob": "b76e0c7e109788d6948f7ff340cadf45dcc19d82"
+        }
+      ]
+    },
+    {
+      "id": "start.shell-replacement",
+      "primary_package": "GS3-O20",
+      "registry_state": "planned",
+      "source_references": [
+        {
+          "path": "src/UI/StartStudioForm.cs",
+          "blob": "3e95eadffcdf65ed65f13c51e543d4ec91a0f2b9"
+        },
+        {
+          "path": "src/Services/StartStudioPreferences.cs",
+          "blob": "6f52cb503c3217629d9b51e70f19ea0ea7ddf8c6"
+        },
+        {
+          "path": "src/Services/ShellAuthorityManager.cs",
+          "blob": "07631f7b38f1a4e6f271557af0af5da5fd1162a4"
+        },
+        {
+          "path": "src/Services/WindowsUpdateGuard.cs",
+          "blob": "d366833aaf2a71043640ae32e6c3517b5ad9be22"
+        }
+      ]
+    },
+    {
+      "id": "taskbar.native",
+      "primary_package": "GS2-O03",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/TaskbarViewProfiles.cs",
+          "blob": "40d7470b23c851036a694b67f2e371dc11219478"
+        },
+        {
+          "path": "src/Services/ShellAuthorityManager.cs",
+          "blob": "07631f7b38f1a4e6f271557af0af5da5fd1162a4"
+        }
+      ]
+    },
+    {
+      "id": "taskbar.opsis-replacement",
+      "primary_package": "GS3-O20",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/ReplacementTaskbar.cs",
+          "blob": "9c1ceedb569039086e9c7f1bb94c67fd56f75697"
+        },
+        {
+          "path": "src/Services/ShellAuthorityManager.cs",
+          "blob": "07631f7b38f1a4e6f271557af0af5da5fd1162a4"
+        }
+      ]
+    },
+    {
+      "id": "taskbar.designer",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisTaskbarDesigner.cs",
+          "blob": "380e8504986bb4dde067f0999340959528483cd7"
+        },
+        {
+          "path": "src/UI/OpsisTaskbarDesignerForm.cs",
+          "blob": "92e5010b384ea5a5891476608fb31555e189a205"
+        }
+      ]
+    },
+    {
+      "id": "taskbar.animation",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisTaskbarDesigner.cs",
+          "blob": "380e8504986bb4dde067f0999340959528483cd7"
+        },
+        {
+          "path": "src/Widgets/ReplacementTaskbar.cs",
+          "blob": "9c1ceedb569039086e9c7f1bb94c67fd56f75697"
+        }
+      ]
+    },
+    {
+      "id": "explorer.native",
+      "primary_package": "GS2-O03",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/ExplorerViewProfiles.cs",
+          "blob": "67bc8e4adb3dd1376a2855ba4cf8d39836b91792"
+        },
+        {
+          "path": "src/UI/OpsisExplorerStudioForm.cs",
+          "blob": "157beeb3eb75bb72004584172727679bf9310587"
+        }
+      ]
+    },
+    {
+      "id": "explorer.advanced",
+      "primary_package": "GS2-O04",
+      "registry_state": "planned",
+      "source_references": [
+        {
+          "path": "src/UI/OpsisExplorerStudioForm.cs",
+          "blob": "157beeb3eb75bb72004584172727679bf9310587"
+        },
+        {
+          "path": "src/Services/ExplorerNativeTabs.cs",
+          "blob": "5a1f75ce9c8eec4904b6403c41767bada94816be"
+        },
+        {
+          "path": "src/Services/ExplorerSessionStore.cs",
+          "blob": "aa7a7ca8a9318d340fc74fbe32d235ce7e0e608f"
+        },
+        {
+          "path": "src/Services/ExplorerTabLifecycle.cs",
+          "blob": "3895d5c56ebc8421fa4d0cc013440a7c8890112e"
+        }
+      ]
+    },
+    {
+      "id": "explorer.context-menu",
+      "primary_package": "GS2-O03",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisContextMenuStudio.cs",
+          "blob": "2db83482a92eb2065efdf68529d3342d255785b6"
+        },
+        {
+          "path": "src/Services/OpsisRecoveryHub.LegacyRegistry.cs",
+          "blob": "90307a9241caca5cf56cd262145d00a86c8fe816"
+        }
+      ]
+    },
+    {
+      "id": "windows.hot-corners",
+      "primary_package": "GS2-O08",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/HotCornersService.cs",
+          "blob": "bf493c168d8e798265b606501d95f1235d265050"
+        },
+        {
+          "path": "src/Services/OpsisAutomationStudio.cs",
+          "blob": "46fd0c9f1acd03f1abdaf2fd7a89eb81fe26c776"
+        }
+      ]
+    },
+    {
+      "id": "windows.window-rules",
+      "primary_package": "GS2-O08",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/WindowRulesEngine.cs",
+          "blob": "f8248e67e20b052e1ee85088eb17cddfa114e8d5"
+        }
+      ]
+    },
+    {
+      "id": "desktop.snap-layouts",
+      "primary_package": "GS2-O07",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/ZoneSnapEngine.cs",
+          "blob": "25a569149c46ebced831821ad24408f7031ac25b"
+        },
+        {
+          "path": "src/Widgets/ZoneLayoutStore.cs",
+          "blob": "38a045257f1bdea6e8a2c797212d75630fb04448"
+        },
+        {
+          "path": "src/Services/AutoTileService.cs",
+          "blob": "254e9ec5be84beed0a771f063902af5ec89c5b91"
+        }
+      ]
+    },
+    {
+      "id": "desktop.window-switcher",
+      "primary_package": "GS2-O07",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/DeskFlipEngine.cs",
+          "blob": "4789a8db1202e24f4faa5a4d90b8ce61c9858b0f"
+        },
+        {
+          "path": "src/Widgets/DeskFlipReservedShortcuts.cs",
+          "blob": "79dab2f6c216a11a7a97fbf4eb7863681616c313"
+        }
+      ]
+    },
+    {
+      "id": "desktop.spaces",
+      "primary_package": "GS2-O08",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/VirtualWorkspaces.cs",
+          "blob": "be14f45cb584e208cba74b161af1016f39c8109e"
+        },
+        {
+          "path": "src/Services/WorkspaceProfileService.cs",
+          "blob": "1ec0d4394db68c3eca4a55dd44e5feae251a5268"
+        }
+      ]
+    },
+    {
+      "id": "desktop.multi-monitor",
+      "primary_package": "GS2-O07",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/MonitorTopologyService.cs",
+          "blob": "ae8138b1ea69deeaf27b4ed90ef26064d66ef79f"
+        },
+        {
+          "path": "src/Services/WorkspaceProfileService.cs",
+          "blob": "1ec0d4394db68c3eca4a55dd44e5feae251a5268"
+        },
+        {
+          "path": "src/UI/ProfileMonitorMappingDialog.cs",
+          "blob": "69b91109556a2cfe85759439feb7cb4378a86249"
+        }
+      ]
+    },
+    {
+      "id": "desktop.command-palette",
+      "primary_package": "GS2-O06",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/UI/MainWindow.UniversalSearch.cs",
+          "blob": "7bc667c1f31b5e01b7c301d490e0a95396fae91a"
+        },
+        {
+          "path": "src/Services/CommandHistoryStore.cs",
+          "blob": "313b6ef5300e46bfd1dee328a2a6b76fe156a14d"
+        },
+        {
+          "path": "src/Services/OpsisEcosystemGallery.cs",
+          "blob": "cf05e7ff333bdeadd3ab79d5af30bd1539368f7c"
+        }
+      ]
+    },
+    {
+      "id": "desktop.lock-screen",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/LockScreenEngine.cs",
+          "blob": "dfe0557b32835037643ebd6ade7e6def6f3e0547"
+        },
+        {
+          "path": "src/UI/LockScreenFrameDialog.cs",
+          "blob": "0e31bb5a730478089c4dd6fe136f2fc4c2254a6b"
+        }
+      ]
+    },
+    {
+      "id": "cursor.trails",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/DeskCursorsEngine.cs",
+          "blob": "25ebb9d2e91fb3824942b7a21aa638e7f3ff992e"
+        },
+        {
+          "path": "src/Services/WindowsSystemSettings.cs",
+          "blob": "78f391ee4efdaef6eb5988830288f381aba10b89"
+        }
+      ]
+    },
+    {
+      "id": "cursor.effects",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/UI/OpsisCursorFx.cs",
+          "blob": "d5c8327b7ab9cace988658ee780b4cf908c4c826"
+        },
+        {
+          "path": "src/Widgets/DeskCursorsEngine.cs",
+          "blob": "25ebb9d2e91fb3824942b7a21aa638e7f3ff992e"
+        }
+      ]
+    },
+    {
+      "id": "screensaver.native",
+      "primary_package": "GS2-O03",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/UI/OpsisScreensaverSettingsForm.cs",
+          "blob": "882edc40c863748d551ffa4cb447c740a8b465a4"
+        },
+        {
+          "path": "src/Services/OpsisScreensaverHost.cs",
+          "blob": "1223ddcab77ac0a779d4778d44456a3cc9c1376f"
+        }
+      ]
+    },
+    {
+      "id": "screensaver.creator",
+      "primary_package": "GS2-O04",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisScreensaverHost.cs",
+          "blob": "1223ddcab77ac0a779d4778d44456a3cc9c1376f"
+        },
+        {
+          "path": "src/Services/OpsisScreensaverStudio.cs",
+          "blob": "f324006f47c2ad0b1cdf45a16cb6dafbb4f96bf6"
+        }
+      ]
+    },
+    {
+      "id": "screensaver.preview",
+      "primary_package": "GS2-O04",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/UI/OpsisScreensaverPreviewForm.cs",
+          "blob": "438ff15161d8bfa2f3acc3810eccfc17641af0e1"
+        },
+        {
+          "path": "src/Services/OpsisScreensaverStudio.cs",
+          "blob": "f324006f47c2ad0b1cdf45a16cb6dafbb4f96bf6"
+        }
+      ]
+    },
+    {
+      "id": "theme.appearance-presets",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/AppearancePresets.cs",
+          "blob": "16b7b824c06325aa7a8d9e281e64997b64bc7ed7"
+        },
+        {
+          "path": "src/UI/MainWindow.Appearance.cs",
+          "blob": "2d50766a5f0b370742a40883568c113b88be01de"
+        }
+      ]
+    },
+    {
+      "id": "theme.icon-atlas",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/IconAtlasEngine.cs",
+          "blob": "a67fc299fdcbf43016b986d9166fb8052b25c22c"
+        }
+      ]
+    },
+    {
+      "id": "theme.dynamic-accent",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/WallpaperAccentEngine.cs",
+          "blob": "d3e1db01e83cb9300ac739bc693b7c7e687eea46"
+        },
+        {
+          "path": "src/Services/ThemeService.cs",
+          "blob": "f04b4c61ba46545183a0dbb9b2cad9702c1e8354"
+        }
+      ]
+    },
+    {
+      "id": "theme.gallery-marketplace",
+      "primary_package": "GS2-O05",
+      "registry_state": "planned",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisEcosystemGallery.cs",
+          "blob": "cf05e7ff333bdeadd3ab79d5af30bd1539368f7c"
+        },
+        {
+          "path": "src/Services/OpsisThemeBundle.cs",
+          "blob": "59c8104d87f752e7340a546ae235258e747dd157"
+        },
+        {
+          "path": "src/Widgets/ThemePackageEngine.cs",
+          "blob": "d5ba9ca580bfcb797def1a084fc70a92588a9f5c"
+        }
+      ]
+    },
+    {
+      "id": "theme.pack-export",
+      "primary_package": "GS2-O05",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisThemeBundle.cs",
+          "blob": "59c8104d87f752e7340a546ae235258e747dd157"
+        },
+        {
+          "path": "src/Widgets/ThemePackageEngine.cs",
+          "blob": "d5ba9ca580bfcb797def1a084fc70a92588a9f5c"
+        }
+      ]
+    },
+    {
+      "id": "wallpaper.weather",
+      "primary_package": "GS2-O11",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/WallpaperWindow.cs",
+          "blob": "dc4807a1964e63293a1542ece241cb94635a3c23"
+        },
+        {
+          "path": "src/Widgets/WeatherService.cs",
+          "blob": "d504ab2697ea2d0bccb784e8c40546237c405b82"
+        },
+        {
+          "path": "src/Widgets/WeatherProviders.cs",
+          "blob": "e5b3aed61d2f6bf6ae1d32b5a670489af94a5083"
+        }
+      ]
+    },
+    {
+      "id": "wallpaper.scene-composer",
+      "primary_package": "GS2-O11",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/WeatherSceneComposer.cs",
+          "blob": "a6b02adffaf3bdce3b709910a33b34ad3c8e9cf0"
+        },
+        {
+          "path": "src/UI/MainWindow.WallpaperMedia.cs",
+          "blob": "9ad28acb035895eb2cdf4877c3c8b3286d0be518"
+        }
+      ]
+    },
+    {
+      "id": "wallpaper.scene-rules",
+      "primary_package": "GS2-O08",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisAutomationStudio.cs",
+          "blob": "46fd0c9f1acd03f1abdaf2fd7a89eb81fe26c776"
+        },
+        {
+          "path": "src/Services/WeatherSceneComposer.cs",
+          "blob": "a6b02adffaf3bdce3b709910a33b34ad3c8e9cf0"
+        }
+      ]
+    },
+    {
+      "id": "wallpaper.scene-3d",
+      "primary_package": "GS2-O13",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/WallpaperWindow.cs",
+          "blob": "dc4807a1964e63293a1542ece241cb94635a3c23"
+        },
+        {
+          "path": "src/Widgets/WallpaperManifest.cs",
+          "blob": "7ffa0b295f33d336a23d3f0772f17969c91b1ec8"
+        }
+      ]
+    },
+    {
+      "id": "wallpaper.performance",
+      "primary_package": "GS3-O18",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/PerformanceProfile.cs",
+          "blob": "1accd3c9eb744affd49f0375e9bce124001945c6"
+        },
+        {
+          "path": "src/Widgets/WallpaperWindow.cs",
+          "blob": "dc4807a1964e63293a1542ece241cb94635a3c23"
+        }
+      ]
+    },
+    {
+      "id": "wallpaper.gpu-manager",
+      "primary_package": "GS3-O18",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/GpuMonitorService.cs",
+          "blob": "ae588925e30ef7dc182f82d002d3130f44a4dcfe"
+        },
+        {
+          "path": "src/UI/MainWindow.Performance.cs",
+          "blob": "a98d9497f90f1f8c1941f9bfde2ea660dcb474eb"
+        }
+      ]
+    },
+    {
+      "id": "widgets.opsis",
+      "primary_package": "GS2-O04",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Widgets/WidgetEngine.cs",
+          "blob": "4f43c02f5759afe0136804881132692d24ae99f4"
+        },
+        {
+          "path": "src/UI/OpsisCustomWidgetWindow.cs",
+          "blob": "98a7ed863a194236d34cc9ebd88b48415fa9d203"
+        }
+      ]
+    },
+    {
+      "id": "widgets.rainmeter-bridge",
+      "primary_package": "GS2-O04",
+      "registry_state": "planned",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisRainmeterSkinImporter.cs",
+          "blob": "44a4abedc311094c5c75620b6ba74142eae6c5f6"
+        },
+        {
+          "path": "src/Services/WidgetPackageFormat.cs",
+          "blob": "24bf4c9e14254d7923c167b2860ee5df8d883632"
+        },
+        {
+          "path": "src/Services/OpsisWidgetDesigner.cs",
+          "blob": "ecfcdc1a4f052d58fca33490778e254984a45a2a"
+        },
+        {
+          "path": "src/Widgets/WidgetEngine.cs",
+          "blob": "4f43c02f5759afe0136804881132692d24ae99f4"
+        }
+      ]
+    },
+    {
+      "id": "widgets.rainmeter-ini-import",
+      "primary_package": "GS2-O04",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisRainmeterSkinImporter.cs",
+          "blob": "44a4abedc311094c5c75620b6ba74142eae6c5f6"
+        }
+      ]
+    },
+    {
+      "id": "widgets.designer",
+      "primary_package": "GS2-O07",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisWidgetDesigner.cs",
+          "blob": "ecfcdc1a4f052d58fca33490778e254984a45a2a"
+        },
+        {
+          "path": "src/UI/OpsisWidgetVisualDesignerForm.cs",
+          "blob": "33b32e93fa8e477e4c643a79cd801133cd646459"
+        }
+      ]
+    },
+    {
+      "id": "widgets.layout-studio",
+      "primary_package": "GS2-O07",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisWidgetDesigner.cs",
+          "blob": "ecfcdc1a4f052d58fca33490778e254984a45a2a"
+        },
+        {
+          "path": "src/UI/MainWindow.WidgetCatalog.cs",
+          "blob": "891d03c9698b26a4e9ae1375c6889e3860c4196e"
+        }
+      ]
+    },
+    {
+      "id": "widgets.data-sources",
+      "primary_package": "GS2-O10",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/WidgetCatalog.cs",
+          "blob": "29f688f5d22fc5f7302ef4b01c6e9342aba23eb7"
+        },
+        {
+          "path": "src/Services/WidgetConsentStore.cs",
+          "blob": "f5e2042634efee6e401418fa12c9538c037accf8"
+        },
+        {
+          "path": "src/Widgets/WidgetSdkView.cs",
+          "blob": "99c9d464ec14db77f7e305db20c7c76877551999"
+        }
+      ]
+    },
+    {
+      "id": "automation.studio",
+      "primary_package": "GS2-O08",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisAutomationStudio.cs",
+          "blob": "46fd0c9f1acd03f1abdaf2fd7a89eb81fe26c776"
+        },
+        {
+          "path": "src/Services/AutomationService.cs",
+          "blob": "48f29577df8e8e58d048692f9b1b89d172d80d33"
+        }
+      ]
+    },
+    {
+      "id": "automation.profile-scheduler",
+      "primary_package": "GS2-O08",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisAutomationStudio.cs",
+          "blob": "46fd0c9f1acd03f1abdaf2fd7a89eb81fe26c776"
+        },
+        {
+          "path": "src/Services/WorkspaceProfileService.cs",
+          "blob": "1ec0d4394db68c3eca4a55dd44e5feae251a5268"
+        }
+      ]
+    },
+    {
+      "id": "plugin.sdk",
+      "primary_package": "GS2-O10",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/PluginHost.cs",
+          "blob": "66a39b7387591e4d67a6f7d22a15c925370f3f6f"
+        },
+        {
+          "path": "src/Services/PluginCapabilityManifest.cs",
+          "blob": "e982667ffffe3a0d8ab5ccfaa6b699317a25fce5"
+        },
+        {
+          "path": "src/Services/PluginTrust.cs",
+          "blob": "7919b980a577f28fd7900d25d18f92e98a605526"
+        }
+      ]
+    },
+    {
+      "id": "plugin.gallery",
+      "primary_package": "GS2-O10",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/Services/OpsisEcosystemGallery.cs",
+          "blob": "cf05e7ff333bdeadd3ab79d5af30bd1539368f7c"
+        },
+        {
+          "path": "src/Services/PluginPackageMaintenance.cs",
+          "blob": "e93d0538e564432789ffe0c0499364d7b6cc2155"
+        }
+      ]
+    },
+    {
+      "id": "control.opsis-center",
+      "primary_package": "GS3-O24",
+      "registry_state": "native_declared",
+      "source_references": [
+        {
+          "path": "src/UI/MainWindow.cs",
+          "blob": "fc4d2cd9c3097ad91e9c1151b7e645b44a7bfe31"
+        },
+        {
+          "path": "src/Services/OpsisFeatureSwitcher.cs",
+          "blob": "7aaa77f7d2dfb259583b4a86ff2eec57a3e54145"
+        },
+        {
+          "path": "src/Services/OpsisModCore.cs",
+          "blob": "0c91de0c23c383ccc4a4359458dd615654f10c17"
+        }
+      ]
+    }
+  ],
+  "audit": {
+    "catalog_ids": 48,
+    "unique_ids": 48,
+    "matched_coverage_rows": 48,
+    "missing_paths": 0,
+    "planned_rows": 4,
+    "scope": "Exact static catalog and source reference integrity; not full runtime owner/lifecycle wiring. Twelve primary source entries read; remaining full owner audit not complete after connector ref errors. No criterion promotion."
+  }
+}
