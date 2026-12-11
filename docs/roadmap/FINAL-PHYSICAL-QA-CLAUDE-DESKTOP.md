@@ -24,3 +24,8 @@ Owner decision 2026-12-11 / ROLLING08: continue implementation; perform physical
 ## Evidence contract
 
 Per criterion: repository + exact SHA, artifact SHA256, environment, test steps, observed output and PASS / FAIL / BLOCKED / NOT TESTED. Record device type rather than personal device name, no secrets. Attach local logs only after review. Explicitly identify Sandbox redirection vs physical host. Keep failed tests and blockers visible. Update central ledger once, after evidence is reviewed; no duplicate credits and no automatic publication.
+
+## ROLLING10 — additional final regression
+
+- Exact integration native run 48748140692, job 149856866081: strict gate failed because no active Windows render endpoint. Keep this failure visible; do not replace it with a dummy endpoint or claim sound acceptance.
+- After final merge of Media Suite PR 54 or its reviewed successor, exercise actual close during consent, release/checksum fetch, partial installer download and conversion. Confirm shutdown drain and no orphan processes, no stale notification or Explorer launch, no partial download and preservation of pre-existing destination. Check custom audio sleep and per-video bookmark navigation/clear; use approved test media only. Record exact final SHA and actual results.
