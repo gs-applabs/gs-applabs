@@ -240,6 +240,23 @@
           "status": "exact CI in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-08"
+        },
+        {
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+          "scope": "Existing Start launcher shows progressive batches of 75 results up to bounded 1000, resets on filter changes, avoids moving global pin order while folder-filtered. Core CI pass; no Windows-key takeover claimed.",
+          "ci": [
+            48695026950,
+            48695026903,
+            48695026860
+          ],
+          "status": "core and installer PASS; compatibility in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-10"
         }
       ]
     },
@@ -428,6 +445,23 @@
           "status": "exact CI in progress",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-08"
+        },
+        {
+          "id": "GS2-O04",
+          "module": "explorer.advanced",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+          "scope": "Existing session editor shows saved folder contents before deleting metadata; refuses changed reviewed session under existing process-local SessionGate. Regression tests stale deletion and explicit reviewed delete. No filesystem deletion or cross-process CAS claim.",
+          "ci": [
+            48695026950,
+            48695026903,
+            48695026860
+          ],
+          "status": "core and installer PASS; compatibility in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-10"
         }
       ],
       "scoped_implementation_history": [
@@ -1144,6 +1178,22 @@
           "status": "exact CI in progress; core workflow not yet listed",
           "progress_credit": 0,
           "pass": "CORE-COMPLETION-08"
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "scope": "Existing Rainmeter Time conversion and shared native widget validation/editor/renderer support year-first slash/dot date formats; regression verifies output separators. No runtime engine.",
+          "ci": [
+            48695298952,
+            48695299162,
+            48695298986
+          ],
+          "status": "core PASS; installer and compatibility in progress",
+          "progress_credit": 0,
+          "pass": "CORE-COMPLETION-10"
         }
       ],
       "latest_scoped_implementation": {
@@ -1703,7 +1753,62 @@
           "progress_credit": 0
         }
       ],
-      "status": "exact CI pending",
+      "status": "all three exact OPSIS CI PASS; no full Marketplace certification",
+      "progress_credit": 0
+    },
+    {
+      "pass": "CORE-COMPLETION-10",
+      "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+      "changes": [
+        {
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+          "scope": "Existing Start launcher shows progressive batches of 75 results up to bounded 1000, resets on filter changes, avoids moving global pin order while folder-filtered. Core CI pass; no Windows-key takeover claimed.",
+          "ci": [
+            48695026950,
+            48695026903,
+            48695026860
+          ],
+          "status": "core and installer PASS; compatibility in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "explorer.advanced",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+          "scope": "Existing session editor shows saved folder contents before deleting metadata; refuses changed reviewed session under existing process-local SessionGate. Regression tests stale deletion and explicit reviewed delete. No filesystem deletion or cross-process CAS claim.",
+          "ci": [
+            48695026950,
+            48695026903,
+            48695026860
+          ],
+          "status": "core and installer PASS; compatibility in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "scope": "Existing Rainmeter Time conversion and shared native widget validation/editor/renderer support year-first slash/dot date formats; regression verifies output separators. No runtime engine.",
+          "ci": [
+            48695298952,
+            48695299162,
+            48695298986
+          ],
+          "status": "core PASS; installer and compatibility in progress",
+          "progress_credit": 0
+        }
+      ],
+      "status": "both core PASS; other CI pending; no full module credit",
       "progress_credit": 0
     }
   ],

@@ -26,8 +26,8 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 233,
-    "verified": 69,
+    "unassessed": 224,
+    "verified": 78,
     "implemented": 10
   },
   "packages": [
@@ -296,12 +296,28 @@
         {
           "id": "GS2-U03.2",
           "title": "Pass deferred row detection regression",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+          "runs": [
+            48533471626
+          ],
+          "note": "Exact focused job 149106603390 logs Passed OptimizerWpf.Tests.TweakRowDetectionTests.DeferredRowsGetRealStateAfterDetection. This is the named WPF deferred row regression, not the installed DLL identity criterion.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-U03.3",
           "title": "Run all-language native UI matrix",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+          "runs": [
+            48533491744
+          ],
+          "note": "Exact Windows 2022 and 2025 WPF native UI sweep jobs 149106667592/149106667428 passed EveryPageRendersInEveryLanguageAndTheme, 364 page visits on Windows 2025, and UIAutomationClickThroughTests.ClickingEveryControlDoesNotCrashOrFreeze. 14-language dark/light matrix, actual WPF in VM; no physical multi-monitor or full DPI claim.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         }
       ]
     },
@@ -1387,7 +1403,15 @@
         {
           "id": "GS2-O14.1",
           "title": "Verify exact setup intro asset identity",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis",
+          "commit": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
+          "runs": [
+            48556164521
+          ],
+          "note": "Exact Windows 2022 and 2025 upgrade jobs 149185854162/149185854844 compare authored tools/intro/r5/intro.mp4 and published assets/intro/intro.mp4 SHA256 to the approved digest from IntroR5.targets and pass the expected digest to the actual installed upgrade matrix. Exact asset identity only; interactive playback, poster fallback, launch order and physical display remain separate.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-O14.2",
@@ -1871,13 +1895,30 @@
           "title": "Pass final packaging gate without publication",
           "state": "verified",
           "repo": "gs-applabs/OpsisNewsCrawler",
-          "commit": "4c40f1d7a1503ea2d9ff7962aaca1a9f1df36cf6",
+          "commit": "87be1695501505f4149d960e84c72e989a141533",
           "runs": [
-            48550075930
+            48694892278
           ],
-          "note": "Exact installer E2E workflow completed success: build candidate setup, wizard light/dark, fresh Windows 2022 and 2025, from-candidate, hidden candidate, previous latest, per-user migration, integrated, live host and update-helper jobs. All artifact-only workflow steps; no release promotion claimed. Operational packaging gate, not original full R3 package or live provider release.",
-          "assessed_in": "CORE09",
-          "evidence_kind": "exact_scoped_ci"
+          "note": "CORE10 exact candidate installer E2E all 11 jobs PASS. Job 149680124868 explicitly confirms startup request persisted before launch and per-user Run points to Program Files after real first launch; uninstall removes it. Historical CORE09 failure retained; no additional criterion credit.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci",
+          "history": [
+            {
+              "commit": "4c40f1d7a1503ea2d9ff7962aaca1a9f1df36cf6",
+              "runs": [
+                48550075930
+              ],
+              "note": "Exact installer E2E workflow completed success: build candidate setup, wizard light/dark, fresh Windows 2022 and 2025, from-candidate, hidden candidate, previous latest, per-user migration, integrated, live host and update-helper jobs. All artifact-only workflow steps; no release promotion claimed. Operational packaging gate, not original full R3 package or live provider release."
+            },
+            {
+              "commit": "93f3043074f4fcc7a8d9acf525625e469e5ecc4b",
+              "runs": [
+                48556365048
+              ],
+              "state": "regression",
+              "note": "From-per-user install failed startup Run-value handoff; other ten jobs passed."
+            }
+          ]
         }
       ]
     },
@@ -2046,7 +2087,15 @@
         {
           "id": "GS2-W01.2",
           "title": "Test explicit consent and fail-closed policy",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+          "runs": [
+            48533471626
+          ],
+          "note": "Exact focused job 149106603390 passes ServicingAndConsentTests.DisruptiveActionAsksBeforeActing for firewall reset/import, group policy installer, full network reset, event-log clear, Windows Update reset and Xbox credential clear; also ClipboardPrivacyTests.PrivacyMarkerIsExplicitAndFailClosed and SafePersistenceAndRepairTests.OnlyKnownPrivilegedWritersAreTrusted accepted/rejected SIDs. Scoped source/fixture consent and fail-closed policy tests, not exhaustive privilege audit or native physical safety matrix.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-W01.3",
@@ -2068,7 +2117,15 @@
         {
           "id": "GS2-W02.1",
           "title": "Verify migration data and application identity",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+          "runs": [
+            48533471626
+          ],
+          "note": "Exact focused job 149106603390 passes MigrationDocumentsTests.SharedDocumentsRoundTripAndPreserveUnresolvedInventory, ProfileIntegrityTests.ProfileRoundtripVerifiesAllEntriesAndStagesWithoutOverwriting, PackageVerificationTests.UnavailableOrAmbiguousWindowsInventoryNeverConfirmsInstallation and exact package/architecture tests. Data roundtrip and application identity policy verified in fixtures; actual interrupted migration and clean destination remain separate.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-W02.2",
@@ -2713,12 +2770,30 @@
         {
           "id": "GS2-L07.2",
           "title": "Run current translation and editorial acceptance",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "655d15b4fdd4c37cce36bd04575e3dd259f0bce2",
+          "runs": [
+            48555769057,
+            48555769013
+          ],
+          "note": "Exact committed translation snapshot and editorial automation acceptance passed. Job 149184460267 verifies delta count against checkpoint, reconstructs actual corpus, installs and verifies integrated reader: works=4067; translationPass=420; integratedTranslations=7799; el=48800; en=51340. Job 149184458838 runs production editorial/visual audit. Scoped automated current editorial contract and translation snapshot acceptance; no claim that every translation was human reviewed or all translation work is complete.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-L07.3",
           "title": "Verify final export and production corpus identity",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "655d15b4fdd4c37cce36bd04575e3dd259f0bce2",
+          "runs": [
+            48555769057,
+            48555769013
+          ],
+          "note": "Exact production base corpus SHA256 checked after install and sidecar translations verified against expected counts. Actual P0 audit job 149184458838 reports status PASS, work_faces=4067, thucydides_faces=16 and real PDF samples independently parsed/rendered with Unicode and active links, OOXML shared page plan and EPUB navigation with matching cover PNG. Scoped final export/production identity gate, not physical Word repagination, screen reader or every individual book export.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         }
       ]
     },
@@ -3835,7 +3910,15 @@
         {
           "id": "GS3-N07.1",
           "title": "Verify economic calendar and price weather alert rules",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "87be1695501505f4149d960e84c72e989a141533",
+          "runs": [
+            48694892228
+          ],
+          "note": "Exact core job 149679386935 passes all 839 core and 112 plugin tests. At exact head P3ServicesTests covers future-only economic calendar, ICS folding/escaping, malformed records; P2PriceAlertsTests covers missing/stale/ambiguous/future prices, hysteresis and percent rules; WeatherAlertsTests covers thresholds, malformed/invalid offset and nonfinite forecasts. Scoped deterministic rules and fixtures, NOT live providers (EconomicCalendarLiveAcceptanceTests opt-in is distinct).",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-N07.2",
@@ -4014,7 +4097,15 @@
         {
           "id": "GS3-W05.1",
           "title": "Verify recovery transaction fixtures",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/GearWin",
+          "commit": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+          "runs": [
+            48533491564
+          ],
+          "note": "Exact recovery Windows 2022/2025 and Ubuntu 22.04/24.04 jobs pass. Windows 2025 job 149106666285 logs StartupAndProfileRecoveryTests.InterruptedMoveCanResumeOnlyWhenRawDataAndTypeMatch, FailedUndoRemainsRetryableAfterNotification, AutoGameProfileJournalTests.FailedApplyRequiresRecoveryBeforeAnotherProfile and recovery journal fixtures. Ubuntu job 149106666138 passes 38 offline tests and 5 disposable loop-device tests, including actual Partclone image check/restore and tamper. Scope transaction fixtures only; native privilege/interruption matrix and physical recovery remain open.",
+          "assessed_in": "CORE10",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS3-W05.2",
@@ -4298,9 +4389,9 @@
     },
     "GearWin": {
       "total": 18,
-      "verified": 3,
+      "verified": 8,
       "implemented": 0,
-      "unassessed": 15
+      "unassessed": 10
     },
     "Kombos": {
       "total": 18,
@@ -4328,9 +4419,9 @@
     },
     "Opsis": {
       "total": 87,
-      "verified": 22,
+      "verified": 23,
       "implemented": 6,
-      "unassessed": 59
+      "unassessed": 58
     },
     "OpsisMediaSuite": {
       "total": 24,
@@ -4340,9 +4431,9 @@
     },
     "OpsisNewsCrawler": {
       "total": 21,
-      "verified": 7,
+      "verified": 8,
       "implemented": 1,
-      "unassessed": 13
+      "unassessed": 12
     },
     "san-shmera": {
       "total": 18,
@@ -4352,9 +4443,9 @@
     },
     "HELLENIKA": {
       "total": 18,
-      "verified": 3,
+      "verified": 5,
       "implemented": 0,
-      "unassessed": 15
+      "unassessed": 13
     },
     "gs-applabs": {
       "total": 9,
@@ -4396,6 +4487,7 @@
     "GS2-C02",
     "GS2-K01",
     "GS2-E04",
+    "GS2-L07",
     "GS3-O16",
     "GS3-O21",
     "GS3-O25"
@@ -4894,26 +4986,58 @@
     "status": "user-approved scope mapped; implementation and exact verification not credited",
     "progress_credit": 0,
     "latest_core_completion": {
-      "pass": "CORE-COMPLETION-09",
-      "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
+      "pass": "CORE-COMPLETION-10",
+      "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
       "changes": [
         {
-          "id": "GS2-O05",
-          "module": "theme.gallery-marketplace",
+          "id": "GS3-O20",
+          "module": "start.shell-replacement",
           "repo": "gs-applabs/Opsis",
           "branch": "develop/3.6.0.3750",
-          "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
-          "scope": "Existing official catalog cache falls back to the existing bounded valid AtomicFile backup for browsing; both invalid expose no entries. Review still checks exact live publisher catalog and asset bytes. Two smoke assertions. No release or offline install bypass.",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+          "scope": "Existing Start launcher shows progressive batches of 75 results up to bounded 1000, resets on filter changes, avoids moving global pin order while folder-filtered. Core CI pass; no Windows-key takeover claimed.",
           "ci": [
-            48556164466,
-            48556164521,
-            48556164350
+            48695026950,
+            48695026903,
+            48695026860
           ],
-          "status": "exact CI in progress/queued",
+          "status": "core and installer PASS; compatibility in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "explorer.advanced",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+          "scope": "Existing session editor shows saved folder contents before deleting metadata; refuses changed reviewed session under existing process-local SessionGate. Regression tests stale deletion and explicit reviewed delete. No filesystem deletion or cross-process CAS claim.",
+          "ci": [
+            48695026950,
+            48695026903,
+            48695026860
+          ],
+          "status": "core and installer PASS; compatibility in progress",
+          "progress_credit": 0
+        },
+        {
+          "id": "GS2-O04",
+          "module": "widgets.rainmeter-bridge",
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+          "scope": "Existing Rainmeter Time conversion and shared native widget validation/editor/renderer support year-first slash/dot date formats; regression verifies output separators. No runtime engine.",
+          "ci": [
+            48695298952,
+            48695299162,
+            48695298986
+          ],
+          "status": "core PASS; installer and compatibility in progress",
           "progress_credit": 0
         }
       ],
-      "status": "exact CI pending",
+      "status": "both exact core workflows PASS; other CI pending",
       "progress_credit": 0
     },
     "recovered_legacy_aliases": {
@@ -4933,12 +5057,12 @@
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
-        "status": "exact CI in progress/queued",
+        "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+        "status": "core PASS; installer and compatibility in progress",
         "ci": [
-          48556164466,
-          48556164521,
-          48556164350
+          48695298952,
+          48695299162,
+          48695298986
         ]
       },
       {
@@ -4962,41 +5086,41 @@
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "branch": "integration/collage-advanced-a3",
-        "head": "edacb1c42a23fd99a78987729c4a56ffe645a8ba",
-        "status": "5 PASS, 7 in progress, 1 strict physical endpoint failure",
+        "head": "e93ed0b05e5a0eb1bbdd5c23d9da7f3700cf4ee2",
+        "status": "7 PASS, 5 in progress, 1 native gate failure (details to reconcile)",
         "ci": [
-          48556010803,
-          48556010653,
-          48556010602,
-          48556010546,
-          48556010539,
-          48556010644,
-          48556010562,
-          48556010794,
-          48556010673,
-          48556010642,
-          48556010651,
-          48556010585,
-          48555995182
+          48695387522,
+          48695387478,
+          48695387574,
+          48695387465,
+          48695387552,
+          48695387475,
+          48695387527,
+          48695387487,
+          48695387508,
+          48695387560,
+          48695387469,
+          48695387476,
+          48695381327
         ]
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "branch": "main",
-        "head": "93f3043074f4fcc7a8d9acf525625e469e5ecc4b",
-        "status": "queued",
+        "head": "87be1695501505f4149d960e84c72e989a141533",
+        "status": "both PASS; per-user regression verified repaired",
         "ci": [
-          48556365106,
-          48556365048
+          48694892228,
+          48694892278
         ]
       },
       {
         "repo": "gs-applabs/san-shmera",
         "branch": "release/2.0.0",
-        "head": "d07bdebff95d851bd0d5a432ddf5273a0b2bcb36",
+        "head": "ca7814b3e03bbe1c52fca6e9358c566fe440b18c",
         "status": "in progress",
         "ci": [
-          48555542865
+          48695743510
         ]
       },
       {
@@ -5013,7 +5137,7 @@
         "repo": "gs-applabs/HELLENIKA",
         "branch": "main",
         "head": "655d15b4fdd4c37cce36bd04575e3dd259f0bce2",
-        "status": "WPF and source snapshot PASS; 3 pending",
+        "status": "Exact CI 5 PASS, 0 FAIL",
         "ci": [
           48555769013,
           48555769057,
@@ -5026,7 +5150,7 @@
         "repo": "gs-applabs/EnfiaPro",
         "branch": "main",
         "head": "706d84f4d8ace07ca05b5afc94e6c98de68c4a4c",
-        "status": "PASS",
+        "status": "Exact CI 1 PASS, 0 FAIL",
         "ci": [
           48555566623
         ]
@@ -5035,7 +5159,7 @@
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
         "branch": "main",
         "head": "24e4861a9950c173f5b300678d3102596d907df6",
-        "status": "PASS",
+        "status": "Exact CI 1 PASS, 0 FAIL",
         "ci": [
           48555687745
         ]
@@ -5352,7 +5476,7 @@
           48556164521,
           48556164350
         ],
-        "status": "exact CI in progress/queued",
+        "status": "Exact CI 3 PASS, 0 FAIL",
         "progress_credit": 0
       },
       {
@@ -5376,7 +5500,7 @@
           48556010585,
           48555995182
         ],
-        "status": "5 PASS, 7 in progress, 1 strict physical endpoint failure",
+        "status": "Exact CI 12 PASS, 1 FAIL; strict Windows audio endpoint unavailable",
         "progress_credit": 0
       },
       {
@@ -5389,7 +5513,7 @@
           48556365106,
           48556365048
         ],
-        "status": "queued",
+        "status": "Exact CI 1 PASS, 1 FAIL; from-per-user startup handoff failed, repaired exact CORE10 candidate",
         "progress_credit": 0
       },
       {
@@ -5401,7 +5525,7 @@
         "ci": [
           48555542865
         ],
-        "status": "in progress",
+        "status": "Exact CI 1 PASS, 0 FAIL",
         "progress_credit": 0
       },
       {
@@ -5413,7 +5537,7 @@
         "ci": [
           48555566623
         ],
-        "status": "PASS",
+        "status": "Exact CI 1 PASS, 0 FAIL",
         "progress_credit": 0
       },
       {
@@ -5425,7 +5549,7 @@
         "ci": [
           48555687745
         ],
-        "status": "PASS",
+        "status": "Exact CI 1 PASS, 0 FAIL",
         "progress_credit": 0
       },
       {
@@ -5441,18 +5565,114 @@
           48555768957,
           48555768979
         ],
-        "status": "WPF and source snapshot PASS; 3 pending",
+        "status": "Exact CI 5 PASS, 0 FAIL",
+        "progress_credit": 0
+      },
+      {
+        "id": "GS3-O20",
+        "module": "start.shell-replacement",
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+        "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+        "scope": "Existing Start launcher shows progressive batches of 75 results up to bounded 1000, resets on filter changes, avoids moving global pin order while folder-filtered. Core CI pass; no Windows-key takeover claimed.",
+        "ci": [
+          48695026950,
+          48695026903,
+          48695026860
+        ],
+        "status": "core and installer PASS; compatibility in progress",
+        "progress_credit": 0
+      },
+      {
+        "id": "GS2-O04",
+        "module": "explorer.advanced",
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+        "commit": "25b2e96bd7aa3fd64d6a31564110b354cefb079a",
+        "scope": "Existing session editor shows saved folder contents before deleting metadata; refuses changed reviewed session under existing process-local SessionGate. Regression tests stale deletion and explicit reviewed delete. No filesystem deletion or cross-process CAS claim.",
+        "ci": [
+          48695026950,
+          48695026903,
+          48695026860
+        ],
+        "status": "core and installer PASS; compatibility in progress",
+        "progress_credit": 0
+      },
+      {
+        "id": "GS2-O04",
+        "module": "widgets.rainmeter-bridge",
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "b1511198e33ff1dcdb406f171ae7cc8ae04fb016",
+        "scope": "Existing Rainmeter Time conversion and shared native widget validation/editor/renderer support year-first slash/dot date formats; regression verifies output separators. No runtime engine.",
+        "ci": [
+          48695298952,
+          48695299162,
+          48695298986
+        ],
+        "status": "core PASS; installer and compatibility in progress",
+        "progress_credit": 0
+      },
+      {
+        "id": "GS2-N05",
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "branch": "main",
+        "head": "87be1695501505f4149d960e84c72e989a141533",
+        "scope": "Per-user to machine-wide migration regression from CORE09: apply existing startup handoff immediately after config load in real standalone entry point before ticker windows; only approved Program Files executable, readback before acknowledgement, retry in existing install checks; hosted/probe excluded. Exact 11-job installer matrix and build passed.",
+        "ci": [
+          48694892228,
+          48694892278
+        ],
+        "status": "both PASS; per-user regression verified repaired",
+        "progress_credit": 0
+      },
+      {
+        "id": "GS2-M05",
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "branch": "integration/collage-advanced-a3",
+        "head": "e93ed0b05e5a0eb1bbdd5c23d9da7f3700cf4ee2",
+        "scope": "Reviewed media-main IPC guard coverage across 61 handlers, added explicit sender check for synced subtitle save and expanded existing static IPC audit to media-main alongside main, converter and suite. Full current renderer CI pending; physical native output still separate.",
+        "ci": [
+          48695387522,
+          48695387478,
+          48695387574,
+          48695387465,
+          48695387552,
+          48695387475,
+          48695387527,
+          48695387487,
+          48695387508,
+          48695387560,
+          48695387469,
+          48695387476,
+          48695381327
+        ],
+        "status": "7 PASS, 5 in progress, 1 native gate failure (details to reconcile)",
+        "progress_credit": 0
+      },
+      {
+        "id": "GS3-C06",
+        "repo": "gs-applabs/san-shmera",
+        "branch": "release/2.0.0",
+        "head": "ca7814b3e03bbe1c52fca6e9358c566fe440b18c",
+        "scope": "Private GEDCOM field search on existing document and WPF view: name or exact ID, literal birth date, death date, all fields, culture-aware accents; no inferred dates, persistence or network. New regression tests; candidate CI in progress.",
+        "ci": [
+          48695743510
+        ],
+        "status": "in progress",
         "progress_credit": 0
       }
     ],
     "open": [
-      "CORE09 26 exact CI launched; latest statuses in candidates; new Media Suite native audio failed at absent Windows render endpoint (job 149185311309), no bypass",
-      "Four core modules remain partial; Marketplace recovery new this pass; prior Start, Explorer and Rainmeter CI passed",
-      "Full live external provider matrix, cross-app feed/permission and physical print/audio/display acceptance open",
+      "CORE10 exact compatibility/installer and Media Suite renderer CI pending; latest native gate failure not yet re-inspected",
+      "Four core modules remain partial; Marketplace recovery exact CORE09 PASS, no new Marketplace source this pass",
+      "Physical output and accessibility, live provider, full permitted PGK corpus and remaining original requirement evidence open",
       "Original 104 package definitions unavailable; historical weighted percent unchanged",
-      "Parallel GearWin, UI candidates and Kombos current CI retained; code edits in seven apps, not all active applications"
+      "New code in four applications; frozen GearWin, UI candidates, other current heads preserved; no OPSIS 3.0 changes"
     ],
-    "credit": "CORE09: six exact operational criteria; GS2-N05 operational criteria complete (all original dependencies and production acceptance still separate). 69/312 verified, 22.12%; 79/312 verified or implemented. New scoped changes not double counted.",
+    "credit": "CORE10: nine additional exact operational criteria, one new complete operational package GS2-L07 (automated translation/editorial and export gate, not human philological certification). 78/312 verified, 25.00%; 88/312 verified or implemented. GS2-N05 regression repaired without additional credit. Historical weighted R3 unchanged.",
     "history": [
       {
         "pass": "pre-CORE04",
@@ -7062,9 +7282,536 @@
           "New code only OPSIS and Kombos this pass; other active owners and frozen GearWin acceptance preserved"
         ],
         "credit": "CORE08: three exact operational criteria newly assessed; one complete operational package GS3-O25, now 7. 63/312 verified, 20.19%; 73/312 verified or implemented. New scoped changes not double counted."
+      },
+      {
+        "pass": "CORE-COMPLETION-09",
+        "candidates": [
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
+            "status": "Exact CI 3 PASS, 0 FAIL",
+            "ci": [
+              48556164466,
+              48556164521,
+              48556164350
+            ]
+          },
+          {
+            "repo": "gs-applabs/GearWin",
+            "branch": "fix/gearwin-7.3-responsiveness",
+            "head": "868018c1b7574490d9143612af4f146f0a06bab4",
+            "status": "focused failure: AccessibleNamesTests.EveryTabButtonAndMainWindowControlHasAnAccessibleName; parallel owner; frozen acceptance not touched",
+            "ci": [
+              48537386992
+            ]
+          },
+          {
+            "repo": "gs-applabs/Opsis.UI-public",
+            "branch": "candidate/wpf-0.6.1-net11",
+            "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+            "status": "frozen WPF candidate certification PASS; separate from 0.7.0",
+            "ci": [
+              48530352569
+            ]
+          },
+          {
+            "repo": "gs-applabs/OpsisMediaSuite",
+            "branch": "integration/collage-advanced-a3",
+            "head": "edacb1c42a23fd99a78987729c4a56ffe645a8ba",
+            "status": "Exact CI 12 PASS, 1 FAIL; strict Windows audio endpoint unavailable",
+            "ci": [
+              48556010803,
+              48556010653,
+              48556010602,
+              48556010546,
+              48556010539,
+              48556010644,
+              48556010562,
+              48556010794,
+              48556010673,
+              48556010642,
+              48556010651,
+              48556010585,
+              48555995182
+            ]
+          },
+          {
+            "repo": "gs-applabs/OpsisNewsCrawler",
+            "branch": "main",
+            "head": "93f3043074f4fcc7a8d9acf525625e469e5ecc4b",
+            "status": "Exact CI 1 PASS, 1 FAIL; from-per-user startup handoff failed, repaired exact CORE10 candidate",
+            "ci": [
+              48556365106,
+              48556365048
+            ]
+          },
+          {
+            "repo": "gs-applabs/san-shmera",
+            "branch": "release/2.0.0",
+            "head": "d07bdebff95d851bd0d5a432ddf5273a0b2bcb36",
+            "status": "Exact CI 1 PASS, 0 FAIL",
+            "ci": [
+              48555542865
+            ]
+          },
+          {
+            "repo": "gs-applabs/Kombos",
+            "branch": "integration/opsis-wpf061-net11",
+            "head": "33b166dbb0fd93d4541d7aca59996d5ac16568eb",
+            "status": "Exact CI PASS: 48552830026, 48552829421",
+            "ci": [
+              48552830026,
+              48552829421
+            ]
+          },
+          {
+            "repo": "gs-applabs/HELLENIKA",
+            "branch": "main",
+            "head": "655d15b4fdd4c37cce36bd04575e3dd259f0bce2",
+            "status": "Exact CI 5 PASS, 0 FAIL",
+            "ci": [
+              48555769013,
+              48555769057,
+              48555769026,
+              48555768957,
+              48555768979
+            ]
+          },
+          {
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "head": "706d84f4d8ace07ca05b5afc94e6c98de68c4a4c",
+            "status": "Exact CI 1 PASS, 0 FAIL",
+            "ci": [
+              48555566623
+            ]
+          },
+          {
+            "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "branch": "main",
+            "head": "24e4861a9950c173f5b300678d3102596d907df6",
+            "status": "Exact CI 1 PASS, 0 FAIL",
+            "ci": [
+              48555687745
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "id": "GS2-E04",
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "head": "703593203efbcc195d236fca6e43b782e0ac51e0",
+            "scope": "Data-only E9 XLSX admission with size/expanded/archive and worksheet bounds, active/external/formula rejection, three safety fixtures. First CI 865 passed, one failed on own exporter print-title range; scoped correction committed, new CI pending.",
+            "ci": [
+              48539293612
+            ],
+            "previous_failed_ci": 48538865587
+          },
+          {
+            "id": "GS3-L12",
+            "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "branch": "main",
+            "head": "fb8c675170e5b6ba3251acacc274fce9e5d04ffc",
+            "scope": "Bounded reader profile load/save, recover valid backup, refuse oversized overwrite, existing reader smoke fixture. Full corpus and final release acceptance remain separate.",
+            "ci": [
+              48539112042
+            ]
+          },
+          {
+            "id": "GS2-K03",
+            "repo": "gs-applabs/Kombos",
+            "branch": "integration/opsis-wpf061-net11",
+            "head": "86cd53ecf8c101a5f6cd845d40d953e772048638",
+            "scope": "Existing AnywhereBar cancels request on close, disposes owned CTS after completion, ignores late response, prevents duplicate submission/append, avoids raw exception text, closes before activating owner. Full shell lifecycle acceptance remains open.",
+            "ci": [
+              48539838251,
+              48539838340
+            ],
+            "status": "Exact build/tests and installer PASS",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-E04",
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "head": "8eeaa8d5d989707c8886c80104ac144caf711ee8",
+            "scope": "Exact failed round-trip reproduced in CI 48539293612 (865 pass, 1 fail). ClosedXML 0.105.1 WorkbookPartWriter emits literal relative print-title rows; existing guard accepts only literal relative/absolute rows, still rejects arbitrary defined names, formulas and external references. Added repeated header regression fixture; no tax rules changed.",
+            "ci": [
+              48539968646
+            ],
+            "previous_failed_ci": 48539293612,
+            "status": "Exact regression CI PASS",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-N07",
+            "repo": "gs-applabs/OpsisNewsCrawler",
+            "branch": "main",
+            "head": "0f12ed37ef22505400816574c1fca721703168e4",
+            "scope": "Existing WeatherAlerts parser validates timestamp types and ordering, UTC offset range/minute alignment and aligned arrays; invalid structure returns unavailable, non-finite observations and unknown storm codes ignored; regression fixtures added. No live coverage certification.",
+            "ci": [
+              48541839277,
+              48541839201
+            ],
+            "status": "CORE05 exact CI: 2 PASS, 0 pending, 0 fail",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-L12",
+            "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "branch": "main",
+            "head": "db25e7cdf5057f3d80b151e90e59dc7cbc08e8af",
+            "scope": "Existing ReaderState uses cross-process file lease and exact primary digest observed at load/last save; refuses stale overwrite; smoke validates conflict and repeat save. Full permitted corpus open.",
+            "ci": [
+              48541984432
+            ],
+            "status": "CORE05 exact CI: 1 PASS, 0 pending, 0 fail",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-C06",
+            "repo": "gs-applabs/san-shmera",
+            "branch": "release/2.0.0",
+            "head": "a0a62e38a7a7c0222e622455b4c49daa9c694e40",
+            "scope": "Existing read-only GEDCOM parser rejects repeated HUSB or WIFE roles even with distinct people; regression tests. No inferred identity, external files or public feed.",
+            "ci": [
+              48542096941
+            ],
+            "status": "Exact CI PASS: 48542096941",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-L10",
+            "repo": "gs-applabs/HELLENIKA",
+            "branch": "main",
+            "head": "a38400d3daf6ea5ec1f76d747dcacfad2a5a810a",
+            "scope": "Existing ReaderStateStore recovery takes the same cross-process lease as Save before inspecting/quarantining damaged files; test ensures a concurrent writer lease prevents destructive recovery. No corpus editorial change.",
+            "ci": [
+              48542157286,
+              48542157404,
+              48542157361,
+              48542157405
+            ],
+            "status": "CORE05 exact CI: 4 PASS, 0 pending, 0 fail",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-M04",
+            "repo": "gs-applabs/OpsisMediaSuite",
+            "branch": "integration/collage-advanced-a3",
+            "head": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+            "scope": "Existing Collage save/print paths snapshot print settings, document key and output edge; refuse changed state after asynchronous encoding before IPC. No second export engine. Strict native audio gate requires real endpoint; no bypass.",
+            "ci": [
+              48542380493,
+              48542380541,
+              48542380595,
+              48542380346,
+              48542380410,
+              48542380326,
+              48542380408,
+              48542380321,
+              48542380391,
+              48542380339,
+              48542380369,
+              48542380384,
+              48542373572
+            ],
+            "status": "Exact CI PASS: 48542380326; 1200-cycle actual soak and final cleanup PASS, 120-cycle also PASS; physical audio still separate",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O04",
+            "module": "explorer.advanced",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "19ca3efc95d581fcbc3d9f9f4e8aa2aa5c408a14",
+            "scope": "Existing Explorer session editor appends a saved session to current review list, preserves order and checked status, deduplicates case-insensitively, rejects invalid local folder syntax and >64 entries before mutation; explicit save or restore remains separate. Three smoke assertions.",
+            "ci": [
+              48543940214,
+              48543940255,
+              48543940282
+            ],
+            "status": "Exact CI PASS: 48543940255, 48543940282, 48543940214",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O04",
+            "module": "widgets.rainmeter-bridge",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "19ca3efc95d581fcbc3d9f9f4e8aa2aa5c408a14",
+            "scope": "Existing Rainmeter data-only constant Calc imports literal user-defined variables through existing expansion allowlist and bounded integer parser. No dynamic evaluation or new engine; smoke assertion.",
+            "ci": [
+              48543940214,
+              48543940255,
+              48543940282
+            ],
+            "status": "Exact CI PASS: 48543940255, 48543940282, 48543940214",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-E02",
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "head": "06f73ba20a60af77916b518547edea66ec953824",
+            "scope": "Existing FEK PDF text cleanup detects Windows-1253 mojibake per page, preserving Unicode already decoded. Regression covers mixed page encodings. No legal rule changes or production source certification.",
+            "ci": [
+              48544078036
+            ],
+            "status": "Exact CI PASS: 48544078036",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-O20",
+            "module": "start.shell-replacement",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+            "scope": "Existing Start Studio and live DesktopLauncher search across application name and folder terms using existing Greek/Greeklish language policy; ranked group matches, alias-only matches retained. No Windows key interception or complete replacement claimed.",
+            "ci": [
+              48549860640,
+              48549860756,
+              48549860775
+            ],
+            "status": "All exact CI PASS: 48549860640, 48549860756, 48549860775",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O05",
+            "module": "theme.gallery-marketplace",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+            "scope": "Resolve selected official compatible theme from one immutable cache snapshot before live verification; concurrent catalog refresh cannot replace selected version or metadata. No new store or auto-apply.",
+            "ci": [
+              48549860640,
+              48549860756,
+              48549860775
+            ],
+            "status": "All exact CI PASS: 48549860640, 48549860756, 48549860775",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O04",
+            "module": "widgets.rainmeter-bridge",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "a8522998797d274fae73d6e31bc284f79cc50ea2",
+            "scope": "Constant integer Calc supports literal prefix/suffix around one %1 placeholder via existing bounded parser, refuses additional/ambiguous numbered tokens and unresolved references. No runtime engine.",
+            "ci": [
+              48549860640,
+              48549860756,
+              48549860775
+            ],
+            "status": "All exact CI PASS: 48549860640, 48549860756, 48549860775",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-N07",
+            "repo": "gs-applabs/OpsisNewsCrawler",
+            "branch": "main",
+            "head": "4c40f1d7a1503ea2d9ff7962aaca1a9f1df36cf6",
+            "scope": "Existing price alert evaluation resolves newest timestamp independent of input order; equal-time conflicting observations cannot fire or rearm; regression test.",
+            "ci": [
+              48550075973,
+              48550075930
+            ],
+            "status": "All exact CI PASS: 48550075973, 48550075930",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-O20",
+            "module": "start.shell-replacement",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+            "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+            "scope": "Existing DesktopLauncher Start folder selector combines exact folder filter, search and pinned filter, no secondary index or new launcher. Windows key remains native.",
+            "ci": [
+              48552683239,
+              48552682836,
+              48552682893
+            ],
+            "status": "Exact CI PASS: 48553039601, 48553039086, 48553039562",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O04",
+            "module": "explorer.advanced",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+            "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+            "scope": "Existing named session editor previews ordered saved contents before overwrite and checks reviewed snapshot under existing SessionGate; stale replacement refused, regression added. Process-local owner only, no claim of cross-process CAS.",
+            "ci": [
+              48552683239,
+              48552682836,
+              48552682893
+            ],
+            "status": "Exact CI PASS: 48553039601, 48553039086, 48553039562",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O05",
+            "module": "theme.gallery-marketplace",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+            "commit": "05703762d3a892276efb76d1d2ac58b087ea3940",
+            "scope": "Existing ThemeBundle rejects ambiguous duplicate JSON before deserialization; idempotent install remains available even at managed receipt quota. No production marketplace release.",
+            "ci": [
+              48552683239,
+              48552682836,
+              48552682893
+            ],
+            "status": "Exact CI PASS: 48553039601, 48553039086, 48553039562",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O04",
+            "module": "widgets.rainmeter-bridge",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
+            "scope": "Existing literal variable allowlist supports X/Y for Shape meters only, using existing native geometry and clipping bounds, regression verifies absolute offset and bounded arithmetic. Mixed arbitrary positioning and runtime expressions unsupported.",
+            "ci": [
+              48553039086,
+              48553039562
+            ],
+            "status": "Exact CI PASS: 48553039601, 48553039086, 48553039562",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-K02",
+            "repo": "gs-applabs/Kombos",
+            "branch": "integration/opsis-wpf061-net11",
+            "head": "33b166dbb0fd93d4541d7aca59996d5ac16568eb",
+            "scope": "Existing gateway rejects unsupported streaming requests and malformed stream flags before selecting any provider; three regression fixtures. Exact build/test pass; installer pending. Wider cross-app permission and provider fallback criterion not closed.",
+            "ci": [
+              48552830026,
+              48552829421
+            ],
+            "status": "Exact CI PASS: 48552830026, 48552829421",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-O05",
+            "module": "theme.gallery-marketplace",
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
+            "scope": "Existing official catalog cache falls back to the existing bounded valid AtomicFile backup for browsing; both invalid expose no entries. Review still checks exact live publisher catalog and asset bytes. Two smoke assertions. No release or offline install bypass.",
+            "ci": [
+              48556164466,
+              48556164521,
+              48556164350
+            ],
+            "status": "Exact CI 3 PASS, 0 FAIL",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-M05",
+            "repo": "gs-applabs/OpsisMediaSuite",
+            "branch": "integration/collage-advanced-a3",
+            "head": "edacb1c42a23fd99a78987729c4a56ffe645a8ba",
+            "scope": "Existing five local BrowserWindows deny renderer navigation, redirects, popups and embedded webviews. Added static regression across all local windows. Full IPC audit remains open. Prior 1200-cycle soak passed; new native strict endpoint blocked.",
+            "ci": [
+              48556010803,
+              48556010653,
+              48556010602,
+              48556010546,
+              48556010539,
+              48556010644,
+              48556010562,
+              48556010794,
+              48556010673,
+              48556010642,
+              48556010651,
+              48556010585,
+              48555995182
+            ],
+            "status": "Exact CI 12 PASS, 1 FAIL; strict Windows audio endpoint unavailable",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-N07",
+            "repo": "gs-applabs/OpsisNewsCrawler",
+            "branch": "main",
+            "head": "93f3043074f4fcc7a8d9acf525625e469e5ecc4b",
+            "scope": "Reject implausibly future-dated prices independently of maximum age, before selecting newest observation; valid current quote not masked, no false rearm. Regression added.",
+            "ci": [
+              48556365106,
+              48556365048
+            ],
+            "status": "Exact CI 1 PASS, 1 FAIL; from-per-user startup handoff failed, repaired exact CORE10 candidate",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-C06",
+            "repo": "gs-applabs/san-shmera",
+            "branch": "release/2.0.0",
+            "head": "d07bdebff95d851bd0d5a432ddf5273a0b2bcb36",
+            "scope": "Existing read-only GEDCOM parser rejects unexpected values on INDI/FAM record headers, two regression cases. No public feed or external data.",
+            "ci": [
+              48555542865
+            ],
+            "status": "Exact CI 1 PASS, 0 FAIL",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS2-E02",
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "head": "706d84f4d8ace07ca05b5afc94e6c98de68c4a4c",
+            "scope": "Existing FEK text cleanup joins apparent split words only, preserves numeric ranges, Unicode minus signs and paragraph boundaries. Regression added. No tax/legal rule changes.",
+            "ci": [
+              48555566623
+            ],
+            "status": "Exact CI 1 PASS, 0 FAIL",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-L12",
+            "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "branch": "main",
+            "head": "24e4861a9950c173f5b300678d3102596d907df6",
+            "scope": "Strict UTF-8 reader profile decoder rejects corrupt bytes rather than replacing them silently; existing valid backup recovery and save preserve original backup. Smoke regression.",
+            "ci": [
+              48555687745
+            ],
+            "status": "Exact CI 1 PASS, 0 FAIL",
+            "progress_credit": 0
+          },
+          {
+            "id": "GS3-L10",
+            "repo": "gs-applabs/HELLENIKA",
+            "branch": "main",
+            "head": "655d15b4fdd4c37cce36bd04575e3dd259f0bce2",
+            "scope": "Existing EPUB book and navigation root declare Greek shell language for assistive readers, preserving per-section text language metadata. Exact WPF regression passed; full production export audit running.",
+            "ci": [
+              48555769013,
+              48555769057,
+              48555769026,
+              48555768957,
+              48555768979
+            ],
+            "status": "Exact CI 5 PASS, 0 FAIL",
+            "progress_credit": 0
+          }
+        ],
+        "open": [
+          "CORE09 26 exact CI launched; latest statuses in candidates; new Media Suite native audio failed at absent Windows render endpoint (job 149185311309), no bypass",
+          "Four core modules remain partial; Marketplace recovery new this pass; prior Start, Explorer and Rainmeter CI passed",
+          "Full live external provider matrix, cross-app feed/permission and physical print/audio/display acceptance open",
+          "Original 104 package definitions unavailable; historical weighted percent unchanged",
+          "Parallel GearWin, UI candidates and Kombos current CI retained; code edits in seven apps, not all active applications"
+        ],
+        "credit": "CORE09: six exact operational criteria; GS2-N05 operational criteria complete (all original dependencies and production acceptance still separate). 69/312 verified, 22.12%; 79/312 verified or implemented. New scoped changes not double counted."
       }
     ],
-    "latest_pass": "CORE-COMPLETION-09",
+    "latest_pass": "CORE-COMPLETION-10",
     "exact_opsis_ci": {
       "head": "a515d4bca16d851160e36c3f569c67b4d09dddd0",
       "runs": [
@@ -7078,45 +7825,96 @@
     "previous_pass_ci": [
       {
         "repo": "gs-applabs/Opsis",
-        "head": "05703762d3a892276efb76d1d2ac58b087ea3940",
+        "head": "957c109d99485d7d2aa5a17b1d73832bb2fe2057",
         "pass": [
-          48552683239,
-          48552682836,
-          48552682893
-        ]
-      },
-      {
-        "repo": "gs-applabs/Opsis",
-        "head": "38572fe6754ae3b0d5ba91aaa880c0a4d58a9b0a",
-        "pass": [
-          48553039601,
-          48553039086,
-          48553039562
-        ]
-      },
-      {
-        "repo": "gs-applabs/Kombos",
-        "head": "33b166dbb0fd93d4541d7aca59996d5ac16568eb",
-        "pass": [
-          48552830026,
-          48552829421
-        ]
+          48556164466,
+          48556164521,
+          48556164350
+        ],
+        "fail": []
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
-        "head": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+        "head": "edacb1c42a23fd99a78987729c4a56ffe645a8ba",
         "pass": [
-          48542380326
+          48556010546,
+          48556010539,
+          48556010803,
+          48556010794,
+          48556010673,
+          48556010642,
+          48556010651,
+          48556010585,
+          48556010562,
+          48556010602,
+          48556010653,
+          48555995182
         ],
-        "note": "1200-cycle actual soak and final cleanup PASS, 120-cycle also PASS; physical audio still separate"
+        "fail": [
+          48556010644
+        ],
+        "note": "strict Windows audio endpoint unavailable"
+      },
+      {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "head": "93f3043074f4fcc7a8d9acf525625e469e5ecc4b",
+        "pass": [
+          48556365106
+        ],
+        "fail": [
+          48556365048
+        ],
+        "note": "from-per-user startup handoff failed, repaired exact CORE10 candidate"
+      },
+      {
+        "repo": "gs-applabs/san-shmera",
+        "head": "d07bdebff95d851bd0d5a432ddf5273a0b2bcb36",
+        "pass": [
+          48555542865
+        ],
+        "fail": []
+      },
+      {
+        "repo": "gs-applabs/EnfiaPro",
+        "head": "706d84f4d8ace07ca05b5afc94e6c98de68c4a4c",
+        "pass": [
+          48555566623
+        ],
+        "fail": []
+      },
+      {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "head": "24e4861a9950c173f5b300678d3102596d907df6",
+        "pass": [
+          48555687745
+        ],
+        "fail": []
+      },
+      {
+        "repo": "gs-applabs/HELLENIKA",
+        "head": "655d15b4fdd4c37cce36bd04575e3dd259f0bce2",
+        "pass": [
+          48555769026,
+          48555768979,
+          48555768957,
+          48555769057,
+          48555769013
+        ],
+        "fail": []
       }
     ],
     "parallel_heads": [
       {
         "repo": "gs-applabs/GearWin",
+        "branch": "dev/gearwin-7.3.0",
+        "head": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+        "status": "frozen acceptance 48533491744 all 9 jobs PASS, including five-hour normal and tray; scoped evidence credited, no release promotion"
+      },
+      {
+        "repo": "gs-applabs/GearWin",
         "branch": "fix/gearwin-7.3-responsiveness",
-        "head": "2cc2d4cab25c92d85ffb59c2fb5ac46917881ee2",
-        "status": "parallel owner preserved"
+        "head": "528bffcba31abc79ca9d932db043d7167ee24855",
+        "status": "parallel performance PASS08 preserved"
       },
       {
         "repo": "gs-applabs/Opsis.UI-public",
@@ -7128,7 +7926,7 @@
         "repo": "gs-applabs/EnfiaPro",
         "branch": "integration/opsis-wpf061-net11",
         "head": "5c3310aea586c3341247d455f585e963bbcc7952",
-        "status": "distinct frozen candidate not changed; FEK fix on main"
+        "status": "distinct frozen candidate not modified"
       }
     ]
   }
