@@ -446,15 +446,15 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "latest_scoped_implementation": {
-        "commit": "663f8500ce4daeb5bd8b456f22503e70d62dcd5c",
-        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
-        "scope": "Existing Explorer editor captures reviewed session before replacement and checks reviewed rename under process-local SessionGate; regression tests. No cross-process CAS claim.",
+        "commit": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+        "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+        "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
         "ci": [
-          48701355767,
-          48701355840,
-          48701355791
+          48748803759,
+          48748803928,
+          48748803966
         ],
-        "verification": "scoped_ci_pass_full_feature_pending",
+        "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
       },
       "core_completion_history": [
@@ -581,6 +581,22 @@
       "recovered_legacy_aliases": [
         "DEV-E03",
         "DEV-E04"
+      ],
+      "rolling_implementation_history": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
+          "ci": [
+            48748803759,
+            48748803928,
+            48748803966
+          ],
+          "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
+          "status": "exact CI in progress",
+          "pass": "ROLLING-GIGA-PASS-08",
+          "progress_credit": 0
+        }
       ]
     },
     {
@@ -2310,20 +2326,17 @@
     ]
   },
   "latest_rolling_implementation": {
-    "id": "GS3-O20",
-    "module": "start.shell-replacement",
     "repo": "gs-applabs/Opsis",
     "branch": "develop/3.6.0.3750",
-    "head": "461abd5bee8d4271161041f6111863e4037885b4",
-    "commit": "461abd5bee8d4271161041f6111863e4037885b4",
-    "scope": "Existing Start Studio pin/unpin current results page, explicit confirmation, canonical shortcut validation, preserve off-page pins and 250 limit, single atomic settings write and three smoke checks. No shell takeover or original whole module credit.",
+    "head": "d9c181c13c7c4b4b9c311e75c3f455ce7a0d5ad8",
     "ci": [
-      48734909328,
-      48734909379,
-      48734909345
+      48748803759,
+      48748803928,
+      48748803966
     ],
-    "status": "exact CI in progress/queued",
-    "pass": "ROLLING-GIGA-PASS-07",
+    "scope": "Explorer Studio capture append (existing capture and merge mechanism), select all/none, preserves unchecked folders, 64-folder quota and reviewed selection; smoke regression. No full native feature closure.",
+    "status": "exact CI in progress",
+    "pass": "ROLLING-GIGA-PASS-08",
     "progress_credit": 0
   }
 }

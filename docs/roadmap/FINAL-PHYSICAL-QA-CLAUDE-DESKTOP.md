@@ -1,0 +1,26 @@
+# Τελική τοπική πιστοποίηση — Claude Desktop
+
+Owner decision 2026-12-11 / ROLLING08: continue implementation; perform physical and local-PC acceptance at final stage, with user's explicit local permission. This file is a handoff, not proof of tests or instruction to run unattended. No physical criterion earns credit until documented. GearWin and Chronikologio remain excluded from this roadmap until explicit resumption. OPSIS 3.0 remains untouched.
+
+## Prerequisites
+
+- Freeze exact final candidates, record repository, branch, full source SHA, CI run IDs, binary/installer SHA256. Use only matching artifacts from successful applicable build, lifecycle and security checks. Never certify a new SHA with old binary results.
+- Use isolated Windows Sandbox for installation and redirected audio smoke, if available. If automated Sandbox startup is not working, record blocker; do not treat an opened Explorer as a successful test. No network or microphone unless specifically required and approved. Do not disable Defender/SmartScreen; use ordinary permissions.
+- Physical device/driver and desktop shell acceptance must also run on the actual Windows session when necessary. Use low safe master volume; preserve and restore user settings, use synthetic fixture only, no personal file capture or automatic uploads.
+
+## Media Suite
+
+- Existing authoritative procedure: [PHYSICAL-AUDIO-ACCEPTANCE-EL.md](https://github.com/gs-applabs/OpsisMediaSuite/blob/integration/collage-advanced-a3/docs/PHYSICAL-AUDIO-ACCEPTANCE-EL.md).
+- Existing strict command: installed resources/native-player/Opsis.NativePlayer.exe --audio-endpoints, then --selftest-audio-control <approved fixture> --audio-output auto; repeat mmdevice, directsound and waveout if available, capture stdout JSON and exit status; no dummy endpoint. A valid readback is not proof of audible sound. Record actual acoustic confirmation separately. No microphone recording required.
+- Chromium, embedded and external LibVLC, track change, volume, mute/unmute, initial mute during handoff, seek/pause, device switch and FxSound only if already installed. No added driver. Save each backend outcome independently.
+- Creative output: actual photo and collage export and print layout/print acceptance, with test media only. Report exact scope and printer availability. Physical print requires permission and a test page; no output if not authorized.
+
+## OPSIS 3750 and other active candidates
+
+- Validate physical display/DPI/theme transitions, multiple monitors if available, actual Explorer and taskbar handoff, native Start fallback, recovery on Explorer restart, tray and real long-running resource measurements. Use existing recovery procedures; do not test unsafe unsupported shell takeover.
+- Kombos: real global hotkey conflict, Anywhere visibility, close/host shutdown, explicit permission and real cross-app fallback. NewsCrawler: actual provider coverage and cadence/cancellation where service access is authorized. No new paid external service calls without permission.
+- Review installer lifecycle on exact build, distribution acceptance, security and all remaining criteria marked blocked/unassessed in authoritative R3-ACCELERATION-CRITERIA.json. Do not close original packages from scoped CI alone.
+
+## Evidence contract
+
+Per criterion: repository + exact SHA, artifact SHA256, environment, test steps, observed output and PASS / FAIL / BLOCKED / NOT TESTED. Record device type rather than personal device name, no secrets. Attach local logs only after review. Explicitly identify Sandbox redirection vs physical host. Keep failed tests and blockers visible. Update central ledger once, after evidence is reviewed; no duplicate credits and no automatic publication.
