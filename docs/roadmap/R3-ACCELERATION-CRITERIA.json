@@ -63,8 +63,8 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 205,
-    "verified": 94,
+    "unassessed": 204,
+    "verified": 95,
     "implemented": 13
   },
   "packages": [
@@ -386,7 +386,7 @@
             48714164806,
             48714164821
           ],
-          "note": "ROLLING03: Existing MSBuild pin retained; release and installer e2e now verify published/installed Opsis.UI.Wpf.dll exact SHA256 and assembly identity against existing manifest. No new CI result yet. ROLLING04 exact installer build failed with PowerShell parser error due to source transformation interpreting regex $ anchor as replacement suffix. Both scripts reconstructed from prior baseline preserving literal anchor and all digest checks; exact new CI pending.",
+          "note": "ROLLING03: Existing MSBuild pin retained; release and installer e2e now verify published/installed Opsis.UI.Wpf.dll exact SHA256 and assembly identity against existing manifest. No new CI result yet. ROLLING04 exact installer build failed with PowerShell parser error due to source transformation interpreting regex $ anchor as replacement suffix. Both scripts reconstructed from prior baseline preserving literal anchor and all digest checks; exact new CI pending. ROLLING05 corrected 360daee build/tests PASS; installed DLL gate pending.",
           "assessed_in": "ROLLING03",
           "evidence_kind": "scoped_current_implementation"
         },
@@ -1957,7 +1957,8 @@
         {
           "id": "GS2-N01.3",
           "title": "Pass exact current provider integration matrix",
-          "state": "unassessed"
+          "state": "unassessed",
+          "note": "Exact a322d93 build/tests 841 core +112 plugin, full installer matrix 48708791024 PASS. Live external providers unproved; previously credited host/standalone evidence not recounted."
         }
       ]
     },
@@ -2903,7 +2904,15 @@
         {
           "id": "GS2-L04.1",
           "title": "Verify translation and illustration integration tools",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "327f5805fce76cc6701f2c026a81347360cac453",
+          "runs": [
+            48713019121
+          ],
+          "note": "ROLLING05 exact editorial-contracts job 149740718819: inspected separate test_incremental_recovery.py invoking apply_translation_queue.apply (incremental equivalence, source digest rejection, incomplete state, wrong parent, isolation), and test_staged_interior.py invoking integrate_staged_interior.verify_inserted/verify_transfer (correct insertion, changed anchor, tampered asset, held job, missing result, traversal). All passed. Scoped integration-tool tests with synthetic fixtures, distinct from WPF reader acceptance; no approval or real corpus materialization.",
+          "assessed_in": "ROLLING05",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-L04.2",
@@ -2966,7 +2975,7 @@
           "id": "GS2-L06.2",
           "title": "Implement confirmed reader gaps using existing WPF owner",
           "state": "unassessed",
-          "note": "ROLLING04 collection rename and independent duplicate implemented in existing reader state and UI; exact original requirement remains open."
+          "note": "ROLLING04 collection rename and independent duplicate implemented in existing reader state and UI; exact original requirement remains open. ROLLING04 exact HELLENIKA 6aab587 four CI PASS. Original full scope unrecovered."
         },
         {
           "id": "GS2-L06.3",
@@ -4482,7 +4491,7 @@
           "id": "GS3-E07.2",
           "title": "Implement only legally validated rules and UI",
           "state": "unassessed",
-          "note": "ROLLING04 adds read-only comparison of local yearly E9 snapshots using unique ATAK, ambiguous rows reviewed separately, no tax calculation rule changes; original approved calculation extension scope remains open."
+          "note": "ROLLING04 adds read-only comparison of local yearly E9 snapshots using unique ATAK, ambiguous rows reviewed separately, no tax calculation rule changes; original approved calculation extension scope remains open. Exact 8b746d9 CI 48713574009 879/879 PASS, annual comparison, not tax calculation extension."
         },
         {
           "id": "GS3-E07.3",
@@ -4697,8 +4706,8 @@
     },
     "Pagkosmia-Logotechnia-App": {
       "total": 21,
-      "unassessed": 19,
-      "verified": 2,
+      "unassessed": 18,
+      "verified": 3,
       "implemented": 0
     },
     "Opsis.UI-public": {
@@ -5369,12 +5378,12 @@
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "e18db8f4bf89267c0193d03b115fd43404d86059",
-        "status": "48711391369:success; 48711391416:success; 48711391700:success",
+        "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
+        "status": "ROLLING05 source committed; exact new CI not certified",
         "ci": [
-          48711391369,
-          48711391416,
-          48711391700
+          48715509821,
+          48715509844,
+          48715509847
         ]
       },
       {
@@ -5421,12 +5430,9 @@
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "branch": "main",
-        "head": "a322d93f2523fa61e0db495b308589acc47116ce",
-        "status": "48708791044:success; 48708791024:success",
-        "ci": [
-          48708791044,
-          48708791024
-        ]
+        "head": "f2a98d97b040f7804a875ebd24baeff921359d91",
+        "status": "ROLLING05 source committed; exact new CI not certified",
+        "ci": []
       },
       {
         "repo": "gs-applabs/san-shmera",
@@ -5472,11 +5478,9 @@
       {
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
         "branch": "main",
-        "head": "327f5805fce76cc6701f2c026a81347360cac453",
-        "status": "48713019121:queued",
-        "ci": [
-          48713019121
-        ]
+        "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
+        "status": "ROLLING05 source committed; exact new CI not certified",
+        "ci": []
       }
     ],
     "changes": [
@@ -8764,9 +8768,9 @@
       ]
     },
     "rolling_giga_pass": {
-      "pass": "ROLLING-GIGA-PASS-04",
+      "pass": "ROLLING-GIGA-PASS-05",
       "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-      "scope": "Functional additions on available active branches; check prior outstanding candidates and preserve running CI; owner pause directive applied.",
+      "scope": "Eight registered active candidate branches checked; owner pauses retained; OPSIS 3.0 untouched.",
       "paused": {
         "effective": "ROLLING-GIGA-PASS-04",
         "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
@@ -8804,375 +8808,123 @@
         ]
       },
       "verified_criteria": [
-        "GS2-O02.2",
-        "GS2-O02.3"
+        "GS2-L04.1"
       ],
       "changes": [
         {
-          "repo": "gs-applabs/EnfiaPro",
-          "name": "EnfiaPro",
-          "branch": "main",
-          "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
-          "runs": [
-            {
-              "id": 48713574009,
-              "name": "ci",
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "ci": [
-            48713574009
-          ],
-          "scope": "Read-only comparison of local E9 declarations by unique ATAK and exported row fields, flag ambiguous and missing identities, summary, read-only UI with target year picker, clipboard and explicit TXT export; three regression tests; not tax advice or filing."
-        },
-        {
-          "repo": "gs-applabs/HELLENIKA",
-          "name": "HELLENIKA",
-          "branch": "main",
-          "head": "6aab587535043745aae340b2bb347c2bfd484976",
-          "runs": [
-            {
-              "id": 48713736787,
-              "name": "Export standalone source snapshot",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48713736766,
-              "name": "Hellenika WPF .NET 11 Windows CI",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48713736989,
-              "name": "Hellenika 1.1.2 BETA installer CI",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48713736791,
-              "name": "Hellenika real offline translations and installer",
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "ci": [
-            48713736787,
-            48713736766,
-            48713736989,
-            48713736791
-          ],
-          "scope": "Rename and independent duplication of personal collections through existing WPF view and state store, preserve selected collection filter, regression for persistence and independent membership."
-        },
-        {
-          "repo": "gs-applabs/Kombos",
-          "name": "Kombos",
-          "branch": "integration/opsis-wpf061-net11",
-          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
-          "runs": [
-            {
-              "id": 48714164806,
-              "name": "Windows build and tests",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48714164821,
-              "name": "installer-e2e",
-              "status": "queued",
-              "conclusion": null
-            }
-          ],
-          "ci": [
-            48714164806,
-            48714164821
-          ],
-          "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
-          "failed_prior_run": 48712811147,
-          "failed_job": 149740035028
-        }
-      ],
-      "snapshots": [
-        {
           "repo": "gs-applabs/Opsis",
-          "name": "Opsis",
           "branch": "develop/3.6.0.3750",
-          "head": "e18db8f4bf89267c0193d03b115fd43404d86059",
-          "runs": [
-            {
-              "id": 48711391369,
-              "name": "OPSIS 3750 actual installer upgrade acceptance",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48711391416,
-              "name": "OPSIS 3750 core foundation (development only)",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48711391700,
-              "name": "Opsis RC plugin compatibility",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
+          "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
           "ci": [
-            48711391369,
-            48711391416,
-            48711391700
-          ]
-        },
-        {
-          "repo": "gs-applabs/OpsisMediaSuite",
-          "name": "OpsisMediaSuite",
-          "branch": "integration/collage-advanced-a3",
-          "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
-          "runs": [
-            {
-              "id": 48707955473,
-              "name": "Installer lifecycle CI (test only)",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48707955499,
-              "name": "Hour-long resource soak (test only)",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48707955623,
-              "name": "Opsis plugin build and contract CI",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48707955679,
-              "name": "Native playback host CI",
-              "status": "completed",
-              "conclusion": "failure"
-            },
-            {
-              "id": 48707955626,
-              "name": "Experimental AudioWorklet DSP CI",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48707955593,
-              "name": "OPSIS Audio DSP CI",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48707955488,
-              "name": "Public subtitle HTTPS and renderer CI",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48707955550,
-              "name": "R16.9 dependency security resolution (test only)",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48707955526,
-              "name": "K-Lite Mega isolated codec CI",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48707955471,
-              "name": "Packaged native candidate (test only)",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48707955585,
-              "name": "Real subtitle RAR CI",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48707955535,
-              "name": "CI",
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 48707950399,
-              "name": "CI",
-              "status": "completed",
-              "conclusion": "success"
-            }
+            48715509821,
+            48715509844,
+            48715509847
           ],
-          "ci": [
-            48707955473,
-            48707955499,
-            48707955623,
-            48707955679,
-            48707955626,
-            48707955593,
-            48707955488,
-            48707955550,
-            48707955526,
-            48707955471,
-            48707955585,
-            48707955535,
-            48707950399
-          ]
+          "scope": "Start Studio group filter and 150-item pages across full bounded index, visible pin reorder, existing scan and launch owner; tests pending."
         },
         {
           "repo": "gs-applabs/OpsisNewsCrawler",
-          "name": "OpsisNewsCrawler",
           "branch": "main",
-          "head": "a322d93f2523fa61e0db495b308589acc47116ce",
-          "runs": [
-            {
-              "id": 48708791044,
-              "name": "Windows build and tests",
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 48708791024,
-              "name": "installer-e2e",
-              "status": "completed",
-              "conclusion": "success"
-            }
+          "head": "f2a98d97b040f7804a875ebd24baeff921359d91",
+          "commits": [
+            "5dad7eda8d06ec5219be7fa5957beacd19460a10",
+            "f2a98d97b040f7804a875ebd24baeff921359d91"
           ],
-          "ci": [
-            48708791044,
-            48708791024
-          ]
-        },
-        {
-          "repo": "gs-applabs/Kombos",
-          "name": "Kombos",
-          "branch": "integration/opsis-wpf061-net11",
-          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
-          "runs": [
-            {
-              "id": 48714164806,
-              "name": "Windows build and tests",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48714164821,
-              "name": "installer-e2e",
-              "status": "queued",
-              "conclusion": null
-            }
-          ],
-          "ci": [
-            48714164806,
-            48714164821
-          ],
-          "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
-          "failed_prior_run": 48712811147,
-          "failed_job": 149740035028
-        },
-        {
-          "repo": "gs-applabs/EnfiaPro",
-          "name": "EnfiaPro",
-          "branch": "main",
-          "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
-          "runs": [
-            {
-              "id": 48713574009,
-              "name": "ci",
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "ci": [
-            48713574009
-          ]
+          "scope": "ReadLater multi-word title/source/URL search, chronological/source sort, visible-only check actions and selected web link clipboard. Initial build succeeded; 842/843 tests, query matched two items, fixture corrected; new exact CI not retrieved. Old installer queued when repaired."
         },
         {
           "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-          "name": "Pagkosmia-Logotechnia-App",
           "branch": "main",
-          "head": "327f5805fce76cc6701f2c026a81347360cac453",
+          "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
+          "scope": "Shared reader results filter by title, author or excerpt, open and selected result copy, keyboard Down/Enter, counts and smoke regression; exact CI not retrieved."
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "head": "e18db8f4bf89267c0193d03b115fd43404d86059",
           "runs": [
-            {
-              "id": 48713019121,
-              "name": "PGK WPF .NET 11 Windows CI",
-              "status": "queued",
-              "conclusion": null
-            }
+            48711391369,
+            48711391416,
+            48711391700
           ],
-          "ci": [
-            48713019121
-          ]
+          "status": "3/3 success"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "a322d93f2523fa61e0db495b308589acc47116ce",
+          "runs": [
+            48708791044,
+            48708791024
+          ],
+          "status": "2/2 success; 953 tests"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "5dad7eda8d06ec5219be7fa5957beacd19460a10",
+          "runs": [
+            48715593900,
+            48715593987
+          ],
+          "status": "842/843, installer queued before fixture repair"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+          "status": "last snapshot 10 success, 2 in progress, 1 failure (physical audio endpoint)"
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+          "runs": [
+            48714164806,
+            48714164821
+          ],
+          "status": "build PASS, installer queued"
+        },
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+          "runs": [
+            48713574009
+          ],
+          "status": "879/879 PASS"
         },
         {
           "repo": "gs-applabs/HELLENIKA",
-          "name": "HELLENIKA",
-          "branch": "main",
           "head": "6aab587535043745aae340b2bb347c2bfd484976",
           "runs": [
-            {
-              "id": 48713736787,
-              "name": "Export standalone source snapshot",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48713736766,
-              "name": "Hellenika WPF .NET 11 Windows CI",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48713736989,
-              "name": "Hellenika 1.1.2 BETA installer CI",
-              "status": "queued",
-              "conclusion": null
-            },
-            {
-              "id": 48713736791,
-              "name": "Hellenika real offline translations and installer",
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "ci": [
             48713736787,
+            48713736791,
             48713736766,
-            48713736989,
-            48713736791
-          ]
+            48713736989
+          ],
+          "status": "4/4 PASS; real corpus 4067 works; no new accessibility/philological claim"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "head": "327f5805fce76cc6701f2c026a81347360cac453",
+          "runs": [
+            48713019121
+          ],
+          "status": "3/3 jobs PASS; synthetic reader"
         },
         {
           "repo": "gs-applabs/Opsis.UI-public",
-          "name": "Opsis.UI-public",
-          "branch": "candidate/wpf-0.6.1-net11",
           "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
           "runs": [
-            {
-              "id": 48530352569,
-              "name": "WPF 0.6.1 frozen DLL certification on current public applications",
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
-          "ci": [
             48530352569
-          ]
+          ],
+          "status": "success"
         }
       ],
       "open": [
-        "New functional commits pending exact CI unless snapshot shows success; no new implementation credit for unrecovered original scope.",
-        "Opsis plugin compatibility still pending at initial snapshot; physical acceptance open.",
-        "Media Suite physical render endpoint and installer/soak remaining; no bypass.",
-        "GearWin and Chronikologio suspended until explicit owner instruction; retain full historical denominator.",
-        "No exhaustive private producer or historical CI check; original full packages not recovered."
+        "35% threshold 110/312 not attained.",
+        "New functional commits pending exact acceptance.",
+        "Media Suite physical render endpoint unavailable; two CI ongoing at last snapshot.",
+        "Kombos installed pin gate pending.",
+        "Private producer not separately audited; original package scopes unavailable; no full original package closure.",
+        "No work or monitoring for paused applications."
       ]
     }
   },
@@ -11780,12 +11532,172 @@
         "GearWin and Chronikologio suspended until explicit owner instruction; retain full historical denominator.",
         "No exhaustive private producer or historical CI check; original full packages not recovered."
       ]
+    },
+    {
+      "pass": "ROLLING-GIGA-PASS-05",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Eight registered active candidate branches checked; owner pauses retained; OPSIS 3.0 untouched.",
+      "paused": {
+        "effective": "ROLLING-GIGA-PASS-04",
+        "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
+        "repos": [
+          "gs-applabs/GearWin",
+          "gs-applabs/san-shmera"
+        ],
+        "last_observed": [
+          {
+            "repo": "gs-applabs/GearWin",
+            "branch": "fix/gearwin-7.3-responsiveness",
+            "head": "0306dffab0c1302ae0feb2957af7dd8b815b1daf",
+            "ci": [
+              48713634279,
+              48713634287
+            ],
+            "status": "queued at last user-requested check",
+            "other_heads": {
+              "development": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+              "visual_performance": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
+              "board_scan": "efee075febebd2b708ea8e5e7dc4ed2e9a968618"
+            },
+            "note": "PASS20 follow-through; 7.3 independent roadmap denominator not confirmed; prior public 7.1.0.2 preserved."
+          },
+          {
+            "repo": "gs-applabs/san-shmera",
+            "branch": "release/2.0.0",
+            "head": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
+            "ci": [
+              48701562607
+            ],
+            "status": "success; 559/559; draft v2.0.0 with existing assets; public v1.2.1 unchanged",
+            "note": "Build file version 2.0.0.4 per draft metadata; distribution, rights and physical acceptance not certified."
+          }
+        ]
+      },
+      "verified_criteria": [
+        "GS2-L04.1"
+      ],
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
+          "ci": [
+            48715509821,
+            48715509844,
+            48715509847
+          ],
+          "scope": "Start Studio group filter and 150-item pages across full bounded index, visible pin reorder, existing scan and launch owner; tests pending."
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "branch": "main",
+          "head": "f2a98d97b040f7804a875ebd24baeff921359d91",
+          "commits": [
+            "5dad7eda8d06ec5219be7fa5957beacd19460a10",
+            "f2a98d97b040f7804a875ebd24baeff921359d91"
+          ],
+          "scope": "ReadLater multi-word title/source/URL search, chronological/source sort, visible-only check actions and selected web link clipboard. Initial build succeeded; 842/843 tests, query matched two items, fixture corrected; new exact CI not retrieved. Old installer queued when repaired."
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "branch": "main",
+          "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
+          "scope": "Shared reader results filter by title, author or excerpt, open and selected result copy, keyboard Down/Enter, counts and smoke regression; exact CI not retrieved."
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "head": "e18db8f4bf89267c0193d03b115fd43404d86059",
+          "runs": [
+            48711391369,
+            48711391416,
+            48711391700
+          ],
+          "status": "3/3 success"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "a322d93f2523fa61e0db495b308589acc47116ce",
+          "runs": [
+            48708791044,
+            48708791024
+          ],
+          "status": "2/2 success; 953 tests"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "5dad7eda8d06ec5219be7fa5957beacd19460a10",
+          "runs": [
+            48715593900,
+            48715593987
+          ],
+          "status": "842/843, installer queued before fixture repair"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+          "status": "last snapshot 10 success, 2 in progress, 1 failure (physical audio endpoint)"
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+          "runs": [
+            48714164806,
+            48714164821
+          ],
+          "status": "build PASS, installer queued"
+        },
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+          "runs": [
+            48713574009
+          ],
+          "status": "879/879 PASS"
+        },
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "head": "6aab587535043745aae340b2bb347c2bfd484976",
+          "runs": [
+            48713736787,
+            48713736791,
+            48713736766,
+            48713736989
+          ],
+          "status": "4/4 PASS; real corpus 4067 works; no new accessibility/philological claim"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "head": "327f5805fce76cc6701f2c026a81347360cac453",
+          "runs": [
+            48713019121
+          ],
+          "status": "3/3 jobs PASS; synthetic reader"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+          "runs": [
+            48530352569
+          ],
+          "status": "success"
+        }
+      ],
+      "open": [
+        "35% threshold 110/312 not attained.",
+        "New functional commits pending exact acceptance.",
+        "Media Suite physical render endpoint unavailable; two CI ongoing at last snapshot.",
+        "Kombos installed pin gate pending.",
+        "Private producer not separately audited; original package scopes unavailable; no full original package closure.",
+        "No work or monitoring for paused applications."
+      ]
     }
   ],
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-04",
+    "pass": "ROLLING-GIGA-PASS-05",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Functional additions on available active branches; check prior outstanding candidates and preserve running CI; owner pause directive applied.",
+    "scope": "Eight registered active candidate branches checked; owner pauses retained; OPSIS 3.0 untouched.",
     "paused": {
       "effective": "ROLLING-GIGA-PASS-04",
       "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
@@ -11823,375 +11735,123 @@
       ]
     },
     "verified_criteria": [
-      "GS2-O02.2",
-      "GS2-O02.3"
+      "GS2-L04.1"
     ],
     "changes": [
       {
-        "repo": "gs-applabs/EnfiaPro",
-        "name": "EnfiaPro",
-        "branch": "main",
-        "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
-        "runs": [
-          {
-            "id": 48713574009,
-            "name": "ci",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ],
-        "ci": [
-          48713574009
-        ],
-        "scope": "Read-only comparison of local E9 declarations by unique ATAK and exported row fields, flag ambiguous and missing identities, summary, read-only UI with target year picker, clipboard and explicit TXT export; three regression tests; not tax advice or filing."
-      },
-      {
-        "repo": "gs-applabs/HELLENIKA",
-        "name": "HELLENIKA",
-        "branch": "main",
-        "head": "6aab587535043745aae340b2bb347c2bfd484976",
-        "runs": [
-          {
-            "id": 48713736787,
-            "name": "Export standalone source snapshot",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48713736766,
-            "name": "Hellenika WPF .NET 11 Windows CI",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48713736989,
-            "name": "Hellenika 1.1.2 BETA installer CI",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48713736791,
-            "name": "Hellenika real offline translations and installer",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ],
-        "ci": [
-          48713736787,
-          48713736766,
-          48713736989,
-          48713736791
-        ],
-        "scope": "Rename and independent duplication of personal collections through existing WPF view and state store, preserve selected collection filter, regression for persistence and independent membership."
-      },
-      {
-        "repo": "gs-applabs/Kombos",
-        "name": "Kombos",
-        "branch": "integration/opsis-wpf061-net11",
-        "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
-        "runs": [
-          {
-            "id": 48714164806,
-            "name": "Windows build and tests",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48714164821,
-            "name": "installer-e2e",
-            "status": "queued",
-            "conclusion": null
-          }
-        ],
-        "ci": [
-          48714164806,
-          48714164821
-        ],
-        "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
-        "failed_prior_run": 48712811147,
-        "failed_job": 149740035028
-      }
-    ],
-    "snapshots": [
-      {
         "repo": "gs-applabs/Opsis",
-        "name": "Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "e18db8f4bf89267c0193d03b115fd43404d86059",
-        "runs": [
-          {
-            "id": 48711391369,
-            "name": "OPSIS 3750 actual installer upgrade acceptance",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48711391416,
-            "name": "OPSIS 3750 core foundation (development only)",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48711391700,
-            "name": "Opsis RC plugin compatibility",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
+        "head": "caec6bd2bdfc56182d30c3031402ade749a1e5c8",
         "ci": [
-          48711391369,
-          48711391416,
-          48711391700
-        ]
-      },
-      {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "name": "OpsisMediaSuite",
-        "branch": "integration/collage-advanced-a3",
-        "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
-        "runs": [
-          {
-            "id": 48707955473,
-            "name": "Installer lifecycle CI (test only)",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48707955499,
-            "name": "Hour-long resource soak (test only)",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48707955623,
-            "name": "Opsis plugin build and contract CI",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48707955679,
-            "name": "Native playback host CI",
-            "status": "completed",
-            "conclusion": "failure"
-          },
-          {
-            "id": 48707955626,
-            "name": "Experimental AudioWorklet DSP CI",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48707955593,
-            "name": "OPSIS Audio DSP CI",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48707955488,
-            "name": "Public subtitle HTTPS and renderer CI",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48707955550,
-            "name": "R16.9 dependency security resolution (test only)",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48707955526,
-            "name": "K-Lite Mega isolated codec CI",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48707955471,
-            "name": "Packaged native candidate (test only)",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48707955585,
-            "name": "Real subtitle RAR CI",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48707955535,
-            "name": "CI",
-            "status": "in_progress",
-            "conclusion": null
-          },
-          {
-            "id": 48707950399,
-            "name": "CI",
-            "status": "completed",
-            "conclusion": "success"
-          }
+          48715509821,
+          48715509844,
+          48715509847
         ],
-        "ci": [
-          48707955473,
-          48707955499,
-          48707955623,
-          48707955679,
-          48707955626,
-          48707955593,
-          48707955488,
-          48707955550,
-          48707955526,
-          48707955471,
-          48707955585,
-          48707955535,
-          48707950399
-        ]
+        "scope": "Start Studio group filter and 150-item pages across full bounded index, visible pin reorder, existing scan and launch owner; tests pending."
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
-        "name": "OpsisNewsCrawler",
         "branch": "main",
-        "head": "a322d93f2523fa61e0db495b308589acc47116ce",
-        "runs": [
-          {
-            "id": 48708791044,
-            "name": "Windows build and tests",
-            "status": "completed",
-            "conclusion": "success"
-          },
-          {
-            "id": 48708791024,
-            "name": "installer-e2e",
-            "status": "completed",
-            "conclusion": "success"
-          }
+        "head": "f2a98d97b040f7804a875ebd24baeff921359d91",
+        "commits": [
+          "5dad7eda8d06ec5219be7fa5957beacd19460a10",
+          "f2a98d97b040f7804a875ebd24baeff921359d91"
         ],
-        "ci": [
-          48708791044,
-          48708791024
-        ]
-      },
-      {
-        "repo": "gs-applabs/Kombos",
-        "name": "Kombos",
-        "branch": "integration/opsis-wpf061-net11",
-        "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
-        "runs": [
-          {
-            "id": 48714164806,
-            "name": "Windows build and tests",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48714164821,
-            "name": "installer-e2e",
-            "status": "queued",
-            "conclusion": null
-          }
-        ],
-        "ci": [
-          48714164806,
-          48714164821
-        ],
-        "scope": "Correct PowerShell parser regression in both scripts by preserving literal regex anchor; remove duplicated suffix from prior source transformation; keep published/installed SHA and identity gates.",
-        "failed_prior_run": 48712811147,
-        "failed_job": 149740035028
-      },
-      {
-        "repo": "gs-applabs/EnfiaPro",
-        "name": "EnfiaPro",
-        "branch": "main",
-        "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
-        "runs": [
-          {
-            "id": 48713574009,
-            "name": "ci",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ],
-        "ci": [
-          48713574009
-        ]
+        "scope": "ReadLater multi-word title/source/URL search, chronological/source sort, visible-only check actions and selected web link clipboard. Initial build succeeded; 842/843 tests, query matched two items, fixture corrected; new exact CI not retrieved. Old installer queued when repaired."
       },
       {
         "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "name": "Pagkosmia-Logotechnia-App",
         "branch": "main",
-        "head": "327f5805fce76cc6701f2c026a81347360cac453",
+        "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
+        "scope": "Shared reader results filter by title, author or excerpt, open and selected result copy, keyboard Down/Enter, counts and smoke regression; exact CI not retrieved."
+      }
+    ],
+    "ci_evidence": [
+      {
+        "repo": "gs-applabs/Opsis",
+        "head": "e18db8f4bf89267c0193d03b115fd43404d86059",
         "runs": [
-          {
-            "id": 48713019121,
-            "name": "PGK WPF .NET 11 Windows CI",
-            "status": "queued",
-            "conclusion": null
-          }
+          48711391369,
+          48711391416,
+          48711391700
         ],
-        "ci": [
-          48713019121
-        ]
+        "status": "3/3 success"
+      },
+      {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "head": "a322d93f2523fa61e0db495b308589acc47116ce",
+        "runs": [
+          48708791044,
+          48708791024
+        ],
+        "status": "2/2 success; 953 tests"
+      },
+      {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "head": "5dad7eda8d06ec5219be7fa5957beacd19460a10",
+        "runs": [
+          48715593900,
+          48715593987
+        ],
+        "status": "842/843, installer queued before fixture repair"
+      },
+      {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+        "status": "last snapshot 10 success, 2 in progress, 1 failure (physical audio endpoint)"
+      },
+      {
+        "repo": "gs-applabs/Kombos",
+        "head": "360daee697cb1a5713c94cd63c13c3259d65322e",
+        "runs": [
+          48714164806,
+          48714164821
+        ],
+        "status": "build PASS, installer queued"
+      },
+      {
+        "repo": "gs-applabs/EnfiaPro",
+        "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+        "runs": [
+          48713574009
+        ],
+        "status": "879/879 PASS"
       },
       {
         "repo": "gs-applabs/HELLENIKA",
-        "name": "HELLENIKA",
-        "branch": "main",
         "head": "6aab587535043745aae340b2bb347c2bfd484976",
         "runs": [
-          {
-            "id": 48713736787,
-            "name": "Export standalone source snapshot",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48713736766,
-            "name": "Hellenika WPF .NET 11 Windows CI",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48713736989,
-            "name": "Hellenika 1.1.2 BETA installer CI",
-            "status": "queued",
-            "conclusion": null
-          },
-          {
-            "id": 48713736791,
-            "name": "Hellenika real offline translations and installer",
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ],
-        "ci": [
           48713736787,
+          48713736791,
           48713736766,
-          48713736989,
-          48713736791
-        ]
+          48713736989
+        ],
+        "status": "4/4 PASS; real corpus 4067 works; no new accessibility/philological claim"
+      },
+      {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "head": "327f5805fce76cc6701f2c026a81347360cac453",
+        "runs": [
+          48713019121
+        ],
+        "status": "3/3 jobs PASS; synthetic reader"
       },
       {
         "repo": "gs-applabs/Opsis.UI-public",
-        "name": "Opsis.UI-public",
-        "branch": "candidate/wpf-0.6.1-net11",
         "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
         "runs": [
-          {
-            "id": 48530352569,
-            "name": "WPF 0.6.1 frozen DLL certification on current public applications",
-            "status": "completed",
-            "conclusion": "success"
-          }
-        ],
-        "ci": [
           48530352569
-        ]
+        ],
+        "status": "success"
       }
     ],
     "open": [
-      "New functional commits pending exact CI unless snapshot shows success; no new implementation credit for unrecovered original scope.",
-      "Opsis plugin compatibility still pending at initial snapshot; physical acceptance open.",
-      "Media Suite physical render endpoint and installer/soak remaining; no bypass.",
-      "GearWin and Chronikologio suspended until explicit owner instruction; retain full historical denominator.",
-      "No exhaustive private producer or historical CI check; original full packages not recovered."
+      "35% threshold 110/312 not attained.",
+      "New functional commits pending exact acceptance.",
+      "Media Suite physical render endpoint unavailable; two CI ongoing at last snapshot.",
+      "Kombos installed pin gate pending.",
+      "Private producer not separately audited; original package scopes unavailable; no full original package closure.",
+      "No work or monitoring for paused applications."
     ]
   }
 }
