@@ -2504,9 +2504,9 @@
   "acceleration": {
     "ledger": "docs/roadmap/R3-ACCELERATION-CRITERIA.json",
     "counts": {
-      "unassessed": 212,
+      "unassessed": 210,
       "verified": 87,
-      "implemented": 13
+      "implemented": 15
     },
     "criterion_count": 312,
     "original_scope_recovered": false,
@@ -2539,9 +2539,9 @@
       },
       "EnfiaPro": {
         "total": 24,
-        "unassessed": 18,
+        "unassessed": 16,
         "verified": 6,
-        "implemented": 0
+        "implemented": 2
       },
       "Pagkosmia-Logotechnia-App": {
         "total": 21,
@@ -3005,6 +3005,18 @@
       ],
       "current_ci": [
         {
+          "id": 48707955473,
+          "name": "Installer lifecycle CI (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955626,
+          "name": "Experimental AudioWorklet DSP CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
           "id": 48707955585,
           "name": "Real subtitle RAR CI",
           "status": "queued",
@@ -3029,24 +3041,6 @@
           "conclusion": null
         },
         {
-          "id": 48707955488,
-          "name": "Public subtitle HTTPS and renderer CI",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48707955593,
-          "name": "OPSIS Audio DSP CI",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
-          "id": 48707955623,
-          "name": "Opsis plugin build and contract CI",
-          "status": "queued",
-          "conclusion": null
-        },
-        {
           "id": 48707955471,
           "name": "Packaged native candidate (test only)",
           "status": "queued",
@@ -3065,16 +3059,22 @@
           "conclusion": null
         },
         {
-          "id": 48707955473,
-          "name": "Installer lifecycle CI (test only)",
-          "status": "queued",
-          "conclusion": null
+          "id": 48707955623,
+          "name": "Opsis plugin build and contract CI",
+          "status": "completed",
+          "conclusion": "success"
         },
         {
-          "id": 48707955626,
-          "name": "Experimental AudioWorklet DSP CI",
-          "status": "queued",
-          "conclusion": null
+          "id": 48707955593,
+          "name": "OPSIS Audio DSP CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48707955488,
+          "name": "Public subtitle HTTPS and renderer CI",
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 48707950399,
@@ -3105,6 +3105,229 @@
         "Strict physical audio output and physical printer/creative acceptance",
         "New renderer interactions require full exact CI; further creative functionality remains open",
         "No production release or OPSIS 3.0 changes"
+      ]
+    },
+    "rolling_giga_pass": {
+      "pass": "ROLLING-GIGA-PASS-01",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "changes": [
+        {
+          "name": "OpsisNewsCrawler",
+          "branch": "main",
+          "head": "a322d93f2523fa61e0db495b308589acc47116ce",
+          "prior": "d68ddbf74f1948ec5462450bb0f6ce1f196f4619",
+          "prior_ci": [
+            48701507542,
+            48701507583
+          ],
+          "scope": "Reject unusable forecast observation categories and bound parser to requested 12-hour horizon; regression fixture; actual retry cadence/live provider acceptance remains open.",
+          "criteria": [
+            "GS3-N07.2"
+          ],
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "ci": [
+            48708791044,
+            48708791024
+          ],
+          "runs": [
+            {
+              "id": 48708791044,
+              "name": "Windows build and tests",
+              "status": "queued",
+              "conclusion": null
+            },
+            {
+              "id": 48708791024,
+              "name": "installer-e2e",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ]
+        },
+        {
+          "name": "Kombos",
+          "branch": "integration/opsis-wpf061-net11",
+          "head": "4486540033450d39709f193209725f23bf9c7564",
+          "prior": "24d47039d3f136c8847d8736e0176ff8146545b7",
+          "prior_ci": [
+            48701605974,
+            48701606018
+          ],
+          "scope": "Deduplicate identical provider endpoint/model/credential aliases before fallback; loopback regression with independent provider credentials; not full cross-app authentication.",
+          "criteria": [
+            "GS2-K02.3"
+          ],
+          "repo": "gs-applabs/Kombos",
+          "ci": [
+            48708795073,
+            48708795361
+          ],
+          "runs": [
+            {
+              "id": 48708795073,
+              "name": "installer-e2e",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 48708795361,
+              "name": "Windows build and tests",
+              "status": "queued",
+              "conclusion": null
+            }
+          ]
+        },
+        {
+          "name": "EnfiaPro",
+          "branch": "main",
+          "head": "4e4a36eccb332c49bbb43a6b4c2eda0e622cca74",
+          "prior": "569afaa4acb112188343921bd0c78fc41d8b40a5",
+          "prior_ci": [
+            48701927790
+          ],
+          "scope": "Bound manifest to 64 KiB and rules to 10 MiB while streaming, reject redirects and credential-bearing HTTPS URLs, validate SHA-256 shape and digest, shared deadline and unique temp file; preservation tests for redirect, oversize and corruption. No tax rule changes or legal acceptance.",
+          "criteria": [
+            "GS3-E06.1",
+            "GS3-E06.2"
+          ],
+          "repo": "gs-applabs/EnfiaPro",
+          "ci": [
+            48708799592
+          ],
+          "runs": [
+            {
+              "id": 48708799592,
+              "name": "ci",
+              "status": "queued",
+              "conclusion": null
+            }
+          ]
+        }
+      ],
+      "deferred": {
+        "name": "OpsisMediaSuite",
+        "branch": "integration/collage-advanced-a3",
+        "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+        "scope": "Preserve exact current CI; no code or workflow changes in rolling pass.",
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ci": [
+          48707955473,
+          48707955626,
+          48707955585,
+          48707955535,
+          48707955499,
+          48707955550,
+          48707955471,
+          48707955679,
+          48707955526,
+          48707955623,
+          48707955593,
+          48707955488,
+          48707950399
+        ],
+        "runs": [
+          {
+            "id": 48707955473,
+            "name": "Installer lifecycle CI (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955626,
+            "name": "Experimental AudioWorklet DSP CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955585,
+            "name": "Real subtitle RAR CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955535,
+            "name": "CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955499,
+            "name": "Hour-long resource soak (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955550,
+            "name": "R16.9 dependency security resolution (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955471,
+            "name": "Packaged native candidate (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955679,
+            "name": "Native playback host CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955526,
+            "name": "K-Lite Mega isolated codec CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955623,
+            "name": "Opsis plugin build and contract CI",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48707955593,
+            "name": "OPSIS Audio DSP CI",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48707955488,
+            "name": "Public subtitle HTTPS and renderer CI",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48707950399,
+            "name": "CI",
+            "status": "queued",
+            "conclusion": null
+          }
+        ]
+      },
+      "preserved_ready": {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "ci": [
+          48701355767,
+          48701355840,
+          48701355791
+        ],
+        "status": "all three exact workflows success; no modification this pass"
+      },
+      "verified_criteria": [],
+      "new_implemented_criteria": [
+        "GS3-E06.1",
+        "GS3-E06.2"
+      ],
+      "progress_credit": 0,
+      "open": [
+        "Exact new Windows CI pending; no local .NET execution",
+        "Media Suite 12/13 pending on initial check; later snapshot stored",
+        "Full provider live cadence and cross-app permission acceptance remain open",
+        "Tax legal validation and signed provenance remain open"
       ]
     }
   },
@@ -3804,32 +4027,32 @@
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "branch": "integration/collage-advanced-a3",
-        "head": "50494740bc676ecbf455562058538954bc400093",
-        "status": "MEDIA-FOCUS-03 source committed; exact CI pending",
+        "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+        "status": "Exact FOCUS05 CI preserved; rolling pass deferred",
         "ci": [
-          48706452494,
-          48706452447,
-          48706452616,
-          48706452458,
-          48706452470,
-          48706452578,
-          48706452468,
-          48706452444,
-          48706452529,
-          48706452686,
-          48706452678,
-          48706452443,
-          48706446502
+          48707955473,
+          48707955626,
+          48707955585,
+          48707955535,
+          48707955499,
+          48707955550,
+          48707955471,
+          48707955679,
+          48707955526,
+          48707955623,
+          48707955593,
+          48707955488,
+          48707950399
         ]
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "branch": "main",
-        "head": "d68ddbf74f1948ec5462450bb0f6ce1f196f4619",
-        "status": "Exact build/tests and installer PASS",
+        "head": "a322d93f2523fa61e0db495b308589acc47116ce",
+        "status": "ROLLING01 source committed; exact new CI pending",
         "ci": [
-          48701507583,
-          48701507542
+          48708791044,
+          48708791024
         ]
       },
       {
@@ -3844,11 +4067,11 @@
       {
         "repo": "gs-applabs/Kombos",
         "branch": "integration/opsis-wpf061-net11",
-        "head": "24d47039d3f136c8847d8736e0176ff8146545b7",
-        "status": "Exact build/tests and installer PASS",
+        "head": "4486540033450d39709f193209725f23bf9c7564",
+        "status": "ROLLING01 source committed; exact new CI pending",
         "ci": [
-          48701605974,
-          48701606018
+          48708795073,
+          48708795361
         ]
       },
       {
@@ -3867,10 +4090,10 @@
       {
         "repo": "gs-applabs/EnfiaPro",
         "branch": "main",
-        "head": "569afaa4acb112188343921bd0c78fc41d8b40a5",
-        "status": "Exact 870/870 tests PASS",
+        "head": "4e4a36eccb332c49bbb43a6b4c2eda0e622cca74",
+        "status": "ROLLING01 source committed; exact new CI pending",
         "ci": [
-          48701927790
+          48708799592
         ]
       },
       {
@@ -7166,6 +7389,229 @@
         "Exhaustive IPC audit and certified 0.7 extension still open",
         "No release or changes to other application repositories"
       ]
+    },
+    "rolling_giga_pass": {
+      "pass": "ROLLING-GIGA-PASS-01",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "changes": [
+        {
+          "name": "OpsisNewsCrawler",
+          "branch": "main",
+          "head": "a322d93f2523fa61e0db495b308589acc47116ce",
+          "prior": "d68ddbf74f1948ec5462450bb0f6ce1f196f4619",
+          "prior_ci": [
+            48701507542,
+            48701507583
+          ],
+          "scope": "Reject unusable forecast observation categories and bound parser to requested 12-hour horizon; regression fixture; actual retry cadence/live provider acceptance remains open.",
+          "criteria": [
+            "GS3-N07.2"
+          ],
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "ci": [
+            48708791044,
+            48708791024
+          ],
+          "runs": [
+            {
+              "id": 48708791044,
+              "name": "Windows build and tests",
+              "status": "queued",
+              "conclusion": null
+            },
+            {
+              "id": 48708791024,
+              "name": "installer-e2e",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ]
+        },
+        {
+          "name": "Kombos",
+          "branch": "integration/opsis-wpf061-net11",
+          "head": "4486540033450d39709f193209725f23bf9c7564",
+          "prior": "24d47039d3f136c8847d8736e0176ff8146545b7",
+          "prior_ci": [
+            48701605974,
+            48701606018
+          ],
+          "scope": "Deduplicate identical provider endpoint/model/credential aliases before fallback; loopback regression with independent provider credentials; not full cross-app authentication.",
+          "criteria": [
+            "GS2-K02.3"
+          ],
+          "repo": "gs-applabs/Kombos",
+          "ci": [
+            48708795073,
+            48708795361
+          ],
+          "runs": [
+            {
+              "id": 48708795073,
+              "name": "installer-e2e",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 48708795361,
+              "name": "Windows build and tests",
+              "status": "queued",
+              "conclusion": null
+            }
+          ]
+        },
+        {
+          "name": "EnfiaPro",
+          "branch": "main",
+          "head": "4e4a36eccb332c49bbb43a6b4c2eda0e622cca74",
+          "prior": "569afaa4acb112188343921bd0c78fc41d8b40a5",
+          "prior_ci": [
+            48701927790
+          ],
+          "scope": "Bound manifest to 64 KiB and rules to 10 MiB while streaming, reject redirects and credential-bearing HTTPS URLs, validate SHA-256 shape and digest, shared deadline and unique temp file; preservation tests for redirect, oversize and corruption. No tax rule changes or legal acceptance.",
+          "criteria": [
+            "GS3-E06.1",
+            "GS3-E06.2"
+          ],
+          "repo": "gs-applabs/EnfiaPro",
+          "ci": [
+            48708799592
+          ],
+          "runs": [
+            {
+              "id": 48708799592,
+              "name": "ci",
+              "status": "queued",
+              "conclusion": null
+            }
+          ]
+        }
+      ],
+      "deferred": {
+        "name": "OpsisMediaSuite",
+        "branch": "integration/collage-advanced-a3",
+        "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+        "scope": "Preserve exact current CI; no code or workflow changes in rolling pass.",
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ci": [
+          48707955473,
+          48707955626,
+          48707955585,
+          48707955535,
+          48707955499,
+          48707955550,
+          48707955471,
+          48707955679,
+          48707955526,
+          48707955623,
+          48707955593,
+          48707955488,
+          48707950399
+        ],
+        "runs": [
+          {
+            "id": 48707955473,
+            "name": "Installer lifecycle CI (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955626,
+            "name": "Experimental AudioWorklet DSP CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955585,
+            "name": "Real subtitle RAR CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955535,
+            "name": "CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955499,
+            "name": "Hour-long resource soak (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955550,
+            "name": "R16.9 dependency security resolution (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955471,
+            "name": "Packaged native candidate (test only)",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955679,
+            "name": "Native playback host CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955526,
+            "name": "K-Lite Mega isolated codec CI",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48707955623,
+            "name": "Opsis plugin build and contract CI",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48707955593,
+            "name": "OPSIS Audio DSP CI",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48707955488,
+            "name": "Public subtitle HTTPS and renderer CI",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 48707950399,
+            "name": "CI",
+            "status": "queued",
+            "conclusion": null
+          }
+        ]
+      },
+      "preserved_ready": {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+        "ci": [
+          48701355767,
+          48701355840,
+          48701355791
+        ],
+        "status": "all three exact workflows success; no modification this pass"
+      },
+      "verified_criteria": [],
+      "new_implemented_criteria": [
+        "GS3-E06.1",
+        "GS3-E06.2"
+      ],
+      "progress_credit": 0,
+      "open": [
+        "Exact new Windows CI pending; no local .NET execution",
+        "Media Suite 12/13 pending on initial check; later snapshot stored",
+        "Full provider live cadence and cross-app permission acceptance remain open",
+        "Tax legal validation and signed provenance remain open"
+      ]
     }
   },
   "media_suite_focused_pass": {
@@ -7356,6 +7802,18 @@
     ],
     "current_ci": [
       {
+        "id": 48707955473,
+        "name": "Installer lifecycle CI (test only)",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 48707955626,
+        "name": "Experimental AudioWorklet DSP CI",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
         "id": 48707955585,
         "name": "Real subtitle RAR CI",
         "status": "queued",
@@ -7380,24 +7838,6 @@
         "conclusion": null
       },
       {
-        "id": 48707955488,
-        "name": "Public subtitle HTTPS and renderer CI",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48707955593,
-        "name": "OPSIS Audio DSP CI",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
-        "id": 48707955623,
-        "name": "Opsis plugin build and contract CI",
-        "status": "queued",
-        "conclusion": null
-      },
-      {
         "id": 48707955471,
         "name": "Packaged native candidate (test only)",
         "status": "queued",
@@ -7416,16 +7856,22 @@
         "conclusion": null
       },
       {
-        "id": 48707955473,
-        "name": "Installer lifecycle CI (test only)",
-        "status": "queued",
-        "conclusion": null
+        "id": 48707955623,
+        "name": "Opsis plugin build and contract CI",
+        "status": "completed",
+        "conclusion": "success"
       },
       {
-        "id": 48707955626,
-        "name": "Experimental AudioWorklet DSP CI",
-        "status": "queued",
-        "conclusion": null
+        "id": 48707955593,
+        "name": "OPSIS Audio DSP CI",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 48707955488,
+        "name": "Public subtitle HTTPS and renderer CI",
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "id": 48707950399,
@@ -7456,6 +7902,229 @@
       "Strict physical audio output and physical printer/creative acceptance",
       "New renderer interactions require full exact CI; further creative functionality remains open",
       "No production release or OPSIS 3.0 changes"
+    ]
+  },
+  "rolling_giga_pass": {
+    "pass": "ROLLING-GIGA-PASS-01",
+    "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+    "changes": [
+      {
+        "name": "OpsisNewsCrawler",
+        "branch": "main",
+        "head": "a322d93f2523fa61e0db495b308589acc47116ce",
+        "prior": "d68ddbf74f1948ec5462450bb0f6ce1f196f4619",
+        "prior_ci": [
+          48701507542,
+          48701507583
+        ],
+        "scope": "Reject unusable forecast observation categories and bound parser to requested 12-hour horizon; regression fixture; actual retry cadence/live provider acceptance remains open.",
+        "criteria": [
+          "GS3-N07.2"
+        ],
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "ci": [
+          48708791044,
+          48708791024
+        ],
+        "runs": [
+          {
+            "id": 48708791044,
+            "name": "Windows build and tests",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 48708791024,
+            "name": "installer-e2e",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "name": "Kombos",
+        "branch": "integration/opsis-wpf061-net11",
+        "head": "4486540033450d39709f193209725f23bf9c7564",
+        "prior": "24d47039d3f136c8847d8736e0176ff8146545b7",
+        "prior_ci": [
+          48701605974,
+          48701606018
+        ],
+        "scope": "Deduplicate identical provider endpoint/model/credential aliases before fallback; loopback regression with independent provider credentials; not full cross-app authentication.",
+        "criteria": [
+          "GS2-K02.3"
+        ],
+        "repo": "gs-applabs/Kombos",
+        "ci": [
+          48708795073,
+          48708795361
+        ],
+        "runs": [
+          {
+            "id": 48708795073,
+            "name": "installer-e2e",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 48708795361,
+            "name": "Windows build and tests",
+            "status": "queued",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "name": "EnfiaPro",
+        "branch": "main",
+        "head": "4e4a36eccb332c49bbb43a6b4c2eda0e622cca74",
+        "prior": "569afaa4acb112188343921bd0c78fc41d8b40a5",
+        "prior_ci": [
+          48701927790
+        ],
+        "scope": "Bound manifest to 64 KiB and rules to 10 MiB while streaming, reject redirects and credential-bearing HTTPS URLs, validate SHA-256 shape and digest, shared deadline and unique temp file; preservation tests for redirect, oversize and corruption. No tax rule changes or legal acceptance.",
+        "criteria": [
+          "GS3-E06.1",
+          "GS3-E06.2"
+        ],
+        "repo": "gs-applabs/EnfiaPro",
+        "ci": [
+          48708799592
+        ],
+        "runs": [
+          {
+            "id": 48708799592,
+            "name": "ci",
+            "status": "queued",
+            "conclusion": null
+          }
+        ]
+      }
+    ],
+    "deferred": {
+      "name": "OpsisMediaSuite",
+      "branch": "integration/collage-advanced-a3",
+      "head": "f11e76af14c76d495a71cd6025c0f2301663200f",
+      "scope": "Preserve exact current CI; no code or workflow changes in rolling pass.",
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "ci": [
+        48707955473,
+        48707955626,
+        48707955585,
+        48707955535,
+        48707955499,
+        48707955550,
+        48707955471,
+        48707955679,
+        48707955526,
+        48707955623,
+        48707955593,
+        48707955488,
+        48707950399
+      ],
+      "runs": [
+        {
+          "id": 48707955473,
+          "name": "Installer lifecycle CI (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955626,
+          "name": "Experimental AudioWorklet DSP CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955585,
+          "name": "Real subtitle RAR CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955535,
+          "name": "CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955499,
+          "name": "Hour-long resource soak (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955550,
+          "name": "R16.9 dependency security resolution (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955471,
+          "name": "Packaged native candidate (test only)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955679,
+          "name": "Native playback host CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955526,
+          "name": "K-Lite Mega isolated codec CI",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 48707955623,
+          "name": "Opsis plugin build and contract CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48707955593,
+          "name": "OPSIS Audio DSP CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48707955488,
+          "name": "Public subtitle HTTPS and renderer CI",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 48707950399,
+          "name": "CI",
+          "status": "queued",
+          "conclusion": null
+        }
+      ]
+    },
+    "preserved_ready": {
+      "repo": "gs-applabs/Opsis",
+      "branch": "develop/3.6.0.3750",
+      "head": "da94eca8a0e626ed380a00e68f1c5379930c09b2",
+      "ci": [
+        48701355767,
+        48701355840,
+        48701355791
+      ],
+      "status": "all three exact workflows success; no modification this pass"
+    },
+    "verified_criteria": [],
+    "new_implemented_criteria": [
+      "GS3-E06.1",
+      "GS3-E06.2"
+    ],
+    "progress_credit": 0,
+    "open": [
+      "Exact new Windows CI pending; no local .NET execution",
+      "Media Suite 12/13 pending on initial check; later snapshot stored",
+      "Full provider live cadence and cross-app permission acceptance remain open",
+      "Tax legal validation and signed provenance remain open"
     ]
   }
 }
