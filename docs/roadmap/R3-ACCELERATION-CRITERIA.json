@@ -6076,7 +6076,7 @@
     "active_development_target": {
       "version": "3.6.0.3800",
       "branch": "develop/3.6.0.3750",
-      "head": "b9c3f9d36423584e67973953722b6b9499a387e6",
+      "head": "322b9cebe7b24033c4cc7c61d80c036f3d312c66",
       "previous_version": "3.6.0.3750",
       "original_package_ids_unchanged": true
     },
@@ -6469,22 +6469,22 @@
           "sha": "efee38b5995240da66f74e933eae57aabee8da95",
           "ci": [
             {
-              "id": 49138481233,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "id": 49138481250,
+              "status": "completed",
+              "conclusion": "success",
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
             },
             {
               "id": 49138481277,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "OPSIS 3800 core foundation (development only)"
             },
             {
-              "id": 49138481250,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3800 actual installer upgrade acceptance"
+              "id": 49138481233,
+              "status": "completed",
+              "conclusion": "success",
+              "name": "Opsis RC plugin compatibility"
             }
           ]
         },
@@ -6492,21 +6492,21 @@
           "sha": "15b8771cf24ffcdc5f5c3d7b5349192cf505477d",
           "ci": [
             {
-              "id": 49138617504,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3800 actual installer upgrade acceptance"
-            },
-            {
               "id": 49138617491,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "OPSIS 3800 core foundation (development only)"
             },
             {
+              "id": 49138617504,
+              "status": "completed",
+              "conclusion": "success",
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
               "id": 49138617527,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "Opsis RC plugin compatibility"
             }
           ]
@@ -6516,20 +6516,20 @@
           "ci": [
             {
               "id": 49138689548,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "OPSIS 3800 core foundation (development only)"
             },
             {
               "id": 49138689705,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "OPSIS 3800 actual installer upgrade acceptance"
             },
             {
               "id": 49138689549,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "Opsis RC plugin compatibility"
             }
           ]
@@ -6558,6 +6558,210 @@
       "implementation": "Actual AutoTile geometry and retryable undo, resolved-rule signature, bounded spans; cloned and durable DeskZones publication; workspace profile stable-display zone snapshots and rollback, reviewed profile/topology digest, selective settings and independent rollback steps; container history retained until reconciliation; DeskStrip persistence errors and group size/launch accounting; bounded visualizer FFT edges and gains; deterministic tests for zone cloning, stable identity, absence and audio bands.",
       "windhawk": "Enumerated branch pages 1–2 and open PRs; no completed matching Windhawk integration found. No merge or overwrite.",
       "remaining": "Final CI pending, native Windows physical geometry/audio/monitor and container recovery acceptance, complete Windhawk integration and remaining previous-pass physical acceptance. No whole-module certification credit.",
+      "progress_credit": 0,
+      "latest_ci": [
+        {
+          "id": 49138689548,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 core foundation (development only)"
+        },
+        {
+          "id": 49138689705,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 actual installer upgrade acceptance"
+        },
+        {
+          "id": 49138689549,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Opsis RC plugin compatibility"
+        }
+      ]
+    },
+    "core_closure_3800_06": {
+      "pass": "ULTRA GIGA CORE CLOSURE 06/06 — GLOBAL FUNCTIONAL ACCEPTANCE",
+      "head": "322b9cebe7b24033c4cc7c61d80c036f3d312c66",
+      "base": "b9c3f9d36423584e67973953722b6b9499a387e6",
+      "branch": "develop/3.6.0.3750",
+      "version": "3.6.0.3800",
+      "commits": [
+        {
+          "sha": "7929dd84092d94810ee10314bf0fcd7996c07800",
+          "ci": [
+            {
+              "id": 49164656309,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49164656153,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49164656188,
+              "status": "completed",
+              "conclusion": "failure",
+              "name": "OPSIS 3800 core foundation (development only)"
+            }
+          ]
+        },
+        {
+          "sha": "69769ed4723e106a421bdf9430b1843492d8c2d0",
+          "ci": [
+            {
+              "id": 49164842774,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49164842800,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49164842785,
+              "status": "completed",
+              "conclusion": "failure",
+              "name": "OPSIS 3800 core foundation (development only)"
+            }
+          ]
+        },
+        {
+          "sha": "897c99bd70761317ea1edb0d0591aa650571ee2f",
+          "ci": [
+            {
+              "id": 49164926465,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49164926467,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49164926484,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            }
+          ]
+        },
+        {
+          "sha": "322b9cebe7b24033c4cc7c61d80c036f3d312c66",
+          "ci": [
+            {
+              "id": 49164964860,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49164964867,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49164964817,
+              "status": "queued",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            }
+          ]
+        }
+      ],
+      "previous_ci": [
+        [
+          {
+            "id": 49138481250,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 actual installer upgrade acceptance"
+          },
+          {
+            "id": 49138481277,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 core foundation (development only)"
+          },
+          {
+            "id": 49138481233,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Opsis RC plugin compatibility"
+          }
+        ],
+        [
+          {
+            "id": 49138617491,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 core foundation (development only)"
+          },
+          {
+            "id": 49138617504,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 actual installer upgrade acceptance"
+          },
+          {
+            "id": 49138617527,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Opsis RC plugin compatibility"
+          }
+        ],
+        [
+          {
+            "id": 49138689548,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 core foundation (development only)"
+          },
+          {
+            "id": 49138689705,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 actual installer upgrade acceptance"
+          },
+          {
+            "id": 49138689549,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Opsis RC plugin compatibility"
+          }
+        ]
+      ],
+      "implementation": "48/48 canonical source owner and preview mappings verified against tracked files; 44 native-declared, four partial/planned unchanged. Actual changes: adapter selective settings and error reconciliation, saved Window Rules conflict guard, assembly-derived diagnostic version, free-position module preview, module config path admission, managed theme combined appearance/weather compensation, verified scene field readback. Physical recorder exact 3800, 57 checks in 23 groups, 7 new physical cases and one Windhawk HOLD; full publish manifest/hash verifier, CI artifact packaging and Claude Desktop handoff. New deterministic checks. Intermediate QA PowerShell parse failure corrected in final source, pending successful CI.",
+      "physical_qa": {
+        "case_count": 57,
+        "groups": 23,
+        "canonical_module_rows": 48,
+        "certified_modules": 0,
+        "artifact_name": "opsis-3800-physical-qa-development",
+        "instructions": "tools/amd-final-qa/CLAUDE-DESKTOP-3800.md",
+        "matrix": "tools/amd-final-qa/module-3800-matrix.json",
+        "status": "PREPARED_SOURCE_CI_PENDING"
+      },
+      "windhawk": "Enumerated branch pages 1–2 and open PRs; no completed matching Windhawk integration found. Keep hourly monitoring; no merge or overwrite.",
+      "remaining": [
+        "Full Start replacement, exclusive takeover",
+        "Full advanced Explorer scope, physical Explorer QA",
+        "Complete theme marketplace breadth and visual rollback observations",
+        "General Rainmeter fidelity incl. unsupported dynamic expressions",
+        "Claude Windhawk integration and physical Windows acceptance",
+        "Final CI and exact published payload"
+      ],
       "progress_credit": 0
     }
   },
