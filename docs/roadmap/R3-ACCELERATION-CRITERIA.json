@@ -6012,6 +6012,36 @@
       ],
       "progress_credit": 0,
       "doc": "docs/OPSIS-3750-SEMANTIC-CONSISTENCY.md"
+    },
+    "global_consistency_audit_02": {
+      "head": "22150b956483ea7710e29b3744972832be58fc71",
+      "baseline": "55bc87af6499e25d760ce690e0e7bee5e62d4664",
+      "prior_ci": [
+        49116251966,
+        49116252240,
+        49116252018
+      ],
+      "prior_ci_status": "all success",
+      "ci_results": [
+        {
+          "id": 49121001254,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49121001307,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49121001299,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "scope": "Transient AutoTile span does not persist preference changes; failed Last Session startup restoration preserves recovery; internal profile cleanup removes backup and logs errors; explicit restore UI reports failure. Regression assertions added. Targeted review only, no physical QA or full package closure.",
+      "report": "https://github.com/gs-applabs/Opsis/blob/22150b956483ea7710e29b3744972832be58fc71/docs/OPSIS-3750-GLOBAL-CONSISTENCY-02.md",
+      "progress_credit": 0
     }
   },
   "cross_app_implementation": {
