@@ -29,3 +29,8 @@ Per criterion: repository + exact SHA, artifact SHA256, environment, test steps,
 
 - Exact integration native run 48748140692, job 149856866081: strict gate failed because no active Windows render endpoint. Keep this failure visible; do not replace it with a dummy endpoint or claim sound acceptance.
 - After final merge of Media Suite PR 54 or its reviewed successor, exercise actual close during consent, release/checksum fetch, partial installer download and conversion. Confirm shutdown drain and no orphan processes, no stale notification or Explorer launch, no partial download and preservation of pre-existing destination. Check custom audio sleep and per-video bookmark navigation/clear; use approved test media only. Record exact final SHA and actual results.
+
+## Exact CI reconciliation — 2026-12-13
+
+- PR 54 merged into integration/collage-advanced-a3 at 2026-12-11 10:27:28 UTC after initial soak 48748140637 completed successfully at 09:51:12 UTC. Merged SHA: 7f9938de53f5cacc766dfa4f8cad20900810030e. New exact integration soak 48763814582 PASS; native run 48763814568 job 149910274336 FAIL at Real LibVLC audio output control (strict endpoint gate): no active Windows render endpoint. Keep the physical test and evidence contract unchanged.
+- OPSIS 3750 exact scoped CI 48768743229, 48768743186, 48768743205, 48769015922, 48769016051, 48769015842 all PASS. Validate reviewed multi-monitor DeskZones application, combined DeskStrip launch groups and Rainmeter batch native import on final physical candidate; scoped CI is not full package certification.

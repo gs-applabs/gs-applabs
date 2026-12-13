@@ -7897,7 +7897,7 @@
           48768743186,
           48768743205
         ],
-        "status": "3 queued"
+        "status": "3/3 PASS; scoped CI, no criterion promotion"
       },
       {
         "repo": "gs-applabs/Opsis",
@@ -7909,7 +7909,7 @@
           48769016051,
           48769015842
         ],
-        "status": "3 queued"
+        "status": "3/3 PASS; scoped CI, no criterion promotion"
       }
     ],
     "ci_evidence": [
@@ -7948,23 +7948,91 @@
         "runs": [
           48766855975
         ],
-        "status": "in progress"
+        "status": "1/1 PASS"
       },
       {
         "repo": "gs-applabs/OpsisMediaSuite",
         "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
         "runs": [
           48763814726,
+          48763814935,
+          48763814692,
+          48763814778,
+          48763814808,
+          48763814736,
           48763814582,
-          48763814568
+          48763814746,
+          48763814640,
+          48763814568,
+          48763814656,
+          48763814654,
+          48763806603
         ],
-        "status": "installer PASS; hour soak in progress; native physical audio blocked as previously recorded. No cancellation."
+        "status": "12/13 integration-branch PASS; hour soak PASS; native job 149910274336 FAIL: no active Windows render endpoint; strict audio gate retained; no physical credit"
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "head": "93e0843056b04798389a781937951e0a3b56540d",
+        "runs": [
+          48768743229,
+          48768743186,
+          48768743205
+        ],
+        "status": "3/3 PASS; scoped CI, no criterion promotion"
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "head": "17eb24665fdf6d6602512878ad087029540b3318",
+        "runs": [
+          48769015922,
+          48769016051,
+          48769015842
+        ],
+        "status": "3/3 PASS; scoped CI, no criterion promotion"
+      },
+      {
+        "repo": "gs-applabs/gs-applabs",
+        "head": "154fb0bef612993b73ca71ea3178ec4580e66473",
+        "runs": [
+          48769193665
+        ],
+        "status": "1/1 release audit PASS"
+      },
+      {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "head": "b02dc907d54ec61bb172a7275854ef98995101c5",
+        "runs": [
+          48748140637,
+          48748140701,
+          48748140723,
+          48748140681,
+          48748140606,
+          48748140700,
+          48748140829,
+          48748140729,
+          48748140790,
+          48748140692,
+          48748140586,
+          48748140720,
+          48748130963
+        ],
+        "status": "12/13 PASS; native audio gate FAIL; initial soak PASS 2026-12-11 09:51:12 UTC, before PR54 merge at 10:27:28 UTC"
+      },
+      {
+        "repo": "gs-applabs/Kombos",
+        "head": "ed68d54cf8a4179522eeb2138bcd717d0e81773d",
+        "runs": [
+          48763726449,
+          48763726131
+        ],
+        "status": "2/2 PASS"
       }
     ],
     "open": [
       "98/312 and 28/87 unchanged; 25 additional Opsis criteria for >60%; exact acceptance not complete. Prior 6/6 Opsis tests are scoped feature evidence not full module closure.",
       "Theme Marketplace, Appearance, Audio Visualizer, full native Start takeover and additional Explorer scope not changed in this pass; prioritized DeskZones, DeskStrip, Rainmeter and Widget Studio. Four planned flags unchanged.",
-      "No new source changes Media Suite, NewsCrawler or Kombos; actual time allocation not measured; no excluded application inspection or modifications. Physical QA deferred."
+      "No new source changes Media Suite, NewsCrawler or Kombos; actual time allocation not measured; no excluded application inspection or modifications. Physical QA deferred.",
+      "2026-12-13 reconciliation of ROLLING10 against existing ROLLING14: PR54 already merged after original successful soak; newer soak and scoped CI success do not establish physical acceptance. No duplicate implementations, no credit changes, no CI cancellations. Native audio remains blocked on runner endpoint; use final Claude Desktop QA."
     ]
   },
   "paused_applications": {
