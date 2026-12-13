@@ -6076,7 +6076,7 @@
     "active_development_target": {
       "version": "3.6.0.3800",
       "branch": "develop/3.6.0.3750",
-      "head": "f80bb2cee3bb92f8421d5879523ad13eab0f3f77",
+      "head": "7697cf6cc467925a176f459c0053c70bc832bc11",
       "previous_version": "3.6.0.3750",
       "original_package_ids_unchanged": true
     },
@@ -6114,16 +6114,22 @@
           "sha": "f80bb2cee3bb92f8421d5879523ad13eab0f3f77",
           "ci": [
             {
-              "id": 49122189213,
-              "status": "queued",
+              "id": 49122189215,
+              "status": "in_progress",
               "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49122189213,
+              "status": "completed",
+              "conclusion": "success",
               "name": "OPSIS 3800 actual installer upgrade acceptance"
             },
             {
-              "id": 49122189215,
-              "status": "queued",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "id": 49122189205,
+              "status": "completed",
+              "conclusion": "success",
+              "name": "OPSIS 3800 core foundation (development only)"
             }
           ]
         }
@@ -6158,6 +6164,88 @@
       ],
       "implementation": "Existing Start owner now tracks display and current native shell identity, rejects stale generation/fullscreen/held admission, reconciles popup bounds on owner tick/DPI, uses no-repeat registration, closes only owning display, corrects Studio modal and diagnostics lifecycle, validates window PID/thread on activation, rejects conflicting taskbar owner before persisted preference, logs failed actions. Dedicated existing disposable restart fixture now checks actual Start geometry and release.",
       "remaining": "Native Win-key takeover not implemented; no full exclusive replacement or physical desktop certification. Explorer advanced, theme marketplace, Rainmeter free layout remain open. Dedicated restart fixture not executed in this pass.",
+      "progress_credit": 0
+    },
+    "core_closure_3800_02": {
+      "pass": "ULTRA GIGA CORE CLOSURE 02/06",
+      "head": "7697cf6cc467925a176f459c0053c70bc832bc11",
+      "base": "f80bb2cee3bb92f8421d5879523ad13eab0f3f77",
+      "branch": "develop/3.6.0.3750",
+      "version": "3.6.0.3800",
+      "commits": [
+        {
+          "sha": "55755fcfacf001654657dc3a2bfeb3fab8b5f9aa",
+          "ci": [
+            {
+              "id": 49123018524,
+              "status": "queued",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49123018537,
+              "status": "queued",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49123018530,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            }
+          ]
+        },
+        {
+          "sha": "7697cf6cc467925a176f459c0053c70bc832bc11",
+          "ci": [
+            {
+              "id": 49123085388,
+              "status": "queued",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49123085403,
+              "status": "queued",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49123085391,
+              "status": "queued",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            }
+          ]
+        }
+      ],
+      "previous_ci": [
+        {
+          "id": 49122189215,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Opsis RC plugin compatibility"
+        },
+        {
+          "id": 49122189213,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 actual installer upgrade acceptance"
+        },
+        {
+          "id": 49122189205,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 core foundation (development only)"
+        }
+      ],
+      "modules": [
+        "explorer.advanced",
+        "start.shell-replacement"
+      ],
+      "implementation": "Existing native tabs support insert-after-selected and append; reviewed source/target navigation, immutable reviewed folder order, selection restoration on cancellation, created tab location validation before rollback close, full reorder rollback verification, reviewed default session write, bounded native command bar readback; existing Start scan bounded wait and cancellation safe. Deterministic ShellSmoke tab fixtures integrated into core CI, six regression cases added.",
+      "remaining": "Physical native Explorer multi-display/restart and UIA provider capability acceptance; native Win-key takeover, production marketplace and general Rainmeter layout remain open. No full module closure or certification credit.",
       "progress_credit": 0
     }
   },
