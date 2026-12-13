@@ -5528,8 +5528,8 @@
         },
         {
           "id": 49112280610,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "changes": [
@@ -5828,6 +5828,36 @@
         "Chronikologio"
       ],
       "physical_qa": "Claude Desktop at final candidate; no physical acceptance in this pass."
+    },
+    "prismveil": {
+      "date": "2026-12-13",
+      "name": "OPSIS PrismVeil",
+      "name_status": "working name; preliminary exact-name public search only; formal trademark clearance pending",
+      "repo": "gs-applabs/Opsis",
+      "branch": "develop/3.6.0.3750",
+      "head": "86359c0cd108e8970387e4373e5a8545cbe97eaf",
+      "owner": "GS2-O05",
+      "scope": "Original named adaptive material preset for Containers, DeskStrip and Widgets, persisted via existing DesktopMaterials/GlassService. No new renderer, DLL, dependency or copied assets; no global DWM takeover or arbitrary application-content transparency.",
+      "reference": "docs/OPSIS-PRISMVEIL.md",
+      "ci": [
+        {
+          "id": 49112766968,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49112766957,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49112766935,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "physical_qa": "pending Claude Desktop",
+      "progress_credit": 0
     }
   },
   "cross_app_implementation": {
