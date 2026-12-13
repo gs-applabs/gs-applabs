@@ -6025,8 +6025,8 @@
       "ci_results": [
         {
           "id": 49121001254,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49121001307,
@@ -6042,6 +6042,43 @@
       "scope": "Transient AutoTile span does not persist preference changes; failed Last Session startup restoration preserves recovery; internal profile cleanup removes backup and logs errors; explicit restore UI reports failure. Regression assertions added. Targeted review only, no physical QA or full package closure.",
       "report": "https://github.com/gs-applabs/Opsis/blob/22150b956483ea7710e29b3744972832be58fc71/docs/OPSIS-3750-GLOBAL-CONSISTENCY-02.md",
       "progress_credit": 0
+    },
+    "global_consistency_audit_03": {
+      "head": "fdfdc4513bfe41ffc8c553a10a0aeabe46965786",
+      "base": "22150b956483ea7710e29b3744972832be58fc71",
+      "version": "3.6.0.3800",
+      "active_branch": "develop/3.6.0.3750",
+      "initial_ci_only_ref": "develop/3.6.0.3800",
+      "initial_ci_only_head": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+      "ci": [
+        {
+          "id": 49121518287,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "Opsis RC plugin compatibility"
+        },
+        {
+          "id": 49121518269,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "OPSIS 3800 actual installer upgrade acceptance"
+        },
+        {
+          "id": 49121518278,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "OPSIS 3800 core foundation (development only)"
+        }
+      ],
+      "scope": "Same active development branch, build identity 3800, synchronized host/installer/lock/CI checks, development installer artifact, hot corner dispatch exception containment, workspace automation load-failure reporting. Four core obligations remain open, physical QA pending; no parallel development and no certification credit.",
+      "progress_credit": 0
+    },
+    "active_development_target": {
+      "version": "3.6.0.3800",
+      "branch": "develop/3.6.0.3750",
+      "head": "fdfdc4513bfe41ffc8c553a10a0aeabe46965786",
+      "previous_version": "3.6.0.3750",
+      "original_package_ids_unchanged": true
     }
   },
   "cross_app_implementation": {
