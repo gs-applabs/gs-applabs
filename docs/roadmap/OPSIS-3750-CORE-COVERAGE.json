@@ -62,6 +62,11 @@
             49114648432
           ],
           "progress_credit": 0
+        },
+        {
+          "head": "55bc87af6499e25d760ce690e0e7bee5e62d4664",
+          "scope": "Semantic consistency and honest module state/label wiring; no full completion promotion",
+          "progress_credit": 0
         }
       ]
     },
@@ -860,6 +865,11 @@
             49114648432
           ],
           "progress_credit": 0
+        },
+        {
+          "head": "55bc87af6499e25d760ce690e0e7bee5e62d4664",
+          "scope": "Semantic consistency and honest module state/label wiring; no full completion promotion",
+          "progress_credit": 0
         }
       ]
     },
@@ -1625,6 +1635,11 @@
             49114648432
           ],
           "progress_credit": 0
+        },
+        {
+          "head": "55bc87af6499e25d760ce690e0e7bee5e62d4664",
+          "scope": "Semantic consistency and honest module state/label wiring; no full completion promotion",
+          "progress_credit": 0
         }
       ]
     },
@@ -2102,6 +2117,11 @@
             49114648474,
             49114648432
           ],
+          "progress_credit": 0
+        },
+        {
+          "head": "55bc87af6499e25d760ce690e0e7bee5e62d4664",
+          "scope": "Semantic consistency and honest module state/label wiring; no full completion promotion",
           "progress_credit": 0
         }
       ]
@@ -2585,7 +2605,14 @@
         "mode": "feature-family graphical effect diagram, not a live screenshot",
         "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "55bc87af6499e25d760ce690e0e7bee5e62d4664",
+          "scope": "Semantic consistency and honest module state/label wiring; no full completion promotion",
+          "progress_credit": 0
+        }
+      ]
     }
   ],
   "latest_implementation": {
@@ -3909,5 +3936,50 @@
       "GearWin",
       "Χρονικολόγιο"
     ]
+  },
+  "semantic_consistency": {
+    "date": "2026-12-13",
+    "baseline": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+    "head": "55bc87af6499e25d760ce690e0e7bee5e62d4664",
+    "branch": "develop/3.6.0.3750",
+    "whole_tree_evidence": {
+      "run": 49114648474,
+      "tracked": 1011,
+      "text": 619,
+      "active_csharp": 295,
+      "gate_errors": 0,
+      "review_markers": {
+        "version_literal": 591,
+        "legacy_build_or_os": 56,
+        "silent_exception": 72,
+        "unfinished_marker": 30
+      }
+    },
+    "scoped_changes": [
+      "Effective adapter preference overlay for compatibility diagnostics; external tool advisory, host and review holds",
+      "Correct module descriptions and three partial labels, no activation flag promotion",
+      "Stable release canonical tag and normalized version comparison",
+      "CI canonical module/preview/adapter wiring invariants and smoke regression assertions"
+    ],
+    "scope_limit": "Whole-tree static pattern scan is not exhaustive semantic review. Physical client QA and remaining four modules open.",
+    "ci": [
+      {
+        "id": 49116251966,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49116252018,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49116252240,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "progress_credit": 0,
+    "doc": "docs/OPSIS-3750-SEMANTIC-CONSISTENCY.md"
   }
 }
