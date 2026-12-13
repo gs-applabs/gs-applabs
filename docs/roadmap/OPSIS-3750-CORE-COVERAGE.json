@@ -8,12 +8,12 @@
       "path": "src/Services/OpsisModCore.cs"
     },
     "development": {
-      "ref": "94972fa1bcf46e13acc580093789f76a9196e161",
+      "ref": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
       "path": "src/Services/OpsisModCore.cs"
     },
-    "catalogs_equal": true,
+    "catalogs_equal": false,
     "legacy_gap_reference": "docs/OPSIS-UNIFIED-P3-P5-FEATURES.md",
-    "note": "Catalog flags and file existence verified; this is a scope and ownership audit, not a complete runtime or code-quality certification. Historical documentation is not used as proof that later implemented work is missing."
+    "note": "48 module IDs and native/planned flags retained; 3750 minimum build declarations now differ intentionally from maintenance. 295 C# files scanned for legacy OS/build markers; no complete semantic or runtime certification."
   },
   "policy": {
     "authority": "Existing R3 package IDs are the sole planning/weight owners. Every module has exactly one primary package. Supporting packages are dependency/acceptance references only; never count them again.",
@@ -51,7 +51,19 @@
         "mode": "feature-family graphical effect diagram, not a live screenshot",
         "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "installer, normal startup, native Start and Taskbar preferences, shell bridge, Explorer Acrylic, DWM and glass policy, all 48 module admission floor 26100; same build fingerprint advance only on unchanged shell metadata and no pending hold; stricter downgrade/metadata/null checks",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "safety.recovery-hub",
@@ -229,7 +241,19 @@
         "mode": "production Start artwork / production taskbar geometry with schematic effect",
         "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "Product minimum aligned with central capability gate",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "start.shell-replacement",
@@ -442,6 +466,16 @@
           ],
           "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
           "progress_credit": 0
+        },
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "third registered shortcut fallback; Win key takeover remains unimplemented",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
+          "progress_credit": 0
         }
       ]
     },
@@ -469,7 +503,19 @@
         "mode": "production Start artwork / production taskbar geometry with schematic effect",
         "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "Product minimum aligned with central capability gate",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "taskbar.opsis-replacement",
@@ -803,6 +849,16 @@
             49112280610
           ],
           "scope": "Atomic create-only publication of named session and full library exports; validate named portable data before write.",
+          "progress_credit": 0
+        },
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "explicit reopen existing folder option; Windows controls reuse and tab placement",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
           "progress_credit": 0
         }
       ]
@@ -1304,6 +1360,16 @@
             49112766935
           ],
           "progress_credit": 0
+        },
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "glass policy and DWM minimum build aligned; adaptive renderer unchanged",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
+          "progress_credit": 0
         }
       ]
     },
@@ -1548,6 +1614,16 @@
             49112280610
           ],
           "scope": "Shared theme bundle exporter validates exact produced ZIP, stages and flushes before create-only publication; no change to remote catalog or activation.",
+          "progress_credit": 0
+        },
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "canonical publisher version validation",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
           "progress_credit": 0
         }
       ]
@@ -2016,6 +2092,16 @@
             49112280610
           ],
           "scope": "Existing native importer admits declarative standalone Shape and Image MeterStyle properties; existing geometry and local sibling asset validators remain authoritative; active style options refused.",
+          "progress_credit": 0
+        },
+        {
+          "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+          "scope": "static visibility style accepted when visible, hidden output refused",
+          "ci": [
+            49114648448,
+            49114648474,
+            49114648432
+          ],
           "progress_credit": 0
         }
       ]
@@ -3373,17 +3459,17 @@
     ],
     "ci_results": [
       {
+        "id": 49112280610,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
         "id": 49112280616,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "id": 49112280581,
-        "status": "in_progress",
-        "conclusion": null
-      },
-      {
-        "id": 49112280610,
         "status": "completed",
         "conclusion": "success"
       }
@@ -3697,22 +3783,131 @@
     "reference": "docs/OPSIS-PRISMVEIL.md",
     "ci": [
       {
-        "id": 49112766968,
-        "status": "in_progress",
-        "conclusion": null
+        "id": 49112766935,
+        "status": "completed",
+        "conclusion": "success"
       },
       {
         "id": 49112766957,
-        "status": "in_progress",
-        "conclusion": null
+        "status": "completed",
+        "conclusion": "success"
       },
       {
-        "id": 49112766935,
-        "status": "in_progress",
-        "conclusion": null
+        "id": 49112766968,
+        "status": "completed",
+        "conclusion": "success"
       }
     ],
     "physical_qa": "pending Claude Desktop",
     "progress_credit": 0
+  },
+  "platform_consistency": {
+    "date": "2026-12-13",
+    "head": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+    "branch": "develop/3.6.0.3750",
+    "minimum_product_build": 26100,
+    "platform": "Windows 11 24H2 and later x64",
+    "scope": "all 295 active src C# files read and scanned for legacy OS/build markers; selected actual code, installer, updater, manifests, tests and docs reviewed; no complete semantic/runtime certification",
+    "policy": "Main build and actual API capability, UBR diagnostic; unchanged monitored shell metadata and same main build may advance only without pending hold, rollback or changed other fingerprint fields. No private ABI guarantee. SDK compilation floor unchanged. Hosted Server 2025 is not client certification.",
+    "commits": [
+      {
+        "sha": "875a2a4261d12f3240a57d7b146c3807491048f8",
+        "ci": [
+          {
+            "id": 49113755167,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49113755147,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49113755151,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "sha": "29e534126a80290a7d197ee78c5662e4170bfeea",
+        "ci": [
+          {
+            "id": 49114533424,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49114533392,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49114533421,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      },
+      {
+        "sha": "ee56e0739cd8b7f564b99ef78f9d71a68ca5e3c3",
+        "ci": [
+          {
+            "id": 49114648448,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49114648474,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49114648432,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
+      }
+    ],
+    "priorities": [
+      {
+        "rank": 0,
+        "ids": [
+          "start.shell-replacement",
+          "explorer.advanced",
+          "widgets.rainmeter-bridge",
+          "theme.gallery-marketplace"
+        ],
+        "status": "partial; no full certification"
+      },
+      {
+        "rank": 1,
+        "scope": "DeskContainers, DeskZones, DeskStrip, Workspace Profiles, adaptive PrismVeil"
+      },
+      {
+        "rank": 2,
+        "scope": "remaining module acceptance, integration, physical client QA"
+      }
+    ],
+    "changes": {
+      "safety.compat-guard": "installer, normal startup, native Start and Taskbar preferences, shell bridge, Explorer Acrylic, DWM and glass policy, all 48 module admission floor 26100; same build fingerprint advance only on unchanged shell metadata and no pending hold; stricter downgrade/metadata/null checks",
+      "start.shell-replacement": "third registered shortcut fallback; Win key takeover remains unimplemented",
+      "explorer.advanced": "explicit reopen existing folder option; Windows controls reuse and tab placement",
+      "widgets.rainmeter-bridge": "static visibility style accepted when visible, hidden output refused",
+      "theme.gallery-marketplace": "canonical publisher version validation",
+      "theme.appearance-presets": "glass policy and DWM minimum build aligned; adaptive renderer unchanged",
+      "release": "versioned installer exact release filename and matching checksum sidecar now recognized; canonical legacy alias remains; reject ambiguous assets; catalog matches actual installer output",
+      "consistency": "tracked-tree automated Python audit added to core CI, artifact retains review-only markers and errors; current README bilingual support note; historical data and compile SDK preserved"
+    },
+    "audit": "tools/audit-product-consistency.py",
+    "physical_qa": "pending Claude Desktop",
+    "progress_credit": 0,
+    "excluded": [
+      "OPSIS 3.0",
+      "GearWin",
+      "Χρονικολόγιο"
+    ]
   }
 }
