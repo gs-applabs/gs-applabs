@@ -5497,153 +5497,204 @@
       "progress_credit": 0
     },
     "latest_user_core_focus": {
-      "pass": "ROLLING15-OPSIS-CORE-COMPLETION-FOCUS",
+      "pass": "ULTRA-GIGA-CORE-COMPLETION-02",
       "date": "2026-12-13",
-      "scope": "User-requested full native core closure with immediate mod presentation and Spectrum artwork work; not a new all-app rolling pass. Only the 3750 branch changed.",
+      "scope": "Follow-up to user-directed OPSIS 3750 full core closure. 3750 development branch only; existing owners retained.",
       "catalog": {
         "modules": 48,
         "native_declared": 44,
         "planned_or_partial": 4,
-        "preview_descriptions": 48,
+        "diagram_mapped": 48,
+        "diagram_render_test_pass": 48,
         "switch_adapters": 6,
         "start_designs": 18,
-        "spectrum_designs": 7
+        "spectrum_designs": 7,
+        "visualizer_presets": 21,
+        "explorer_review_fields": 7
       },
       "changes": [
         {
           "repo": "gs-applabs/Opsis",
           "branch": "develop/3.6.0.3750",
-          "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-          "scope": "48 canonical module tiles, searchable category filter, selected lower effect description, dependencies, conflicts, existing six genuine switches and settings navigation. Actual Start art rendering, illustrative/non-live effect descriptions for other modules. Seven canonical Spectrum derivatives (18 total Start choices).",
+          "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+          "scope": "48 graphical module diagrams; actual Start art and production taskbar geometry, native widget sample preview, specialist studio links. Job 151070008564 explicitly PASS all 48 diagram rendering assertions.",
           "ci": [
-            49104683150,
-            49104683137,
-            49104683141
+            49110848725,
+            49110848749,
+            49110848718
           ],
           "ci_results": [
             {
-              "id": 49104683150,
+              "id": 49110848725,
               "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 core foundation (development only)"
+              "conclusion": "success"
             },
             {
-              "id": 49104683137,
+              "id": 49110848749,
               "status": "completed",
-              "conclusion": "success",
-              "name": "Opsis RC plugin compatibility"
+              "conclusion": "success"
             },
             {
-              "id": 49104683141,
-              "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "id": 49110848718,
+              "status": "in_progress",
+              "conclusion": null
             }
           ],
-          "status": "49104683150 success; 49104683137 success; 49104683141 success",
+          "status": "49110848725 success; 49110848749 success; 49110848718 in_progress",
           "progress_credit": 0
         },
         {
           "repo": "gs-applabs/Opsis",
           "branch": "develop/3.6.0.3750",
-          "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
-          "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
           "ci": [
-            49104809462,
-            49104809469,
-            49104809471
+            49110973868,
+            49110973875,
+            49110973877
           ],
           "ci_results": [
             {
-              "id": 49104809462,
+              "id": 49110973868,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49110973875,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49110973877,
               "status": "in_progress",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
-            },
-            {
-              "id": 49104809469,
-              "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 core foundation (development only)"
-            },
-            {
-              "id": 49104809471,
-              "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "conclusion": null
             }
           ],
-          "status": "49104809462 in_progress; 49104809469 success; 49104809471 success",
+          "status": "49110973868 success; 49110973875 success; 49110973877 in_progress",
           "progress_credit": 0
         },
         {
           "repo": "gs-applabs/Opsis",
           "branch": "develop/3.6.0.3750",
-          "head": "601cff61ae91f2df40a3ad24ae73c044e587bea0",
-          "scope": "Separate passive local Windhawk inventory includes disabled/configured/unknown mods; existing conflict guard continues to exclude disabled rows. Per-mod tiles and lower advisory detail. No external runtime, no public marketplace enumeration.",
+          "head": "4f7b89de680ae340430a1bf7b98da07641b38354",
+          "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
           "ci": [
-            49104928214,
-            49104928209,
-            49104928232
+            49111053267,
+            49111053226,
+            49111053228
           ],
           "ci_results": [
             {
-              "id": 49104928214,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "id": 49111053267,
+              "status": "completed",
+              "conclusion": "success"
             },
             {
-              "id": 49104928209,
+              "id": 49111053226,
               "status": "in_progress",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "conclusion": null
             },
             {
-              "id": 49104928232,
+              "id": 49111053228,
               "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 core foundation (development only)"
+              "conclusion": null
             }
           ],
-          "status": "49104928214 in_progress; 49104928209 in_progress; 49104928232 in_progress",
+          "status": "49111053267 success; 49111053226 in_progress; 49111053228 in_progress",
           "progress_credit": 0
         },
         {
           "repo": "gs-applabs/Opsis",
           "branch": "develop/3.6.0.3750",
-          "head": "0050ce12c199913315342074afd61be3ded8cf74",
-          "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+          "head": "8773999f103f7cf28c7532bfeb631ea5b7037836",
+          "scope": "21-effect Audio Visualizer gallery, palette display, explicit selection and nonpersistent synthetic renderer trial with metadata hidden. Initial Windows build failed CS1955 due to local button helper scope; corrected in f88bced2.",
           "ci": [
-            49105157323,
-            49105157327,
-            49105157403
+            49111217342,
+            49111217330,
+            49111217339
           ],
           "ci_results": [
             {
-              "id": 49105157323,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 core foundation (development only)"
+              "id": 49111217342,
+              "status": "completed",
+              "conclusion": "failure"
             },
             {
-              "id": 49105157327,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "id": 49111217330,
+              "status": "completed",
+              "conclusion": "failure"
             },
             {
-              "id": 49105157403,
+              "id": 49111217339,
               "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "conclusion": null
             }
           ],
-          "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
+          "status": "49111217342 failure; 49111217330 failure; 49111217339 in_progress",
+          "progress_credit": 0
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "ci_results": [
+            {
+              "id": 49111410173,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111410227,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111410169,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49111410173 in_progress; 49111410227 in_progress; 49111410169 in_progress",
+          "progress_credit": 0
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+          "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
+          "ci": [
+            49111490485,
+            49111490436,
+            49111490481
+          ],
+          "ci_results": [
+            {
+              "id": 49111490485,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111490436,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111490481,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress",
           "progress_credit": 0
         }
       ],
-      "verification": "Scoped CI only; no new whole-criterion or full-module certification.",
+      "verification": "Prior 12/12 CI completed PASS. New exact scoped tests for module diagrams, Rainmeter labels and Explorer delta verified; final combined candidate pending. No new whole-module or full-criterion certification.",
       "progress_credit": 0,
       "remaining": [
         {
@@ -5652,19 +5703,23 @@
         },
         {
           "module": "explorer.advanced",
-          "scope": "Complete supported command/toolbar and native tab lifecycle integration, accessibility and physical restart/stale-window/rollback tests."
+          "scope": "Remaining native tab/command/toolbar lifecycle integration and actual physical desktop/restart/stale-window/rollback tests; selective seven-field review implemented."
         },
         {
           "module": "theme.gallery-marketplace",
-          "scope": "Production catalog, asset preview coverage, version lifecycle and rollback acceptance."
+          "scope": "Production catalog breadth and version lifecycle/rollback; selected data-only preview implemented, final exact CI and physical visual acceptance open."
         },
         {
           "module": "widgets.rainmeter-bridge",
-          "scope": "Complete bounded declarative conversion coverage and explicit unsupported-feature reporting; mixed layouts and advanced resource semantics remain open. No Lua/DLL/Bangs."
+          "scope": "Bounded native conversion lacks general free-positioned mixed layouts and advanced resource semantics; dynamic String labels implemented, no Lua/DLL/Bangs."
+        },
+        {
+          "module": "GS3-O27 Audio Visualizer",
+          "scope": "21 preset review and synthetic renderer preview implemented; prior button-scope compile failure fixed, final CI and physical device/display acceptance open."
         },
         {
           "module": "all 48",
-          "scope": "Review exact feature-owner and lifecycle wiring, visual previews for all visually meaningful changes (current non-Start module cards describe intended effects rather than exact screenshots), operational behavior, light/dark/all skins/DPI and final physical acceptance."
+          "scope": "All canonical module IDs have diagrams, but diagrams are not exact screenshots; full owner/lifecycle audit, visual parity, all skins and DPI, actual functional acceptance remain open. No new DeskContainers/DeskStrip or full Start takeover work this pass."
         }
       ],
       "excluded": [
@@ -14096,7 +14151,8 @@
         "Theme Marketplace exact review and managed preview implemented; full production marketplace, screenshots, rollout, rollback and physical acceptance remain open. Explorer Studio, Start Replacement, Appearance beyond preview, Audio Visualizer and Widgets not newly expanded in this pass.",
         "Media native audio endpoint blocker remains; final physical acceptance delegated to Claude Desktop, no credit.",
         "No manual CI cancellation, no OPSIS 3.0 change, no GearWin or Chronikologio work.",
-        "PASS15 reconciliation: OPSIS, NewsCrawler and Kombos exact workflows PASS; Media Suite native audio job 151042823641 failed strict gate because no active Windows render endpoint; preserve physical gate. Core follow-up has four new commits without additional certification credit."
+        "PASS15 reconciliation: OPSIS, NewsCrawler and Kombos exact workflows PASS; Media Suite native audio job 151042823641 failed strict gate because no active Windows render endpoint; preserve physical gate. Core follow-up has four new commits without additional certification credit.",
+        "Previous core focus 12/12 CI PASS. Media Suite soak 49102250437 PASS; native audio 49102250411 remains blocked by missing render endpoint. ULTRA-GIGA-CORE-COMPLETION-02 six commits, scoped evidence only. Latest fixed candidate f88bced2 exact CI pending."
       ],
       "ops_detail_target": {
         "ThemeMarketplace": 15,
@@ -14135,23 +14191,20 @@
               {
                 "id": 49104683150,
                 "status": "completed",
-                "conclusion": "success",
-                "name": "OPSIS 3750 core foundation (development only)"
+                "conclusion": "success"
               },
               {
                 "id": 49104683137,
                 "status": "completed",
-                "conclusion": "success",
-                "name": "Opsis RC plugin compatibility"
+                "conclusion": "success"
               },
               {
                 "id": 49104683141,
                 "status": "completed",
-                "conclusion": "success",
-                "name": "OPSIS 3750 actual installer upgrade acceptance"
+                "conclusion": "success"
               }
             ],
-            "status": "49104683150 success; 49104683137 success; 49104683141 success",
+            "status": "All 3 exact workflows PASS",
             "progress_credit": 0
           },
           {
@@ -14167,24 +14220,21 @@
             "ci_results": [
               {
                 "id": 49104809462,
-                "status": "in_progress",
-                "conclusion": null,
-                "name": "Opsis RC plugin compatibility"
+                "status": "completed",
+                "conclusion": "success"
               },
               {
                 "id": 49104809469,
                 "status": "completed",
-                "conclusion": "success",
-                "name": "OPSIS 3750 core foundation (development only)"
+                "conclusion": "success"
               },
               {
                 "id": 49104809471,
                 "status": "completed",
-                "conclusion": "success",
-                "name": "OPSIS 3750 actual installer upgrade acceptance"
+                "conclusion": "success"
               }
             ],
-            "status": "49104809462 in_progress; 49104809469 success; 49104809471 success",
+            "status": "All 3 exact workflows PASS",
             "progress_credit": 0
           },
           {
@@ -14200,24 +14250,21 @@
             "ci_results": [
               {
                 "id": 49104928214,
-                "status": "in_progress",
-                "conclusion": null,
-                "name": "OPSIS 3750 actual installer upgrade acceptance"
+                "status": "completed",
+                "conclusion": "success"
               },
               {
                 "id": 49104928209,
-                "status": "in_progress",
-                "conclusion": null,
-                "name": "Opsis RC plugin compatibility"
+                "status": "completed",
+                "conclusion": "success"
               },
               {
                 "id": 49104928232,
-                "status": "in_progress",
-                "conclusion": null,
-                "name": "OPSIS 3750 core foundation (development only)"
+                "status": "completed",
+                "conclusion": "success"
               }
             ],
-            "status": "49104928214 in_progress; 49104928209 in_progress; 49104928232 in_progress",
+            "status": "All 3 exact workflows PASS",
             "progress_credit": 0
           },
           {
@@ -14233,24 +14280,21 @@
             "ci_results": [
               {
                 "id": 49105157323,
-                "status": "in_progress",
-                "conclusion": null,
-                "name": "OPSIS 3750 core foundation (development only)"
+                "status": "completed",
+                "conclusion": "success"
               },
               {
                 "id": 49105157327,
-                "status": "in_progress",
-                "conclusion": null,
-                "name": "Opsis RC plugin compatibility"
+                "status": "completed",
+                "conclusion": "success"
               },
               {
                 "id": 49105157403,
-                "status": "in_progress",
-                "conclusion": null,
-                "name": "OPSIS 3750 actual installer upgrade acceptance"
+                "status": "completed",
+                "conclusion": "success"
               }
             ],
-            "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
+            "status": "All 3 exact workflows PASS",
             "progress_credit": 0
           }
         ],
@@ -14276,6 +14320,239 @@
           {
             "module": "all 48",
             "scope": "Review exact feature-owner and lifecycle wiring, visual previews for all visually meaningful changes (current non-Start module cards describe intended effects rather than exact screenshots), operational behavior, light/dark/all skins/DPI and final physical acceptance."
+          }
+        ],
+        "excluded": [
+          "OPSIS 3.0",
+          "GearWin",
+          "Chronikologio"
+        ],
+        "physical_qa": "Claude Desktop at final candidate; no physical acceptance in this pass."
+      },
+      "core_completion_followup": {
+        "pass": "ULTRA-GIGA-CORE-COMPLETION-02",
+        "date": "2026-12-13",
+        "scope": "Follow-up to user-directed OPSIS 3750 full core closure. 3750 development branch only; existing owners retained.",
+        "catalog": {
+          "modules": 48,
+          "native_declared": 44,
+          "planned_or_partial": 4,
+          "diagram_mapped": 48,
+          "diagram_render_test_pass": 48,
+          "switch_adapters": 6,
+          "start_designs": 18,
+          "spectrum_designs": 7,
+          "visualizer_presets": 21,
+          "explorer_review_fields": 7
+        },
+        "changes": [
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+            "scope": "48 graphical module diagrams; actual Start art and production taskbar geometry, native widget sample preview, specialist studio links. Job 151070008564 explicitly PASS all 48 diagram rendering assertions.",
+            "ci": [
+              49110848725,
+              49110848749,
+              49110848718
+            ],
+            "ci_results": [
+              {
+                "id": 49110848725,
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 49110848749,
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 49110848718,
+                "status": "in_progress",
+                "conclusion": null
+              }
+            ],
+            "status": "49110848725 success; 49110848749 success; 49110848718 in_progress",
+            "progress_credit": 0
+          },
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+            "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+            "ci": [
+              49110973868,
+              49110973875,
+              49110973877
+            ],
+            "ci_results": [
+              {
+                "id": 49110973868,
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 49110973875,
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 49110973877,
+                "status": "in_progress",
+                "conclusion": null
+              }
+            ],
+            "status": "49110973868 success; 49110973875 success; 49110973877 in_progress",
+            "progress_credit": 0
+          },
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "4f7b89de680ae340430a1bf7b98da07641b38354",
+            "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
+            "ci": [
+              49111053267,
+              49111053226,
+              49111053228
+            ],
+            "ci_results": [
+              {
+                "id": 49111053267,
+                "status": "completed",
+                "conclusion": "success"
+              },
+              {
+                "id": 49111053226,
+                "status": "in_progress",
+                "conclusion": null
+              },
+              {
+                "id": 49111053228,
+                "status": "in_progress",
+                "conclusion": null
+              }
+            ],
+            "status": "49111053267 success; 49111053226 in_progress; 49111053228 in_progress",
+            "progress_credit": 0
+          },
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "8773999f103f7cf28c7532bfeb631ea5b7037836",
+            "scope": "21-effect Audio Visualizer gallery, palette display, explicit selection and nonpersistent synthetic renderer trial with metadata hidden. Initial Windows build failed CS1955 due to local button helper scope; corrected in f88bced2.",
+            "ci": [
+              49111217342,
+              49111217330,
+              49111217339
+            ],
+            "ci_results": [
+              {
+                "id": 49111217342,
+                "status": "completed",
+                "conclusion": "failure"
+              },
+              {
+                "id": 49111217330,
+                "status": "completed",
+                "conclusion": "failure"
+              },
+              {
+                "id": 49111217339,
+                "status": "in_progress",
+                "conclusion": null
+              }
+            ],
+            "status": "49111217342 failure; 49111217330 failure; 49111217339 in_progress",
+            "progress_credit": 0
+          },
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+            "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+            "ci": [
+              49111410173,
+              49111410227,
+              49111410169
+            ],
+            "ci_results": [
+              {
+                "id": 49111410173,
+                "status": "in_progress",
+                "conclusion": null
+              },
+              {
+                "id": 49111410227,
+                "status": "in_progress",
+                "conclusion": null
+              },
+              {
+                "id": 49111410169,
+                "status": "in_progress",
+                "conclusion": null
+              }
+            ],
+            "status": "49111410173 in_progress; 49111410227 in_progress; 49111410169 in_progress",
+            "progress_credit": 0
+          },
+          {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+            "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
+            "ci": [
+              49111490485,
+              49111490436,
+              49111490481
+            ],
+            "ci_results": [
+              {
+                "id": 49111490485,
+                "status": "in_progress",
+                "conclusion": null
+              },
+              {
+                "id": 49111490436,
+                "status": "in_progress",
+                "conclusion": null
+              },
+              {
+                "id": 49111490481,
+                "status": "in_progress",
+                "conclusion": null
+              }
+            ],
+            "status": "49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress",
+            "progress_credit": 0
+          }
+        ],
+        "verification": "Prior 12/12 CI completed PASS. New exact scoped tests for module diagrams, Rainmeter labels and Explorer delta verified; final combined candidate pending. No new whole-module or full-criterion certification.",
+        "progress_credit": 0,
+        "remaining": [
+          {
+            "module": "start.shell-replacement",
+            "scope": "Full exclusive supported Start handoff, all displays/DPI, restart and native fallback acceptance; no unsupported Win-key interception."
+          },
+          {
+            "module": "explorer.advanced",
+            "scope": "Remaining native tab/command/toolbar lifecycle integration and actual physical desktop/restart/stale-window/rollback tests; selective seven-field review implemented."
+          },
+          {
+            "module": "theme.gallery-marketplace",
+            "scope": "Production catalog breadth and version lifecycle/rollback; selected data-only preview implemented, final exact CI and physical visual acceptance open."
+          },
+          {
+            "module": "widgets.rainmeter-bridge",
+            "scope": "Bounded native conversion lacks general free-positioned mixed layouts and advanced resource semantics; dynamic String labels implemented, no Lua/DLL/Bangs."
+          },
+          {
+            "module": "GS3-O27 Audio Visualizer",
+            "scope": "21 preset review and synthetic renderer preview implemented; prior button-scope compile failure fixed, final CI and physical device/display acceptance open."
+          },
+          {
+            "module": "all 48",
+            "scope": "All canonical module IDs have diagrams, but diagrams are not exact screenshots; full owner/lifecycle audit, visual parity, all skins and DPI, actual functional acceptance remain open. No new DeskContainers/DeskStrip or full Start takeover work this pass."
           }
         ],
         "excluded": [
@@ -14714,7 +14991,8 @@
       "Theme Marketplace exact review and managed preview implemented; full production marketplace, screenshots, rollout, rollback and physical acceptance remain open. Explorer Studio, Start Replacement, Appearance beyond preview, Audio Visualizer and Widgets not newly expanded in this pass.",
       "Media native audio endpoint blocker remains; final physical acceptance delegated to Claude Desktop, no credit.",
       "No manual CI cancellation, no OPSIS 3.0 change, no GearWin or Chronikologio work.",
-      "PASS15 reconciliation: OPSIS, NewsCrawler and Kombos exact workflows PASS; Media Suite native audio job 151042823641 failed strict gate because no active Windows render endpoint; preserve physical gate. Core follow-up has four new commits without additional certification credit."
+      "PASS15 reconciliation: OPSIS, NewsCrawler and Kombos exact workflows PASS; Media Suite native audio job 151042823641 failed strict gate because no active Windows render endpoint; preserve physical gate. Core follow-up has four new commits without additional certification credit.",
+      "Previous core focus 12/12 CI PASS. Media Suite soak 49102250437 PASS; native audio 49102250411 remains blocked by missing render endpoint. ULTRA-GIGA-CORE-COMPLETION-02 six commits, scoped evidence only. Latest fixed candidate f88bced2 exact CI pending."
     ],
     "ops_detail_target": {
       "ThemeMarketplace": 15,
@@ -14753,23 +15031,20 @@
             {
               "id": 49104683150,
               "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 core foundation (development only)"
+              "conclusion": "success"
             },
             {
               "id": 49104683137,
               "status": "completed",
-              "conclusion": "success",
-              "name": "Opsis RC plugin compatibility"
+              "conclusion": "success"
             },
             {
               "id": 49104683141,
               "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "conclusion": "success"
             }
           ],
-          "status": "49104683150 success; 49104683137 success; 49104683141 success",
+          "status": "All 3 exact workflows PASS",
           "progress_credit": 0
         },
         {
@@ -14785,24 +15060,21 @@
           "ci_results": [
             {
               "id": 49104809462,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "status": "completed",
+              "conclusion": "success"
             },
             {
               "id": 49104809469,
               "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 core foundation (development only)"
+              "conclusion": "success"
             },
             {
               "id": 49104809471,
               "status": "completed",
-              "conclusion": "success",
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "conclusion": "success"
             }
           ],
-          "status": "49104809462 in_progress; 49104809469 success; 49104809471 success",
+          "status": "All 3 exact workflows PASS",
           "progress_credit": 0
         },
         {
@@ -14818,24 +15090,21 @@
           "ci_results": [
             {
               "id": 49104928214,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "status": "completed",
+              "conclusion": "success"
             },
             {
               "id": 49104928209,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "status": "completed",
+              "conclusion": "success"
             },
             {
               "id": 49104928232,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 core foundation (development only)"
+              "status": "completed",
+              "conclusion": "success"
             }
           ],
-          "status": "49104928214 in_progress; 49104928209 in_progress; 49104928232 in_progress",
+          "status": "All 3 exact workflows PASS",
           "progress_credit": 0
         },
         {
@@ -14851,24 +15120,21 @@
           "ci_results": [
             {
               "id": 49105157323,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 core foundation (development only)"
+              "status": "completed",
+              "conclusion": "success"
             },
             {
               "id": 49105157327,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "status": "completed",
+              "conclusion": "success"
             },
             {
               "id": 49105157403,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3750 actual installer upgrade acceptance"
+              "status": "completed",
+              "conclusion": "success"
             }
           ],
-          "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
+          "status": "All 3 exact workflows PASS",
           "progress_credit": 0
         }
       ],
@@ -14894,6 +15160,239 @@
         {
           "module": "all 48",
           "scope": "Review exact feature-owner and lifecycle wiring, visual previews for all visually meaningful changes (current non-Start module cards describe intended effects rather than exact screenshots), operational behavior, light/dark/all skins/DPI and final physical acceptance."
+        }
+      ],
+      "excluded": [
+        "OPSIS 3.0",
+        "GearWin",
+        "Chronikologio"
+      ],
+      "physical_qa": "Claude Desktop at final candidate; no physical acceptance in this pass."
+    },
+    "core_completion_followup": {
+      "pass": "ULTRA-GIGA-CORE-COMPLETION-02",
+      "date": "2026-12-13",
+      "scope": "Follow-up to user-directed OPSIS 3750 full core closure. 3750 development branch only; existing owners retained.",
+      "catalog": {
+        "modules": 48,
+        "native_declared": 44,
+        "planned_or_partial": 4,
+        "diagram_mapped": 48,
+        "diagram_render_test_pass": 48,
+        "switch_adapters": 6,
+        "start_designs": 18,
+        "spectrum_designs": 7,
+        "visualizer_presets": 21,
+        "explorer_review_fields": 7
+      },
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+          "scope": "48 graphical module diagrams; actual Start art and production taskbar geometry, native widget sample preview, specialist studio links. Job 151070008564 explicitly PASS all 48 diagram rendering assertions.",
+          "ci": [
+            49110848725,
+            49110848749,
+            49110848718
+          ],
+          "ci_results": [
+            {
+              "id": 49110848725,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49110848749,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49110848718,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49110848725 success; 49110848749 success; 49110848718 in_progress",
+          "progress_credit": 0
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+          "ci": [
+            49110973868,
+            49110973875,
+            49110973877
+          ],
+          "ci_results": [
+            {
+              "id": 49110973868,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49110973875,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49110973877,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49110973868 success; 49110973875 success; 49110973877 in_progress",
+          "progress_credit": 0
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "4f7b89de680ae340430a1bf7b98da07641b38354",
+          "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
+          "ci": [
+            49111053267,
+            49111053226,
+            49111053228
+          ],
+          "ci_results": [
+            {
+              "id": 49111053267,
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 49111053226,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111053228,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49111053267 success; 49111053226 in_progress; 49111053228 in_progress",
+          "progress_credit": 0
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "8773999f103f7cf28c7532bfeb631ea5b7037836",
+          "scope": "21-effect Audio Visualizer gallery, palette display, explicit selection and nonpersistent synthetic renderer trial with metadata hidden. Initial Windows build failed CS1955 due to local button helper scope; corrected in f88bced2.",
+          "ci": [
+            49111217342,
+            49111217330,
+            49111217339
+          ],
+          "ci_results": [
+            {
+              "id": 49111217342,
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "id": 49111217330,
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "id": 49111217339,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49111217342 failure; 49111217330 failure; 49111217339 in_progress",
+          "progress_credit": 0
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "ci_results": [
+            {
+              "id": 49111410173,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111410227,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111410169,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49111410173 in_progress; 49111410227 in_progress; 49111410169 in_progress",
+          "progress_credit": 0
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+          "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
+          "ci": [
+            49111490485,
+            49111490436,
+            49111490481
+          ],
+          "ci_results": [
+            {
+              "id": 49111490485,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111490436,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49111490481,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "status": "49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress",
+          "progress_credit": 0
+        }
+      ],
+      "verification": "Prior 12/12 CI completed PASS. New exact scoped tests for module diagrams, Rainmeter labels and Explorer delta verified; final combined candidate pending. No new whole-module or full-criterion certification.",
+      "progress_credit": 0,
+      "remaining": [
+        {
+          "module": "start.shell-replacement",
+          "scope": "Full exclusive supported Start handoff, all displays/DPI, restart and native fallback acceptance; no unsupported Win-key interception."
+        },
+        {
+          "module": "explorer.advanced",
+          "scope": "Remaining native tab/command/toolbar lifecycle integration and actual physical desktop/restart/stale-window/rollback tests; selective seven-field review implemented."
+        },
+        {
+          "module": "theme.gallery-marketplace",
+          "scope": "Production catalog breadth and version lifecycle/rollback; selected data-only preview implemented, final exact CI and physical visual acceptance open."
+        },
+        {
+          "module": "widgets.rainmeter-bridge",
+          "scope": "Bounded native conversion lacks general free-positioned mixed layouts and advanced resource semantics; dynamic String labels implemented, no Lua/DLL/Bangs."
+        },
+        {
+          "module": "GS3-O27 Audio Visualizer",
+          "scope": "21 preset review and synthetic renderer preview implemented; prior button-scope compile failure fixed, final CI and physical device/display acceptance open."
+        },
+        {
+          "module": "all 48",
+          "scope": "All canonical module IDs have diagrams, but diagrams are not exact screenshots; full owner/lifecycle audit, visual parity, all skins and DPI, actual functional acceptance remain open. No new DeskContainers/DeskStrip or full Start takeover work this pass."
         }
       ],
       "excluded": [

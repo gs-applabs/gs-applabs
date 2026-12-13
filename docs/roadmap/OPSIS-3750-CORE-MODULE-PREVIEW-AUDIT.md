@@ -73,3 +73,14 @@ Exact candidate: 0050ce12c199913315342074afd61be3ded8cf74
 - all 48: Review exact feature-owner and lifecycle wiring, visual previews for all visually meaningful changes (current non-Start module cards describe intended effects rather than exact screenshots), operational behavior, light/dark/all skins/DPI and final physical acceptance.
 
 No whole-module or criterion promotion. Actual counts remain 28/87 for OPSIS, 98/312 overall. Physical acceptance deferred to Claude Desktop as requested.
+
+## ULTRA-GIGA-CORE-COMPLETION-02
+
+- fd10fa796e29d601151000ae44764672dcf7f84a: 48 graphical module diagrams; actual Start art and production taskbar geometry, native widget sample preview, specialist studio links. Job 151070008564 explicitly PASS all 48 diagram rendering assertions. CI: 49110848725 success; 49110848749 success; 49110848718 in_progress
+- 631ccff2c2d5143bc47d2793b96dc6aef9dac37b: Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests. CI: 49110973868 success; 49110973875 success; 49110973877 in_progress
+- 4f7b89de680ae340430a1bf7b98da07641b38354: Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection. CI: 49111053267 success; 49111053226 in_progress; 49111053228 in_progress
+- 8773999f103f7cf28c7532bfeb631ea5b7037836: 21-effect Audio Visualizer gallery, palette display, explicit selection and nonpersistent synthetic renderer trial with metadata hidden. Initial Windows build failed CS1955 due to local button helper scope; corrected in f88bced2. CI: 49111217342 failure; 49111217330 failure; 49111217339 in_progress
+- 66039acf7ec098a212d267cce5e59b4d5d9968ad: Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2. CI: 49111410173 in_progress; 49111410227 in_progress; 49111410169 in_progress
+- f88bced28b9d05f10deb820d198339a4cb16602c: Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required. CI: 49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress
+
+The 48-module diagram rendering test passed on Windows; the final combined candidate remains pending. Earlier 12/12 workflows passed. Original registry flags and 98/312, 28/87 certification totals unchanged.

@@ -47,9 +47,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -82,9 +82,9 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -105,9 +105,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -170,9 +170,9 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected actual Start artwork and intended effect description",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "production Start artwork / production taskbar geometry with schematic effect",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       },
       "core_focus_changes": [
@@ -225,9 +225,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected actual Start artwork and intended effect description",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "production Start artwork / production taskbar geometry with schematic effect",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -407,9 +407,9 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected actual Start artwork and intended effect description",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "production Start artwork / production taskbar geometry with schematic effect",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       },
       "core_focus_changes": [
@@ -465,9 +465,9 @@
         "DEV-E02"
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected actual Start artwork and intended effect description",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "production Start artwork / production taskbar geometry with schematic effect",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -505,9 +505,9 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected actual Start artwork and intended effect description",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "production Start artwork / production taskbar geometry with schematic effect",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -528,9 +528,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected actual Start artwork and intended effect description",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "production Start artwork / production taskbar geometry with schematic effect",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -551,9 +551,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected actual Start artwork and intended effect description",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "production Start artwork / production taskbar geometry with schematic effect",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -574,11 +574,23 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "4f7b89de680ae340430a1bf7b98da07641b38354",
+          "ci": [
+            49111053267,
+            49111053226,
+            49111053228
+          ],
+          "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "explorer.advanced",
@@ -767,11 +779,23 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "4f7b89de680ae340430a1bf7b98da07641b38354",
+          "ci": [
+            49111053267,
+            49111053226,
+            49111053228
+          ],
+          "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "explorer.context-menu",
@@ -790,9 +814,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -813,9 +837,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -835,9 +859,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -885,9 +909,9 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -908,9 +932,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -943,9 +967,9 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -993,9 +1017,9 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1045,9 +1069,9 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1071,9 +1095,9 @@
         "DEV-E08"
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1094,9 +1118,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1117,9 +1141,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1140,9 +1164,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1163,9 +1187,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1186,9 +1210,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1235,11 +1259,33 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        },
+        {
+          "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+          "ci": [
+            49111490485,
+            49111490436,
+            49111490481
+          ],
+          "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "theme.icon-atlas",
@@ -1257,9 +1303,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1280,9 +1326,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1448,11 +1494,33 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        },
+        {
+          "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+          "ci": [
+            49111490485,
+            49111490436,
+            49111490481
+          ],
+          "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "theme.pack-export",
@@ -1471,9 +1539,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1495,9 +1563,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1518,9 +1586,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1541,9 +1609,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1564,9 +1632,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1587,9 +1655,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1610,9 +1678,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -1633,11 +1701,33 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "native renderer sample with illustrative fallback",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "ci": [
+            49110973868,
+            49110973875,
+            49110973877
+          ],
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+          "progress_credit": 0
+        },
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "widgets.rainmeter-bridge",
@@ -1830,9 +1920,9 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "native renderer sample with illustrative fallback",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       },
       "core_focus_changes": [
@@ -1854,6 +1944,26 @@
             49105157403
           ],
           "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+          "progress_credit": 0
+        },
+        {
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "ci": [
+            49110973868,
+            49110973875,
+            49110973877
+          ],
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+          "progress_credit": 0
+        },
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
           "progress_credit": 0
         }
       ]
@@ -1914,9 +2024,9 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "native renderer sample with illustrative fallback",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       },
       "core_focus_changes": [
@@ -1938,6 +2048,26 @@
             49105157403
           ],
           "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+          "progress_credit": 0
+        },
+        {
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "ci": [
+            49110973868,
+            49110973875,
+            49110973877
+          ],
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+          "progress_credit": 0
+        },
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
           "progress_credit": 0
         }
       ]
@@ -1999,11 +2129,33 @@
         }
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "native renderer sample with illustrative fallback",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "ci": [
+            49110973868,
+            49110973875,
+            49110973877
+          ],
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+          "progress_credit": 0
+        },
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "widgets.layout-studio",
@@ -2048,11 +2200,33 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "native renderer sample with illustrative fallback",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "ci": [
+            49110973868,
+            49110973875,
+            49110973877
+          ],
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+          "progress_credit": 0
+        },
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "widgets.data-sources",
@@ -2072,11 +2246,33 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "native renderer sample with illustrative fallback",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+          "ci": [
+            49110973868,
+            49110973875,
+            49110973877
+          ],
+          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
+          "progress_credit": 0
+        },
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "automation.studio",
@@ -2095,9 +2291,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -2130,9 +2326,9 @@
         "progress_credit": 0
       },
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -2158,9 +2354,9 @@
         "DEV-I05"
       ],
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     },
@@ -2181,11 +2377,33 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+          "ci": [
+            49111410173,
+            49111410227,
+            49111410169
+          ],
+          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        },
+        {
+          "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+          "ci": [
+            49111490485,
+            49111490436,
+            49111490481
+          ],
+          "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "control.opsis-center",
@@ -2205,9 +2423,9 @@
       "verification": "pending_exact_feature_evidence",
       "progress_credit": 0,
       "preview_presentation": {
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "mode": "selected intended effect description; not an exact live screenshot",
-        "status": "implemented_pending_full_ui_acceptance",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "mode": "feature-family graphical effect diagram, not a live screenshot",
+        "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
       }
     }
@@ -2924,102 +3142,133 @@
   "latest_rolling_implementation": {
     "repo": "gs-applabs/Opsis",
     "branch": "develop/3.6.0.3750",
-    "head": "0050ce12c199913315342074afd61be3ded8cf74",
-    "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+    "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+    "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
     "ci": [
-      49105157323,
-      49105157327,
-      49105157403
+      49111490485,
+      49111490436,
+      49111490481
     ],
     "ci_results": [
       {
-        "id": 49105157323,
+        "id": 49111490485,
         "status": "in_progress",
-        "conclusion": null,
-        "name": "OPSIS 3750 core foundation (development only)"
+        "conclusion": null
       },
       {
-        "id": 49105157327,
+        "id": 49111490436,
         "status": "in_progress",
-        "conclusion": null,
-        "name": "Opsis RC plugin compatibility"
+        "conclusion": null
       },
       {
-        "id": 49105157403,
+        "id": 49111490481,
         "status": "in_progress",
-        "conclusion": null,
-        "name": "OPSIS 3750 actual installer upgrade acceptance"
+        "conclusion": null
       }
     ],
-    "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
+    "status": "49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress",
     "progress_credit": 0,
-    "pass": "ROLLING15-OPSIS-CORE-COMPLETION-FOCUS",
+    "pass": "ULTRA-GIGA-CORE-COMPLETION-02",
     "prior": {
       "repo": "gs-applabs/Opsis",
       "branch": "develop/3.6.0.3750",
-      "head": "d872603051cd5f567abf10077f9e9b79d27ff5ce",
-      "scope": "Exact immutable theme review reuses appearance graphical preview and includes weather scene settings, SHA-256 and explicit install-only consent; Gallery and Command Palette share owner; installed versions are previewed against verified receipts; page disposal cancels official review, button single-flight. Three smoke assertions. No automatic apply or new marketplace engine.",
+      "head": "0050ce12c199913315342074afd61be3ded8cf74",
+      "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
       "ci": [
-        49101947854,
-        49101947882,
-        49101947898
+        49105157323,
+        49105157327,
+        49105157403
       ],
-      "status": "49101947854 in_progress; 49101947882 in_progress; 49101947898 success",
       "ci_results": [
         {
-          "id": 49101947854,
+          "id": 49105157323,
           "status": "in_progress",
-          "conclusion": null
+          "conclusion": null,
+          "name": "OPSIS 3750 core foundation (development only)"
         },
         {
-          "id": 49101947882,
+          "id": 49105157327,
           "status": "in_progress",
-          "conclusion": null
+          "conclusion": null,
+          "name": "Opsis RC plugin compatibility"
         },
         {
-          "id": 49101947898,
-          "status": "completed",
-          "conclusion": "success"
+          "id": 49105157403,
+          "status": "in_progress",
+          "conclusion": null,
+          "name": "OPSIS 3750 actual installer upgrade acceptance"
         }
       ],
-      "pass": "ROLLING-GIGA-PASS-15",
+      "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
       "progress_credit": 0,
-      "allocation_target": {
-        "Opsis": 75,
-        "OpsisMediaSuite": 15,
-        "OpsisNewsCrawler": 5,
-        "Kombos": 5
-      },
+      "pass": "ROLLING15-OPSIS-CORE-COMPLETION-FOCUS",
       "prior": {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "17eb24665fdf6d6602512878ad087029540b3318",
-        "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes.",
+        "head": "d872603051cd5f567abf10077f9e9b79d27ff5ce",
+        "scope": "Exact immutable theme review reuses appearance graphical preview and includes weather scene settings, SHA-256 and explicit install-only consent; Gallery and Command Palette share owner; installed versions are previewed against verified receipts; page disposal cancels official review, button single-flight. Three smoke assertions. No automatic apply or new marketplace engine.",
         "ci": [
-          48769015922,
-          48769016051,
-          48769015842
+          49101947854,
+          49101947882,
+          49101947898
         ],
-        "status": "pending exact CI",
-        "pass": "ROLLING-GIGA-PASS-14",
+        "status": "49101947854 in_progress; 49101947882 in_progress; 49101947898 success",
+        "ci_results": [
+          {
+            "id": 49101947854,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49101947882,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49101947898,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "pass": "ROLLING-GIGA-PASS-15",
         "progress_credit": 0,
-        "prior": {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "93e0843056b04798389a781937951e0a3b56540d",
-          "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions.",
-          "ci": [
-            48768743229,
-            48768743186,
-            48768743205
-          ],
-          "status": "3 queued"
-        },
         "allocation_target": {
           "Opsis": 75,
           "OpsisMediaSuite": 15,
           "OpsisNewsCrawler": 5,
           "Kombos": 5
+        },
+        "prior": {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "17eb24665fdf6d6602512878ad087029540b3318",
+          "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes.",
+          "ci": [
+            48769015922,
+            48769016051,
+            48769015842
+          ],
+          "status": "pending exact CI",
+          "pass": "ROLLING-GIGA-PASS-14",
+          "progress_credit": 0,
+          "prior": {
+            "repo": "gs-applabs/Opsis",
+            "branch": "develop/3.6.0.3750",
+            "head": "93e0843056b04798389a781937951e0a3b56540d",
+            "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions.",
+            "ci": [
+              48768743229,
+              48768743186,
+              48768743205
+            ],
+            "status": "3 queued"
+          },
+          "allocation_target": {
+            "Opsis": 75,
+            "OpsisMediaSuite": 15,
+            "OpsisNewsCrawler": 5,
+            "Kombos": 5
+          }
         }
       }
     }
@@ -3032,153 +3281,204 @@
     "scope": "Exact static catalog and source reference integrity; not full runtime owner/lifecycle wiring. Twelve primary source entries read; remaining full owner audit not complete after connector ref errors. No criterion promotion."
   },
   "latest_user_core_focus": {
-    "pass": "ROLLING15-OPSIS-CORE-COMPLETION-FOCUS",
+    "pass": "ULTRA-GIGA-CORE-COMPLETION-02",
     "date": "2026-12-13",
-    "scope": "User-requested full native core closure with immediate mod presentation and Spectrum artwork work; not a new all-app rolling pass. Only the 3750 branch changed.",
+    "scope": "Follow-up to user-directed OPSIS 3750 full core closure. 3750 development branch only; existing owners retained.",
     "catalog": {
       "modules": 48,
       "native_declared": 44,
       "planned_or_partial": 4,
-      "preview_descriptions": 48,
+      "diagram_mapped": 48,
+      "diagram_render_test_pass": 48,
       "switch_adapters": 6,
       "start_designs": 18,
-      "spectrum_designs": 7
+      "spectrum_designs": 7,
+      "visualizer_presets": 21,
+      "explorer_review_fields": 7
     },
     "changes": [
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-        "scope": "48 canonical module tiles, searchable category filter, selected lower effect description, dependencies, conflicts, existing six genuine switches and settings navigation. Actual Start art rendering, illustrative/non-live effect descriptions for other modules. Seven canonical Spectrum derivatives (18 total Start choices).",
+        "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
+        "scope": "48 graphical module diagrams; actual Start art and production taskbar geometry, native widget sample preview, specialist studio links. Job 151070008564 explicitly PASS all 48 diagram rendering assertions.",
         "ci": [
-          49104683150,
-          49104683137,
-          49104683141
+          49110848725,
+          49110848749,
+          49110848718
         ],
         "ci_results": [
           {
-            "id": 49104683150,
+            "id": 49110848725,
             "status": "completed",
-            "conclusion": "success",
-            "name": "OPSIS 3750 core foundation (development only)"
+            "conclusion": "success"
           },
           {
-            "id": 49104683137,
+            "id": 49110848749,
             "status": "completed",
-            "conclusion": "success",
-            "name": "Opsis RC plugin compatibility"
+            "conclusion": "success"
           },
           {
-            "id": 49104683141,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "OPSIS 3750 actual installer upgrade acceptance"
+            "id": 49110848718,
+            "status": "in_progress",
+            "conclusion": null
           }
         ],
-        "status": "49104683150 success; 49104683137 success; 49104683141 success",
+        "status": "49110848725 success; 49110848749 success; 49110848718 in_progress",
         "progress_credit": 0
       },
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
-        "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
+        "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
+        "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
         "ci": [
-          49104809462,
-          49104809469,
-          49104809471
+          49110973868,
+          49110973875,
+          49110973877
         ],
         "ci_results": [
           {
-            "id": 49104809462,
+            "id": 49110973868,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49110973875,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 49110973877,
             "status": "in_progress",
-            "conclusion": null,
-            "name": "Opsis RC plugin compatibility"
-          },
-          {
-            "id": 49104809469,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "OPSIS 3750 core foundation (development only)"
-          },
-          {
-            "id": 49104809471,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "OPSIS 3750 actual installer upgrade acceptance"
+            "conclusion": null
           }
         ],
-        "status": "49104809462 in_progress; 49104809469 success; 49104809471 success",
+        "status": "49110973868 success; 49110973875 success; 49110973877 in_progress",
         "progress_credit": 0
       },
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "601cff61ae91f2df40a3ad24ae73c044e587bea0",
-        "scope": "Separate passive local Windhawk inventory includes disabled/configured/unknown mods; existing conflict guard continues to exclude disabled rows. Per-mod tiles and lower advisory detail. No external runtime, no public marketplace enumeration.",
+        "head": "4f7b89de680ae340430a1bf7b98da07641b38354",
+        "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
         "ci": [
-          49104928214,
-          49104928209,
-          49104928232
+          49111053267,
+          49111053226,
+          49111053228
         ],
         "ci_results": [
           {
-            "id": 49104928214,
-            "status": "in_progress",
-            "conclusion": null,
-            "name": "OPSIS 3750 actual installer upgrade acceptance"
+            "id": 49111053267,
+            "status": "completed",
+            "conclusion": "success"
           },
           {
-            "id": 49104928209,
+            "id": 49111053226,
             "status": "in_progress",
-            "conclusion": null,
-            "name": "Opsis RC plugin compatibility"
+            "conclusion": null
           },
           {
-            "id": 49104928232,
+            "id": 49111053228,
             "status": "in_progress",
-            "conclusion": null,
-            "name": "OPSIS 3750 core foundation (development only)"
+            "conclusion": null
           }
         ],
-        "status": "49104928214 in_progress; 49104928209 in_progress; 49104928232 in_progress",
+        "status": "49111053267 success; 49111053226 in_progress; 49111053228 in_progress",
         "progress_credit": 0
       },
       {
         "repo": "gs-applabs/Opsis",
         "branch": "develop/3.6.0.3750",
-        "head": "0050ce12c199913315342074afd61be3ded8cf74",
-        "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+        "head": "8773999f103f7cf28c7532bfeb631ea5b7037836",
+        "scope": "21-effect Audio Visualizer gallery, palette display, explicit selection and nonpersistent synthetic renderer trial with metadata hidden. Initial Windows build failed CS1955 due to local button helper scope; corrected in f88bced2.",
         "ci": [
-          49105157323,
-          49105157327,
-          49105157403
+          49111217342,
+          49111217330,
+          49111217339
         ],
         "ci_results": [
           {
-            "id": 49105157323,
-            "status": "in_progress",
-            "conclusion": null,
-            "name": "OPSIS 3750 core foundation (development only)"
+            "id": 49111217342,
+            "status": "completed",
+            "conclusion": "failure"
           },
           {
-            "id": 49105157327,
-            "status": "in_progress",
-            "conclusion": null,
-            "name": "Opsis RC plugin compatibility"
+            "id": 49111217330,
+            "status": "completed",
+            "conclusion": "failure"
           },
           {
-            "id": 49105157403,
+            "id": 49111217339,
             "status": "in_progress",
-            "conclusion": null,
-            "name": "OPSIS 3750 actual installer upgrade acceptance"
+            "conclusion": null
           }
         ],
-        "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
+        "status": "49111217342 failure; 49111217330 failure; 49111217339 in_progress",
+        "progress_credit": 0
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
+        "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+        "ci": [
+          49111410173,
+          49111410227,
+          49111410169
+        ],
+        "ci_results": [
+          {
+            "id": 49111410173,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49111410227,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49111410169,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "status": "49111410173 in_progress; 49111410227 in_progress; 49111410169 in_progress",
+        "progress_credit": 0
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+        "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
+        "ci": [
+          49111490485,
+          49111490436,
+          49111490481
+        ],
+        "ci_results": [
+          {
+            "id": 49111490485,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49111490436,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49111490481,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "status": "49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress",
         "progress_credit": 0
       }
     ],
-    "verification": "Scoped CI only; no new whole-criterion or full-module certification.",
+    "verification": "Prior 12/12 CI completed PASS. New exact scoped tests for module diagrams, Rainmeter labels and Explorer delta verified; final combined candidate pending. No new whole-module or full-criterion certification.",
     "progress_credit": 0,
     "remaining": [
       {
@@ -3187,19 +3487,23 @@
       },
       {
         "module": "explorer.advanced",
-        "scope": "Complete supported command/toolbar and native tab lifecycle integration, accessibility and physical restart/stale-window/rollback tests."
+        "scope": "Remaining native tab/command/toolbar lifecycle integration and actual physical desktop/restart/stale-window/rollback tests; selective seven-field review implemented."
       },
       {
         "module": "theme.gallery-marketplace",
-        "scope": "Production catalog, asset preview coverage, version lifecycle and rollback acceptance."
+        "scope": "Production catalog breadth and version lifecycle/rollback; selected data-only preview implemented, final exact CI and physical visual acceptance open."
       },
       {
         "module": "widgets.rainmeter-bridge",
-        "scope": "Complete bounded declarative conversion coverage and explicit unsupported-feature reporting; mixed layouts and advanced resource semantics remain open. No Lua/DLL/Bangs."
+        "scope": "Bounded native conversion lacks general free-positioned mixed layouts and advanced resource semantics; dynamic String labels implemented, no Lua/DLL/Bangs."
+      },
+      {
+        "module": "GS3-O27 Audio Visualizer",
+        "scope": "21 preset review and synthetic renderer preview implemented; prior button-scope compile failure fixed, final CI and physical device/display acceptance open."
       },
       {
         "module": "all 48",
-        "scope": "Review exact feature-owner and lifecycle wiring, visual previews for all visually meaningful changes (current non-Start module cards describe intended effects rather than exact screenshots), operational behavior, light/dark/all skins/DPI and final physical acceptance."
+        "scope": "All canonical module IDs have diagrams, but diagrams are not exact screenshots; full owner/lifecycle audit, visual parity, all skins and DPI, actual functional acceptance remain open. No new DeskContainers/DeskStrip or full Start takeover work this pass."
       }
     ],
     "excluded": [

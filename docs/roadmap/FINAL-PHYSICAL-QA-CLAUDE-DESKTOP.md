@@ -49,3 +49,11 @@ Per criterion: repository + exact SHA, artifact SHA256, environment, test steps,
 - Single/batch Rainmeter review renders converted native layout with sample data, never starts a live widget or samples system monitor, never installs before confirmation. Compare parent MeterStyle fixture against native preview, preserve parent row and override order, reject nested/active styles and check disposal/handles under repeated selection.
 - Windhawk passive inventory shows disabled/configured/unknown local rows separately from guard findings. Verify registry/portable discovery and no writes to external tools. Missing local data does not establish compatibility.
 - Full acceptance of all four planned/partial core modules remains open. Retain the Media Suite no-active-render-endpoint strict gate.
+
+## ULTRA-GIGA-CORE-COMPLETION-02 (2026-12-13)
+
+- Check all 48 graphical module diagrams, native sample rendering, selection, specialist links, narrow windows and high contrast/DPI. CI drawing test is not a real Windows screenshot or full visual certification.
+- Rainmeter %1 CPU/RAM and temporal labels: compare actual preview and runtime; reject unsupported substitutions; older layouts retain fallback. Check Greek/English.
+- Explorer seven preference before/after, cancel, check subset, exact stale observed snapshot rejection, actual native changes and original-user restoration.
+- Audio Visualizer 21 effects: explicitly preview without saving, synthetic data and hidden metadata, switch selected effect, close/cancel/expiry, no new microphone capture from preview, explicit apply only; actual device and display changes, suspension, privacy, host shutdown. Verify exact fixed f88bced2 or newer approved candidate.
+- Contribution tiles: preview without activation, explicit online download and digest, change selection/close during download, discard stale image, separate install action, no automatic changes.
