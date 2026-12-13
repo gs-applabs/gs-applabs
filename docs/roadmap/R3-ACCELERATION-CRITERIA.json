@@ -6076,7 +6076,7 @@
     "active_development_target": {
       "version": "3.6.0.3800",
       "branch": "develop/3.6.0.3750",
-      "head": "9d6f75e0991f3b48b60d1b73ebdc834e96420c73",
+      "head": "2cbc7db35c988a748677dd6853b34425c2a479be",
       "previous_version": "3.6.0.3750",
       "original_package_ids_unchanged": true
     },
@@ -6282,21 +6282,21 @@
           "sha": "9d6f75e0991f3b48b60d1b73ebdc834e96420c73",
           "ci": [
             {
-              "id": 49124276885,
-              "status": "in_progress",
-              "conclusion": null,
-              "name": "OPSIS 3800 core foundation (development only)"
-            },
-            {
               "id": 49124276815,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "OPSIS 3800 actual installer upgrade acceptance"
             },
             {
+              "id": 49124276885,
+              "status": "completed",
+              "conclusion": "success",
+              "name": "OPSIS 3800 core foundation (development only)"
+            },
+            {
               "id": 49124276812,
-              "status": "in_progress",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "Opsis RC plugin compatibility"
             }
           ]
@@ -6329,7 +6329,27 @@
       ],
       "implementation": "Portable materials and widget tint settings; exact comparison/readback/rollback; managed version activation for appearance only; existing graphic preview displays material and Start; atomic create-only preset and bounded primary read; official catalog 1 to 5 data-only bundles, four new 3800 assets; production parser verification in smoke.",
       "remaining": "Final CI, physical material/rendering validation, full weather/appearance combined version rollback, exclusive Start takeover, general Rainmeter layout. Windhawk integration owned by Claude is a dependency; no parallel duplicate implementation.",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "latest_ci": [
+        {
+          "id": 49124276815,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 actual installer upgrade acceptance"
+        },
+        {
+          "id": 49124276885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 core foundation (development only)"
+        },
+        {
+          "id": 49124276812,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Opsis RC plugin compatibility"
+        }
+      ]
     },
     "windhawk_parallel_integration": {
       "owner": "Claude (user-reported ongoing implementation)",
@@ -6337,6 +6357,85 @@
       "scope": "Full Windhawk capability integration and remediation of nonworking OPSIS features, compatibility 24H2+.",
       "policy": "Review GitHub branches/commits/PRs/CI periodically and before every core pass; no duplicate implementation or conflicting edits. On documented completion and relevant successful CI, reconcile changes against latest active head with optimistic concurrency, update core and roadmap; do not touch 3.0, cancel CI, or infer physical certification.",
       "monitoring": "Hourly condition watch configured; completion not independently verified yet.",
+      "progress_credit": 0
+    },
+    "core_closure_3800_04": {
+      "pass": "ULTRA GIGA CORE CLOSURE 04/06",
+      "head": "2cbc7db35c988a748677dd6853b34425c2a479be",
+      "base": "9d6f75e0991f3b48b60d1b73ebdc834e96420c73",
+      "branch": "develop/3.6.0.3750",
+      "version": "3.6.0.3800",
+      "commits": [
+        {
+          "sha": "af569acfea4259f512369220ba856820e6483d95",
+          "ci": [
+            {
+              "id": 49125169221,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            },
+            {
+              "id": 49125169206,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49125169225,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            }
+          ]
+        },
+        {
+          "sha": "2cbc7db35c988a748677dd6853b34425c2a479be",
+          "ci": [
+            {
+              "id": 49125268515,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            },
+            {
+              "id": 49125268062,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49125268056,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            }
+          ]
+        }
+      ],
+      "previous_ci": [
+        {
+          "id": 49124276815,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 actual installer upgrade acceptance"
+        },
+        {
+          "id": 49124276885,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 core foundation (development only)"
+        },
+        {
+          "id": 49124276812,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Opsis RC plugin compatibility"
+        }
+      ],
+      "implementation": "Optional bounded per-element geometry in native composite widget schema, explicit Rainmeter mixed/string placement, existing renderer scaling, Layout Studio numeric coordinates and graphical drag with clamping, inert preview and reviewed-save conflict protection. Existing stacked layout retained; create-only save and serialized startup settings. Added geometry and portable/render regression assertions.",
+      "windhawk": "Enumerated branch pages 1–2 and open PRs; no completed Windhawk integration found; no merge or overwrite of Claude work. Continue hourly monitoring and reconcile only verified compatible work.",
+      "remaining": "Relative/dynamic Rainmeter coordinates and arbitrary scripts unsupported; physical multi-monitor drag, geometry fidelity and full Rainmeter compatibility not certified. Full Start takeover and pending Windhawk remain open.",
       "progress_credit": 0
     }
   },
