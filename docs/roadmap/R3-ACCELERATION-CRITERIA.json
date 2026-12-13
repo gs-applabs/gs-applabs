@@ -6052,22 +6052,22 @@
       "initial_ci_only_head": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
       "ci": [
         {
+          "id": 49121518278,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 core foundation (development only)"
+        },
+        {
           "id": 49121518287,
-          "status": "in_progress",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "failure",
           "name": "Opsis RC plugin compatibility"
         },
         {
           "id": 49121518269,
-          "status": "in_progress",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "success",
           "name": "OPSIS 3800 actual installer upgrade acceptance"
-        },
-        {
-          "id": 49121518278,
-          "status": "in_progress",
-          "conclusion": null,
-          "name": "OPSIS 3800 core foundation (development only)"
         }
       ],
       "scope": "Same active development branch, build identity 3800, synchronized host/installer/lock/CI checks, development installer artifact, hot corner dispatch exception containment, workspace automation load-failure reporting. Four core obligations remain open, physical QA pending; no parallel development and no certification credit.",
@@ -6076,9 +6076,89 @@
     "active_development_target": {
       "version": "3.6.0.3800",
       "branch": "develop/3.6.0.3750",
-      "head": "fdfdc4513bfe41ffc8c553a10a0aeabe46965786",
+      "head": "f80bb2cee3bb92f8421d5879523ad13eab0f3f77",
       "previous_version": "3.6.0.3750",
       "original_package_ids_unchanged": true
+    },
+    "core_closure_3800_01": {
+      "pass": "ULTRA GIGA CORE CLOSURE 01/06",
+      "head": "f80bb2cee3bb92f8421d5879523ad13eab0f3f77",
+      "base": "fdfdc4513bfe41ffc8c553a10a0aeabe46965786",
+      "branch": "develop/3.6.0.3750",
+      "version": "3.6.0.3800",
+      "commits": [
+        {
+          "sha": "3201ee991c5b3b525113cc8588fd64d81f8ee557",
+          "ci": [
+            {
+              "id": 49122081888,
+              "status": "queued",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            },
+            {
+              "id": 49122081930,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            },
+            {
+              "id": 49122081919,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            }
+          ]
+        },
+        {
+          "sha": "f80bb2cee3bb92f8421d5879523ad13eab0f3f77",
+          "ci": [
+            {
+              "id": 49122189213,
+              "status": "queued",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49122189215,
+              "status": "queued",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            }
+          ]
+        }
+      ],
+      "previous_ci": {
+        "results": [
+          {
+            "id": 49121518278,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 core foundation (development only)"
+          },
+          {
+            "id": 49121518287,
+            "status": "completed",
+            "conclusion": "failure",
+            "name": "Opsis RC plugin compatibility"
+          },
+          {
+            "id": 49121518269,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3800 actual installer upgrade acceptance"
+          }
+        ],
+        "failure": "Session4 obsolete ResumeAutomaticTilingAfterSpans source assertion; replaced with transient suppression/pruning/no persisted preference mutation assertions and existing runtime test."
+      },
+      "modules": [
+        "start.shell-replacement",
+        "windows.taskbar replacement",
+        "AutoTile regression"
+      ],
+      "implementation": "Existing Start owner now tracks display and current native shell identity, rejects stale generation/fullscreen/held admission, reconciles popup bounds on owner tick/DPI, uses no-repeat registration, closes only owning display, corrects Studio modal and diagnostics lifecycle, validates window PID/thread on activation, rejects conflicting taskbar owner before persisted preference, logs failed actions. Dedicated existing disposable restart fixture now checks actual Start geometry and release.",
+      "remaining": "Native Win-key takeover not implemented; no full exclusive replacement or physical desktop certification. Explorer advanced, theme marketplace, Rainmeter free layout remain open. Dedicated restart fixture not executed in this pass.",
+      "progress_credit": 0
     }
   },
   "cross_app_implementation": {
