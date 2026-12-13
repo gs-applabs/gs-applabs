@@ -34,3 +34,10 @@ Per criterion: repository + exact SHA, artifact SHA256, environment, test steps,
 
 - PR 54 merged into integration/collage-advanced-a3 at 2026-12-11 10:27:28 UTC after initial soak 48748140637 completed successfully at 09:51:12 UTC. Merged SHA: 7f9938de53f5cacc766dfa4f8cad20900810030e. New exact integration soak 48763814582 PASS; native run 48763814568 job 149910274336 FAIL at Real LibVLC audio output control (strict endpoint gate): no active Windows render endpoint. Keep the physical test and evidence contract unchanged.
 - OPSIS 3750 exact scoped CI 48768743229, 48768743186, 48768743205, 48769015922, 48769016051, 48769015842 all PASS. Validate reviewed multi-monitor DeskZones application, combined DeskStrip launch groups and Rainmeter batch native import on final physical candidate; scoped CI is not full package certification.
+
+## ROLLING15 final physical regression additions
+
+- OPSIS 3750: review official and local themes with exact appearance/scene settings, open graphical preview, cancel and confirm install-only; close Gallery during download and confirm no late dialog/install. Verify installed-version review and edited-receipt rejection on final SHA. Test display at multiple DPI; no automatic application.
+- Media Suite: rename and clear a video bookmark label, navigate between media during edit, reject stale input, restart and restore a backup with legacy and labelled rows; verify exact final SHA. Native audio endpoint gate remains open.
+- NewsCrawler: source and 7/30-day filters, title ordering, reset, visible-only check/copy/export/remove semantics; Greek and English layout at supported DPIs.
+- Kombos: explicit Send and Enter share one request, stop and retry, select and copy part of reply, append only completed reply; actual global hotkey/host shutdown remains physical QA.
