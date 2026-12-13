@@ -794,6 +794,16 @@
           ],
           "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
           "progress_credit": 0
+        },
+        {
+          "head": "d56da0c8243e899c6d10a187bc34eb6110dc684d",
+          "ci": [
+            49112280616,
+            49112280581,
+            49112280610
+          ],
+          "scope": "Atomic create-only publication of named session and full library exports; validate named portable data before write.",
+          "progress_credit": 0
         }
       ]
     },
@@ -1519,6 +1529,16 @@
           ],
           "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
           "progress_credit": 0
+        },
+        {
+          "head": "d56da0c8243e899c6d10a187bc34eb6110dc684d",
+          "ci": [
+            49112280616,
+            49112280581,
+            49112280610
+          ],
+          "scope": "Shared theme bundle exporter validates exact produced ZIP, stages and flushes before create-only publication; no change to remote catalog or activation.",
+          "progress_credit": 0
         }
       ]
     },
@@ -1543,7 +1563,19 @@
         "mode": "feature-family graphical effect diagram, not a live screenshot",
         "status": "scoped_diagram_render_test_pass_full_feature_acceptance_pending",
         "progress_credit": 0
-      }
+      },
+      "core_focus_changes": [
+        {
+          "head": "d56da0c8243e899c6d10a187bc34eb6110dc684d",
+          "ci": [
+            49112280616,
+            49112280581,
+            49112280610
+          ],
+          "scope": "Shared theme bundle exporter validates exact produced ZIP, stages and flushes before create-only publication; no change to remote catalog or activation.",
+          "progress_credit": 0
+        }
+      ]
     },
     {
       "id": "wallpaper.weather",
@@ -1965,6 +1997,16 @@
           ],
           "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
           "progress_credit": 0
+        },
+        {
+          "head": "d56da0c8243e899c6d10a187bc34eb6110dc684d",
+          "ci": [
+            49112280616,
+            49112280581,
+            49112280610
+          ],
+          "scope": "Existing native importer admits declarative standalone Shape and Image MeterStyle properties; existing geometry and local sibling asset validators remain authoritative; active style options refused.",
+          "progress_credit": 0
         }
       ]
     },
@@ -2068,6 +2110,16 @@
             49111410169
           ],
           "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        },
+        {
+          "head": "d56da0c8243e899c6d10a187bc34eb6110dc684d",
+          "ci": [
+            49112280616,
+            49112280581,
+            49112280610
+          ],
+          "scope": "Existing native importer admits declarative standalone Shape and Image MeterStyle properties; existing geometry and local sibling asset validators remain authoritative; active style options refused.",
           "progress_credit": 0
         }
       ]
@@ -2224,6 +2276,16 @@
             49111410169
           ],
           "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
+          "progress_credit": 0
+        },
+        {
+          "head": "d56da0c8243e899c6d10a187bc34eb6110dc684d",
+          "ci": [
+            49112280616,
+            49112280581,
+            49112280610
+          ],
+          "scope": "Workspace portable exports/imports/duplication use staged flushed publication, validate portable roundtrip and reject ambiguous local profile JSON; safe backup fallback. No full workspace activation or multi-monitor certification.",
           "progress_credit": 0
         }
       ]
@@ -3281,6 +3343,106 @@
     "scope": "Exact static catalog and source reference integrity; not full runtime owner/lifecycle wiring. Twelve primary source entries read; remaining full owner audit not complete after connector ref errors. No criterion promotion."
   },
   "latest_user_core_focus": {
+    "pass": "ULTRA-GIGA-CORE-COMPLETION-03",
+    "date": "2026-12-13",
+    "repo": "gs-applabs/Opsis",
+    "branch": "develop/3.6.0.3750",
+    "head": "d56da0c8243e899c6d10a187bc34eb6110dc684d",
+    "previous_head": "f88bced28b9d05f10deb820d198339a4cb16602c",
+    "previous_pass_ci": {
+      "total": 18,
+      "success": 12,
+      "failure": 6,
+      "pending": 0,
+      "corrected_head_success": 3
+    },
+    "ci": [
+      49112280616,
+      49112280581,
+      49112280610
+    ],
+    "ci_results": [
+      {
+        "id": 49112280616,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49112280581,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49112280610,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "changes": [
+      {
+        "modules": [
+          "explorer.advanced"
+        ],
+        "scope": "Atomic create-only publication of named session and full library exports; validate named portable data before write."
+      },
+      {
+        "modules": [
+          "widgets.rainmeter-bridge",
+          "widgets.rainmeter-ini-import"
+        ],
+        "scope": "Existing native importer admits declarative standalone Shape and Image MeterStyle properties; existing geometry and local sibling asset validators remain authoritative; active style options refused."
+      },
+      {
+        "modules": [
+          "theme.pack-export",
+          "theme.gallery-marketplace"
+        ],
+        "scope": "Shared theme bundle exporter validates exact produced ZIP, stages and flushes before create-only publication; no change to remote catalog or activation."
+      },
+      {
+        "modules": [
+          "widgets.layout-studio"
+        ],
+        "scope": "Workspace portable exports/imports/duplication use staged flushed publication, validate portable roundtrip and reject ambiguous local profile JSON; safe backup fallback. No full workspace activation or multi-monitor certification."
+      }
+    ],
+    "tests": "Four portable publication assertions and three ExperienceSmoke assertions added; not yet certified by this report.",
+    "verification": "Source committed; exact workflow results recorded separately. No full module or original R3 package certification.",
+    "progress_credit": 0,
+    "remaining": [
+      {
+        "module": "start.shell-replacement",
+        "scope": "Full exclusive supported Start handoff, all displays/DPI, restart and native fallback acceptance; no unsupported Win-key interception."
+      },
+      {
+        "module": "explorer.advanced",
+        "scope": "Remaining native tab/command/toolbar lifecycle integration and actual physical desktop/restart/stale-window/rollback tests; selective seven-field review implemented."
+      },
+      {
+        "module": "theme.gallery-marketplace",
+        "scope": "Production catalog breadth and version lifecycle/rollback; selected data-only preview implemented, final exact CI and physical visual acceptance open."
+      },
+      {
+        "module": "widgets.rainmeter-bridge",
+        "scope": "Bounded native conversion lacks general free-positioned mixed layouts and advanced resource semantics; dynamic String labels implemented, no Lua/DLL/Bangs."
+      },
+      {
+        "module": "GS3-O27 Audio Visualizer",
+        "scope": "21 preset review and synthetic renderer preview implemented; prior button-scope compile failure fixed, final CI and physical device/display acceptance open."
+      },
+      {
+        "module": "all 48",
+        "scope": "All canonical module IDs have diagrams, but diagrams are not exact screenshots; full owner/lifecycle audit, visual parity, all skins and DPI, actual functional acceptance remain open. No new DeskContainers/DeskStrip or full Start takeover work this pass."
+      }
+    ],
+    "excluded": [
+      "OPSIS 3.0",
+      "GearWin",
+      "Chronikologio"
+    ],
+    "physical_qa": "Claude Desktop at final acceptance; no physical evidence claimed."
+  },
+  "previous_user_core_focus": {
     "pass": "ULTRA-GIGA-CORE-COMPLETION-02",
     "date": "2026-12-13",
     "scope": "Follow-up to user-directed OPSIS 3750 full core closure. 3750 development branch only; existing owners retained.",
@@ -3320,11 +3482,11 @@
           },
           {
             "id": 49110848718,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "status": "49110848725 success; 49110848749 success; 49110848718 in_progress",
+        "status": "49110848725 success; 49110848749 success; 49110848718 success",
         "progress_credit": 0
       },
       {
@@ -3350,11 +3512,11 @@
           },
           {
             "id": 49110973877,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "status": "49110973868 success; 49110973875 success; 49110973877 in_progress",
+        "status": "49110973868 success; 49110973875 success; 49110973877 success",
         "progress_credit": 0
       },
       {
@@ -3375,16 +3537,16 @@
           },
           {
             "id": 49111053226,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 49111053228,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "status": "49111053267 success; 49111053226 in_progress; 49111053228 in_progress",
+        "status": "49111053267 success; 49111053226 success; 49111053228 success",
         "progress_credit": 0
       },
       {
@@ -3410,11 +3572,11 @@
           },
           {
             "id": 49111217339,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "failure"
           }
         ],
-        "status": "49111217342 failure; 49111217330 failure; 49111217339 in_progress",
+        "status": "49111217342 failure; 49111217330 failure; 49111217339 failure",
         "progress_credit": 0
       },
       {
@@ -3429,22 +3591,22 @@
         ],
         "ci_results": [
           {
-            "id": 49111410173,
-            "status": "in_progress",
-            "conclusion": null
+            "id": 49111410169,
+            "status": "completed",
+            "conclusion": "failure"
           },
           {
             "id": 49111410227,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "failure"
           },
           {
-            "id": 49111410169,
-            "status": "in_progress",
-            "conclusion": null
+            "id": 49111410173,
+            "status": "completed",
+            "conclusion": "failure"
           }
         ],
-        "status": "49111410173 in_progress; 49111410227 in_progress; 49111410169 in_progress",
+        "status": "49111410169 failure; 49111410227 failure; 49111410173 failure",
         "progress_credit": 0
       },
       {
@@ -3459,26 +3621,26 @@
         ],
         "ci_results": [
           {
-            "id": 49111490485,
-            "status": "in_progress",
-            "conclusion": null
+            "id": 49111490436,
+            "status": "completed",
+            "conclusion": "success"
           },
           {
-            "id": 49111490436,
-            "status": "in_progress",
-            "conclusion": null
+            "id": 49111490485,
+            "status": "completed",
+            "conclusion": "success"
           },
           {
             "id": 49111490481,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success"
           }
         ],
-        "status": "49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress",
+        "status": "49111490436 success; 49111490485 success; 49111490481 success",
         "progress_credit": 0
       }
     ],
-    "verification": "Prior 12/12 CI completed PASS. New exact scoped tests for module diagrams, Rainmeter labels and Explorer delta verified; final combined candidate pending. No new whole-module or full-criterion certification.",
+    "verification": "All 18 workflows checked: 12 success, 6 historical compile failures. Final combined corrected f88bced2 exact CI 3/3 success. No full module certification.",
     "progress_credit": 0,
     "remaining": [
       {
