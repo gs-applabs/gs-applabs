@@ -45,7 +45,13 @@
       ],
       "acceptance": "Verify fingerprint change, explicit approval, independent holds, restart and restore; unknown builds fail closed; no automatic trust.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "safety.recovery-hub",
@@ -74,6 +80,12 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
       }
     },
     {
@@ -91,7 +103,13 @@
       ],
       "acceptance": "Unified diagnostic export, per-owner resource sampling, bounded logs, privacy review and long-running Windows hardware matrix.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "start.launcher",
@@ -150,6 +168,44 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected actual Start artwork and intended effect description",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      },
+      "core_focus_changes": [
+        {
+          "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+          "ci": [
+            49104683150,
+            49104683137,
+            49104683141
+          ],
+          "scope": "48 canonical module tiles, searchable category filter, selected lower effect description, dependencies, conflicts, existing six genuine switches and settings navigation. Actual Start art rendering, illustrative/non-live effect descriptions for other modules. Seven canonical Spectrum derivatives (18 total Start choices).",
+          "progress_credit": 0
+        },
+        {
+          "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
+          "ci": [
+            49104809462,
+            49104809469,
+            49104809471
+          ],
+          "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
+          "progress_credit": 0
+        },
+        {
+          "head": "0050ce12c199913315342074afd61be3ded8cf74",
+          "ci": [
+            49105157323,
+            49105157327,
+            49105157403
+          ],
+          "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+          "progress_credit": 0
+        }
       ]
     },
     {
@@ -167,7 +223,13 @@
       ],
       "acceptance": "Verify supported HKCU preferences, exact original restoration and unsupported build refusal; distinguish native configuration from custom Start.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected actual Start artwork and intended effect description",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "start.shell-replacement",
@@ -343,6 +405,44 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected actual Start artwork and intended effect description",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      },
+      "core_focus_changes": [
+        {
+          "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+          "ci": [
+            49104683150,
+            49104683137,
+            49104683141
+          ],
+          "scope": "48 canonical module tiles, searchable category filter, selected lower effect description, dependencies, conflicts, existing six genuine switches and settings navigation. Actual Start art rendering, illustrative/non-live effect descriptions for other modules. Seven canonical Spectrum derivatives (18 total Start choices).",
+          "progress_credit": 0
+        },
+        {
+          "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
+          "ci": [
+            49104809462,
+            49104809469,
+            49104809471
+          ],
+          "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
+          "progress_credit": 0
+        },
+        {
+          "head": "0050ce12c199913315342074afd61be3ded8cf74",
+          "ci": [
+            49105157323,
+            49105157327,
+            49105157403
+          ],
+          "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+          "progress_credit": 0
+        }
       ]
     },
     {
@@ -363,7 +463,13 @@
       "progress_credit": 0,
       "recovered_legacy_aliases": [
         "DEV-E02"
-      ]
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected actual Start artwork and intended effect description",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "taskbar.opsis-replacement",
@@ -397,6 +503,12 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected actual Start artwork and intended effect description",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
       }
     },
     {
@@ -414,7 +526,13 @@
       ],
       "acceptance": "Finish pixel-accurate live preview, sizing/alignment, item spacing and material controls on existing replacement only; persistent themes and DPI acceptance.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected actual Start artwork and intended effect description",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "taskbar.animation",
@@ -431,7 +549,13 @@
       ],
       "acceptance": "Expand native existing pulse with bounded per-element Acrylic/Mica-style motion and reduced-motion/energy fallback; no second animation loop.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected actual Start artwork and intended effect description",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "explorer.native",
@@ -448,7 +572,13 @@
       ],
       "acceptance": "Verify supported view preferences, exact snapshot, typed restore and read-only unsupported values.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "explorer.advanced",
@@ -635,7 +765,13 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
-      ]
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "explorer.context-menu",
@@ -652,7 +788,13 @@
       ],
       "acceptance": "Complete scoped reversible Opsis-owned entries, owner validation, legacy cleanup and safe restore; reject foreign/universal registry edits and verify Windows 11 behavior.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "windows.hot-corners",
@@ -669,7 +811,13 @@
       ],
       "acceptance": "Complete per-monitor actions, fullscreen suppression, debounce, opt-in and stop/restart; reuse existing automation actions.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "windows.window-rules",
@@ -685,7 +833,13 @@
       ],
       "acceptance": "Complete rule review, matching, monitor-aware placement/topmost, exact rollback, conflicting-rule precedence, and protected window refusal.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "desktop.snap-layouts",
@@ -729,6 +883,12 @@
         "scope": "Reviewed batch application of normalized layout to connected monitors, independent geometry and atomic existing store write; no window moves.",
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
       }
     },
     {
@@ -746,7 +906,13 @@
       ],
       "acceptance": "Complete layout/keyboard and monitor switching, focus restoration, safe hotkey coexistence and native visual/performance acceptance.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "desktop.spaces",
@@ -774,6 +940,12 @@
           48533481737
         ],
         "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
         "progress_credit": 0
       }
     },
@@ -818,6 +990,12 @@
         ],
         "scope": "Reviewed batch application of normalized layout to connected monitors, independent geometry and atomic existing store write; no window moves.",
         "verification": "pending_exact_feature_evidence",
+        "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
         "progress_credit": 0
       }
     },
@@ -865,6 +1043,12 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
       }
     },
     {
@@ -885,7 +1069,13 @@
       "progress_credit": 0,
       "recovered_legacy_aliases": [
         "DEV-E08"
-      ]
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "cursor.trails",
@@ -902,7 +1092,13 @@
       ],
       "acceptance": "Verify native pointer trail setting roundtrip, original-value restore and Windows version compatibility.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "cursor.effects",
@@ -919,7 +1115,13 @@
       ],
       "acceptance": "Finish visual FX controls, click ripple and halo, mixed DPI, reduced motion/fullscreen/battery pause and bounded resources; one overlay owner.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "screensaver.native",
@@ -936,7 +1138,13 @@
       ],
       "acceptance": "Verify native screen saver controls, current-user registration, timeout and exact previous settings restoration.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "screensaver.creator",
@@ -953,7 +1161,13 @@
       ],
       "acceptance": "Verify actual installed .scr lifecycle, safe opt-in selection and all supported scene types; advance scene authoring within existing host, no standalone competing runtime.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "screensaver.preview",
@@ -970,7 +1184,13 @@
       ],
       "acceptance": "Complete preview parity with installed host, monitor sizing, supported image formats, cancellation and resource cleanup.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "theme.appearance-presets",
@@ -1013,7 +1233,13 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
-      ]
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "theme.icon-atlas",
@@ -1029,7 +1255,13 @@
       ],
       "acceptance": "Complete role packs, folder colours, asset validation, exact-value recovery and appearance acceptance across supported Explorer builds.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "theme.dynamic-accent",
@@ -1046,7 +1278,13 @@
       ],
       "acceptance": "Verify wallpaper/scene color sources, contrast, refresh throttling, opt-in and restore without extra polling or Windows-wide mutation.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "theme.gallery-marketplace",
@@ -1208,7 +1446,13 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
-      ]
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "theme.pack-export",
@@ -1225,7 +1469,13 @@
       ],
       "acceptance": "Complete data-only roundtrip, schema/version migration, package hash/path limits, collision review and recovery; marketplace delegates installation to this engine.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "wallpaper.weather",
@@ -1243,7 +1493,13 @@
       ],
       "acceptance": "Complete provider/cache/offline weather, all existing scene presets, smooth playback, visibility and pause lifecycle; native GPU/VM visual acceptance.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "wallpaper.scene-composer",
@@ -1260,7 +1516,13 @@
       ],
       "acceptance": "Complete all existing scene parameters, validation, portable library, preview and rollback using existing renderer; verify saved scene parity and real desktop interaction.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "wallpaper.scene-rules",
@@ -1277,7 +1539,13 @@
       ],
       "acceptance": "Complete schedule conditions, weekdays, import review, duplicate/conflict handling, time changes and cancellation; delegate render to weather owner.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "wallpaper.scene-3d",
@@ -1294,7 +1562,13 @@
       ],
       "acceptance": "Complete existing spatial renderer and approved 3D landmark/scene gaps, realistic motion and occlusion, 2D fallback, resource constraints; no new renderer.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "wallpaper.performance",
@@ -1311,7 +1585,13 @@
       ],
       "acceptance": "Complete adaptive per-subsystem limits, pause/resume, hardware tier decisions, resource telemetry and endurance; reuse existing resource manager.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "wallpaper.gpu-manager",
@@ -1328,7 +1608,13 @@
       ],
       "acceptance": "Complete per-effect tuning, device/driver changes, GPU selection and fallback; bounded renderer budgets and native AMD/Intel/NVIDIA evidence where available.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "widgets.opsis",
@@ -1345,7 +1631,13 @@
       ],
       "acceptance": "Complete one native widget lifecycle, host placement, pause/recovery, resource limits and safe declarative rendering across themes and monitors.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "widgets.rainmeter-bridge",
@@ -1536,6 +1828,34 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      },
+      "core_focus_changes": [
+        {
+          "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
+          "ci": [
+            49104809462,
+            49104809469,
+            49104809471
+          ],
+          "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
+          "progress_credit": 0
+        },
+        {
+          "head": "0050ce12c199913315342074afd61be3ded8cf74",
+          "ci": [
+            49105157323,
+            49105157327,
+            49105157403
+          ],
+          "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+          "progress_credit": 0
+        }
       ]
     },
     {
@@ -1590,6 +1910,34 @@
           ],
           "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
           "verification": "pending_exact_feature_evidence",
+          "progress_credit": 0
+        }
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      },
+      "core_focus_changes": [
+        {
+          "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
+          "ci": [
+            49104809462,
+            49104809469,
+            49104809471
+          ],
+          "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
+          "progress_credit": 0
+        },
+        {
+          "head": "0050ce12c199913315342074afd61be3ded8cf74",
+          "ci": [
+            49105157323,
+            49105157327,
+            49105157403
+          ],
+          "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
           "progress_credit": 0
         }
       ]
@@ -1649,7 +1997,13 @@
           "verification": "pending_exact_feature_evidence",
           "progress_credit": 0
         }
-      ]
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "widgets.layout-studio",
@@ -1692,6 +2046,12 @@
         "scope": "Batch reviewed Rainmeter INI conversion through existing native widget importer and store; independent import results, no new meter compatibility claims.",
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
       }
     },
     {
@@ -1710,7 +2070,13 @@
       ],
       "acceptance": "Complete approved built-in and plugin data bindings, bounded refresh, cached fallback, consent and richer trusted online sources; no arbitrary code/network execution.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "automation.studio",
@@ -1727,7 +2093,13 @@
       ],
       "acceptance": "Complete reviewed rule library, supported triggers/conditions/actions, dry-run, conflict policy, limits, cancellation and recovery; existing scheduler only.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "automation.profile-scheduler",
@@ -1756,6 +2128,12 @@
         ],
         "verification": "pending_exact_feature_evidence",
         "progress_credit": 0
+      },
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
       }
     },
     {
@@ -1778,7 +2156,13 @@
       "recovered_legacy_aliases": [
         "DEV-D06",
         "DEV-I05"
-      ]
+      ],
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "plugin.gallery",
@@ -1795,7 +2179,13 @@
       ],
       "acceptance": "Complete typed contribution catalog, permissions and safe discovery/update/restore; Theme Marketplace adds a source/type view to this same gallery.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     },
     {
       "id": "control.opsis-center",
@@ -1813,7 +2203,13 @@
       ],
       "acceptance": "Complete unified navigation, per-module state with evidence-based Planned/Partial/Implemented/Verified presentation, disabled unsupported operations, all languages/themes/accessibility and no duplicate settings. Keep native admission separate from UI maturity.",
       "verification": "pending_exact_feature_evidence",
-      "progress_credit": 0
+      "progress_credit": 0,
+      "preview_presentation": {
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "mode": "selected intended effect description; not an exact live screenshot",
+        "status": "implemented_pending_full_ui_acceptance",
+        "progress_credit": 0
+      }
     }
   ],
   "latest_implementation": {
@@ -2528,69 +2924,103 @@
   "latest_rolling_implementation": {
     "repo": "gs-applabs/Opsis",
     "branch": "develop/3.6.0.3750",
-    "head": "d872603051cd5f567abf10077f9e9b79d27ff5ce",
-    "scope": "Exact immutable theme review reuses appearance graphical preview and includes weather scene settings, SHA-256 and explicit install-only consent; Gallery and Command Palette share owner; installed versions are previewed against verified receipts; page disposal cancels official review, button single-flight. Three smoke assertions. No automatic apply or new marketplace engine.",
+    "head": "0050ce12c199913315342074afd61be3ded8cf74",
+    "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
     "ci": [
-      49101947854,
-      49101947882,
-      49101947898
+      49105157323,
+      49105157327,
+      49105157403
     ],
-    "status": "49101947854 in_progress; 49101947882 in_progress; 49101947898 success",
     "ci_results": [
       {
-        "id": 49101947854,
+        "id": 49105157323,
         "status": "in_progress",
-        "conclusion": null
+        "conclusion": null,
+        "name": "OPSIS 3750 core foundation (development only)"
       },
       {
-        "id": 49101947882,
+        "id": 49105157327,
         "status": "in_progress",
-        "conclusion": null
+        "conclusion": null,
+        "name": "Opsis RC plugin compatibility"
       },
       {
-        "id": 49101947898,
-        "status": "completed",
-        "conclusion": "success"
+        "id": 49105157403,
+        "status": "in_progress",
+        "conclusion": null,
+        "name": "OPSIS 3750 actual installer upgrade acceptance"
       }
     ],
-    "pass": "ROLLING-GIGA-PASS-15",
+    "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
     "progress_credit": 0,
-    "allocation_target": {
-      "Opsis": 75,
-      "OpsisMediaSuite": 15,
-      "OpsisNewsCrawler": 5,
-      "Kombos": 5
-    },
+    "pass": "ROLLING15-OPSIS-CORE-COMPLETION-FOCUS",
     "prior": {
       "repo": "gs-applabs/Opsis",
       "branch": "develop/3.6.0.3750",
-      "head": "17eb24665fdf6d6602512878ad087029540b3318",
-      "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes.",
+      "head": "d872603051cd5f567abf10077f9e9b79d27ff5ce",
+      "scope": "Exact immutable theme review reuses appearance graphical preview and includes weather scene settings, SHA-256 and explicit install-only consent; Gallery and Command Palette share owner; installed versions are previewed against verified receipts; page disposal cancels official review, button single-flight. Three smoke assertions. No automatic apply or new marketplace engine.",
       "ci": [
-        48769015922,
-        48769016051,
-        48769015842
+        49101947854,
+        49101947882,
+        49101947898
       ],
-      "status": "pending exact CI",
-      "pass": "ROLLING-GIGA-PASS-14",
+      "status": "49101947854 in_progress; 49101947882 in_progress; 49101947898 success",
+      "ci_results": [
+        {
+          "id": 49101947854,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49101947882,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49101947898,
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "pass": "ROLLING-GIGA-PASS-15",
       "progress_credit": 0,
-      "prior": {
-        "repo": "gs-applabs/Opsis",
-        "branch": "develop/3.6.0.3750",
-        "head": "93e0843056b04798389a781937951e0a3b56540d",
-        "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions.",
-        "ci": [
-          48768743229,
-          48768743186,
-          48768743205
-        ],
-        "status": "3 queued"
-      },
       "allocation_target": {
         "Opsis": 75,
         "OpsisMediaSuite": 15,
         "OpsisNewsCrawler": 5,
         "Kombos": 5
+      },
+      "prior": {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "17eb24665fdf6d6602512878ad087029540b3318",
+        "scope": "Rainmeter batch selects 1–12 INI, asynchronous bounded data-only conversion with per-file errors, checked review and native widget preview, cancellation on dialog close, exact reviewed conversion import via existing widget store; no existing name overwrite or automatic launch, independent per-file imports with results. Three smoke assertions. Inherits DeskZones and DeskStrip changes.",
+        "ci": [
+          48769015922,
+          48769016051,
+          48769015842
+        ],
+        "status": "pending exact CI",
+        "pass": "ROLLING-GIGA-PASS-14",
+        "progress_credit": 0,
+        "prior": {
+          "repo": "gs-applabs/Opsis",
+          "branch": "develop/3.6.0.3750",
+          "head": "93e0843056b04798389a781937951e0a3b56540d",
+          "scope": "DeskZones reviewed monitor selection with topology recheck, independent normalized geometry per screen, atomic existing store write before cache publication, unrelated layouts unchanged, no window move; DeskStrip combine existing launch groups into new group through existing editor, deduplicate preserve order, reject overflow, explicit review and no automatic execution. Four smoke assertions.",
+          "ci": [
+            48768743229,
+            48768743186,
+            48768743205
+          ],
+          "status": "3 queued"
+        },
+        "allocation_target": {
+          "Opsis": 75,
+          "OpsisMediaSuite": 15,
+          "OpsisNewsCrawler": 5,
+          "Kombos": 5
+        }
       }
     }
   },
@@ -2600,5 +3030,183 @@
     "rows": 48,
     "missing_paths": 0,
     "scope": "Exact static catalog and source reference integrity; not full runtime owner/lifecycle wiring. Twelve primary source entries read; remaining full owner audit not complete after connector ref errors. No criterion promotion."
+  },
+  "latest_user_core_focus": {
+    "pass": "ROLLING15-OPSIS-CORE-COMPLETION-FOCUS",
+    "date": "2026-12-13",
+    "scope": "User-requested full native core closure with immediate mod presentation and Spectrum artwork work; not a new all-app rolling pass. Only the 3750 branch changed.",
+    "catalog": {
+      "modules": 48,
+      "native_declared": 44,
+      "planned_or_partial": 4,
+      "preview_descriptions": 48,
+      "switch_adapters": 6,
+      "start_designs": 18,
+      "spectrum_designs": 7
+    },
+    "changes": [
+      {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
+        "scope": "48 canonical module tiles, searchable category filter, selected lower effect description, dependencies, conflicts, existing six genuine switches and settings navigation. Actual Start art rendering, illustrative/non-live effect descriptions for other modules. Seven canonical Spectrum derivatives (18 total Start choices).",
+        "ci": [
+          49104683150,
+          49104683137,
+          49104683141
+        ],
+        "ci_results": [
+          {
+            "id": 49104683150,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3750 core foundation (development only)"
+          },
+          {
+            "id": 49104683137,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Opsis RC plugin compatibility"
+          },
+          {
+            "id": 49104683141,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3750 actual installer upgrade acceptance"
+          }
+        ],
+        "status": "49104683150 success; 49104683137 success; 49104683141 success",
+        "progress_credit": 0
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
+        "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
+        "ci": [
+          49104809462,
+          49104809469,
+          49104809471
+        ],
+        "ci_results": [
+          {
+            "id": 49104809462,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "Opsis RC plugin compatibility"
+          },
+          {
+            "id": 49104809469,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3750 core foundation (development only)"
+          },
+          {
+            "id": 49104809471,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "OPSIS 3750 actual installer upgrade acceptance"
+          }
+        ],
+        "status": "49104809462 in_progress; 49104809469 success; 49104809471 success",
+        "progress_credit": 0
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "601cff61ae91f2df40a3ad24ae73c044e587bea0",
+        "scope": "Separate passive local Windhawk inventory includes disabled/configured/unknown mods; existing conflict guard continues to exclude disabled rows. Per-mod tiles and lower advisory detail. No external runtime, no public marketplace enumeration.",
+        "ci": [
+          49104928214,
+          49104928209,
+          49104928232
+        ],
+        "ci_results": [
+          {
+            "id": 49104928214,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "OPSIS 3750 actual installer upgrade acceptance"
+          },
+          {
+            "id": 49104928209,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "Opsis RC plugin compatibility"
+          },
+          {
+            "id": 49104928232,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "OPSIS 3750 core foundation (development only)"
+          }
+        ],
+        "status": "49104928214 in_progress; 49104928209 in_progress; 49104928232 in_progress",
+        "progress_credit": 0
+      },
+      {
+        "repo": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3750",
+        "head": "0050ce12c199913315342074afd61be3ded8cf74",
+        "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
+        "ci": [
+          49105157323,
+          49105157327,
+          49105157403
+        ],
+        "ci_results": [
+          {
+            "id": 49105157323,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "OPSIS 3750 core foundation (development only)"
+          },
+          {
+            "id": 49105157327,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "Opsis RC plugin compatibility"
+          },
+          {
+            "id": 49105157403,
+            "status": "in_progress",
+            "conclusion": null,
+            "name": "OPSIS 3750 actual installer upgrade acceptance"
+          }
+        ],
+        "status": "49105157323 in_progress; 49105157327 in_progress; 49105157403 in_progress",
+        "progress_credit": 0
+      }
+    ],
+    "verification": "Scoped CI only; no new whole-criterion or full-module certification.",
+    "progress_credit": 0,
+    "remaining": [
+      {
+        "module": "start.shell-replacement",
+        "scope": "Full exclusive supported Start handoff, all displays/DPI, restart and native fallback acceptance; no unsupported Win-key interception."
+      },
+      {
+        "module": "explorer.advanced",
+        "scope": "Complete supported command/toolbar and native tab lifecycle integration, accessibility and physical restart/stale-window/rollback tests."
+      },
+      {
+        "module": "theme.gallery-marketplace",
+        "scope": "Production catalog, asset preview coverage, version lifecycle and rollback acceptance."
+      },
+      {
+        "module": "widgets.rainmeter-bridge",
+        "scope": "Complete bounded declarative conversion coverage and explicit unsupported-feature reporting; mixed layouts and advanced resource semantics remain open. No Lua/DLL/Bangs."
+      },
+      {
+        "module": "all 48",
+        "scope": "Review exact feature-owner and lifecycle wiring, visual previews for all visually meaningful changes (current non-Start module cards describe intended effects rather than exact screenshots), operational behavior, light/dark/all skins/DPI and final physical acceptance."
+      }
+    ],
+    "excluded": [
+      "OPSIS 3.0",
+      "GearWin",
+      "Chronikologio"
+    ],
+    "physical_qa": "Claude Desktop at final candidate; no physical acceptance in this pass."
   }
 }

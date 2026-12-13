@@ -41,3 +41,11 @@ Per criterion: repository + exact SHA, artifact SHA256, environment, test steps,
 - Media Suite: rename and clear a video bookmark label, navigate between media during edit, reject stale input, restart and restore a backup with legacy and labelled rows; verify exact final SHA. Native audio endpoint gate remains open.
 - NewsCrawler: source and 7/30-day filters, title ordering, reset, visible-only check/copy/export/remove semantics; Greek and English layout at supported DPIs.
 - Kombos: explicit Send and Enter share one request, stop and retry, select and copy part of reply, append only completed reply; actual global hotkey/host shutdown remains physical QA.
+
+## OPSIS 3750 — core module gallery and Spectrum focus (2026-12-13)
+
+- Validate all 48 canonical module cards, search/category selection, selection-preserving preview, actual adapter states, six genuine switches, existing settings navigation and compatibility read-only behavior. The intended-effect cards are not exact screenshots; complete feature-specific visual previews and all-skins/DPI/accessibility matrix before full UI certification.
+- Compare 18 Start designs including seven Spectrum derivatives on light/dark taskbars, small icons, multiple DPIs; cancel must preserve prior style; confirm applies only to admitted Opsis taskbar. Validate real registered shortcut, supported keyboard invocation, per-monitor placement, native Start fallback and Explorer restart. Do not claim unsupported Win-key takeover.
+- Single/batch Rainmeter review renders converted native layout with sample data, never starts a live widget or samples system monitor, never installs before confirmation. Compare parent MeterStyle fixture against native preview, preserve parent row and override order, reject nested/active styles and check disposal/handles under repeated selection.
+- Windhawk passive inventory shows disabled/configured/unknown local rows separately from guard findings. Verify registry/portable discovery and no writes to external tools. Missing local data does not establish compatibility.
+- Full acceptance of all four planned/partial core modules remains open. Retain the Media Suite no-active-render-endpoint strict gate.
