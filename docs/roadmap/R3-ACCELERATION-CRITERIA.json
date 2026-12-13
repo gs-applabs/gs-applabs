@@ -6076,7 +6076,7 @@
     "active_development_target": {
       "version": "3.6.0.3800",
       "branch": "develop/3.6.0.3750",
-      "head": "7697cf6cc467925a176f459c0053c70bc832bc11",
+      "head": "9d6f75e0991f3b48b60d1b73ebdc834e96420c73",
       "previous_version": "3.6.0.3750",
       "original_package_ids_unchanged": true
     },
@@ -6200,22 +6200,22 @@
           "sha": "7697cf6cc467925a176f459c0053c70bc832bc11",
           "ci": [
             {
-              "id": 49123085388,
-              "status": "queued",
-              "conclusion": null,
-              "name": "Opsis RC plugin compatibility"
+              "id": 49123085391,
+              "status": "completed",
+              "conclusion": "success",
+              "name": "OPSIS 3800 core foundation (development only)"
             },
             {
               "id": 49123085403,
-              "status": "queued",
-              "conclusion": null,
+              "status": "completed",
+              "conclusion": "success",
               "name": "OPSIS 3800 actual installer upgrade acceptance"
             },
             {
-              "id": 49123085391,
-              "status": "queued",
-              "conclusion": null,
-              "name": "OPSIS 3800 core foundation (development only)"
+              "id": 49123085388,
+              "status": "completed",
+              "conclusion": "success",
+              "name": "Opsis RC plugin compatibility"
             }
           ]
         }
@@ -6246,6 +6246,97 @@
       ],
       "implementation": "Existing native tabs support insert-after-selected and append; reviewed source/target navigation, immutable reviewed folder order, selection restoration on cancellation, created tab location validation before rollback close, full reorder rollback verification, reviewed default session write, bounded native command bar readback; existing Start scan bounded wait and cancellation safe. Deterministic ShellSmoke tab fixtures integrated into core CI, six regression cases added.",
       "remaining": "Physical native Explorer multi-display/restart and UIA provider capability acceptance; native Win-key takeover, production marketplace and general Rainmeter layout remain open. No full module closure or certification credit.",
+      "progress_credit": 0
+    },
+    "core_closure_3800_03": {
+      "pass": "ULTRA GIGA CORE CLOSURE 03/06",
+      "head": "9d6f75e0991f3b48b60d1b73ebdc834e96420c73",
+      "base": "7697cf6cc467925a176f459c0053c70bc832bc11",
+      "branch": "develop/3.6.0.3750",
+      "version": "3.6.0.3800",
+      "commits": [
+        {
+          "sha": "4673560e2d64ed40f0dcf27ce20e0ef0a79c1c04",
+          "ci": [
+            {
+              "id": 49124130868,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49124130854,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            },
+            {
+              "id": 49124130875,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            }
+          ]
+        },
+        {
+          "sha": "9d6f75e0991f3b48b60d1b73ebdc834e96420c73",
+          "ci": [
+            {
+              "id": 49124276885,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 core foundation (development only)"
+            },
+            {
+              "id": 49124276815,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "OPSIS 3800 actual installer upgrade acceptance"
+            },
+            {
+              "id": 49124276812,
+              "status": "in_progress",
+              "conclusion": null,
+              "name": "Opsis RC plugin compatibility"
+            }
+          ]
+        }
+      ],
+      "previous_ci": [
+        {
+          "id": 49123085391,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 core foundation (development only)"
+        },
+        {
+          "id": 49123085403,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "OPSIS 3800 actual installer upgrade acceptance"
+        },
+        {
+          "id": 49123085388,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Opsis RC plugin compatibility"
+        }
+      ],
+      "modules": [
+        "theme marketplace",
+        "Appearance",
+        "PrismVeil"
+      ],
+      "implementation": "Portable materials and widget tint settings; exact comparison/readback/rollback; managed version activation for appearance only; existing graphic preview displays material and Start; atomic create-only preset and bounded primary read; official catalog 1 to 5 data-only bundles, four new 3800 assets; production parser verification in smoke.",
+      "remaining": "Final CI, physical material/rendering validation, full weather/appearance combined version rollback, exclusive Start takeover, general Rainmeter layout. Windhawk integration owned by Claude is a dependency; no parallel duplicate implementation.",
+      "progress_credit": 0
+    },
+    "windhawk_parallel_integration": {
+      "owner": "Claude (user-reported ongoing implementation)",
+      "status": "awaiting verified completion",
+      "scope": "Full Windhawk capability integration and remediation of nonworking OPSIS features, compatibility 24H2+.",
+      "policy": "Review GitHub branches/commits/PRs/CI periodically and before every core pass; no duplicate implementation or conflicting edits. On documented completion and relevant successful CI, reconcile changes against latest active head with optimistic concurrency, update core and roadmap; do not touch 3.0, cancel CI, or infer physical certification.",
+      "monitoring": "Hourly condition watch configured; completion not independently verified yet.",
       "progress_credit": 0
     }
   },
