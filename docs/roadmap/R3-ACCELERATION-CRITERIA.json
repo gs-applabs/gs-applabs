@@ -1750,7 +1750,7 @@
           "id": "GS2-M01.2",
           "title": "Verify single lifecycle and configuration path",
           "state": "unassessed",
-          "note": "ROLLING10 draft PR 54 exact 343b7536: suite HTTP/download shutdown cancellation, exclusive file ownership and shared drain implemented; configuration consolidation and exact runtime acceptance remain open. No promotion. ROLLING11 exact 7f9938de repairs HTTP failure precedence; PR54 not merged, prior hour soak passed but new CI pending. ROLLING12 PR54 4/4 PASS and fast-forward merged exact 7f9938de; integration push CI pending, full configuration path acceptance open.  CLOSURE03 exact ab7bf7b CI 49272011119 PASS actual active FFmpeg cancellation/drain. FUNCTIONAL04 adds photo ratings to shared settings backup and stale-write barrier, same schema used at main/renderer boundary. Full configuration path not yet closed."
+          "note": "ROLLING10 draft PR 54 exact 343b7536: suite HTTP/download shutdown cancellation, exclusive file ownership and shared drain implemented; configuration consolidation and exact runtime acceptance remain open. No promotion. ROLLING11 exact 7f9938de repairs HTTP failure precedence; PR54 not merged, prior hour soak passed but new CI pending. ROLLING12 PR54 4/4 PASS and fast-forward merged exact 7f9938de; integration push CI pending, full configuration path acceptance open.  CLOSURE03 exact ab7bf7b CI 49272011119 PASS actual active FFmpeg cancellation/drain. FUNCTIONAL04 adds photo ratings to shared settings backup and stale-write barrier, same schema used at main/renderer boundary. Full configuration path not yet closed. FUNCTIONAL04 exact 5276cb5 CI 49273413046 PASS 570/570 plus actual photo rating restore in two later processes. FUNCTIONAL05 routes audio/video converter options and destination mode/folder writes through existing shared backup validator and reload lock, including stale async picker and rebuild writes. Real renderer fixture and unit regression added; exact CI pending. Not full configuration closure."
         },
         {
           "id": "GS2-M01.3",
@@ -2666,7 +2666,7 @@
           "id": "GS2-K03.1",
           "title": "Verify existing AnywhereBar and shell integration",
           "state": "unassessed",
-          "note": "ROLLING12 ed68d54c Anywhere in-place cancellation and copy workflow; exact CI and actual shell acceptance pending. ROLLING15 6190eb6f explicit Anywhere Send and selectable response, shared request guard; actual global hotkey and shell integration open, no promotion."
+          "note": "ROLLING12 ed68d54c Anywhere in-place cancellation and copy workflow; exact CI and actual shell acceptance pending. ROLLING15 6190eb6f explicit Anywhere Send and selectable response, shared request guard; actual global hotkey and shell integration open, no promotion. FUNCTIONAL05: added localized persistent tray menu access to the existing Anywhere window, including conflict notification fallback and idempotent hotkey registration. Exact e25ff596 build/test 49274522315 199/199 PASS; actual Windows shell/hotkey conflict interactive acceptance not run."
         },
         {
           "id": "GS2-K03.2",
@@ -2677,7 +2677,7 @@
           "id": "GS2-K03.3",
           "title": "Test visibility and fallback under host shutdown",
           "state": "unassessed",
-          "note": "ROLLING07 691b08d7 closes existing Anywhere bar on actual host shutdown and rejects opening during exit; prevents appending a quick reply while main history is in flight or host exits; five policy cases and build/tests 48734730811 PASS. Physical visibility, hotkey negotiation and actual host shutdown acceptance remain unverified; no criterion credit."
+          "note": "ROLLING07 691b08d7 closes existing Anywhere bar on actual host shutdown and rejects opening during exit; prevents appending a quick reply while main history is in flight or host exits; five policy cases and build/tests 48734730811 PASS. Physical visibility, hotkey negotiation and actual host shutdown acceptance remain unverified; no criterion credit. FUNCTIONAL05: guard against dispatcher shutdown and reuse existing singleton opening from tray and conflict notification. Physical visibility and host integration remain open."
         }
       ]
     },
@@ -24666,13 +24666,20 @@
       "ci": [
         {
           "id": 49273413046,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success",
+          "tests_passed": 570,
+          "tests_failed": 0
         }
       ],
       "remaining": [
         "Full shared configuration, host transport and fallback, final public token admission, broad renderer IPC review, all remaining original feature groups and physical audio/print"
-      ]
+      ],
+      "acceptance": {
+        "run": 49273413046,
+        "job": 151597262602,
+        "scope": "Exact Windows CI 570/570; actual migrate and restore UI showed persisted photo rating; shared backup schema regression passed."
+      }
     },
     "counts": {
       "unassessed": 187,
@@ -24755,5 +24762,70 @@
     },
     "weightedHistoricalPercent": 40.38,
     "remaining": "Original scope definitions for numerous roadmap criteria not recovered. Full functional completion not established. Continue residual implementation and exact scope recovery; then consolidate tests. Legal rights, legal tax verification, editorial corpus and physical acceptance remain separate."
+  },
+  "media_kombo_functional05": {
+    "pass": "MEDIA-KOMBO-FUNCTIONAL-05",
+    "date": "2026-12-14",
+    "scope": "Production functionality: Anywhere fallback and encrypted settings persistence; common converter configuration persistence and real renderer restore. No installer automation, packaging or release.",
+    "previous_media_ci": {
+      "id": 49273413046,
+      "job": 151597262602,
+      "status": "completed",
+      "conclusion": "success",
+      "tests_passed": 570,
+      "tests_failed": 0
+    },
+    "kombos": {
+      "head": "e25ff596097e1a7cfbfbb38004642e35553e7859",
+      "branch": "master",
+      "files": 6,
+      "changes": [
+        "Existing tray menu localized Anywhere quick ask access and notification fallback if global shortcut conflicts",
+        "Idempotent global hotkey hook and shutdown guard",
+        "Independent settings snapshot encryption, serialized same-directory atomic replace, no plaintext backup, cleanup on failure",
+        "Regression locks existing file and verifies failed update leaves previous bytes, caller keys and passwords intact"
+      ],
+      "ci": [
+        {
+          "id": 49274522315,
+          "job": 151601066828,
+          "status": "completed",
+          "conclusion": "success",
+          "tests_passed": 199,
+          "tests_failed": 0
+        }
+      ],
+      "remaining": [
+        "Interactive shell negotiation, host shutdown visibility, actual cross-app client permissions, original complete gateway requirements, physical UI acceptance. Atomic persistence remains best effort at caller; no universal crash/disk durability claim."
+      ]
+    },
+    "media": {
+      "head": "ae7acc9fd8cfb85b909f7a473910daba2e663039",
+      "branch": "integration/collage-advanced-a3",
+      "files": 5,
+      "changes": [
+        "One shared guarded persistence method for audio/video options and destination paths/modes",
+        "Reject unknown or invalid values, skip unchanged writes and prevent stale controls/async folder results overwriting imported preferences",
+        "Real Electron seed uses production import, checks restored controls and blocks stale changes; unit regression"
+      ],
+      "ci": [
+        {
+          "id": 49274693574,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "remaining": [
+        "Full shared configuration ownership, host transport and coexistence, broad IPC audit, production UI token admission and remaining feature-level acceptance, physical audio/print"
+      ]
+    },
+    "counts": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    },
+    "new_full_criteria_credit": 0,
+    "stable_publication": "NOT_APPROVED",
+    "physical_acceptance": "NOT_TESTED"
   }
 }
