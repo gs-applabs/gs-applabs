@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-14",
+  "pass": "CLOSURE18",
+  "private_archive_verified": true,
+  "public_main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+  "permanent_delivery": {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "commit": "55271412f29883642949f5391263da029aaf33c5",
+    "branch": "delivery/ui-0.7.0",
+    "path": "delivery/unified-0.7.0-exact",
+    "run": 49256433831,
+    "status": "PASS",
+    "scope": "Original ZIP bytes and all DLLs preserved, verified exact original SHA256 and Git blob identities; no rebuilding, no stable release"
+  },
+  "adoption": [
+    {
+      "id": "Opsis@develop/3.6.0.3800",
+      "commit": "4eb5a69cf28ba2cf0079c9d8a762649ed2f86c64",
+      "kind": "WinForms",
+      "dllBlob": "0a6bd61c1fa6e2de861643114b25643219552b00",
+      "runs": [
+        {
+          "id": 49258063770,
+          "status": "in_progress"
+        },
+        {
+          "id": 49258063840,
+          "status": "in_progress"
+        },
+        {
+          "id": 49258063801,
+          "status": "in_progress"
+        }
+      ],
+      "status": "INTEGRATED_CI_PENDING",
+      "scope": "Core WinForms DLL only; optional Composition source path retained, same host/plugin staging gate; no production promotion.",
+      "dllSha256": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737",
+      "rollbackSource": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+      "productionWrite": false,
+      "physicalAcceptance": "NOT_TESTED"
+    },
+    {
+      "id": "Kombos@integration/opsis-wpf061-net11",
+      "commit": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+      "runs": [
+        {
+          "id": 49256898725,
+          "status": "success"
+        },
+        {
+          "id": 49256898832,
+          "status": "success"
+        }
+      ],
+      "status": "DEVELOPMENT_CI_PASS",
+      "scope": "Build/tests and installer E2E",
+      "kind": "WPF",
+      "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+      "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "rollbackSource": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+      "productionWrite": false,
+      "physicalAcceptance": "NOT_TESTED"
+    },
+    {
+      "id": "EnfiaPro@integration/opsis-wpf061-net11",
+      "commit": "d92bce1aa81a3a060d2010fac7d61ecbda8c0f6d",
+      "runs": [
+        {
+          "id": 49257568424,
+          "status": "success"
+        },
+        {
+          "id": 49257568387,
+          "status": "success"
+        }
+      ],
+      "status": "DEVELOPMENT_CI_PASS",
+      "scope": "Exact WPF build-copy hashes and existing tests; initial nested checkout polluted MSBuild glob, fixed immutable ZIP download.",
+      "kind": "WPF",
+      "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+      "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "rollbackSource": "5c3310aea586c3341247d455f585e963bbcc7952",
+      "productionWrite": false,
+      "physicalAcceptance": "NOT_TESTED"
+    },
+    {
+      "id": "Pagkosmia-Logotechnia-App@integration/opsis-wpf061-net11",
+      "commit": "f1f029fed68a1a2abf082f53c20b613f801e4409",
+      "runs": [
+        {
+          "id": 49257690582,
+          "status": "success"
+        }
+      ],
+      "status": "DEVELOPMENT_CI_PASS",
+      "scope": "Synthetic reader, export, installer fixture only; updated obsolete resource-path assertions to exact pack URIs and pinned DLL hash.",
+      "kind": "WPF",
+      "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+      "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "rollbackSource": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
+      "productionWrite": false,
+      "physicalAcceptance": "NOT_TESTED"
+    },
+    {
+      "id": "HELLENIKA@integration/opsis-wpf061-net11",
+      "commit": "fc5089db214f671a7e27c1d836e28e974120bca5",
+      "runs": [
+        {
+          "id": 49257710852,
+          "status": "success"
+        }
+      ],
+      "status": "DEVELOPMENT_CI_PASS",
+      "scope": "Synthetic library, WPF UI/export tests; exact DLL pin and pack URI; current main separately owned.",
+      "kind": "WPF",
+      "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+      "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "rollbackSource": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
+      "productionWrite": false,
+      "physicalAcceptance": "NOT_TESTED"
+    },
+    {
+      "id": "Pagkosmia-Logotechnia@integration/opsis-wpf061-net11",
+      "commit": "bdf83899827dc6f177fa320ca41f3e7ebd47b5d2",
+      "runs": [
+        {
+          "id": 49257807401,
+          "status": "failure",
+          "job": 151543824670,
+          "steps": null
+        }
+      ],
+      "status": "INTEGRATED_CI_BLOCKED",
+      "scope": "Exact committed DLL/manifest; CI job no steps returned, earlier log 404; no established code cause, no real corpus claim.",
+      "kind": "WPF",
+      "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+      "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "rollbackSource": "cbe9685852bfdb9491cc46a4ee832f600075049e",
+      "productionWrite": false,
+      "physicalAcceptance": "NOT_TESTED"
+    }
+  ],
+  "adoption_counts": {
+    "historical_rows": 17,
+    "binary_rows": 14,
+    "actual_development_integrations": 6,
+    "development_ci_pass": 4,
+    "ci_pending": 1,
+    "ci_blocked": 1
+  },
+  "gearwin": {
+    "version": "7.5.0",
+    "last_completed_report": "PASS27",
+    "followup_report": "PASS28 in progress at last available session report",
+    "provenance": "Prior parallel GearWin session reports; exact PASS27/PASS28 commit refs are not visible in connected GitHub branch list or available conversation retrieval; not independently certified in this central pass",
+    "core": {
+      "verified": 43,
+      "total": 56,
+      "percent": 76.79
+    },
+    "expanded": {
+      "verified": 43,
+      "total": 98,
+      "percent": 43.88
+    },
+    "remaining": {
+      "mixed": 4,
+      "external": 3,
+      "final": 6
+    },
+    "mixed_scope": [
+      "StatusService propagation",
+      "Recovery/undo protected journal",
+      "Universal Update Engine",
+      "Installer and production UI adoption"
+    ],
+    "reported_pass27": {
+      "code_commits": 5,
+      "roadmap_commits": 1,
+      "new_ci": 0,
+      "production_pin_changed": false
+    },
+    "reported_pass28": "Startup/security/reporting/Gaming status propagation changes reported; undo protected journal and installer startup updater reconciliation not certified.",
+    "external_scope": [
+      "ViVeTool/build compatibility",
+      "Exact WPF production promotion",
+      "Other external acceptance prerequisites; do not infer closure"
+    ],
+    "current_connected_gearwin": {
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+      "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+      "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+      "provider_ci": 49213215909,
+      "job": 151424644800,
+      "tests": {
+        "passed": 1971,
+        "failed": 0,
+        "skipped": 0
+      },
+      "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+    },
+    "latest_parallel_report": "PASS28 reported completed 6 commits, 18 files, +640/-92, 3 offline WPF checks; no new CI or Windows compile, production pin not applied; exact new 7.5 ref not accessible. Existing 7.1 branch not modified."
+  },
+  "remaining": [
+    "Current GearWin 7.5 source/production integration (parallel owner)",
+    "Coordinated actual Crawler and Chronikologio current standalone/host production pin, physical and current plugin acceptance",
+    "Private PGK CI infrastructure/log diagnosis and real corpus gates",
+    "Current OPSIS 3800 exact CI; optional Composition physical acceptance",
+    "Current main consumer promotion and stable release after approval"
+  ],
+  "progress_credit": 1,
+  "counts": {
+    "unassessed": 191,
+    "verified": 108,
+    "implemented": 13
+  }
+}
