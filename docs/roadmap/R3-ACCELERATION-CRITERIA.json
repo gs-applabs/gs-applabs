@@ -23975,5 +23975,82 @@
       "Current main/installer CI for affected consumers, private PGK job diagnostics and real corpus separate",
       "Physical compatibility and final stable release approval"
     ]
+  },
+  "media_kombo_closure01": {
+    "pass": "MEDIA-KOMBO-CLOSURE-01",
+    "date": "2026-12-14",
+    "scope": "Two active repositories only; current master source fixes; no release, tag, private provider or archived repository changes.",
+    "kombos": {
+      "branch": "master",
+      "prior": "306bd907d2680998e0cc7367ebf9d6901a6f0cf1",
+      "head": "b9bc5958f13de41ec0ae7bf51b45fe6277e45af6",
+      "published": "4.9.9",
+      "candidate": "4.9.10",
+      "prior_build": 49262873980,
+      "prior_installer": 49262873959,
+      "prior_installer_jobs": {
+        "build": "PASS",
+        "fresh_windows_2022": "PASS",
+        "fresh_windows_2025": "PASS",
+        "from_per_user": "PASS",
+        "from_latest": "FAIL only on equal-version 4.9.9 to 4.9.9; strict upgrade assertion retained"
+      },
+      "changes": [
+        "Synchronize project, assembly, file, informational, installer and four-language app history versions",
+        "Existing exact public WPF hash and ABI unchanged"
+      ],
+      "ci": [
+        {
+          "id": 49264547153,
+          "status": "in_progress"
+        },
+        {
+          "id": 49264547086,
+          "status": "in_progress"
+        }
+      ],
+      "remaining": [
+        "Exact candidate CI",
+        "Full rollback and cross-app shell/gateway acceptance",
+        "Physical UAC/SmartScreen/DPI"
+      ]
+    },
+    "media": {
+      "branch": "master",
+      "prior": "46439c0d9eadbd6771c56a4a3eb12ec1d192f660",
+      "head": "074d875e5e4c5eac7ea314c6b113e0191086513c",
+      "active_development": "integration/collage-advanced-a3@7c70758216ef2725105cf79acd50a29a317efb47",
+      "prior_ci": 49210182112,
+      "security_run": 47872874239,
+      "security_failure": "Published v2.4.2 plugin DLL contained a local build path; SHA256 passed; no new publication.",
+      "changes": [
+        "Backport deterministic .NET 11 plugin build with PathMap and no debug symbols from existing development source",
+        "Clean package staging, archive entry and duplicate contract checks",
+        "Fail-closed build path trace gate before packaging and existing development plugin CI backport using .NET 11"
+      ],
+      "ci": [
+        {
+          "id": 49264600030,
+          "status": "in_progress"
+        },
+        {
+          "id": 49264600074,
+          "status": "in_progress"
+        }
+      ],
+      "remaining": [
+        "Exact plugin and main CI",
+        "Published asset remains unchanged and security scan failure unresolved until approved replacement",
+        "Active development lifecycle, shared host, token adoption and physical audio/print acceptance"
+      ]
+    },
+    "progress_credit": 0,
+    "counts": {
+      "unassessed": 189,
+      "verified": 110,
+      "implemented": 13
+    },
+    "physical_acceptance": "NOT_TESTED",
+    "stable_publication": "NOT_APPROVED"
   }
 }
