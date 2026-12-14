@@ -570,8 +570,8 @@
           "id": "GS2-U07.2",
           "title": "Remove redundant producer dependencies",
           "state": "unassessed",
-          "note": "Scoped read-only checks: public/private PGK workflows acquire public WPF package; OPSIS current 3800 and Crawler use hash-checked vendored DLLs; historical private producer still publishes 0.6.0; Media Suite and ENFIA adoption docs still point to private design-token source (offline copies, not proven runtime dependency). All active consumer branches and private cinematic delta reconciliation not proven; do not retire private producer or rewrite pins.",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-06"
+          "note": "Public canonical future design-token references now committed in Media Suite 46439c0d and ENFIA Pro a6d7d5af; historical offline assets retained unchanged and exact public candidate reference recorded. Private source audit of seven refs compared exact blob paths; WPF repository URL, theme scope and controls already superseded by public source. Remaining private regression assertions (extended controls and disposal after resource replacement without Apply) and cinematic QA tools require reconciliation; no claim private producer safe to retire. No production repin.",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-07"
         },
         {
           "id": "GS2-U07.3",
@@ -3792,9 +3792,9 @@
             49209847469,
             49209847503
           ],
-          "note": "Exact abe78b8 WPF retry PASS; GearWin pinned suite 1971/1971 PASS (job 151383964001); WinForms, native and pinned actual OPSIS 3800 host gates PASS. Unified distribution retry failed after successful artifact retrieval with License mismatch (job 151386227052). Fixed candidate .gitattributes /LICENSE -text to preserve exact Git license bytes across Windows/Linux; synthetic core.autocrlf=true checkout/cmp PASS. Strict license and DLL/ZIP hash validation unchanged. Exact new commit CI pending; no unified ZIP yet; physical acceptance NOT_TESTED.",
+          "note": "Exact 869577c3 producer WinForms, independent WPF and native Composition jobs passed; current complete workflow status captured in CLOSURE-07. WPF PGK, Kombos and HELLENIKA integration jobs passed at interim check. Local synthetic Git test with core.autocrlf=true and /LICENSE -text verified checkout/blob byte equality (cmp and equal SHA256). Unified ZIP and physical acceptance not certified. No candidate source changes while same-SHA acceptance active.",
           "repo": "gs-applabs/Opsis.UI-public",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-06",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-07",
           "evidence_kind": "partial_source_and_exact_prior_ci"
         }
       ]
@@ -16961,12 +16961,253 @@
       ],
       "physical_qa": "NOT_TESTED",
       "production_pins_changed": false
+    },
+    {
+      "pass": "OPSIS.UI-ULTRA-CLOSURE-06",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Exact WPF retry closure, unified bundle failure diagnosis and strict cross-platform license-byte fix, targeted consumer dependency audit. No production repin, private retirement, release, or CI cancellation.",
+      "counts": {
+        "unassessed": 193,
+        "verified": 107,
+        "implemented": 12
+      },
+      "verified_percent": 34.294871794871796,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12,
+        "remaining_to_35_percent": 3
+      },
+      "verified_criteria": [],
+      "progress_credit": 0,
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "commit": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
+          "files": [
+            ".gitattributes"
+          ],
+          "description": "Preserve exact LICENSE Git blob bytes; no relaxation of packaging integrity checks."
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "head": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+          "success": [
+            49208114814,
+            49208114883
+          ],
+          "failed": [
+            49208114904
+          ],
+          "jobs": [
+            {
+              "id": 151383964001,
+              "conclusion": "success",
+              "tests": {
+                "passed": 1971,
+                "failed": 0,
+                "skipped": 0,
+                "total": 1971
+              }
+            },
+            {
+              "id": 151383964984,
+              "conclusion": "success"
+            },
+            {
+              "id": 151383965547,
+              "conclusion": "success"
+            },
+            {
+              "id": 151383966398,
+              "conclusion": "success"
+            },
+            {
+              "id": 151384015883,
+              "conclusion": "success"
+            },
+            {
+              "id": 151386227983,
+              "conclusion": "success"
+            },
+            {
+              "id": 151386228540,
+              "conclusion": "success"
+            },
+            {
+              "id": 151386227052,
+              "conclusion": "failure",
+              "cause": "License mismatch after exact artifact retrieval"
+            }
+          ],
+          "artifacts": [
+            {
+              "id": 16715735816,
+              "name": "wpf061-reproducible-distribution"
+            }
+          ]
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "head": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
+          "pending": [
+            49209847524,
+            49209847469,
+            49209847503
+          ],
+          "local_test": "Synthetic Git repository with core.autocrlf=true, /LICENSE -text; checkout bytes equal stored Git blob; cmp and SHA256 pass. Not a Windows build."
+        }
+      ],
+      "ui_consolidation": {
+        "public_candidate": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+        "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+        "private_master_source_diffs": [
+          {
+            "file": "FlatButton.cs",
+            "assessment": "Shared glossy fill; solid disabled/filled path"
+          },
+          {
+            "file": "FlatComboBox.cs",
+            "assessment": "Snapshot/revision guard and dropdown lifetime"
+          },
+          {
+            "file": "FlatDraw.cs",
+            "assessment": "Bounded geometry, contrast-safe shared fill"
+          },
+          {
+            "file": "FlatToggle.cs",
+            "assessment": "Shared off-state fill, disabled fallback"
+          },
+          {
+            "file": "Glass.cs",
+            "assessment": "Runtime ceilings, safe enum parsing, Signature settings"
+          },
+          {
+            "file": "GlassSettingsPage.cs",
+            "assessment": "Material settings, bounded profile import, staged preview"
+          },
+          {
+            "file": "GlassUi.cs",
+            "assessment": "DWM return-code fallback, handler ownership, bounded blur"
+          },
+          {
+            "file": "ListsAndInputs.cs",
+            "assessment": "Reuse common surface fill"
+          },
+          {
+            "file": "Motion.cs",
+            "assessment": "Reduced-motion transition and bounded elapsed parity"
+          },
+          {
+            "file": "Opsis.UI.csproj",
+            "assessment": "File version 0.6.0 to 0.7.0; assembly ABI unchanged"
+          },
+          {
+            "file": "OpsisMediaTile.cs",
+            "assessment": "Common fill and rim"
+          },
+          {
+            "file": "OpsisMetricCard.cs",
+            "assessment": "Common fill/rim and DPI radius"
+          },
+          {
+            "file": "OpsisThemes.cs",
+            "assessment": "SignatureGlass palette"
+          },
+          {
+            "file": "SettingsLayout.cs",
+            "assessment": "Accessible labels, retained custom titles and shared fill"
+          }
+        ],
+        "public_workflows_checked": 8,
+        "private_producer_refs_in_public_workflows": 0,
+        "cinematic": [
+          {
+            "branch": "R48",
+            "files": 325,
+            "identical": 314,
+            "different": 11,
+            "missing": 0
+          },
+          {
+            "branch": "R134",
+            "files": 333,
+            "identical": 324,
+            "different": 9,
+            "missing": 0
+          }
+        ],
+        "scope": "14 private master shared-library source files compared line by line; divergent cinematic work not functionally reconciled; no removal or private retirement proven safe",
+        "cinematic_delta_review": {
+          "scope": "Read-only comparison of differing R48/R134 tools against public source",
+          "r48": {
+            "files": 325,
+            "identical": 314,
+            "different": 11,
+            "observations": [
+              "Two BAT files line-ending normalization",
+              "host_playback_contract accepts pinned contract path",
+              "Motion fields/layer/plate support optional second-half scale",
+              "QA launcher fixes malformed regex line",
+              "QA workers add admission, preflight, WSL diagnostics and temporal checks",
+              "Source manifest updated"
+            ]
+          },
+          "r134": {
+            "files": 333,
+            "identical": 324,
+            "different": 9,
+            "observations": [
+              "Motion period support and regression tests in public",
+              "Two BAT line-ending differences",
+              "Manifest formatting/metadata difference; public 24/24 listed blob hashes match"
+            ]
+          },
+          "public_manifest": {
+            "files": 24,
+            "matching": 24
+          },
+          "limitations": "Source review only, no new cinematic runtime checks, no proof safe to delete all private history or producer workflows"
+        },
+        "consumer_provenance": {
+          "reviewed": [
+            "Kombos",
+            "HELLENIKA",
+            "Pagkosmia-Logotechnia-App"
+          ],
+          "manifest_source": "c5f73a7c01d9e99d806de8648b87bb585c2d2e57",
+          "manifest_run": "47565068097",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "scope": "Identical manifests for frozen public WPF package; PGK CI downloads exact artifact from public repository."
+        },
+        "private_master_legacy_producer": "Private master still has CI producing historical 0.6.0 artifact; no dependency removal assumed or performed.",
+        "additional_consumer_audit": {
+          "scope": "Targeted project/workflow/document review, not exhaustive all-branch audit; no consumer writes.",
+          "observations": [
+            "OPSIS 3800 dd9f9b04 uses SHA256-pinned local DLL and existing opt-in Composition project reference; prior host test pinned 2e349a04, not latest head.",
+            "NewsCrawler main uses SHA256-checked local DLL and CI parity guard; producer provenance not fully established.",
+            "Public PGK CI and private PGK acceptance fetch public WPF packages.",
+            "Media Suite and ENFIA design-token adoption docs still cite private historical source; no runtime producer dependency established by those docs.",
+            "Private master CI still uploads historical 0.6.0. No retirement safe yet."
+          ]
+        }
+      },
+      "open": [
+        "GS2-U07.2 full consumer provenance and private cinematic reconciliation",
+        "GS3-U09.3 exact new CI, unified ZIP, physical acceptance",
+        "GS3-U10.3 explicit accepted release and production repin"
+      ],
+      "physical_qa": "NOT_TESTED",
+      "production_pins_changed": false
     }
   ],
   "rolling_giga_pass": {
-    "pass": "OPSIS.UI-ULTRA-CLOSURE-06",
+    "pass": "OPSIS.UI-ULTRA-CLOSURE-07",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Exact WPF retry closure, unified bundle failure diagnosis and strict cross-platform license-byte fix, targeted consumer dependency audit. No production repin, private retirement, release, or CI cancellation.",
+    "scope": "Exact candidate CI follow-up, cross-platform license checkout fixture, private-source reconciliation and two consumer design-token provenance transitions. No candidate supersession, private retirement, release, or production repin.",
     "counts": {
       "unassessed": 193,
       "verified": 107,
@@ -16983,83 +17224,171 @@
     "progress_credit": 0,
     "changes": [
       {
-        "repo": "gs-applabs/Opsis.UI-public",
-        "branch": "candidate/ui-0.7.0",
-        "commit": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "branch": "master",
+        "commit": "46439c0d9eadbd6771c56a4a3eb12ec1d192f660",
         "files": [
-          ".gitattributes"
+          "docs/OPSIS-UI6-ADOPTION.md"
         ],
-        "description": "Preserve exact LICENSE Git blob bytes; no relaxation of packaging integrity checks."
+        "scope": "Canonical public future token provenance; current asset blob 1514558f1a96905cce7fa98765b9e2980b06b369 retained."
+      },
+      {
+        "repo": "gs-applabs/EnfiaPro",
+        "branch": "main",
+        "commit": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+        "files": [
+          "docs/OPSIS-UI6-ADOPTION.md"
+        ],
+        "scope": "Canonical public future token provenance; current asset blob 744f4c539283081e67c8b7a5dcabaefff4127d18 retained."
       }
     ],
     "ci_evidence": [
       {
-        "repo": "gs-applabs/Opsis.UI-public",
-        "head": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
-        "success": [
-          49208114814,
-          49208114883
-        ],
-        "failed": [
-          49208114904
-        ],
+        "id": 49209847524,
+        "status": "in_progress",
+        "conclusion": null,
+        "head": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
         "jobs": [
           {
-            "id": 151383964001,
+            "id": 151386742526,
+            "name": "test",
+            "status": "completed",
             "conclusion": "success",
-            "tests": {
-              "passed": 1971,
-              "failed": 0,
-              "skipped": 0,
-              "total": 1971
-            }
+            "failed_steps": []
           },
           {
-            "id": 151383964984,
-            "conclusion": "success"
-          },
-          {
-            "id": 151383965547,
-            "conclusion": "success"
-          },
-          {
-            "id": 151383966398,
-            "conclusion": "success"
-          },
-          {
-            "id": 151384015883,
-            "conclusion": "success"
-          },
-          {
-            "id": 151386227983,
-            "conclusion": "success"
-          },
-          {
-            "id": 151386228540,
-            "conclusion": "success"
-          },
-          {
-            "id": 151386227052,
-            "conclusion": "failure",
-            "cause": "License mismatch after exact artifact retrieval"
+            "id": 151387064394,
+            "name": "One UI 0.7.0 DLL in the host and two plugins",
+            "status": "in_progress",
+            "conclusion": null,
+            "failed_steps": []
           }
         ],
         "artifacts": [
           {
-            "id": 16715735816,
-            "name": "wpf061-reproducible-distribution"
+            "id": 16716123190,
+            "name": "ui-validation",
+            "expired": false,
+            "digest": "sha256:e321b2a68b46b4e82295c5285422f2b03ea3c02a62e0f7f5eadb8176c019c229"
+          },
+          {
+            "id": 16715688580,
+            "name": "Opsis.UI-dll",
+            "expired": false,
+            "digest": "sha256:27af710c3148bddc86e35b0c42cb56b8a332c9f6bbf9b4559d8990c490dd6d99"
           }
         ]
       },
       {
-        "repo": "gs-applabs/Opsis.UI-public",
+        "id": 49209847469,
+        "status": "in_progress",
+        "conclusion": null,
         "head": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
-        "pending": [
-          49209847524,
-          49209847469,
-          49209847503
+        "jobs": [
+          {
+            "id": 151386742992,
+            "name": "wpf",
+            "status": "completed",
+            "conclusion": "success",
+            "failed_steps": []
+          },
+          {
+            "id": 151387275259,
+            "name": "WPF 0.6.1 integration - GearWin-7.1-development",
+            "status": "in_progress",
+            "conclusion": null,
+            "failed_steps": []
+          },
+          {
+            "id": 151387275264,
+            "name": "WPF 0.6.1 integration - PGK-public-development",
+            "status": "completed",
+            "conclusion": "success",
+            "failed_steps": []
+          },
+          {
+            "id": 151387275273,
+            "name": "WPF 0.6.1 integration - Kombos-development",
+            "status": "completed",
+            "conclusion": "success",
+            "failed_steps": []
+          },
+          {
+            "id": 151387275276,
+            "name": "WPF 0.6.1 integration - HELLENIKA-development",
+            "status": "completed",
+            "conclusion": "success",
+            "failed_steps": []
+          }
         ],
-        "local_test": "Synthetic Git repository with core.autocrlf=true, /LICENSE -text; checkout bytes equal stored Git blob; cmp and SHA256 pass. Not a Windows build."
+        "artifacts": [
+          {
+            "id": 16716785036,
+            "name": "wpf061-consumer-PGK-public-development",
+            "expired": false,
+            "digest": "sha256:48c45d5e887ec23161d4409fbb54de51bd75f8b6c8427bdf35c8fc1b1fa5a19b"
+          },
+          {
+            "id": 16716680140,
+            "name": "wpf061-diagnostics",
+            "expired": false,
+            "digest": "sha256:c63d623d20d9a93688907cf60dff5e28db207d43142423257267d427683973f5"
+          },
+          {
+            "id": 16716416538,
+            "name": "wpf061-consumer-HELLENIKA-development",
+            "expired": false,
+            "digest": "sha256:2f4517d5b95df7b824b84d70445ab13a52f4ea3b4bfb371b46a87253396efb00"
+          },
+          {
+            "id": 16715943318,
+            "name": "wpf061-consumer-Kombos-development",
+            "expired": false,
+            "digest": "sha256:aa614de7a7b6aaff2594d757613c5b288e39c156da0997a7ade57cc96dca16de"
+          },
+          {
+            "id": 16715872639,
+            "name": "Opsis.UI.Wpf-0.6.1-net11-verified-candidate",
+            "expired": false,
+            "digest": "sha256:ad8df41ff443826ea90dd9e787b3bbf058c718d396501c00a5c3586af281a0f8"
+          },
+          {
+            "id": 16715663251,
+            "name": "wpf061-reproducible-distribution",
+            "expired": false,
+            "digest": "sha256:f29c792f18aa70980b4c7ac682f196e089f318302d9779e4a9679a89e386d0da"
+          }
+        ]
+      },
+      {
+        "id": 49209847503,
+        "status": "in_progress",
+        "conclusion": null,
+        "head": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
+        "jobs": [
+          {
+            "id": 151386743027,
+            "name": "native-windows",
+            "status": "completed",
+            "conclusion": "success",
+            "failed_steps": []
+          },
+          {
+            "id": 151387249988,
+            "name": "Exact OPSIS 3800 opt-in Composition compatibility",
+            "status": "in_progress",
+            "conclusion": null,
+            "failed_steps": []
+          }
+        ],
+        "artifacts": [
+          {
+            "id": 16715454587,
+            "name": "signature-composition-preview",
+            "expired": false,
+            "digest": "sha256:47ff44497ec245249fa1cc989b0d762d3de33c4b9ef53af2cce6d6bcf29e5644"
+          }
+        ]
       }
     ],
     "ui_consolidation": {
@@ -17194,11 +17523,101 @@
           "Media Suite and ENFIA design-token adoption docs still cite private historical source; no runtime producer dependency established by those docs.",
           "Private master CI still uploads historical 0.6.0. No retirement safe yet."
         ]
+      },
+      "private_branch_audit_07": {
+        "scope": "Git blob comparison: source/tests/design/cinematic/local certification paths; counts are per branch (overlap), not unique implementation items.",
+        "public_head": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
+        "branches": [
+          {
+            "branch": "master",
+            "files": 269,
+            "identical": 219,
+            "different": 44,
+            "missing": 6
+          },
+          {
+            "branch": "cinematic R48",
+            "files": 403,
+            "identical": 360,
+            "different": 37,
+            "missing": 6
+          },
+          {
+            "branch": "cinematic R134",
+            "files": 411,
+            "identical": 370,
+            "different": 35,
+            "missing": 6
+          },
+          {
+            "branch": "WPF release",
+            "files": 80,
+            "identical": 55,
+            "different": 25,
+            "missing": 0
+          },
+          {
+            "branch": "WinForms release",
+            "files": 72,
+            "identical": 47,
+            "different": 25,
+            "missing": 0
+          },
+          {
+            "branch": "WPF theme",
+            "files": 77,
+            "identical": 46,
+            "different": 31,
+            "missing": 0
+          },
+          {
+            "branch": "WPF toggle",
+            "files": 77,
+            "identical": 46,
+            "different": 31,
+            "missing": 0
+          }
+        ],
+        "observations": [
+          "Public WPF ThemeScope includes private repair and additional SignatureGlass/high-contrast support; public csproj names public repository; public control templates include extended accessible styles.",
+          "Public visual audit covers 9 themes x 5 DPI captures, slider/toggle automation and selected tab state; prior private smoke additionally checks extended native controls and disposal after resource replacement without Apply. Do not equate exact code review with runtime parity.",
+          "Six legacy local-certification R44 files absent from public; cinematic R48/R134 deltas remain subject to separate source/behavior review. Do not retire private history."
+        ],
+        "local_license_fixture": {
+          "core_autocrlf": true,
+          "attribute": "/LICENSE -text",
+          "cmp": "PASS",
+          "checkout_sha256": "42fba4f4776452bada910cfa9cc567255ed5fdceb98b671d21c5c05c018b0a7c",
+          "scope": "Synthetic license text, not actual artifact verification."
+        }
+      },
+      "consumer_token_transition": {
+        "changes": [
+          {
+            "repo": "gs-applabs/OpsisMediaSuite",
+            "branch": "master",
+            "commit": "46439c0d9eadbd6771c56a4a3eb12ec1d192f660",
+            "files": [
+              "docs/OPSIS-UI6-ADOPTION.md"
+            ],
+            "scope": "Canonical public future token provenance; current asset blob 1514558f1a96905cce7fa98765b9e2980b06b369 retained."
+          },
+          {
+            "repo": "gs-applabs/EnfiaPro",
+            "branch": "main",
+            "commit": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+            "files": [
+              "docs/OPSIS-UI6-ADOPTION.md"
+            ],
+            "scope": "Canonical public future token provenance; current asset blob 744f4c539283081e67c8b7a5dcabaefff4127d18 retained."
+          }
+        ],
+        "scope": "Documentation/provenance only; no runtime resource replacement or production approval."
       }
     },
     "open": [
-      "GS2-U07.2 full consumer provenance and private cinematic reconciliation",
-      "GS3-U09.3 exact new CI, unified ZIP, physical acceptance",
+      "GS2-U07.2 remaining consumer provenance and private regression/cinematic reconciliation",
+      "GS3-U09.3 exact new CI, unified ZIP and physical acceptance",
       "GS3-U10.3 explicit accepted release and production repin"
     ],
     "physical_qa": "NOT_TESTED",
