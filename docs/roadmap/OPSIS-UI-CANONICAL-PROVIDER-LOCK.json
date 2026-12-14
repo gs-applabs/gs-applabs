@@ -1,0 +1,218 @@
+{
+  "schema": 1,
+  "policy": "sole canonical provider for new development; no production repin without explicit acceptance",
+  "provider": {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "branch": "candidate/ui-0.7.0",
+    "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+    "version": "0.7.0",
+    "wpf_version": "0.6.1",
+    "winforms_abi": "0.1.0.0",
+    "wpf_abi": "0.6.1.0",
+    "composition_abi": "0.1.0.0",
+    "status": "development-candidate-not-release",
+    "physicalAcceptance": "NOT_TESTED",
+    "runs": {
+      "winforms": "49213215998",
+      "wpf": "49213215909",
+      "composition": "49213215915"
+    },
+    "attempts": {
+      "winforms": 1,
+      "wpf": 2,
+      "composition": 2
+    },
+    "artifact": {
+      "id": 16721696544,
+      "url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215915/artifacts/16721696544",
+      "sha256": "ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2",
+      "scope": "outer Actions archive",
+      "expires_at": "2027-03-14T05:46:32Z",
+      "inner_zip": "Opsis.UI-unified-0.7.0-development.zip"
+    },
+    "required_members": [
+      "Opsis.UI.dll",
+      "Opsis.UI.Composition.dll",
+      "Opsis.UI.Composition.Native.dll",
+      "Opsis.UI.Wpf.dll",
+      "LICENSE",
+      "manifest.json"
+    ],
+    "host_source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2"
+  },
+  "legacy": {
+    "repo": "gs-applabs/Opsis.UI",
+    "master_retirement_commit": "563151d41b96ed77256617da9e4927fb402fc636",
+    "prior_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+    "master_policy": "manual-only CI; historical 0.6.0 artifact export explicit opt-in",
+    "frozen_refs_retained": [
+      {
+        "branch": "release/ui061-net11-independent",
+        "source": "63380b211012fed01fca8664db02a3d6f5091dc3",
+        "reason": "historical exact run 46830766213 dependency"
+      },
+      {
+        "branch": "release/wpf-0.6.1-net11",
+        "source": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+        "reason": "historical independent WPF certification"
+      }
+    ],
+    "delete_or_archive": false
+  },
+  "consumers": [
+    {
+      "repo": "Opsis",
+      "branch": "develop/3.6.0.3800",
+      "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+      "mode": "pinned WinForms DLL; opt-in Composition source path; current branch not identical to tested host",
+      "dll_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
+      "files": [
+        "Opsis.csproj",
+        "suite/dependencies.json",
+        ".github/workflows/3600-family-validation.yml",
+        ".github/workflows/plugin-compatibility.yml"
+      ]
+    },
+    {
+      "repo": "Opsis",
+      "branch": "develop/3.6.0.3750",
+      "source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "mode": "tree inventory; exact host evidence for this pinned revision in prior CI",
+      "dll_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc"
+    },
+    {
+      "repo": "OpsisMediaSuite",
+      "branch": "integration/collage-advanced-a3",
+      "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+      "mode": "offline CSS tokens; canonical public provenance corrected; no runtime UI DLL",
+      "resource_blob": "87f7c246dfb650560bed0922b6c15bf6c1eaf923",
+      "files": [
+        "docs/OPSIS-UI6-ADOPTION.md",
+        "renderer/opsis-ui6.css",
+        "opsis-plugin/src/MediaSuite.OpsisPlugin/MediaSuite.OpsisPlugin.csproj",
+        ".github/workflows/plugin-ci.yml"
+      ],
+      "automatic_ci": 49223737688
+    },
+    {
+      "repo": "OpsisNewsCrawler",
+      "branch": "main",
+      "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+      "mode": "local SHA-pinned WinForms 0.6.1; historical host compatibility retained",
+      "dll_blob": "f29fad8de13bcf795c19b5bd747e6d68837e115e",
+      "files": [
+        "Directory.Build.props",
+        "Directory.Build.targets",
+        "src/OpsisNewsCrawler.OpsisPlugin/OpsisNewsCrawler.OpsisPlugin.csproj",
+        ".github/workflows/net11-opsis-280-host.yml",
+        ".github/workflows/windows-ci.yml"
+      ]
+    },
+    {
+      "repo": "Kombos",
+      "branch": "master",
+      "source": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+      "mode": "no UI DLL in default tree; WPF adoption branch inspected separately",
+      "files": [
+        "Kombos.csproj",
+        "Directory.Build.props",
+        ".github/workflows/windows-ci.yml"
+      ],
+      "adoption": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2"
+      }
+    },
+    {
+      "repo": "EnfiaPro",
+      "branch": "main",
+      "source": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+      "mode": "offline WPF tokens, public provenance; WPF adoption branch inspected separately",
+      "files": [
+        "EnfiaPro.csproj",
+        "docs/OPSIS-UI6-ADOPTION.md",
+        ".github/workflows/ci.yml"
+      ],
+      "adoption": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "5c3310aea586c3341247d455f585e963bbcc7952"
+      }
+    },
+    {
+      "repo": "Pagkosmia-Logotechnia-App",
+      "branch": "main",
+      "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+      "mode": "pinned local WPF DLL and exact public CI candidate download",
+      "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
+      "files": [
+        "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+        "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+        ".github/workflows/pgk-wpf11-ci.yml"
+      ],
+      "adoption": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440"
+      }
+    },
+    {
+      "repo": "Pagkosmia-Logotechnia",
+      "branch": "main",
+      "source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+      "mode": "pinned local WPF DLL and public release URL in private acceptance",
+      "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
+      "files": [
+        "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+        "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+        ".github/workflows/pgk-wpf11-ci.yml",
+        ".github/workflows/opsis-wpf061-private-acceptance.yml"
+      ],
+      "adoption": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "cbe9685852bfdb9491cc46a4ee832f600075049e"
+      }
+    },
+    {
+      "repo": "HELLENIKA",
+      "branch": "main",
+      "source": "1829b20510e98255dd5a04099946c689d051d34f",
+      "mode": "pinned local WPF DLL; WPF adoption branch inspected separately",
+      "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
+      "files": [
+        "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
+        "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+        ".github/workflows/hellenika-wpf11-ci.yml"
+      ],
+      "adoption": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3"
+      }
+    }
+  ],
+  "excluded": {
+    "paused": [
+      "GearWin",
+      "san-shmera"
+    ],
+    "archived": [
+      "OpsisAppearance",
+      "OpsisMediaPlayerPro"
+    ],
+    "owner_controlled": [
+      "OPSIS 3.0"
+    ],
+    "scope": "No new changes or CI checks in these repositories."
+  },
+  "scope": "Targeted project/build/workflow and token provenance inventory at listed revisions. Not exhaustive of every script, private branch or out-of-organization consumer.",
+  "release": {
+    "state": "BLOCKED",
+    "physical_acceptance": "NOT_TESTED",
+    "approval": "NOT_GRANTED",
+    "production_pins_changed": false,
+    "remaining": [
+      "physical acceptance on exact artifact",
+      "explicit owner approval",
+      "consumer-specific promotion and rollback evidence at active heads",
+      "confirm remaining private historical dependencies before full private repository retirement"
+    ]
+  }
+}

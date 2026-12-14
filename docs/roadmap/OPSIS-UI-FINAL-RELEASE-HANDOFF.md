@@ -1,0 +1,22 @@
+# OPSIS.UI final release handoff — CLOSURE 10
+
+**Status: automated unified package PASS, production release blocked.** The one canonical development provider is gs-applabs/Opsis.UI-public at `86e34e326175d818b8e9de756c2bc2a84fe741b6`. The [provider lock](OPSIS-UI-CANONICAL-PROVIDER-LOCK.json) is the authoritative scoped provenance inventory, not evidence that every consumer has adopted the candidate.
+
+## Exact accepted package
+
+- [Artifact 16721696544](https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215915/artifacts/16721696544), outer SHA-256 `sha256:ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2`. Retention expires 2027-03-14 05:46:32 UTC; preserve the exact archive before expiry, not a rebuilt or re-signed binary.
+- WinForms 0.7.0 ABI 0.1.0.0, WPF 0.6.1 ABI 0.6.1.0, optional Composition ABI 0.1.0.0. All three CI passed at the exact source. No new CI, tag, release, or production pin on public UI in this closure.
+- Validate outer SHA-256 before extraction; verify the included inner ZIP checksum and manifest source, run IDs and file hashes; compare external and internal manifest. Never use a latest URL or another build as a substitute. Retain the original immutable artifact and acceptance logs.
+
+## Retirement and consumer promotion
+
+- Private master commit `563151d41b96ed77256617da9e4927fb402fc636`: legacy CI is manual-only; historical DLL export requires explicit opt-in. No original source, past CI artifact, or frozen compatibility branch deleted. The historical 0.6.1 recovered workflow itself depends on private run 46830766213; preserve it. Remaining private branches are not certified retired.
+- Media Suite active adoption documentation now references the public source; its vendored resource did not change. The automatic documentation-push CI is 49223737688, not a rerun of certified public UI.
+- Local production DLL hashes and existing release pins remain unchanged. Candidate WPF certification overrides must never bypass the existing publish guard. Token-only apps need no binary dependency.
+- After physical acceptance and explicit owner approval, publish only the exact accepted package; use immutable release asset hashes and source, preserve previous approved artifact and consumer pins for rollback. Promote each consumer at its current reviewed head, verify exact deployed DLL identity/hash, preserve distinct WPF/WinForms ABI, and run only its required affected checks. Do not copy the candidate blindly into every repository, do not claim pinned historical gates cover newer heads, and do not touch paused applications without owner authorization.
+
+## Physical and approval gate
+
+Use [FINAL-PHYSICAL-QA-CLAUDE-DESKTOP.md](FINAL-PHYSICAL-QA-CLAUDE-DESKTOP.md), exact host preview, mixed DPI/multiple monitors, actual GPU and fallback, accessibility, input/z-order, resource churn and device/lifecycle recovery. Record exact archive and inner hashes, environment and per-gate results. If any gate fails or no physical device is available, retain NOT_TESTED/FAIL/BLOCKED as appropriate. Owner approval is a separate explicit action; no automatic publication or promotion.
+
+Prior GearWin retry passed 1971/1971 but the intermittent diagnostic lease contention remains recorded and must not be called permanently fixed. No GearWin source change here.
