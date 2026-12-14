@@ -10985,5 +10985,77 @@
     "physicalAcceptance": "NOT_TESTED",
     "stablePublication": "NOT_APPROVED",
     "notes": "Only exact core WPF test baseline criterion promoted; no duplicate credit for already verified Crawler modes; no unsupported provider or physical certification. Parallel Media/Kombos records preserved."
+  },
+  "closure23_implementation_first": {
+    "pass": "CLOSURE23-IMPLEMENTATION-FIRST",
+    "date": "2026-12-14",
+    "scope": "Existing feature owners first, tests deferred until implementation complete. Exclude Media Suite and Kombos; no release or archived repository mutations.",
+    "changes": [
+      {
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "commit": "2d3cfdc3da05e9fef92a3777415273490629d01b",
+        "scope": "Bounded local wallpaper ZIP export, reparse rejection, staged validation through existing importer contract."
+      },
+      {
+        "repo": "OpsisNewsCrawler",
+        "branch": "main",
+        "commit": "fe2247f278a91be47ebced7d6ec059cd3a1bcada",
+        "scope": "Saved article cross-session conflict detection, per-process mutation lock, disk lease, atomic unique staged writes."
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "main",
+        "commit": "34ce5e28bca8728f91df1594af6057797e872738",
+        "scope": "Bounded positive timed ICS durations for UTC/floating events in extended import; named-zone duration remains unsupported."
+      },
+      {
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "commit": "526b69e01c4033b1c5b5ddd61fdfeaaa20d50ead",
+        "scope": "Reject malformed/nonfinite E9 numeric fields and integer overflows before returning imported declaration; no tax rule changes."
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "commit": "c23e276d8340ed2c708806839d36cc21feddb997",
+        "scope": "Existing personal collections complete management, preserve damaged primary reader profiles."
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia",
+        "branch": "main",
+        "commit": "5c1339302729aa42b7d9bd546967606fdb12c0d6",
+        "scope": "Synchronize canonical reader-state and personal collection method; no corpus edits."
+      },
+      {
+        "repo": "HELLENIKA",
+        "branch": "main",
+        "commit": "2814939d8e522f94d7ab10f23735424297f4729f",
+        "scope": "Explicit local JSON profile snapshot including pending notes; no corpus edits."
+      },
+      {
+        "repo": "GearWin",
+        "branch": "feature/gearwin-7.3-ux-quick-wins",
+        "commit": "942179193ed046066f1f2f67abdc5ff0c4a3061c",
+        "scope": "Cancellation and view-lifetime ownership of recovery kit export, no replacement of previous ZIP before commit boundary."
+      }
+    ],
+    "provider": {
+      "repo": "Opsis.UI-public",
+      "status": "No change; canonical producer retained. Parallel GearWin UI/ViVe work preserved."
+    },
+    "excluded": [
+      "OpsisMediaSuite",
+      "Kombos"
+    ],
+    "verification": "NOT_RUN_FOR_NEW_COMMITS; [skip ci] used to defer new CI. Existing runs not cancelled.",
+    "progressCredit": [],
+    "operationalCounts": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    },
+    "weightedHistoricalPercent": 40.38,
+    "remaining": "Original scope definitions for numerous roadmap criteria not recovered. Full functional completion not established. Continue residual implementation and exact scope recovery; then consolidate tests. Legal rights, legal tax verification, editorial corpus and physical acceptance remain separate."
   }
 }
