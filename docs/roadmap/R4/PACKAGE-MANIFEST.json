@@ -1,0 +1,220 @@
+{
+  "sourceCommit": "d49ce4bf5185c136b9931240b78df44795ebc2ac",
+  "zip": "GS-APP-LABS-R4-CLAUDE-HANDOFF.zip",
+  "zipBlob": "082c50a0ca6d8f68329415b2b02536e774b17bb6",
+  "zipBytes": 418656,
+  "sha256": "ba714628a7606bca8888cdc907e86e85f4ad07f3c8bd8c5bb8e2e2a00c06862d",
+  "members": [
+    {
+      "path": "APP-STATUS.json",
+      "gitBlob": "1fc238bd3e00b0c5d177b690e4b37bba2c5927fa",
+      "bytes": 16760,
+      "crc32": "67b0565f",
+      "sha256": "babd19df0f7de2fd5d846c54c9178b3f7b8f743e762f6c1aedf057563c74aabb"
+    },
+    {
+      "path": "apps/educational.md",
+      "gitBlob": "5860ef21813651fbc04bc3586c246559f65505f3",
+      "bytes": 940,
+      "crc32": "17399ad9",
+      "sha256": "2f7f7053ae8727e833b236d1dde68fd06b70a6bcf79690fc24cc62698c0c7170"
+    },
+    {
+      "path": "apps/EnfiaPro.md",
+      "gitBlob": "8bc41c36661640ab14ad31c694d26dd53a101680",
+      "bytes": 5239,
+      "crc32": "32affed2",
+      "sha256": "7b90f27fa0ec8559534580c8143fe3fd9364f688365c49b8446ab5fd8bb87220"
+    },
+    {
+      "path": "apps/GearWin.md",
+      "gitBlob": "3aba381c8836ec41d2c1a292c811e041c5ee7b9d",
+      "bytes": 5996,
+      "crc32": "a19f7ae4",
+      "sha256": "2e0927dc9118eeadfdf8671ab1a1d6d56c035ca86f77d728ff91c6287b255502"
+    },
+    {
+      "path": "apps/governance.md",
+      "gitBlob": "2f1dd4667017603963e27911368222eb1389d84a",
+      "bytes": 5465,
+      "crc32": "a5496cdc",
+      "sha256": "f834afa4f30130b80336a94b18e714d576cd23544d1fe4e741e796d40ae9e0f4"
+    },
+    {
+      "path": "apps/gs-applabs.md",
+      "gitBlob": "aa6bc63c8b2b52d2e2ae0fbc092f836e14253f9d",
+      "bytes": 2479,
+      "crc32": "e22b83f1",
+      "sha256": "c541b573c659c6dbe6d20a0634383c989c51c294e90a0623971fc39448cd50c2"
+    },
+    {
+      "path": "apps/HELLENIKA.md",
+      "gitBlob": "fc4534e5236dc68f72bf47e890e076c3984ab7b1",
+      "bytes": 5210,
+      "crc32": "0388b975",
+      "sha256": "554780efee927dbca34a3df22d010086dae984ffe266759c95dacde70cb88d3f"
+    },
+    {
+      "path": "apps/Kombos.md",
+      "gitBlob": "efed8b73c0dd02dfd4b0e642c6e02e6a01a76e0b",
+      "bytes": 4376,
+      "crc32": "c1e86e08",
+      "sha256": "c3aa416f1f394b9cf2dbccc57d51040a3ea77fd8946ccf86ece3229909cf48e6"
+    },
+    {
+      "path": "apps/Opsis.md",
+      "gitBlob": "5bca38c011729faeca63ed94b04d6ca905815a28",
+      "bytes": 17885,
+      "crc32": "b3499242",
+      "sha256": "b3a1940432370456428c8aff671d364853691ffeeed94ce7dd2dd132c41b5ee8"
+    },
+    {
+      "path": "apps/Opsis.UI-public.md",
+      "gitBlob": "6b3146ad57b46fa7a9e24471ff586a59161737bf",
+      "bytes": 4572,
+      "crc32": "6466f05f",
+      "sha256": "1a346e6b14d2c55be82dc524bf6c7ce51dc276f1e0110ed5bd6e9cb98261f5b0"
+    },
+    {
+      "path": "apps/OpsisAppearance.md",
+      "gitBlob": "7bc131d7eedf1a8e815e7657a45b5a271cd67350",
+      "bytes": 962,
+      "crc32": "f7febc08",
+      "sha256": "ee46695d19feb4d581e04272066deb0a24295df76a4f72486b1321ab977ce2d0"
+    },
+    {
+      "path": "apps/OpsisMediaPlayerPro.md",
+      "gitBlob": "c717333ae1ea8ae9c9502536fa4fbf6ea3116417",
+      "bytes": 975,
+      "crc32": "3c1096bf",
+      "sha256": "b49fe9d13a37986fbbc1c9dc0c36d7e75affbb3a4339df849a80b73c37601f09"
+    },
+    {
+      "path": "apps/OpsisMediaSuite.md",
+      "gitBlob": "bb2a666d4b5bb4e3d9a20ff5cd506493d57b2ad0",
+      "bytes": 6040,
+      "crc32": "68da4ce4",
+      "sha256": "e2a2fd21dafd672a250ccf0b8bcb96243d3f2aa6506547d97f3076ceac189789"
+    },
+    {
+      "path": "apps/OpsisNewsCrawler.md",
+      "gitBlob": "e798007be39720d747bd351034595efb1854401e",
+      "bytes": 4659,
+      "crc32": "5222ece2",
+      "sha256": "9e86e7eb2b3179d9836bb60527480e0d04aa13645e25398a85aa80650d3a13c0"
+    },
+    {
+      "path": "apps/Pagkosmia-Logotechnia.md",
+      "gitBlob": "e017a3067f5e59d919ff322594c6361dd6a9818a",
+      "bytes": 5737,
+      "crc32": "5036b63e",
+      "sha256": "13b9b4c7030c887013170ab1394802f5111449540381eed0ed07a114a544ca24"
+    },
+    {
+      "path": "apps/san-shmera.md",
+      "gitBlob": "5c39248ca490798a7fdb1a42953ef5be02d10cd8",
+      "bytes": 4361,
+      "crc32": "106c36a7",
+      "sha256": "94a1b8fe269ccfc5f89f4a2791b265b4383250eb1170fbf4ac6b1331a1745533"
+    },
+    {
+      "path": "CI-EVIDENCE.json",
+      "gitBlob": "f137129f2abff7a569d0d0a4d6dd01b8cbca32aa",
+      "bytes": 7477,
+      "crc32": "b0f3d979",
+      "sha256": "f7c39b6c09e67fc7e75124ceb38575d81c4059e1e68a5dd4b9754e2e4d2fa574"
+    },
+    {
+      "path": "CLAUDE.md",
+      "gitBlob": "d8c841a7017fcbf6cbb92fdaae06ae8ed808904d",
+      "bytes": 2726,
+      "crc32": "60378a97",
+      "sha256": "2eb3e3e334e61a278d9b3a0ca0aee81ec107a07ddafc659bc469afd813468e00"
+    },
+    {
+      "path": "MASTER-ROADMAP.md",
+      "gitBlob": "d4c53d1c0952fac6e522835365ac3e5467ed17fa",
+      "bytes": 3360,
+      "crc32": "b01e9f40",
+      "sha256": "ad12da7ab5dcc2dc647c87a37a8b5fa4d0123475b67ebaa15e73111accc7cc52"
+    },
+    {
+      "path": "QA-GATES.md",
+      "gitBlob": "9d5f8e52c14561dc7990aaed96f6e33c8894d20d",
+      "bytes": 1359,
+      "crc32": "0dec6f6c",
+      "sha256": "50c73bbe1c4dc8dcbbb68e219c64752cb7fbc61ac992b0bb1e2e6f3ed026276e"
+    },
+    {
+      "path": "README.md",
+      "gitBlob": "df5c07df8909f6e8151a92398f85958ecede6774",
+      "bytes": 596,
+      "crc32": "99bf5a78",
+      "sha256": "b11829c178b0e946445997508df0496415dd727b70983161d7e57932ef21f23c"
+    },
+    {
+      "path": "REPOSITORY-LOCK.json",
+      "gitBlob": "0f4beb5c01ce59e032b86e5fa0b8f7f040d3584d",
+      "bytes": 6089,
+      "crc32": "6a251260",
+      "sha256": "17de9b2015b003abcd36dc5cd929030389fa91b42c4f04b5820d80c831e4da31"
+    },
+    {
+      "path": "START-HERE.md",
+      "gitBlob": "fb0bf77d097c3edfd4ce1abd34cc74e4f0896875",
+      "bytes": 901,
+      "crc32": "3412d9b2",
+      "sha256": "a205c863d573c5901f2dda472fa0af0bfb0404c4174a15ae193e69dbffd29958"
+    },
+    {
+      "path": "SYNC-PROTOCOL.md",
+      "gitBlob": "7afdb82a7985c48052b760912ba901a42ddf72a4",
+      "bytes": 1386,
+      "crc32": "d6b6872a",
+      "sha256": "c4f9d42a191ef3714dbe2d734f8b8d247eb16c7646fe81ab129fd3aa64a6f893"
+    },
+    {
+      "path": "TASKS.json",
+      "gitBlob": "36631cc5519a0726966004dfd88a3ed747ed97e8",
+      "bytes": 290117,
+      "crc32": "5fafa08e",
+      "sha256": "969ee613f0ef11c68c5de9c2e57deb0a18f28d95ec104f000eecdbf81c33c180"
+    },
+    {
+      "path": "UNLOCATED-PROJECTS.md",
+      "gitBlob": "9eddf6fc5848c6a6b352617850e7d61d22f010a5",
+      "bytes": 854,
+      "crc32": "9432136d",
+      "sha256": "52e979c542d347eb2dcfc6e6be50415f05791717acec99a66513e133b90a152a"
+    },
+    {
+      "path": "VALIDATE.py",
+      "gitBlob": "8982d6dfc5e5df9cc4777b3e8e05c240f3c66bbd",
+      "bytes": 1035,
+      "crc32": "7619a3ac",
+      "sha256": "92a665a89d06539f116c746048ec5fb82e13cc291e2b1bef958000f20b90d2d3"
+    },
+    {
+      "path": "VALIDATION.json",
+      "gitBlob": "88aab2bfd1c1da4fac4e833ac954568996a0bb40",
+      "bytes": 649,
+      "crc32": "67cb74dc",
+      "sha256": "1fd9d7efd6b9ab5162eb3417515add1cbb542e9eca714e7772b00833183fdf9b"
+    },
+    {
+      "path": "VISUAL-BACKLOG.md",
+      "gitBlob": "4b290090a86c0459bcfeea149acb43f2327e5513",
+      "bytes": 2902,
+      "crc32": "0a48554a",
+      "sha256": "7dbab0fa31a68ef9cbb410f5a02ba28b2d97f8f7b1d1ad2c9c1f3132ba2244cb"
+    },
+    {
+      "path": "VISUAL-TASKS.json",
+      "gitBlob": "538bde6c580478b7d8145e683a4d9e09b6a08010",
+      "bytes": 3319,
+      "crc32": "cd8773ae",
+      "sha256": "a1dee00582d4299bb45c8e4f5907780402e92721b8e815be2a6b1118fe32293d"
+    }
+  ],
+  "validation": "30/30 exact committed file blob+byte length matched; reconstructed ZIP member CRC32 and SHA256 all pass; actual Python validator supplied, not executed; no product certification."
+}
