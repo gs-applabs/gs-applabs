@@ -63,9 +63,9 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 198,
-    "verified": 103,
-    "implemented": 11
+    "unassessed": 194,
+    "verified": 104,
+    "implemented": 14
   },
   "packages": [
     {
@@ -325,7 +325,15 @@
         {
           "id": "GS2-U02.1",
           "title": "Build reproducible public WPF package",
-          "state": "unassessed"
+          "state": "implemented",
+          "commit": "e81be6334710b268892e3c7fde590c3f15224ab4",
+          "runs": [
+            49203664335
+          ],
+          "note": "Added independent clean rebuild hash equality and deterministic distribution ZIP readback/equality; exact Windows CI pending. Same SDK/environment scope, not cross-machine reproducibility.",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-02",
+          "evidence_kind": "partial_source_or_pin_evidence"
         },
         {
           "id": "GS2-U02.2",
@@ -547,7 +555,16 @@
         {
           "id": "GS2-U07.1",
           "title": "Verify one canonical WPF producer and consumer pins",
-          "state": "unassessed"
+          "state": "implemented",
+          "commit": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+          "runs": [
+            48530352569,
+            49201816775
+          ],
+          "note": "Frozen public 0.6.1 artifact and five consumer gates verified. Current Kombos 6190eb6, HELLENIKA 82e9a53, PGK d762776 csproj enforce identical frozen SHA256 12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70. New 0.7 unified candidate WPF differs in source from frozen artifact; no production repin. Remaining current consumers and sole producer retirement unverified.",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-02",
+          "evidence_kind": "partial_source_or_pin_evidence"
         },
         {
           "id": "GS2-U07.2",
@@ -602,7 +619,16 @@
         {
           "id": "GS2-U08.3",
           "title": "Test reduced-motion and fallback",
-          "state": "unassessed"
+          "state": "verified",
+          "commit": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+          "runs": [
+            49201816762,
+            49201816745
+          ],
+          "note": "Exact library and Composition smoke succeeded. WinForms GearWinLookTests exercises snap/no animation and high contrast; GlassLayoutTests.RunningAnimationHonorsReducedMotion exercises mid-animation transition to static fallback. Native Composition smoke verifies reduced effects, high contrast, safe mode, battery saver, and hidden form stale callback behavior. Scoped automated fallback, not physical hardware acceptance.",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-02",
+          "evidence_kind": "exact_scoped_ci_and_source"
         }
       ]
     },
@@ -3742,7 +3768,17 @@
         {
           "id": "GS3-U09.3",
           "title": "Complete exact 0.7 package and physical compatibility",
-          "state": "unassessed"
+          "state": "implemented",
+          "commit": "e81be6334710b268892e3c7fde590c3f15224ab4",
+          "runs": [
+            49203664223,
+            49203664163,
+            49203664335
+          ],
+          "note": "Exact Composition distribution packaging implemented with base/managed/native DLL hash equality against tested outputs, license and hash manifest; WPF deterministic distribution added. New runs pending; physical AMD/monitor/host preview and approved publication not performed.",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-02",
+          "evidence_kind": "partial_source_or_pin_evidence"
         }
       ]
     },
@@ -4739,9 +4775,9 @@
     },
     "Opsis.UI": {
       "total": 12,
-      "unassessed": 4,
-      "verified": 8,
-      "implemented": 0
+      "unassessed": 1,
+      "verified": 9,
+      "implemented": 2
     },
     "GearWin": {
       "total": 18,
@@ -4769,9 +4805,9 @@
     },
     "Opsis.UI-public": {
       "total": 6,
-      "unassessed": 3,
+      "unassessed": 2,
       "verified": 3,
-      "implemented": 0
+      "implemented": 1
     },
     "Opsis": {
       "total": 87,
@@ -16163,51 +16199,163 @@
         "OpsisAppearance",
         "OpsisMediaPlayerPro"
       ]
+    },
+    {
+      "pass": "ROLLING-ULTRA-GIGA-PASS-17",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "User reprioritized Opsis.UI to 100%; focus on unified public candidate, preserve other app CI. No GearWin/Chronikologio/archived repository changes. Read-only prior consumer CI evidence.",
+      "counts": {
+        "unassessed": 198,
+        "verified": 103,
+        "implemented": 11
+      },
+      "verified_percent": 33.01282051282051,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12
+      },
+      "verified_criteria": [
+        "GS2-U01.1",
+        "GS2-U01.2",
+        "GS2-U01.3",
+        "GS2-U02.3",
+        "GS2-U08.1"
+      ],
+      "progress_credit": 5,
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "prior": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+          "head": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+          "scope": "Fix same-HWND composition callback invalidation on release; deterministic hidden form regression. Existing WPF and Composition workflows now run for every unified 0.7 candidate push, no cancellation, publication gate unchanged. Five files changed; active candidate fast-forward confirmed.",
+          "runs": [
+            {
+              "id": 49201816745,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49201816775,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49201816762,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ]
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
+          "success": [
+            49201309375
+          ],
+          "scope": "Draft persistence software test passed; full editorial/legal workflow not closed."
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+          "success": [
+            49201384716
+          ],
+          "pending": [
+            49201384537
+          ],
+          "scope": "Calendar bridge regressions Windows tests passed; installer remains active."
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
+          "success_count": 12,
+          "failure": [
+            49102250411
+          ],
+          "scope": "Known strict physical audio endpoint gate; not relaxed."
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "head": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+          "success": [
+            49102167961,
+            49102167995
+          ]
+        }
+      ],
+      "ui_consolidation": {
+        "public_main": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+        "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+        "private_active": true,
+        "private_failed_candidate": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+        "private_failed_runs": [
+          47336408830,
+          47333350765,
+          47333342710
+        ],
+        "public_candidate": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+        "delivery_branch": "eeef4920ebf569e3d5433bda35e8f9c0d7d0b75d",
+        "delivery_diverged": true,
+        "delivery_ci_runs": 0,
+        "policy": "No private data transfer or retirement; no stable release or consumer pin changes until acceptance. Do not equate public candidate with unified production."
+      },
+      "open": [
+        "Exact new three UI workflows pending; no fresh candidate certification.",
+        "Reproducible WPF rebuild/package, one canonical producer and production pins, redundant private dependencies, Composition ABI in actual consumers, distinct reduced-motion fallback criterion reconciliation, exact 0.7 package and physical compatibility, approved publication remain open.",
+        "Private history reconciliation, no public exposure of private-only work.",
+        "Media/creative and other apps no new source in this pass because user prioritized UI; resume after UI gate, preserving ongoing jobs."
+      ],
+      "physical_qa": "Not performed; exact candidate first."
     }
   ],
   "rolling_giga_pass": {
-    "pass": "ROLLING-ULTRA-GIGA-PASS-17",
+    "pass": "OPSIS.UI-ULTRA-CLOSURE-02",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "User reprioritized Opsis.UI to 100%; focus on unified public candidate, preserve other app CI. No GearWin/Chronikologio/archived repository changes. Read-only prior consumer CI evidence.",
+    "scope": "Unified public candidate, reproducible WPF distribution and Composition package, reconcile existing private fixes, no consumer repin or private/public stable release changes.",
     "counts": {
-      "unassessed": 198,
-      "verified": 103,
-      "implemented": 11
+      "unassessed": 194,
+      "verified": 104,
+      "implemented": 14
     },
-    "verified_percent": 33.01282051282051,
+    "verified_percent": 33.33333333333333,
     "goal": {
       "percent": 35,
       "minimum_verified": 110,
       "remaining": 12
     },
     "verified_criteria": [
-      "GS2-U01.1",
-      "GS2-U01.2",
-      "GS2-U01.3",
-      "GS2-U02.3",
-      "GS2-U08.1"
+      "GS2-U08.3"
     ],
-    "progress_credit": 5,
+    "progress_credit": 1,
+    "partial_criteria": [
+      "GS2-U02.1",
+      "GS2-U07.1",
+      "GS3-U09.3"
+    ],
     "changes": [
       {
         "repo": "gs-applabs/Opsis.UI-public",
         "branch": "candidate/ui-0.7.0",
-        "prior": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
-        "head": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
-        "scope": "Fix same-HWND composition callback invalidation on release; deterministic hidden form regression. Existing WPF and Composition workflows now run for every unified 0.7 candidate push, no cancellation, publication gate unchanged. Five files changed; active candidate fast-forward confirmed.",
+        "prior": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+        "head": "e81be6334710b268892e3c7fde590c3f15224ab4",
+        "scope": "Five files: clean WPF rebuild SHA256 equality and deterministic ZIP distribution, exact three-binary Composition package tested output identity and hash, explicit WPF toggle alignment/access key test, physical handoff. Fast-forward successful.",
         "runs": [
           {
-            "id": 49201816745,
+            "id": 49203664163,
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49201816775,
+            "id": 49203664223,
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49201816762,
+            "id": 49203664335,
             "status": "in_progress",
             "conclusion": null
           }
@@ -16216,64 +16364,82 @@
     ],
     "ci_evidence": [
       {
+        "repo": "gs-applabs/Opsis.UI-public",
+        "head": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+        "success": [
+          49201816762,
+          49201816745,
+          49201816775
+        ],
+        "scope": "Three exact unified candidate workflows passed. WPF five pinned consumers, WinForms live host with two plugins, native lifecycle/fallback. Publish job skipped by design."
+      },
+      {
         "repo": "gs-applabs/EnfiaPro",
         "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
         "success": [
           49201309375
-        ],
-        "scope": "Draft persistence software test passed; full editorial/legal workflow not closed."
+        ]
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
         "success": [
-          49201384716
-        ],
-        "pending": [
+          49201384716,
           49201384537
-        ],
-        "scope": "Calendar bridge regressions Windows tests passed; installer remains active."
-      },
-      {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
-        "success_count": 12,
-        "failure": [
-          49102250411
-        ],
-        "scope": "Known strict physical audio endpoint gate; not relaxed."
-      },
-      {
-        "repo": "gs-applabs/Kombos",
-        "head": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
-        "success": [
-          49102167961,
-          49102167995
         ]
       }
     ],
     "ui_consolidation": {
       "public_main": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
       "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
-      "private_active": true,
-      "private_failed_candidate": "e8a3322a48e100fd0427d4a7813340c3d4156689",
-      "private_failed_runs": [
-        47336408830,
-        47333350765,
-        47333342710
+      "private_branches": 28,
+      "private_open_prs": 12,
+      "private_master_different_source_files": 14,
+      "public_candidate": "e81be6334710b268892e3c7fde590c3f15224ab4",
+      "reconciliation": [
+        {
+          "private_prs": [
+            5,
+            6
+          ],
+          "status": "public equivalent refresh-safe ComboBox source and regression present"
+        },
+        {
+          "private_prs": [
+            9
+          ],
+          "status": "public equivalent ThemeScope migration/repair/disposal and test present"
+        },
+        {
+          "private_prs": [
+            11
+          ],
+          "status": "public toggle template equivalent; explicit new regression pending"
+        },
+        {
+          "private_prs": [
+            13
+          ],
+          "status": "public live host exact DLL load-context/MVID/hash gate passed; separate historical release staging script not transferred"
+        },
+        {
+          "private_prs": [
+            8
+          ],
+          "status": "cinematic branch diverges; no wholesale copy, not fully reconciled"
+        }
       ],
-      "public_candidate": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
-      "delivery_branch": "eeef4920ebf569e3d5433bda35e8f9c0d7d0b75d",
-      "delivery_diverged": true,
-      "delivery_ci_runs": 0,
-      "policy": "No private data transfer or retirement; no stable release or consumer pin changes until acceptance. Do not equate public candidate with unified production."
+      "policy": "Private PRs not closed, history not retired, no private source copied wholesale. Public main/release and production pins unchanged. No GearWin/Chronikologio edits, read-only prior CI."
     },
     "open": [
-      "Exact new three UI workflows pending; no fresh candidate certification.",
-      "Reproducible WPF rebuild/package, one canonical producer and production pins, redundant private dependencies, Composition ABI in actual consumers, distinct reduced-motion fallback criterion reconciliation, exact 0.7 package and physical compatibility, approved publication remain open.",
-      "Private history reconciliation, no public exposure of private-only work.",
-      "Media/creative and other apps no new source in this pass because user prioritized UI; resume after UI gate, preserving ongoing jobs."
+      "GS2-U02.1 clean build/package exact CI pending",
+      "GS2-U07.1 current remaining consumer pins and sole producer consolidation",
+      "GS2-U07.2 redundant producer dependencies not removed; private history reconciliation open",
+      "GS2-U08.2 exact Composition ABI and actual app integration: OPSIS 3800 has opt-in source project reference but latest provider not yet certified in host",
+      "GS3-U09.3 exact new package CI and physical acceptance",
+      "GS3-U10.3 approved publication after acceptance"
     ],
-    "physical_qa": "Not performed; exact candidate first."
+    "physical_qa": "docs/UI-CLOSURE-02-ACCEPTANCE.md on candidate; no physical tests performed",
+    "other_apps": "No new changes to other applications in this UI-priority pass."
   }
 }
