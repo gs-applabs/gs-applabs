@@ -63,9 +63,9 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 194,
-    "verified": 104,
-    "implemented": 14
+    "unassessed": 193,
+    "verified": 106,
+    "implemented": 13
   },
   "packages": [
     {
@@ -325,15 +325,15 @@
         {
           "id": "GS2-U02.1",
           "title": "Build reproducible public WPF package",
-          "state": "implemented",
+          "state": "verified",
           "commit": "e81be6334710b268892e3c7fde590c3f15224ab4",
           "runs": [
             49203664335
           ],
-          "note": "Added independent clean rebuild hash equality and deterministic distribution ZIP readback/equality; exact Windows CI pending. Same SDK/environment scope, not cross-machine reproducibility.",
+          "note": "Exact WPF job PASS including clean rebuild of DLL, SHA256 equality with tested DLL, deterministic ZIP comparison and readback. Public reproducible artifact 16713297356 retained. Same Windows CI SDK/environment, not cross-machine proof.",
           "repo": "gs-applabs/Opsis.UI-public",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-02",
-          "evidence_kind": "partial_source_or_pin_evidence"
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-03",
+          "evidence_kind": "exact_scoped_ci_and_pin_inventory"
         },
         {
           "id": "GS2-U02.2",
@@ -555,16 +555,16 @@
         {
           "id": "GS2-U07.1",
           "title": "Verify one canonical WPF producer and consumer pins",
-          "state": "implemented",
-          "commit": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+          "state": "verified",
+          "commit": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
           "runs": [
             48530352569,
-            49201816775
+            49203664335
           ],
-          "note": "Frozen public 0.6.1 artifact and five consumer gates verified. Current Kombos 6190eb6, HELLENIKA 82e9a53, PGK d762776 csproj enforce identical frozen SHA256 12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70. New 0.7 unified candidate WPF differs in source from frozen artifact; no production repin. Remaining current consumers and sole producer retirement unverified.",
+          "note": "Scoped existing frozen 0.6.1 adoption: exact public producer artifact and all five consumer integration gates; reviewed five current adoption refs with exactly one WPF binary per Git tree, all identical blob b2b667253bf627f267f94ff802232539252801ef (40960 bytes) and identical enforced SHA256 pin 12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70. Direct independent SHA256 binary download rejected by text-only connector; hash anchored by exact frozen CI and current source pins. GearWin and Chronikologio integration refs only, no claim of latest unrelated dev branches. No new candidate production repin or private producer retirement; those remain separate U07.2/U10.3.",
           "repo": "gs-applabs/Opsis.UI-public",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-02",
-          "evidence_kind": "partial_source_or_pin_evidence"
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-03",
+          "evidence_kind": "exact_scoped_ci_and_pin_inventory"
         },
         {
           "id": "GS2-U07.2",
@@ -614,7 +614,15 @@
         {
           "id": "GS2-U08.2",
           "title": "Verify versioned ABI and compatibility with existing apps",
-          "state": "unassessed"
+          "state": "implemented",
+          "commit": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+          "runs": [
+            49208114904
+          ],
+          "note": "New UI candidate job uses exact OPSIS active 3800 checkout 2e349a0, existing EnableSignatureComposition and SignatureUiRoot, actual publish, strict three DLL byte/hash equality against tested Composition package and existing disposable VM lifecycle. No host source or production pin changes. Exact CI pending; hardware physical tests separate.",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-03",
+          "evidence_kind": "partial_source_and_exact_prior_ci"
         },
         {
           "id": "GS2-U08.3",
@@ -3769,16 +3777,19 @@
           "id": "GS3-U09.3",
           "title": "Complete exact 0.7 package and physical compatibility",
           "state": "implemented",
-          "commit": "e81be6334710b268892e3c7fde590c3f15224ab4",
+          "commit": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
           "runs": [
             49203664223,
             49203664163,
-            49203664335
+            49203664335,
+            49208114904,
+            49208114883,
+            49208114814
           ],
-          "note": "Exact Composition distribution packaging implemented with base/managed/native DLL hash equality against tested outputs, license and hash manifest; WPF deterministic distribution added. New runs pending; physical AMD/monitor/host preview and approved publication not performed.",
+          "note": "Previous exact separate packages passed; new single distribution assembler checks successful same-SHA WinForms/WPF workflow artifacts and exact Composition host evidence, common DLL bytes, license, manifest, ZIP and SHA256; new CI pending; physical acceptance remains NOT_TESTED.",
           "repo": "gs-applabs/Opsis.UI-public",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-02",
-          "evidence_kind": "partial_source_or_pin_evidence"
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-03",
+          "evidence_kind": "partial_source_and_exact_prior_ci"
         }
       ]
     },
@@ -4775,8 +4786,8 @@
     },
     "Opsis.UI": {
       "total": 12,
-      "unassessed": 1,
-      "verified": 9,
+      "unassessed": 0,
+      "verified": 10,
       "implemented": 2
     },
     "GearWin": {
@@ -4806,8 +4817,8 @@
     "Opsis.UI-public": {
       "total": 6,
       "unassessed": 2,
-      "verified": 3,
-      "implemented": 1
+      "verified": 4,
+      "implemented": 0
     },
     "Opsis": {
       "total": 87,
@@ -16310,52 +16321,182 @@
         "Media/creative and other apps no new source in this pass because user prioritized UI; resume after UI gate, preserving ongoing jobs."
       ],
       "physical_qa": "Not performed; exact candidate first."
+    },
+    {
+      "pass": "OPSIS.UI-ULTRA-CLOSURE-02",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Unified public candidate, reproducible WPF distribution and Composition package, reconcile existing private fixes, no consumer repin or private/public stable release changes.",
+      "counts": {
+        "unassessed": 194,
+        "verified": 104,
+        "implemented": 14
+      },
+      "verified_percent": 33.33333333333333,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12
+      },
+      "verified_criteria": [
+        "GS2-U08.3"
+      ],
+      "progress_credit": 1,
+      "partial_criteria": [
+        "GS2-U02.1",
+        "GS2-U07.1",
+        "GS3-U09.3"
+      ],
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "prior": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+          "head": "e81be6334710b268892e3c7fde590c3f15224ab4",
+          "scope": "Five files: clean WPF rebuild SHA256 equality and deterministic ZIP distribution, exact three-binary Composition package tested output identity and hash, explicit WPF toggle alignment/access key test, physical handoff. Fast-forward successful.",
+          "runs": [
+            {
+              "id": 49203664163,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49203664223,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49203664335,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ]
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "head": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+          "success": [
+            49201816762,
+            49201816745,
+            49201816775
+          ],
+          "scope": "Three exact unified candidate workflows passed. WPF five pinned consumers, WinForms live host with two plugins, native lifecycle/fallback. Publish job skipped by design."
+        },
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
+          "success": [
+            49201309375
+          ]
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+          "success": [
+            49201384716,
+            49201384537
+          ]
+        }
+      ],
+      "ui_consolidation": {
+        "public_main": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+        "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+        "private_branches": 28,
+        "private_open_prs": 12,
+        "private_master_different_source_files": 14,
+        "public_candidate": "e81be6334710b268892e3c7fde590c3f15224ab4",
+        "reconciliation": [
+          {
+            "private_prs": [
+              5,
+              6
+            ],
+            "status": "public equivalent refresh-safe ComboBox source and regression present"
+          },
+          {
+            "private_prs": [
+              9
+            ],
+            "status": "public equivalent ThemeScope migration/repair/disposal and test present"
+          },
+          {
+            "private_prs": [
+              11
+            ],
+            "status": "public toggle template equivalent; explicit new regression pending"
+          },
+          {
+            "private_prs": [
+              13
+            ],
+            "status": "public live host exact DLL load-context/MVID/hash gate passed; separate historical release staging script not transferred"
+          },
+          {
+            "private_prs": [
+              8
+            ],
+            "status": "cinematic branch diverges; no wholesale copy, not fully reconciled"
+          }
+        ],
+        "policy": "Private PRs not closed, history not retired, no private source copied wholesale. Public main/release and production pins unchanged. No GearWin/Chronikologio edits, read-only prior CI."
+      },
+      "open": [
+        "GS2-U02.1 clean build/package exact CI pending",
+        "GS2-U07.1 current remaining consumer pins and sole producer consolidation",
+        "GS2-U07.2 redundant producer dependencies not removed; private history reconciliation open",
+        "GS2-U08.2 exact Composition ABI and actual app integration: OPSIS 3800 has opt-in source project reference but latest provider not yet certified in host",
+        "GS3-U09.3 exact new package CI and physical acceptance",
+        "GS3-U10.3 approved publication after acceptance"
+      ],
+      "physical_qa": "docs/UI-CLOSURE-02-ACCEPTANCE.md on candidate; no physical tests performed",
+      "other_apps": "No new changes to other applications in this UI-priority pass."
     }
   ],
   "rolling_giga_pass": {
-    "pass": "OPSIS.UI-ULTRA-CLOSURE-02",
+    "pass": "OPSIS.UI-ULTRA-CLOSURE-03",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Unified public candidate, reproducible WPF distribution and Composition package, reconcile existing private fixes, no consumer repin or private/public stable release changes.",
+    "scope": "Exact source consolidation and unified public distribution. No production repin, no OPSIS 3.0/host branch writes, no GearWin or Chronikologio changes, no cancellations.",
     "counts": {
-      "unassessed": 194,
-      "verified": 104,
-      "implemented": 14
+      "unassessed": 193,
+      "verified": 106,
+      "implemented": 13
     },
-    "verified_percent": 33.33333333333333,
+    "verified_percent": 33.97435897435898,
     "goal": {
       "percent": 35,
       "minimum_verified": 110,
       "remaining": 12
     },
     "verified_criteria": [
-      "GS2-U08.3"
-    ],
-    "progress_credit": 1,
-    "partial_criteria": [
       "GS2-U02.1",
-      "GS2-U07.1",
+      "GS2-U07.1"
+    ],
+    "progress_credit": 2,
+    "partial_criteria": [
+      "GS2-U08.2",
       "GS3-U09.3"
     ],
     "changes": [
       {
         "repo": "gs-applabs/Opsis.UI-public",
         "branch": "candidate/ui-0.7.0",
-        "prior": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
-        "head": "e81be6334710b268892e3c7fde590c3f15224ab4",
-        "scope": "Five files: clean WPF rebuild SHA256 equality and deterministic ZIP distribution, exact three-binary Composition package tested output identity and hash, explicit WPF toggle alignment/access key test, physical handoff. Fast-forward successful.",
+        "prior": "e81be6334710b268892e3c7fde590c3f15224ab4",
+        "head": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+        "scope": "Added actual opt-in OPSIS 3800 host build and exact binary/lifecycle gates to existing Composition workflow; unified four-DLL distribution assembled only after matching successful WinForms/WPF runs; physical handoff doc. Three files +217 lines; candidate branch fast-forward confirmed.",
         "runs": [
           {
-            "id": 49203664163,
+            "id": 49208114904,
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49203664223,
+            "id": 49208114883,
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49203664335,
+            "id": 49208114814,
             "status": "in_progress",
             "conclusion": null
           }
@@ -16365,81 +16506,82 @@
     "ci_evidence": [
       {
         "repo": "gs-applabs/Opsis.UI-public",
-        "head": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+        "head": "e81be6334710b268892e3c7fde590c3f15224ab4",
         "success": [
-          49201816762,
-          49201816745,
-          49201816775
+          49203664223,
+          49203664163,
+          49203664335
         ],
-        "scope": "Three exact unified candidate workflows passed. WPF five pinned consumers, WinForms live host with two plugins, native lifecycle/fallback. Publish job skipped by design."
-      },
-      {
-        "repo": "gs-applabs/EnfiaPro",
-        "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
-        "success": [
-          49201309375
-        ]
-      },
-      {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
-        "success": [
-          49201384716,
-          49201384537
-        ]
+        "artifacts": [
+          {
+            "id": 16713134971,
+            "name": "signature-composition-preview"
+          },
+          {
+            "id": 16713297356,
+            "name": "wpf061-reproducible-distribution"
+          },
+          {
+            "id": 16714150138,
+            "name": "Opsis.UI-dll"
+          }
+        ],
+        "scope": "All three exact previous workflows passed, including WPF clean rebuild, package, five consumer gates and real WinForms host/plugin loading; no physical acceptance."
       }
     ],
+    "wpf_pin_audit": {
+      "refs": [
+        {
+          "repo": "gs-applabs/Kombos",
+          "branch": "integration/opsis-wpf061-net11",
+          "sha": "6190eb6fab543fd78623f942f9d84e289f1bbae2"
+        },
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "branch": "main",
+          "sha": "0303e78abd5fca5f543740a26b03abc2429cbc7a"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "branch": "main",
+          "sha": "d7627765f341ac3b2fc5d78e042054578cd49321"
+        },
+        {
+          "repo": "gs-applabs/GearWin",
+          "branch": "integration/opsis-wpf061-net11",
+          "sha": "de3ad64c099738bd3a7656f219c59d7b7da2632c"
+        },
+        {
+          "repo": "gs-applabs/san-shmera",
+          "branch": "integration/opsis-wpf061-net11",
+          "sha": "ff64aedc0dfa96bbd699f9b0b3c6c32ea42d71e5"
+        }
+      ],
+      "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+      "bytes": 40960,
+      "pin_sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+      "scope": "Each listed branch has a single identical Git WPF blob and source pin. Binary fetch rejected by connector; no independent recomputation."
+    },
     "ui_consolidation": {
       "public_main": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
       "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
-      "private_branches": 28,
+      "private_branches_inspected": 28,
       "private_open_prs": 12,
-      "private_master_different_source_files": 14,
-      "public_candidate": "e81be6334710b268892e3c7fde590c3f15224ab4",
-      "reconciliation": [
-        {
-          "private_prs": [
-            5,
-            6
-          ],
-          "status": "public equivalent refresh-safe ComboBox source and regression present"
-        },
-        {
-          "private_prs": [
-            9
-          ],
-          "status": "public equivalent ThemeScope migration/repair/disposal and test present"
-        },
-        {
-          "private_prs": [
-            11
-          ],
-          "status": "public toggle template equivalent; explicit new regression pending"
-        },
-        {
-          "private_prs": [
-            13
-          ],
-          "status": "public live host exact DLL load-context/MVID/hash gate passed; separate historical release staging script not transferred"
-        },
-        {
-          "private_prs": [
-            8
-          ],
-          "status": "cinematic branch diverges; no wholesale copy, not fully reconciled"
-        }
-      ],
-      "policy": "Private PRs not closed, history not retired, no private source copied wholesale. Public main/release and production pins unchanged. No GearWin/Chronikologio edits, read-only prior CI."
+      "private_master_source_total": 37,
+      "private_master_source_identical": 23,
+      "private_master_source_different": 14,
+      "ui_branch_count": 18,
+      "legacy_host_branch_count": 10,
+      "scope": "Tree path/blob comparison of src C#/XAML/project/C++ files across all branches. All 18 UI branches have corresponding public source paths; differing blobs are not assumed equivalent. Ten legacy app-host branches contain historical host source outside shared library scope; retain, no transfer or deletion. Cinematic tools/workflows outside src not fully reconciled. Previous private fix equivalence remains documented; no wholesale copy.",
+      "private_redundant_dependencies_removed": 0,
+      "policy": "Actual producer retirement and redundant dependency removal remain open until all divergent work reconciled; do not delete private history or repin production."
     },
     "open": [
-      "GS2-U02.1 clean build/package exact CI pending",
-      "GS2-U07.1 current remaining consumer pins and sole producer consolidation",
-      "GS2-U07.2 redundant producer dependencies not removed; private history reconciliation open",
-      "GS2-U08.2 exact Composition ABI and actual app integration: OPSIS 3800 has opt-in source project reference but latest provider not yet certified in host",
-      "GS3-U09.3 exact new package CI and physical acceptance",
-      "GS3-U10.3 approved publication after acceptance"
+      "GS2-U07.2 private differing source/history and cinematic R&D reconciliation; no proven redundant producer removal yet.",
+      "GS2-U08.2 exact new host compatibility CI pending.",
+      "GS3-U09.3 exact unified package CI and physical AMD/mixed DPI acceptance pending.",
+      "GS3-U10.3 explicit accepted release and production repin remain open."
     ],
-    "physical_qa": "docs/UI-CLOSURE-02-ACCEPTANCE.md on candidate; no physical tests performed",
-    "other_apps": "No new changes to other applications in this UI-priority pass."
+    "physical_qa": "docs/UI-CLOSURE-03-ACCEPTANCE.md; not performed"
   }
 }
