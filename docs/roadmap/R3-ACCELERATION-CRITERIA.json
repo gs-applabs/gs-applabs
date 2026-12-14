@@ -24002,18 +24002,21 @@
       "ci": [
         {
           "id": 49264547153,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49264547086,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "remaining": [
         "Exact candidate CI",
         "Full rollback and cross-app shell/gateway acceptance",
         "Physical UAC/SmartScreen/DPI"
-      ]
+      ],
+      "acceptance": "Exact candidate 4.9.10: build and all four installer matrix scenarios passed, including strict from-latest. No rollback fault injection or physical acceptance."
     },
     "media": {
       "branch": "master",
@@ -24031,18 +24034,21 @@
       "ci": [
         {
           "id": 49264600030,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49264600074,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "remaining": [
         "Exact plugin and main CI",
         "Published asset remains unchanged and security scan failure unresolved until approved replacement",
         "Active development lifecycle, shared host, token adoption and physical audio/print acceptance"
-      ]
+      ],
+      "acceptance": "Exact master candidate plugin contract, package checksum, no build path trace and main CI passed; historical published plugin remains unchanged."
     },
     "progress_credit": 0,
     "counts": {
@@ -24211,5 +24217,74 @@
     "physicalAcceptance": "NOT_TESTED",
     "stablePublication": "NOT_APPROVED",
     "notes": "No new roadmap criterion promoted without evidence mapping; existing Media/Kombos parallel overlay retained verbatim. CI triggered by source commits only. No corpus or release mutation."
+  },
+  "media_kombo_closure02": {
+    "pass": "MEDIA-KOMBO-CLOSURE-02",
+    "date": "2026-12-14",
+    "scope": "Consolidate previously tested functional development changes into current Kombos master and strengthen Media Suite active development queue normal-exit verification. Preserve 4.9.10 candidate, stable published assets and all other application work.",
+    "previous_pass_ci": {
+      "passed": 4,
+      "failed": 0,
+      "run_ids": [
+        49264547153,
+        49264547086,
+        49264600030,
+        49264600074
+      ]
+    },
+    "kombos": {
+      "branch": "master",
+      "head": "e1cbda5692a7a363d581bc9684d228ecbb7083b9",
+      "prior": "b9bc5958f13de41ec0ae7bf51b45fe6277e45af6",
+      "donor": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+      "files": 20,
+      "scope": [
+        "Existing Anywhere UI and cancellation, safe copy/append and host shutdown guards",
+        "Existing Gateway strict request validation, bounded cancellation, redacted errors, deduplicated provider fallback, no second paid fallback on response failure",
+        "Official updater source and asset verification, hash at launch, Suite download cancellation",
+        "Installed candidate EXE and WPF hash/ABI gate, baseline checksum enforcement, late autostart cleanup and uninstall checks",
+        "Four-language labels and regression tests; preserve new 4.9.10 version; do not allow same-version repair in strict upgrade scenario"
+      ],
+      "ci": [
+        {
+          "id": 49267639901,
+          "status": "in_progress"
+        },
+        {
+          "id": 49267639834,
+          "status": "in_progress"
+        }
+      ],
+      "remaining": [
+        "Exact current CI, cross-app host/permission and full rollback acceptance, physical checks; no local-client authentication policy invented"
+      ]
+    },
+    "media": {
+      "branch": "integration/collage-advanced-a3",
+      "head": "cef9dd3a2a5e0570c8482177fabd90888496b959",
+      "prior": "7c70758216ef2725105cf79acd50a29a317efb47",
+      "files": 3,
+      "scope": [
+        "Seed/migrate/restore process tests now use app.quit and require coordinated drained evidence in all three launches, rather than immediate app.exit",
+        "Fail-closed plugin packaging check synchronized from tested master"
+      ],
+      "ci": [
+        {
+          "id": 49267793054,
+          "status": "in_progress"
+        }
+      ],
+      "remaining": [
+        "Active-workload and full single configuration path acceptance; shared host transport and coexistence; token production admission not approved; physical sound and print; published v2.4.2 plugin not replaced"
+      ]
+    },
+    "counts": {
+      "unassessed": 189,
+      "verified": 110,
+      "implemented": 13
+    },
+    "progress_credit": 0,
+    "physical_acceptance": "NOT_TESTED",
+    "stable_publication": "NOT_APPROVED"
   }
 }
