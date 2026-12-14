@@ -69,10 +69,34 @@ def preflight(root, row, receipt):
     return dict(id=row['id'], baseline='PASS', candidate_hashes=targets, next_action=row['next_action'], production_write=False)
 
 
+def verify_wpf_candidate(archive, lock, receipt):
+    p = lock['provider']
+    a = p['wpf_candidate_artifact']
+    require(receipt['source'] == p['source'], 'Unified source mismatch')
+    require(len(archive) <= 32 * 1024 * 1024 and sha(archive) == a['sha256'], 'WPF outer archive SHA-256 mismatch')
+    name = a['inner_zip']
+    with zipfile.ZipFile(io.BytesIO(archive)) as z:
+        outer = members(z, [name, name + '.sha256', 'candidate/manifest.json'])
+    inner = outer[name]
+    require(sha(inner) == a['inner_sha256'] and outer[name + '.sha256'].decode('ascii').split() == [sha(inner), name], 'WPF inner ZIP SHA-256 mismatch')
+    with zipfile.ZipFile(io.BytesIO(inner)) as z:
+        payload = members(z, ['LICENSE', 'manifest.json', 'Opsis.UI.Wpf.dll', 'Opsis.UI.Wpf.dll.sha256', 'resource-audit.json', 'smoke.txt'])
+    require(payload['manifest.json'] == outer['candidate/manifest.json'], 'WPF manifest mismatch')
+    m = json.loads(payload['manifest.json'].decode('utf-8-sig'))
+    dll = payload['Opsis.UI.Wpf.dll']
+    digest = sha(dll)
+    require(m['schema'] == 1 and m['source'] == p['source'] and str(m['run']) == p['runs']['wpf'] and m['status'] == 'verified-candidate', 'WPF candidate identity mismatch')
+    require(m['targetFramework'] == 'net11.0-windows' and m['assemblyName'] == 'Opsis.UI.Wpf' and m['assemblyVersion'] == p['wpf_abi'] and m['fileVersion'] == p['wpf_abi'] and m['version'] == p['wpf_version'], 'WPF assembly identity mismatch')
+    require(dll[:2] == b'MZ' and digest == m['sha256'] == receipt['members']['Opsis.UI.Wpf.dll'] and sha(payload['LICENSE']) == receipt['members']['LICENSE'], 'WPF payload differs from unified package')
+    require(payload['Opsis.UI.Wpf.dll.sha256'].decode('ascii').split() == [digest, 'Opsis.UI.Wpf.dll'], 'WPF DLL checksum mismatch')
+    return dict(status='PREVIEW_ONLY', production_write=False, publication='BLOCKED', candidate_lock=dict(source=p['source'], zipSha256=sha(inner), dllSha256=digest, run=int(p['runs']['wpf']), artifact=a['id'], artifactSha256=sha(archive), distribution='CI artifact, not stable release'))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--archive', type=Path, required=True)
     ap.add_argument('--lock', type=Path, required=True)
+    ap.add_argument('--wpf-archive', type=Path, help='Verify exact independent WPF artifact and preview its candidate lock')
     ap.add_argument('--plan', type=Path)
     ap.add_argument('--consumer')
     ap.add_argument('--checkout', type=Path)
@@ -80,6 +104,9 @@ def main():
     lock = json.loads(args.lock.read_text(encoding='utf-8'))
     require(args.archive.stat().st_size <= 32 * 1024 * 1024, 'Archive too large')
     receipt = verify(args.archive.read_bytes(), lock)
+    if args.wpf_archive:
+        require(args.wpf_archive.stat().st_size <= 32 * 1024 * 1024, 'WPF archive too large')
+        receipt['wpf_candidate'] = verify_wpf_candidate(args.wpf_archive.read_bytes(), lock, receipt)
     if args.consumer or args.checkout or args.plan:
         require(args.consumer and args.checkout and args.plan, 'Specify plan, consumer and checkout together')
         plan = json.loads(args.plan.read_text(encoding='utf-8'))
