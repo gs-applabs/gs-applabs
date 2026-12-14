@@ -227,6 +227,11 @@
         }
       ],
       "scope": "All 28 refs (27 unique SHAs) inspected at tree level for shared CI/release workflow inventory; 17 branches have selected shared CI/release workflow definitions including master. Historical branches still may execute their own old workflow if pushed or manually dispatched. No repository-wide technical branch freeze applied; branch-protection/disable API not available through current connector. No historical refs deleted."
+    },
+    "owner_action": {
+      "status": "REQUIRED_FOR_FULL_TECHNICAL_RETIREMENT",
+      "settings_url": "https://github.com/gs-applabs/Opsis.UI/settings/actions",
+      "instruction": "Under Actions permissions, select Disable actions, save; applies only to private Opsis.UI. Retain all branches/history and prior approved archives. If legacy recovery is required, use explicit authorized temporary re-enablement, not a new distribution path. No setting change performed."
     }
   },
   "consumers": [
@@ -387,10 +392,10 @@
     "approval": "NOT_GRANTED",
     "production_pins_changed": false,
     "remaining": [
-      "physical acceptance on exact artifact",
-      "explicit owner approval",
-      "consumer-specific promotion and rollback evidence at active heads",
-      "technical retirement of private historical branch workflows; repository-level setting unavailable in current connector"
+      "Physical acceptance of exact package (NOT_TESTED)",
+      "Owner confirmation and approved publication",
+      "Apply and verify coordinated consumer promotion at reviewed heads (staging prepared; no production writes)",
+      "Disable Actions at private repository level if owner elects to fully retire historical recovery workflows; current connector has no such write operation"
     ]
   },
   "adoption_plan": "docs/roadmap/OPSIS-UI-ADOPTION-PLAN.json",
@@ -408,5 +413,16 @@
       "failed": 0,
       "scope": "actual archive pair plus five negative tests; local fixture initially lacked wpf_abi, corrected to actual central lock schema"
     }
+  },
+  "staging": {
+    "path": "tools/roadmap/stage-ui-adoption.py",
+    "commit": "63011662ba5d2eb99fffaef1e7df373d5b9e9f41",
+    "git_blob": "41304a577e3c765651471f44ceb4a21aaa1c2d5c",
+    "local_tests": {
+      "passed": 9,
+      "failed": 0,
+      "scope": "Actual exact archives with synthetic Git checkouts; WPF/WinForms, token-only, duplicate pin, dirty checkout, missing WPF archive, changed archive, wrong HEAD and unsafe path."
+    },
+    "scope": "Review-only primary dependency replacement files and paired rollback originals, output outside checkout; no apply, commit, push, build, install or publish."
   }
 }
