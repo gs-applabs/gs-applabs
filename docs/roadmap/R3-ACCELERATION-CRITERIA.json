@@ -3787,9 +3787,9 @@
             49208114883,
             49208114814
           ],
-          "note": "Previous exact separate packages passed; new single distribution assembler checks successful same-SHA WinForms/WPF workflow artifacts and exact Composition host evidence, common DLL bytes, license, manifest, ZIP and SHA256; new CI pending; physical acceptance remains NOT_TESTED.",
+          "note": "Exact abe78b8 WinForms and native/actual 3800 host jobs PASS. WPF producer and four consumer gates PASS; GearWin pinned 7.1 consumer suite 1970/1971 PASS, LargeFileScanKeepsOnlyTheFiftyBiggestInOrder timed out in diagnostics queue, not proven UI defect. Unified bundle failed closed on unsuccessful WPF workflow. Retried failed WPF jobs without source/test changes; attempt 2 in progress. Bundle not yet produced and physical acceptance NOT_TESTED.",
           "repo": "gs-applabs/Opsis.UI-public",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-03",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-05",
           "evidence_kind": "partial_source_and_exact_prior_ci"
         }
       ]
@@ -16583,12 +16583,170 @@
         "GS3-U10.3 explicit accepted release and production repin remain open."
       ],
       "physical_qa": "docs/UI-CLOSURE-03-ACCEPTANCE.md; not performed"
+    },
+    {
+      "pass": "OPSIS.UI-ULTRA-CLOSURE-04",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Exact software acceptance and private source comparison; no source changes or CI cancellation",
+      "counts": {
+        "unassessed": 193,
+        "verified": 107,
+        "implemented": 12
+      },
+      "verified_percent": 34.294871794871796,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12
+      },
+      "verified_criteria": [
+        "GS2-U08.2"
+      ],
+      "progress_credit": 1,
+      "changes": [],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "head": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+          "success": [
+            49208114814
+          ],
+          "pending": [
+            49208114883,
+            49208114904
+          ],
+          "jobs": [
+            {
+              "id": 151381194223,
+              "conclusion": "success"
+            },
+            {
+              "id": 151381660444,
+              "conclusion": "success"
+            },
+            {
+              "id": 151381194383,
+              "conclusion": "success"
+            },
+            {
+              "id": 151381771840,
+              "status": "in_progress"
+            },
+            {
+              "id": 151382647773,
+              "status": "in_progress"
+            }
+          ],
+          "artifacts": [
+            {
+              "id": 16715876860,
+              "name": "host-3800-signature-evidence"
+            },
+            {
+              "id": 16715637262,
+              "name": "signature-composition-preview"
+            },
+            {
+              "id": 16715389122,
+              "name": "host-3800-signature-preview"
+            }
+          ]
+        }
+      ],
+      "ui_consolidation": {
+        "public_candidate": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+        "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+        "private_master_source_diffs": [
+          {
+            "file": "FlatButton.cs",
+            "assessment": "Shared glossy fill; solid disabled/filled path"
+          },
+          {
+            "file": "FlatComboBox.cs",
+            "assessment": "Snapshot/revision guard and dropdown lifetime"
+          },
+          {
+            "file": "FlatDraw.cs",
+            "assessment": "Bounded geometry, contrast-safe shared fill"
+          },
+          {
+            "file": "FlatToggle.cs",
+            "assessment": "Shared off-state fill, disabled fallback"
+          },
+          {
+            "file": "Glass.cs",
+            "assessment": "Runtime ceilings, safe enum parsing, Signature settings"
+          },
+          {
+            "file": "GlassSettingsPage.cs",
+            "assessment": "Material settings, bounded profile import, staged preview"
+          },
+          {
+            "file": "GlassUi.cs",
+            "assessment": "DWM return-code fallback, handler ownership, bounded blur"
+          },
+          {
+            "file": "ListsAndInputs.cs",
+            "assessment": "Reuse common surface fill"
+          },
+          {
+            "file": "Motion.cs",
+            "assessment": "Reduced-motion transition and bounded elapsed parity"
+          },
+          {
+            "file": "Opsis.UI.csproj",
+            "assessment": "File version 0.6.0 to 0.7.0; assembly ABI unchanged"
+          },
+          {
+            "file": "OpsisMediaTile.cs",
+            "assessment": "Common fill and rim"
+          },
+          {
+            "file": "OpsisMetricCard.cs",
+            "assessment": "Common fill/rim and DPI radius"
+          },
+          {
+            "file": "OpsisThemes.cs",
+            "assessment": "SignatureGlass palette"
+          },
+          {
+            "file": "SettingsLayout.cs",
+            "assessment": "Accessible labels, retained custom titles and shared fill"
+          }
+        ],
+        "public_workflows_checked": 8,
+        "private_producer_refs_in_public_workflows": 0,
+        "cinematic": [
+          {
+            "branch": "R48",
+            "files": 325,
+            "identical": 314,
+            "different": 11,
+            "missing": 0
+          },
+          {
+            "branch": "R134",
+            "files": 333,
+            "identical": 324,
+            "different": 9,
+            "missing": 0
+          }
+        ],
+        "scope": "14 private master shared-library source files compared line by line; divergent cinematic work not functionally reconciled; no removal or private retirement proven safe"
+      },
+      "open": [
+        "GS2-U07.2 redundant producer dependencies and private divergence",
+        "GS3-U09.3 final unified ZIP CI and physical acceptance",
+        "GS3-U10.3 approved release"
+      ],
+      "physical_qa": "NOT_TESTED",
+      "production_pins_changed": false
     }
   ],
   "rolling_giga_pass": {
-    "pass": "OPSIS.UI-ULTRA-CLOSURE-04",
+    "pass": "OPSIS.UI-ULTRA-CLOSURE-05",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Exact software acceptance and private source comparison; no source changes or CI cancellation",
+    "scope": "Highest priority for shared WinForms/WPF producer; diagnose failed gates, rerun failed WPF jobs only, review private cinematic deltas and existing consumer provenance. No source changes, no CI cancellation, no production repin.",
     "counts": {
       "unassessed": 193,
       "verified": 107,
@@ -16600,10 +16758,8 @@
       "minimum_verified": 110,
       "remaining": 12
     },
-    "verified_criteria": [
-      "GS2-U08.2"
-    ],
-    "progress_credit": 1,
+    "verified_criteria": [],
+    "progress_credit": 0,
     "changes": [],
     "ci_evidence": [
       {
@@ -16612,7 +16768,7 @@
         "success": [
           49208114814
         ],
-        "pending": [
+        "failed_first_attempt": [
           49208114883,
           49208114904
         ],
@@ -16631,13 +16787,29 @@
           },
           {
             "id": 151381771840,
-            "status": "in_progress"
+            "conclusion": "failure",
+            "tests": {
+              "passed": 1970,
+              "failed": 1,
+              "total": 1971
+            },
+            "failed_test": "OptimizerWpf.Tests.UpdateFlowTests.LargeFileScanKeepsOnlyTheFiftyBiggestInOrder",
+            "cause": "TimeoutException in diagnostics/background queue at 45 seconds; not proven WPF library defect",
+            "consumer_ref": "7fa9681146288964c4a278c073f776856b500a87"
           },
           {
             "id": 151382647773,
-            "status": "in_progress"
+            "conclusion": "failure",
+            "cause": "Required workflow wpf-public-candidate.yml: failure; fail-closed behavior"
           }
         ],
+        "retry": {
+          "run": 49208114883,
+          "attempt": 2,
+          "status": "in_progress",
+          "failed_job_retry": 151383964001,
+          "scope": "GitHub rerun failed workflow jobs accepted; no skipped assertions"
+        },
         "artifacts": [
           {
             "id": 16715876860,
@@ -16733,11 +16905,54 @@
           "missing": 0
         }
       ],
-      "scope": "14 private master shared-library source files compared line by line; divergent cinematic work not functionally reconciled; no removal or private retirement proven safe"
+      "scope": "14 private master shared-library source files compared line by line; divergent cinematic work not functionally reconciled; no removal or private retirement proven safe",
+      "cinematic_delta_review": {
+        "scope": "Read-only comparison of differing R48/R134 tools against public source",
+        "r48": {
+          "files": 325,
+          "identical": 314,
+          "different": 11,
+          "observations": [
+            "Two BAT files line-ending normalization",
+            "host_playback_contract accepts pinned contract path",
+            "Motion fields/layer/plate support optional second-half scale",
+            "QA launcher fixes malformed regex line",
+            "QA workers add admission, preflight, WSL diagnostics and temporal checks",
+            "Source manifest updated"
+          ]
+        },
+        "r134": {
+          "files": 333,
+          "identical": 324,
+          "different": 9,
+          "observations": [
+            "Motion period support and regression tests in public",
+            "Two BAT line-ending differences",
+            "Manifest formatting/metadata difference; public 24/24 listed blob hashes match"
+          ]
+        },
+        "public_manifest": {
+          "files": 24,
+          "matching": 24
+        },
+        "limitations": "Source review only, no new cinematic runtime checks, no proof safe to delete all private history or producer workflows"
+      },
+      "consumer_provenance": {
+        "reviewed": [
+          "Kombos",
+          "HELLENIKA",
+          "Pagkosmia-Logotechnia-App"
+        ],
+        "manifest_source": "c5f73a7c01d9e99d806de8648b87bb585c2d2e57",
+        "manifest_run": "47565068097",
+        "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+        "scope": "Identical manifests for frozen public WPF package; PGK CI downloads exact artifact from public repository."
+      },
+      "private_master_legacy_producer": "Private master still has CI producing historical 0.6.0 artifact; no dependency removal assumed or performed."
     },
     "open": [
-      "GS2-U07.2 redundant producer dependencies and private divergence",
-      "GS3-U09.3 final unified ZIP CI and physical acceptance",
+      "GS2-U07.2 verify all consumers no longer depend on private producer before retiring historical automated publishing",
+      "GS3-U09.3 WPF retry, exact same-commit bundle rerun if green, physical acceptance",
       "GS3-U10.3 approved release"
     ],
     "physical_qa": "NOT_TESTED",
