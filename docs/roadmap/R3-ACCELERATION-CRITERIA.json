@@ -1750,7 +1750,7 @@
           "id": "GS2-M01.2",
           "title": "Verify single lifecycle and configuration path",
           "state": "unassessed",
-          "note": "ROLLING10 draft PR 54 exact 343b7536: suite HTTP/download shutdown cancellation, exclusive file ownership and shared drain implemented; configuration consolidation and exact runtime acceptance remain open. No promotion. ROLLING11 exact 7f9938de repairs HTTP failure precedence; PR54 not merged, prior hour soak passed but new CI pending. ROLLING12 PR54 4/4 PASS and fast-forward merged exact 7f9938de; integration push CI pending, full configuration path acceptance open.  CLOSURE03 exact ab7bf7b CI 49272011119 PASS actual active FFmpeg cancellation/drain. FUNCTIONAL04 adds photo ratings to shared settings backup and stale-write barrier, same schema used at main/renderer boundary. Full configuration path not yet closed. FUNCTIONAL04 exact 5276cb5 CI 49273413046 PASS 570/570 plus actual photo rating restore in two later processes. FUNCTIONAL05 routes audio/video converter options and destination mode/folder writes through existing shared backup validator and reload lock, including stale async picker and rebuild writes. Real renderer fixture and unit regression added; exact CI pending. Not full configuration closure."
+          "note": "ROLLING10 draft PR 54 exact 343b7536: suite HTTP/download shutdown cancellation, exclusive file ownership and shared drain implemented; configuration consolidation and exact runtime acceptance remain open. No promotion. ROLLING11 exact 7f9938de repairs HTTP failure precedence; PR54 not merged, prior hour soak passed but new CI pending. ROLLING12 PR54 4/4 PASS and fast-forward merged exact 7f9938de; integration push CI pending, full configuration path acceptance open.  CLOSURE03 exact ab7bf7b CI 49272011119 PASS actual active FFmpeg cancellation/drain. FUNCTIONAL04 adds photo ratings to shared settings backup and stale-write barrier, same schema used at main/renderer boundary. Full configuration path not yet closed. FUNCTIONAL04 exact 5276cb5 CI 49273413046 PASS 570/570 plus actual photo rating restore in two later processes. FUNCTIONAL05 routes audio/video converter options and destination mode/folder writes through existing shared backup validator and reload lock, including stale async picker and rebuild writes. Real renderer fixture and unit regression added; exact CI pending. Not full configuration closure. FUNCTIONAL05 exact ae7acc9f CI 49274693574 PASS 571/571 and real renderer converter restore barrier. Full single configuration path still open."
         },
         {
           "id": "GS2-M01.3",
@@ -2645,7 +2645,7 @@
             48502609561,
             48502609298
           ],
-          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending. Exact installer-e2e 48502609298 subsequently PASS; wider actual cross-app client permissions remain open. ROLLING01: duplicate provider alias fallback guard and synthetic loopback regression committed; exact new CI pending; no new verified credit. ROLLING02 exact 182/182 and installer PASS, still no full cross-app permission matrix. ROLLING11 exact ac10219e handles generic transport failures after cancellation; new CI pending; full cross-app permission remains open. ROLLING12 prior ac10219e 2/2 CI PASS; full permission matrix remains open. FUNCTIONAL04: optional 256-bit bearer token (hash only stored), rotation and opt-out through existing settings, fixed-time check before provider selection, UI dispatcher provider snapshot, central provider first. Exact 3e8a257 Windows build 49273210246 job 151596545848 198/198 PASS, including authorized local HTTP fallback and denied missing/incorrect token; all actual external clients and OS-level per-app identity not yet certified.",
+          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending. Exact installer-e2e 48502609298 subsequently PASS; wider actual cross-app client permissions remain open. ROLLING01: duplicate provider alias fallback guard and synthetic loopback regression committed; exact new CI pending; no new verified credit. ROLLING02 exact 182/182 and installer PASS, still no full cross-app permission matrix. ROLLING11 exact ac10219e handles generic transport failures after cancellation; new CI pending; full cross-app permission remains open. ROLLING12 prior ac10219e 2/2 CI PASS; full permission matrix remains open. FUNCTIONAL04: optional 256-bit bearer token (hash only stored), rotation and opt-out through existing settings, fixed-time check before provider selection, UI dispatcher provider snapshot, central provider first. Exact 3e8a257 Windows build 49273210246 job 151596545848 198/198 PASS, including authorized local HTTP fallback and denied missing/incorrect token; all actual external clients and OS-level per-app identity not yet certified. FUNCTIONAL06 adds authorized GET /v1/models for native external clients, advertising only the actual automatic routing model (no provider request, no credentials). Same browser and token protections. Fixture namespace error in CI 49275233095 corrected at 5853141b; corrected CI pending. Actual external client permissions still open.",
           "assessed_in": "ACC04",
           "evidence_kind": "scoped_current_implementation"
         }
@@ -4393,7 +4393,7 @@
             48549860756,
             48701355791
           ],
-          "note": "Previously existing coexistence work reconciled, no new verification credit: pinned Media Suite real four-app live coexistence in host 48549860756, latest host da94eca8 compatibility 48701355791 repeats real four-app coexistence PASS job 149701479948. Standalone fallback tests are not host-specific fallback evidence. Scope remains partial; native SMTC already counted elsewhere. FOCUS04 host plugin enumerates machine/user registry candidates and skips stale/untrusted paths; adds regression for valid fallback and rejects relative paths. Exact plugin and real host acceptance pending; no additional verification credit.",
+          "note": "Previously existing coexistence work reconciled, no new verification credit: pinned Media Suite real four-app live coexistence in host 48549860756, latest host da94eca8 compatibility 48701355791 repeats real four-app coexistence PASS job 149701479948. Standalone fallback tests are not host-specific fallback evidence. Scope remains partial; native SMTC already counted elsewhere. FOCUS04 host plugin enumerates machine/user registry candidates and skips stale/untrusted paths; adds regression for valid fallback and rejects relative paths. Exact plugin and real host acceptance pending; no additional verification credit. FUNCTIONAL06 shares live resolver between host menu/navigation/widget and launch, skips inaccessible registry candidates and revalidates path before process creation; injected locator/launcher contract regression, no actual host transport certification. Exact CI pending.",
           "assessed_in": "MEDIA-FOCUS-03",
           "evidence_kind": "scoped_current_implementation"
         }
@@ -24811,13 +24811,20 @@
       "ci": [
         {
           "id": 49274693574,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success",
+          "tests_passed": 571,
+          "tests_failed": 0
         }
       ],
       "remaining": [
         "Full shared configuration ownership, host transport and coexistence, broad IPC audit, production UI token admission and remaining feature-level acceptance, physical audio/print"
-      ]
+      ],
+      "acceptance": {
+        "run": 49274693574,
+        "job": 151601674438,
+        "scope": "Exact Windows CI 571/571, actual converter preferences restored and stale controls blocked in real Electron, active FFmpeg cancellation/drain PASS."
+      }
     },
     "counts": {
       "unassessed": 187,
@@ -24890,5 +24897,79 @@
     },
     "weightedHistoricalPercent": 40.38,
     "remaining": "Overall functional completion not established; numerous original criteria scopes remain unrecovered. Continue known functional residuals, keep independent editorial/legal/physical acceptance separate, then exact CI on consolidated candidates. No stable publication."
+  },
+  "media_kombo_functional06": {
+    "pass": "MEDIA-KOMBO-FUNCTIONAL-06",
+    "date": "2026-12-14",
+    "scope": "Production gateway discovery and existing OPSIS Media Suite plugin live launch/availability contract. No installer changes, no release.",
+    "previous_media_ci": {
+      "id": 49274693574,
+      "job": 151601674438,
+      "status": "completed",
+      "conclusion": "success",
+      "tests_passed": 571,
+      "tests_failed": 0
+    },
+    "kombos": {
+      "head": "5853141beec77cad53aab16e40668488d9f5b446",
+      "branch": "master",
+      "files": 4,
+      "changes": [
+        "GET /v1/models advertises kombos-auto only with configured provider, no remote API calls, empty list when no providers",
+        "Require existing bearer token when configured, reject browser requests, prevent caching, no provider secrets in discovery",
+        "Four-language client hint and explicit native client contract",
+        "Regression covers authorized discovery, absent configuration, denial, no provider calls; corrected test-only ClaudeResult namespace after actual compiler failure"
+      ],
+      "failed_ci": {
+        "id": 49275233095,
+        "conclusion": "failure",
+        "cause": "CS0234 incorrect test fixture namespace",
+        "fixed_by": "5853141beec77cad53aab16e40668488d9f5b446"
+      },
+      "ci": [
+        {
+          "id": 49275571390,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "remaining": [
+        "Real external clients, actual per-app authorization and OPSIS shell acceptance; no streaming or provider-specific routing promised; original full gateway scope unavailable"
+      ]
+    },
+    "media": {
+      "head": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "branch": "integration/collage-advanced-a3",
+      "files": 6,
+      "changes": [
+        "One live resolver for menu, widget, navigation and launch, no stale cached path",
+        "Registry fallback skips inaccessible and duplicate normalized paths; exact name/allowed root and existence rechecked before launch; process handle disposed",
+        "Cards refresh when launch unavailable; contract tests injected resolver and launcher; no real external executable launched by tests",
+        "Existing plugin workflow now runs functional tests on active branch with .NET 11; packaging step skipped on integration push"
+      ],
+      "ci": [
+        {
+          "id": 49275509209,
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 49275509158,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "remaining": [
+        "Actual OPSIS host runtime acceptance, shared SMTC transport, full coexistence and final public token admission, broad IPC and complete configuration closure, physical audio/print"
+      ]
+    },
+    "counts": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    },
+    "new_full_criteria_credit": 0,
+    "stable_publication": "NOT_APPROVED",
+    "physical_acceptance": "NOT_TESTED"
   }
 }
