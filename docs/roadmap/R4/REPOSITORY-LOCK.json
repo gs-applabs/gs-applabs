@@ -1,0 +1,208 @@
+{
+  "date": "2026-12-14",
+  "centralBaseline": "c6e58c8b79c33660a934657e234def5103a70b46",
+  "distinctRepos": 16,
+  "active": 12,
+  "archived": 3,
+  "reference": 1,
+  "observed": [
+    {
+      "repo": "gs-applabs/Opsis",
+      "branch": "main",
+      "sha": "9f38bee94c7622d6812cd653336954f99f686b3c",
+      "scope": "maintenance"
+    },
+    {
+      "repo": "gs-applabs/Opsis",
+      "branch": "develop/3.6.0.3800",
+      "sha": "f432b63bf497da802c0df1ebe8ac5a357bde1758",
+      "scope": "active"
+    },
+    {
+      "repo": "gs-applabs/Opsis",
+      "branch": "develop/3.6.0.3750",
+      "sha": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "scope": "ancestor/reference"
+    },
+    {
+      "repo": "gs-applabs/Opsis.UI-public",
+      "branch": "main",
+      "sha": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "scope": "sole producer"
+    },
+    {
+      "repo": "gs-applabs/Opsis.UI",
+      "branch": "master",
+      "sha": "563151d41b96ed77256617da9e4927fb402fc636",
+      "scope": "archived private"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": "master",
+      "sha": "7cf0813a55d08725d3c3c95e9a67f8dbbaf1ff9b",
+      "scope": "7.1.0.3 maintenance"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": "feature/gearwin-7.3-ux-quick-wins",
+      "sha": "2c392e85d7919bb64eef4055280e1f3832b04c65",
+      "scope": "7.5 UI-VIVE source"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": null,
+      "sha": "2c8435d11fdcfb42d749dfd057338960197e0074",
+      "scope": "PASS28 roadmap divergent"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": null,
+      "sha": "9660e79eed7cebb6dae8435f759bc00b6d0fbf88",
+      "scope": "PASS28 source candidate per residual matrix"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": "integration/gearwin-7.3-functional-smartupdate",
+      "sha": "cc33aaf9cb8eedd3410eafd2020ead44f18c2787",
+      "scope": "donor"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": "feature/gearwin-7.3-universal-update",
+      "sha": "cef557503601ed7ff93b34fc6454b24c219879eb",
+      "scope": "donor"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": "integration/gearwin-7.3-visual-performance",
+      "sha": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
+      "scope": "ChatGPT visual"
+    },
+    {
+      "repo": "gs-applabs/GearWin",
+      "branch": "feature/gearwin-7.3-board-scan-aura",
+      "sha": "efee075febebd2b708ea8e5e7dc4ed2e9a968618",
+      "scope": "ChatGPT visual"
+    },
+    {
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "branch": "master",
+      "sha": "074d875e5e4c5eac7ea314c6b113e0191086513c",
+      "scope": "maintenance 2.4.2"
+    },
+    {
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "branch": "integration/collage-advanced-a3",
+      "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "scope": "3.0 active"
+    },
+    {
+      "repo": "gs-applabs/Kombos",
+      "branch": "master",
+      "sha": "5853141beec77cad53aab16e40668488d9f5b446",
+      "scope": "active"
+    },
+    {
+      "repo": "gs-applabs/OpsisNewsCrawler",
+      "branch": "main",
+      "sha": "2c4b34fcd816450f2f973881f0320ae73d1481b3",
+      "scope": "active"
+    },
+    {
+      "repo": "gs-applabs/san-shmera",
+      "branch": "main",
+      "sha": "eb58de87180eda661082dc5b1e0531bade29c86b",
+      "scope": "post-release"
+    },
+    {
+      "repo": "gs-applabs/san-shmera",
+      "branch": "release/2.0.0",
+      "sha": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
+      "scope": "historical candidate"
+    },
+    {
+      "repo": "gs-applabs/EnfiaPro",
+      "branch": "main",
+      "sha": "0a4535901adfd0691e0fd0ada255feb613b30c0b",
+      "scope": "active"
+    },
+    {
+      "repo": "gs-applabs/HELLENIKA",
+      "branch": "main",
+      "sha": "f97e13b8106e1e3561aeee8bd1c14cce25b476c6",
+      "scope": "inventory after 001d533b"
+    },
+    {
+      "repo": "gs-applabs/Pagkosmia-Logotechnia",
+      "branch": "main",
+      "sha": "5c1339302729aa42b7d9bd546967606fdb12c0d6",
+      "scope": "private canonical corpus/code"
+    },
+    {
+      "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "main",
+      "sha": "c23e276d8340ed2c708806839d36cc21feddb997",
+      "scope": "allowlisted public code"
+    },
+    {
+      "repo": "gs-applabs/gs-applabs",
+      "branch": "main",
+      "sha": "c6e58c8b79c33660a934657e234def5103a70b46",
+      "scope": "coordination"
+    },
+    {
+      "repo": "gs-applabs/OpsisAppearance",
+      "branch": "main",
+      "sha": "a32ecc281192007f83d60bb2b1fd27ccc5f8becf",
+      "scope": "archived"
+    },
+    {
+      "repo": "gs-applabs/OpsisMediaPlayerPro",
+      "branch": "main",
+      "sha": "874221fb2ee8233f4e3469858e412669cdc4d219",
+      "scope": "archived"
+    },
+    {
+      "repo": "gs-applabs/-",
+      "branch": "main",
+      "sha": "12629fa30cbba70fb7825a5d8bcc51865673a8fb",
+      "scope": "educational only"
+    }
+  ],
+  "divergences": [
+    {
+      "repo": "Opsis",
+      "base": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "head": "f432b63bf497da802c0df1ebe8ac5a357bde1758",
+      "ahead": 6,
+      "behind": 0,
+      "files": 17
+    },
+    {
+      "repo": "OpsisMediaSuite",
+      "base": "074d875e5e4c5eac7ea314c6b113e0191086513c",
+      "head": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "ahead": 413,
+      "behind": 2,
+      "filesReturned": 210,
+      "mergeBase": "89b717245ac00768e2c3f6a05b9cfc10d16ca6d5"
+    },
+    {
+      "repo": "GearWin",
+      "base": "2c8435d11fdcfb42d749dfd057338960197e0074",
+      "head": "2c392e85d7919bb64eef4055280e1f3832b04c65",
+      "ahead": 179,
+      "behind": 40,
+      "mergeBase": "09a24bfffee050272f96ab037b6b111c1e90bb1d"
+    },
+    {
+      "repo": "GearWin",
+      "base": "9660e79eed7cebb6dae8435f759bc00b6d0fbf88",
+      "head": "2c8435d11fdcfb42d749dfd057338960197e0074",
+      "ahead": 40,
+      "behind": 149,
+      "mergeBase": "09a24bfffee050272f96ab037b6b111c1e90bb1d"
+    }
+  ],
+  "policy": "Snapshot only, not a permission or distributed lock. Refresh refs and reconcile open PRs/patch IDs before work. Never blind merge."
+}

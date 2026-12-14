@@ -1,0 +1,18 @@
+{
+  "checks": "PASS (generation-time structural assertions)",
+  "packageIds": 104,
+  "criterionIds": 312,
+  "allScopeSummaryIdsMatched": true,
+  "states": {
+    "unassessed": 187,
+    "verified": 112,
+    "implemented": 13
+  },
+  "dependencyEdges": 238,
+  "dependencyReferencesValid": true,
+  "routeIds": 139,
+  "uniqueRouteIds": 139,
+  "distinctRepositories": 16,
+  "originalScopeQualification": "104 prior overlay IDs compared successfully; summaries reconstructed after second retrieval failed. No original exact acceptance claim.",
+  "notCertified": "Product runtime, all original acceptance, visual, physical, legal, corpus and distribution"
+}

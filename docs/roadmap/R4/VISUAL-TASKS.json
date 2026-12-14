@@ -1,0 +1,104 @@
+{
+  "exclusiveOwner": "CHATGPT",
+  "noAdditionalCriteria": true,
+  "appVisual": [
+    {
+      "id": "Opsis",
+      "scope": "Glass Spectrum canonical logo only in OPSIS intro; recover original pre-2.6 splash; Start Spectrum colors, separate Rainmeter/Windhawk frames with actual preview per tile, all 48 surfaces/skins, visualizers, wallpapers/cinematic. ChatGPT exclusively."
+    },
+    {
+      "id": "Opsis.UI-public",
+      "scope": "All shared visuals, Composition/Glass, WinForms/WPF skins/tokens, DPI/responsive/theme/a11y design and consumer visual parity."
+    },
+    {
+      "id": "GearWin",
+      "scope": "Photorealistic motherboard compartment aura, icons, skins Light/Dark, adaptive dashboard, Security Center, update cards, gaming covers, hardware data-driven presentation, DPI/accessibility."
+    },
+    {
+      "id": "OpsisMediaSuite",
+      "scope": "Player skins/visualizers, photo/collage design/tools/templates, icons, shared CSS tokens and all 20-language UI layouts. Separate functional model from visual editor. No independent Audio/Video/Photo/Collage/Converter repo denominator."
+    },
+    {
+      "id": "Kombos",
+      "scope": "Chat surfaces, AI catalog, AnywhereBar appearance, settings/provider status, onboarding/icons/branding."
+    },
+    {
+      "id": "OpsisNewsCrawler",
+      "scope": "Ticker/widget/card layouts, themes, icons, live previews and UI languages."
+    },
+    {
+      "id": "san-shmera",
+      "scope": "Flags/saints/events illustrations, atlas/map art, icons, cultural WPF visual layouts and approved replacement images."
+    },
+    {
+      "id": "EnfiaPro",
+      "scope": "Guided/expert E9 visual design, report/map layout, icons/accessibility/skins."
+    },
+    {
+      "id": "HELLENIKA",
+      "scope": "A5 covers/back covers, consistent busts/author portraits and meaningful art, typography/reader layout; actual per-book render approval ChatGPT/user."
+    },
+    {
+      "id": "Pagkosmia-Logotechnia",
+      "scope": "At least five approved interior illustrations/book where required, cover/back cover, consistent recurring characters (Holmes/Lupin), distinct meaningful scenes/engraving, exact paragraph links; don't regenerate approved art."
+    },
+    {
+      "id": "gs-applabs",
+      "scope": "Central website identity, icons, screenshots, logos/intros and visual catalog design."
+    },
+    {
+      "id": "governance",
+      "scope": "ChatGPT exclusive visual scope; Claude tests/reports only."
+    },
+    {
+      "id": "OpsisAppearance",
+      "scope": "None."
+    },
+    {
+      "id": "OpsisMediaPlayerPro",
+      "scope": "None."
+    },
+    {
+      "id": "-",
+      "scope": "None."
+    }
+  ],
+  "mixedPackageIds": [
+    "GS2-U08",
+    "GS2-O04",
+    "GS2-O05",
+    "GS2-O06",
+    "GS2-O07",
+    "GS2-O08",
+    "GS2-O11",
+    "GS2-O12",
+    "GS2-O13",
+    "GS2-O15",
+    "GS2-M03",
+    "GS2-M04",
+    "GS2-M06",
+    "GS2-C03",
+    "GS2-E04",
+    "GS2-L04",
+    "GS3-O18",
+    "GS3-U09",
+    "GS3-O24",
+    "GS3-O25",
+    "GS3-O26",
+    "GS3-O27",
+    "GS3-O28",
+    "GS3-O29",
+    "GS3-N06",
+    "GS3-M07",
+    "GS3-M08",
+    "GS3-C05",
+    "GS3-C06",
+    "GS3-E07",
+    "GS3-L09",
+    "GS3-L10",
+    "GS3-L11",
+    "GS3-L12",
+    "GS3-D03"
+  ],
+  "policy": "No design change by Claude even if package not listed as mixed; all UI/UX and art reserved."
+}

@@ -1,0 +1,75 @@
+# KOMBO 4.9.10
+
+Verified 10/18 (55.56%), implemented additional 1, unassessed 7.
+
+## Existing / evidence
+5853141 exact 200/200 PASS; authorized local kombos-auto discovery without provider call, hashed optional token, bounded fallback/no duplicate charged request, central order, cancellation. AnywhereBar tray fallback/hotkey conflict, encrypted atomic settings. Explicit baseline reinstall recovery passed previously, not interrupted transaction. Installer push gate suspended.
+
+## Remaining Claude nonvisual
+Actual per-app permission/auth and external clients, optional local models/budget limits, conversation/memory import-export, typed command/artifact consent, plugin trust/marketplace/provider privacy, actual OPSIS/Crawler integration, AnywhereBar shell negotiation/shutdown visibility and physical usability; legacy token-free loopback unauthenticated. No paid calls by default.
+
+## ChatGPT exclusively
+Chat surfaces, AI catalog, AnywhereBar appearance, settings/provider status, onboarding/icons/branding.
+
+## Source refs
+- gs-applabs/Kombos · master · https://github.com/gs-applabs/Kombos/commit/5853141beec77cad53aab16e40668488d9f5b446 · active
+- Local roadmap: docs/GATEWAY-CLIENT-CONTRACT.md
+- Local roadmap: HANDOFF.md
+
+## Reconciled package scope and criteria
+
+### GS2-U04 — Loaded WPF DLL Kombos
+Verify exact output/loaded WPF assembly and hash, prior post-test failure evidence; no repeat of passed scope.
+Dependencies: GS2-U02; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-U04.1 | verified | Pin Kombos WPF dependency and installed hash |
+| GS2-U04.2 | verified | Pass exact WPF consumer build and tests |
+| GS2-U04.3 | verified | Certify candidate lifecycle without publication |
+
+### GS2-K01 — AI provider/privacy/plugin trust
+Existing PluginTrust and GatewayServer; consent, scoped tokens, no paid calls by default.
+Dependencies: GS2-G05, GS2-U04; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-K01.1 | verified | Verify plugin trust and loopback request admission |
+| GS2-K01.2 | verified | Reject malformed HTTP content and message payloads |
+| GS2-K01.3 | verified | Prevent provider error secrets leaking to client or diagnostics |
+
+### GS2-K02 — Shared opt-in gateway
+Authenticated local gateway, request limits/cancel/timeout/fallback and typed API.
+Dependencies: GS2-K01, GS2-G04; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-K02.1 | verified | Bound gateway cancellation and listener restart |
+| GS2-K02.2 | verified | Prevent duplicate paid fallback after response failure |
+| GS2-K02.3 | implemented | Run cross-app permission and provider fallback tests |
+
+### GS2-K03 — AnywhereBar/commands
+Command palette, conflict-free global shortcuts/overlay, explicit action registration.
+Dependencies: GS2-K02, GS3-G09; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-K03.1 | unassessed | Verify existing AnywhereBar and shell integration |
+| GS2-K03.2 | unassessed | Exercise optional shell negotiation |
+| GS2-K03.3 | unassessed | Test visibility and fallback under host shutdown |
+
+### GS2-K04 — Kombos release acceptance
+Exact build/tests/privacy, optional provider smoke and WPF acceptance; installer last.
+Dependencies: GS2-K02, GS2-K03, GS3-K05, GS2-U07, GS2-G06; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-K04.1 | verified | Verify exact WPF installer and update payload |
+| GS2-K04.2 | verified | Run clean lifecycle and rollback acceptance |
+| GS2-K04.3 | unassessed | Complete physical usability gates |
+
+### GS3-K05 — Provider resilience/local AI/tool permissions
+Optional local models/providers, budget/cancel/timeout, conversation/memory import-export, privacy/redaction/plugin permissions; typed commands/artifacts, no arbitrary privileged shell, registered AnywhereBar.
+Dependencies: GS2-K01, GS2-K02; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS3-K05.1 | unassessed | Recover exact gateway follow-on requirement |
+| GS3-K05.2 | unassessed | Implement approved permission fallback in existing gateway |
+| GS3-K05.3 | unassessed | Verify cross-app acceptance |
+
+Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).

@@ -1,0 +1,82 @@
+# OPSIS News Crawler
+
+Verified 8/21 (38.10%), implemented additional 1, unassessed 12.
+
+## Existing / evidence
+2c4b34f saved article reload and cross-session protection; disk lease and atomic writes source-only. Scoped hosted/standalone, provider budgets/dormant classification, economics/alerts evidence retained.
+
+## Remaining Claude nonvisual
+Canonical RSS/news/weather/financial data owner, yfinance 15-minute cadence as configured/available, source timestamps, rate limits/offline/backoff; persist after install; calendar/alert dedup, economics/dividends and optional KOMBO/Chronikologio integration, existing 0.7 adapter and one ticker per surface. Current exact functional/host test then installer.
+
+## ChatGPT exclusively
+Ticker/widget/card layouts, themes, icons, live previews and UI languages.
+
+## Source refs
+- gs-applabs/OpsisNewsCrawler · main · https://github.com/gs-applabs/OpsisNewsCrawler/commit/2c4b34fcd816450f2f973881f0320ae73d1481b3 · active
+
+## Reconciled package scope and criteria
+
+### GS2-N01 — 0.31 host/UI compatibility
+0.31 standalone and exact 0.6.1 host pin; legacy 2.8 via 0.30.1; no hash bypass.
+Dependencies: GS2-G04, GS2-U01, GS3-G09; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-N01.1 | verified | Verify single Crawler integration identity and package contract |
+| GS2-N01.2 | verified | Exercise hosted and standalone modes independently |
+| GS2-N01.3 | unassessed | Pass exact current provider integration matrix |
+
+### GS2-N02 — Canonical news/weather/economy provider
+One provider owner, cache TTL/source timestamps and attribution, failure handling.
+Dependencies: GS2-N01, GS2-G05; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-N02.1 | verified | Enforce shared provider request budgets across parallel refreshes |
+| GS2-N02.2 | verified | Track first failure and dormant classification across retries |
+| GS2-N02.3 | implemented | Verify real provider cadence and cancellation matrix |
+
+### GS2-N03 — Calendar/alert feed
+Feed contract, cross-app dedup and bounded notification dispatch.
+Dependencies: GS2-N02, GS2-C02; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-N03.1 | unassessed | Verify calendar feed contract and alert lifecycle |
+| GS2-N03.2 | unassessed | Exercise duplicate alert prevention and settings persistence |
+| GS2-N03.3 | unassessed | Run actual cross-app feed test |
+
+### GS2-N04 — Optional AI gateway
+Use Kombos optional gateway; no new credential store/mandatory paid API; local fallback.
+Dependencies: GS2-N02, GS2-K02; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-N04.1 | unassessed | Recover exact cross-app provider requirements |
+| GS2-N04.2 | unassessed | Implement approved permission and fallback bridge |
+| GS2-N04.3 | unassessed | Test host and gateway interoperability |
+
+### GS2-N05 — Standalone/plugin acceptance
+Supported host compatibility, security/feed and exact installer; 3.6 adapter separate.
+Dependencies: GS2-N01, GS2-N02, GS2-N03, GS3-N07, GS2-G06; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-N05.1 | verified | Verify standalone and integrated installer payloads |
+| GS2-N05.2 | verified | Test update helper and rollback |
+| GS2-N05.3 | verified | Pass final packaging gate without publication |
+
+### GS3-N06 — 0.7 ticker/widgets/taskbar adapter
+Existing plugin/WidgetStudio/TaskbarWindow and COEXISTENCE; one ticker per surface, host reservations; lifecycle, DPI/theme/permission/fallback, compatible separate legacy artifact.
+Dependencies: GS2-N01, GS3-U10, GS3-O23, GS3-G09; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS3-N06.1 | unassessed | Recover exact SDK/UI extension requirement |
+| GS3-N06.2 | unassessed | Integrate Crawler capability using existing host contract |
+| GS3-N06.3 | unassessed | Verify provider acceptance without parallel engine |
+
+### GS3-N07 — Feed quality/economy/alerts
+RSS/news/weather/commodities/currencies/calendar/dividends, timestamps/rate limits/offline/retries/dedup/opt-in; cultural feed contract and optional Kombos.
+Dependencies: GS2-N02, GS2-N03; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS3-N07.1 | verified | Verify economic calendar and price weather alert rules |
+| GS3-N07.2 | unassessed | Exercise retry cadence and resource limits |
+| GS3-N07.3 | unassessed | Validate live provider coverage |
+
+Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).

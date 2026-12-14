@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-14",
+  "metric": "Scoped operational criteria, not full feature completion",
+  "apps": [
+    {
+      "id": "Opsis",
+      "title": "OPSIS / Spectrum 3800",
+      "done": "3750 is ancestor of 3800 (+6/−0, 17 files), actual Claude wallpaper recovery/uninstall startup cleanup, exact public WinForms candidate, coordinated Crawler/Calendar compatibility; 8d6bc850 3/3 CI PASS. 2d3cfdc bounded wallpaper ZIP export and f432b63 defaults/reset are source-only [skip ci]. 48 module IDs, 44 declared native/4 planned or partial; not 48 certified. Lifecycle, dependency admission, updater/recovery and plugin SDK scoped evidence retained.",
+      "pending": "Existing Start/native fallback, DeskStrip/FLOAT, Explorer tabs/toolbar/context/session, workspaces/DeskZones/DeskContainers/DeskStrip, capability admissions and recovery; verify Windhawk/Rainmeter exact requirements and existing code (transparency alone not full integration); cross-app ownership, resource budgets, Win11 native/physical. Reconcile actual Claude/3600/3.3 donor patches, retain 3.0 maintenance separately, no automatic old-branch merge. Current 3800 two skip-CI deltas not yet exact-certified. 3.6 not published.",
+      "visual": "Glass Spectrum canonical logo only in OPSIS intro; recover original pre-2.6 splash; Start Spectrum colors, separate Rainmeter/Windhawk frames with actual preview per tile, all 48 surfaces/skins, visualizers, wallpapers/cinematic. ChatGPT exclusively.",
+      "refs": [
+        "docs/3750-CORE-ROADMAP-COVERAGE.md",
+        "CLAUDE_CODE_HANDOFF/RC2-R1-OPEN-WORK.json",
+        "docs/opsis-wallpapers-addon-r19/INTEGRATION-HANDOFF.md"
+      ],
+      "metrics": {
+        "total": 87,
+        "verified": 29,
+        "implemented": 6,
+        "unassessed": 52
+      }
+    },
+    {
+      "id": "Opsis.UI-public",
+      "title": "OPSIS.UI public — canonical",
+      "done": "Private Opsis.UI archived; only public 86e34e3. Unified 0.7 candidate and WPF assembly ABI 0.6.1.0; 3/3 exact producer CI and permanent delivery 55271412f29883642949f5391263da029aaf33c5 recorded. WPF SHA256 7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab. Combined aliases 16/18 (88.89%), 17/18 including implementation; public-only 5/6 not an additional producer.",
+      "pending": "Nonvisual ABI/manifest/reproducibility and resource lifetime/fallback; current consumer compatibility incl GearWin 7.5 and private PGK, exact native/physical and approval before stable. No second producer or mandatory Electron WPF DLL. Cinematic separate planning 55/75 implemented, not physical/art approval.",
+      "visual": "All shared visuals, Composition/Glass, WinForms/WPF skins/tokens, DPI/responsive/theme/a11y design and consumer visual parity.",
+      "refs": [
+        "docs/cinematic-engine/PROGRESS.json"
+      ],
+      "metrics": {
+        "total": 18,
+        "verified": 16,
+        "implemented": 1,
+        "unassessed": 1
+      }
+    },
+    {
+      "id": "GearWin",
+      "title": "GearWin 7.5.0 / 7.1.0.3 maintenance",
+      "done": "PASS28 roadmap 2c8435d and source 9660e79 documented status producers, exact startup recovery/per-game journal, updater fresh final admission, exact public WPF QA candidate verified offline; no 7.5 compile. UI-VIVE 03/06 2c392e8 includes 59-entry resource contract, per-build admission and reviewed user-store/external process boundary, source only. Master 7cf0813 records 7.1.0.3; prior 1971/1971 WPF tests older 7.1 scope. Historical R2 43/56=76.79%; expanded 43/98=43.88%; 3/6 sessions not completion.",
+      "pending": "P0 reconcile divergent PASS28 and UI-VIVE, source vs report; source/patch/file ownership audit. Finish GW73-02-07 StatusService producers, GW73-05-06 protected recovery/legacy states, GW73-06-07 updater, exact WPF admission, ViVeTool build compatibility and explicit consent/recovery. SU01–12 WinGet COM/CLI, Store/WUA, device IDs/ranking, retries, health/security, history/batches/OEM. Windows/Linux migration, gaming libraries/mods/patch/texture backups/dedup/offline. 92-item 7.1 historic separate from 56/98. Exact final build/native privilege/rollback/Win11 physical then installer.",
+      "visual": "Photorealistic motherboard compartment aura, icons, skins Light/Dark, adaptive dashboard, Security Center, update cards, gaming covers, hardware data-driven presentation, DPI/accessibility.",
+      "refs": [
+        "ROADMAP.md",
+        "docs/gearwin-7.3-progress.json",
+        "PASS28 pinned 2c8435d: docs/gearwin-7.5-pass28-residual-matrix.md"
+      ],
+      "metrics": {
+        "total": 18,
+        "verified": 8,
+        "implemented": 1,
+        "unassessed": 9
+      }
+    },
+    {
+      "id": "OpsisMediaSuite",
+      "title": "OPSIS Media Suite 3.0",
+      "done": "Exact 867c5fb 571/571 core + 15/15 plugin PASS. Real photo ratings backup, converter preference restore and stale-write barrier, normal shutdown and active FFmpeg cancellation, live plugin locator/launch. Native SMTC/DSP/conversion/Collage A3 scoped evidence retained. Master 074d875 deterministic plugin packaging; old 2.4.2 published asset trace finding remains; no repeat.",
+      "pending": "Master vs development diverged +413/−2 (210 files returned); reconcile existing PRs/R14/R16/MPP/A3, no blind merge or release. Unified audio/video player mixed queue, real LibVLC track readback/metadata/playlists/bookmarks/chapters/HLS/URL/outputs/delay; audio DSP/export, subtitles timing and authorized providers; converters FFmpeg batch/resume/cancel, codecs/frame/poster/contact sheet/A-B/filters; Photo ICC/metadata/ratings/recipes/undo/print; Collage geometry/rotation/multi-text/template model/undo/export. Validate existing function before coding; shared config and IPC, actual OPSIS host, physical audio/device/print, then installer.",
+      "visual": "Player skins/visualizers, photo/collage design/tools/templates, icons, shared CSS tokens and all 20-language UI layouts. Separate functional model from visual editor. No independent Audio/Video/Photo/Collage/Converter repo denominator.",
+      "refs": [
+        "docs/MEDIA-SUITE-3.0-MASTER-ROADMAP-EL.md",
+        "WAVEFRAME_ROADMAP.md",
+        "docs/MPP-MIGRATION-LEDGER.md"
+      ],
+      "metrics": {
+        "total": 24,
+        "verified": 15,
+        "implemented": 2,
+        "unassessed": 7
+      }
+    },
+    {
+      "id": "Kombos",
+      "title": "KOMBO 4.9.10",
+      "done": "5853141 exact 200/200 PASS; authorized local kombos-auto discovery without provider call, hashed optional token, bounded fallback/no duplicate charged request, central order, cancellation. AnywhereBar tray fallback/hotkey conflict, encrypted atomic settings. Explicit baseline reinstall recovery passed previously, not interrupted transaction. Installer push gate suspended.",
+      "pending": "Actual per-app permission/auth and external clients, optional local models/budget limits, conversation/memory import-export, typed command/artifact consent, plugin trust/marketplace/provider privacy, actual OPSIS/Crawler integration, AnywhereBar shell negotiation/shutdown visibility and physical usability; legacy token-free loopback unauthenticated. No paid calls by default.",
+      "visual": "Chat surfaces, AI catalog, AnywhereBar appearance, settings/provider status, onboarding/icons/branding.",
+      "refs": [
+        "docs/GATEWAY-CLIENT-CONTRACT.md",
+        "HANDOFF.md"
+      ],
+      "metrics": {
+        "total": 18,
+        "verified": 10,
+        "implemented": 1,
+        "unassessed": 7
+      }
+    },
+    {
+      "id": "OpsisNewsCrawler",
+      "title": "OPSIS News Crawler",
+      "done": "2c4b34f saved article reload and cross-session protection; disk lease and atomic writes source-only. Scoped hosted/standalone, provider budgets/dormant classification, economics/alerts evidence retained.",
+      "pending": "Canonical RSS/news/weather/financial data owner, yfinance 15-minute cadence as configured/available, source timestamps, rate limits/offline/backoff; persist after install; calendar/alert dedup, economics/dividends and optional KOMBO/Chronikologio integration, existing 0.7 adapter and one ticker per surface. Current exact functional/host test then installer.",
+      "visual": "Ticker/widget/card layouts, themes, icons, live previews and UI languages.",
+      "refs": [],
+      "metrics": {
+        "total": 21,
+        "verified": 8,
+        "implemented": 1,
+        "unassessed": 12
+      }
+    },
+    {
+      "id": "san-shmera",
+      "title": "Χρονολόγιο / Σαν Σήμερα 2.0",
+      "done": "Published 2.0.0 tag 28110ef9 (metadata evidence not physical). eb58de8 adds bounded positive timed ICS/all-day weeks and known-zone elapsed duration, source only. Prior ICS/feeds/GEDCOM scoped evidence retained.",
+      "pending": "Rights/source inventory (546-source historic target and prior 1302 undocumented lives verify actual), calendar DailySnapshot and DST nominal durations, private personal events/GEDCOM/atlas, consent/offline/search/locales, host replacement/fallback and actual current code/corpus. Physical 0/9 historical baseline and rights separate; installer last.",
+      "visual": "Flags/saints/events illustrations, atlas/map art, icons, cultural WPF visual layouts and approved replacement images.",
+      "refs": [
+        "docs/MASTER-ROADMAP-EL.md"
+      ],
+      "metrics": {
+        "total": 18,
+        "verified": 7,
+        "implemented": 1,
+        "unassessed": 10
+      }
+    },
+    {
+      "id": "EnfiaPro",
+      "title": "ΕΝΦΙΑ Pro",
+      "done": "Roadmap reports 3.1.0/.NET11, rules 2026.64, 863 historical tests. Exact 0a45359 full-field E9 comparison duplicate-key/taxpayer mismatch guard; 526b69 malformed/nonfinite numbers rejected. Source-only, not legal certification.",
+      "pending": "Official FEK/AADE hashes/dates/dedup/parse/diff, effective-date versioned rules, draft human/legal review/manifest server D4/D5 and rollback. Historical pre-1.6.1979 inheritance/gifts missing source, 1978–87 agricultural amendments/category Δ, exemptions/extensions; only verified official rules. E9 B3 historical forms ≤2022, B6 administrative/commercial data, B8 KAEK geometry vs value, anonymized actual assessment/golden cases, proofread, offline provenance/security/backup. Independent legal approval and exact current WPF/functional acceptance before installer.",
+      "visual": "Guided/expert E9 visual design, report/map layout, icons/accessibility/skins.",
+      "refs": [
+        "ROADMAP.md",
+        "HANDOFF.md"
+      ],
+      "metrics": {
+        "total": 24,
+        "verified": 9,
+        "implemented": 0,
+        "unassessed": 15
+      }
+    },
+    {
+      "id": "HELLENIKA",
+      "title": "HELLENIKA",
+      "done": "Actual P853 f97e13b/001d533b inventory 4,067 works, 735,090 sections: EL 51,705 (7.0338%), EN 51,349 (6.9854%), 1,246 bilingual coverage-complete works; 1,479 two-paragraph synopses, 0 individually rendered-certified. Aristotle EL 5754/5754, EN 3291/5754=57.195%; translated subset 59,928 EL86.2785% EN85.6845% not global. Cleostratus BDQ03 9 EN integrated coverage; Hesiod 90/123 EL,82/123 EN, 8 EN staged (no runtime credit), 24/28 excerpts, 25–27 illegible. EP06 six corrections + nine synopses, 5/6 CI. SHORT-042 historical manual residual 131 without draft; not all SHORTS.",
+      "pending": "P0 actual 49275746319 job151610603462 CS1566 missing data/english-overlays/index.json in isolated stage; include immutable allowlisted index/packages with strict hashes, no weakened check. Reconcile latest canonical passage/source IDs and prior corrections, Hesiod HES-03 integrate eight validated EN refs and complete witness mapping, Cleostratus BDQ04, Herodotus/Thucydides/SHORTS, full works and independent philology. Global 683,385 EL/683,741 EN missing; 2,588 missing summaries. Reader notes/search/offline/print/export, exact actual corpus and per-work certification; no invented lacunae or duplicate overlay credit.",
+      "visual": "A5 covers/back covers, consistent busts/author portraits and meaningful art, typography/reader layout; actual per-book render approval ChatGPT/user.",
+      "refs": [
+        "data/library-audit/P853/001d533b97f5/summary.json",
+        "docs/CLEOSTRATUS-EDITORIAL-ROADMAP-EL.md",
+        "docs/HESIOD-EDITORIAL-ROADMAP-HES-02-EL.md",
+        "data/translation-reviews/SHORT-042-residual-resolution.json"
+      ],
+      "metrics": {
+        "total": 18,
+        "verified": 5,
+        "implemented": 0,
+        "unassessed": 13
+      }
+    },
+    {
+      "id": "Pagkosmia-Logotechnia",
+      "title": "Παγκόσμια Λογοτεχνία — private + public projection",
+      "done": "Private 5c13393/public c23e276 synchronized reader collections/profile recovery, no corpus changes. Public prior synthetic WPF scoped evidence. E003 adaptive snapshot 10,355/128,919 provisional reviewed rows=8.03%, 2,185 corrections, 118,564 remaining; 116 recovery packages previously reported. Private ea3c35f four CI failed; one job log 404 BlobNotFound. Historical candidates not canonical replay.",
+      "pending": "P0 recover exact permitted R260 paired archive or verified text-only replay with independent readback; R376 actual integration blocked, no public corpus leakage. Resolve log access and exact WPF, no guessed failure cause. Reconcile historical candidates and prior corrections by book/block ID+hash; do not redo recovered 116 packages; 118,564 provisional remaining, 117/120 inventory, full works/summaries/independent editorial. Reader search/notes/collections/offline, allowed real corpus and deterministic public code projection; installer last.",
+      "visual": "At least five approved interior illustrations/book where required, cover/back cover, consistent recurring characters (Holmes/Lupin), distinct meaningful scenes/engraving, exact paragraph links; don't regenerate approved art.",
+      "refs": [
+        "private: data/editorial-certification/E003-adaptive-status.json",
+        "private: docs/HANDOFF-EL.md"
+      ],
+      "metrics": {
+        "total": 21,
+        "verified": 3,
+        "implemented": 0,
+        "unassessed": 18
+      }
+    },
+    {
+      "id": "gs-applabs",
+      "title": "GS App Labs / distribution",
+      "done": "104 IDs/312 scoped criteria coordination record; historical catalog/manifest/WinGet draft evidence, not current full product certification.",
+      "pending": "Approved catalog/version/source/assets/checksum/architecture/runtime/channel, privacy allowlist, unified family discovery and updater contract; functional+visual complete then exact Windows/native/installer and release approval. No third-party publisher; unsigned if owner approves, no fake signature.",
+      "visual": "Central website identity, icons, screenshots, logos/intros and visual catalog design.",
+      "refs": [],
+      "metrics": {
+        "total": 9,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 9
+      }
+    },
+    {
+      "id": "governance",
+      "title": "Governance",
+      "done": "104/104 recovered overlay IDs match 312 operational criteria. Historical evidence retained, exact repository heads and key divergence checked.",
+      "pending": "Recover immutable original R3 JSON/MD and 56 original requirements, original exact acceptance/dependencies; full paginated branch/PR semantic audit, CAS file/passage leases, toolchain preflight, cross-app capability owners, SBOM, native/physical and release governance.",
+      "visual": "ChatGPT exclusive visual scope; Claude tests/reports only.",
+      "refs": [],
+      "metrics": {
+        "total": 27,
+        "verified": 2,
+        "implemented": 0,
+        "unassessed": 25
+      }
+    },
+    {
+      "id": "OpsisAppearance",
+      "title": "Archived Appearance",
+      "done": "Read-only predecessor.",
+      "pending": "Map historic scope to Opsis; no edits/new CI.",
+      "visual": "None.",
+      "refs": [],
+      "metrics": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      }
+    },
+    {
+      "id": "OpsisMediaPlayerPro",
+      "title": "Archived MediaPlayerPro",
+      "done": "Read-only predecessor.",
+      "pending": "Map historic capabilities to Media Suite; no edits/new CI.",
+      "visual": "None.",
+      "refs": [],
+      "metrics": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      }
+    },
+    {
+      "id": "-",
+      "title": "Educational reference",
+      "done": "Observed repo, not product.",
+      "pending": "No changes without owner instruction.",
+      "visual": "None.",
+      "refs": [],
+      "metrics": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-14",
+  "scope": "Selected exact recent runs verified; prior detailed evidence at pinned R3. No new CI launched; latest skip-CI changes not certified by older runs.",
+  "historical": "https://github.com/gs-applabs/gs-applabs/blob/c6e58c8b79c33660a934657e234def5103a70b46/docs/roadmap/R3-EVIDENCE-STATUS.json",
+  "runs": [
+    {
+      "repo": "gs-applabs/Kombos",
+      "sha": "5853141beec77cad53aab16e40668488d9f5b446",
+      "run": 49275571390,
+      "job": 151604726186,
+      "conclusion": "success",
+      "scope": "200/200; native local discovery, not real external clients",
+      "url": "https://github.com/gs-applabs/Kombos/actions/runs/49275571390"
+    },
+    {
+      "repo": "gs-applabs/Kombos",
+      "sha": "9e7df0617b14263159bbc5fa2228b72823603546",
+      "run": 49275233095,
+      "job": null,
+      "conclusion": "failure",
+      "scope": "CS0234 test namespace corrected at 5853141; historical",
+      "url": "https://github.com/gs-applabs/Kombos/actions/runs/49275233095"
+    },
+    {
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "run": 49275509158,
+      "job": 151604504921,
+      "conclusion": "success",
+      "scope": "571/571 and real converter restore/active FFmpeg drain",
+      "url": "https://github.com/gs-applabs/OpsisMediaSuite/actions/runs/49275509158"
+    },
+    {
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "run": 49275509209,
+      "job": 151604504507,
+      "conclusion": "success",
+      "scope": "15/15 plugin contract; not physical host",
+      "url": "https://github.com/gs-applabs/OpsisMediaSuite/actions/runs/49275509209"
+    },
+    {
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "sha": "ae7acc9fd8cfb85b909f7a473910daba2e663039",
+      "run": 49274693574,
+      "job": 151601674438,
+      "conclusion": "success",
+      "scope": "571/571 prior exact PASS05",
+      "url": "https://github.com/gs-applabs/OpsisMediaSuite/actions/runs/49274693574"
+    },
+    {
+      "repo": "gs-applabs/Opsis",
+      "sha": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+      "run": 49259449021,
+      "job": null,
+      "conclusion": "success",
+      "scope": "prior exact core",
+      "url": "https://github.com/gs-applabs/Opsis/actions/runs/49259449021"
+    },
+    {
+      "repo": "gs-applabs/Opsis",
+      "sha": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+      "run": 49259449009,
+      "job": null,
+      "conclusion": "success",
+      "scope": "prior exact installer",
+      "url": "https://github.com/gs-applabs/Opsis/actions/runs/49259449009"
+    },
+    {
+      "repo": "gs-applabs/Opsis",
+      "sha": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+      "run": 49259448983,
+      "job": null,
+      "conclusion": "success",
+      "scope": "prior exact plugin",
+      "url": "https://github.com/gs-applabs/Opsis/actions/runs/49259448983"
+    },
+    {
+      "repo": "gs-applabs/Opsis.UI-public",
+      "sha": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "run": 49213215998,
+      "job": null,
+      "conclusion": "success",
+      "scope": "producer",
+      "url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215998"
+    },
+    {
+      "repo": "gs-applabs/Opsis.UI-public",
+      "sha": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "run": 49213215909,
+      "job": null,
+      "conclusion": "success",
+      "scope": "exact WPF candidate",
+      "url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215909"
+    },
+    {
+      "repo": "gs-applabs/Opsis.UI-public",
+      "sha": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "run": 49213215915,
+      "job": null,
+      "conclusion": "success",
+      "scope": "DirectComposition smoke",
+      "url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215915"
+    },
+    {
+      "repo": "gs-applabs/HELLENIKA",
+      "sha": "001d533b97f57b0bcf29a37f8093527cd83a09ad",
+      "run": 49275746420,
+      "job": null,
+      "conclusion": "success",
+      "scope": "actual per-work inventory",
+      "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49275746420"
+    },
+    {
+      "repo": "gs-applabs/HELLENIKA",
+      "sha": "001d533b97f57b0bcf29a37f8093527cd83a09ad",
+      "run": 49275746377,
+      "job": null,
+      "conclusion": "success",
+      "scope": "source snapshot",
+      "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49275746377"
+    },
+    {
+      "repo": "gs-applabs/HELLENIKA",
+      "sha": "001d533b97f57b0bcf29a37f8093527cd83a09ad",
+      "run": 49275746380,
+      "job": null,
+      "conclusion": "success",
+      "scope": "WPF",
+      "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49275746380"
+    },
+    {
+      "repo": "gs-applabs/HELLENIKA",
+      "sha": "001d533b97f57b0bcf29a37f8093527cd83a09ad",
+      "run": 49275746319,
+      "job": 151610603462,
+      "conclusion": "failure",
+      "scope": "CS1566 missing data/english-overlays/index.json in isolated editorial stage",
+      "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49275746319"
+    },
+    {
+      "repo": "gs-applabs/HELLENIKA",
+      "sha": "001d533b97f57b0bcf29a37f8093527cd83a09ad",
+      "run": 49275746442,
+      "job": null,
+      "conclusion": "success",
+      "scope": "BETA installer",
+      "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49275746442"
+    },
+    {
+      "repo": "gs-applabs/HELLENIKA",
+      "sha": "001d533b97f57b0bcf29a37f8093527cd83a09ad",
+      "run": 49275746396,
+      "job": null,
+      "conclusion": "success",
+      "scope": "real offline translation installer; not complete corpus",
+      "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49275746396"
+    },
+    {
+      "repo": "gs-applabs/Pagkosmia-Logotechnia",
+      "sha": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+      "run": 49263045180,
+      "job": 151561617452,
+      "conclusion": "failure",
+      "scope": "actual integration; log 404 BlobNotFound, root cause not inferred",
+      "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia/actions/runs/49263045180"
+    },
+    {
+      "repo": "gs-applabs/Pagkosmia-Logotechnia",
+      "sha": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+      "run": 49263045156,
+      "job": null,
+      "conclusion": "failure",
+      "scope": "private WPF",
+      "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia/actions/runs/49263045156"
+    },
+    {
+      "repo": "gs-applabs/Pagkosmia-Logotechnia",
+      "sha": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+      "run": 49263045078,
+      "job": null,
+      "conclusion": "failure",
+      "scope": "private WPF candidate",
+      "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia/actions/runs/49263045078"
+    },
+    {
+      "repo": "gs-applabs/Pagkosmia-Logotechnia",
+      "sha": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+      "run": 49263045378,
+      "job": null,
+      "conclusion": "failure",
+      "scope": "private snapshot",
+      "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia/actions/runs/49263045378"
+    }
+  ],
+  "latestNotExactCertified": [
+    "Opsis f432b63",
+    "GearWin 2c392e8",
+    "OpsisNewsCrawler 2c4b34f",
+    "san-shmera eb58de8",
+    "EnfiaPro 0a45359",
+    "Pagkosmia-Logotechnia 5c13393",
+    "Pagkosmia-Logotechnia-App c23e276"
+  ],
+  "caveats": "KOMBO/Media PASS06 now success; HELLENIKA 5/6 on 001d533b; PGK private logs unavailable; no blanket certification."
+}

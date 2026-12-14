@@ -1,0 +1,6 @@
+# QA and release sequence
+
+1. Functional implementation first. Existing owner, exact dependencies/ABI/runtime/license, .NET11 where applicable, no duplicate engines. Focused behavior tests during development; no installer-first passes.
+2. Freeze consolidated candidate. Exact SHA build and actual executed tests; no skips disguised as pass. Regression for real data/native lifecycle, permission/security/fault injection, cross-app crash/absence/fallback/no duplicate timers/capture/hotkeys/reservations; actual CPU/GPU/RAM/handles/idle-active soak. Separate ENFIA legal authority, HELLENIKA/PGK source hash/independent philology/real corpus, Calendar rights and provenance.
+3. Authorized real Windows 11 hardware, mixed DPI/multi-monitor, audio device transitions, real print, AMD/renderer where applicable; VM/software Vulkan/synthetic signal is not physical proof. Claude can collect evidence; ChatGPT/user approve visuals. Mark unavailable BLOCKED.
+4. Installers last: exact version/source/payload/hash manifest; fresh/upgrade/repair/uninstall/rollback including interruption, settings/native restore, no forced sibling removal. Intro once after successful interactive install only, never silent/canceled/failed, Skip/Esc and poster fallback. OPSIS Spectrum only. No fake signing or third-party publisher, no automatic release. Stable after user approval.

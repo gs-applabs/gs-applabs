@@ -1,0 +1,95 @@
+# OPSIS Media Suite 3.0
+
+Verified 15/24 (62.50%), implemented additional 2, unassessed 7.
+
+## Existing / evidence
+Exact 867c5fb 571/571 core + 15/15 plugin PASS. Real photo ratings backup, converter preference restore and stale-write barrier, normal shutdown and active FFmpeg cancellation, live plugin locator/launch. Native SMTC/DSP/conversion/Collage A3 scoped evidence retained. Master 074d875 deterministic plugin packaging; old 2.4.2 published asset trace finding remains; no repeat.
+
+## Remaining Claude nonvisual
+Master vs development diverged +413/−2 (210 files returned); reconcile existing PRs/R14/R16/MPP/A3, no blind merge or release. Unified audio/video player mixed queue, real LibVLC track readback/metadata/playlists/bookmarks/chapters/HLS/URL/outputs/delay; audio DSP/export, subtitles timing and authorized providers; converters FFmpeg batch/resume/cancel, codecs/frame/poster/contact sheet/A-B/filters; Photo ICC/metadata/ratings/recipes/undo/print; Collage geometry/rotation/multi-text/template model/undo/export. Validate existing function before coding; shared config and IPC, actual OPSIS host, physical audio/device/print, then installer.
+
+## ChatGPT exclusively
+Player skins/visualizers, photo/collage design/tools/templates, icons, shared CSS tokens and all 20-language UI layouts. Separate functional model from visual editor. No independent Audio/Video/Photo/Collage/Converter repo denominator.
+
+## Source refs
+- gs-applabs/OpsisMediaSuite · master · https://github.com/gs-applabs/OpsisMediaSuite/commit/074d875e5e4c5eac7ea314c6b113e0191086513c · maintenance 2.4.2
+- gs-applabs/OpsisMediaSuite · integration/collage-advanced-a3 · https://github.com/gs-applabs/OpsisMediaSuite/commit/867c5fb24fdffb3d5612036f779c0e614971d1ae · 3.0 active
+- Local roadmap: docs/MEDIA-SUITE-3.0-MASTER-ROADMAP-EL.md
+- Local roadmap: WAVEFRAME_ROADMAP.md
+- Local roadmap: docs/MPP-MIGRATION-LEDGER.md
+
+## Reconciled package scope and criteria
+
+### GS2-M01 — Συμφιλίωση PR/native candidate
+Compare PRs 45/48/49 and actual candidate; preserve A3/taskbar fixes, no blind merges.
+Dependencies: GS2-G02; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-M01.1 | verified | Inventory unified player and converter ownership |
+| GS2-M01.2 | unassessed | Verify single lifecycle and configuration path |
+| GS2-M01.3 | verified | Exercise unified startup and shutdown |
+
+### GS2-M02 — Media transport/session
+One session owner, real state, shared audio capture policy, media keys arbitration and cleanup.
+Dependencies: GS2-M01, GS3-G09; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-M02.1 | verified | Verify shared media transport contract |
+| GS2-M02.2 | verified | Test host commands and identity checks |
+| GS2-M02.3 | verified | Run native SMTC integration |
+
+### GS2-M03 — Native DSP/converters/subtitles
+Native audio/video, DSP, conversion/subtitles/track readback, lifecycle and quality.
+Dependencies: GS2-M01; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-M03.1 | verified | Run real FFmpeg conversion fixtures |
+| GS2-M03.2 | verified | Verify DSP and native playback behavior |
+| GS2-M03.3 | unassessed | Verify physical audio output and device changes |
+
+### GS2-M04 — Creative/Collage A3
+Free canvas, shape rotation, fonts/colors, titles, templates, effects, undo/redo, export/print and unsaved edits.
+Dependencies: GS2-M01; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-M04.1 | verified | Verify unified Collage A3 document persistence |
+| GS2-M04.2 | verified | Test export dimensions and failure recovery |
+| GS2-M04.3 | unassessed | Run real print and creative output acceptance |
+
+### GS2-M05 — Electron security
+Lockfile/support, secure preload/IPC, codec licences, native package and installer last.
+Dependencies: GS2-M01, GS2-G05; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-M05.1 | implemented | Audit renderer IPC and navigation privileges |
+| GS2-M05.2 | verified | Run dependency and local-path security tests |
+| GS2-M05.3 | verified | Resolve remaining confirmed security findings |
+
+### GS2-M06 — Media Suite 3.0 acceptance
+Standalone exact 3.0 candidate, physical audio/render endpoint, CI and installer last.
+Dependencies: GS2-M02, GS2-M03, GS2-M04, GS2-M05, GS3-M08, GS2-G06; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS2-M06.1 | verified | Verify RC package and exact installer payload |
+| GS2-M06.2 | verified | Exercise install upgrade uninstall and rollback |
+| GS2-M06.3 | unassessed | Complete physical audio and native release gates |
+
+### GS3-M07 — 0.7 taskbar/media/widget adapter
+Existing taskbar-policy/plugin, not WPF rewrite; real state/registration/ownership, mini-player work area/thumbnails/Jump List/media keys/fullscreen; no host/crash/multi-session/legacy.
+Dependencies: GS2-M02, GS3-U10, GS3-O23, GS3-G09; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS3-M07.1 | unassessed | Verify media transport under shared host contract |
+| GS3-M07.2 | unassessed | Integrate certified 0.7 extension when available |
+| GS3-M07.3 | implemented | Test suite coexistence and fallback |
+
+### GS3-M08 — Native media/creative/physical
+Native audio/DSP, subtitle timing/tracks/converter errors/cancel/licensing; A3 canvas/rotation/text/templates/undo/export; Photo unsaved edits, ICC/metadata/print; physical audio and soak not VM.
+Dependencies: GS2-M03, GS2-M04, GS2-M05; original acceptance not fully certified.
+| Criterion | State | Scope |
+|---|---|---|
+| GS3-M08.1 | verified | Verify real native playback and frame advancement |
+| GS3-M08.2 | unassessed | Verify strict physical audio output evidence |
+| GS3-M08.3 | verified | Run creative and codec regression matrix |
+
+Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).
