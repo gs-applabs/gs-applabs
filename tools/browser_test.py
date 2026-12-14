@@ -42,6 +42,12 @@ with sync_playwright() as p:
             page.goto(base+slug+"/",wait_until="domcontentloaded")
             assert page.locator(".feature-row").count()==count
             assert page.locator("[data-demo]").count()==count
+            assert page.locator(".generated-illustration").count()==count
+            for clip in page.locator("[data-clip]").evaluate_all("(nodes) => nodes.map(n=>n.dataset.clip)"):
+                for file in [clip,clip.replace(".webm",".webp")]:
+                    response=page.request.head(base+"assets/feature-demos/"+file)
+                    assert response.ok,(file,response.status)
+            assert page.locator(".appcard").count()==0
             assert page.locator(".feature-index-grid a").count()==count
             assert page.locator("[data-download]").first.get_attribute("href").startswith("https://github.com/gs-applabs/")
             page.evaluate("localStorage.removeItem('gs-theme')")
@@ -61,7 +67,10 @@ with sync_playwright() as p:
             page.wait_for_function("() => {const v=document.querySelector('[data-demo] video');return v && !v.hidden && v.readyState>=1 && v.duration>=7.9}",timeout=30000)
             page.locator("[data-prev]").first.click()
             assert page.locator("[data-demo] video").first.is_hidden()
-            page.locator("[data-tour-image]").first.click()
+            poster=page.locator(".generated-illustration").first
+            poster.wait_for(state="visible",timeout=30000)
+            assert poster.locator("img").evaluate("(img) => img.complete && img.naturalWidth===960")
+            poster.locator("[data-tour-image]").click()
             assert page.locator("dialog").is_visible()
             page.keyboard.press("Escape")
             assert not page.locator("dialog").is_visible()

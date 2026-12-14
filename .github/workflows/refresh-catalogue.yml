@@ -40,6 +40,12 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
           python tools/build_feature_videos.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: feature-media-validated
+          path: assets/feature-demos/
+          if-no-files-found: error
+          compression-level: 1
       - name: Install Chromium browser test
         run: |
           python -m pip install playwright==1.51.0
