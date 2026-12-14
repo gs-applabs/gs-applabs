@@ -238,7 +238,7 @@
     {
       "repo": "Opsis",
       "branch": "develop/3.6.0.3800",
-      "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+      "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
       "mode": "pinned WinForms DLL; opt-in Composition source path; current branch not identical to tested host",
       "dll_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
       "files": [
@@ -333,7 +333,7 @@
     {
       "repo": "Pagkosmia-Logotechnia",
       "branch": "main",
-      "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+      "source": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
       "mode": "pinned local WPF DLL and public release URL in private acceptance",
       "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
       "files": [
@@ -466,5 +466,29 @@
       "English machine translated",
       "unsigned executables"
     ]
+  },
+  "closure15": {
+    "head": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+    "baseline": [
+      {
+        "id": "Opsis@develop/3.6.0.3800",
+        "old": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+        "observed": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "match": true
+      },
+      {
+        "id": "Pagkosmia-Logotechnia@main",
+        "old": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "observed": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "match": true
+      },
+      {
+        "id": "HELLENIKA@main",
+        "old": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
+        "observed": "46f22f08acfe962b827d6a43092383919b839ec3",
+        "match": false
+      }
+    ],
+    "scope": "Review only; no DLL promotion"
   }
 }

@@ -9,7 +9,7 @@
       "id": "Opsis@develop/3.6.0.3800",
       "repo": "gs-applabs/Opsis",
       "branch": "develop/3.6.0.3800",
-      "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+      "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
       "baseline_files": [
         {
           "path": "lib/Opsis.UI.dll",
@@ -30,7 +30,7 @@
       "approval": "REQUIRED",
       "next_action": "After approval, coordinate host and plugin hash/version pins atomically; use exact tested core; preserve optional Composition source mode and check native companions, load context, host/plugin and installer. Do not equate older host smoke with current 3800 acceptance.",
       "remote_baseline": {
-        "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+        "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
         "tree": "PASS",
         "dll": {
           "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
@@ -39,8 +39,9 @@
           "bytes": 240640,
           "verified": "PASS; same Git blob at current reviewed source"
         },
-        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
-      }
+        "scope": "CLOSURE15: exact tree same previously verified baseline blobs; no new binary download or build."
+      },
+      "previous_source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d"
     },
     {
       "id": "Opsis@develop/3.6.0.3750",
@@ -396,7 +397,7 @@
       "id": "Pagkosmia-Logotechnia@main",
       "repo": "gs-applabs/Pagkosmia-Logotechnia",
       "branch": "main",
-      "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+      "source": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
       "baseline_files": [
         {
           "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
@@ -422,9 +423,9 @@
       "production_write": false,
       "approval": "REQUIRED",
       "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests.",
-      "previous_source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+      "previous_source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
       "remote_baseline": {
-        "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "source": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
         "tree": "PASS",
         "dll": {
           "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
@@ -433,7 +434,7 @@
           "bytes": 40960,
           "verified": "PASS; same Git blob at current reviewed source"
         },
-        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        "scope": "CLOSURE15: exact tree same previously verified baseline blobs; no new binary download or build."
       },
       "wpf_candidate_lock_preview": {
         "status": "PREVIEW_ONLY",
@@ -547,7 +548,8 @@
         "artifact": 16716909385,
         "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
         "distribution": "CI artifact, not stable release"
-      }
+      },
+      "latest_observed_head_requires_review": "46f22f08acfe962b827d6a43092383919b839ec3"
     },
     {
       "id": "HELLENIKA@integration/opsis-wpf061-net11",
@@ -716,8 +718,9 @@
     "binary_rows": 13,
     "byte_verified": 13,
     "refreshed_heads": {
-      "Pagkosmia-Logotechnia@main": "13cbb661c48fb27a749d9c4f080f777ceee98947",
-      "HELLENIKA@main": "f88c1ade7e7dd5d76f021c786a5f145c851ae519"
+      "Pagkosmia-Logotechnia@main": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+      "HELLENIKA@main": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
+      "Opsis@develop/3.6.0.3800": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4"
     },
     "receipt_scope": "Exact Git trees and actual bytes for prior locked revisions; identical binary blobs at refreshed heads. No build or local checkout. Chronikologio adds two component rows using exact identical previously byte-verified Git blobs; not separately downloaded this pass."
   },
@@ -734,12 +737,12 @@
     "exact_primary_pin_checks": [
       {
         "id": "Opsis@develop/3.6.0.3800",
-        "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+        "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
         "project": "Opsis.csproj",
         "blob": "66a8c76f4e0323215fbfc844b958d72ef1e6d89b",
         "old_pin_count": 1,
         "source_match": true,
-        "scope": "Exact fetched source at locked revision; primary pin only, not a build."
+        "scope": "Identical exact previously verified project blob at refreshed HEAD; not a build."
       },
       {
         "id": "Opsis@develop/3.6.0.3750",
@@ -797,12 +800,12 @@
       },
       {
         "id": "Pagkosmia-Logotechnia@main",
-        "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "source": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
         "project": "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
         "blob": "93867ded92a26c3dd54a2c1c868b47c712d59ca9",
         "old_pin_count": 1,
         "source_match": true,
-        "scope": "Exact fetched source at locked revision; primary pin only, not a build."
+        "scope": "Identical exact previously verified project blob at refreshed HEAD; not a build."
       },
       {
         "id": "Pagkosmia-Logotechnia@integration/opsis-wpf061-net11",
@@ -890,5 +893,29 @@
       "English machine translated",
       "unsigned executables"
     ]
+  },
+  "closure15": {
+    "head": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+    "baseline": [
+      {
+        "id": "Opsis@develop/3.6.0.3800",
+        "old": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+        "observed": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "match": true
+      },
+      {
+        "id": "Pagkosmia-Logotechnia@main",
+        "old": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "observed": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "match": true
+      },
+      {
+        "id": "HELLENIKA@main",
+        "old": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
+        "observed": "46f22f08acfe962b827d6a43092383919b839ec3",
+        "match": false
+      }
+    ],
+    "scope": "Review only; no DLL promotion"
   }
 }

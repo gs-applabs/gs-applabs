@@ -9244,5 +9244,144 @@
       "English machine translated",
       "unsigned executables"
     ]
+  },
+  "closure15": {
+    "date": "2026-12-14",
+    "pass": "CLOSURE15",
+    "source33": "5e0a0cbd85fdd9535692baf0175e2e7f35b65919",
+    "parity": {
+      "total": 22,
+      "planned": 21,
+      "done": 2,
+      "partial": 13,
+      "not_started": 4,
+      "not_verified": 2,
+      "not_planned": 1,
+      "strict_percent": 9.52,
+      "weighted_percent": 40.48
+    },
+    "source33_status": "Version.props still 3.0.1.3645, target 3.3.0.3700 not released. Last full audit 49231696497 failure Dynamic Accent prerequisite; 49238581007 in progress.",
+    "base3800": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+    "transfer": "301e3d9e1e389a16706031aee2275aff162913f1",
+    "head3800": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+    "branch": "develop/3.6.0.3800",
+    "changes": [
+      "17 commits fast-forwarded from exact tested baseline",
+      "Claude 708bc3d wallpaper disposed window recovery",
+      "Claude 017f415 uninstall startup cleanup",
+      "existing three workflow triggers extended to canonical branch, source regression added"
+    ],
+    "remaining": [
+      "Claude native shell engine, ClassicStartMenu and EraExperience coordinated with existing authority/recovery; no bulk merge; last full audit failure",
+      "Existing detached candidate e8ad950 and parent 645fbe50 still not integrated; prior authorization blocker preserved; review by maintainer",
+      "Actual 3800 CI and physical acceptance"
+    ],
+    "baseline": [
+      {
+        "id": "Opsis@develop/3.6.0.3800",
+        "old": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+        "observed": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "match": true
+      },
+      {
+        "id": "Pagkosmia-Logotechnia@main",
+        "old": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "observed": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "match": true
+      },
+      {
+        "id": "HELLENIKA@main",
+        "old": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
+        "observed": "46f22f08acfe962b827d6a43092383919b839ec3",
+        "match": false
+      }
+    ],
+    "ci": {
+      "Opsis": {
+        "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "runs": [
+          49242092779,
+          49242092811,
+          49242092813
+        ],
+        "status": "IN_PROGRESS"
+      },
+      "OpsisMediaSuite": {
+        "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+        "runs": [
+          49223737688
+        ],
+        "status": "PASS scoped CI"
+      },
+      "OpsisNewsCrawler": {
+        "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "runs": [
+          49201384537,
+          49201384716
+        ],
+        "status": "PASS"
+      },
+      "Kombos": {
+        "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+        "runs": [
+          49102167961,
+          49102167995
+        ],
+        "status": "PASS"
+      },
+      "EnfiaPro": {
+        "source": "5c3310aea586c3341247d455f585e963bbcc7952",
+        "runs": [
+          48501584891,
+          48501584830
+        ],
+        "status": "PASS scoped WPF branch"
+      },
+      "Pagkosmia-Logotechnia-App": {
+        "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+        "runs": [
+          48715860637
+        ],
+        "status": "PASS; real corpus not established"
+      },
+      "Pagkosmia-Logotechnia": {
+        "source": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "runs": [
+          49241799283
+        ],
+        "status": "FAIL; session28 canonical archives not replayed; historical log unavailable"
+      },
+      "HELLENIKA": {
+        "source": "46f22f08acfe962b827d6a43092383919b839ec3",
+        "runs": [],
+        "status": "Per-work inventory commit; no exact CI found"
+      },
+      "GearWin": {
+        "source": "f326d8f86659012afb951546aa44e0b68cf448e4",
+        "runs": [
+          49122991284
+        ],
+        "status": "Focused development CI failure; independently owned; no writes"
+      },
+      "san-shmera": {
+        "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "runs": [
+          49240710362,
+          49240710375,
+          49240710432
+        ],
+        "status": "2 PASS; plugin E2E IN_PROGRESS"
+      },
+      "Opsis.UI-public": {
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "runs": [
+          49213215998,
+          49213215909,
+          49213215915
+        ],
+        "status": "Three PASS from locked earlier evidence; no reruns"
+      }
+    },
+    "progress_credit": 0
   }
 }

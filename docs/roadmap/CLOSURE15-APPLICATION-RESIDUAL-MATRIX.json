@@ -1,0 +1,1429 @@
+{
+  "schema": 1,
+  "date": "2026-12-14",
+  "source_ledger": "docs/roadmap/R3-ACCELERATION-CRITERIA.json",
+  "scope": "Existing operational criteria, not full product completion. No original requirement recovery or full physical certification.",
+  "totals": {
+    "unassessed": 193,
+    "verified": 107,
+    "implemented": 12
+  },
+  "owners": [
+    {
+      "owner": "governance",
+      "total": 27,
+      "unassessed": 25,
+      "verified": 2,
+      "implemented": 0,
+      "verified_percent": 7.41,
+      "open": [
+        {
+          "id": "GS2-G01.1",
+          "title": "Recover immutable original R3 JSON and Markdown",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G01.2",
+          "title": "Verify SHA256 and all 104 original titles and acceptance requirements",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G01.3",
+          "title": "Compare exact recovered registry to overlay and resolve differences",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G02.1",
+          "title": "Validate canonical repository and owner inventory",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G02.2",
+          "title": "Record one active owner and branch per function",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G02.3",
+          "title": "Check no retired repo write or duplicate engine",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G03.2",
+          "title": "Implement atomic file-scope ownership leases",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G03.3",
+          "title": "Test concurrent claims and stale lease recovery",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G04.1",
+          "title": "Validate exact release source and asset digests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G04.2",
+          "title": "Extend release contract to active product catalog",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G04.3",
+          "title": "Reject missing or inconsistent manifest in CI",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G05.1",
+          "title": "Produce per-app threat model and SBOM",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G05.2",
+          "title": "Run secrets dependency and private-data audits",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G05.3",
+          "title": "Resolve verified findings with exact CI",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G06.1",
+          "title": "Run clean install upgrade uninstall rollback matrices",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G06.2",
+          "title": "Record exact hash and VM evidence per product",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G06.3",
+          "title": "Record independent physical acceptance or explicit block",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G07.1",
+          "title": "Maintain one release preflight and updater standard",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G07.2",
+          "title": "Exercise interruption rollback and invalid payload rejection",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-G07.3",
+          "title": "Verify adoption in each active product",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G08.1",
+          "title": "Verify Windows PowerShell 5.1 environment preflight",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G08.2",
+          "title": "Test clean machine dependencies and failure diagnostics",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G08.3",
+          "title": "Apply preflight across active apps",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G09.1",
+          "title": "Verify cross-app capability ownership and negotiation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-G09.3",
+          "title": "Complete capability and safety matrix",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": null
+    },
+    {
+      "owner": "Opsis.UI",
+      "total": 12,
+      "unassessed": 0,
+      "verified": 11,
+      "implemented": 1,
+      "verified_percent": 91.67,
+      "open": [
+        {
+          "id": "GS3-U09.3",
+          "title": "Complete exact 0.7 package and physical compatibility",
+          "state": "implemented"
+        }
+      ],
+      "latest_ci": null
+    },
+    {
+      "owner": "GearWin",
+      "total": 18,
+      "unassessed": 10,
+      "verified": 8,
+      "implemented": 0,
+      "verified_percent": 44.44,
+      "open": [
+        {
+          "id": "GS2-U03.1",
+          "title": "Pin GearWin WPF dependency and installed hash",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W01.1",
+          "title": "Audit maintenance privilege and feature admission",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W01.3",
+          "title": "Validate native safety matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W02.2",
+          "title": "Test actual restore and interrupted migration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W02.3",
+          "title": "Run native clean destination acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W03.3",
+          "title": "Complete confirmed defect queue",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W04.1",
+          "title": "Verify exact installer intro and deployed files",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-W04.3",
+          "title": "Complete native final certification",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-W05.2",
+          "title": "Exercise interruption and privilege failure on native VM",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-W05.3",
+          "title": "Complete physical recovery acceptance",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "f326d8f86659012afb951546aa44e0b68cf448e4",
+        "runs": [
+          49122991284
+        ],
+        "status": "Focused development CI failure; independently owned; no writes"
+      }
+    },
+    {
+      "owner": "Kombos",
+      "total": 18,
+      "unassessed": 8,
+      "verified": 9,
+      "implemented": 1,
+      "verified_percent": 50,
+      "open": [
+        {
+          "id": "GS2-K02.3",
+          "title": "Run cross-app permission and provider fallback tests",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-K03.1",
+          "title": "Verify existing AnywhereBar and shell integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K03.2",
+          "title": "Exercise optional shell negotiation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K03.3",
+          "title": "Test visibility and fallback under host shutdown",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K04.2",
+          "title": "Run clean lifecycle and rollback acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-K04.3",
+          "title": "Complete physical usability gates",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-K05.1",
+          "title": "Recover exact gateway follow-on requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-K05.2",
+          "title": "Implement approved permission fallback in existing gateway",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-K05.3",
+          "title": "Verify cross-app acceptance",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+        "runs": [
+          49102167961,
+          49102167995
+        ],
+        "status": "PASS"
+      }
+    },
+    {
+      "owner": "EnfiaPro",
+      "total": 24,
+      "unassessed": 16,
+      "verified": 8,
+      "implemented": 0,
+      "verified_percent": 33.33,
+      "open": [
+        {
+          "id": "GS2-U05.3",
+          "title": "Certify upgrade and rollback against candidate",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E01.1",
+          "title": "Verify exact WPF runtime and core test baseline",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E01.2",
+          "title": "Audit supported tax-year rule inputs",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E01.3",
+          "title": "Separate legal review from software certification",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E02.1",
+          "title": "Verify official FEK intake and provenance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E02.2",
+          "title": "Exercise missing PDF and gap recovery",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E02.3",
+          "title": "Run automated editorial review queue",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E03.2",
+          "title": "Cross-check rules against official legal source",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E03.3",
+          "title": "Record human-reviewed tax-year acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E05.1",
+          "title": "Verify all tax rule and E9 prerequisites",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E05.2",
+          "title": "Run exact final candidate build and installer",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-E05.3",
+          "title": "Record legal and release acceptance separately",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E06.3",
+          "title": "Complete editorial and legal review workflow",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E07.1",
+          "title": "Recover exact final E9 calculation extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E07.2",
+          "title": "Implement only legally validated rules and UI",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-E07.3",
+          "title": "Run reviewed tax-year and accessibility acceptance",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "5c3310aea586c3341247d455f585e963bbcc7952",
+        "runs": [
+          48501584891,
+          48501584830
+        ],
+        "status": "PASS scoped WPF branch"
+      }
+    },
+    {
+      "owner": "Pagkosmia-Logotechnia-App",
+      "total": 21,
+      "unassessed": 18,
+      "verified": 3,
+      "implemented": 0,
+      "verified_percent": 14.29,
+      "open": [
+        {
+          "id": "GS2-U06.2",
+          "title": "Exercise real reader corpus in WPF",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-U06.3",
+          "title": "Verify installer acceptance with permitted corpus",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L03.1",
+          "title": "Recover real permitted PGK corpus bytes",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L03.2",
+          "title": "Verify exact archive hashes before materialization",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L03.3",
+          "title": "Run public reader against full actual corpus",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L04.2",
+          "title": "Materialize approved art and translated content",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L04.3",
+          "title": "Run editorial review of actual works",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L05.1",
+          "title": "Verify archive admission and tampering rejection",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L05.2",
+          "title": "Recover R376 real permitted archive",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L05.3",
+          "title": "Run complete corpus consistency and reader checks",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L08.1",
+          "title": "Verify actual corpus translation and illustration gates",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L08.2",
+          "title": "Run exact WPF package and installer",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L08.3",
+          "title": "Complete release acceptance without duplicate repository",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L11.1",
+          "title": "Recover exact illustration and translation follow-on scope",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L11.2",
+          "title": "Implement approved art and editorial integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L11.3",
+          "title": "Verify real materialized corpus",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L12.2",
+          "title": "Run actual permitted full corpus",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L12.3",
+          "title": "Verify production package and export identity",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+        "runs": [
+          48715860637
+        ],
+        "status": "PASS; real corpus not established"
+      }
+    },
+    {
+      "owner": "Opsis.UI-public",
+      "total": 6,
+      "unassessed": 2,
+      "verified": 4,
+      "implemented": 0,
+      "verified_percent": 66.67,
+      "open": [
+        {
+          "id": "GS2-U07.2",
+          "title": "Remove redundant producer dependencies",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-U10.3",
+          "title": "Publish only after approved acceptance",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "runs": [
+          49213215998,
+          49213215909,
+          49213215915
+        ],
+        "status": "Three PASS from locked earlier evidence; no reruns"
+      }
+    },
+    {
+      "owner": "Opsis",
+      "total": 87,
+      "unassessed": 53,
+      "verified": 28,
+      "implemented": 6,
+      "verified_percent": 32.18,
+      "open": [
+        {
+          "id": "GS2-O01.1",
+          "title": "Inventory Opsis module identities and owners",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-O02.1",
+          "title": "Exercise recovery UI and journal on real profile",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O03.1",
+          "title": "Validate shell feature admission and dependencies",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O03.2",
+          "title": "Test compatibility hold and owner isolation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O03.3",
+          "title": "Run native desktop feature acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O04.1",
+          "title": "Audit existing desktop feature controls and wiring",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O04.2",
+          "title": "Implement missing confirmed behavior in existing owner",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-O04.3",
+          "title": "Run focused native UI tests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O05.1",
+          "title": "Audit existing appearance controls and settings persistence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O05.2",
+          "title": "Implement missing confirmed behavior without parallel owner",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-O05.3",
+          "title": "Run theme and rollback acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O06.1",
+          "title": "Validate command search and history input",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-O06.2",
+          "title": "Test command routing and restart persistence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O06.3",
+          "title": "Exercise keyboard navigation and accessibility",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O07.1",
+          "title": "Inventory existing desktop layout behavior",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O07.2",
+          "title": "Close confirmed feature gaps in existing modules",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-O07.3",
+          "title": "Verify mixed DPI multi-monitor behavior",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O08.1",
+          "title": "Inventory existing workspace and automation settings",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O08.2",
+          "title": "Implement confirmed missing behavior in current engines",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-O08.3",
+          "title": "Test session changes and cancellation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O09.1",
+          "title": "Recover exact original scope before coding",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O09.2",
+          "title": "Implement only approved behavior in existing owner",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O09.3",
+          "title": "Run security and native acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O11.1",
+          "title": "Validate weather and media source admission",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O11.2",
+          "title": "Test resource bounds and fallback",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O11.3",
+          "title": "Run actual weather and wallpaper playback matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O12.1",
+          "title": "Recover exact wallpaper/security requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O12.2",
+          "title": "Implement missing safety checks in existing wallpaper engine",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O12.3",
+          "title": "Run malformed asset and native acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O13.1",
+          "title": "Recover exact wallpaper follow-on requirements",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O13.2",
+          "title": "Implement approved scene functions in existing renderer",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O13.3",
+          "title": "Verify resource and visual acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O14.2",
+          "title": "Exercise interactive and silent setup intro behavior",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O14.3",
+          "title": "Verify poster fallback and install launch order",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-O15.3",
+          "title": "Complete physical acceptance or record explicit block",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O18.2",
+          "title": "Verify fair budgeted batches and resource events",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O18.3",
+          "title": "Run exact long-running resource and physical hardware acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O19.1",
+          "title": "Verify existing security compatibility and recovery owner coordination",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O19.2",
+          "title": "Inject startup and shutdown failure",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O19.3",
+          "title": "Run real Windows update and safe-mode acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O20.1",
+          "title": "Verify shell authority and exact owner handoff",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O20.2",
+          "title": "Test Explorer restart and rollback journal",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O20.3",
+          "title": "Complete native original-user registry recovery gate",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O22.1",
+          "title": "Verify combined Core and shell platform gates",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O22.2",
+          "title": "Run exact clean Windows native integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O22.3",
+          "title": "Record full release acceptance limitations",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O23.3",
+          "title": "Run mixed theme and DPI integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O24.1",
+          "title": "Verify responsive layout and theme controls",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O24.2",
+          "title": "Run complete locale DPI and keyboard matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O24.3",
+          "title": "Complete physical visual acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O26.1",
+          "title": "Verify existing Help and feature navigation",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O26.2",
+          "title": "Exercise welcome guide and main UI lifecycle",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O26.3",
+          "title": "Run full all-theme all-language UX gate",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O27.1",
+          "title": "Verify visualizer and shared native media routing",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O27.2",
+          "title": "Test controls across display and device changes",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O27.3",
+          "title": "Complete physical audio and visual acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O28.2",
+          "title": "Run integrated Media Suite transport and device tests",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O28.3",
+          "title": "Complete supported suite coexistence acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-O29.3",
+          "title": "Complete distribution acceptance",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "runs": [
+          49242092779,
+          49242092811,
+          49242092813
+        ],
+        "status": "IN_PROGRESS"
+      }
+    },
+    {
+      "owner": "OpsisMediaSuite",
+      "total": 24,
+      "unassessed": 7,
+      "verified": 15,
+      "implemented": 2,
+      "verified_percent": 62.5,
+      "open": [
+        {
+          "id": "GS2-M01.2",
+          "title": "Verify single lifecycle and configuration path",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M03.3",
+          "title": "Verify physical audio output and device changes",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M04.3",
+          "title": "Run real print and creative output acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-M05.1",
+          "title": "Audit renderer IPC and navigation privileges",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-M06.3",
+          "title": "Complete physical audio and native release gates",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-M07.1",
+          "title": "Verify media transport under shared host contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-M07.2",
+          "title": "Integrate certified 0.7 extension when available",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-M07.3",
+          "title": "Test suite coexistence and fallback",
+          "state": "implemented"
+        },
+        {
+          "id": "GS3-M08.2",
+          "title": "Verify strict physical audio output evidence",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+        "runs": [
+          49223737688
+        ],
+        "status": "PASS scoped CI"
+      }
+    },
+    {
+      "owner": "OpsisNewsCrawler",
+      "total": 21,
+      "unassessed": 12,
+      "verified": 8,
+      "implemented": 1,
+      "verified_percent": 38.1,
+      "open": [
+        {
+          "id": "GS2-N01.3",
+          "title": "Pass exact current provider integration matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N02.3",
+          "title": "Verify real provider cadence and cancellation matrix",
+          "state": "implemented"
+        },
+        {
+          "id": "GS2-N03.1",
+          "title": "Verify calendar feed contract and alert lifecycle",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N03.2",
+          "title": "Exercise duplicate alert prevention and settings persistence",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N03.3",
+          "title": "Run actual cross-app feed test",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N04.1",
+          "title": "Recover exact cross-app provider requirements",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N04.2",
+          "title": "Implement approved permission and fallback bridge",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-N04.3",
+          "title": "Test host and gateway interoperability",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N06.1",
+          "title": "Recover exact SDK/UI extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N06.2",
+          "title": "Integrate Crawler capability using existing host contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N06.3",
+          "title": "Verify provider acceptance without parallel engine",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N07.2",
+          "title": "Exercise retry cadence and resource limits",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-N07.3",
+          "title": "Validate live provider coverage",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "runs": [
+          49201384537,
+          49201384716
+        ],
+        "status": "PASS"
+      }
+    },
+    {
+      "owner": "san-shmera",
+      "total": 18,
+      "unassessed": 11,
+      "verified": 6,
+      "implemented": 1,
+      "verified_percent": 33.33,
+      "open": [
+        {
+          "id": "GS2-C01.1",
+          "title": "Inventory calendar sources and rights",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C01.2",
+          "title": "Validate offline source provenance and data safety",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C01.3",
+          "title": "Close confirmed missing rights and coverage",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C03.1",
+          "title": "Verify WPF navigation and genealogy integration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C03.2",
+          "title": "Exercise all-culture accessibility and theme matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C03.3",
+          "title": "Validate rights and preview resources",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-C04.3",
+          "title": "Complete production acceptance before promotion",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C05.1",
+          "title": "Recover exact calendar host extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C05.2",
+          "title": "Implement approved capability in existing plugin",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C05.3",
+          "title": "Run actual host coexistence acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C06.2",
+          "title": "Validate atlas and rights records",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-C06.3",
+          "title": "Test import and export with consent and privacy",
+          "state": "implemented"
+        }
+      ],
+      "latest_ci": {
+        "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "runs": [
+          49240710362,
+          49240710375,
+          49240710432
+        ],
+        "status": "2 PASS; plugin E2E IN_PROGRESS"
+      }
+    },
+    {
+      "owner": "HELLENIKA",
+      "total": 18,
+      "unassessed": 13,
+      "verified": 5,
+      "implemented": 0,
+      "verified_percent": 27.78,
+      "open": [
+        {
+          "id": "GS2-L01.1",
+          "title": "Inventory canonical works and immutable identifiers",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L01.2",
+          "title": "Validate corpus references and deduplicate work",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L01.3",
+          "title": "Verify recovered source and editorial inventory",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L02.1",
+          "title": "Verify provenance and offline corpus checks",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L02.2",
+          "title": "Track passage-level translation and editorial review",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L02.3",
+          "title": "Complete independent philological acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L06.1",
+          "title": "Recover original reader scope and verify WPF contract",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L06.2",
+          "title": "Implement confirmed reader gaps using existing WPF owner",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-L06.3",
+          "title": "Run privacy and accessibility acceptance",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L09.1",
+          "title": "Inventory staged reviewed sections and exact refs",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L09.2",
+          "title": "Verify independent philological review per section",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L09.3",
+          "title": "Integrate only approved translations",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-L10.3",
+          "title": "Run exact production corpus accessibility acceptance",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": {
+        "source": "46f22f08acfe962b827d6a43092383919b839ec3",
+        "runs": [],
+        "status": "Per-work inventory commit; no exact CI found"
+      }
+    },
+    {
+      "owner": "gs-applabs",
+      "total": 9,
+      "unassessed": 9,
+      "verified": 0,
+      "implemented": 0,
+      "verified_percent": 0,
+      "open": [
+        {
+          "id": "GS2-D01.1",
+          "title": "Verify stable public product catalog and identities",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D01.2",
+          "title": "Expand verified catalog to approved applications",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D01.3",
+          "title": "Audit asset and manifest consistency",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D02.1",
+          "title": "Verify clean public installer lifecycle",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D02.2",
+          "title": "Test upgrade rollback and tampered package rejection",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-D02.3",
+          "title": "Complete approved distribution matrix",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-D03.1",
+          "title": "Recover exact distribution extension requirement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-D03.2",
+          "title": "Implement approved release manifest and updater policy",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS3-D03.3",
+          "title": "Verify final cross-app distribution acceptance",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": null
+    },
+    {
+      "owner": "OpsisAppearance",
+      "total": 3,
+      "unassessed": 3,
+      "verified": 0,
+      "implemented": 0,
+      "verified_percent": 0,
+      "open": [
+        {
+          "id": "GS2-A01.1",
+          "title": "Read-only verify retired Appearance ownership",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A01.2",
+          "title": "Record canonical built-in replacement",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A01.3",
+          "title": "No archived repository modifications",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": null
+    },
+    {
+      "owner": "OpsisMediaPlayerPro",
+      "total": 3,
+      "unassessed": 3,
+      "verified": 0,
+      "implemented": 0,
+      "verified_percent": 0,
+      "open": [
+        {
+          "id": "GS2-A02.1",
+          "title": "Read-only verify retired media player ownership",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A02.2",
+          "title": "Record Media Suite successor",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A02.3",
+          "title": "No archived repository modifications",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": null
+    },
+    {
+      "owner": "-",
+      "total": 3,
+      "unassessed": 3,
+      "verified": 0,
+      "implemented": 0,
+      "verified_percent": 0,
+      "open": [
+        {
+          "id": "GS2-A03.1",
+          "title": "Read-only verify placeholder repository disposition",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A03.2",
+          "title": "Record owner decision before any migration",
+          "state": "unassessed"
+        },
+        {
+          "id": "GS2-A03.3",
+          "title": "No placeholder repository modifications",
+          "state": "unassessed"
+        }
+      ],
+      "latest_ci": null
+    }
+  ],
+  "additional_repository_status": {
+    "Pagkosmia-Logotechnia": {
+      "source": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+      "runs": [
+        49241799283
+      ],
+      "status": "FAIL; session28 canonical archives not replayed; historical log unavailable"
+    }
+  },
+  "transfer": {
+    "date": "2026-12-14",
+    "pass": "CLOSURE15",
+    "source33": "5e0a0cbd85fdd9535692baf0175e2e7f35b65919",
+    "parity": {
+      "total": 22,
+      "planned": 21,
+      "done": 2,
+      "partial": 13,
+      "not_started": 4,
+      "not_verified": 2,
+      "not_planned": 1,
+      "strict_percent": 9.52,
+      "weighted_percent": 40.48
+    },
+    "source33_status": "Version.props still 3.0.1.3645, target 3.3.0.3700 not released. Last full audit 49231696497 failure Dynamic Accent prerequisite; 49238581007 in progress.",
+    "base3800": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+    "transfer": "301e3d9e1e389a16706031aee2275aff162913f1",
+    "head3800": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+    "branch": "develop/3.6.0.3800",
+    "changes": [
+      "17 commits fast-forwarded from exact tested baseline",
+      "Claude 708bc3d wallpaper disposed window recovery",
+      "Claude 017f415 uninstall startup cleanup",
+      "existing three workflow triggers extended to canonical branch, source regression added"
+    ],
+    "remaining": [
+      "Claude native shell engine, ClassicStartMenu and EraExperience coordinated with existing authority/recovery; no bulk merge; last full audit failure",
+      "Existing detached candidate e8ad950 and parent 645fbe50 still not integrated; prior authorization blocker preserved; review by maintainer",
+      "Actual 3800 CI and physical acceptance"
+    ],
+    "baseline": [
+      {
+        "id": "Opsis@develop/3.6.0.3800",
+        "old": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+        "observed": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "match": true
+      },
+      {
+        "id": "Pagkosmia-Logotechnia@main",
+        "old": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "observed": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "match": true
+      },
+      {
+        "id": "HELLENIKA@main",
+        "old": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
+        "observed": "46f22f08acfe962b827d6a43092383919b839ec3",
+        "match": false
+      }
+    ],
+    "ci": {
+      "Opsis": {
+        "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "runs": [
+          49242092779,
+          49242092811,
+          49242092813
+        ],
+        "status": "IN_PROGRESS"
+      },
+      "OpsisMediaSuite": {
+        "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+        "runs": [
+          49223737688
+        ],
+        "status": "PASS scoped CI"
+      },
+      "OpsisNewsCrawler": {
+        "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "runs": [
+          49201384537,
+          49201384716
+        ],
+        "status": "PASS"
+      },
+      "Kombos": {
+        "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+        "runs": [
+          49102167961,
+          49102167995
+        ],
+        "status": "PASS"
+      },
+      "EnfiaPro": {
+        "source": "5c3310aea586c3341247d455f585e963bbcc7952",
+        "runs": [
+          48501584891,
+          48501584830
+        ],
+        "status": "PASS scoped WPF branch"
+      },
+      "Pagkosmia-Logotechnia-App": {
+        "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+        "runs": [
+          48715860637
+        ],
+        "status": "PASS; real corpus not established"
+      },
+      "Pagkosmia-Logotechnia": {
+        "source": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "runs": [
+          49241799283
+        ],
+        "status": "FAIL; session28 canonical archives not replayed; historical log unavailable"
+      },
+      "HELLENIKA": {
+        "source": "46f22f08acfe962b827d6a43092383919b839ec3",
+        "runs": [],
+        "status": "Per-work inventory commit; no exact CI found"
+      },
+      "GearWin": {
+        "source": "f326d8f86659012afb951546aa44e0b68cf448e4",
+        "runs": [
+          49122991284
+        ],
+        "status": "Focused development CI failure; independently owned; no writes"
+      },
+      "san-shmera": {
+        "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "runs": [
+          49240710362,
+          49240710375,
+          49240710432
+        ],
+        "status": "2 PASS; plugin E2E IN_PROGRESS"
+      },
+      "Opsis.UI-public": {
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "runs": [
+          49213215998,
+          49213215909,
+          49213215915
+        ],
+        "status": "Three PASS from locked earlier evidence; no reruns"
+      }
+    },
+    "progress_credit": 0
+  }
+}
