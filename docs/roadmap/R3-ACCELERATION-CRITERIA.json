@@ -570,8 +570,8 @@
           "id": "GS2-U07.2",
           "title": "Remove redundant producer dependencies",
           "state": "unassessed",
-          "note": "CLOSURE11: all 28 private branch refs inventoried at tree/workflow level; current master remains manual-only, historical branch workflows still present and not technically frozen. Current scoped consumer repository inventory and all 14 adoption refs re-resolved; HELLENIKA main advanced and relevant files rechecked. Exact 14-row read-only adoption plan and verifier implemented; no active private artifact download found in selected build files/default-branch search, historical Crawler prose is not a dependency. No private branch deletion, no runtime repin. Full historical dependency clearance and technical retirement not established; no criterion promotion.",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-11"
+          "note": "CLOSURE11: all 28 private branch refs inventoried at tree/workflow level; current master remains manual-only, historical branch workflows still present and not technically frozen. Current scoped consumer repository inventory and all 14 adoption refs re-resolved; HELLENIKA main advanced and relevant files rechecked. Exact 14-row read-only adoption plan and verifier implemented; no active private artifact download found in selected build files/default-branch search, historical Crawler prose is not a dependency. No private branch deletion, no runtime repin. Full historical dependency clearance and technical retirement not established; no criterion promotion. CLOSURE12 verified 14 remote trees and 11 committed DLL byte hashes (three distinct binary identities), refreshed PGK and HELLENIKA heads with same baseline blobs; no private repository settings action exposed, historical workflow isolation still incomplete.",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-12"
         },
         {
           "id": "GS2-U07.3",
@@ -3798,9 +3798,9 @@
             49213215909,
             49213215915
           ],
-          "note": "Exact 86e34e3: all three workflows 49213215998, 49213215909 (attempt 2), 49213215915 (attempt 2) PASS. WPF restored regressions PASS (extended controls, selection templates, scope/disposal, 45 render captures, resource churn); GearWin pinned 7fa9681 complete 1971/1971 PASS, zero skipped (job 151424644800). Unified ZIP produced and uploaded by job 151425378868, artifact 16721696544, outer Actions archive SHA256 sha256:ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2; packer validated matching source, DLL hashes, license bytes, inner ZIP checksums and readback. First-attempt failure preserved: GearWin TweakRowDetectionTests.DeferredRowsGetRealStateAfterDetection timed out in same anonymous Diagnostics/Background lease; retry is not proof permanent GearWin contention fix. Physical compatibility not tested; criterion remains implemented until physical acceptance. No release or production repin. CLOSURE10 rechecked the three completed successful exact runs and nonexpired artifact; no reruns or candidate changes. Physical QA remains NOT_TESTED. CLOSURE11 independently downloaded actual Actions archive 16721696544; outer SHA, inner SHA c695a8737d1aaa94bfb968112718848b8f9b5566b803d2eb10de133529381abe, both manifests and all payload hashes matched, CRC and PE prefixes verified. Physical NOT_TESTED.",
+          "note": "Exact 86e34e3: all three workflows 49213215998, 49213215909 (attempt 2), 49213215915 (attempt 2) PASS. WPF restored regressions PASS (extended controls, selection templates, scope/disposal, 45 render captures, resource churn); GearWin pinned 7fa9681 complete 1971/1971 PASS, zero skipped (job 151424644800). Unified ZIP produced and uploaded by job 151425378868, artifact 16721696544, outer Actions archive SHA256 sha256:ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2; packer validated matching source, DLL hashes, license bytes, inner ZIP checksums and readback. First-attempt failure preserved: GearWin TweakRowDetectionTests.DeferredRowsGetRealStateAfterDetection timed out in same anonymous Diagnostics/Background lease; retry is not proof permanent GearWin contention fix. Physical compatibility not tested; criterion remains implemented until physical acceptance. No release or production repin. CLOSURE10 rechecked the three completed successful exact runs and nonexpired artifact; no reruns or candidate changes. Physical QA remains NOT_TESTED. CLOSURE11 independently downloaded actual Actions archive 16721696544; outer SHA, inner SHA c695a8737d1aaa94bfb968112718848b8f9b5566b803d2eb10de133529381abe, both manifests and all payload hashes matched, CRC and PE prefixes verified. Physical NOT_TESTED. CLOSURE12 downloaded original standalone WPF artifact 16716909385 and verified exact DLL and license identity versus unified archive; new verifier extension 6/6 tests. Physical NOT_TESTED.",
           "repo": "gs-applabs/Opsis.UI-public",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-11",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-12",
           "evidence_kind": "exact_ci_unified_distribution_pass_physical_pending"
         }
       ]
@@ -3848,8 +3848,8 @@
           "id": "GS3-U10.3",
           "title": "Publish only after approved acceptance",
           "state": "unassessed",
-          "note": "Per-consumer read-only adoption plan (14 reviewed refs) and exact archive verifier implemented, 9/9 local tests passed; Media Suite doc CI 49223737688 success. No publication or production pin changes. Physical approval and actual affected consumer promotion/tests remain required.",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-11"
+          "note": "Per-consumer read-only adoption plan (14 reviewed refs) and exact archive verifier implemented, 9/9 local tests passed; Media Suite doc CI 49223737688 success. No publication or production pin changes. Physical approval and actual affected consumer promotion/tests remain required. CLOSURE12 prepared actual immutable WPF candidate lock previews for eight adoption rows; no production pins, no publication. Remote baseline only; affected consumer builds remain after approval.",
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-12"
         }
       ]
     },
@@ -19365,12 +19365,915 @@
       },
       "canonical_provider_lock": "docs/roadmap/OPSIS-UI-CANONICAL-PROVIDER-LOCK.json",
       "release_handoff": "docs/roadmap/OPSIS-UI-FINAL-RELEASE-HANDOFF.md"
+    },
+    {
+      "pass": "OPSIS.UI-ULTRA-CLOSURE-11",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Independent real artifact integrity verification, complete private ref tree inventory, active adoption baseline refresh and read-only consumer preflight. No public CI rerun, publication or consumer changes.",
+      "counts": {
+        "unassessed": 193,
+        "verified": 107,
+        "implemented": 12
+      },
+      "verified_percent": 34.294871794871796,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12,
+        "remaining_to_35_percent": 3
+      },
+      "verified_criteria": [],
+      "progress_credit": 0,
+      "changes": [
+        {
+          "repo": "gs-applabs/gs-applabs",
+          "commit": "425d6ef6207bb0adc9e1f67d2e1713244ee5c9e0",
+          "files": [
+            "tools/roadmap/verify-unified-adoption.py"
+          ],
+          "scope": "Read-only verifier, exact tested Git blob, nine local checks"
+        }
+      ],
+      "ci_evidence": [
+        {
+          "id": 49213215998,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+          "attempt": 1,
+          "jobs": [
+            {
+              "id": 151397544049,
+              "name": "test",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151398009243,
+              "name": "One UI 0.7.0 DLL in the host and two plugins",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "artifacts": [
+            {
+              "id": 16718195578,
+              "name": "ui-validation",
+              "expired": false,
+              "digest": "sha256:cf8bf437f618502ceaabe552ec1cef61bea3d647c2319078c36ab59869bcd781"
+            },
+            {
+              "id": 16717512165,
+              "name": "Opsis.UI-dll",
+              "expired": false,
+              "digest": "sha256:9b5478cb7d401f58636917f19efa2579d4574ff9ccae5da68347dd7c38f42e5a"
+            },
+            {
+              "id": 16717362858,
+              "name": "ui070-ecosystem-evidence",
+              "expired": false,
+              "digest": "sha256:20a1a15e566cca0a084a02a3eb1275fb438560f2c52dbc4dbf0c6974b600717d"
+            }
+          ]
+        },
+        {
+          "id": 49213215909,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+          "attempt": 2,
+          "jobs": [
+            {
+              "id": 151424644800,
+              "name": "WPF 0.6.1 integration - GearWin-7.1-development",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151424646071,
+              "name": "wpf",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151424647165,
+              "name": "WPF 0.6.1 integration - HELLENIKA-development",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151424647626,
+              "name": "WPF 0.6.1 integration - PGK-public-development",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151424705618,
+              "name": "WPF 0.6.1 integration - Kombos-development",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151426067922,
+              "name": "publish_candidate",
+              "status": "completed",
+              "conclusion": "skipped"
+            }
+          ],
+          "artifacts": [
+            {
+              "id": 16720998600,
+              "name": "wpf061-consumer-GearWin-7.1-development",
+              "expired": false,
+              "digest": "sha256:3dfcd1c615f2605d71f4a4af80b036152ae90009ccd1fcaa3b95ce34e010d3ee"
+            },
+            {
+              "id": 16718200753,
+              "name": "wpf061-consumer-Kombos-development",
+              "expired": false,
+              "digest": "sha256:0cfb69c44d2422c27d1e0ade0b9312549cc9bc48a68ad9f8a23f2191b767d9ea"
+            },
+            {
+              "id": 16717973213,
+              "name": "wpf061-consumer-GearWin-7.1-development",
+              "expired": false,
+              "digest": "sha256:da5bad6b341b01576a111451a4f0ff97a41cf7d8bfebbc15a5ac284994094f80"
+            },
+            {
+              "id": 16717786383,
+              "name": "wpf061-consumer-PGK-public-development",
+              "expired": false,
+              "digest": "sha256:138042d6c4b4111d695fd9b35a194c84479596777a6d423e570c756f30ef5ce5"
+            },
+            {
+              "id": 16717327325,
+              "name": "wpf061-reproducible-distribution",
+              "expired": false,
+              "digest": "sha256:904240c76d8e6ef50bbce5b4564e3f5a6a01b11fc870403ab3ed2dadd2b742bd"
+            },
+            {
+              "id": 16717118898,
+              "name": "wpf061-consumer-HELLENIKA-development",
+              "expired": false,
+              "digest": "sha256:cf0e7ee5cc8a8d4a1527901740adf6699cf50d53d1ed8f7ffdb1cababce9491d"
+            },
+            {
+              "id": 16716929259,
+              "name": "wpf061-diagnostics",
+              "expired": false,
+              "digest": "sha256:8940da8bff70b045729107192c8a8aa016d3b3ac7f4b206ac53fa70ffc6f3e2a"
+            },
+            {
+              "id": 16716909385,
+              "name": "Opsis.UI.Wpf-0.6.1-net11-verified-candidate",
+              "expired": false,
+              "digest": "sha256:96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96"
+            }
+          ]
+        },
+        {
+          "id": 49213215915,
+          "status": "completed",
+          "conclusion": "success",
+          "head": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+          "attempt": 2,
+          "jobs": [
+            {
+              "id": 151425378868,
+              "name": "Single public UI distribution from exact successful workflows",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151425379420,
+              "name": "native-windows",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 151425379772,
+              "name": "Exact OPSIS 3800 opt-in Composition compatibility",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "artifacts": [
+            {
+              "id": 16721696544,
+              "name": "Opsis.UI-unified-0.7.0-development",
+              "expired": false,
+              "digest": "sha256:ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2"
+            },
+            {
+              "id": 16718375149,
+              "name": "host-3800-signature-evidence",
+              "expired": false,
+              "digest": "sha256:6a6bb31116fdd87814744adea63ea42ac731815a4823595d5217d62e6ff5627d"
+            },
+            {
+              "id": 16717877781,
+              "name": "host-3800-signature-preview",
+              "expired": false,
+              "digest": "sha256:014daa3d4eda010e5179ae2ad28acdfea5b86b7779a308878ed48186e2131348"
+            },
+            {
+              "id": 16717028606,
+              "name": "signature-composition-preview",
+              "expired": false,
+              "digest": "sha256:5370579d0fd4a21d9165e83325fd3f8b08745568c9a12158bba2fc5c6e23175b"
+            }
+          ]
+        }
+      ],
+      "ui_consolidation": {
+        "public_candidate": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+        "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+        "private_master_source_diffs": [
+          {
+            "file": "FlatButton.cs",
+            "assessment": "Shared glossy fill; solid disabled/filled path"
+          },
+          {
+            "file": "FlatComboBox.cs",
+            "assessment": "Snapshot/revision guard and dropdown lifetime"
+          },
+          {
+            "file": "FlatDraw.cs",
+            "assessment": "Bounded geometry, contrast-safe shared fill"
+          },
+          {
+            "file": "FlatToggle.cs",
+            "assessment": "Shared off-state fill, disabled fallback"
+          },
+          {
+            "file": "Glass.cs",
+            "assessment": "Runtime ceilings, safe enum parsing, Signature settings"
+          },
+          {
+            "file": "GlassSettingsPage.cs",
+            "assessment": "Material settings, bounded profile import, staged preview"
+          },
+          {
+            "file": "GlassUi.cs",
+            "assessment": "DWM return-code fallback, handler ownership, bounded blur"
+          },
+          {
+            "file": "ListsAndInputs.cs",
+            "assessment": "Reuse common surface fill"
+          },
+          {
+            "file": "Motion.cs",
+            "assessment": "Reduced-motion transition and bounded elapsed parity"
+          },
+          {
+            "file": "Opsis.UI.csproj",
+            "assessment": "File version 0.6.0 to 0.7.0; assembly ABI unchanged"
+          },
+          {
+            "file": "OpsisMediaTile.cs",
+            "assessment": "Common fill and rim"
+          },
+          {
+            "file": "OpsisMetricCard.cs",
+            "assessment": "Common fill/rim and DPI radius"
+          },
+          {
+            "file": "OpsisThemes.cs",
+            "assessment": "SignatureGlass palette"
+          },
+          {
+            "file": "SettingsLayout.cs",
+            "assessment": "Accessible labels, retained custom titles and shared fill"
+          }
+        ],
+        "public_workflows_checked": 8,
+        "private_producer_refs_in_public_workflows": 0,
+        "cinematic": [
+          {
+            "branch": "R48",
+            "files": 325,
+            "identical": 314,
+            "different": 11,
+            "missing": 0
+          },
+          {
+            "branch": "R134",
+            "files": 333,
+            "identical": 324,
+            "different": 9,
+            "missing": 0
+          }
+        ],
+        "scope": "14 private master shared-library source files compared line by line; divergent cinematic work not functionally reconciled; no removal or private retirement proven safe",
+        "cinematic_delta_review": {
+          "scope": "Read-only comparison of differing R48/R134 tools against public source",
+          "r48": {
+            "files": 325,
+            "identical": 314,
+            "different": 11,
+            "observations": [
+              "Two BAT files line-ending normalization",
+              "host_playback_contract accepts pinned contract path",
+              "Motion fields/layer/plate support optional second-half scale",
+              "QA launcher fixes malformed regex line",
+              "QA workers add admission, preflight, WSL diagnostics and temporal checks",
+              "Source manifest updated"
+            ]
+          },
+          "r134": {
+            "files": 333,
+            "identical": 324,
+            "different": 9,
+            "observations": [
+              "Motion period support and regression tests in public",
+              "Two BAT line-ending differences",
+              "Manifest formatting/metadata difference; public 24/24 listed blob hashes match"
+            ]
+          },
+          "public_manifest": {
+            "files": 24,
+            "matching": 24
+          },
+          "limitations": "Source review only, no new cinematic runtime checks, no proof safe to delete all private history or producer workflows"
+        },
+        "consumer_provenance": {
+          "reviewed": [
+            "Kombos",
+            "HELLENIKA",
+            "Pagkosmia-Logotechnia-App"
+          ],
+          "manifest_source": "c5f73a7c01d9e99d806de8648b87bb585c2d2e57",
+          "manifest_run": "47565068097",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "scope": "Identical manifests for frozen public WPF package; PGK CI downloads exact artifact from public repository."
+        },
+        "private_master_legacy_producer": "Private master still has CI producing historical 0.6.0 artifact; no dependency removal assumed or performed.",
+        "additional_consumer_audit": {
+          "scope": "Targeted project/workflow/document review, not exhaustive all-branch audit; no consumer writes.",
+          "observations": [
+            "OPSIS 3800 dd9f9b04 uses SHA256-pinned local DLL and existing opt-in Composition project reference; prior host test pinned 2e349a04, not latest head.",
+            "NewsCrawler main uses SHA256-checked local DLL and CI parity guard; producer provenance not fully established.",
+            "Public PGK CI and private PGK acceptance fetch public WPF packages.",
+            "Media Suite and ENFIA design-token adoption docs still cite private historical source; no runtime producer dependency established by those docs.",
+            "Private master CI still uploads historical 0.6.0. No retirement safe yet."
+          ]
+        },
+        "private_branch_audit_07": {
+          "scope": "Git blob comparison: source/tests/design/cinematic/local certification paths; counts are per branch (overlap), not unique implementation items.",
+          "public_head": "869577c3a0d588afa1337a0f75d4af28331d8ff5",
+          "branches": [
+            {
+              "branch": "master",
+              "files": 269,
+              "identical": 219,
+              "different": 44,
+              "missing": 6
+            },
+            {
+              "branch": "cinematic R48",
+              "files": 403,
+              "identical": 360,
+              "different": 37,
+              "missing": 6
+            },
+            {
+              "branch": "cinematic R134",
+              "files": 411,
+              "identical": 370,
+              "different": 35,
+              "missing": 6
+            },
+            {
+              "branch": "WPF release",
+              "files": 80,
+              "identical": 55,
+              "different": 25,
+              "missing": 0
+            },
+            {
+              "branch": "WinForms release",
+              "files": 72,
+              "identical": 47,
+              "different": 25,
+              "missing": 0
+            },
+            {
+              "branch": "WPF theme",
+              "files": 77,
+              "identical": 46,
+              "different": 31,
+              "missing": 0
+            },
+            {
+              "branch": "WPF toggle",
+              "files": 77,
+              "identical": 46,
+              "different": 31,
+              "missing": 0
+            }
+          ],
+          "observations": [
+            "Public WPF ThemeScope includes private repair and additional SignatureGlass/high-contrast support; public csproj names public repository; public control templates include extended accessible styles.",
+            "Public visual audit covers 9 themes x 5 DPI captures, slider/toggle automation and selected tab state; prior private smoke additionally checks extended native controls and disposal after resource replacement without Apply. Do not equate exact code review with runtime parity.",
+            "Six legacy local-certification R44 files absent from public; cinematic R48/R134 deltas remain subject to separate source/behavior review. Do not retire private history."
+          ],
+          "local_license_fixture": {
+            "core_autocrlf": true,
+            "attribute": "/LICENSE -text",
+            "cmp": "PASS",
+            "checkout_sha256": "42fba4f4776452bada910cfa9cc567255ed5fdceb98b671d21c5c05c018b0a7c",
+            "scope": "Synthetic license text, not actual artifact verification."
+          }
+        },
+        "consumer_token_transition": {
+          "changes": [
+            {
+              "repo": "gs-applabs/OpsisMediaSuite",
+              "branch": "master",
+              "commit": "46439c0d9eadbd6771c56a4a3eb12ec1d192f660",
+              "files": [
+                "docs/OPSIS-UI6-ADOPTION.md"
+              ],
+              "scope": "Canonical public future token provenance; current asset blob 1514558f1a96905cce7fa98765b9e2980b06b369 retained."
+            },
+            {
+              "repo": "gs-applabs/EnfiaPro",
+              "branch": "main",
+              "commit": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+              "files": [
+                "docs/OPSIS-UI6-ADOPTION.md"
+              ],
+              "scope": "Canonical public future token provenance; current asset blob 744f4c539283081e67c8b7a5dcabaefff4127d18 retained."
+            }
+          ],
+          "scope": "Documentation/provenance only; no runtime resource replacement or production approval."
+        },
+        "private_branch_audit_08": {
+          "scope": "Targeted line comparison, not full behavior proof. No private producer deletion.",
+          "private_wpf_regression": {
+            "source": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+            "ported_commit": "8a9f911df920048cadf873a005c018fc07861c56",
+            "fix_commit": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+            "checks": [
+              "resource replacement and disposal without reapply",
+              "extended control style load and state across nine themes",
+              "ComboBox/ListBox template and selection contract",
+              "DataGrid native row header width"
+            ],
+            "runtime": "pending on fixed commit"
+          },
+          "winforms_test_method_inventory": {
+            "files": [
+              "ControlTests.cs",
+              "GlassLayoutTests.cs",
+              "Shared043Tests.cs",
+              "StringsTests.cs"
+            ],
+            "private_only_methods": 0,
+            "scope": "method-name comparison only"
+          },
+          "cinematic": {
+            "r48_reviewed": [
+              "host_playback_contract.py",
+              "motion_fields.py",
+              "motion_layer.py",
+              "plate.py",
+              "qa-r133/Start-QA.ps1",
+              "qa-r133/qa.py",
+              "qa-r133/workers.py",
+              "qa-r133/ai_worker.py"
+            ],
+            "r134_reviewed": [
+              "GPU-INFO.bat",
+              "RUN-CHECKS.bat",
+              "motion_fields.py",
+              "motion_layer.py",
+              "plate.py",
+              "temporal_verify.py",
+              "test_r134_motion_period.py",
+              "test_r134_temporal.py",
+              "qa-r133/source-manifest.json"
+            ],
+            "findings": [
+              "Public supports optional pinned contract path, second-half scale with legacy default, corrected regex, preflight/admission/WSL and temporal QA; R134 tests expanded for full cycle.",
+              "Two BAT files identical after CRLF normalization.",
+              "R44 launcher deliberately pinned to historical R43 source and exact R44 archive; copying into current engine would fail its own manifest. Keep historical archive, not a second current producer."
+            ],
+            "runtime": "NOT_TESTED",
+            "remaining": "Private master and other historical branch/consumer dependencies not fully proven safe to retire."
+          }
+        },
+        "private_regression_runtime_09": "PASS in exact WPF job 151397544192; 45 render captures, scope repair, extended native controls, selection templates, toggle alignment, resource churn.",
+        "gearwin_dependency_diagnosis": {
+          "pinned_source": "7fa9681146288964c4a278c073f776856b500a87",
+          "status": "likely root cause; not proven by tagged runtime trace; no GearWin code changes",
+          "findings": [
+            "BloatwareView.xaml.cs lines 53-56, 90-96, 435-442: optional read acquires anonymous Diagnostics/Background lease and owns it through shared ScanAllFeaturesAsync; view unload cancels waiter but not shared probe.",
+            "AdvancedToolsService.cs lines 314-321 and 650+: read-only Get-WindowsOptionalFeature -Online delegates to RecoveryMetadataProbe.ReadPowerShellInventoryAsync (90s bound).",
+            "GearWinCore.cs TryAcquireBackground uses anonymous origin; same-kind Diagnostics conflicts, blocking other diagnostic work and heavy mutations; prior 45s failures consistent with this mechanism."
+          ],
+          "handoff": [
+            "On separately owned GearWin branch, tag background lease origin; use bounded cancellation/lifetime for optional inventory probe, preserving explicit refresh and shared-read safety; ensure lease disposal only after probe termination, no premature release or mutation timeout changes.",
+            "Add regression for unload and queued user diagnostic progress with injected slow provider; run full pinned suite without skipped tests and record exact new source before considering repin."
+          ]
+        },
+        "packaging_synthetic_tests": {
+          "fixture_commit": "4e8be17c6ea192ee2b9da071f0e2a7fadb43d412",
+          "fixture_blob": "42d9b9a191b62e33ac701ed218012b4fdf712c86",
+          "packer_blob": "71318f2a928c4352f38281c3dfd5f3a7692fcdc2",
+          "passed": 8,
+          "failed": 0,
+          "scope": "synthetic deterministic ZIP and fail-closed checks only; exact real package separately evidenced by GitHub CI"
+        },
+        "dependency_retirement_10": {
+          "legacy_master": {
+            "repo": "gs-applabs/Opsis.UI",
+            "master_retirement_commit": "563151d41b96ed77256617da9e4927fb402fc636",
+            "prior_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+            "master_policy": "manual-only CI; historical 0.6.0 artifact export explicit opt-in",
+            "frozen_refs_retained": [
+              {
+                "branch": "release/ui061-net11-independent",
+                "source": "63380b211012fed01fca8664db02a3d6f5091dc3",
+                "reason": "historical exact run 46830766213 dependency"
+              },
+              {
+                "branch": "release/wpf-0.6.1-net11",
+                "source": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+                "reason": "historical independent WPF certification"
+              }
+            ],
+            "delete_or_archive": false
+          },
+          "consumer_inventory": [
+            {
+              "repo": "Opsis",
+              "branch": "develop/3.6.0.3800",
+              "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+              "mode": "pinned WinForms DLL; opt-in Composition source path; current branch not identical to tested host",
+              "dll_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
+              "files": [
+                "Opsis.csproj",
+                "suite/dependencies.json",
+                ".github/workflows/3600-family-validation.yml",
+                ".github/workflows/plugin-compatibility.yml"
+              ]
+            },
+            {
+              "repo": "Opsis",
+              "branch": "develop/3.6.0.3750",
+              "source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+              "mode": "tree inventory; exact host evidence for this pinned revision in prior CI",
+              "dll_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc"
+            },
+            {
+              "repo": "OpsisMediaSuite",
+              "branch": "integration/collage-advanced-a3",
+              "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+              "mode": "offline CSS tokens; canonical public provenance corrected; no runtime UI DLL",
+              "resource_blob": "87f7c246dfb650560bed0922b6c15bf6c1eaf923",
+              "files": [
+                "docs/OPSIS-UI6-ADOPTION.md",
+                "renderer/opsis-ui6.css",
+                "opsis-plugin/src/MediaSuite.OpsisPlugin/MediaSuite.OpsisPlugin.csproj",
+                ".github/workflows/plugin-ci.yml"
+              ],
+              "automatic_ci": 49223737688
+            },
+            {
+              "repo": "OpsisNewsCrawler",
+              "branch": "main",
+              "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+              "mode": "local SHA-pinned WinForms 0.6.1; historical host compatibility retained",
+              "dll_blob": "f29fad8de13bcf795c19b5bd747e6d68837e115e",
+              "files": [
+                "Directory.Build.props",
+                "Directory.Build.targets",
+                "src/OpsisNewsCrawler.OpsisPlugin/OpsisNewsCrawler.OpsisPlugin.csproj",
+                ".github/workflows/net11-opsis-280-host.yml",
+                ".github/workflows/windows-ci.yml"
+              ]
+            },
+            {
+              "repo": "Kombos",
+              "branch": "master",
+              "source": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+              "mode": "no UI DLL in default tree; WPF adoption branch inspected separately",
+              "files": [
+                "Kombos.csproj",
+                "Directory.Build.props",
+                ".github/workflows/windows-ci.yml"
+              ],
+              "adoption": {
+                "branch": "integration/opsis-wpf061-net11",
+                "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2"
+              }
+            },
+            {
+              "repo": "EnfiaPro",
+              "branch": "main",
+              "source": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+              "mode": "offline WPF tokens, public provenance; WPF adoption branch inspected separately",
+              "files": [
+                "EnfiaPro.csproj",
+                "docs/OPSIS-UI6-ADOPTION.md",
+                ".github/workflows/ci.yml"
+              ],
+              "adoption": {
+                "branch": "integration/opsis-wpf061-net11",
+                "source": "5c3310aea586c3341247d455f585e963bbcc7952"
+              }
+            },
+            {
+              "repo": "Pagkosmia-Logotechnia-App",
+              "branch": "main",
+              "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+              "mode": "pinned local WPF DLL and exact public CI candidate download",
+              "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
+              "files": [
+                "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+                "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+                ".github/workflows/pgk-wpf11-ci.yml"
+              ],
+              "adoption": {
+                "branch": "integration/opsis-wpf061-net11",
+                "source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440"
+              }
+            },
+            {
+              "repo": "Pagkosmia-Logotechnia",
+              "branch": "main",
+              "source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+              "mode": "pinned local WPF DLL and public release URL in private acceptance",
+              "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
+              "files": [
+                "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+                "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+                ".github/workflows/pgk-wpf11-ci.yml",
+                ".github/workflows/opsis-wpf061-private-acceptance.yml"
+              ],
+              "adoption": {
+                "branch": "integration/opsis-wpf061-net11",
+                "source": "cbe9685852bfdb9491cc46a4ee832f600075049e"
+              }
+            },
+            {
+              "repo": "HELLENIKA",
+              "branch": "main",
+              "source": "1829b20510e98255dd5a04099946c689d051d34f",
+              "mode": "pinned local WPF DLL; WPF adoption branch inspected separately",
+              "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
+              "files": [
+                "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
+                "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+                ".github/workflows/hellenika-wpf11-ci.yml"
+              ],
+              "adoption": {
+                "branch": "integration/opsis-wpf061-net11",
+                "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3"
+              }
+            }
+          ],
+          "scope": "Targeted project/build/workflow and token provenance inventory at listed revisions. Not exhaustive of every script, private branch or out-of-organization consumer.",
+          "excluded": {
+            "paused": [
+              "GearWin",
+              "san-shmera"
+            ],
+            "archived": [
+              "OpsisAppearance",
+              "OpsisMediaPlayerPro"
+            ],
+            "owner_controlled": [
+              "OPSIS 3.0"
+            ],
+            "scope": "No new changes or CI checks in these repositories."
+          }
+        }
+      },
+      "open": [
+        "GS2-U07.2 full technical retirement of historical private branch workflows and exhaustive dependency clearance",
+        "GS3-U09.3 physical acceptance only",
+        "GS3-U10.3 explicit approval and affected consumer promotion/verification"
+      ],
+      "physical_qa": "NOT_TESTED",
+      "production_pins_changed": false,
+      "first_attempt_failures": [
+        {
+          "run": 49213215909,
+          "job": 151398033962,
+          "test": "OptimizerWpf.Tests.TweakRowDetectionTests.DeferredRowsGetRealStateAfterDetection",
+          "passed": 1970,
+          "failed": 1,
+          "skipped": 0,
+          "timeout_seconds": 45,
+          "active": "Diagnostics/Background anonymous origin ~47s"
+        },
+        {
+          "run": 49213215915,
+          "job": 151399911601,
+          "cause": "Required WPF workflow failure; fail-closed"
+        }
+      ],
+      "unified_distribution": {
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "status": "AUTOMATED_ACCEPTANCE_PASS",
+        "runs": [
+          49213215998,
+          49213215909,
+          49213215915
+        ],
+        "artifact_id": 16721696544,
+        "artifact_url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215915/artifacts/16721696544",
+        "artifact_digest": "sha256:ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2",
+        "artifact_digest_scope": "Outer GitHub Actions archive, not inner ZIP checksum",
+        "gearwin_tests": {
+          "job": 151424644800,
+          "passed": 1971,
+          "failed": 0,
+          "skipped": 0,
+          "total": 1971
+        },
+        "physical_acceptance": "NOT_TESTED",
+        "stable_release": false
+      },
+      "canonical_provider_lock": "docs/roadmap/OPSIS-UI-CANONICAL-PROVIDER-LOCK.json",
+      "release_handoff": "docs/roadmap/OPSIS-UI-FINAL-RELEASE-HANDOFF.md",
+      "adoption_plan": "docs/roadmap/OPSIS-UI-ADOPTION-PLAN.json",
+      "private_branch_inventory": {
+        "count": 28,
+        "refs": [
+          {
+            "branch": "cinematic/r48-resource-limit-hardening",
+            "source": "52fb6b425681cbd192e785198c1dd4823cf7c337",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "claude/hardening",
+            "source": "3753d0616951dbec04c7b335d1cd1df5b22e3c46",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "compat/ui061-net10-candidate",
+            "source": "f20eb4061fe18e7038a5d20c8665ee026522668b",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "feat/cinematic-claude-r134",
+            "source": "837de4cb6c64b55a5220cfe5b44e7ff4a40701ff",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "feat/shared-visualization-settings-045",
+            "source": "31dced7fa5e7e2c7c1180039eb4c3ad81abe5942",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "feat/signature-glass-ui6",
+            "source": "aba15495a4c9f5caf2278d033103243a1b047676",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "feat/wpf-shared-controls",
+            "source": "c6967f6f9a499eda410432c6850f9866e7ee8a02",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "fix/ui061-3600-host-verification",
+            "source": "d40d66d9b3b41b6447f101bae77d900eb62d9358",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "fix/ui061-live-load-evidence",
+            "source": "1766a00d63e887a96fb4fbe2ebb63d2df2f3601d",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "fix/ui-061-refresh-safe-combo",
+            "source": "7b200870614f2d061277f4e2fede712eb1c1629d",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "fix/wpf-theme-scope-resource-replacement",
+            "source": "6e7046e78109645307b122206ef98e95544182ce",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "fix/wpf-toggle-content-alignment",
+            "source": "5acb62db99bb1a9d756fee62abefea2fcfd309d4",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "integration/ui061-pass57-current",
+            "source": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "integration/ui061-r37-compatible",
+            "source": "aeb29cfa4fa38055cce4df194adfaf0438faab33",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "master",
+            "source": "563151d41b96ed77256617da9e4927fb402fc636",
+            "policy": "manual-recovery-only"
+          },
+          {
+            "branch": "opsis-2.6.0-beta",
+            "source": "94d3381e4045d11184887f95f9bcfe72725f9884",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-ci-2.6.0-app",
+            "source": "88b181b34b20e4f18776be19265ef42c7964db24",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-ci-2.6.0-app-2",
+            "source": "baa482a2d2f617f99dcdddfb3318c5c9dadc0618",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-ci-e2e-fix",
+            "source": "92b5825acfa061381c9bcabbfd6279b8ec2f1068",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-ci-plugin-e2e",
+            "source": "03f39ef88bc20d8b5fe9a11577b0ca3b02d907ab",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-ci-ui-audit",
+            "source": "ec1779f834ee46c8603403c50f6918448e7974a1",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-claude-2-6-0-app-418714",
+            "source": "baa482a2d2f617f99dcdddfb3318c5c9dadc0618",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-claude-pensive-carson",
+            "source": "df18a05ae2ab9abf7bfd822e763a14cdffcf8711",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-claude-security-hardening",
+            "source": "a4ed8967bb1318bdd10bed33dc6bc83f1c88cb55",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsis-main",
+            "source": "9b1494384001a01bf502b36ab508b1b103c9b708",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "opsisu-280-ci-matrix-2026-11-23",
+            "source": "a0d0132c0a1c924a9c0d76e35566a6dfec9c2ce6",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "release/ui061-net11-independent",
+            "source": "63380b211012fed01fca8664db02a3d6f5091dc3",
+            "policy": "historical-retained-no-new-adoption"
+          },
+          {
+            "branch": "release/wpf-0.6.1-net11",
+            "source": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+            "policy": "historical-retained-no-new-adoption"
+          }
+        ],
+        "scope": "All 28 refs (27 unique SHAs) inspected at tree level for shared CI/release workflow inventory; 17 branches have selected shared CI/release workflow definitions including master. Historical branches still may execute their own old workflow if pushed or manually dispatched. No repository-wide technical branch freeze applied; branch-protection/disable API not available through current connector. No historical refs deleted."
+      },
+      "artifact_readback": {
+        "id": 16721696544,
+        "url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215915/artifacts/16721696544",
+        "sha256": "ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2",
+        "scope": "outer Actions archive",
+        "expires_at": "2027-03-14T05:46:32Z",
+        "inner_zip": "Opsis.UI-unified-0.7.0-development.zip",
+        "inner_sha256": "c695a8737d1aaa94bfb968112718848b8f9b5566b803d2eb10de133529381abe",
+        "inner_bytes": 442421,
+        "outer_bytes": 188553,
+        "local_readback": "PASS; exact outer and inner ZIP hashes, manifest equality, five payload member SHA-256, CRC and four PE prefixes; no DLL execution"
+      },
+      "adoption_preflight": {
+        "rows": 14,
+        "actual_application_checkouts_tested": 0,
+        "verifier_tests": 9,
+        "media_ci": {
+          "id": 49223737688,
+          "conclusion": "success"
+        },
+        "provider_ci": "3/3 success unchanged"
+      }
     }
   ],
   "rolling_giga_pass": {
-    "pass": "OPSIS.UI-ULTRA-CLOSURE-11",
+    "pass": "OPSIS.UI-ULTRA-CLOSURE-12",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Independent real artifact integrity verification, complete private ref tree inventory, active adoption baseline refresh and read-only consumer preflight. No public CI rerun, publication or consumer changes.",
+    "scope": "Actual committed consumer DLL byte verification, refreshed exact baseline trees, standalone WPF artifact cross-verification and immutable candidate lock previews. No public reruns or production changes.",
     "counts": {
       "unassessed": 193,
       "verified": 107,
@@ -19388,11 +20291,11 @@
     "changes": [
       {
         "repo": "gs-applabs/gs-applabs",
-        "commit": "425d6ef6207bb0adc9e1f67d2e1713244ee5c9e0",
+        "commit": "92ec371bdf81be7dec5254e9ade8958e7c066720",
         "files": [
           "tools/roadmap/verify-unified-adoption.py"
         ],
-        "scope": "Read-only verifier, exact tested Git blob, nine local checks"
+        "scope": "6/6 new local verification tests; exact tested Git blob"
       }
     ],
     "ci_evidence": [
@@ -20053,9 +20956,9 @@
       }
     },
     "open": [
-      "GS2-U07.2 full technical retirement of historical private branch workflows and exhaustive dependency clearance",
+      "GS2-U07.2 repository-level technical retirement of historical private workflows remains unavailable via connector",
       "GS3-U09.3 physical acceptance only",
-      "GS3-U10.3 explicit approval and affected consumer promotion/verification"
+      "GS3-U10.3 owner approval and affected consumer promotion/tests"
     ],
     "physical_qa": "NOT_TESTED",
     "production_pins_changed": false,
@@ -20261,13 +21164,193 @@
     },
     "adoption_preflight": {
       "rows": 14,
+      "remote_tree_pass": 14,
+      "committed_dll_byte_pass": 11,
       "actual_application_checkouts_tested": 0,
-      "verifier_tests": 9,
-      "media_ci": {
-        "id": 49223737688,
-        "conclusion": "success"
+      "refreshed_heads": {
+        "Pagkosmia-Logotechnia@main": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "HELLENIKA@main": "f88c1ade7e7dd5d76f021c786a5f145c851ae519"
       },
-      "provider_ci": "3/3 success unchanged"
+      "receipts": [
+        {
+          "id": "Opsis@develop/3.6.0.3800",
+          "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
+            "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
+            "byte_read_source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+            "bytes": 240640,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "Opsis@develop/3.6.0.3750",
+          "source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
+            "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
+            "byte_read_source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+            "bytes": 240640,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "OpsisMediaSuite@integration/collage-advanced-a3",
+          "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+          "tree": "PASS",
+          "dll": null,
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "OpsisNewsCrawler@main",
+          "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "73348d684f16f508402cd488f56e71f5779a9e33e325a2518b7924d647231095",
+            "git_blob": "f29fad8de13bcf795c19b5bd747e6d68837e115e",
+            "byte_read_source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+            "bytes": 222208,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "Kombos@master",
+          "source": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+          "tree": "PASS",
+          "dll": null,
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "Kombos@integration/opsis-wpf061-net11",
+          "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "EnfiaPro@main",
+          "source": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+          "tree": "PASS",
+          "dll": null,
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "EnfiaPro@integration/opsis-wpf061-net11",
+          "source": "5c3310aea586c3341247d455f585e963bbcc7952",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "5c3310aea586c3341247d455f585e963bbcc7952",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "Pagkosmia-Logotechnia-App@main",
+          "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "Pagkosmia-Logotechnia-App@integration/opsis-wpf061-net11",
+          "source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "Pagkosmia-Logotechnia@main",
+          "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "Pagkosmia-Logotechnia@integration/opsis-wpf061-net11",
+          "source": "cbe9685852bfdb9491cc46a4ee832f600075049e",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "cbe9685852bfdb9491cc46a4ee832f600075049e",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "HELLENIKA@main",
+          "source": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "7210ab22496892a8a0f36139de2450a7bce26c75",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        },
+        {
+          "id": "HELLENIKA@integration/opsis-wpf061-net11",
+          "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
+          "tree": "PASS",
+          "dll": {
+            "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+            "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+            "byte_read_source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
+            "bytes": 40960,
+            "verified": "PASS; same Git blob at current reviewed source"
+          },
+          "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+        }
+      ],
+      "wpf_extension_tests": 6
+    },
+    "wpf_candidate_artifact": {
+      "id": 16716909385,
+      "run": 49213215909,
+      "url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215909/artifacts/16716909385",
+      "sha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+      "inner_zip": "Opsis.UI.Wpf-0.6.1-net11.zip",
+      "inner_sha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+      "outer_bytes": 11172,
+      "inner_bytes": 10652,
+      "dll_sha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "expires_at": "2027-03-14T04:34:11Z",
+      "verification": "PASS: actual outer/inner archive, both manifests, checksum, exact source/run/ABI and byte-equivalent DLL and license versus unified package"
     }
   }
 }

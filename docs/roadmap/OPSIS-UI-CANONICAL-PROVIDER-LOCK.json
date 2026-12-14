@@ -49,6 +49,19 @@
       "Opsis.UI.Composition.dll": "859e6201720ad479ab3278b6b4f1ebe1176bb9270010ca44354438de8dd9397f",
       "Opsis.UI.Wpf.dll": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
       "Opsis.UI.dll": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737"
+    },
+    "wpf_candidate_artifact": {
+      "id": 16716909385,
+      "run": 49213215909,
+      "url": "https://github.com/gs-applabs/Opsis.UI-public/actions/runs/49213215909/artifacts/16716909385",
+      "sha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+      "inner_zip": "Opsis.UI.Wpf-0.6.1-net11.zip",
+      "inner_sha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+      "outer_bytes": 11172,
+      "inner_bytes": 10652,
+      "dll_sha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "expires_at": "2027-03-14T04:34:11Z",
+      "verification": "PASS: actual outer/inner archive, both manifests, checksum, exact source/run/ABI and byte-equivalent DLL and license versus unified package"
     }
   },
   "legacy": {
@@ -315,7 +328,7 @@
     {
       "repo": "Pagkosmia-Logotechnia",
       "branch": "main",
-      "source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+      "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
       "mode": "pinned local WPF DLL and public release URL in private acceptance",
       "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
       "files": [
@@ -327,12 +340,13 @@
       "adoption": {
         "branch": "integration/opsis-wpf061-net11",
         "source": "cbe9685852bfdb9491cc46a4ee832f600075049e"
-      }
+      },
+      "previous_source": "5f8178410893b36f267a22d6e13561c7ab82c310"
     },
     {
       "repo": "HELLENIKA",
       "branch": "main",
-      "source": "7210ab22496892a8a0f36139de2450a7bce26c75",
+      "source": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
       "mode": "pinned local WPF DLL; WPF adoption branch inspected separately",
       "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
       "files": [
@@ -344,7 +358,7 @@
         "branch": "integration/opsis-wpf061-net11",
         "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3"
       },
-      "previous_source": "1829b20510e98255dd5a04099946c689d051d34f",
+      "previous_source": "7210ab22496892a8a0f36139de2450a7bce26c75",
       "rechecked_files": [
         "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
         "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
@@ -376,18 +390,23 @@
       "physical acceptance on exact artifact",
       "explicit owner approval",
       "consumer-specific promotion and rollback evidence at active heads",
-      "confirm remaining private historical dependencies before full private repository retirement"
+      "technical retirement of private historical branch workflows; repository-level setting unavailable in current connector"
     ]
   },
   "adoption_plan": "docs/roadmap/OPSIS-UI-ADOPTION-PLAN.json",
   "verifier": {
     "path": "tools/roadmap/verify-unified-adoption.py",
-    "commit": "425d6ef6207bb0adc9e1f67d2e1713244ee5c9e0",
-    "git_blob": "9563a6d8a531f7e59821399836cfd840f16692ae",
+    "commit": "92ec371bdf81be7dec5254e9ade8958e7c066720",
+    "git_blob": "9ef239449ea617ac407836037bb3ea42c207ae70",
     "local_tests": {
       "passed": 9,
       "failed": 0,
       "scope": "real archive validation; four negative archive/lock tests; four synthetic consumer checkout tests, not actual application builds"
+    },
+    "wpf_extension_tests": {
+      "passed": 6,
+      "failed": 0,
+      "scope": "actual archive pair plus five negative tests; local fixture initially lacked wpf_abi, corrected to actual central lock schema"
     }
   }
 }

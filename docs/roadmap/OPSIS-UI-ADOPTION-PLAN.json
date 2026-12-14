@@ -28,7 +28,19 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "After approval, coordinate host and plugin hash/version pins atomically; use exact tested core; preserve optional Composition source mode and check native companions, load context, host/plugin and installer. Do not equate older host smoke with current 3800 acceptance."
+      "next_action": "After approval, coordinate host and plugin hash/version pins atomically; use exact tested core; preserve optional Composition source mode and check native companions, load context, host/plugin and installer. Do not equate older host smoke with current 3800 acceptance.",
+      "remote_baseline": {
+        "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
+          "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
+          "byte_read_source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+          "bytes": 240640,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      }
     },
     {
       "id": "Opsis@develop/3.6.0.3750",
@@ -40,6 +52,10 @@
           "path": "lib/Opsis.UI.dll",
           "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
           "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc"
+        },
+        {
+          "path": "Opsis.csproj",
+          "git_blob": "66a8c76f4e0323215fbfc844b958d72ef1e6d89b"
         }
       ],
       "candidate_members": [
@@ -49,7 +65,19 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "After approval, coordinate host and plugin hash/version pins atomically; use exact tested core; preserve optional Composition source mode and check native companions, load context, host/plugin and installer. Do not equate older host smoke with current 3800 acceptance."
+      "next_action": "After approval, coordinate host and plugin hash/version pins atomically; use exact tested core; preserve optional Composition source mode and check native companions, load context, host/plugin and installer. Do not equate older host smoke with current 3800 acceptance.",
+      "remote_baseline": {
+        "source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
+          "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc",
+          "byte_read_source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+          "bytes": 240640,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      }
     },
     {
       "id": "OpsisMediaSuite@integration/collage-advanced-a3",
@@ -65,7 +93,13 @@
       "candidate_members": [],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Token-only; no DLL repin. Preserve vendored CSS; approved public token export sync only with separate visual acceptance."
+      "next_action": "Token-only; no DLL repin. Preserve vendored CSS; approved public token export sync only with separate visual acceptance.",
+      "remote_baseline": {
+        "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+        "tree": "PASS",
+        "dll": null,
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      }
     },
     {
       "id": "OpsisNewsCrawler@main",
@@ -88,18 +122,41 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "After approved host promotion, coordinate same shared WinForms DLL and SHA/version pins for hosted and standalone modes; update parity gates and verify exact host/plugin ABI before deployment. Preserve older compatible release."
+      "next_action": "After approved host promotion, coordinate same shared WinForms DLL and SHA/version pins for hosted and standalone modes; update parity gates and verify exact host/plugin ABI before deployment. Preserve older compatible release.",
+      "remote_baseline": {
+        "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "73348d684f16f508402cd488f56e71f5779a9e33e325a2518b7924d647231095",
+          "git_blob": "f29fad8de13bcf795c19b5bd747e6d68837e115e",
+          "byte_read_source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+          "bytes": 222208,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      }
     },
     {
       "id": "Kombos@master",
       "repo": "gs-applabs/Kombos",
       "branch": "master",
       "source": "4d703357ee2d1333ed7d147575bb89cc5c102257",
-      "baseline_files": [],
+      "baseline_files": [
+        {
+          "path": "Kombos.csproj",
+          "git_blob": "3c9f67505d28d12a28b3b0fbf0e08e59908632a8"
+        }
+      ],
       "candidate_members": [],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Main has no shared DLL. Review and merge separately pinned WPF adoption branch only after acceptance."
+      "next_action": "Main has no shared DLL. Review and merge separately pinned WPF adoption branch only after acceptance.",
+      "remote_baseline": {
+        "source": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+        "tree": "PASS",
+        "dll": null,
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      }
     },
     {
       "id": "Kombos@integration/opsis-wpf061-net11",
@@ -115,6 +172,14 @@
         {
           "path": "libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "Kombos.csproj",
+          "git_blob": "333e33485c2e1d9ca2245f8d2c6d804c5880646b"
+        },
+        {
+          "path": "Directory.Build.targets",
+          "git_blob": "14ab975fc187f49e71e9f937e8bea9b30b291e93"
         }
       ],
       "candidate_members": [
@@ -122,7 +187,29 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate.",
+      "remote_baseline": {
+        "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     },
     {
       "id": "EnfiaPro@main",
@@ -133,12 +220,22 @@
         {
           "path": "Themes/opsis-ui6-light.xaml",
           "git_blob": "744f4c539283081e67c8b7a5dcabaefff4127d18"
+        },
+        {
+          "path": "EnfiaPro.csproj",
+          "git_blob": "335b6d9c3da69cc00241e810fe0b4dd28c8b9413"
         }
       ],
       "candidate_members": [],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Main remains token-only; no DLL insertion. Review WPF adoption branch separately after approval."
+      "next_action": "Main remains token-only; no DLL insertion. Review WPF adoption branch separately after approval.",
+      "remote_baseline": {
+        "source": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+        "tree": "PASS",
+        "dll": null,
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      }
     },
     {
       "id": "EnfiaPro@integration/opsis-wpf061-net11",
@@ -154,6 +251,14 @@
         {
           "path": "libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "EnfiaPro.csproj",
+          "git_blob": "5ec5387647ef2aebc4a183e17655de213d76534c"
+        },
+        {
+          "path": ".opsis/wpf061-candidate-lock.json",
+          "git_blob": "699cecdb578ac0710576b64da2197935a8f17b41"
         }
       ],
       "candidate_members": [
@@ -161,7 +266,29 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate.",
+      "remote_baseline": {
+        "source": "5c3310aea586c3341247d455f585e963bbcc7952",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "5c3310aea586c3341247d455f585e963bbcc7952",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia-App@main",
@@ -177,6 +304,14 @@
         {
           "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+          "git_blob": "dda3fa2f9400e1ddbb2ea6d2c9bfe92017c33056"
+        },
+        {
+          "path": ".opsis/wpf061-candidate-lock.json",
+          "git_blob": "699cecdb578ac0710576b64da2197935a8f17b41"
         }
       ],
       "candidate_members": [
@@ -184,7 +319,29 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests."
+      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests.",
+      "remote_baseline": {
+        "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia-App@integration/opsis-wpf061-net11",
@@ -200,6 +357,10 @@
         {
           "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+          "git_blob": "673bb0149cc569e5a23720077913d7db506180ea"
         }
       ],
       "candidate_members": [
@@ -207,13 +368,35 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate.",
+      "remote_baseline": {
+        "source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia@main",
       "repo": "gs-applabs/Pagkosmia-Logotechnia",
       "branch": "main",
-      "source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+      "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
       "baseline_files": [
         {
           "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
@@ -223,6 +406,14 @@
         {
           "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+          "git_blob": "93867ded92a26c3dd54a2c1c868b47c712d59ca9"
+        },
+        {
+          "path": ".opsis/wpf061-candidate-lock.json",
+          "git_blob": "b998ccfddbab8b3fc4bc334c309c75842d9d7bb8"
         }
       ],
       "candidate_members": [
@@ -230,7 +421,30 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests."
+      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests.",
+      "previous_source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+      "remote_baseline": {
+        "source": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia@integration/opsis-wpf061-net11",
@@ -246,6 +460,14 @@
         {
           "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+          "git_blob": "b2b9cd108a95697272642e224e6ac31b0e681d7a"
+        },
+        {
+          "path": ".opsis/wpf061-candidate-lock.json",
+          "git_blob": "699cecdb578ac0710576b64da2197935a8f17b41"
         }
       ],
       "candidate_members": [
@@ -253,13 +475,35 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate.",
+      "remote_baseline": {
+        "source": "cbe9685852bfdb9491cc46a4ee832f600075049e",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "cbe9685852bfdb9491cc46a4ee832f600075049e",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     },
     {
       "id": "HELLENIKA@main",
       "repo": "gs-applabs/HELLENIKA",
       "branch": "main",
-      "source": "7210ab22496892a8a0f36139de2450a7bce26c75",
+      "source": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
       "baseline_files": [
         {
           "path": "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
@@ -269,6 +513,10 @@
         {
           "path": "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
+          "git_blob": "efcf326aa3cf746fc517a30fefb265094610dfa8"
         }
       ],
       "candidate_members": [
@@ -276,7 +524,30 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests."
+      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests.",
+      "previous_source": "7210ab22496892a8a0f36139de2450a7bce26c75",
+      "remote_baseline": {
+        "source": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "7210ab22496892a8a0f36139de2450a7bce26c75",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     },
     {
       "id": "HELLENIKA@integration/opsis-wpf061-net11",
@@ -292,6 +563,10 @@
         {
           "path": "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
           "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
+          "git_blob": "813b6111c370cb5f9f77f23eb2242f40b058aa92"
         }
       ],
       "candidate_members": [
@@ -299,7 +574,29 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate.",
+      "remote_baseline": {
+        "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
+          "bytes": 40960,
+          "verified": "PASS; same Git blob at current reviewed source"
+        },
+        "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     }
   ],
   "excluded": {
@@ -329,5 +626,16 @@
     "actual current consumer clean checkout and baseline match",
     "affected consumer-specific build/runtime/publish tests"
   ],
-  "note": "No automatic changes or new CI. Target hashes derive from verified actual archive; baseline hashes reflect inspected source. HEAD changes require fresh review. Historical producer CI retained; no private artifact used for new adoption."
+  "note": "No automatic changes or new CI. Target hashes derive from verified actual archive; baseline hashes reflect inspected source. HEAD changes require fresh review. Historical producer CI retained; no private artifact used for new adoption.",
+  "remote_baseline_verification": {
+    "rows": 14,
+    "matched": 14,
+    "binary_rows": 11,
+    "byte_verified": 11,
+    "refreshed_heads": {
+      "Pagkosmia-Logotechnia@main": "13cbb661c48fb27a749d9c4f080f777ceee98947",
+      "HELLENIKA@main": "f88c1ade7e7dd5d76f021c786a5f145c851ae519"
+    },
+    "receipt_scope": "Exact Git trees and actual bytes for prior locked revisions; identical binary blobs at refreshed heads. No build or local checkout."
+  }
 }
