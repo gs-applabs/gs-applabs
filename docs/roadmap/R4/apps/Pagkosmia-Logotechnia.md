@@ -1,4 +1,4 @@
-# Παγκόσμια Λογοτεχνία — private + public projection
+# Παγκόσμια Λογοτεχνία — canonical public repository
 
 Verified 3/21 (14.29%), implemented additional 0, unassessed 18.
 
@@ -12,8 +12,8 @@ P0 recover exact permitted R260 paired archive or verified text-only replay with
 At least five approved interior illustrations/book where required, cover/back cover, consistent recurring characters (Holmes/Lupin), distinct meaningful scenes/engraving, exact paragraph links; don't regenerate approved art.
 
 ## Source refs
-- gs-applabs/Pagkosmia-Logotechnia · main · https://github.com/gs-applabs/Pagkosmia-Logotechnia/commit/5c1339302729aa42b7d9bd546967606fdb12c0d6 · private canonical corpus/code
-- gs-applabs/Pagkosmia-Logotechnia-App · main · https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c23e276d8340ed2c708806839d36cc21feddb997 · allowlisted public code
+- gs-applabs/Pagkosmia-Logotechnia · main · https://github.com/gs-applabs/Pagkosmia-Logotechnia/commit/5c1339302729aa42b7d9bd546967606fdb12c0d6 · legacy migration source only
+- gs-applabs/Pagkosmia-Logotechnia-App · main · https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c23e276d8340ed2c708806839d36cc21feddb997 · canonical public application source
 - Local roadmap: private: data/editorial-certification/E003-adaptive-status.json
 - Local roadmap: private: docs/HANDOFF-EL.md
 
@@ -83,3 +83,159 @@ Dependencies: GS2-L05, GS2-U07; original acceptance not fully certified.
 | GS3-L12.3 | unassessed | Verify production package and export identity |
 
 Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).
+
+
+## 15/12/2026 — R376 consolidation and per-work editorial and visual backlog
+
+**Canonical active repository:** [Pagkosmia-Logotechnia-App](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App); former private repository is migration evidence only. Public main inspected at `79d80c1de709ddac3ec5f1167e7925894363f307`; public migration branch now `d0cf82caef66f7384bbe0b7aa48803c9005bcdee`. [PR #4](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/pull/4) remains open, not production release. The PR reported mergeable, but actual corpus/rights gates remain open.
+
+### Text and certification
+
+| Metric | Recorded | Qualification |
+|---|---:|---|
+| R260 original paired-target rows | 128,919 | 117 work files / 120 catalogue entries |
+| R260 Greek aligned | 118,564 (91.97%) | Pinned historical count; actual bytes not reread |
+| R261–R376 recovery | 10,355 rows / 116 packets | 116/116 public migration branch Git blobs match current legacy main exactly; no duplicate recovery credit |
+| R376 draft target | 128,919/128,919 (100%) | Target plus staged drafts, **not** actual canonical replay |
+| R376 readable 813 | 5,758/5,758 reported | Candidate file exists, 2,503,709 bytes, Git blob cb67a8ddc869d9715c62a09cd1dfbfef5e28567c; prior verification report only |
+| E003 reviewed | 10,355/128,919 (8.03%) | Snapshot-bound evidence, 2,185 corrections, 118,564 provisionally remaining |
+| E003 S29 | 18 historical pairs, 9 changes, 2 headings held | [Actual review commit d0cf82c](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/d0cf82caef66f7384bbe0b7aa48803c9005bcdee); source and Greek SHA256 recomputed, nonoverlap with 356 unique prior public candidate IDs checked, readback matched. Zero canonical rows credited. |
+| Real application / independent editorial acceptance | open | Full R260 text or data ZIP bytes, exact replay, review, rights and readback required; no public releases observed. |
+
+Public CI [49393735019](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49393735019): exact WPF and editorial-contracts succeeded, windows-build failed at synthetic contracts/build/reader/print/TOC/A5/export/install step. Previous public migration CI 49272905797 passed, not real corpus. No new operational criterion credit: 3/21 (14.29%).
+
+### Per-work artwork, cover illustration and two-paragraph summaries
+
+Inventory from public migration branch visual manifest, R260 pinned file hashes, pass30 work inventory and illustration manifests 32–40. **Not** visual approval or installed corpus audit. Base R260 historical counts: 96/120 catalogue entries with covers and 4/120 with back images; 36 with two introductory paragraphs was reported at R74, not current R260. 117 individual work files are listed below. Series/group cover assignments for cases cannot be reconstructed without the catalogue. Three catalogue-only entries require separate actual catalogue inspection. No title is claimed missing just because no candidate exists.
+
+- Cover illustration/front: 11 original candidate records, 0 paths present in public migration tree and 0 in legacy tree. Later variants for eight Lupin works in passes 32–39 are marked separately; compare and approve rather than regenerate.
+- Back: 113 candidate records, 113 paths present in public migration tree and 113 in legacy. 4 exact R260 back-cover paths mapped.
+- Summaries: 113/117 have staged two nonempty paragraphs; all require canonical reading and actual placement verification. Four with no candidate in this manifest need R260 check before writing.
+- Interiors: pass30 25 files / 24 distinct candidate scenes; later manifests 34–40 record sets of five for nine works, not added to pass30 as unique. Existing approved counts and overlap remain unknown. Target five approved anchored narrative scenes per work where required. Do not subtract candidate counts from final deficits.
+
+Table notation: front/back candidate columns P/L denote exact original manifest candidate path present in public migration/legacy Git tree, dash means path not found. Later variant means a separate manifest entry, not verified binary transfer. Base = exact conventional path present in R260 pinned manifest, not verified per-book assignment. “—” means no matching record, not proof of absence. Interior = pass30 recorded distinct scene candidates + later five-scene set where present (not additive). All rows pending final A5/placement/rights acceptance. No public binary transfer performed here.
+
+| Work ID | Base front | Front illustration candidates | Base back | Back candidates | Two-paragraph synopsis | Interior candidate scenes | Final review |
+|---|---|---|---|---|---|---|---|
+| `cases/3gab.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/3gar.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/3stu.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/abbe.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/bery.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/blac.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/blan.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/blue.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/bosc.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/bruc.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/card.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/chas.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/copp.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/cree.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/croo.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/danc.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/devi.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/dyin.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/empt.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/engr.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/fina.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/five.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/glor.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/gold.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/gree.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 2 | pending |
+| `cases/houn.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/iden.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/illu.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/lady.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/last.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/lion.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/maza.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/miss.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/musg.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/nava.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/nobl.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/norw.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/prio.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/redc.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/redh.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/reig.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/resi.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/reti.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/scan.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/seco.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/shos.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/sign.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/silv.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `cases/sixn.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/soli.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/spec.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/stoc.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/stud.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/suss.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/thor.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/twis.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/vall.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/veil.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/wist.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `cases/yell.json` | catalogue check | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `classics/chesterton-blue-cross-opening.json` | R260 path | — | R260 path | — | check R260 / write if absent | 1 | pending |
+| `classics/chesterton-chalk.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `classics/dumas-musketeers-opening.json` | R260 path | — | R260 path | — | check R260 / write if absent | 0 | pending |
+| `classics/dumas-three-musketeers-preface.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `classics/kafka-before-law.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `classics/kafka-metamorphosis-opening.json` | R260 path | — | R260 path | — | check R260 / write if absent | 0 | pending |
+| `classics/wells-beautiful-suit.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `classics/wells-time-machine-opening.json` | R260 path | — | R260 path | — | check R260 / write if absent | 0 | pending |
+| `hugo/bug-jargal.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/claude-gueux.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/dernier-jour.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/han-islande.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/homme-rit.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/miserables-1.json` | R260 path | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `hugo/miserables-2.json` | R260 path | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `hugo/miserables-3.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/miserables-4.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/miserables-5.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/notre-dame.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/quatrevingt.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `hugo/travailleurs.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/813.json` | not located | — | — | P/L | 2 staged paragraphs | 3 | pending |
+| `lupin/aiguille.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `lupin/aventure.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/barnett.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `lupin/barre.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `lupin/bique.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/bouchon.json` | not located | — | — | P/L | 2 staged paragraphs | 1 + later set of 5 | pending |
+| `lupin/cabochon.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/cercueils.json` | not located | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `lupin/comtesse.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `lupin/confidences.json` | not located | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/demeure.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `lupin/dents.json` | not located | — | — | P/L | 2 staged paragraphs | 5 | pending |
+| `lupin/eclat.json` | not located | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/femme.json` | not located | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/gentleman.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/horloge.json` | not located | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/milliards.json` | not located | –/– | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/pardessus.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/retour.json` | not located | –/– | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/sholmes.json` | not located | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `lupin/theatre.json` | not located | –/– | — | P/L | 2 staged paragraphs | 0 | pending |
+| `lupin/triangle.json` | not located | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `lupin/vengeance.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `lupin/victor.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `lupin/yeux.json` | not located | –/– + later variant | — | P/L | 2 staged paragraphs | 0 + later set of 5 | pending |
+| `verne/archipel-en-feu.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `verne/autour-de-la-lune.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `verne/bounty.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `verne/centre-de-la-terre.json` | R260 path | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `verne/chateau-des-carpathes.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `verne/cinq-semaines.json` | R260 path | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `verne/de-la-terre-a-la-lune.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `verne/frritt-flacc.json` | R260 path | — | — | P/L | 2 staged paragraphs | 0 | pending |
+| `verne/tour-du-monde.json` | R260 path | — | — | P/L | 2 staged paragraphs | 1 | pending |
+| `verne/vingt-mille-lieues.json` | R260 path | — | — | P/L | 2 staged paragraphs | 3 | pending |
+
+### Closure order
+1. Preserve all exact public recovery packets and the 813 candidate. Retrieve hash-pinned R260 text ZIP (24,843,460 bytes, SHA256 95f8c9ba1c6e2c15f86b70544c8aba87c29ce949454ee4f07974f50ef10f12f7); full archive (322,818,484 bytes) required for artwork and installer. Do not fabricate archive bytes or merge/publish unapproved assets. Use existing replay tool, rights manifest and independent readback gates.
+2. Reconcile R376 by work/block/source hash, apply only matching reviewed edits, compare actual 117 work files; account for Greek-only/historical records. Then finish literary review of each work; no duplicate credit for already staged translation drafts.
+3. For each listed work, verify original cover association and two-paragraph summary; approve or replace only genuinely missing or inadequate designs; link interior scenes to exact text anchors and preserve character canon. Then A5/export/installer and real corpus acceptance. Do not retire migration source before verified backup and approved transfer.
