@@ -202,5 +202,68 @@
     "Pagkosmia-Logotechnia 5c13393",
     "Pagkosmia-Logotechnia-App c23e276"
   ],
-  "caveats": "KOMBO/Media PASS06 now success; HELLENIKA 5/6 on 001d533b; PGK private logs unavailable; no blanket certification."
+  "caveats": "KOMBO/Media PASS06 now success; HELLENIKA 5/6 on 001d533b; PGK private logs unavailable; no blanket certification.",
+  "sync01": [
+    {
+      "repo": "Opsis",
+      "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+      "run": 49280108844,
+      "conclusion": "success",
+      "scope": "core foundation development"
+    },
+    {
+      "repo": "Opsis",
+      "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+      "run": 49280108760,
+      "conclusion": "success",
+      "scope": "actual installer upgrade workflow"
+    },
+    {
+      "repo": "Opsis",
+      "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+      "run": 49280108788,
+      "conclusion": "success",
+      "scope": "RC plugin compatibility"
+    },
+    {
+      "repo": "EnfiaPro",
+      "sha": "2539913e864d3ff4449faeb326574d5fe31b0d64",
+      "run": 49268227119,
+      "conclusion": "success",
+      "scope": "prior installer CI; not latest 0a45359"
+    },
+    {
+      "repo": "GearWin",
+      "sha": "c3546028f36866a230d1fcb073ee5c516fb6db84",
+      "run": 49267863555,
+      "conclusion": "failure",
+      "scope": "focused regression and Windows 2022 native sweep failed; exact WPF candidate step and Windows 2025 matrix succeeded; later source not certified",
+      "jobs": [
+        151578190132,
+        151578190821,
+        151578190822
+      ]
+    },
+    {
+      "repo": "Kombos",
+      "sha": "5853141beec77cad53aab16e40668488d9f5b446",
+      "run": 49275571390,
+      "conclusion": "success",
+      "scope": "existing Windows build/tests"
+    },
+    {
+      "repo": "OpsisMediaSuite",
+      "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "run": 49275509158,
+      "conclusion": "success",
+      "scope": "existing CI"
+    },
+    {
+      "repo": "OpsisMediaSuite",
+      "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "run": 49275509209,
+      "conclusion": "success",
+      "scope": "existing plugin contract CI"
+    }
+  ]
 }

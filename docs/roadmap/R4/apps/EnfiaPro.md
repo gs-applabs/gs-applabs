@@ -5,6 +5,9 @@ Verified 9/24 (37.50%), implemented additional 0, unassessed 15.
 ## Existing / evidence
 Roadmap reports 3.1.0/.NET11, rules 2026.64, 863 historical tests. Exact 0a45359 full-field E9 comparison duplicate-key/taxpayer mismatch guard; 526b69 malformed/nonfinite numbers rejected. Source-only, not legal certification.
 
+## SYNC01
+Prior exact installer workflow 49268227119 passed at 2539913. Latest 0a45359 local E9 changes remain untested on their exact SHA; no false transfer.
+
 ## Remaining Claude nonvisual
 Official FEK/AADE hashes/dates/dedup/parse/diff, effective-date versioned rules, draft human/legal review/manifest server D4/D5 and rollback. Historical pre-1.6.1979 inheritance/gifts missing source, 1978–87 agricultural amendments/category Δ, exemptions/extensions; only verified official rules. E9 B3 historical forms ≤2022, B6 administrative/commercial data, B8 KAEK geometry vs value, anonymized actual assessment/golden cases, proofread, offline provenance/security/backup. Independent legal approval and exact current WPF/functional acceptance before installer.
 

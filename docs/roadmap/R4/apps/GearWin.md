@@ -5,8 +5,11 @@ Verified 8/18 (44.44%), implemented additional 1, unassessed 9.
 ## Existing / evidence
 PASS28 roadmap 2c8435d and source 9660e79 documented status producers, exact startup recovery/per-game journal, updater fresh final admission, exact public WPF QA candidate verified offline; no 7.5 compile. UI-VIVE 03/06 2c392e8 includes 59-entry resource contract, per-build admission and reviewed user-store/external process boundary, source only. Master 7cf0813 records 7.1.0.3; prior 1971/1971 WPF tests older 7.1 scope. Historical R2 43/56=76.79%; expanded 43/98=43.88%; 3/6 sessions not completion.
 
+## SYNC01 source ancestry
+CLOSURE23 recovery kit cancellation is also already included (+3/0). No duplicate implementation or criterion credit.
+
 ## Remaining Claude nonvisual
-P0 reconcile divergent PASS28 and UI-VIVE, source vs report; source/patch/file ownership audit. Finish GW73-02-07 StatusService producers, GW73-05-06 protected recovery/legacy states, GW73-06-07 updater, exact WPF admission, ViVeTool build compatibility and explicit consent/recovery. SU01–12 WinGet COM/CLI, Store/WUA, device IDs/ranking, retries, health/security, history/batches/OEM. Windows/Linux migration, gaming libraries/mods/patch/texture backups/dedup/offline. 92-item 7.1 historic separate from 56/98. Exact final build/native privilege/rollback/Win11 physical then installer.
+P0 reconcile divergent report against current code; exact PASS28 source 9660e79 is already ancestor of 2c392e8 (+30/0). No replay or blind merge. Prior 49267863555 focused/Windows 2022 failed; candidate WPF step and Windows 2025 succeeded. Inspect actual remaining issues. Finish GW73-02-07 StatusService producers, GW73-05-06 protected recovery/legacy states, GW73-06-07 updater, exact WPF admission, ViVeTool build compatibility and explicit consent/recovery. SU01–12 WinGet COM/CLI, Store/WUA, device IDs/ranking, retries, health/security, history/batches/OEM. Windows/Linux migration, gaming libraries/mods/patch/texture backups/dedup/offline. 92-item 7.1 historic separate from 56/98. Exact final build/native privilege/rollback/Win11 physical then installer.
 
 ## ChatGPT exclusively
 Photorealistic motherboard compartment aura, icons, skins Light/Dark, adaptive dashboard, Security Center, update cards, gaming covers, hardware data-driven presentation, DPI/accessibility.

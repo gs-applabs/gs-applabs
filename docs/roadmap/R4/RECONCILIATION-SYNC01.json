@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-14",
+  "revision": "R4-SYNC01",
+  "baseCoordinationCommit": "ee9b63e66ac2e930a639050b4608c402a1d8cf09",
+  "scope": "Exact source ancestry, repository head snapshots and selected GitHub Actions run metadata; no new tests or product source edits.",
+  "ancestry": [
+    {
+      "repo": "Opsis",
+      "base": "f432b63bf497da802c0df1ebe8ac5a357bde1758",
+      "head": "b183c1782784a8d1f71614f1470e570a8652c974",
+      "ahead": 1,
+      "behind": 0,
+      "files": 15,
+      "status": "already integrated"
+    },
+    {
+      "repo": "GearWin",
+      "base": "9660e79eed7cebb6dae8435f759bc00b6d0fbf88",
+      "head": "2c392e85d7919bb64eef4055280e1f3832b04c65",
+      "ahead": 30,
+      "behind": 0,
+      "files": 60,
+      "status": "PASS28 source already integrated; do NOT cherry-pick or repeat it"
+    },
+    {
+      "repo": "GearWin",
+      "base": "942179193ed046066f1f2f67abdc5ff0c4a3061c",
+      "head": "2c392e85d7919bb64eef4055280e1f3832b04c65",
+      "ahead": 3,
+      "behind": 0,
+      "files": 9,
+      "status": "CLOSURE23 recovery export already integrated"
+    },
+    {
+      "repo": "HELLENIKA",
+      "base": "2814939d8e522f94d7ab10f23735424297f4729f",
+      "head": "f97e13b8106e1e3561aeee8bd1c14cce25b476c6",
+      "ahead": 24,
+      "behind": 0,
+      "filesReturned": 300,
+      "status": "profile export already integrated; diff listing capped, editorial completeness not established"
+    },
+    {
+      "repo": "OpsisMediaSuite",
+      "base": "074d875e5e4c5eac7ea314c6b113e0191086513c",
+      "head": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "ahead": 413,
+      "behind": 2,
+      "files": 210,
+      "mergeBase": "89b717245ac00768e2c3f6a05b9cfc10d16ca6d5",
+      "status": "diverged; reconcile missing backports by patch and semantics, never bulk merge"
+    }
+  ],
+  "runs": [
+    {
+      "repo": "Opsis",
+      "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+      "run": 49280108844,
+      "conclusion": "success",
+      "scope": "core foundation development"
+    },
+    {
+      "repo": "Opsis",
+      "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+      "run": 49280108760,
+      "conclusion": "success",
+      "scope": "actual installer upgrade workflow"
+    },
+    {
+      "repo": "Opsis",
+      "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+      "run": 49280108788,
+      "conclusion": "success",
+      "scope": "RC plugin compatibility"
+    },
+    {
+      "repo": "EnfiaPro",
+      "sha": "2539913e864d3ff4449faeb326574d5fe31b0d64",
+      "run": 49268227119,
+      "conclusion": "success",
+      "scope": "prior installer CI; not latest 0a45359"
+    },
+    {
+      "repo": "GearWin",
+      "sha": "c3546028f36866a230d1fcb073ee5c516fb6db84",
+      "run": 49267863555,
+      "conclusion": "failure",
+      "scope": "focused regression and Windows 2022 native sweep failed; exact WPF candidate step and Windows 2025 matrix succeeded; later source not certified",
+      "jobs": [
+        151578190132,
+        151578190821,
+        151578190822
+      ]
+    },
+    {
+      "repo": "Kombos",
+      "sha": "5853141beec77cad53aab16e40668488d9f5b446",
+      "run": 49275571390,
+      "conclusion": "success",
+      "scope": "existing Windows build/tests"
+    },
+    {
+      "repo": "OpsisMediaSuite",
+      "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "run": 49275509158,
+      "conclusion": "success",
+      "scope": "existing CI"
+    },
+    {
+      "repo": "OpsisMediaSuite",
+      "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+      "run": 49275509209,
+      "conclusion": "success",
+      "scope": "existing plugin contract CI"
+    }
+  ],
+  "wallpaper": {
+    "repo": "Opsis",
+    "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+    "coreCityCount": 50,
+    "scope": "49 new European procedural city scenes + existing Athens; no add-on required for core city scenes. Optional photo overrides are separate. Do not recreate city registry.",
+    "sourcePaths": [
+      "src/Widgets/EuropeanPhotoCatalog.cs",
+      "src/Widgets/wallpaper/scenes/europe.json",
+      "tests/WeatherEurope.test.cjs",
+      "addons/opsis-100/authoring/NEXT-INSTALLER-INVENTORY.json"
+    ],
+    "blocked": "Approved binary assets for historical R6/seasonal/Christmas/Volos/Mechanical Time not accessible per inventory; exact 1.4.6 migration remains unverified. ChatGPT exclusively recovers/creates artwork; Claude integrates approved exact assets only."
+  },
+  "credit": [],
+  "limitations": "No new criteria credited; original scope, full-chat export, source semantic audit and actual physical/visual/legal/editorial acceptance are incomplete. Branch ancestry proves inclusion, not correctness of every later change. Historical tests not recertified on unrelated latest refs."
+}

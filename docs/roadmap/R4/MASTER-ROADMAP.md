@@ -20,8 +20,16 @@
 | Archived MediaPlayerPro | 0/3 (0.00%) | 0/3 (0.00%) | 3 | [Open](apps/OpsisMediaPlayerPro.md) |
 | Educational reference | 0/3 (0.00%) | 0/3 (0.00%) | 3 | [Open](apps/educational.md) |
 
+## SYNC01 — current exact evidence, 14/12/2026
+
+- OPSIS 3800 [b183c178](https://github.com/gs-applabs/Opsis/commit/b183c1782784a8d1f71614f1470e570a8652c974): 49 European capitals plus Athens in core; three exact workflow passes (49280108844, 49280108760, 49280108788). Prior code included; no new criterion credit. Missing approved wallpaper add-on assets remain ChatGPT scope.
+- GearWin [2c392e8](https://github.com/gs-applabs/GearWin/commit/2c392e85d7919bb64eef4055280e1f3832b04c65): PASS28 source 9660e79 is already an ancestor (+30/0). Reconcile divergent report, not replay implementation; prior focused/Windows 2022 failed, WPF candidate step passed.
+- HELLENIKA [f97e13b](https://github.com/gs-applabs/HELLENIKA/commit/f97e13b8106e1e3561aeee8bd1c14cce25b476c6): 24 later commits include earlier reader snapshot. Editorial inventory separately scoped.
+- Media Suite and KOMBO latest CI metadata verified; ENFIA prior installer CI success not transferred to new HEAD.
+- See [exact reconciliation](RECONCILIATION-SYNC01.json). All 104 IDs, 312 criteria and existing evidence retained.
+
 ## Execution sequence
-1. Reconcile all relevant live branches/PRs and known historical tasks, P0 HELLENIKA staging error and PGK corpus/log access; GearWin divergence, Media branch split. Recover immutable original requirements.
+1. Reconcile all relevant live branches/PRs and known historical tasks, P0 HELLENIKA staging error and PGK corpus/log access; GearWin report/source reconciliation (PASS28 source already included), Media branch split. Recover immutable original requirements.
 2. Implement all nonvisual feature groups in existing owners. ChatGPT exclusively all UI/UX, graphics, wallpapers and art; disjoint file scopes only.
 3. Consolidated exact functional CI, actual native and physical gates; independent content/legal/rights review. Do not equate synthetic/VM with actual hardware.
 4. Installers and approved distribution only after full functionality/visual acceptance.

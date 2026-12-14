@@ -37,3 +37,6 @@ At least five approved interior illustrations/book where required, cover/back co
 
 ## GS App Labs / distribution
 Central website identity, icons, screenshots, logos/intros and visual catalog design.
+
+## SYNC01 — OPSIS Weather and wallpaper assets
+The 50-capital core catalog (49 new cities plus Athens) exists at b183c178. Do not regenerate or duplicate it. Recover exact previously approved R6 and seasonal/Christmas/Volos/Mechanical Time binaries from authorized sources; inspect the inventory at addons/opsis-100/authoring/NEXT-INSTALLER-INVENTORY.json. Optional photorealistic assets, cinematic scene quality, previews, approved UI and final user review remain exclusively ChatGPT. Claude may integrate approved bytes and test the existing contract only.

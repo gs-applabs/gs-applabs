@@ -1,6 +1,6 @@
 # Mandatory Claude Code R4 handoff
 
-Read START-HERE.md, MASTER-ROADMAP.md, TASKS.json, relevant apps/*.md, REPOSITORY-LOCK.json, CI-EVIDENCE.json, SYNC-PROTOCOL.md and QA-GATES.md. App-specific roadmaps remain detailed implementation requirements; do not restart completed passes. The 104 IDs and 312 operational criteria are the single coordination index.
+Read RECONCILIATION-SYNC01.json, START-HERE.md, MASTER-ROADMAP.md, TASKS.json, relevant apps/*.md, REPOSITORY-LOCK.json, CI-EVIDENCE.json, SYNC-PROTOCOL.md and QA-GATES.md. App-specific roadmaps remain detailed implementation requirements; do not restart completed passes. The 104 IDs and 312 operational criteria are the single coordination index.
 
 Claude owns only nonvisual source implementation, logic/backend/algorithms/security/IPC/performance, translations/philology/summaries, functional and native testing, final installers and distribution. ChatGPT exclusively owns every UI/UX change, layout/appearance, theme, skin, icon/logo, graphics, wallpapers, cinematic/visual rendering, intro/splash and artwork/cover/illustrations. Claude may test existing visuals, report defects, implement independent nonvisual contracts, and integrate exact already approved assets without modifying them. Do not alter visual XAML/WinForms designer/CSS/renderer/graphics files or visual properties; if inseparable from a functional fix, hand off with exact scope rather than edit. Do not bypass visual acceptance to make tests pass.
 

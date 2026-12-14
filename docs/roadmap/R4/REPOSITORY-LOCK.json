@@ -15,7 +15,7 @@
     {
       "repo": "gs-applabs/Opsis",
       "branch": "develop/3.6.0.3800",
-      "sha": "f432b63bf497da802c0df1ebe8ac5a357bde1758",
+      "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
       "scope": "active"
     },
     {
@@ -147,7 +147,7 @@
     {
       "repo": "gs-applabs/gs-applabs",
       "branch": "main",
-      "sha": "c6e58c8b79c33660a934657e234def5103a70b46",
+      "sha": "ee9b63e66ac2e930a639050b4608c402a1d8cf09",
       "scope": "coordination"
     },
     {
@@ -204,5 +204,57 @@
       "mergeBase": "09a24bfffee050272f96ab037b6b111c1e90bb1d"
     }
   ],
-  "policy": "Snapshot only, not a permission or distributed lock. Refresh refs and reconcile open PRs/patch IDs before work. Never blind merge."
+  "policy": "Snapshot only, not a permission or distributed lock. Refresh refs and reconcile open PRs/patch IDs before work. Never blind merge.",
+  "sync01": {
+    "sourceSnapshot": "ee9b63e66ac2e930a639050b4608c402a1d8cf09",
+    "ancestry": [
+      {
+        "repo": "Opsis",
+        "base": "f432b63bf497da802c0df1ebe8ac5a357bde1758",
+        "head": "b183c1782784a8d1f71614f1470e570a8652c974",
+        "ahead": 1,
+        "behind": 0,
+        "files": 15,
+        "status": "already integrated"
+      },
+      {
+        "repo": "GearWin",
+        "base": "9660e79eed7cebb6dae8435f759bc00b6d0fbf88",
+        "head": "2c392e85d7919bb64eef4055280e1f3832b04c65",
+        "ahead": 30,
+        "behind": 0,
+        "files": 60,
+        "status": "PASS28 source already integrated; do NOT cherry-pick or repeat it"
+      },
+      {
+        "repo": "GearWin",
+        "base": "942179193ed046066f1f2f67abdc5ff0c4a3061c",
+        "head": "2c392e85d7919bb64eef4055280e1f3832b04c65",
+        "ahead": 3,
+        "behind": 0,
+        "files": 9,
+        "status": "CLOSURE23 recovery export already integrated"
+      },
+      {
+        "repo": "HELLENIKA",
+        "base": "2814939d8e522f94d7ab10f23735424297f4729f",
+        "head": "f97e13b8106e1e3561aeee8bd1c14cce25b476c6",
+        "ahead": 24,
+        "behind": 0,
+        "filesReturned": 300,
+        "status": "profile export already integrated; diff listing capped, editorial completeness not established"
+      },
+      {
+        "repo": "OpsisMediaSuite",
+        "base": "074d875e5e4c5eac7ea314c6b113e0191086513c",
+        "head": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+        "ahead": 413,
+        "behind": 2,
+        "files": 210,
+        "mergeBase": "89b717245ac00768e2c3f6a05b9cfc10d16ca6d5",
+        "status": "diverged; reconcile missing backports by patch and semantics, never bulk merge"
+      }
+    ],
+    "scope": "Observed active refs at sync; refresh at execution. No new lock service deployed."
+  }
 }

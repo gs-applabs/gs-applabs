@@ -5,6 +5,9 @@ Verified 5/18 (27.78%), implemented additional 0, unassessed 13.
 ## Existing / evidence
 Actual P853 f97e13b/001d533b inventory 4,067 works, 735,090 sections: EL 51,705 (7.0338%), EN 51,349 (6.9854%), 1,246 bilingual coverage-complete works; 1,479 two-paragraph synopses, 0 individually rendered-certified. Aristotle EL 5754/5754, EN 3291/5754=57.195%; translated subset 59,928 EL86.2785% EN85.6845% not global. Cleostratus BDQ03 9 EN integrated coverage; Hesiod 90/123 EL,82/123 EN, 8 EN staged (no runtime credit), 24/28 excerpts, 25–27 illegible. EP06 six corrections + nine synopses, 5/6 CI. SHORT-042 historical manual residual 131 without draft; not all SHORTS.
 
+## SYNC01
+Current f97e13b includes earlier 2814939 profile snapshot (+24/0). Preserve parallel editorial changes; no duplicate implementation. Compare listing capped at 300 files, not a full semantic audit.
+
 ## Remaining Claude nonvisual
 P0 actual 49275746319 job151610603462 CS1566 missing data/english-overlays/index.json in isolated stage; include immutable allowlisted index/packages with strict hashes, no weakened check. Reconcile latest canonical passage/source IDs and prior corrections, Hesiod HES-03 integrate eight validated EN refs and complete witness mapping, Cleostratus BDQ04, Herodotus/Thucydides/SHORTS, full works and independent philology. Global 683,385 EL/683,741 EN missing; 2,588 missing summaries. Reader notes/search/offline/print/export, exact actual corpus and per-work certification; no invented lacunae or duplicate overlay credit.
 

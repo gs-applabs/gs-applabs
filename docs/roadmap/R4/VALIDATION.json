@@ -14,5 +14,20 @@
   "uniqueRouteIds": 139,
   "distinctRepositories": 16,
   "originalScopeQualification": "104 prior overlay IDs compared successfully; summaries reconstructed after second retrieval failed. No original exact acceptance claim.",
-  "notCertified": "Product runtime, all original acceptance, visual, physical, legal, corpus and distribution"
+  "notCertified": "Product runtime, all original acceptance, visual, physical, legal, corpus and distribution",
+  "sync01": {
+    "priorArchiveSha256Verified": "ba714628a7606bca8888cdc907e86e85f4ad07f3c8bd8c5bb8e2e2a00c06862d",
+    "priorMembersVerified": 30,
+    "packageIds": 104,
+    "criterionIds": 312,
+    "executionRoutes": 139,
+    "counts": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    },
+    "criteriaChanged": 0,
+    "sourceAncestryChecked": true,
+    "notes": "Structural JS assertions run; original Python validator not executed; no product certification."
+  }
 }

@@ -5,8 +5,11 @@ Verified 29/87 (33.33%), implemented additional 6, unassessed 52.
 ## Existing / evidence
 3750 is ancestor of 3800 (+6/−0, 17 files), actual Claude wallpaper recovery/uninstall startup cleanup, exact public WinForms candidate, coordinated Crawler/Calendar compatibility; 8d6bc850 3/3 CI PASS. 2d3cfdc bounded wallpaper ZIP export and f432b63 defaults/reset are source-only [skip ci]. 48 module IDs, 44 declared native/4 planned or partial; not 48 certified. Lifecycle, dependency admission, updater/recovery and plugin SDK scoped evidence retained.
 
+## SYNC01 evidence
+Current [b183c178](https://github.com/gs-applabs/Opsis/commit/b183c1782784a8d1f71614f1470e570a8652c974) includes 49 European capitals in core Weather in addition to Athens, independent of add-on. Exact 3/3 workflows passed. Do not duplicate the catalog or replay CLOSURE23–24. Optional photo overrides and missing historically approved wallpaper assets are ChatGPT-only; Claude integrates approved binaries without changing artwork.
+
 ## Remaining Claude nonvisual
-Existing Start/native fallback, DeskStrip/FLOAT, Explorer tabs/toolbar/context/session, workspaces/DeskZones/DeskContainers/DeskStrip, capability admissions and recovery; verify Windhawk/Rainmeter exact requirements and existing code (transparency alone not full integration); cross-app ownership, resource budgets, Win11 native/physical. Reconcile actual Claude/3600/3.3 donor patches, retain 3.0 maintenance separately, no automatic old-branch merge. Current 3800 two skip-CI deltas not yet exact-certified. 3.6 not published.
+Existing Start/native fallback, DeskStrip/FLOAT, Explorer tabs/toolbar/context/session, workspaces/DeskZones/DeskContainers/DeskStrip, capability admissions and recovery; verify Windhawk/Rainmeter exact requirements and existing code (transparency alone not full integration); cross-app ownership, resource budgets, Win11 native/physical. Reconcile actual Claude/3600/3.3 donor patches, retain 3.0 maintenance separately, no automatic old-branch merge. Current b183c178 exact development CI 3/3 PASS; full acceptance remains open. 3.6 not published.
 
 ## ChatGPT exclusively
 Glass Spectrum canonical logo only in OPSIS intro; recover original pre-2.6 splash; Start Spectrum colors, separate Rainmeter/Windhawk frames with actual preview per tile, all 48 surfaces/skins, visualizers, wallpapers/cinematic. ChatGPT exclusively.

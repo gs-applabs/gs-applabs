@@ -6159,5 +6159,26 @@
         }
       ]
     }
-  ]
+  ],
+  "sync01": {
+    "evidenceFile": "RECONCILIATION-SYNC01.json",
+    "policy": "Already integrated source must not be reimplemented. Review precise remaining requirement, use current branch, no blanket rerun. No criterion state changes.",
+    "applicationChanges": [
+      {
+        "owner": "Opsis",
+        "sha": "b183c1782784a8d1f71614f1470e570a8652c974",
+        "scope": "Core weather cities and existing property/export changes, 3 exact CI passes; remaining visual assets distinct."
+      },
+      {
+        "owner": "GearWin",
+        "sha": "2c392e85d7919bb64eef4055280e1f3832b04c65",
+        "scope": "PASS28 source is ancestor, not a missing donor; reconcile report only."
+      },
+      {
+        "owner": "HELLENIKA",
+        "sha": "f97e13b8106e1e3561aeee8bd1c14cce25b476c6",
+        "scope": "Profile snapshot integrated; preserve new editorial work."
+      }
+    ]
+  }
 }
