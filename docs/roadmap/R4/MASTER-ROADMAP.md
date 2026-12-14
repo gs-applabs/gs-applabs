@@ -64,3 +64,15 @@ ChatGPT · partial source changes only. The Opsis application was excluded. The 
 - No workflow runs returned for these SHAs at review time. Chromium executable absent. No .NET build, Electron rendering, native Windows, screen reader, physical DPI or visual approval claimed. Remote file revisions were checked before writes. Other worktrees and full branch patch equivalence could not be verified.
 - Still open across the applicable apps: full dashboard and editor layouts, themes, icons, app-specific previews, localized and mixed-DPI review, intro and splash verification, cultural illustrations, book covers and interior artwork with provenance and per-book approval. Recover approved originals before any replacement. SoftOne and MotionDesk still lack a confirmed separate source in this handoff.
 - No operational criteria advanced. SYNC01 remains **112/312 verified (35.90%)**, **125/312 verified or implemented (40.06%)**, **187 unassessed**. R4 defines no separate denominator for visual completion.
+
+## R4 UI 02 · 14 December 2026
+
+| Repository | Branch | Before | After | Scoped change |
+|---|---|---|---|---|
+| GearWin | `feature/gearwin-7.3-ux-quick-wins` | `67c623f7fc1be6870febb2b88714336adb04e66b` | [5a4b854001501abfb47450b9d608eda9b93cb47e](https://github.com/gs-applabs/GearWin/commit/5a4b854001501abfb47450b9d608eda9b93cb47e) | Wrap health scan progress, results and score text |
+| Kombos | `master` | `7be94b156295e7431750fc74b8a40b5510825ede` | [09ffb25f33626a7bf03710ea25d07bb1720cd087](https://github.com/gs-applabs/Kombos/commit/09ffb25f33626a7bf03710ea25d07bb1720cd087) | Improve chat composition and history search spacing and labeling |
+| HELLENIKA | `main` | `cbc92c2bfc12594d9a6687a8a2bfe0e35b028b03` | [50c26016018e62c9649ad2b34bc778b6ba70a540](https://github.com/gs-applabs/HELLENIKA/commit/50c26016018e62c9649ad2b34bc778b6ba70a540) | Wrap long chapter labels and preserve keyboard text lookup |
+| Pagkosmia-Logotechnia | `main` | `bf47b0f4bfeb66fdcc8c8085fb61887580e033c4` | [922541595621e5368a82d4b9f82b47b48ee24d51](https://github.com/gs-applabs/Pagkosmia-Logotechnia/commit/922541595621e5368a82d4b9f82b47b48ee24d51) | Make section navigation shortcuts accessible and wrap reading position |
+| Pagkosmia-Logotechnia-App | `main` | `43cc7b0f42a56fd81136bc52670f76156ef7f109` | [06146f56801e96c23c6bd7eb649ac2b82108588a](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/06146f56801e96c23c6bd7eb649ac2b82108588a) | Match reader section navigation and position layout |
+
+Five XAML files parsed as XML. All five committed files matched the intended source on reread and each comparison was +1/−0 commits. Both PGK projections represent one reader change. No workflow runs returned for either UI pass at review. WPF compilation, interaction, keyboard navigation, assistive technology and DPI rendering remain unverified. No artwork or Opsis app changes. No criterion credit added (112/312 verified, 35.90%, 125/312 including implementation, 40.06%).
