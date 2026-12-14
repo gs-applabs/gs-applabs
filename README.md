@@ -2,7 +2,7 @@
 
 <p align="center"><b>Independent Windows software. Designed &amp; developed in Greece.</b><br/>Εφαρμογές Windows με έμφαση στη χρηστικότητα, την εμφάνιση και την καθημερινή παραγωγικότητα.</p>
 
-<p align="center"><a href="#applications--εφαρμογές"><b>Explore apps / Εφαρμογές</b></a> &nbsp;·&nbsp; <a href="#digital-libraries--ψηφιακές-βιβλιοθήκες"><b>Digital libraries / Βιβλιοθήκες</b></a> &nbsp;·&nbsp; <a href="#ecosystem--οικοσύστημα">Ecosystem / Οικοσύστημα</a> &nbsp;·&nbsp; <a href="assets/showcase/README.md">Media kit / Πολυμέσα</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs?tab=repositories">Repositories</a></p>
+<p align="center"><a href="#applications--εφαρμογές"><b>Explore apps / Εφαρμογές</b></a> &nbsp;·&nbsp; <a href="#digital-libraries--ψηφιακές-βιβλιοθήκες"><b>Digital libraries / Βιβλιοθήκες</b></a> &nbsp;·&nbsp; <a href="#ecosystem--οικοσύστημα">Ecosystem / Οικοσύστημα</a> &nbsp;·&nbsp; <a href="#releases--εκδόσεις"><b>Releases / Εκδόσεις</b></a> &nbsp;·&nbsp; <a href="assets/showcase/README.md">Media kit / Πολυμέσα</a> &nbsp;·&nbsp; <a href="https://github.com/gs-applabs?tab=repositories">Repositories</a></p>
 
 ---
 
