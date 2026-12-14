@@ -45,7 +45,18 @@ window.GS_PRODUCT_FEATURES = {
         "Ρύθμισε έκτακτες ειδοποιήσεις",
         "Open the source or video channel",
         "Άνοιξε πηγή ή κανάλι βίντεο",
-        []
+        [
+          [
+            "snapshot/tab4.webp",
+            "Breaking alerts settings — earlier build",
+            "Ρυθμίσεις εκτάκτων — παλαιότερο build"
+          ],
+          [
+            "settings-full-height/tab-04.webp",
+            "Full breaking settings, including lower cards",
+            "Πλήρεις ρυθμίσεις εκτάκτων"
+          ]
+        ]
       ],
       [
         "bars",
@@ -80,7 +91,18 @@ window.GS_PRODUCT_FEATURES = {
         "Επίλεξε τίτλους",
         "Set a threshold and inspect quote age",
         "Όρισε όριο και έλεγξε ηλικία τιμής",
-        []
+        [
+          [
+            "snapshot/tab6.webp",
+            "Market feed settings — earlier build",
+            "Ρυθμίσεις ροής αγορών — παλαιότερο build"
+          ],
+          [
+            "settings-full-height/tab-06.webp",
+            "Full market and alert settings",
+            "Πλήρεις ρυθμίσεις αγορών και ειδοποιήσεων"
+          ]
+        ]
       ],
       [
         "portfolio",
@@ -110,7 +132,18 @@ window.GS_PRODUCT_FEATURES = {
         "Δημιούργησε θέμα ή αναζήτηση",
         "Compare coverage and open sources",
         "Σύγκρινε κάλυψη και άνοιξε πηγές",
-        []
+        [
+          [
+            "snapshot-analytics/analytics-02.webp",
+            "Story coverage — sample headlines",
+            "Κάλυψη ιστοριών — ενδεικτικοί τίτλοι"
+          ],
+          [
+            "snapshot-analytics/analytics-11.webp",
+            "Archive search — sample headlines",
+            "Αναζήτηση αρχείου — ενδεικτικοί τίτλοι"
+          ]
+        ]
       ],
       [
         "analytics",
@@ -139,13 +172,19 @@ window.GS_PRODUCT_FEATURES = {
         "economic-calendar",
         "Economic calendar",
         "Οικονομικό ημερολόγιο",
-        "Version 0.31 documentation describes BLS/Eurostat schedules, optional dividends, classified JSON/ICS import and historical views.",
-        "Η τεκμηρίωση 0.31 περιγράφει προγράμματα BLS/Eurostat, προαιρετικά μερίσματα, εισαγωγή JSON/ICS και ιστορική προβολή.",
+        "Version 0.31 documentation describes BLS/Eurostat schedules, optional dividends, classified JSON/ICS import and historical views. The pictured earlier calendar is empty and does not demonstrate the new providers.",
+        "Η τεκμηρίωση 0.31 περιγράφει προγράμματα BLS/Eurostat, προαιρετικά μερίσματα, εισαγωγή JSON/ICS και ιστορική προβολή. Η εικονιζόμενη παλαιότερη προβολή είναι κενή και δεν παρουσιάζει τους νέους παρόχους.",
         "Select sources and categories",
         "Επίλεξε πηγές και κατηγορίες",
         "Inspect the calendar and export ICS",
         "Δες το ημερολόγιο και εξήγαγε ICS",
-        []
+        [
+          [
+            "snapshot-analytics/analytics-10.webp",
+            "Earlier calendar view, empty; not the 0.31 source integration",
+            "Παλαιότερη κενή προβολή, όχι η διασύνδεση πηγών 0.31"
+          ]
+        ]
       ],
       [
         "weather",
