@@ -15972,51 +15972,9 @@
     }
   ],
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-15",
+    "pass": "ROLLING-GIGA-PASS-16",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "paused": {
-      "effective": "ROLLING-GIGA-PASS-04",
-      "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
-      "repos": [
-        "gs-applabs/GearWin",
-        "gs-applabs/san-shmera"
-      ],
-      "last_observed": [
-        {
-          "repo": "gs-applabs/GearWin",
-          "branch": "fix/gearwin-7.3-responsiveness",
-          "head": "0306dffab0c1302ae0feb2957af7dd8b815b1daf",
-          "ci": [
-            48713634279,
-            48713634287
-          ],
-          "status": "queued at last user-requested check",
-          "other_heads": {
-            "development": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
-            "visual_performance": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
-            "board_scan": "efee075febebd2b708ea8e5e7dc4ed2e9a968618"
-          },
-          "note": "PASS20 follow-through; 7.3 independent roadmap denominator not confirmed; prior public 7.1.0.2 preserved."
-        },
-        {
-          "repo": "gs-applabs/san-shmera",
-          "branch": "release/2.0.0",
-          "head": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
-          "ci": [
-            48701562607
-          ],
-          "status": "success; 559/559; draft v2.0.0 with existing assets; public v1.2.1 unchanged",
-          "note": "Build file version 2.0.0.4 per draft metadata; distribution, rights and physical acceptance not certified."
-        }
-      ]
-    },
-    "scope": "Four active applications, implementation first, planned 75/15/5/5 split. Actual scoped changes across all four; time allocation not measured; no excluded application work.",
-    "allocation_target": {
-      "Opsis": 75,
-      "OpsisMediaSuite": 15,
-      "OpsisNewsCrawler": 5,
-      "Kombos": 5
-    },
+    "scope": "Rotate to remaining active apps while OPSIS integration blocked. No OPSIS 3.0, GearWin, Chronikologio or archived repository changes.",
     "counts": {
       "unassessed": 203,
       "verified": 98,
@@ -16028,786 +15986,141 @@
       "minimum_verified": 110,
       "remaining": 12
     },
-    "opsis_goal": {
-      "verified": 28,
-      "total": 87,
-      "minimum_for_above_60": 53,
-      "remaining": 25
-    },
     "verified_criteria": [],
-    "operational_packages_completed": [],
-    "physical_qa": {
-      "state": "deferred_to_final_owner_stage",
-      "owner_instruction": "2026-12-11: continue roadmap; Claude Desktop will perform remaining local tests at the end",
-      "handoff": "docs/roadmap/FINAL-PHYSICAL-QA-CLAUDE-DESKTOP.md",
-      "credit": 0,
-      "requires_exact_final_sha": true
-    },
+    "progress_credit": 0,
     "changes": [
       {
-        "repo": "gs-applabs/Opsis",
-        "branch": "develop/3.6.0.3750",
-        "head": "d872603051cd5f567abf10077f9e9b79d27ff5ce",
-        "scope": "Exact immutable theme review reuses appearance graphical preview and includes weather scene settings, SHA-256 and explicit install-only consent; Gallery and Command Palette share owner; installed versions are previewed against verified receipts; page disposal cancels official review, button single-flight. Three smoke assertions. No automatic apply or new marketplace engine.",
-        "ci": [
-          49101947898,
-          49101947854,
-          49101947882
+        "repo": "gs-applabs/EnfiaPro",
+        "branch": "main",
+        "prior": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+        "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
+        "scope": "Preserve same-day reviewed law draft files using distinct atomic, non-overwriting publication; existing legal rule values unchanged, no automatic activation; two regression tests added.",
+        "criteria": [
+          "GS3-E06.3"
         ],
-        "status": "49101947898 success; 49101947854 success; 49101947882 success",
-        "ci_results": [
+        "runs": [
           {
-            "id": 49101947898,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "OPSIS 3750 actual installer upgrade acceptance"
-          },
-          {
-            "id": 49101947854,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "OPSIS 3750 core foundation (development only)"
-          },
-          {
-            "id": 49101947882,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Opsis RC plugin compatibility"
-          }
-        ]
-      },
-      {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "branch": "integration/collage-advanced-a3",
-        "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
-        "scope": "Editable per-video bookmark labels through existing modal and store, 120-character bounded label, old bookmark compatibility, stale generation and expected-label guards; backup validation and pure regression. No new IPC or native audio acceptance.",
-        "ci": [
-          49102250409,
-          49102250413,
-          49102250553,
-          49102250424,
-          49102250416,
-          49102250399,
-          49102250437,
-          49102250550,
-          49102250434,
-          49102250411,
-          49102250423,
-          49102250412,
-          49102246120
-        ],
-        "status": "49102250409 success; 49102250413 success; 49102250553 success; 49102250424 success; 49102250416 success; 49102250399 success; 49102250437 in_progress; 49102250550 success; 49102250434 success; 49102250411 failure; 49102250423 success; 49102250412 success; 49102246120 success",
-        "ci_results": [
-          {
-            "id": 49102250409,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "CI"
-          },
-          {
-            "id": 49102250413,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Packaged native candidate (test only)"
-          },
-          {
-            "id": 49102250553,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Installer lifecycle CI (test only)"
-          },
-          {
-            "id": 49102250424,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Real subtitle RAR CI"
-          },
-          {
-            "id": 49102250416,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "R16.9 dependency security resolution (test only)"
-          },
-          {
-            "id": 49102250399,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "OPSIS Audio DSP CI"
-          },
-          {
-            "id": 49102250437,
+            "id": 49201309375,
             "status": "in_progress",
-            "conclusion": null,
-            "name": "Hour-long resource soak (test only)"
-          },
-          {
-            "id": 49102250550,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Experimental AudioWorklet DSP CI"
-          },
-          {
-            "id": 49102250434,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Opsis plugin build and contract CI"
-          },
-          {
-            "id": 49102250411,
-            "status": "completed",
-            "conclusion": "failure",
-            "name": "Native playback host CI"
-          },
-          {
-            "id": 49102250423,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "K-Lite Mega isolated codec CI"
-          },
-          {
-            "id": 49102250412,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Public subtitle HTTPS and renderer CI"
-          },
-          {
-            "id": 49102246120,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "CI"
+            "conclusion": null
           }
-        ]
+        ],
+        "integration": "active main fast-forward verified"
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "branch": "main",
-        "head": "79d88db3571dc0d9a56a5b06bc94ad950e0c4205",
-        "scope": "Read Later exact source and last 7/30-day saved date filters compose with search, title sort, reset, dynamically preserved source selection and visible-only selection semantics; query regression. No second article store.",
-        "ci": [
-          49102120272,
-          49102120283
+        "prior": "79d88db3571dc0d9a56a5b06bc94ad950e0c4205",
+        "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "scope": "Consumer-only file calendar bridge: unique case-insensitive field names, unique valid dates, 31-day bound, normalized text deduplication preserving first order; ambiguous snapshots remove bridge feed; four regression cases. No producer change or new engine.",
+        "criteria": [
+          "GS2-N03.1",
+          "GS2-N03.2"
         ],
-        "status": "49102120272 success; 49102120283 success",
-        "ci_results": [
+        "runs": [
           {
-            "id": 49102120272,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "installer-e2e"
+            "id": 49201384537,
+            "status": "in_progress",
+            "conclusion": null
           },
           {
-            "id": 49102120283,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Windows build and tests"
+            "id": 49201384716,
+            "status": "in_progress",
+            "conclusion": null
           }
-        ]
+        ],
+        "integration": "active main fast-forward verified"
+      }
+    ],
+    "ci_evidence": [
+      {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "branch": "integration/collage-advanced-a3",
+        "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
+        "success": [
+          49102250424,
+          49102250416,
+          49102250399,
+          49102250550,
+          49102250434,
+          49102250423,
+          49102250412,
+          49102250437,
+          49102250409,
+          49102250413,
+          49102250553,
+          49102246120
+        ],
+        "failure": [
+          49102250411
+        ],
+        "scope": "Native job 151042823641 strict render endpoint gate failed; actual LibVLC, DirectShow, MF and transport earlier steps passed."
       },
       {
         "repo": "gs-applabs/Kombos",
         "branch": "integration/opsis-wpf061-net11",
         "head": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
-        "scope": "Anywhere explicit accessible Send action and selectable read-only response; Enter and click use one guarded request path; existing cancellation, reply copy and append retained. Five policy cases; no physical shell acceptance.",
-        "ci": [
+        "success": [
           49102167961,
           49102167995
-        ],
-        "status": "49102167961 success; 49102167995 success",
-        "ci_results": [
-          {
-            "id": 49102167961,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "installer-e2e"
-          },
-          {
-            "id": 49102167995,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Windows build and tests"
-          }
         ]
-      }
-    ],
-    "ci_evidence": [
-      {
-        "repo": "gs-applabs/Opsis",
-        "head": "5d56fd60433d299499157b5cd61b063703e5f9ac",
-        "runs": [
-          48766259228,
-          48766259301,
-          48766259442
-        ],
-        "status": "3/3 PASS"
-      },
-      {
-        "repo": "gs-applabs/Opsis",
-        "head": "938654b61fcb787bbac118b4240d8eefcc71e3fb",
-        "runs": [
-          48766619024,
-          48766618820,
-          48766618817
-        ],
-        "status": "3/3 PASS"
-      },
-      {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "cbe8ecc5c787f2d90523a9c44b03d5fae47f1862",
-        "runs": [
-          48765990634,
-          48765990702
-        ],
-        "status": "2/2 PASS"
-      },
-      {
-        "repo": "gs-applabs/gs-applabs",
-        "head": "f41925ebe0be020ae023cbd303523a1a12b3f858",
-        "runs": [
-          48766855975
-        ],
-        "status": "1/1 PASS"
-      },
-      {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "head": "7f9938de53f5cacc766dfa4f8cad20900810030e",
-        "runs": [
-          48763814726,
-          48763814935,
-          48763814692,
-          48763814778,
-          48763814808,
-          48763814736,
-          48763814582,
-          48763814746,
-          48763814640,
-          48763814568,
-          48763814656,
-          48763814654,
-          48763806603
-        ],
-        "status": "12/13 integration-branch PASS; hour soak PASS; native job 149910274336 FAIL: no active Windows render endpoint; strict audio gate retained; no physical credit"
-      },
-      {
-        "repo": "gs-applabs/Opsis",
-        "head": "93e0843056b04798389a781937951e0a3b56540d",
-        "runs": [
-          48768743229,
-          48768743186,
-          48768743205
-        ],
-        "status": "3/3 PASS; scoped CI, no criterion promotion"
-      },
-      {
-        "repo": "gs-applabs/Opsis",
-        "head": "17eb24665fdf6d6602512878ad087029540b3318",
-        "runs": [
-          48769015922,
-          48769016051,
-          48769015842
-        ],
-        "status": "3/3 PASS; scoped CI, no criterion promotion"
-      },
-      {
-        "repo": "gs-applabs/gs-applabs",
-        "head": "154fb0bef612993b73ca71ea3178ec4580e66473",
-        "runs": [
-          48769193665
-        ],
-        "status": "1/1 release audit PASS"
-      },
-      {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "head": "b02dc907d54ec61bb172a7275854ef98995101c5",
-        "runs": [
-          48748140637,
-          48748140701,
-          48748140723,
-          48748140681,
-          48748140606,
-          48748140700,
-          48748140829,
-          48748140729,
-          48748140790,
-          48748140692,
-          48748140586,
-          48748140720,
-          48748130963
-        ],
-        "status": "12/13 PASS; native audio gate FAIL; initial soak PASS 2026-12-11 09:51:12 UTC, before PR54 merge at 10:27:28 UTC"
-      },
-      {
-        "repo": "gs-applabs/Kombos",
-        "head": "ed68d54cf8a4179522eeb2138bcd717d0e81773d",
-        "runs": [
-          48763726449,
-          48763726131
-        ],
-        "status": "2/2 PASS"
-      },
-      {
-        "repo": "gs-applabs/Opsis",
-        "head": "d872603051cd5f567abf10077f9e9b79d27ff5ce",
-        "runs": [
-          49101947898,
-          49101947854,
-          49101947882
-        ],
-        "status": "49101947898 success; 49101947854 success; 49101947882 success"
-      },
-      {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
-        "runs": [
-          49102250409,
-          49102250413,
-          49102250553,
-          49102250424,
-          49102250416,
-          49102250399,
-          49102250437,
-          49102250550,
-          49102250434,
-          49102250411,
-          49102250423,
-          49102250412,
-          49102246120
-        ],
-        "status": "49102250409 success; 49102250413 success; 49102250553 success; 49102250424 success; 49102250416 success; 49102250399 success; 49102250437 in_progress; 49102250550 success; 49102250434 success; 49102250411 failure; 49102250423 success; 49102250412 success; 49102246120 success"
       },
       {
         "repo": "gs-applabs/OpsisNewsCrawler",
         "head": "79d88db3571dc0d9a56a5b06bc94ad950e0c4205",
-        "runs": [
+        "success": [
           49102120272,
           49102120283
-        ],
-        "status": "49102120272 success; 49102120283 success"
+        ]
       },
       {
-        "repo": "gs-applabs/Kombos",
-        "head": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
-        "runs": [
-          49102167961,
-          49102167995
+        "repo": "gs-applabs/EnfiaPro",
+        "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+        "success": [
+          48713574009
+        ]
+      },
+      {
+        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
+        "success": [
+          48715860637
         ],
-        "status": "49102167961 success; 49102167995 success"
+        "scope": "Synthetic WPF, reader/export and install/uninstall only; not full permitted real corpus."
+      },
+      {
+        "repo": "gs-applabs/HELLENIKA",
+        "branch": "main",
+        "head": "82e9a53989d65a5c95607fb2a18199367c14b087",
+        "success": [
+          49200844516,
+          49200844465
+        ],
+        "scope": "Production job 151357834200 actual integrated offline reader install and translation snapshot verification passed; no independent philological or accessibility acceptance."
+      },
+      {
+        "repo": "gs-applabs/Opsis.UI-public",
+        "branch": "candidate/wpf-0.6.1-net11",
+        "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+        "success": [
+          48530352569
+        ]
       }
     ],
     "open": [
-      "98/312 verified, 11 implemented without full verification, 203 unassessed. Target 110/312 not achieved; scoped CI is not full package closure.",
-      "Theme Marketplace exact review and managed preview implemented; full production marketplace, screenshots, rollout, rollback and physical acceptance remain open. Explorer Studio, Start Replacement, Appearance beyond preview, Audio Visualizer and Widgets not newly expanded in this pass.",
-      "Media native audio endpoint blocker remains; final physical acceptance delegated to Claude Desktop, no credit.",
-      "No manual CI cancellation, no OPSIS 3.0 change, no GearWin or Chronikologio work.",
-      "PASS15 reconciliation: OPSIS, NewsCrawler and Kombos exact workflows PASS; Media Suite native audio job 151042823641 failed strict gate because no active Windows render endpoint; preserve physical gate. Core follow-up has four new commits without additional certification credit.",
-      "Previous core focus 12/12 CI PASS. Media Suite soak 49102250437 PASS; native audio 49102250411 remains blocked by missing render endpoint. ULTRA-GIGA-CORE-COMPLETION-02 six commits, scoped evidence only. Latest fixed candidate f88bced2 exact CI pending."
+      "New EnfiaPro and NewsCrawler exact CI pending; no full criterion promoted.",
+      "Media Suite physical render endpoint strict gate remains.",
+      "Kombos physical shell and cross-app gateway acceptance open.",
+      "HELLENIKA editorial/accessibility and PGK actual permitted corpus remain open.",
+      "Opsis.UI public independent producer consolidation and physical consumer acceptance remain open.",
+      "Opsis 3800 candidate awaiting authorized integration."
     ],
-    "ops_detail_target": {
-      "ThemeMarketplace": 15,
-      "ExplorerStudio": 15,
-      "StartReplacement": 10,
-      "Appearance": 10,
-      "AudioVisualizer": 10,
-      "Widgets": 10,
-      "DeskZonesDeskStripRainmeter": 5
-    },
-    "core_followup": {
-      "pass": "ROLLING15-OPSIS-CORE-COMPLETION-FOCUS",
-      "date": "2026-12-13",
-      "scope": "User-requested full native core closure with immediate mod presentation and Spectrum artwork work; not a new all-app rolling pass. Only the 3750 branch changed.",
-      "catalog": {
-        "modules": 48,
-        "native_declared": 44,
-        "planned_or_partial": 4,
-        "preview_descriptions": 48,
-        "switch_adapters": 6,
-        "start_designs": 18,
-        "spectrum_designs": 7
-      },
-      "changes": [
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "c3e41c109859115f57f7bbf7a24d447cdb89fa83",
-          "scope": "48 canonical module tiles, searchable category filter, selected lower effect description, dependencies, conflicts, existing six genuine switches and settings navigation. Actual Start art rendering, illustrative/non-live effect descriptions for other modules. Seven canonical Spectrum derivatives (18 total Start choices).",
-          "ci": [
-            49104683150,
-            49104683137,
-            49104683141
-          ],
-          "ci_results": [
-            {
-              "id": 49104683150,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49104683137,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49104683141,
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
-          "status": "All 3 exact workflows PASS",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "7797baa82c5bbde38ef336f670113ea35e522d97",
-          "scope": "Inline native Rainmeter preview with deterministic sample data, no widget registration/sampling/activation, single and batch review. Start design tiles preview selected artwork on light/dark backgrounds and explicitly apply.",
-          "ci": [
-            49104809462,
-            49104809469,
-            49104809471
-          ],
-          "ci_results": [
-            {
-              "id": 49104809462,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49104809469,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49104809471,
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
-          "status": "All 3 exact workflows PASS",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "601cff61ae91f2df40a3ad24ae73c044e587bea0",
-          "scope": "Separate passive local Windhawk inventory includes disabled/configured/unknown mods; existing conflict guard continues to exclude disabled rows. Per-mod tiles and lower advisory detail. No external runtime, no public marketplace enumeration.",
-          "ci": [
-            49104928214,
-            49104928209,
-            49104928232
-          ],
-          "ci_results": [
-            {
-              "id": 49104928214,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49104928209,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49104928232,
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
-          "status": "All 3 exact workflows PASS",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "0050ce12c199913315342074afd61be3ded8cf74",
-          "scope": "Supported parent meter inheritance using immutable original sections, explicit overrides and retained parent rendering, reject nested and unsafe styles. Start Studio exposes actual registered shortcut and invokes the existing owner with native fallback. Native Windows key takeover remains unsupported.",
-          "ci": [
-            49105157323,
-            49105157327,
-            49105157403
-          ],
-          "ci_results": [
-            {
-              "id": 49105157323,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49105157327,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49105157403,
-              "status": "completed",
-              "conclusion": "success"
-            }
-          ],
-          "status": "All 3 exact workflows PASS",
-          "progress_credit": 0
-        }
-      ],
-      "verification": "Scoped CI only; no new whole-criterion or full-module certification.",
-      "progress_credit": 0,
-      "remaining": [
-        {
-          "module": "start.shell-replacement",
-          "scope": "Full exclusive supported Start handoff, all displays/DPI, restart and native fallback acceptance; no unsupported Win-key interception."
-        },
-        {
-          "module": "explorer.advanced",
-          "scope": "Complete supported command/toolbar and native tab lifecycle integration, accessibility and physical restart/stale-window/rollback tests."
-        },
-        {
-          "module": "theme.gallery-marketplace",
-          "scope": "Production catalog, asset preview coverage, version lifecycle and rollback acceptance."
-        },
-        {
-          "module": "widgets.rainmeter-bridge",
-          "scope": "Complete bounded declarative conversion coverage and explicit unsupported-feature reporting; mixed layouts and advanced resource semantics remain open. No Lua/DLL/Bangs."
-        },
-        {
-          "module": "all 48",
-          "scope": "Review exact feature-owner and lifecycle wiring, visual previews for all visually meaningful changes (current non-Start module cards describe intended effects rather than exact screenshots), operational behavior, light/dark/all skins/DPI and final physical acceptance."
-        }
-      ],
-      "excluded": [
-        "OPSIS 3.0",
-        "GearWin",
-        "Chronikologio"
-      ],
-      "physical_qa": "Claude Desktop at final candidate; no physical acceptance in this pass."
-    },
-    "core_completion_followup": {
-      "pass": "ULTRA-GIGA-CORE-COMPLETION-02",
-      "date": "2026-12-13",
-      "scope": "Follow-up to user-directed OPSIS 3750 full core closure. 3750 development branch only; existing owners retained.",
-      "catalog": {
-        "modules": 48,
-        "native_declared": 44,
-        "planned_or_partial": 4,
-        "diagram_mapped": 48,
-        "diagram_render_test_pass": 48,
-        "switch_adapters": 6,
-        "start_designs": 18,
-        "spectrum_designs": 7,
-        "visualizer_presets": 21,
-        "explorer_review_fields": 7
-      },
-      "changes": [
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "fd10fa796e29d601151000ae44764672dcf7f84a",
-          "scope": "48 graphical module diagrams; actual Start art and production taskbar geometry, native widget sample preview, specialist studio links. Job 151070008564 explicitly PASS all 48 diagram rendering assertions.",
-          "ci": [
-            49110848725,
-            49110848749,
-            49110848718
-          ],
-          "ci_results": [
-            {
-              "id": 49110848725,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49110848749,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49110848718,
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "status": "49110848725 success; 49110848749 success; 49110848718 in_progress",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "631ccff2c2d5143bc47d2793b96dc6aef9dac37b",
-          "scope": "Rainmeter dynamic String label %1 support for clock/date/CPU/RAM in shared native runtime and preview; reject unsupported substitutions; legacy fallback. Job 151070413545 confirms label, roundtrip and rejection tests.",
-          "ci": [
-            49110973868,
-            49110973875,
-            49110973877
-          ],
-          "ci_results": [
-            {
-              "id": 49110973868,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49110973875,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49110973877,
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "status": "49110973868 success; 49110973875 success; 49110973877 in_progress",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "4f7b89de680ae340430a1bf7b98da07641b38354",
-          "scope": "Explorer seven-field graphical before/after, checked exact deltas, existing transaction with observed snapshot. Job 151070666846 confirms exact diff and incomplete snapshot rejection.",
-          "ci": [
-            49111053267,
-            49111053226,
-            49111053228
-          ],
-          "ci_results": [
-            {
-              "id": 49111053267,
-              "status": "completed",
-              "conclusion": "success"
-            },
-            {
-              "id": 49111053226,
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 49111053228,
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "status": "49111053267 success; 49111053226 in_progress; 49111053228 in_progress",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "8773999f103f7cf28c7532bfeb631ea5b7037836",
-          "scope": "21-effect Audio Visualizer gallery, palette display, explicit selection and nonpersistent synthetic renderer trial with metadata hidden. Initial Windows build failed CS1955 due to local button helper scope; corrected in f88bced2.",
-          "ci": [
-            49111217342,
-            49111217330,
-            49111217339
-          ],
-          "ci_results": [
-            {
-              "id": 49111217342,
-              "status": "completed",
-              "conclusion": "failure"
-            },
-            {
-              "id": 49111217330,
-              "status": "completed",
-              "conclusion": "failure"
-            },
-            {
-              "id": 49111217339,
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "status": "49111217342 failure; 49111217330 failure; 49111217339 in_progress",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "66039acf7ec098a212d267cce5e59b4d5d9968ad",
-          "scope": "Contribution Tile view, selected asset details, explicit read-only native widget/theme preview, official review consent and stale-selection cancellation. Existing theme canvas inline in review. Inherits audio helper scope error until f88bced2.",
-          "ci": [
-            49111410173,
-            49111410227,
-            49111410169
-          ],
-          "ci_results": [
-            {
-              "id": 49111410173,
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 49111410227,
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 49111410169,
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "status": "49111410173 in_progress; 49111410227 in_progress; 49111410169 in_progress",
-          "progress_credit": 0
-        },
-        {
-          "repo": "gs-applabs/Opsis",
-          "branch": "develop/3.6.0.3750",
-          "head": "f88bced28b9d05f10deb820d198339a4cb16602c",
-          "scope": "Correct visualizer gallery button construction scope for the exact Windows compiler failure; final combined candidate, full new CI required.",
-          "ci": [
-            49111490485,
-            49111490436,
-            49111490481
-          ],
-          "ci_results": [
-            {
-              "id": 49111490485,
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 49111490436,
-              "status": "in_progress",
-              "conclusion": null
-            },
-            {
-              "id": 49111490481,
-              "status": "in_progress",
-              "conclusion": null
-            }
-          ],
-          "status": "49111490485 in_progress; 49111490436 in_progress; 49111490481 in_progress",
-          "progress_credit": 0
-        }
-      ],
-      "verification": "Prior 12/12 CI completed PASS. New exact scoped tests for module diagrams, Rainmeter labels and Explorer delta verified; final combined candidate pending. No new whole-module or full-criterion certification.",
-      "progress_credit": 0,
-      "remaining": [
-        {
-          "module": "start.shell-replacement",
-          "scope": "Full exclusive supported Start handoff, all displays/DPI, restart and native fallback acceptance; no unsupported Win-key interception."
-        },
-        {
-          "module": "explorer.advanced",
-          "scope": "Remaining native tab/command/toolbar lifecycle integration and actual physical desktop/restart/stale-window/rollback tests; selective seven-field review implemented."
-        },
-        {
-          "module": "theme.gallery-marketplace",
-          "scope": "Production catalog breadth and version lifecycle/rollback; selected data-only preview implemented, final exact CI and physical visual acceptance open."
-        },
-        {
-          "module": "widgets.rainmeter-bridge",
-          "scope": "Bounded native conversion lacks general free-positioned mixed layouts and advanced resource semantics; dynamic String labels implemented, no Lua/DLL/Bangs."
-        },
-        {
-          "module": "GS3-O27 Audio Visualizer",
-          "scope": "21 preset review and synthetic renderer preview implemented; prior button-scope compile failure fixed, final CI and physical device/display acceptance open."
-        },
-        {
-          "module": "all 48",
-          "scope": "All canonical module IDs have diagrams, but diagrams are not exact screenshots; full owner/lifecycle audit, visual parity, all skins and DPI, actual functional acceptance remain open. No new DeskContainers/DeskStrip or full Start takeover work this pass."
-        }
-      ],
-      "excluded": [
-        "OPSIS 3.0",
-        "GearWin",
-        "Chronikologio"
-      ],
-      "physical_qa": "Claude Desktop at final candidate; no physical acceptance in this pass."
-    }
+    "preserved_opsis": "e8ad950ec24de756ca7c9ecb6cc767ad8f3d8a54",
+    "physical_qa": "Claude Desktop after exact candidate CI",
+    "archived_excluded": [
+      "OpsisAppearance",
+      "OpsisMediaPlayerPro"
+    ]
   }
 }
