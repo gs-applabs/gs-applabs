@@ -6918,6 +6918,115 @@
         "Windhawk reconciliation"
       ],
       "progress_credit": 0
+    },
+    "final_core_gap_closure_04": {
+      "pass": "FINAL CORE GAP CLOSURE 04 — INTEGRATION & ACCEPTANCE",
+      "version": "3.6.0.3800",
+      "branch": "develop/3.6.0.3750",
+      "active_head": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "candidate_chain": [
+        "645fbe50bb685a71d816dd21a97e1d74a2e9abfa",
+        "e8ad950ec24de756ca7c9ecb6cc767ad8f3d8a54"
+      ],
+      "comparison": {
+        "status": "ahead",
+        "ahead_by": 2,
+        "behind_by": 0,
+        "files": 9,
+        "additions": 194,
+        "deletions": 15
+      },
+      "candidate_ci": [
+        {
+          "sha": "645fbe50bb685a71d816dd21a97e1d74a2e9abfa",
+          "runs": 0
+        },
+        {
+          "sha": "e8ad950ec24de756ca7c9ecb6cc767ad8f3d8a54",
+          "runs": 0
+        }
+      ],
+      "base_ci": [
+        {
+          "id": 49166148338,
+          "conclusion": "success",
+          "evidence": "Exact build, full ExperienceSmoke invocation, deterministic tab tests, recovery, startup/shutdown, 48-module mapping, installer and verified QA payload."
+        },
+        {
+          "id": 49166148335,
+          "conclusion": "success",
+          "evidence": "Exact installer, actual upgrade, rollback, interrupted copy, settings and uninstall."
+        },
+        {
+          "id": 49166148386,
+          "conclusion": "success",
+          "evidence": "Crawler and Chronikologio host ABI, shared UI and actual four-app media coexistence; Electron integration."
+        }
+      ],
+      "baseline_artifacts": [
+        {
+          "id": 16698177145,
+          "name": "OpsisSetup-3.6.0.3800-development"
+        },
+        {
+          "id": 16698068085,
+          "name": "opsis-3800-physical-qa-development"
+        }
+      ],
+      "acceptance": [
+        {
+          "module": "explorer.advanced",
+          "package": "GS2-O04",
+          "state": "OPEN",
+          "gates": [
+            "G16-01",
+            "G16-03",
+            "G16-02"
+          ],
+          "required": "Exact candidate ExperienceSmoke; reviewed copy and library import collision cases, native tabs/navigation/reorder, command toolbar, restart and rollback."
+        },
+        {
+          "module": "theme.gallery-marketplace",
+          "package": "GS2-O05",
+          "state": "OPEN",
+          "gates": [
+            "G13-02",
+            "G17-01"
+          ],
+          "required": "Exact candidate ExperienceSmoke including strict catalog and reserved-name cases; online fixed-publisher package retrieval and hashes, preview, install/update/remove, actual combined appearance/weather activation and rollback."
+        },
+        {
+          "module": "widgets.rainmeter-bridge",
+          "package": "GS2-O04",
+          "state": "OPEN",
+          "gates": [
+            "G10-01",
+            "G10-03"
+          ],
+          "required": "Exact candidate ExperienceSmoke including relative placement and Time format; actual rendering, export/reopen, supported fixture fidelity, refusal of unsupported syntax; add explicit relative fixture to physical observations."
+        },
+        {
+          "module": "start.shell-replacement",
+          "package": "GS3-O20",
+          "state": "OPEN_HOLD",
+          "gates": [
+            "G09-01",
+            "G09-04",
+            "G16-02",
+            "G22-04"
+          ],
+          "required": "Exact candidate preference regressions, companion monitor and keyboard/fallback acceptance. Full exclusive Start replacement lacks a dedicated positive acceptance gate; G22-04 is Windhawk HOLD, not a Start functional PASS. Keep exclusive takeover unsupported until safe supported implementation and distinct real acceptance evidence exist."
+        }
+      ],
+      "windhawk": {
+        "branches_scanned": 160,
+        "status": "no completed matching integration located in available branches and open PRs",
+        "gate": "G22-04 HOLD"
+      },
+      "physical_status": "0/48 certified; existing baseline payload only; no candidate physical tests",
+      "integration_status": "blocked; previous active ref write denied; no bypass, no new source commits or CI",
+      "next": "Authorized maintainer review of cumulative candidate; integrate only after confirming current ref and candidate scope; execute existing exact CI including full ExperienceSmoke; obtain fresh physical payload and record observed gate outcomes. Do not equate companion acceptance with exclusive Start replacement.",
+      "progress_credit": 0
     }
   },
   "cross_app_implementation": {
