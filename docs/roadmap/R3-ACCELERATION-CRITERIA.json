@@ -64,8 +64,8 @@
   "criterion_count": 312,
   "counts": {
     "unassessed": 193,
-    "verified": 106,
-    "implemented": 13
+    "verified": 107,
+    "implemented": 12
   },
   "packages": [
     {
@@ -614,15 +614,16 @@
         {
           "id": "GS2-U08.2",
           "title": "Verify versioned ABI and compatibility with existing apps",
-          "state": "implemented",
+          "state": "verified",
           "commit": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
           "runs": [
-            49208114904
+            49208114904,
+            49208114814
           ],
-          "note": "New UI candidate job uses exact OPSIS active 3800 checkout 2e349a0, existing EnableSignatureComposition and SignatureUiRoot, actual publish, strict three DLL byte/hash equality against tested Composition package and existing disposable VM lifecycle. No host source or production pin changes. Exact CI pending; hardware physical tests separate.",
+          "note": "Exact native-windows job 151381194223 and actual opt-in OPSIS 3800 job 151381660444 PASS: provider and host source verified, native/managed/base DLL exact tested hashes in actual published host 3.6.0.3800 at 2e349a0, existing actual lifecycle VM tests PASS. Full WinForms host/plugin CI 49208114814 PASS. Automated ABI and host compatibility only; no physical GPU/DPI acceptance or production repin.",
           "repo": "gs-applabs/Opsis.UI-public",
-          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-03",
-          "evidence_kind": "partial_source_and_exact_prior_ci"
+          "assessed_in": "OPSIS.UI-ULTRA-CLOSURE-04",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-U08.3",
@@ -4787,8 +4788,8 @@
     "Opsis.UI": {
       "total": 12,
       "unassessed": 0,
-      "verified": 10,
-      "implemented": 2
+      "verified": 11,
+      "implemented": 1
     },
     "GearWin": {
       "total": 18,
@@ -16451,137 +16452,295 @@
       ],
       "physical_qa": "docs/UI-CLOSURE-02-ACCEPTANCE.md on candidate; no physical tests performed",
       "other_apps": "No new changes to other applications in this UI-priority pass."
+    },
+    {
+      "pass": "OPSIS.UI-ULTRA-CLOSURE-03",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Exact source consolidation and unified public distribution. No production repin, no OPSIS 3.0/host branch writes, no GearWin or Chronikologio changes, no cancellations.",
+      "counts": {
+        "unassessed": 193,
+        "verified": 106,
+        "implemented": 13
+      },
+      "verified_percent": 33.97435897435898,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12
+      },
+      "verified_criteria": [
+        "GS2-U02.1",
+        "GS2-U07.1"
+      ],
+      "progress_credit": 2,
+      "partial_criteria": [
+        "GS2-U08.2",
+        "GS3-U09.3"
+      ],
+      "changes": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "prior": "e81be6334710b268892e3c7fde590c3f15224ab4",
+          "head": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+          "scope": "Added actual opt-in OPSIS 3800 host build and exact binary/lifecycle gates to existing Composition workflow; unified four-DLL distribution assembled only after matching successful WinForms/WPF runs; physical handoff doc. Three files +217 lines; candidate branch fast-forward confirmed.",
+          "runs": [
+            {
+              "id": 49208114904,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49208114883,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49208114814,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ]
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "head": "e81be6334710b268892e3c7fde590c3f15224ab4",
+          "success": [
+            49203664223,
+            49203664163,
+            49203664335
+          ],
+          "artifacts": [
+            {
+              "id": 16713134971,
+              "name": "signature-composition-preview"
+            },
+            {
+              "id": 16713297356,
+              "name": "wpf061-reproducible-distribution"
+            },
+            {
+              "id": 16714150138,
+              "name": "Opsis.UI-dll"
+            }
+          ],
+          "scope": "All three exact previous workflows passed, including WPF clean rebuild, package, five consumer gates and real WinForms host/plugin loading; no physical acceptance."
+        }
+      ],
+      "wpf_pin_audit": {
+        "refs": [
+          {
+            "repo": "gs-applabs/Kombos",
+            "branch": "integration/opsis-wpf061-net11",
+            "sha": "6190eb6fab543fd78623f942f9d84e289f1bbae2"
+          },
+          {
+            "repo": "gs-applabs/HELLENIKA",
+            "branch": "main",
+            "sha": "0303e78abd5fca5f543740a26b03abc2429cbc7a"
+          },
+          {
+            "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "branch": "main",
+            "sha": "d7627765f341ac3b2fc5d78e042054578cd49321"
+          },
+          {
+            "repo": "gs-applabs/GearWin",
+            "branch": "integration/opsis-wpf061-net11",
+            "sha": "de3ad64c099738bd3a7656f219c59d7b7da2632c"
+          },
+          {
+            "repo": "gs-applabs/san-shmera",
+            "branch": "integration/opsis-wpf061-net11",
+            "sha": "ff64aedc0dfa96bbd699f9b0b3c6c32ea42d71e5"
+          }
+        ],
+        "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+        "bytes": 40960,
+        "pin_sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+        "scope": "Each listed branch has a single identical Git WPF blob and source pin. Binary fetch rejected by connector; no independent recomputation."
+      },
+      "ui_consolidation": {
+        "public_main": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+        "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+        "private_branches_inspected": 28,
+        "private_open_prs": 12,
+        "private_master_source_total": 37,
+        "private_master_source_identical": 23,
+        "private_master_source_different": 14,
+        "ui_branch_count": 18,
+        "legacy_host_branch_count": 10,
+        "scope": "Tree path/blob comparison of src C#/XAML/project/C++ files across all branches. All 18 UI branches have corresponding public source paths; differing blobs are not assumed equivalent. Ten legacy app-host branches contain historical host source outside shared library scope; retain, no transfer or deletion. Cinematic tools/workflows outside src not fully reconciled. Previous private fix equivalence remains documented; no wholesale copy.",
+        "private_redundant_dependencies_removed": 0,
+        "policy": "Actual producer retirement and redundant dependency removal remain open until all divergent work reconciled; do not delete private history or repin production."
+      },
+      "open": [
+        "GS2-U07.2 private differing source/history and cinematic R&D reconciliation; no proven redundant producer removal yet.",
+        "GS2-U08.2 exact new host compatibility CI pending.",
+        "GS3-U09.3 exact unified package CI and physical AMD/mixed DPI acceptance pending.",
+        "GS3-U10.3 explicit accepted release and production repin remain open."
+      ],
+      "physical_qa": "docs/UI-CLOSURE-03-ACCEPTANCE.md; not performed"
     }
   ],
   "rolling_giga_pass": {
-    "pass": "OPSIS.UI-ULTRA-CLOSURE-03",
+    "pass": "OPSIS.UI-ULTRA-CLOSURE-04",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Exact source consolidation and unified public distribution. No production repin, no OPSIS 3.0/host branch writes, no GearWin or Chronikologio changes, no cancellations.",
+    "scope": "Exact software acceptance and private source comparison; no source changes or CI cancellation",
     "counts": {
       "unassessed": 193,
-      "verified": 106,
-      "implemented": 13
+      "verified": 107,
+      "implemented": 12
     },
-    "verified_percent": 33.97435897435898,
+    "verified_percent": 34.294871794871796,
     "goal": {
       "percent": 35,
       "minimum_verified": 110,
       "remaining": 12
     },
     "verified_criteria": [
-      "GS2-U02.1",
-      "GS2-U07.1"
+      "GS2-U08.2"
     ],
-    "progress_credit": 2,
-    "partial_criteria": [
-      "GS2-U08.2",
-      "GS3-U09.3"
-    ],
-    "changes": [
+    "progress_credit": 1,
+    "changes": [],
+    "ci_evidence": [
       {
         "repo": "gs-applabs/Opsis.UI-public",
-        "branch": "candidate/ui-0.7.0",
-        "prior": "e81be6334710b268892e3c7fde590c3f15224ab4",
         "head": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
-        "scope": "Added actual opt-in OPSIS 3800 host build and exact binary/lifecycle gates to existing Composition workflow; unified four-DLL distribution assembled only after matching successful WinForms/WPF runs; physical handoff doc. Three files +217 lines; candidate branch fast-forward confirmed.",
-        "runs": [
+        "success": [
+          49208114814
+        ],
+        "pending": [
+          49208114883,
+          49208114904
+        ],
+        "jobs": [
           {
-            "id": 49208114904,
-            "status": "in_progress",
-            "conclusion": null
+            "id": 151381194223,
+            "conclusion": "success"
           },
           {
-            "id": 49208114883,
-            "status": "in_progress",
-            "conclusion": null
+            "id": 151381660444,
+            "conclusion": "success"
           },
           {
-            "id": 49208114814,
-            "status": "in_progress",
-            "conclusion": null
+            "id": 151381194383,
+            "conclusion": "success"
+          },
+          {
+            "id": 151381771840,
+            "status": "in_progress"
+          },
+          {
+            "id": 151382647773,
+            "status": "in_progress"
+          }
+        ],
+        "artifacts": [
+          {
+            "id": 16715876860,
+            "name": "host-3800-signature-evidence"
+          },
+          {
+            "id": 16715637262,
+            "name": "signature-composition-preview"
+          },
+          {
+            "id": 16715389122,
+            "name": "host-3800-signature-preview"
           }
         ]
       }
     ],
-    "ci_evidence": [
-      {
-        "repo": "gs-applabs/Opsis.UI-public",
-        "head": "e81be6334710b268892e3c7fde590c3f15224ab4",
-        "success": [
-          49203664223,
-          49203664163,
-          49203664335
-        ],
-        "artifacts": [
-          {
-            "id": 16713134971,
-            "name": "signature-composition-preview"
-          },
-          {
-            "id": 16713297356,
-            "name": "wpf061-reproducible-distribution"
-          },
-          {
-            "id": 16714150138,
-            "name": "Opsis.UI-dll"
-          }
-        ],
-        "scope": "All three exact previous workflows passed, including WPF clean rebuild, package, five consumer gates and real WinForms host/plugin loading; no physical acceptance."
-      }
-    ],
-    "wpf_pin_audit": {
-      "refs": [
+    "ui_consolidation": {
+      "public_candidate": "abe78b8b8cf10ca77a983c66d79b8707a7505a4b",
+      "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+      "private_master_source_diffs": [
         {
-          "repo": "gs-applabs/Kombos",
-          "branch": "integration/opsis-wpf061-net11",
-          "sha": "6190eb6fab543fd78623f942f9d84e289f1bbae2"
+          "file": "FlatButton.cs",
+          "assessment": "Shared glossy fill; solid disabled/filled path"
         },
         {
-          "repo": "gs-applabs/HELLENIKA",
-          "branch": "main",
-          "sha": "0303e78abd5fca5f543740a26b03abc2429cbc7a"
+          "file": "FlatComboBox.cs",
+          "assessment": "Snapshot/revision guard and dropdown lifetime"
         },
         {
-          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-          "branch": "main",
-          "sha": "d7627765f341ac3b2fc5d78e042054578cd49321"
+          "file": "FlatDraw.cs",
+          "assessment": "Bounded geometry, contrast-safe shared fill"
         },
         {
-          "repo": "gs-applabs/GearWin",
-          "branch": "integration/opsis-wpf061-net11",
-          "sha": "de3ad64c099738bd3a7656f219c59d7b7da2632c"
+          "file": "FlatToggle.cs",
+          "assessment": "Shared off-state fill, disabled fallback"
         },
         {
-          "repo": "gs-applabs/san-shmera",
-          "branch": "integration/opsis-wpf061-net11",
-          "sha": "ff64aedc0dfa96bbd699f9b0b3c6c32ea42d71e5"
+          "file": "Glass.cs",
+          "assessment": "Runtime ceilings, safe enum parsing, Signature settings"
+        },
+        {
+          "file": "GlassSettingsPage.cs",
+          "assessment": "Material settings, bounded profile import, staged preview"
+        },
+        {
+          "file": "GlassUi.cs",
+          "assessment": "DWM return-code fallback, handler ownership, bounded blur"
+        },
+        {
+          "file": "ListsAndInputs.cs",
+          "assessment": "Reuse common surface fill"
+        },
+        {
+          "file": "Motion.cs",
+          "assessment": "Reduced-motion transition and bounded elapsed parity"
+        },
+        {
+          "file": "Opsis.UI.csproj",
+          "assessment": "File version 0.6.0 to 0.7.0; assembly ABI unchanged"
+        },
+        {
+          "file": "OpsisMediaTile.cs",
+          "assessment": "Common fill and rim"
+        },
+        {
+          "file": "OpsisMetricCard.cs",
+          "assessment": "Common fill/rim and DPI radius"
+        },
+        {
+          "file": "OpsisThemes.cs",
+          "assessment": "SignatureGlass palette"
+        },
+        {
+          "file": "SettingsLayout.cs",
+          "assessment": "Accessible labels, retained custom titles and shared fill"
         }
       ],
-      "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
-      "bytes": 40960,
-      "pin_sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
-      "scope": "Each listed branch has a single identical Git WPF blob and source pin. Binary fetch rejected by connector; no independent recomputation."
-    },
-    "ui_consolidation": {
-      "public_main": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
-      "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
-      "private_branches_inspected": 28,
-      "private_open_prs": 12,
-      "private_master_source_total": 37,
-      "private_master_source_identical": 23,
-      "private_master_source_different": 14,
-      "ui_branch_count": 18,
-      "legacy_host_branch_count": 10,
-      "scope": "Tree path/blob comparison of src C#/XAML/project/C++ files across all branches. All 18 UI branches have corresponding public source paths; differing blobs are not assumed equivalent. Ten legacy app-host branches contain historical host source outside shared library scope; retain, no transfer or deletion. Cinematic tools/workflows outside src not fully reconciled. Previous private fix equivalence remains documented; no wholesale copy.",
-      "private_redundant_dependencies_removed": 0,
-      "policy": "Actual producer retirement and redundant dependency removal remain open until all divergent work reconciled; do not delete private history or repin production."
+      "public_workflows_checked": 8,
+      "private_producer_refs_in_public_workflows": 0,
+      "cinematic": [
+        {
+          "branch": "R48",
+          "files": 325,
+          "identical": 314,
+          "different": 11,
+          "missing": 0
+        },
+        {
+          "branch": "R134",
+          "files": 333,
+          "identical": 324,
+          "different": 9,
+          "missing": 0
+        }
+      ],
+      "scope": "14 private master shared-library source files compared line by line; divergent cinematic work not functionally reconciled; no removal or private retirement proven safe"
     },
     "open": [
-      "GS2-U07.2 private differing source/history and cinematic R&D reconciliation; no proven redundant producer removal yet.",
-      "GS2-U08.2 exact new host compatibility CI pending.",
-      "GS3-U09.3 exact unified package CI and physical AMD/mixed DPI acceptance pending.",
-      "GS3-U10.3 explicit accepted release and production repin remain open."
+      "GS2-U07.2 redundant producer dependencies and private divergence",
+      "GS3-U09.3 final unified ZIP CI and physical acceptance",
+      "GS3-U10.3 approved release"
     ],
-    "physical_qa": "docs/UI-CLOSURE-03-ACCEPTANCE.md; not performed"
+    "physical_qa": "NOT_TESTED",
+    "production_pins_changed": false
   }
 }
