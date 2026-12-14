@@ -11057,5 +11057,68 @@
     },
     "weightedHistoricalPercent": 40.38,
     "remaining": "Original scope definitions for numerous roadmap criteria not recovered. Full functional completion not established. Continue residual implementation and exact scope recovery; then consolidate tests. Legal rights, legal tax verification, editorial corpus and physical acceptance remain separate."
+  },
+  "closure24_implementation_first": {
+    "pass": "CLOSURE24-IMPLEMENTATION-FIRST",
+    "date": "2026-12-14",
+    "scope": "Functional closure first on current application branches, no new CI requested. Preserve parallel work and existing implementation owners.",
+    "changes": [
+      {
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "commit": "f432b63bf497da802c0df1ebe8ac5a357bde1758",
+        "scope": "Restore per-wallpaper defaults, avoid stale source writes, constrain slider bounds and dispose debounce timer; normalize combo options."
+      },
+      {
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "commit": "0a4535901adfd0691e0fd0ada255feb613b30c0b",
+        "scope": "Local E9 change comparison covers all exported fields, rejects ambiguous duplicate keys and mismatched known taxpayer identifiers, confirms replacement of working list. No tax law certification."
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "main",
+        "commit": "eb58de87180eda661082dc5b1e0531bade29c86b",
+        "scope": "All-day week durations and opt-in known-zone elapsed-time timed ICS durations. Named-zone nominal days/weeks with DST ambiguity remain rejected."
+      },
+      {
+        "repo": "OpsisNewsCrawler",
+        "branch": "main",
+        "commit": "2c4b34fcd816450f2f973881f0320ae73d1481b3",
+        "scope": "Explicit read-only disk reload of saved articles, validates data and retains in-memory list on read failure; recover stale cross-session writes without restarting."
+      }
+    ],
+    "observedUnchanged": [
+      {
+        "repo": "Opsis.UI-public",
+        "head": "86e34e326175d818b8e9de756c2bc2a84fe741b6"
+      },
+      {
+        "repo": "GearWin",
+        "head": "942179193ed046066f1f2f67abdc5ff0c4a3061c"
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "head": "c23e276d8340ed2c708806839d36cc21feddb997"
+      },
+      {
+        "repo": "HELLENIKA",
+        "head": "f031f8761a7c85fc29bf0da4677a4517a4aa77e5",
+        "note": "Parallel editorial work preserved."
+      }
+    ],
+    "excluded": [
+      "OpsisMediaSuite",
+      "Kombos"
+    ],
+    "verification": "NOT_RUN_FOR_NEW_COMMITS; all implementation commits marked [skip ci]. No manual reruns or cancellations.",
+    "progressCredit": [],
+    "operationalCounts": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    },
+    "weightedHistoricalPercent": 40.38,
+    "remaining": "Overall functional completion not established; numerous original criteria scopes remain unrecovered. Continue known functional residuals, keep independent editorial/legal/physical acceptance separate, then exact CI on consolidated candidates. No stable publication."
   }
 }
