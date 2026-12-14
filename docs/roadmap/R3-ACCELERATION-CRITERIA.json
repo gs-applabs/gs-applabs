@@ -63,8 +63,8 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 203,
-    "verified": 98,
+    "unassessed": 198,
+    "verified": 103,
     "implemented": 11
   },
   "packages": [
@@ -274,17 +274,41 @@
         {
           "id": "GS2-U01.1",
           "title": "Inventory common WinForms UI ABI and canonical assembly source",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+          "runs": [
+            48502087703
+          ],
+          "note": "Inventory: src/Opsis.UI/Opsis.UI.csproj is public WinForms candidate source, .NET 11, assembly Opsis.UI 0.1.0.0, file 0.7.0.0, embedded locales. Existing shared control, theme/token, motion, glass, window chrome, settings and glyph sources inventoried; exact host and two plugin consumer contract in ci.yml. Canonical candidate source, not private producer retirement.",
+          "assessed_in": "ROLLING17-UI-PRIORITY",
+          "evidence_kind": "reassessed_exact_ci_and_source_inventory"
         },
         {
           "id": "GS2-U01.2",
           "title": "Verify exact shared DLL and host load context",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+          "runs": [
+            48502087703
+          ],
+          "note": "Exact Windows candidate test and real host job succeeded: same hash staged and published to host and both plugins; runtime gate requires a single loaded Opsis.UI in default context, matching SHA256, MVID and path. Pinned 3750 host, not current 3800 production pin.",
+          "assessed_in": "ROLLING17-UI-PRIORITY",
+          "evidence_kind": "reassessed_exact_ci_and_source_inventory"
         },
         {
           "id": "GS2-U01.3",
           "title": "Exercise existing consumer contract regression",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+          "runs": [
+            48502087703
+          ],
+          "note": "Existing Crawler and Chronikologio plugin suites ran against exact candidate with nonzero all-pass TRX counters; actual host loads both, plugin widget and feed checks PASS. Pinned consumer scope only.",
+          "assessed_in": "ROLLING17-UI-PRIORITY",
+          "evidence_kind": "reassessed_exact_ci_and_source_inventory"
         }
       ]
     },
@@ -319,7 +343,16 @@
         {
           "id": "GS2-U02.3",
           "title": "Complete independent WPF producer acceptance",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "f281e9775a1251984ccb18b79e7b8ab95a4a6a42",
+          "runs": [
+            48281937436,
+            48530352569
+          ],
+          "note": "Independent public WPF producer STA smoke, visual/contrast/automation capture, resource churn and exact tested DLL/package stage succeeded; separate frozen WPF candidate and five consumer integration gates succeeded. Public producer software acceptance only, not private history, stable publication or physical monitor evidence.",
+          "assessed_in": "ROLLING17-UI-PRIORITY",
+          "evidence_kind": "reassessed_exact_ci_and_source_inventory"
         }
       ]
     },
@@ -550,7 +583,16 @@
         {
           "id": "GS2-U08.1",
           "title": "Inventory common UI composition API",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+          "runs": [
+            48496061206,
+            48498097388
+          ],
+          "note": "Inventory of public optional Composition API: CompositionGlassStyle.FromState, CompositionGlassRenderer (Attach, TryRecover, Diagnostics, Dispose), CompositionGlassPane (Render, SetBackdrop, Dispose), CompositionPaneBinding (Sync, ActiveChanged, SubmitBackdrop, Dispose); managed project references existing Opsis.UI GlassState and optional native DLL; native/managed boundaries and legacy-owner exclusion documented. No deployment claim.",
+          "assessed_in": "ROLLING17-UI-PRIORITY",
+          "evidence_kind": "reassessed_exact_ci_and_source_inventory"
         },
         {
           "id": "GS2-U08.2",
@@ -4697,8 +4739,8 @@
     },
     "Opsis.UI": {
       "total": 12,
-      "unassessed": 9,
-      "verified": 3,
+      "unassessed": 4,
+      "verified": 8,
       "implemented": 0
     },
     "GearWin": {
@@ -15969,158 +16011,269 @@
         ],
         "physical_qa": "Claude Desktop at final candidate; no physical acceptance in this pass."
       }
+    },
+    {
+      "pass": "ROLLING-GIGA-PASS-16",
+      "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
+      "scope": "Rotate to remaining active apps while OPSIS integration blocked. No OPSIS 3.0, GearWin, Chronikologio or archived repository changes.",
+      "counts": {
+        "unassessed": 203,
+        "verified": 98,
+        "implemented": 11
+      },
+      "verified_percent": 31.41025641025641,
+      "goal": {
+        "percent": 35,
+        "minimum_verified": 110,
+        "remaining": 12
+      },
+      "verified_criteria": [],
+      "progress_credit": 0,
+      "changes": [
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "branch": "main",
+          "prior": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+          "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
+          "scope": "Preserve same-day reviewed law draft files using distinct atomic, non-overwriting publication; existing legal rule values unchanged, no automatic activation; two regression tests added.",
+          "criteria": [
+            "GS3-E06.3"
+          ],
+          "runs": [
+            {
+              "id": 49201309375,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "integration": "active main fast-forward verified"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "branch": "main",
+          "prior": "79d88db3571dc0d9a56a5b06bc94ad950e0c4205",
+          "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+          "scope": "Consumer-only file calendar bridge: unique case-insensitive field names, unique valid dates, 31-day bound, normalized text deduplication preserving first order; ambiguous snapshots remove bridge feed; four regression cases. No producer change or new engine.",
+          "criteria": [
+            "GS2-N03.1",
+            "GS2-N03.2"
+          ],
+          "runs": [
+            {
+              "id": 49201384537,
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 49201384716,
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "integration": "active main fast-forward verified"
+        }
+      ],
+      "ci_evidence": [
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "branch": "integration/collage-advanced-a3",
+          "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
+          "success": [
+            49102250424,
+            49102250416,
+            49102250399,
+            49102250550,
+            49102250434,
+            49102250423,
+            49102250412,
+            49102250437,
+            49102250409,
+            49102250413,
+            49102250553,
+            49102246120
+          ],
+          "failure": [
+            49102250411
+          ],
+          "scope": "Native job 151042823641 strict render endpoint gate failed; actual LibVLC, DirectShow, MF and transport earlier steps passed."
+        },
+        {
+          "repo": "gs-applabs/Kombos",
+          "branch": "integration/opsis-wpf061-net11",
+          "head": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+          "success": [
+            49102167961,
+            49102167995
+          ]
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "head": "79d88db3571dc0d9a56a5b06bc94ad950e0c4205",
+          "success": [
+            49102120272,
+            49102120283
+          ]
+        },
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
+          "success": [
+            48713574009
+          ]
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "branch": "main",
+          "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
+          "success": [
+            48715860637
+          ],
+          "scope": "Synthetic WPF, reader/export and install/uninstall only; not full permitted real corpus."
+        },
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "branch": "main",
+          "head": "82e9a53989d65a5c95607fb2a18199367c14b087",
+          "success": [
+            49200844516,
+            49200844465
+          ],
+          "scope": "Production job 151357834200 actual integrated offline reader install and translation snapshot verification passed; no independent philological or accessibility acceptance."
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "branch": "candidate/wpf-0.6.1-net11",
+          "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+          "success": [
+            48530352569
+          ]
+        }
+      ],
+      "open": [
+        "New EnfiaPro and NewsCrawler exact CI pending; no full criterion promoted.",
+        "Media Suite physical render endpoint strict gate remains.",
+        "Kombos physical shell and cross-app gateway acceptance open.",
+        "HELLENIKA editorial/accessibility and PGK actual permitted corpus remain open.",
+        "Opsis.UI public independent producer consolidation and physical consumer acceptance remain open.",
+        "Opsis 3800 candidate awaiting authorized integration."
+      ],
+      "preserved_opsis": "e8ad950ec24de756ca7c9ecb6cc767ad8f3d8a54",
+      "physical_qa": "Claude Desktop after exact candidate CI",
+      "archived_excluded": [
+        "OpsisAppearance",
+        "OpsisMediaPlayerPro"
+      ]
     }
   ],
   "rolling_giga_pass": {
-    "pass": "ROLLING-GIGA-PASS-16",
+    "pass": "ROLLING-ULTRA-GIGA-PASS-17",
     "policy": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
-    "scope": "Rotate to remaining active apps while OPSIS integration blocked. No OPSIS 3.0, GearWin, Chronikologio or archived repository changes.",
+    "scope": "User reprioritized Opsis.UI to 100%; focus on unified public candidate, preserve other app CI. No GearWin/Chronikologio/archived repository changes. Read-only prior consumer CI evidence.",
     "counts": {
-      "unassessed": 203,
-      "verified": 98,
+      "unassessed": 198,
+      "verified": 103,
       "implemented": 11
     },
-    "verified_percent": 31.41025641025641,
+    "verified_percent": 33.01282051282051,
     "goal": {
       "percent": 35,
       "minimum_verified": 110,
       "remaining": 12
     },
-    "verified_criteria": [],
-    "progress_credit": 0,
+    "verified_criteria": [
+      "GS2-U01.1",
+      "GS2-U01.2",
+      "GS2-U01.3",
+      "GS2-U02.3",
+      "GS2-U08.1"
+    ],
+    "progress_credit": 5,
     "changes": [
       {
-        "repo": "gs-applabs/EnfiaPro",
-        "branch": "main",
-        "prior": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
-        "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
-        "scope": "Preserve same-day reviewed law draft files using distinct atomic, non-overwriting publication; existing legal rule values unchanged, no automatic activation; two regression tests added.",
-        "criteria": [
-          "GS3-E06.3"
-        ],
+        "repo": "gs-applabs/Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "prior": "2126ca843e6502ae555eb913eaaf10a4f61fe872",
+        "head": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+        "scope": "Fix same-HWND composition callback invalidation on release; deterministic hidden form regression. Existing WPF and Composition workflows now run for every unified 0.7 candidate push, no cancellation, publication gate unchanged. Five files changed; active candidate fast-forward confirmed.",
         "runs": [
           {
-            "id": 49201309375,
-            "status": "in_progress",
-            "conclusion": null
-          }
-        ],
-        "integration": "active main fast-forward verified"
-      },
-      {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "branch": "main",
-        "prior": "79d88db3571dc0d9a56a5b06bc94ad950e0c4205",
-        "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
-        "scope": "Consumer-only file calendar bridge: unique case-insensitive field names, unique valid dates, 31-day bound, normalized text deduplication preserving first order; ambiguous snapshots remove bridge feed; four regression cases. No producer change or new engine.",
-        "criteria": [
-          "GS2-N03.1",
-          "GS2-N03.2"
-        ],
-        "runs": [
-          {
-            "id": 49201384537,
+            "id": 49201816745,
             "status": "in_progress",
             "conclusion": null
           },
           {
-            "id": 49201384716,
+            "id": 49201816775,
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 49201816762,
             "status": "in_progress",
             "conclusion": null
           }
-        ],
-        "integration": "active main fast-forward verified"
+        ]
       }
     ],
     "ci_evidence": [
       {
-        "repo": "gs-applabs/OpsisMediaSuite",
-        "branch": "integration/collage-advanced-a3",
-        "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
+        "repo": "gs-applabs/EnfiaPro",
+        "head": "e0d0c7e091dc4eaee3ce6b6d53c32abf4ad0bb63",
         "success": [
-          49102250424,
-          49102250416,
-          49102250399,
-          49102250550,
-          49102250434,
-          49102250423,
-          49102250412,
-          49102250437,
-          49102250409,
-          49102250413,
-          49102250553,
-          49102246120
+          49201309375
         ],
+        "scope": "Draft persistence software test passed; full editorial/legal workflow not closed."
+      },
+      {
+        "repo": "gs-applabs/OpsisNewsCrawler",
+        "head": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "success": [
+          49201384716
+        ],
+        "pending": [
+          49201384537
+        ],
+        "scope": "Calendar bridge regressions Windows tests passed; installer remains active."
+      },
+      {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "head": "03289c0cf2b418f59b2f5f307c3422979e719abc",
+        "success_count": 12,
         "failure": [
           49102250411
         ],
-        "scope": "Native job 151042823641 strict render endpoint gate failed; actual LibVLC, DirectShow, MF and transport earlier steps passed."
+        "scope": "Known strict physical audio endpoint gate; not relaxed."
       },
       {
         "repo": "gs-applabs/Kombos",
-        "branch": "integration/opsis-wpf061-net11",
         "head": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
         "success": [
           49102167961,
           49102167995
         ]
-      },
-      {
-        "repo": "gs-applabs/OpsisNewsCrawler",
-        "head": "79d88db3571dc0d9a56a5b06bc94ad950e0c4205",
-        "success": [
-          49102120272,
-          49102120283
-        ]
-      },
-      {
-        "repo": "gs-applabs/EnfiaPro",
-        "head": "8b746d9abaa8fe066e0d96dfbfc993c3fce1195b",
-        "success": [
-          48713574009
-        ]
-      },
-      {
-        "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "branch": "main",
-        "head": "d7627765f341ac3b2fc5d78e042054578cd49321",
-        "success": [
-          48715860637
-        ],
-        "scope": "Synthetic WPF, reader/export and install/uninstall only; not full permitted real corpus."
-      },
-      {
-        "repo": "gs-applabs/HELLENIKA",
-        "branch": "main",
-        "head": "82e9a53989d65a5c95607fb2a18199367c14b087",
-        "success": [
-          49200844516,
-          49200844465
-        ],
-        "scope": "Production job 151357834200 actual integrated offline reader install and translation snapshot verification passed; no independent philological or accessibility acceptance."
-      },
-      {
-        "repo": "gs-applabs/Opsis.UI-public",
-        "branch": "candidate/wpf-0.6.1-net11",
-        "head": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
-        "success": [
-          48530352569
-        ]
       }
     ],
+    "ui_consolidation": {
+      "public_main": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+      "private_master": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+      "private_active": true,
+      "private_failed_candidate": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+      "private_failed_runs": [
+        47336408830,
+        47333350765,
+        47333342710
+      ],
+      "public_candidate": "ced6009fbeef4070c46f4f3301a0b4c0da94359e",
+      "delivery_branch": "eeef4920ebf569e3d5433bda35e8f9c0d7d0b75d",
+      "delivery_diverged": true,
+      "delivery_ci_runs": 0,
+      "policy": "No private data transfer or retirement; no stable release or consumer pin changes until acceptance. Do not equate public candidate with unified production."
+    },
     "open": [
-      "New EnfiaPro and NewsCrawler exact CI pending; no full criterion promoted.",
-      "Media Suite physical render endpoint strict gate remains.",
-      "Kombos physical shell and cross-app gateway acceptance open.",
-      "HELLENIKA editorial/accessibility and PGK actual permitted corpus remain open.",
-      "Opsis.UI public independent producer consolidation and physical consumer acceptance remain open.",
-      "Opsis 3800 candidate awaiting authorized integration."
+      "Exact new three UI workflows pending; no fresh candidate certification.",
+      "Reproducible WPF rebuild/package, one canonical producer and production pins, redundant private dependencies, Composition ABI in actual consumers, distinct reduced-motion fallback criterion reconciliation, exact 0.7 package and physical compatibility, approved publication remain open.",
+      "Private history reconciliation, no public exposure of private-only work.",
+      "Media/creative and other apps no new source in this pass because user prioritized UI; resume after UI gate, preserving ongoing jobs."
     ],
-    "preserved_opsis": "e8ad950ec24de756ca7c9ecb6cc767ad8f3d8a54",
-    "physical_qa": "Claude Desktop after exact candidate CI",
-    "archived_excluded": [
-      "OpsisAppearance",
-      "OpsisMediaPlayerPro"
-    ]
+    "physical_qa": "Not performed; exact candidate first."
   }
 }
