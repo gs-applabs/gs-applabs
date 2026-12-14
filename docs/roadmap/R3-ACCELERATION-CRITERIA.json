@@ -6799,23 +6799,23 @@
         {
           "id": 49166148335,
           "name": "OPSIS 3800 actual installer upgrade acceptance",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49166148338,
           "name": "OPSIS 3800 core foundation (development only)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49166148386,
           "name": "Opsis RC plugin compatibility",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
-      "verification": "implemented_pending_exact_ci",
+      "verification": "exact_ci_passed_full_feature_acceptance_open",
       "remaining_modules": [
         "start.shell-replacement",
         "explorer.advanced",
@@ -6824,6 +6824,38 @@
       ],
       "windhawk": "No completed matching integration located in branch inventory and open PRs; no merge.",
       "physical_qa": "Not executed; baseline artifact recorded; current candidate requires exact CI and physical evidence.",
+      "progress_credit": 0
+    },
+    "final_core_gap_closure_02": {
+      "pass": "FINAL CORE GAP CLOSURE 02",
+      "base": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "candidate": "645fbe50bb685a71d816dd21a97e1d74a2e9abfa",
+      "branch": "develop/3.6.0.3750",
+      "version": "3.6.0.3800",
+      "status": "candidate_commit_created_branch_update_blocked",
+      "active_head": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "scope": [
+        {
+          "module": "explorer.advanced",
+          "change": "Reviewed named-session duplicate with stale-source guard and explicit confirmation."
+        },
+        {
+          "module": "theme.gallery-marketplace",
+          "change": "Reject reserved Windows asset names and control characters; check cancellation before cache publication."
+        },
+        {
+          "module": "widgets.rainmeter-bridge",
+          "change": "Literal Time format expansion under existing fixed format table."
+        },
+        {
+          "module": "start.shell-replacement",
+          "change": "Preserve selected pin order and recheck queued scan folders; no exclusive takeover."
+        }
+      ],
+      "regression_cases": 9,
+      "ci": [],
+      "verification": "not_integrated_not_ci_tested",
+      "windhawk": "No completed matching integration located in available branch inventory or open PRs.",
       "progress_credit": 0
     }
   },
