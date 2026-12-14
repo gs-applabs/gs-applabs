@@ -28,10 +28,8 @@
     "rolling_giga_pass": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
     "paused_applications": {
       "effective": "ROLLING-GIGA-PASS-04",
-      "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator. CLOSURE14 exception: owner resumes Chronikologio for published release reconciliation, CI repair and UI adoption preparation only; GearWin remains paused and broad rolling scope is unchanged.",
-      "repos": [
-        "gs-applabs/GearWin"
-      ],
+      "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator. CLOSURE14 exception: owner resumes Chronikologio for published release reconciliation, CI repair and UI adoption preparation only; GearWin remains paused and broad rolling scope is unchanged. CLOSURE17 supersedes GearWin pause for central progress reconciliation and UI adoption preparation; no competing implementation, new GearWin CI or branch.",
+      "repos": [],
       "last_observed": [
         {
           "repo": "gs-applabs/GearWin",
@@ -65,9 +63,9 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 193,
+    "unassessed": 192,
     "verified": 107,
-    "implemented": 12
+    "implemented": 13
   },
   "packages": [
     {
@@ -379,7 +377,15 @@
         {
           "id": "GS2-U03.1",
           "title": "Pin GearWin WPF dependency and installed hash",
-          "state": "unassessed"
+          "state": "implemented",
+          "repo": "gs-applabs/GearWin",
+          "commit": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+          "runs": [
+            49213215909
+          ],
+          "note": "Existing WPF branch has committed DLL, manifest and enforced SHA/assembly identity. Exact public provider job 151424644800 at separate GearWin 7.1 source 7fa9681146288964c4a278c073f776856b500a87 verified build-copy hashes and all 1971 tests; installed hash and exact 7.5 production pin remain unverified. Scoped source implementation only.",
+          "assessed_in": "CLOSURE17",
+          "evidence_kind": "exact_source_pin_and_separate_ci_build_copy_evidence"
         },
         {
           "id": "GS2-U03.2",
@@ -4808,9 +4814,9 @@
     },
     "GearWin": {
       "total": 18,
-      "unassessed": 10,
+      "unassessed": 9,
       "verified": 8,
-      "implemented": 0
+      "implemented": 1
     },
     "Kombos": {
       "total": 18,
@@ -22725,5 +22731,177 @@
       }
     },
     "progress_credit": 0
+  },
+  "closure17": {
+    "date": "2026-12-14",
+    "passes": [
+      "CLOSURE16_PUBLIC_MAIN_FAST_FORWARD",
+      "CLOSURE17_GEARWIN_AND_SINGLE_PROVIDER_LEDGER"
+    ],
+    "public": {
+      "main_before": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+      "main_after": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "fast_forward_commits": 11,
+      "new_provider_ci": 0,
+      "source_bytes_unchanged": true
+    },
+    "private": {
+      "repo": "gs-applabs/Opsis.UI",
+      "archive_authorized": true,
+      "archive_observed": false,
+      "action": {
+        "status": "REQUIRED",
+        "settings_url": "https://github.com/gs-applabs/Opsis.UI/settings",
+        "instruction": "Archive the private repository via Settings > General > Danger Zone > Archive this repository. Do not delete history, do not archive public Opsis.UI-public. Current connector has no repository archive mutation. No legacy producer use after retirement."
+      }
+    },
+    "ui": {
+      "canonical_repo": "gs-applabs/Opsis.UI-public",
+      "historical_owner_aliases": [
+        "Opsis.UI",
+        "Opsis.UI-public"
+      ],
+      "total": 18,
+      "verified": 15,
+      "implemented": 1,
+      "unassessed": 2,
+      "verified_percent": 83.33,
+      "source_main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "provider_software": "3 exact successful CI and unified artifact; main now identical",
+      "archive_status": "OWNER_ACTION_REQUIRED_NOT_ARCHIVED",
+      "physical_acceptance": "NOT_TESTED",
+      "stable_release": "NOT_PUBLISHED"
+    },
+    "gearwin": {
+      "version": "7.5.0",
+      "last_completed_report": "PASS27",
+      "followup_report": "PASS28 in progress at last available session report",
+      "provenance": "Prior parallel GearWin session reports; exact PASS27/PASS28 commit refs are not visible in connected GitHub branch list or available conversation retrieval; not independently certified in this central pass",
+      "core": {
+        "verified": 43,
+        "total": 56,
+        "percent": 76.79
+      },
+      "expanded": {
+        "verified": 43,
+        "total": 98,
+        "percent": 43.88
+      },
+      "remaining": {
+        "mixed": 4,
+        "external": 3,
+        "final": 6
+      },
+      "mixed_scope": [
+        "StatusService propagation",
+        "Recovery/undo protected journal",
+        "Universal Update Engine",
+        "Installer and production UI adoption"
+      ],
+      "reported_pass27": {
+        "code_commits": 5,
+        "roadmap_commits": 1,
+        "new_ci": 0,
+        "production_pin_changed": false
+      },
+      "reported_pass28": "Startup/security/reporting/Gaming status propagation changes reported; undo protected journal and installer startup updater reconciliation not certified.",
+      "external_scope": [
+        "ViVeTool/build compatibility",
+        "Exact WPF production promotion",
+        "Other external acceptance prerequisites; do not infer closure"
+      ],
+      "current_connected_gearwin": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+        "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+        "provider_ci": 49213215909,
+        "job": 151424644800,
+        "tests": {
+          "passed": 1971,
+          "failed": 0,
+          "skipped": 0
+        },
+        "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+      }
+    },
+    "adoption": {
+      "rows": 17,
+      "primary_pin_checks": 14,
+      "actual_staging_runs": 0,
+      "production_pins_changed": false,
+      "gearwin_row": "GearWin@integration/opsis-wpf061-net11"
+    },
+    "progress_credit": 0
+  },
+  "canonical_ui_status": {
+    "canonical_repo": "gs-applabs/Opsis.UI-public",
+    "historical_owner_aliases": [
+      "Opsis.UI",
+      "Opsis.UI-public"
+    ],
+    "total": 18,
+    "verified": 15,
+    "implemented": 1,
+    "unassessed": 2,
+    "verified_percent": 83.33,
+    "source_main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+    "provider_software": "3 exact successful CI and unified artifact; main now identical",
+    "archive_status": "OWNER_ACTION_REQUIRED_NOT_ARCHIVED",
+    "physical_acceptance": "NOT_TESTED",
+    "stable_release": "NOT_PUBLISHED"
+  },
+  "gearwin_independent_roadmap_r2": {
+    "version": "7.5.0",
+    "last_completed_report": "PASS27",
+    "followup_report": "PASS28 in progress at last available session report",
+    "provenance": "Prior parallel GearWin session reports; exact PASS27/PASS28 commit refs are not visible in connected GitHub branch list or available conversation retrieval; not independently certified in this central pass",
+    "core": {
+      "verified": 43,
+      "total": 56,
+      "percent": 76.79
+    },
+    "expanded": {
+      "verified": 43,
+      "total": 98,
+      "percent": 43.88
+    },
+    "remaining": {
+      "mixed": 4,
+      "external": 3,
+      "final": 6
+    },
+    "mixed_scope": [
+      "StatusService propagation",
+      "Recovery/undo protected journal",
+      "Universal Update Engine",
+      "Installer and production UI adoption"
+    ],
+    "reported_pass27": {
+      "code_commits": 5,
+      "roadmap_commits": 1,
+      "new_ci": 0,
+      "production_pin_changed": false
+    },
+    "reported_pass28": "Startup/security/reporting/Gaming status propagation changes reported; undo protected journal and installer startup updater reconciliation not certified.",
+    "external_scope": [
+      "ViVeTool/build compatibility",
+      "Exact WPF production promotion",
+      "Other external acceptance prerequisites; do not infer closure"
+    ],
+    "current_connected_gearwin": {
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+      "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+      "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+      "provider_ci": 49213215909,
+      "job": 151424644800,
+      "tests": {
+        "passed": 1971,
+        "failed": 0,
+        "skipped": 0
+      },
+      "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+    }
   }
 }

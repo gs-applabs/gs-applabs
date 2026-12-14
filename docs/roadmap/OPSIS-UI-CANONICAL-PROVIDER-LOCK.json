@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "policy": "sole canonical provider for new development; no production repin without explicit acceptance",
+  "policy": "sole public canonical provider for all ongoing development; main exact accepted candidate, CI provenance preserved; private repository archive mandatory; no production repin without acceptance",
   "provider": {
     "repo": "gs-applabs/Opsis.UI-public",
     "branch": "candidate/ui-0.7.0",
@@ -81,7 +81,7 @@
         "reason": "historical independent WPF certification"
       }
     ],
-    "delete_or_archive": false,
+    "delete_or_archive": true,
     "historical_inventory": {
       "count": 28,
       "refs": [
@@ -229,10 +229,13 @@
       "scope": "All 28 refs (27 unique SHAs) inspected at tree level for shared CI/release workflow inventory; 17 branches have selected shared CI/release workflow definitions including master. Historical branches still may execute their own old workflow if pushed or manually dispatched. No repository-wide technical branch freeze applied; branch-protection/disable API not available through current connector. No historical refs deleted."
     },
     "owner_action": {
-      "status": "REQUIRED_FOR_FULL_TECHNICAL_RETIREMENT",
-      "settings_url": "https://github.com/gs-applabs/Opsis.UI/settings/actions",
-      "instruction": "Under Actions permissions, select Disable actions, save; applies only to private Opsis.UI. Retain all branches/history and prior approved archives. If legacy recovery is required, use explicit authorized temporary re-enablement, not a new distribution path. No setting change performed."
-    }
+      "status": "REQUIRED",
+      "settings_url": "https://github.com/gs-applabs/Opsis.UI/settings",
+      "instruction": "Archive the private repository via Settings > General > Danger Zone > Archive this repository. Do not delete history, do not archive public Opsis.UI-public. Current connector has no repository archive mutation. No legacy producer use after retirement."
+    },
+    "archive_requested": true,
+    "archive_observed": false,
+    "archive_status": "OWNER_ACTION_REQUIRED_NOT_ARCHIVED"
   },
   "consumers": [
     {
@@ -375,12 +378,36 @@
       "branch": "main",
       "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
       "scope": "Two component rows: WinForms host/plugin and standalone WPF; no production repin."
+    },
+    {
+      "repo": "GearWin",
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+      "mode": "Existing WPF offline dependency pin; exact public provider consumer build evidence at distinct pinned 7.1 source; no 7.5 production promotion",
+      "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
+      "files": [
+        "wpf/OptimizerWpf/OptimizerWpf.csproj",
+        "wpf/OptimizerWpf/libs/Opsis.UI.Wpf.manifest.json",
+        "wpf/OptimizerWpf/libs/Opsis.UI.Wpf.dll"
+      ],
+      "candidate_test": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+        "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+        "provider_ci": 49213215909,
+        "job": 151424644800,
+        "tests": {
+          "passed": 1971,
+          "failed": 0,
+          "skipped": 0
+        },
+        "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+      }
     }
   ],
   "excluded": {
-    "paused": [
-      "GearWin"
-    ],
+    "paused": [],
     "archived": [
       "OpsisAppearance",
       "OpsisMediaPlayerPro"
@@ -388,7 +415,7 @@
     "owner_controlled": [
       "OPSIS 3.0"
     ],
-    "scope": "GearWin remains paused; Chronikologio resumed only for UI adoption preparation and release reconciliation. Archived and owner-controlled repos remain excluded."
+    "scope": "GearWin resumed for status reconciliation and exact UI adoption preparation; independent implementation remains with its existing owner. Chronikologio scoped adoption/release reconciliation retained. Archived products and owner-controlled OPSIS 3.0 excluded."
   },
   "scope": "Targeted project/build/workflow and token provenance inventory at listed revisions. Not exhaustive of every script, private branch or out-of-organization consumer.",
   "release": {
@@ -400,7 +427,7 @@
       "Physical acceptance of exact package (NOT_TESTED)",
       "Owner confirmation and approved publication",
       "Apply and verify coordinated consumer promotion at reviewed heads (staging prepared; no production writes)",
-      "Disable Actions at private repository level if owner elects to fully retire historical recovery workflows; current connector has no such write operation"
+      "Owner archives private repository; archive operation unavailable in current connector"
     ]
   },
   "adoption_plan": "docs/roadmap/OPSIS-UI-ADOPTION-PLAN.json",
@@ -490,5 +517,114 @@
       }
     ],
     "scope": "Review only; no DLL promotion"
+  },
+  "canonical_provider": {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+    "ci_ref": "candidate/ui-0.7.0",
+    "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+    "policy": "Only public repository is authorized for ongoing source, dependency adoption and distribution. Private repository must be archived, not used as producer."
+  },
+  "closure17": {
+    "date": "2026-12-14",
+    "passes": [
+      "CLOSURE16_PUBLIC_MAIN_FAST_FORWARD",
+      "CLOSURE17_GEARWIN_AND_SINGLE_PROVIDER_LEDGER"
+    ],
+    "public": {
+      "main_before": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+      "main_after": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "fast_forward_commits": 11,
+      "new_provider_ci": 0,
+      "source_bytes_unchanged": true
+    },
+    "private": {
+      "repo": "gs-applabs/Opsis.UI",
+      "archive_authorized": true,
+      "archive_observed": false,
+      "action": {
+        "status": "REQUIRED",
+        "settings_url": "https://github.com/gs-applabs/Opsis.UI/settings",
+        "instruction": "Archive the private repository via Settings > General > Danger Zone > Archive this repository. Do not delete history, do not archive public Opsis.UI-public. Current connector has no repository archive mutation. No legacy producer use after retirement."
+      }
+    },
+    "ui": {
+      "canonical_repo": "gs-applabs/Opsis.UI-public",
+      "historical_owner_aliases": [
+        "Opsis.UI",
+        "Opsis.UI-public"
+      ],
+      "total": 18,
+      "verified": 15,
+      "implemented": 1,
+      "unassessed": 2,
+      "verified_percent": 83.33,
+      "source_main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "provider_software": "3 exact successful CI and unified artifact; main now identical",
+      "archive_status": "OWNER_ACTION_REQUIRED_NOT_ARCHIVED",
+      "physical_acceptance": "NOT_TESTED",
+      "stable_release": "NOT_PUBLISHED"
+    },
+    "gearwin": {
+      "version": "7.5.0",
+      "last_completed_report": "PASS27",
+      "followup_report": "PASS28 in progress at last available session report",
+      "provenance": "Prior parallel GearWin session reports; exact PASS27/PASS28 commit refs are not visible in connected GitHub branch list or available conversation retrieval; not independently certified in this central pass",
+      "core": {
+        "verified": 43,
+        "total": 56,
+        "percent": 76.79
+      },
+      "expanded": {
+        "verified": 43,
+        "total": 98,
+        "percent": 43.88
+      },
+      "remaining": {
+        "mixed": 4,
+        "external": 3,
+        "final": 6
+      },
+      "mixed_scope": [
+        "StatusService propagation",
+        "Recovery/undo protected journal",
+        "Universal Update Engine",
+        "Installer and production UI adoption"
+      ],
+      "reported_pass27": {
+        "code_commits": 5,
+        "roadmap_commits": 1,
+        "new_ci": 0,
+        "production_pin_changed": false
+      },
+      "reported_pass28": "Startup/security/reporting/Gaming status propagation changes reported; undo protected journal and installer startup updater reconciliation not certified.",
+      "external_scope": [
+        "ViVeTool/build compatibility",
+        "Exact WPF production promotion",
+        "Other external acceptance prerequisites; do not infer closure"
+      ],
+      "current_connected_gearwin": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+        "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+        "provider_ci": 49213215909,
+        "job": 151424644800,
+        "tests": {
+          "passed": 1971,
+          "failed": 0,
+          "skipped": 0
+        },
+        "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+      }
+    },
+    "adoption": {
+      "rows": 17,
+      "primary_pin_checks": 14,
+      "actual_staging_runs": 0,
+      "production_pins_changed": false,
+      "gearwin_row": "GearWin@integration/opsis-wpf061-net11"
+    },
+    "progress_credit": 0
   }
 }

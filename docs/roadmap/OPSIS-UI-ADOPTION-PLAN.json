@@ -683,12 +683,73 @@
         "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
         "distribution": "CI artifact, not stable release"
       }
+    },
+    {
+      "id": "GearWin@integration/opsis-wpf061-net11",
+      "repo": "gs-applabs/GearWin",
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+      "baseline_files": [
+        {
+          "path": "wpf/OptimizerWpf/libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "wpf/OptimizerWpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "wpf/OptimizerWpf/OptimizerWpf.csproj",
+          "git_blob": "46037dcb1659bcff824b4b3907c0d4db87f388e1"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Coordinate current GearWin 7.5 owner with this historical/offline 7.1 adoption branch; stage exact WPF DLL, manifest and project hash together only on reviewed intended target; preserve candidate and installer publish guards, execute exact current build/installer deployed SHA256, then physical acceptance. Never substitute this 7.1 branch for 7.5.",
+      "remote_baseline": {
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+          "bytes": 40960,
+          "verified": "PASS by identical Git blob to previously byte-verified WPF baseline; no new download"
+        },
+        "scope": "Exact current existing WPF branch tree and primary hash pin; not current GearWin 7.5 source or actual installed binary"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      },
+      "parallel_owner_evidence": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+        "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+        "provider_ci": 49213215909,
+        "job": 151424644800,
+        "tests": {
+          "passed": 1971,
+          "failed": 0,
+          "skipped": 0
+        },
+        "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+      }
     }
   ],
   "excluded": {
-    "paused": [
-      "GearWin"
-    ],
+    "paused": [],
     "archived": [
       "OpsisAppearance",
       "OpsisMediaPlayerPro"
@@ -696,7 +757,7 @@
     "owner_controlled": [
       "OPSIS 3.0"
     ],
-    "scope": "GearWin remains paused; Chronikologio resumed only for UI adoption preparation and release reconciliation. Archived and owner-controlled repos remain excluded."
+    "scope": "GearWin resumed for status reconciliation and exact UI adoption preparation; independent implementation remains with its existing owner. Chronikologio scoped adoption/release reconciliation retained. Archived products and owner-controlled OPSIS 3.0 excluded."
   },
   "nonsoftware": [
     {
@@ -713,16 +774,16 @@
   ],
   "note": "No automatic changes or new CI. Target hashes derive from verified actual archive; baseline hashes reflect inspected source. HEAD changes require fresh review. Historical producer CI retained; no private artifact used for new adoption.",
   "remote_baseline_verification": {
-    "rows": 16,
-    "matched": 16,
-    "binary_rows": 13,
-    "byte_verified": 13,
+    "rows": 17,
+    "matched": 17,
+    "binary_rows": 14,
+    "byte_verified": 14,
     "refreshed_heads": {
       "Pagkosmia-Logotechnia@main": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
       "HELLENIKA@main": "f88c1ade7e7dd5d76f021c786a5f145c851ae519",
       "Opsis@develop/3.6.0.3800": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4"
     },
-    "receipt_scope": "Exact Git trees and actual bytes for prior locked revisions; identical binary blobs at refreshed heads. No build or local checkout. Chronikologio adds two component rows using exact identical previously byte-verified Git blobs; not separately downloaded this pass."
+    "receipt_scope": "Exact Git trees and actual bytes for prior locked revisions; identical binary blobs at refreshed heads. No build or local checkout. Chronikologio adds two component rows using exact identical previously byte-verified Git blobs; not separately downloaded this pass. CLOSURE17 adds GearWin existing WPF adoption branch by identical previously verified DLL blob and exact project pin; no independent new binary download."
   },
   "staging": {
     "path": "tools/roadmap/stage-ui-adoption.py",
@@ -851,9 +912,18 @@
         "old_pin_count": 1,
         "source_match": true,
         "scope": "Exact current source; not build"
+      },
+      {
+        "id": "GearWin@integration/opsis-wpf061-net11",
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "project": "wpf/OptimizerWpf/OptimizerWpf.csproj",
+        "blob": "46037dcb1659bcff824b4b3907c0d4db87f388e1",
+        "old_pin_count": 1,
+        "source_match": true,
+        "scope": "Exact connected WPF branch source; not GearWin 7.5 or installed runtime"
       }
     ],
-    "rows_with_primary_pin": 13,
+    "rows_with_primary_pin": 14,
     "token_only_or_no_current_dll": 3,
     "actual_consumer_staging_runs": 0
   },
@@ -917,5 +987,114 @@
       }
     ],
     "scope": "Review only; no DLL promotion"
+  },
+  "canonical_provider": {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+    "ci_ref": "candidate/ui-0.7.0",
+    "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+    "policy": "Only public repository is authorized for ongoing source, dependency adoption and distribution. Private repository must be archived, not used as producer."
+  },
+  "closure17": {
+    "date": "2026-12-14",
+    "passes": [
+      "CLOSURE16_PUBLIC_MAIN_FAST_FORWARD",
+      "CLOSURE17_GEARWIN_AND_SINGLE_PROVIDER_LEDGER"
+    ],
+    "public": {
+      "main_before": "8a8c7cc1953008e3d5d483307a2fbc4ae65fb843",
+      "main_after": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "fast_forward_commits": 11,
+      "new_provider_ci": 0,
+      "source_bytes_unchanged": true
+    },
+    "private": {
+      "repo": "gs-applabs/Opsis.UI",
+      "archive_authorized": true,
+      "archive_observed": false,
+      "action": {
+        "status": "REQUIRED",
+        "settings_url": "https://github.com/gs-applabs/Opsis.UI/settings",
+        "instruction": "Archive the private repository via Settings > General > Danger Zone > Archive this repository. Do not delete history, do not archive public Opsis.UI-public. Current connector has no repository archive mutation. No legacy producer use after retirement."
+      }
+    },
+    "ui": {
+      "canonical_repo": "gs-applabs/Opsis.UI-public",
+      "historical_owner_aliases": [
+        "Opsis.UI",
+        "Opsis.UI-public"
+      ],
+      "total": 18,
+      "verified": 15,
+      "implemented": 1,
+      "unassessed": 2,
+      "verified_percent": 83.33,
+      "source_main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "provider_software": "3 exact successful CI and unified artifact; main now identical",
+      "archive_status": "OWNER_ACTION_REQUIRED_NOT_ARCHIVED",
+      "physical_acceptance": "NOT_TESTED",
+      "stable_release": "NOT_PUBLISHED"
+    },
+    "gearwin": {
+      "version": "7.5.0",
+      "last_completed_report": "PASS27",
+      "followup_report": "PASS28 in progress at last available session report",
+      "provenance": "Prior parallel GearWin session reports; exact PASS27/PASS28 commit refs are not visible in connected GitHub branch list or available conversation retrieval; not independently certified in this central pass",
+      "core": {
+        "verified": 43,
+        "total": 56,
+        "percent": 76.79
+      },
+      "expanded": {
+        "verified": 43,
+        "total": 98,
+        "percent": 43.88
+      },
+      "remaining": {
+        "mixed": 4,
+        "external": 3,
+        "final": 6
+      },
+      "mixed_scope": [
+        "StatusService propagation",
+        "Recovery/undo protected journal",
+        "Universal Update Engine",
+        "Installer and production UI adoption"
+      ],
+      "reported_pass27": {
+        "code_commits": 5,
+        "roadmap_commits": 1,
+        "new_ci": 0,
+        "production_pin_changed": false
+      },
+      "reported_pass28": "Startup/security/reporting/Gaming status propagation changes reported; undo protected journal and installer startup updater reconciliation not certified.",
+      "external_scope": [
+        "ViVeTool/build compatibility",
+        "Exact WPF production promotion",
+        "Other external acceptance prerequisites; do not infer closure"
+      ],
+      "current_connected_gearwin": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+        "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+        "provider_ci": 49213215909,
+        "job": 151424644800,
+        "tests": {
+          "passed": 1971,
+          "failed": 0,
+          "skipped": 0
+        },
+        "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+      }
+    },
+    "adoption": {
+      "rows": 17,
+      "primary_pin_checks": 14,
+      "actual_staging_runs": 0,
+      "production_pins_changed": false,
+      "gearwin_row": "GearWin@integration/opsis-wpf061-net11"
+    },
+    "progress_credit": 0
   }
 }
