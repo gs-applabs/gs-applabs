@@ -87,7 +87,7 @@ Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.
 
 ## 15/12/2026 — R376 consolidation and per-work editorial and visual backlog
 
-**Canonical active repository:** [Pagkosmia-Logotechnia-App](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App); former private repository is migration evidence only. Public main inspected at `79d80c1de709ddac3ec5f1167e7925894363f307`; public migration branch now `d0cf82caef66f7384bbe0b7aa48803c9005bcdee`. [PR #4](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/pull/4) remains open, not production release. The PR reported mergeable, but actual corpus/rights gates remain open.
+**Canonical active repository:** [Pagkosmia-Logotechnia-App](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App); former private repository is migration evidence only. Public main initially inspected at `79d80c1de709ddac3ec5f1167e7925894363f307`, then selectively consolidated in [`929d6ad`](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/929d6ad18040ef0d47b2a3bf05418bf4be493cfe); public migration branch now `d0cf82caef66f7384bbe0b7aa48803c9005bcdee`. [PR #4](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/pull/4) remains open, not production release. The PR reported mergeable, but actual corpus/rights gates remain open.
 
 ### Text and certification
 
@@ -95,7 +95,7 @@ Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.
 |---|---:|---|
 | R260 original paired-target rows | 128,919 | 117 work files / 120 catalogue entries |
 | R260 Greek aligned | 118,564 (91.97%) | Pinned historical count; actual bytes not reread |
-| R261–R376 recovery | 10,355 rows / 116 packets | 116/116 public migration branch Git blobs match current legacy main exactly; no duplicate recovery credit |
+| R261–R376 recovery | 10,355 rows / 116 packets | 116/116 public migration branch Git blobs match current legacy main exactly and now exist in canonical public main; no duplicate recovery credit |
 | R376 draft target | 128,919/128,919 (100%) | Target plus staged drafts, **not** actual canonical replay |
 | R376 readable 813 | 5,758/5,758 reported | Candidate file exists, 2,503,709 bytes, Git blob cb67a8ddc869d9715c62a09cd1dfbfef5e28567c; prior verification report only |
 | E003 reviewed | 10,355/128,919 (8.03%) | Snapshot-bound evidence, 2,185 corrections, 118,564 provisionally remaining |
@@ -239,3 +239,8 @@ Table notation: front/back candidate columns P/L denote exact original manifest 
 1. Preserve all exact public recovery packets and the 813 candidate. Retrieve hash-pinned R260 text ZIP (24,843,460 bytes, SHA256 95f8c9ba1c6e2c15f86b70544c8aba87c29ce949454ee4f07974f50ef10f12f7); full archive (322,818,484 bytes) required for artwork and installer. Do not fabricate archive bytes or merge/publish unapproved assets. Use existing replay tool, rights manifest and independent readback gates.
 2. Reconcile R376 by work/block/source hash, apply only matching reviewed edits, compare actual 117 work files; account for Greek-only/historical records. Then finish literary review of each work; no duplicate credit for already staged translation drafts.
 3. For each listed work, verify original cover association and two-paragraph summary; approve or replace only genuinely missing or inadequate designs; link interior scenes to exact text anchors and preserve character canon. Then A5/export/installer and real corpus acceptance. Do not retire migration source before verified backup and approved transfer.
+
+
+### Source consolidation — actual main commit
+
+357/357 exact previously public input blobs integrated into canonical main in commit `929d6ad18040ef0d47b2a3bf05418bf4be493cfe`; 105/106 prior files preserved exactly, only existing distribution document updated. This includes all 116 recovery packets, all previously public nonvisual translation/metadata data, historical review S29, and the recovered 813 candidate. No new private data or binary assets transferred. Actual production corpus not replayed; full migration PR #4 remains draft. New CI 49410159487 in progress at inspection. No criterion credit added.

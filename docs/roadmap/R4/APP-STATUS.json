@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "metric": "Scoped operational criteria, not full feature completion",
   "apps": [
     {
@@ -157,13 +157,16 @@
     },
     {
       "id": "Pagkosmia-Logotechnia",
-      "title": "Παγκόσμια Λογοτεχνία — private + public projection",
-      "done": "Private 5c13393/public c23e276 synchronized reader collections/profile recovery, no corpus changes. Public prior synthetic WPF scoped evidence. E003 adaptive snapshot 10,355/128,919 provisional reviewed rows=8.03%, 2,185 corrections, 118,564 remaining; 116 recovery packages previously reported. Private ea3c35f four CI failed; one job log 404 BlobNotFound. Historical candidates not canonical replay.",
-      "pending": "P0 recover exact permitted R260 paired archive or verified text-only replay with independent readback; R376 actual integration blocked, no public corpus leakage. Resolve log access and exact WPF, no guessed failure cause. Reconcile historical candidates and prior corrections by book/block ID+hash; do not redo recovered 116 packages; 118,564 provisional remaining, 117/120 inventory, full works/summaries/independent editorial. Reader search/notes/collections/offline, allowed real corpus and deterministic public code projection; installer last.",
-      "visual": "At least five approved interior illustrations/book where required, cover/back cover, consistent recurring characters (Holmes/Lupin), distinct meaningful scenes/engraving, exact paragraph links; don't regenerate approved art.",
+      "title": "Παγκόσμια Λογοτεχνία — canonical public repository",
+      "done": "Private 5c13393/public c23e276 synchronized reader collections/profile recovery, no corpus changes. Public prior synthetic WPF scoped evidence. E003 adaptive snapshot 10,355/128,919 provisional reviewed rows=8.03%, 2,185 corrections, 118,564 remaining; 116 recovery packages previously reported. Private ea3c35f four CI failed; one job log 404 BlobNotFound. Historical candidates not canonical replay. Canonical public main 929d6ad: 357/357 previously public translation/editorial source files exact after readback (all 116 recovery packets; 813 candidate). E003 S29: 18 historical pairs, 9 changes, two headings held, zero canonical credits. 117 per-work visual/editorial backlog rows added; 113 staged two-paragraph synopses and 113 back-cover paths. Prior CI 49393735019 windows-build failed, two jobs passed; new CI 49410159487 in progress at inspection.",
+      "pending": "P0 obtain exact R260 text/full archive and verify R376 replay/readback; source inputs are now in canonical public main, not installed corpus. Preserve rights gates; no full migration PR or installer promotion until verified. Complete remaining snapshot literary reviews, reconcile historical candidates, Greek-only entries and 120 catalogue entries / 117 actual files. Resolve actual Windows CI failure, verify reader, A5 exports and installed real corpus.",
+      "visual": "At least five approved interior illustrations/book where required, cover/back cover, consistent recurring characters (Holmes/Lupin), distinct meaningful scenes/engraving, exact paragraph links; don't regenerate approved art. See 117-work register in apps/Pagkosmia-Logotechnia.md; 11 original candidate front paths absent, later variant manifests and nine later five-scene sets require binary/anchor verification. Preserve 113 back-cover candidates and check four base paths. Check every synopsis and actual placement; no visual acceptance claimed.",
       "refs": [
         "private: data/editorial-certification/E003-adaptive-status.json",
-        "private: docs/HANDOFF-EL.md"
+        "private: docs/HANDOFF-EL.md",
+        "public main: 929d6ad18040ef0d47b2a3bf05418bf4be493cfe",
+        "public: data/editorial-certification/base-candidates/E003-S29-barre-008-part1.json",
+        "R4: apps/Pagkosmia-Logotechnia.md"
       ],
       "metrics": {
         "total": 21,
