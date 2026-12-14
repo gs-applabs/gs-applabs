@@ -7,9 +7,9 @@
   "visual": "docs/roadmap/R4/VISUAL-TASKS.json",
   "repoLock": "docs/roadmap/R4/REPOSITORY-LOCK.json",
   "ci": "docs/roadmap/R4/CI-EVIDENCE.json",
-  "packageCommit": "c621029e90a6743f2c7139826379ddc18d5f85e2",
+  "packageCommit": "618b7f62dd834f326c59ec1d9af3627610bb2a20",
   "package": "docs/roadmap/R4/GS-APP-LABS-R4-CLAUDE-HANDOFF.zip",
-  "sha256": "ba714628a7606bca8888cdc907e86e85f4ad07f3c8bd8c5bb8e2e2a00c06862d",
+  "sha256": "7854c9929a4bf71b28d16f10178b1847801ee393cb8d85c76f223e420c31d4dd",
   "precedence": "R4 is the single coordination entry point; retain all R3 historical evidence and product roadmaps as source references. Reconcile any subsequent R3 or per-app delta into R4 before claiming a task. No automatic source merge or certification. Claude exclusively nonvisual; ChatGPT exclusively visual/UI/UX/art/graphics/wallpapers. Functional implementation then QA then installer.",
   "status": "scope summaries reconstructed; original immutable R3 acceptance still needs recovery",
   "counts": {
@@ -17,5 +17,8 @@
     "implemented": 13,
     "unassessed": 187,
     "total": 312
-  }
+  },
+  "revision": "R4-SYNC01",
+  "packageMembers": 31,
+  "reconciliation": "docs/roadmap/R4/RECONCILIATION-SYNC01.json"
 }
