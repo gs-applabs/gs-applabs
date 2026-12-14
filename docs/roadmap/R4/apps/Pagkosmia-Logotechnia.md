@@ -253,3 +253,19 @@ Table notation: front/back candidate columns P/L denote exact original manifest 
 - 813 candidate byte readback verified: 2,503,709 bytes, SHA256 a8e73a52569df741855ba4e526502015620acc4d87f4c0fa065d38635d3b711c, 5,758 unique pairs, all French and Greek nonempty; 57 identical pairs are section labels or contextual codes. [Readback and TOC fix](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/27ad82d827d618934544e1ffc171ef6478a021dc). No whole-book certification or canonical replay implied.
 - [CI 49410818765](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49410818765): 3/3 jobs passed (Windows synthetic build, exact WPF, editorial contracts); previous failure superseded for that tested commit. [S31 CI 49411215582](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49411215582) in progress at inspection. No production corpus or installer acceptance.
 - The 117-work visual and summary register above remains authoritative for staged candidate inventory; actual cover assignment, back cover, two-paragraph synopsis, interior scene anchor/approval, and A5 gaps require real archive comparison. No artwork bytes or private release assets transferred by S31. No new operational criterion credits: PGK 3/21 (14.29%), global 112/312 (35.90%) verified and 125/312 (40.06%) including implementation.
+
+
+### 15/12/2026 — E003 S32 and remaining GIGA PASS capacity
+
+- Completed actual bilingual review of historical Barre-y-va packet 010 (chapter-06-053 through chapter-07-015): 75 unique reviewed rows, 43 corrections, exact source and Greek SHA256 recomputed, readback matched. [S32 commit](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/1ae485f9469343ceffb5ee31324cf0ac26550d26). S29–S32 total 225 historical pairs / 123 changes; canonical credit remains zero pending exact source/current Greek alignment. Next packet 011; don't repeat 008–010. R376 116/116 packets and 344/344 legacy translation/editorial paths remain in public main. No additional translation needed for the recorded 128,919 paired draft target; 118,564 provisional literary-review rows remain.
+- S31 CI [49411215582](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49411215582) succeeded. S32 CI [49411903080](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49411903080) in progress at inspection. Still no public production corpus release or actual replay. No new operational criterion credit: PGK 3/21 (14.29%), global 112/312 (35.90%) verified and 125/312 (40.06%) including implementation.
+
+| Workstream | Conditional remaining passes | Evidence / assumptions |
+|---|---:|---|
+| Corpus recovery, reconciliation, real replay | 3–5 | Planning allocation once exact R260 archives accessible; rights gates not bypassed |
+| Literary review | 168 | ceil(118,564 / 708), prior recorded recovery-stage median; not validated on full R260 |
+| Visuals and two-paragraph synopses | 30–70 | Planning allocation only; per-work register has 117 entries, actual missing approvals/bytes and scene counts unknown |
+| Final A5, export, real application and installer checks | 2–5 | Planning allocation after all required actual inputs and approvals |
+| Combined scenario | 203–248 | Conditional, not guaranteed; approximately 200–250 planning passes |
+
+Sensitivity: at 75 reviewed rows/pass (recent historical throughput), editorial alone needs 1,581 passes; at unproven stretch 1,450 rows/pass, 82. The earlier median 708 relates to recovery work, not sustained full-base review. Replace the forecast with actual measured unique canonical work after archive materialization. No finite completion promise while the archive and rights gates remain unresolved. Keep review, translation draft and integration dimensions separate; no averaging. [Machine-readable model](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/30a0450b27ee0993f24e3a400f85000acaa37e51).
