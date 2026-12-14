@@ -28,7 +28,11 @@
       "sha256": "ab22fe21b35aecb16f4319b89fc811ca635be4e40204b8b66248e84066e370f2",
       "scope": "outer Actions archive",
       "expires_at": "2027-03-14T05:46:32Z",
-      "inner_zip": "Opsis.UI-unified-0.7.0-development.zip"
+      "inner_zip": "Opsis.UI-unified-0.7.0-development.zip",
+      "inner_sha256": "c695a8737d1aaa94bfb968112718848b8f9b5566b803d2eb10de133529381abe",
+      "inner_bytes": 442421,
+      "outer_bytes": 188553,
+      "local_readback": "PASS; exact outer and inner ZIP hashes, manifest equality, five payload member SHA-256, CRC and four PE prefixes; no DLL execution"
     },
     "required_members": [
       "Opsis.UI.dll",
@@ -38,7 +42,14 @@
       "LICENSE",
       "manifest.json"
     ],
-    "host_source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2"
+    "host_source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+    "member_sha256": {
+      "LICENSE": "ac3d82b164fe4b08735edfe1f541abf24b94233877b0ba99b7545f3209457a67",
+      "Opsis.UI.Composition.Native.dll": "e4d5af301a62ac679e6f95f1e7ea2999ce9bbe2ee76489450541e04bc4fb5885",
+      "Opsis.UI.Composition.dll": "859e6201720ad479ab3278b6b4f1ebe1176bb9270010ca44354438de8dd9397f",
+      "Opsis.UI.Wpf.dll": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+      "Opsis.UI.dll": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737"
+    }
   },
   "legacy": {
     "repo": "gs-applabs/Opsis.UI",
@@ -57,7 +68,153 @@
         "reason": "historical independent WPF certification"
       }
     ],
-    "delete_or_archive": false
+    "delete_or_archive": false,
+    "historical_inventory": {
+      "count": 28,
+      "refs": [
+        {
+          "branch": "cinematic/r48-resource-limit-hardening",
+          "source": "52fb6b425681cbd192e785198c1dd4823cf7c337",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "claude/hardening",
+          "source": "3753d0616951dbec04c7b335d1cd1df5b22e3c46",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "compat/ui061-net10-candidate",
+          "source": "f20eb4061fe18e7038a5d20c8665ee026522668b",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "feat/cinematic-claude-r134",
+          "source": "837de4cb6c64b55a5220cfe5b44e7ff4a40701ff",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "feat/shared-visualization-settings-045",
+          "source": "31dced7fa5e7e2c7c1180039eb4c3ad81abe5942",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "feat/signature-glass-ui6",
+          "source": "aba15495a4c9f5caf2278d033103243a1b047676",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "feat/wpf-shared-controls",
+          "source": "c6967f6f9a499eda410432c6850f9866e7ee8a02",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "fix/ui061-3600-host-verification",
+          "source": "d40d66d9b3b41b6447f101bae77d900eb62d9358",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "fix/ui061-live-load-evidence",
+          "source": "1766a00d63e887a96fb4fbe2ebb63d2df2f3601d",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "fix/ui-061-refresh-safe-combo",
+          "source": "7b200870614f2d061277f4e2fede712eb1c1629d",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "fix/wpf-theme-scope-resource-replacement",
+          "source": "6e7046e78109645307b122206ef98e95544182ce",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "fix/wpf-toggle-content-alignment",
+          "source": "5acb62db99bb1a9d756fee62abefea2fcfd309d4",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "integration/ui061-pass57-current",
+          "source": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "integration/ui061-r37-compatible",
+          "source": "aeb29cfa4fa38055cce4df194adfaf0438faab33",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "master",
+          "source": "563151d41b96ed77256617da9e4927fb402fc636",
+          "policy": "manual-recovery-only"
+        },
+        {
+          "branch": "opsis-2.6.0-beta",
+          "source": "94d3381e4045d11184887f95f9bcfe72725f9884",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-ci-2.6.0-app",
+          "source": "88b181b34b20e4f18776be19265ef42c7964db24",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-ci-2.6.0-app-2",
+          "source": "baa482a2d2f617f99dcdddfb3318c5c9dadc0618",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-ci-e2e-fix",
+          "source": "92b5825acfa061381c9bcabbfd6279b8ec2f1068",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-ci-plugin-e2e",
+          "source": "03f39ef88bc20d8b5fe9a11577b0ca3b02d907ab",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-ci-ui-audit",
+          "source": "ec1779f834ee46c8603403c50f6918448e7974a1",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-claude-2-6-0-app-418714",
+          "source": "baa482a2d2f617f99dcdddfb3318c5c9dadc0618",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-claude-pensive-carson",
+          "source": "df18a05ae2ab9abf7bfd822e763a14cdffcf8711",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-claude-security-hardening",
+          "source": "a4ed8967bb1318bdd10bed33dc6bc83f1c88cb55",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsis-main",
+          "source": "9b1494384001a01bf502b36ab508b1b103c9b708",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "opsisu-280-ci-matrix-2026-11-23",
+          "source": "a0d0132c0a1c924a9c0d76e35566a6dfec9c2ce6",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "release/ui061-net11-independent",
+          "source": "63380b211012fed01fca8664db02a3d6f5091dc3",
+          "policy": "historical-retained-no-new-adoption"
+        },
+        {
+          "branch": "release/wpf-0.6.1-net11",
+          "source": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+          "policy": "historical-retained-no-new-adoption"
+        }
+      ],
+      "scope": "All 28 refs (27 unique SHAs) inspected at tree level for shared CI/release workflow inventory; 17 branches have selected shared CI/release workflow definitions including master. Historical branches still may execute their own old workflow if pushed or manually dispatched. No repository-wide technical branch freeze applied; branch-protection/disable API not available through current connector. No historical refs deleted."
+    }
   },
   "consumers": [
     {
@@ -92,7 +249,8 @@
         "opsis-plugin/src/MediaSuite.OpsisPlugin/MediaSuite.OpsisPlugin.csproj",
         ".github/workflows/plugin-ci.yml"
       ],
-      "automatic_ci": 49223737688
+      "automatic_ci": 49223737688,
+      "automatic_ci_status": "success"
     },
     {
       "repo": "OpsisNewsCrawler",
@@ -174,7 +332,7 @@
     {
       "repo": "HELLENIKA",
       "branch": "main",
-      "source": "1829b20510e98255dd5a04099946c689d051d34f",
+      "source": "7210ab22496892a8a0f36139de2450a7bce26c75",
       "mode": "pinned local WPF DLL; WPF adoption branch inspected separately",
       "dll_blob": "b2b667253bf627f267f94ff802232539252801ef",
       "files": [
@@ -185,7 +343,13 @@
       "adoption": {
         "branch": "integration/opsis-wpf061-net11",
         "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3"
-      }
+      },
+      "previous_source": "1829b20510e98255dd5a04099946c689d051d34f",
+      "rechecked_files": [
+        "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
+        "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+        ".github/workflows/hellenika-wpf11-ci.yml"
+      ]
     }
   ],
   "excluded": {
@@ -214,5 +378,16 @@
       "consumer-specific promotion and rollback evidence at active heads",
       "confirm remaining private historical dependencies before full private repository retirement"
     ]
+  },
+  "adoption_plan": "docs/roadmap/OPSIS-UI-ADOPTION-PLAN.json",
+  "verifier": {
+    "path": "tools/roadmap/verify-unified-adoption.py",
+    "commit": "425d6ef6207bb0adc9e1f67d2e1713244ee5c9e0",
+    "git_blob": "9563a6d8a531f7e59821399836cfd840f16692ae",
+    "local_tests": {
+      "passed": 9,
+      "failed": 0,
+      "scope": "real archive validation; four negative archive/lock tests; four synthetic consumer checkout tests, not actual application builds"
+    }
   }
 }

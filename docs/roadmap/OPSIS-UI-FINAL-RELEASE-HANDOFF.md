@@ -20,3 +20,7 @@
 Use [FINAL-PHYSICAL-QA-CLAUDE-DESKTOP.md](FINAL-PHYSICAL-QA-CLAUDE-DESKTOP.md), exact host preview, mixed DPI/multiple monitors, actual GPU and fallback, accessibility, input/z-order, resource churn and device/lifecycle recovery. Record exact archive and inner hashes, environment and per-gate results. If any gate fails or no physical device is available, retain NOT_TESTED/FAIL/BLOCKED as appropriate. Owner approval is a separate explicit action; no automatic publication or promotion.
 
 Prior GearWin retry passed 1971/1971 but the intermittent diagnostic lease contention remains recorded and must not be called permanently fixed. No GearWin source change here.
+
+## CLOSURE 11 — actual archive readback and consumer preflight
+
+The actual downloaded outer archive and inner ZIP were independently verified against locked SHA-256 and exact manifest/member identities. Use `tools/roadmap/verify-unified-adoption.py` with `--archive <original Actions archive> --lock docs/roadmap/OPSIS-UI-CANONICAL-PROVIDER-LOCK.json`; add `--plan docs/roadmap/OPSIS-UI-ADOPTION-PLAN.json --consumer <id> --checkout <local checkout>` for read-only baseline preflight. No extraction, build, installation, publication or changes. The 14-row plan is not evidence that consumers have adopted the candidate. Historical branch workflows remain recoverable, not technically disabled. All three exact public CI remain successful; no reruns. Physical acceptance and approval remain mandatory.

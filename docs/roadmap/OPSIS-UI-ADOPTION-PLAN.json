@@ -1,0 +1,333 @@
+{
+  "schema": 1,
+  "provider_source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+  "artifact_id": 16721696544,
+  "inner_sha256": "c695a8737d1aaa94bfb968112718848b8f9b5566b803d2eb10de133529381abe",
+  "mode": "read-only preflight; not promotion",
+  "consumers": [
+    {
+      "id": "Opsis@develop/3.6.0.3800",
+      "repo": "gs-applabs/Opsis",
+      "branch": "develop/3.6.0.3800",
+      "source": "dd9f9b04ee74128feceab56cb8e37d6d448ad16d",
+      "baseline_files": [
+        {
+          "path": "lib/Opsis.UI.dll",
+          "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
+          "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc"
+        },
+        {
+          "path": "Opsis.csproj",
+          "git_blob": "66a8c76f4e0323215fbfc844b958d72ef1e6d89b"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.dll",
+        "Opsis.UI.Composition.dll",
+        "Opsis.UI.Composition.Native.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "After approval, coordinate host and plugin hash/version pins atomically; use exact tested core; preserve optional Composition source mode and check native companions, load context, host/plugin and installer. Do not equate older host smoke with current 3800 acceptance."
+    },
+    {
+      "id": "Opsis@develop/3.6.0.3750",
+      "repo": "gs-applabs/Opsis",
+      "branch": "develop/3.6.0.3750",
+      "source": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "baseline_files": [
+        {
+          "path": "lib/Opsis.UI.dll",
+          "sha256": "26458eaf6e189ec067bfdfaadce492ec4ee14fd0c15027e0db0fd39bffb575ae",
+          "git_blob": "0e6df660cb4aa8369982c26fa86cc60453104ecc"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.dll",
+        "Opsis.UI.Composition.dll",
+        "Opsis.UI.Composition.Native.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "After approval, coordinate host and plugin hash/version pins atomically; use exact tested core; preserve optional Composition source mode and check native companions, load context, host/plugin and installer. Do not equate older host smoke with current 3800 acceptance."
+    },
+    {
+      "id": "OpsisMediaSuite@integration/collage-advanced-a3",
+      "repo": "gs-applabs/OpsisMediaSuite",
+      "branch": "integration/collage-advanced-a3",
+      "source": "7c70758216ef2725105cf79acd50a29a317efb47",
+      "baseline_files": [
+        {
+          "path": "renderer/opsis-ui6.css",
+          "git_blob": "87f7c246dfb650560bed0922b6c15bf6c1eaf923"
+        }
+      ],
+      "candidate_members": [],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Token-only; no DLL repin. Preserve vendored CSS; approved public token export sync only with separate visual acceptance."
+    },
+    {
+      "id": "OpsisNewsCrawler@main",
+      "repo": "gs-applabs/OpsisNewsCrawler",
+      "branch": "main",
+      "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+      "baseline_files": [
+        {
+          "path": "libs/Opsis.UI.dll",
+          "sha256": "73348d684f16f508402cd488f56e71f5779a9e33e325a2518b7924d647231095",
+          "git_blob": "f29fad8de13bcf795c19b5bd747e6d68837e115e"
+        },
+        {
+          "path": "Directory.Build.targets",
+          "git_blob": "9560328fc4b553654ac7f83f7f9e44b179371ace"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "After approved host promotion, coordinate same shared WinForms DLL and SHA/version pins for hosted and standalone modes; update parity gates and verify exact host/plugin ABI before deployment. Preserve older compatible release."
+    },
+    {
+      "id": "Kombos@master",
+      "repo": "gs-applabs/Kombos",
+      "branch": "master",
+      "source": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+      "baseline_files": [],
+      "candidate_members": [],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Main has no shared DLL. Review and merge separately pinned WPF adoption branch only after acceptance."
+    },
+    {
+      "id": "Kombos@integration/opsis-wpf061-net11",
+      "repo": "gs-applabs/Kombos",
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+      "baseline_files": [
+        {
+          "path": "libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+    },
+    {
+      "id": "EnfiaPro@main",
+      "repo": "gs-applabs/EnfiaPro",
+      "branch": "main",
+      "source": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+      "baseline_files": [
+        {
+          "path": "Themes/opsis-ui6-light.xaml",
+          "git_blob": "744f4c539283081e67c8b7a5dcabaefff4127d18"
+        }
+      ],
+      "candidate_members": [],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Main remains token-only; no DLL insertion. Review WPF adoption branch separately after approval."
+    },
+    {
+      "id": "EnfiaPro@integration/opsis-wpf061-net11",
+      "repo": "gs-applabs/EnfiaPro",
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "5c3310aea586c3341247d455f585e963bbcc7952",
+      "baseline_files": [
+        {
+          "path": "libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+    },
+    {
+      "id": "Pagkosmia-Logotechnia-App@main",
+      "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "main",
+      "source": "d7627765f341ac3b2fc5d78e042054578cd49321",
+      "baseline_files": [
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests."
+    },
+    {
+      "id": "Pagkosmia-Logotechnia-App@integration/opsis-wpf061-net11",
+      "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
+      "baseline_files": [
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+    },
+    {
+      "id": "Pagkosmia-Logotechnia@main",
+      "repo": "gs-applabs/Pagkosmia-Logotechnia",
+      "branch": "main",
+      "source": "5f8178410893b36f267a22d6e13561c7ab82c310",
+      "baseline_files": [
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests."
+    },
+    {
+      "id": "Pagkosmia-Logotechnia@integration/opsis-wpf061-net11",
+      "repo": "gs-applabs/Pagkosmia-Logotechnia",
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "cbe9685852bfdb9491cc46a4ee832f600075049e",
+      "baseline_files": [
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "PGK.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+    },
+    {
+      "id": "HELLENIKA@main",
+      "repo": "gs-applabs/HELLENIKA",
+      "branch": "main",
+      "source": "7210ab22496892a8a0f36139de2450a7bce26c75",
+      "baseline_files": [
+        {
+          "path": "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "After approval update DLL, matching manifest, MSBuild expected hash and any candidate lock atomically; retain WPF identity and publish guard; run affected application and reader tests."
+    },
+    {
+      "id": "HELLENIKA@integration/opsis-wpf061-net11",
+      "repo": "gs-applabs/HELLENIKA",
+      "branch": "integration/opsis-wpf061-net11",
+      "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
+      "baseline_files": [
+        {
+          "path": "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.dll",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef"
+        },
+        {
+          "path": "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Review current adoption branch versus approved main, replace exact WPF DLL and matching hash/manifest/lock together only after approval; preserve certification/publish guard; run affected WPF consumer gate."
+    }
+  ],
+  "excluded": {
+    "paused": [
+      "GearWin",
+      "san-shmera"
+    ],
+    "archived": [
+      "OpsisAppearance",
+      "OpsisMediaPlayerPro"
+    ],
+    "owner_controlled": [
+      "OPSIS 3.0"
+    ],
+    "scope": "No new changes or CI checks in these repositories."
+  },
+  "nonsoftware": [
+    {
+      "repo": "gs-applabs/-",
+      "source": "12629fa30cbba70fb7825a5d8bcc51865673a8fb",
+      "reason": "README only; no application"
+    }
+  ],
+  "blocked_until": [
+    "physical acceptance",
+    "explicit owner approval",
+    "actual current consumer clean checkout and baseline match",
+    "affected consumer-specific build/runtime/publish tests"
+  ],
+  "note": "No automatic changes or new CI. Target hashes derive from verified actual archive; baseline hashes reflect inspected source. HEAD changes require fresh review. Historical producer CI retained; no private artifact used for new adoption."
+}
