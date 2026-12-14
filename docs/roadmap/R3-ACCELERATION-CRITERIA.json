@@ -63,8 +63,8 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 188,
-    "verified": 111,
+    "unassessed": 187,
+    "verified": 112,
     "implemented": 13
   },
   "packages": [
@@ -1750,7 +1750,7 @@
           "id": "GS2-M01.2",
           "title": "Verify single lifecycle and configuration path",
           "state": "unassessed",
-          "note": "ROLLING10 draft PR 54 exact 343b7536: suite HTTP/download shutdown cancellation, exclusive file ownership and shared drain implemented; configuration consolidation and exact runtime acceptance remain open. No promotion. ROLLING11 exact 7f9938de repairs HTTP failure precedence; PR54 not merged, prior hour soak passed but new CI pending. ROLLING12 PR54 4/4 PASS and fast-forward merged exact 7f9938de; integration push CI pending, full configuration path acceptance open."
+          "note": "ROLLING10 draft PR 54 exact 343b7536: suite HTTP/download shutdown cancellation, exclusive file ownership and shared drain implemented; configuration consolidation and exact runtime acceptance remain open. No promotion. ROLLING11 exact 7f9938de repairs HTTP failure precedence; PR54 not merged, prior hour soak passed but new CI pending. ROLLING12 PR54 4/4 PASS and fast-forward merged exact 7f9938de; integration push CI pending, full configuration path acceptance open.  CLOSURE03 exact ab7bf7b CI 49272011119 PASS actual active FFmpeg cancellation/drain. FUNCTIONAL04 adds photo ratings to shared settings backup and stale-write barrier, same schema used at main/renderer boundary. Full configuration path not yet closed."
         },
         {
           "id": "GS2-M01.3",
@@ -2645,7 +2645,7 @@
             48502609561,
             48502609298
           ],
-          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending. Exact installer-e2e 48502609298 subsequently PASS; wider actual cross-app client permissions remain open. ROLLING01: duplicate provider alias fallback guard and synthetic loopback regression committed; exact new CI pending; no new verified credit. ROLLING02 exact 182/182 and installer PASS, still no full cross-app permission matrix. ROLLING11 exact ac10219e handles generic transport failures after cancellation; new CI pending; full cross-app permission remains open. ROLLING12 prior ac10219e 2/2 CI PASS; full permission matrix remains open.",
+          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending. Exact installer-e2e 48502609298 subsequently PASS; wider actual cross-app client permissions remain open. ROLLING01: duplicate provider alias fallback guard and synthetic loopback regression committed; exact new CI pending; no new verified credit. ROLLING02 exact 182/182 and installer PASS, still no full cross-app permission matrix. ROLLING11 exact ac10219e handles generic transport failures after cancellation; new CI pending; full cross-app permission remains open. ROLLING12 prior ac10219e 2/2 CI PASS; full permission matrix remains open. FUNCTIONAL04: optional 256-bit bearer token (hash only stored), rotation and opt-out through existing settings, fixed-time check before provider selection, UI dispatcher provider snapshot, central provider first. Exact 3e8a257 Windows build 49273210246 job 151596545848 198/198 PASS, including authorized local HTTP fallback and denied missing/incorrect token; all actual external clients and OS-level per-app identity not yet certified.",
           "assessed_in": "ACC04",
           "evidence_kind": "scoped_current_implementation"
         }
@@ -2711,7 +2711,15 @@
         {
           "id": "GS2-K04.2",
           "title": "Run clean lifecycle and rollback acceptance",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "2f6d55781bcd04a2a37e4732a0c9622d5589ebfe",
+          "runs": [
+            49272081839
+          ],
+          "assessed_in": "MEDIA-KOMBO-CLOSURE-03",
+          "evidence_kind": "exact_scoped_ci",
+          "note": "Clean lifecycle and explicit recovery to exact published baseline PASS: all four installer scenarios; from-latest job 151593455284 proves prior EXE SHA256, version, profile exact bytes, registration, single executable, launch/respond and cleanup. Not interrupted transaction, legacy transactional recovery or physical acceptance; original full scope unavailable."
         },
         {
           "id": "GS2-K04.3",
@@ -4853,8 +4861,8 @@
     },
     "Kombos": {
       "total": 18,
-      "unassessed": 8,
-      "verified": 9,
+      "unassessed": 7,
+      "verified": 10,
       "implemented": 1
     },
     "EnfiaPro": {
@@ -24565,18 +24573,25 @@
       "ci": [
         {
           "id": 49272081845,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49272081839,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "remaining": [
         "Exact recovery CI",
         "Interrupted transaction and user backup restore not certified",
         "Cross-app host negotiation and permissions, original gateway requirement and physical acceptance"
-      ]
+      ],
+      "acceptance": {
+        "run": 49272081839,
+        "job": 151593455284,
+        "scope": "Exact published baseline reinstall recovery: executable SHA256, version, settings bytes, machine-wide registry, one executable, launch/respond, cleanup PASS; not interrupted installer transaction."
+      }
     },
     "media": {
       "branch": "integration/collage-advanced-a3",
@@ -24588,14 +24603,20 @@
       "ci": [
         {
           "id": 49272011119,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "remaining": [
         "Exact active FFmpeg CI",
         "Full single configuration path, host transport, coexistence, production token approval",
         "Physical audio/print and published asset approval"
-      ]
+      ],
+      "acceptance": {
+        "run": 49272011119,
+        "job": 151592398145,
+        "scope": "569 passed, zero failed; actual FFmpeg active before quit and cancelled/drained with zero active runs."
+      }
     },
     "counts": {
       "unassessed": 188,
@@ -24605,5 +24626,62 @@
     "progress_credit": 0,
     "physical_acceptance": "NOT_TESTED",
     "stable_publication": "NOT_APPROVED"
+  },
+  "media_kombo_functional04": {
+    "pass": "MEDIA-KOMBO-FUNCTIONAL-04",
+    "date": "2026-12-14",
+    "policy": "User directive: finish production features first, then functional tests, then installer and publication. KOMBO installer-e2e automatic push removed temporarily; manual workflow retained. No installer build or release requested by this pass.",
+    "scope": "Actual feature implementation, not installer work. Recovered active Media Suite R14/R16 roadmap and KOMBO source requirements. Original comprehensive cross-app requirement bodies still unavailable; do not claim all features done.",
+    "kombos": {
+      "head": "3e8a257b430bd34cf541bbb56a4631152f6acae6",
+      "branch": "master",
+      "files": 8,
+      "changes": [
+        "Optional bearer access to existing loopback gateway, new random 256-bit token, persist digest only, regenerate/disable in four-language settings, reject missing/invalid token before provider selection",
+        "Fix central provider precedence, marshal shared provider state through WPF dispatcher, async diagnostic logging on UI thread",
+        "Test live authorized fallback, denial before provider call and token malformed/duplicate headers; preserve legacy opt-in compatibility"
+      ],
+      "ci": [
+        {
+          "id": 49273210246,
+          "status": "completed",
+          "conclusion": "success",
+          "tests_passed": 198,
+          "tests_failed": 0
+        }
+      ],
+      "remaining": [
+        "Actual external app/client permission matrix and shell negotiation, host shutdown visibility, original gateway follow-on scope, physical usability; optional legacy mode remains unauthenticated on loopback"
+      ]
+    },
+    "media": {
+      "head": "5276cb5d8f7b5b080da07c75ab6d256e8f453813",
+      "branch": "integration/collage-advanced-a3",
+      "files": 4,
+      "changes": [
+        "Shared settings export/import now preserves existing hashed photo ratings using strict parser; reject invalid or duplicate rows, keep private paths out",
+        "Prevent stale single/batch/reset rating writes after imported settings, including async confirmation",
+        "Real three-process restart seed now goes through production backup import/export; new unit regression"
+      ],
+      "ci": [
+        {
+          "id": 49273413046,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "remaining": [
+        "Full shared configuration, host transport and fallback, final public token admission, broad renderer IPC review, all remaining original feature groups and physical audio/print"
+      ]
+    },
+    "counts": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    },
+    "credit_from_prior_recovery": 1,
+    "new_full_functional_criteria_credit": 0,
+    "stable_publication": "NOT_APPROVED",
+    "physical_acceptance": "NOT_TESTED"
   }
 }
