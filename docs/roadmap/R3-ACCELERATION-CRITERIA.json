@@ -63,8 +63,8 @@
   "package_count": 104,
   "criterion_count": 312,
   "counts": {
-    "unassessed": 189,
-    "verified": 110,
+    "unassessed": 188,
+    "verified": 111,
     "implemented": 13
   },
   "packages": [
@@ -2734,7 +2734,15 @@
         {
           "id": "GS2-E01.1",
           "title": "Verify exact WPF runtime and core test baseline",
-          "state": "unassessed"
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "be4da78ebd047437120fc6f8e9a5b326c3b5e3f5",
+          "runs": [
+            49262900747
+          ],
+          "note": "Exact WPF net11.0-windows build and actual test host verified: 881 passed, zero failed/skipped; project test payload hash gate executed. This is core test baseline only, not installer, tax-law or physical release acceptance. Later packaging changes separately pending.",
+          "assessed_in": "CLOSURE22-APPLICATIONS",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-E01.2",
@@ -4851,8 +4859,8 @@
     },
     "EnfiaPro": {
       "total": 24,
-      "unassessed": 16,
-      "verified": 8,
+      "unassessed": 15,
+      "verified": 9,
       "implemented": 0
     },
     "Pagkosmia-Logotechnia-App": {
@@ -24286,5 +24294,231 @@
     "progress_credit": 0,
     "physical_acceptance": "NOT_TESTED",
     "stable_publication": "NOT_APPROVED"
+  },
+  "closure22_applications": {
+    "pass": "CLOSURE22-APPLICATIONS",
+    "date": "2026-12-14",
+    "scope": "Follow CLOSURE21. All active application consumers except OpsisMediaSuite and Kombos; preserve parallel owner commits; no archived/published release mutations.",
+    "previous": "97e0a68392fb200a9e189c82f6d052f679d2517b",
+    "excluded": [
+      "OpsisMediaSuite",
+      "Kombos",
+      "archived repositories",
+      "published OPSIS 3.0 and historical 3750"
+    ],
+    "applications": [
+      {
+        "repo": "OpsisNewsCrawler",
+        "head": "5a90f2d9fb0c7ffc0ee89307724d0318165d116d",
+        "pass": [
+          49264632400,
+          49264632511
+        ],
+        "jobs": {
+          "integratedLiveHost": 151567982898,
+          "integratedInstaller": 151567982969
+        },
+        "scope": "All 11 installer workflow jobs passed, actual installer normal discovery, exact OPSIS 3800 and calendar pins, two host starts, unchanged plugin bytes, single default loaded UI; standalone and upgrade matrix also passed. Live external-provider matrix remains uncertified."
+      },
+      {
+        "repo": "Opsis",
+        "head": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+        "priorExactPass": [
+          49259448983,
+          49259449021,
+          49259449009
+        ],
+        "newEvidence": {
+          "run": 49264632511,
+          "job": 151567982898,
+          "scope": "Exact host source in Crawler live installation and restart acceptance; no additional host commit."
+        }
+      },
+      {
+        "repo": "Opsis.UI-public",
+        "head": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "scope": "Preserve canonical public producer; private archived; no release approval."
+      },
+      {
+        "repo": "EnfiaPro",
+        "baseline": "be4da78ebd047437120fc6f8e9a5b326c3b5e3f5",
+        "baselinePass": 49262900747,
+        "tests": {
+          "passed": 881,
+          "failed": 0,
+          "skipped": 0
+        },
+        "commits": [
+          "305ec0bbd0d1bdf222cc8e4df3f68153b96b41c0",
+          "2539913e864d3ff4449faeb326574d5fe31b0d64"
+        ],
+        "scope": "Installer fails closed on missing payload, wrong runtime or WPF ABI/hash; existing Windows CI now parses script, builds local installer and verifies SHA256 artifact; no publication.",
+        "pending": [
+          49268227119
+        ],
+        "remaining": "Upgrade/rollback and physical acceptance not certified; no new tax-rule claims."
+      },
+      {
+        "repo": "GearWin",
+        "prior": "5e5507afdf994c47ca6a4e4f8943e6682399e44a",
+        "failedRun": 49264784805,
+        "parallelCommitsObserved": [
+          "132fddfa24bb22127870939c2f9cb24cf9f4c484",
+          "bf33d22138a0b57d4335e361396f158f67e1997d"
+        ],
+        "parent": "129806af5798cf16b384b76086e6bc8d09dc5cb2",
+        "commit": "c3546028f36866a230d1fcb073ee5c516fb6db84",
+        "scope": "Preserved parallel read-only diagnostic work; DNS pre-write observations rechecked before and after saving rollback journal; regression fixtures for concurrent manual changes and unavailable registry. Exact candidate verification runs independently of unrelated failed regression without relaxing final job conclusion.",
+        "pending": [
+          49267863555
+        ],
+        "remaining": "Underlying DNS adapter registry-read failure and Windows 2022 empty UWP inventory still open, no fake certification; production UI guard intact."
+      },
+      {
+        "repo": "san-shmera",
+        "head": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+        "cancelled": 49262630616,
+        "job": 151560221019,
+        "scope": "Build, published-host contract, previous installer, upgrade and real host startup passed; uninstall step cancelled. Do not claim full installer E2E."
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "head": "cf03f54bc0ae40eb75d1aad85e0660cb2261601f",
+        "pass": 49262520180,
+        "jobs": [
+          151559842219,
+          151559842656,
+          151559842704
+        ],
+        "scope": "Exact WPF and synthetic installer/export/reader fixtures passed. Real R376 corpus and release acceptance remain open."
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia",
+        "head": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+        "failure": [
+          49263045078,
+          49263045180,
+          49263045156,
+          49263045378
+        ],
+        "scope": "All four jobs have empty runner_name and zero steps, including Ubuntu job; check-run details unavailable through connector, earlier log 404. Failure predates execution; precise external scheduling/account cause not established. No code change or blind rerun."
+      },
+      {
+        "repo": "HELLENIKA",
+        "observedHead": "7e77fc0599187677f2411a26717007fd6f6eb81b",
+        "priorCancelled": 49263007776,
+        "scope": "Parallel source advanced; no push runs returned for observed head. Preserve corpus; older editorial gate cancelled, no new certification."
+      }
+    ],
+    "progressCredit": [
+      "GS2-E01.1"
+    ],
+    "operationalCounts": {
+      "unassessed": 188,
+      "verified": 111,
+      "implemented": 13
+    },
+    "verifiedByOwner": {
+      "governance": {
+        "total": 27,
+        "unassessed": 25,
+        "verified": 2,
+        "implemented": 0
+      },
+      "Opsis.UI": {
+        "total": 12,
+        "unassessed": 0,
+        "verified": 11,
+        "implemented": 1
+      },
+      "GearWin": {
+        "total": 18,
+        "unassessed": 9,
+        "verified": 8,
+        "implemented": 1
+      },
+      "Kombos": {
+        "total": 18,
+        "unassessed": 8,
+        "verified": 9,
+        "implemented": 1
+      },
+      "EnfiaPro": {
+        "total": 24,
+        "unassessed": 15,
+        "verified": 9,
+        "implemented": 0
+      },
+      "Pagkosmia-Logotechnia-App": {
+        "total": 21,
+        "unassessed": 18,
+        "verified": 3,
+        "implemented": 0
+      },
+      "Opsis.UI-public": {
+        "total": 6,
+        "unassessed": 1,
+        "verified": 5,
+        "implemented": 0
+      },
+      "Opsis": {
+        "total": 87,
+        "unassessed": 52,
+        "verified": 29,
+        "implemented": 6
+      },
+      "OpsisMediaSuite": {
+        "total": 24,
+        "unassessed": 7,
+        "verified": 15,
+        "implemented": 2
+      },
+      "OpsisNewsCrawler": {
+        "total": 21,
+        "unassessed": 12,
+        "verified": 8,
+        "implemented": 1
+      },
+      "san-shmera": {
+        "total": 18,
+        "unassessed": 10,
+        "verified": 7,
+        "implemented": 1
+      },
+      "HELLENIKA": {
+        "total": 18,
+        "unassessed": 13,
+        "verified": 5,
+        "implemented": 0
+      },
+      "gs-applabs": {
+        "total": 9,
+        "unassessed": 9,
+        "verified": 0,
+        "implemented": 0
+      },
+      "OpsisAppearance": {
+        "total": 3,
+        "unassessed": 3,
+        "verified": 0,
+        "implemented": 0
+      },
+      "OpsisMediaPlayerPro": {
+        "total": 3,
+        "unassessed": 3,
+        "verified": 0,
+        "implemented": 0
+      },
+      "-": {
+        "total": 3,
+        "unassessed": 3,
+        "verified": 0,
+        "implemented": 0
+      }
+    },
+    "weightedHistoricalPercent": 40.38,
+    "physicalAcceptance": "NOT_TESTED",
+    "stablePublication": "NOT_APPROVED",
+    "notes": "Only exact core WPF test baseline criterion promoted; no duplicate credit for already verified Crawler modes; no unsupported provider or physical certification. Parallel Media/Kombos records preserved."
   }
 }
