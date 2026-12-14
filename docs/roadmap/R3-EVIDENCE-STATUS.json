@@ -10600,5 +10600,164 @@
       "Current main/installer CI for affected consumers, private PGK job diagnostics and real corpus separate",
       "Physical compatibility and final stable release approval"
     ]
+  },
+  "closure21_applications": {
+    "pass": "CLOSURE21-APPLICATIONS",
+    "date": "2026-12-14",
+    "scope": "All active application consumers in CLOSURE20 except OpsisMediaSuite and Kombos; no archived or published release changes; no parallel corpus edits.",
+    "base": "183a5b6a50f823259335eea136ec3e56215f30cf",
+    "excluded": [
+      "OpsisMediaSuite",
+      "Kombos",
+      "archived repositories",
+      "published OPSIS 3.0 and historical 3750"
+    ],
+    "provider": {
+      "repository": "Opsis.UI-public",
+      "head": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "privateArchived": true,
+      "stablePublication": "NOT_APPROVED",
+      "physicalAcceptance": "NOT_TESTED"
+    },
+    "applications": [
+      {
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "head": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+        "priorExactPass": [
+          49259448983,
+          49259449021,
+          49259449009
+        ],
+        "remaining": "No new changes; new Crawler installer requires exact joint validation, physical acceptance remains."
+      },
+      {
+        "repo": "OpsisNewsCrawler",
+        "branch": "main",
+        "head": "5a90f2d9fb0c7ffc0ee89307724d0318165d116d",
+        "priorHead": "45a076ddbd4c4268f7a5a8a0b399669a3be9cb9a",
+        "priorBuildPass": [
+          49262559722
+        ],
+        "priorFailure": {
+          "run": 49262559532,
+          "jobs": [
+            151560929688,
+            151560929904
+          ],
+          "cause": "Installer gate expected file version 0.6.1.0 instead of 0.7.0.0; live-host CI pinned obsolete 3600 and calendar. Failed installation left old text fixture which was then misread as assembly."
+        },
+        "fixes": [
+          "Preserve strict SHA-256 and ABI gate; update exact file version and messages",
+          "Pin current 3800 and calendar source; all three tracked shared UI and contract blob SHAs match",
+          "Fail immediately with installer log on rejected deployment"
+        ],
+        "pending": [
+          49264632400,
+          49264632511
+        ]
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "main",
+        "head": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+        "newPass": [
+          49262630547
+        ],
+        "pending": [
+          49262630616
+        ]
+      },
+      {
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "head": "be4da78ebd047437120fc6f8e9a5b326c3b5e3f5",
+        "newPass": [
+          49262900747
+        ],
+        "remaining": "Physical acceptance; no tax/E9 scope change."
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "head": "cf03f54bc0ae40eb75d1aad85e0660cb2261601f",
+        "priorExactSyntheticPass": [
+          49262520180
+        ],
+        "remaining": "Real corpus and physical acceptance not certified."
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia",
+        "branch": "main",
+        "head": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+        "failure": [
+          49263045078,
+          49263045180,
+          49263045156,
+          49263045378
+        ],
+        "jobs": [
+          151561617213,
+          151561617452,
+          151561617085,
+          151561618194
+        ],
+        "remaining": "No executed steps in job response; log 404 on candidate job. Root cause unestablished. Do not retry blindly, weaken gates or claim real-corpus certification."
+      },
+      {
+        "repo": "HELLENIKA",
+        "branch": "main",
+        "head": "ee7660a296b2e5ea266c05f3a64b18091cd71e38",
+        "olderExactPass": [
+          {
+            "sha": "b2b560d9a42e54675802d35dfd23d08910121c31",
+            "runs": [
+              49262412462
+            ]
+          },
+          {
+            "sha": "769916f6ef46470e0ae7d7bd72bd22c402a67391",
+            "runs": [
+              49263007862,
+              49263007700,
+              49263007799,
+              49263007747
+            ]
+          }
+        ],
+        "olderPending": [
+          49263007776
+        ],
+        "remaining": "No push runs returned for observed current HEAD; do not transfer older evidence; preserve parallel content."
+      },
+      {
+        "repo": "GearWin",
+        "branch": "feature/gearwin-7.3-ux-quick-wins",
+        "head": "5e5507afdf994c47ca6a4e4f8943e6682399e44a",
+        "priorHead": "df6e4568ab8db7231dbd466dbc9f3919609a38d0",
+        "priorFailure": 49262166319,
+        "fix": "Reviewed eight actual Greek labels in registered complete 14-language dashboard catalog; exact localization allowance updated from four to eight.",
+        "pending": [
+          49264784805
+        ],
+        "remaining": [
+          "Active DNS adapter registry read returned null; retain fail-closed behavior until cause and safe fix proven.",
+          "Windows 2022 UWP inventory returned zero; no real inventory certification.",
+          "Candidate OPSIS.UI exact test skipped due earlier failures; production guard unchanged."
+        ],
+        "priorCoreVerified": "43/56",
+        "priorExpandedVerified": "43/98"
+      }
+    ],
+    "progressCredit": [],
+    "operationalCounts": {
+      "unassessed": 189,
+      "verified": 110,
+      "implemented": 13
+    },
+    "weightedHistoricalPercent": 40.38,
+    "physicalAcceptance": "NOT_TESTED",
+    "stablePublication": "NOT_APPROVED",
+    "notes": "No new roadmap criterion promoted without evidence mapping; existing Media/Kombos parallel overlay retained verbatim. CI triggered by source commits only. No corpus or release mutation."
   }
 }
