@@ -7027,6 +7027,114 @@
       "integration_status": "blocked; previous active ref write denied; no bypass, no new source commits or CI",
       "next": "Authorized maintainer review of cumulative candidate; integrate only after confirming current ref and candidate scope; execute existing exact CI including full ExperienceSmoke; obtain fresh physical payload and record observed gate outcomes. Do not equate companion acceptance with exclusive Start replacement.",
       "progress_credit": 0
+    },
+    "final_core_gap_closure_05": {
+      "pass": "FINAL CORE GAP CLOSURE 05 — ACCEPTANCE READINESS",
+      "active_head": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+      "candidate": "e8ad950ec24de756ca7c9ecb6cc767ad8f3d8a54",
+      "branch": "develop/3.6.0.3750",
+      "version": "3.6.0.3800",
+      "status": "blocked_on_authorized_integration",
+      "base_ci": [
+        49166148338,
+        49166148335,
+        49166148386
+      ],
+      "candidate_ci_runs": 0,
+      "windhawk": "160 available branches and open PRs checked; no matching completed integration located",
+      "marketplace_asset_evidence": {
+        "catalog_blob_unchanged": true,
+        "assets": [
+          {
+            "id": "gs-clear-day",
+            "bytes": 885,
+            "blob": "5892471091c1d7266f45ad2a9dd4640441112e53",
+            "unchanged_from_baseline": true,
+            "catalog_size_matches": true
+          },
+          {
+            "id": "gs-prismveil-dawn",
+            "bytes": 971,
+            "blob": "2e95c42747afe1439220a0009dfaab858a042806",
+            "unchanged_from_baseline": true,
+            "catalog_size_matches": true
+          },
+          {
+            "id": "gs-aurora-night",
+            "bytes": 954,
+            "blob": "2a58c598dcb3dd3674139cb7fd02e64ce47d4b5d",
+            "unchanged_from_baseline": true,
+            "catalog_size_matches": true
+          },
+          {
+            "id": "gs-focus-studio",
+            "bytes": 943,
+            "blob": "438a2f7825b1cf535aa7eabe182e7d7aefdc7dfe",
+            "unchanged_from_baseline": true,
+            "catalog_size_matches": true
+          },
+          {
+            "id": "gs-rain-glass",
+            "bytes": 956,
+            "blob": "f86c740007101d4848988579376e0e5b825a2c07",
+            "unchanged_from_baseline": true,
+            "catalog_size_matches": true
+          }
+        ],
+        "scope": "Git tree blob identity and catalog byte-size match only; binary fetch not supported by connector, no independent SHA256 recalculation or candidate runtime test."
+      },
+      "acceptance_handoff": {
+        "required_order": [
+          "Authorized maintainer independently reviews candidate scope and current ref via normal repository controls; no circumventing denied ref update.",
+          "Exact candidate CI, including full ExperienceSmoke and deterministic shell tests, installer actual upgrade, plugin compatibility.",
+          "Review candidate CI logs, not just status badges; record exact SHA and actual outcomes.",
+          "Create fresh exact candidate physical payload only after successful CI; run isolated physical tests and retain reports.",
+          "Reconcile verified Windhawk implementation only if exact source and evidence become available."
+        ],
+        "checks": [
+          {
+            "module": "explorer.advanced",
+            "gate": "G16-03",
+            "fixtures": [
+              "Duplicate reviewed session after source changes: reject with no destination metadata.",
+              "Import library with existing and new session names: retain existing ordered folders, add only reviewed new entries.",
+              "Change collision state during review: reject entire batch.",
+              "Actual native tab navigation, restore, ordering and supported toolbar on synthetic folders."
+            ]
+          },
+          {
+            "module": "theme.gallery-marketplace",
+            "gate": "G13-02",
+            "fixtures": [
+              "Five current catalog assets: verify exact bytes through production parser and SHA256.",
+              "Reject reserved names, unknown fields, blank labels and invalid control characters.",
+              "Preview does not apply; explicit versioned install/update/remove; activate appearance and weather, restore prior version."
+            ]
+          },
+          {
+            "module": "widgets.rainmeter-bridge",
+            "gate": "G10-03",
+            "fixtures": [
+              "Literal Time format %H:%M maps to HH:mm; %Q rejected.",
+              "Three-row relative fixture expected coordinates A(10,20,200,80), B(215,20,200,80), C(210,105,200,80); compare native render and export/reopen.",
+              "Reject first-meter relative, end-relative with no explicit size and negative final position.",
+              "Standalone and all-shape relative positioning remain outside supported scope; no execution of active Rainmeter content."
+            ]
+          },
+          {
+            "module": "start.shell-replacement",
+            "gate": "G09-04 companion only; G22-04 Windhawk HOLD",
+            "fixtures": [
+              "Reviewed pin order persists, stale power preference is refused, no actual power operation in preference test.",
+              "Companion launch, monitor selection, keyboard/focus, native fallback and orderly exit.",
+              "Full replacement remains open: dedicated supported implementation and distinct positive acceptance evidence required."
+            ]
+          }
+        ]
+      },
+      "physical_certification": "NOT_TESTED",
+      "progress_credit": 0,
+      "no_source_changes": true
     }
   },
   "cross_app_implementation": {
