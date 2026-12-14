@@ -11,7 +11,7 @@ for _ in range(50):
 with sync_playwright() as p:
     browser=p.chromium.launch(headless=True)
     for name,size in [("desktop",{"width":1440,"height":1000}),("mobile",{"width":390,"height":844})]:
-        page=browser.new_page(viewport=size,locale="en-US")
+        page=browser.new_page(viewport=size,locale="en-US",color_scheme="dark")
         errors=[];page.on("pageerror",lambda e: errors.append(str(e)))
         page.goto(base,wait_until="domcontentloaded")
         assert page.locator(".appcard:visible").count()==6
@@ -32,12 +32,46 @@ with sync_playwright() as p:
         page.screenshot(path=str(out/f"home-{name}.png"),full_page=True)
         for slug in ["opsis","gearwin","media","crawler","kombos","chronikologio"]:
             page.goto(base+slug+".html",wait_until="domcontentloaded")
-            assert page.locator("[data-download]").get_attribute("href").startswith("https://github.com/gs-applabs/")
+            assert page.locator("[data-download]").first.get_attribute("href").startswith("https://github.com/gs-applabs/")
             page.locator("[data-image]").first.click()
             assert page.locator("dialog").is_visible()
             page.keyboard.press("Escape")
             assert not page.locator("dialog").is_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
+        for slug,count in [("crawler",14),("chronikologio",10)]:
+            page.goto(base+slug+"/",wait_until="domcontentloaded")
+            assert page.locator(".feature-row").count()==count
+            assert page.locator("[data-demo]").count()==count
+            assert page.locator(".feature-index-grid a").count()==count
+            assert page.locator("[data-download]").first.get_attribute("href").startswith("https://github.com/gs-applabs/")
+            page.evaluate("localStorage.removeItem('gs-theme')")
+            page.emulate_media(color_scheme="light")
+            page.reload(wait_until="domcontentloaded")
+            assert page.locator("html").get_attribute("data-theme")=="light"
+            assert page.locator(".product-banner").get_attribute("src").endswith("-light.svg")
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
+            page.screenshot(path=str(out/f"{slug}-{name}-light.png"))
+            page.locator("#lang").click()
+            assert page.locator("html").get_attribute("lang")=="el"
+            page.locator("[data-next]").first.click()
+            assert page.locator("[data-counter]").first.inner_text()=="2 / 2"
+            page.locator("[data-prev]").first.click()
+            assert page.locator("[data-counter]").first.inner_text()=="1 / 2"
+            page.locator("[data-video]").first.click()
+            page.wait_for_function("() => {const v=document.querySelector('[data-demo] video');return v && !v.hidden && v.readyState>=1 && v.duration>=7.9}",timeout=30000)
+            page.locator("[data-prev]").first.click()
+            assert page.locator("[data-demo] video").first.is_hidden()
+            page.locator("[data-tour-image]").first.click()
+            assert page.locator("dialog").is_visible()
+            page.keyboard.press("Escape")
+            assert not page.locator("dialog").is_visible()
+            page.emulate_media(color_scheme="dark")
+            page.wait_for_function("document.documentElement.dataset.theme==='dark'")
+            assert page.locator(".product-banner").get_attribute("src").endswith("-dark.svg")
+            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
+            page.screenshot(path=str(out/f"{slug}-{name}-dark.png"))
+            page.locator("#lang").click()
+            assert page.locator("html").get_attribute("lang")=="en"
         page.goto(base+"showcase.html",wait_until="domcontentloaded")
         assert page.locator("video").count() >= 6
         for video in page.locator("video").all():
@@ -51,4 +85,4 @@ with sync_playwright() as p:
         assert not errors,errors
         page.close()
     browser.close()
-print("PASS: desktop/mobile filters, translations, themes, download links, lightbox and FAQ.")
+print("PASS: desktop/mobile filters, translations, themes, download links, lightbox, FAQ, two feature routes and video playback.")

@@ -7,7 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index.html','opsis.html','gearwin.html','media.html','crawler.html','kombos.html','chronikologio.html','showcase.html','support.html']
+PAGES = ['index.html','opsis.html','gearwin.html','media.html','crawler.html','kombos.html','chronikologio.html','showcase.html','support.html','crawler/index.html','chronikologio/index.html']
 PRODUCTS = ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature']
 errors = []
 def require(condition, message):
@@ -20,7 +20,7 @@ class Images(HTMLParser):
         self.refs = []
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
-        for key in ('src','srcset','data-image','poster'):
+        for key in ('src','srcset','data-image','poster','data-dark-src','data-light-src'):
             if key in attrs:
                 self.refs.append(attrs[key])
         if tag == 'a' and attrs.get('href','').lower().endswith('.png'):
@@ -34,7 +34,7 @@ def check_ref(ref, page):
     path = urlsplit(ref).path
     require(not path.lower().endswith('.png'), f'{page}: legacy PNG {ref}')
     if not urlsplit(ref).netloc and path and not path.startswith('/'):
-        require((ROOT / unquote(path)).is_file(), f'{page}: missing local {ref}')
+        require(((ROOT / page).parent / unquote(path)).is_file(), f'{page}: missing local {ref}')
     prefix = 'https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/'
     if ref.startswith(prefix):
         require((ROOT / unquote(ref[len(prefix):])).is_file(),f'{page}: missing local raw asset {ref}')
@@ -71,7 +71,7 @@ def main():
     require(not list((ROOT/'assets').rglob('*.png')), 'Legacy PNG present in public branding assets')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print('Branding checks passed: 10 pages, 12 adaptive pairs, 6 galleries, 7 social assets.')
+    print('Branding checks passed: 12 pages, 12 adaptive pairs, 6 galleries, 7 social assets.')
 
 if __name__ == '__main__':
     main()
