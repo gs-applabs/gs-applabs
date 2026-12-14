@@ -24256,16 +24256,19 @@
       "ci": [
         {
           "id": 49267639901,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 49267639834,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "remaining": [
         "Exact current CI, cross-app host/permission and full rollback acceptance, physical checks; no local-client authentication policy invented"
-      ]
+      ],
+      "acceptance": "Exact master build and all four installer matrix scenarios passed; no recovery rollback or physical acceptance yet."
     },
     "media": {
       "branch": "integration/collage-advanced-a3",
@@ -24279,12 +24282,30 @@
       "ci": [
         {
           "id": 49267793054,
-          "status": "in_progress"
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "remaining": [
         "Active-workload and full single configuration path acceptance; shared host transport and coexistence; token production admission not approved; physical sound and print; published v2.4.2 plugin not replaced"
-      ]
+      ],
+      "acceptance": {
+        "run": 49267793054,
+        "job": 151577946068,
+        "unit_pass": 569,
+        "unit_fail": 0,
+        "normal_shutdown_phases": [
+          "seed",
+          "migrate",
+          "restore"
+        ],
+        "drained": true,
+        "pending": 0,
+        "ffmpeg": 0,
+        "aux": 0,
+        "mediaBusy": false,
+        "scope": "Normal quit and queue restart; active workload not yet exercised."
+      }
     },
     "counts": {
       "unassessed": 189,
@@ -24520,5 +24541,69 @@
     "physicalAcceptance": "NOT_TESTED",
     "stablePublication": "NOT_APPROVED",
     "notes": "Only exact core WPF test baseline criterion promoted; no duplicate credit for already verified Crawler modes; no unsupported provider or physical certification. Parallel Media/Kombos records preserved."
+  },
+  "media_kombo_closure03": {
+    "pass": "MEDIA-KOMBO-CLOSURE-03",
+    "date": "2026-12-14",
+    "scope": "Add active converter shutdown and explicit exact baseline installer recovery acceptance fixtures; no duplicate engine or published release changes.",
+    "previous_pass_ci": {
+      "passed": 3,
+      "failed": 0,
+      "run_ids": [
+        49267639834,
+        49267639901,
+        49267793054
+      ]
+    },
+    "kombos": {
+      "branch": "master",
+      "head": "2f6d55781bcd04a2a37e4732a0c9622d5589ebfe",
+      "prior": "e1cbda5692a7a363d581bc9684d228ecbb7083b9",
+      "files": 1,
+      "criterion": "GS2-K04.2",
+      "scope": "Extend existing strict from-latest Windows E2E to capture exact installed baseline exe/profile digests, uninstall candidate, reverify pinned baseline installer, reinstall, compare exact executable/version/settings, start and check responding, uninstall restored baseline and verify profile remains. Explicit recovery only, not transactional interruption or automatic production downgrade.",
+      "ci": [
+        {
+          "id": 49272081845,
+          "status": "in_progress"
+        },
+        {
+          "id": 49272081839,
+          "status": "in_progress"
+        }
+      ],
+      "remaining": [
+        "Exact recovery CI",
+        "Interrupted transaction and user backup restore not certified",
+        "Cross-app host negotiation and permissions, original gateway requirement and physical acceptance"
+      ]
+    },
+    "media": {
+      "branch": "integration/collage-advanced-a3",
+      "head": "ab7bf7b808828c4e615d5a7dc0211883a643f470",
+      "prior": "cef9dd3a2a5e0570c8482177fabd90888496b959",
+      "files": 2,
+      "criterion": "GS2-M01.2",
+      "scope": "Existing isolated queue restore phase now starts real FFmpeg realtime generated sine into null muxer, requires positive progress and active engine before app.quit, observes cancelled outcome and zero active engine runs at will-quit; external test requires both exact PASS markers and drain evidence. JS parse check passed in isolate; no physical output or full single configuration path claim.",
+      "ci": [
+        {
+          "id": 49272011119,
+          "status": "in_progress"
+        }
+      ],
+      "remaining": [
+        "Exact active FFmpeg CI",
+        "Full single configuration path, host transport, coexistence, production token approval",
+        "Physical audio/print and published asset approval"
+      ]
+    },
+    "counts": {
+      "unassessed": 188,
+      "verified": 111,
+      "implemented": 13
+    },
+    "progress_credit": 0,
+    "physical_acceptance": "NOT_TESTED",
+    "stable_publication": "NOT_APPROVED"
   }
 }
