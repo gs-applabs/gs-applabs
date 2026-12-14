@@ -369,12 +369,17 @@
         "Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.manifest.json",
         ".github/workflows/hellenika-wpf11-ci.yml"
       ]
+    },
+    {
+      "repo": "san-shmera",
+      "branch": "main",
+      "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+      "scope": "Two component rows: WinForms host/plugin and standalone WPF; no production repin."
     }
   ],
   "excluded": {
     "paused": [
-      "GearWin",
-      "san-shmera"
+      "GearWin"
     ],
     "archived": [
       "OpsisAppearance",
@@ -383,7 +388,7 @@
     "owner_controlled": [
       "OPSIS 3.0"
     ],
-    "scope": "No new changes or CI checks in these repositories."
+    "scope": "GearWin remains paused; Chronikologio resumed only for UI adoption preparation and release reconciliation. Archived and owner-controlled repos remain excluded."
   },
   "scope": "Targeted project/build/workflow and token provenance inventory at listed revisions. Not exhaustive of every script, private branch or out-of-organization consumer.",
   "release": {
@@ -424,5 +429,42 @@
       "scope": "Actual exact archives with synthetic Git checkouts; WPF/WinForms, token-only, duplicate pin, dirty checkout, missing WPF archive, changed archive, wrong HEAD and unsafe path."
     },
     "scope": "Review-only primary dependency replacement files and paired rollback originals, output outside checkout; no apply, commit, push, build, install or publish."
+  },
+  "chronikologio_release_reconciliation": {
+    "release": "v2.0.0",
+    "release_id": 470939518,
+    "url": "https://github.com/gs-applabs/san-shmera/releases/tag/v2.0.0",
+    "published_at": "2026-12-14T02:33:46Z",
+    "tag_source": "28110ef970f07f13cf4d10c69a45168abb2b1f3c",
+    "tag_signature_verified": false,
+    "main_source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+    "previous_main_source": "45a6c1886c961bf4e5f48619498c4ca8f08ed56f",
+    "installer": {
+      "id": 875840322,
+      "sha256": "sha256:21df61f7e16f0e27e1576b36d2da36116171c944a8ee4d3f2dc0ae7a56ab90c6",
+      "bytes": 226745720
+    },
+    "plugin": {
+      "id": 875840363,
+      "sha256": "sha256:c758a79489b55dbc5581e473e04873c5d378ae3ec8eb0a5073747a041a3ea82a",
+      "bytes": 219240414
+    },
+    "scope": "Official release metadata only; no independent download, physical acceptance, or signature certification. Owner resumes UI adoption preparation and release metadata updates; no broad rolling scope expansion.",
+    "ci": {
+      "prior_windows": 49199472938,
+      "prior_asset_policy": 49199472902,
+      "prior_plugin_e2e": 49199472858,
+      "prior_failure": "Legacy UI project expected 1.2.1 while successful installer registered 2.0.0; remaining host checks not reached.",
+      "fix": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+      "fix_status": "CI_NOT_YET_VERIFIED"
+    },
+    "known_limits": [
+      "1302 undocumented lives",
+      "content rights review incomplete",
+      "actual Opsis plugin use not physically tested",
+      "intro video not verified in Windows Sandbox",
+      "English machine translated",
+      "unsigned executables"
+    ]
   }
 }

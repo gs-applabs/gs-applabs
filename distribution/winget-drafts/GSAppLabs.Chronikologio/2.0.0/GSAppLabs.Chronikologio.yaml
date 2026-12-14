@@ -1,0 +1,23 @@
+# Draft for local validation only. Not submitted or accepted by WinGet.
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.singleton.1.6.0.schema.json
+PackageIdentifier: GSAppLabs.Chronikologio
+PackageVersion: "2.0.0"
+PackageLocale: en-US
+Publisher: "Chronikologio"
+PublisherUrl: https://github.com/gs-applabs
+PublisherSupportUrl: https://github.com/gs-applabs/san-shmera/issues
+PackageName: "Χρονικολόγιο"
+PackageUrl: https://github.com/gs-applabs/san-shmera
+License: MIT
+LicenseUrl: https://github.com/gs-applabs/san-shmera/blob/v2.0.0/LICENSE
+ShortDescription: "Greek and Cypriot name days, holidays and history."
+ReleaseNotesUrl: https://github.com/gs-applabs/san-shmera/releases/tag/v2.0.0
+InstallerType: inno
+Scope: machine
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/gs-applabs/san-shmera/releases/download/v2.0.0/ChronikologioSetup.exe
+    InstallerSha256: 21DF61F7E16F0E27E1576B36D2DA36116171C944A8EE4D3F2DC0AE7A56AB90C6
+    ProductCode: "{B7C4E2A1-5D3F-4E8A-9C61-2F0A8D7E4B93}_is1"
+ManifestType: singleton
+ManifestVersion: 1.6.0

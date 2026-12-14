@@ -9,7 +9,7 @@ These are six **draft** WinGet manifests, not accepted public package IDs. The s
 | Opsis Media Suite | `GSAppLabs.OpsisMediaSuite` | 2.4.2 | gs-applabs |
 | Opsis News Crawler | `GSAppLabs.OpsisNewsCrawler` | 0.30.0 | gs-applabs |
 | Κόμβος | `GSAppLabs.Kombos` | 4.9.9 | gs-applabs |
-| Χρονικολόγιο | `GSAppLabs.Chronikologio` | 1.2.1 | Chronikologio |
+| Χρονικολόγιο | `GSAppLabs.Chronikologio` | 2.0.0 | Chronikologio |
 
 **No submissions or certification.** All package IDs are proposed, not reserved. WinGet community acceptance requires successful validation, installation/uninstallation and policy checks. Existing installer branding is preserved; Chronikologio's tagged installer publisher differs from the common handle. Do not silently change existing ARP identity or AppId.
 
@@ -27,3 +27,5 @@ Official guidance: https://learn.microsoft.com/windows/package-manager/package/m
 [Windows audit run 45982574863](https://github.com/gs-applabs/gs-applabs/actions/runs/45982574863) completed successfully. All six downloaded installer files matched their API digests and SHA-256 sidecars. This does not certify malware safety or digital signatures. Manifest CLI availability is recorded in the attached report.
 
 [Clean installation and uninstall test run](https://github.com/gs-applabs/gs-applabs/actions/runs/45982879786) — consult actual job conclusions; a queued or failed test is not a pass.
+
+2026-12-14: Chronikologio 2.0.0 metadata and local draft updated; prior 1.2.1 audit remains historical, not certification for 2.0.0. New asset bytes and runtime require separate validation.

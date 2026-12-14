@@ -597,12 +597,95 @@
         "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
         "distribution": "CI artifact, not stable release"
       }
+    },
+    {
+      "id": "san-shmera@main/winforms",
+      "repo": "gs-applabs/san-shmera",
+      "branch": "main",
+      "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+      "baseline_files": [
+        {
+          "path": "libs/Opsis.UI.dll",
+          "git_blob": "f29fad8de13bcf795c19b5bd747e6d68837e115e",
+          "sha256": "73348d684f16f508402cd488f56e71f5779a9e33e325a2518b7924d647231095"
+        },
+        {
+          "path": "Directory.Build.targets",
+          "git_blob": "9560328fc4b553654ac7f83f7f9e44b179371ace"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Coordinate exact host/plugin shared WinForms DLL and SHA gate; verify current OPSIS compatibility and full upgrade/host/uninstall.",
+      "remote_baseline": {
+        "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "73348d684f16f508402cd488f56e71f5779a9e33e325a2518b7924d647231095",
+          "git_blob": "f29fad8de13bcf795c19b5bd747e6d68837e115e",
+          "byte_read_source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+          "bytes": 222208,
+          "verified": "PASS by identical Git blob to previously byte-verified baseline; not separately downloaded this pass"
+        },
+        "scope": "Exact current tree and primary hash pin; no local checkout or build"
+      }
+    },
+    {
+      "id": "san-shmera@main/wpf",
+      "repo": "gs-applabs/san-shmera",
+      "branch": "main",
+      "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+      "baseline_files": [
+        {
+          "path": "src/Chronikologio.Wpf/libs/Opsis.UI.Wpf.dll",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70"
+        },
+        {
+          "path": "src/Chronikologio.Wpf/libs/Opsis.UI.Wpf.manifest.json",
+          "git_blob": "fa71f5614bd7fc2e11133daaa0fe0a8179b63bb8"
+        },
+        {
+          "path": "src/Chronikologio.Wpf/Chronikologio.Wpf.csproj",
+          "git_blob": "aed21c699a8b719d2e922947ba0bccf1ef96e9fa"
+        }
+      ],
+      "candidate_members": [
+        "Opsis.UI.Wpf.dll"
+      ],
+      "production_write": false,
+      "approval": "REQUIRED",
+      "next_action": "Stage WPF DLL, manifest and exact SHA pin; preserve 0.6.1 ABI and verify standalone build, data migration, installer and publish guards.",
+      "remote_baseline": {
+        "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "tree": "PASS",
+        "dll": {
+          "sha256": "12a60d9dd46d019bd58b94a79abc26e16524ad84f10e5371d4fa015cda51db70",
+          "git_blob": "b2b667253bf627f267f94ff802232539252801ef",
+          "byte_read_source": "7210ab22496892a8a0f36139de2450a7bce26c75",
+          "bytes": 40960,
+          "verified": "PASS by identical Git blob to previously byte-verified baseline; not separately downloaded this pass"
+        },
+        "scope": "Exact current tree and primary hash pin; no local checkout or build"
+      },
+      "wpf_candidate_lock_preview": {
+        "status": "PREVIEW_ONLY",
+        "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+        "zipSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "run": 49213215909,
+        "artifact": 16716909385,
+        "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
+        "distribution": "CI artifact, not stable release"
+      }
     }
   ],
   "excluded": {
     "paused": [
-      "GearWin",
-      "san-shmera"
+      "GearWin"
     ],
     "archived": [
       "OpsisAppearance",
@@ -611,7 +694,7 @@
     "owner_controlled": [
       "OPSIS 3.0"
     ],
-    "scope": "No new changes or CI checks in these repositories."
+    "scope": "GearWin remains paused; Chronikologio resumed only for UI adoption preparation and release reconciliation. Archived and owner-controlled repos remain excluded."
   },
   "nonsoftware": [
     {
@@ -628,15 +711,15 @@
   ],
   "note": "No automatic changes or new CI. Target hashes derive from verified actual archive; baseline hashes reflect inspected source. HEAD changes require fresh review. Historical producer CI retained; no private artifact used for new adoption.",
   "remote_baseline_verification": {
-    "rows": 14,
-    "matched": 14,
-    "binary_rows": 11,
-    "byte_verified": 11,
+    "rows": 16,
+    "matched": 16,
+    "binary_rows": 13,
+    "byte_verified": 13,
     "refreshed_heads": {
       "Pagkosmia-Logotechnia@main": "13cbb661c48fb27a749d9c4f080f777ceee98947",
       "HELLENIKA@main": "f88c1ade7e7dd5d76f021c786a5f145c851ae519"
     },
-    "receipt_scope": "Exact Git trees and actual bytes for prior locked revisions; identical binary blobs at refreshed heads. No build or local checkout."
+    "receipt_scope": "Exact Git trees and actual bytes for prior locked revisions; identical binary blobs at refreshed heads. No build or local checkout. Chronikologio adds two component rows using exact identical previously byte-verified Git blobs; not separately downloaded this pass."
   },
   "staging": {
     "path": "tools/roadmap/stage-ui-adoption.py",
@@ -747,10 +830,65 @@
         "old_pin_count": 1,
         "source_match": true,
         "scope": "Exact fetched source at locked revision; primary pin only, not a build."
+      },
+      {
+        "id": "san-shmera@main/winforms",
+        "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "project": "Directory.Build.targets",
+        "blob": "9560328fc4b553654ac7f83f7f9e44b179371ace",
+        "old_pin_count": 1,
+        "source_match": true,
+        "scope": "Exact current source; not build"
+      },
+      {
+        "id": "san-shmera@main/wpf",
+        "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "project": "src/Chronikologio.Wpf/Chronikologio.Wpf.csproj",
+        "blob": "aed21c699a8b719d2e922947ba0bccf1ef96e9fa",
+        "old_pin_count": 1,
+        "source_match": true,
+        "scope": "Exact current source; not build"
       }
     ],
-    "rows_with_primary_pin": 11,
+    "rows_with_primary_pin": 13,
     "token_only_or_no_current_dll": 3,
     "actual_consumer_staging_runs": 0
+  },
+  "chronikologio_release_reconciliation": {
+    "release": "v2.0.0",
+    "release_id": 470939518,
+    "url": "https://github.com/gs-applabs/san-shmera/releases/tag/v2.0.0",
+    "published_at": "2026-12-14T02:33:46Z",
+    "tag_source": "28110ef970f07f13cf4d10c69a45168abb2b1f3c",
+    "tag_signature_verified": false,
+    "main_source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+    "previous_main_source": "45a6c1886c961bf4e5f48619498c4ca8f08ed56f",
+    "installer": {
+      "id": 875840322,
+      "sha256": "sha256:21df61f7e16f0e27e1576b36d2da36116171c944a8ee4d3f2dc0ae7a56ab90c6",
+      "bytes": 226745720
+    },
+    "plugin": {
+      "id": 875840363,
+      "sha256": "sha256:c758a79489b55dbc5581e473e04873c5d378ae3ec8eb0a5073747a041a3ea82a",
+      "bytes": 219240414
+    },
+    "scope": "Official release metadata only; no independent download, physical acceptance, or signature certification. Owner resumes UI adoption preparation and release metadata updates; no broad rolling scope expansion.",
+    "ci": {
+      "prior_windows": 49199472938,
+      "prior_asset_policy": 49199472902,
+      "prior_plugin_e2e": 49199472858,
+      "prior_failure": "Legacy UI project expected 1.2.1 while successful installer registered 2.0.0; remaining host checks not reached.",
+      "fix": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+      "fix_status": "CI_NOT_YET_VERIFIED"
+    },
+    "known_limits": [
+      "1302 undocumented lives",
+      "content rights review incomplete",
+      "actual Opsis plugin use not physically tested",
+      "intro video not verified in Windows Sandbox",
+      "English machine translated",
+      "unsigned executables"
+    ]
   }
 }

@@ -67,16 +67,16 @@ window.GS_RELEASES = {
       "portable": null
     },
     "san-shmera": {
-      "tag": "v1.2.1",
-      "date": "2026-11-26",
+      "tag": "v2.0.0",
+      "date": "2026-12-14",
       "installer": {
         "name": "ChronikologioSetup.exe",
-        "url": "https://github.com/gs-applabs/san-shmera/releases/download/v1.2.1/ChronikologioSetup.exe",
-        "size": 416112442,
+        "url": "https://github.com/gs-applabs/san-shmera/releases/download/v2.0.0/ChronikologioSetup.exe",
+        "size": 226745720,
         "downloads": 2
       },
-      "checksum": "https://github.com/gs-applabs/san-shmera/releases/download/v1.2.1/ChronikologioSetup.exe.sha256",
-      "release": "https://github.com/gs-applabs/san-shmera/releases/tag/v1.2.1",
+      "checksum": "https://github.com/gs-applabs/san-shmera/releases/download/v2.0.0/ChronikologioSetup.exe.sha256",
+      "release": "https://github.com/gs-applabs/san-shmera/releases/tag/v2.0.0",
       "portable": null
     }
   }

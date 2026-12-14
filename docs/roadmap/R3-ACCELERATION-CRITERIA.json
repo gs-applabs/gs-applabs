@@ -20,15 +20,17 @@
       "policy": "Mandatory for every new session and every active development/compatibility check: resolve current branch HEAD, pin exact commit for CI, never use main, 1.x, alpha or latest public release as replacement. Historical evidence only. Drafts must not be automatically installed; exact certified published v2.0.0 only for production.",
       "checked_source": "b34296bbf798bec98cddb85540207994719727a3",
       "opsis_3645_enforcement": "d009295dc7f2ceb44353ad647128469e66cd3b46",
-      "status": "source enforcement committed; new CI and runtime pending; no progress credit"
+      "status": "Published 2.0.0 verified by official release metadata. Main reviewed for post-release UI adoption only; historical release/2.0.0 policy remains for historical candidate work; no production repin or acceptance implied.",
+      "published_release": "v2.0.0",
+      "published_source": "28110ef970f07f13cf4d10c69a45168abb2b1f3c",
+      "post_release_review_source": "ffeab23d21eef6f13e5099ee7b37489adc610afb"
     },
     "rolling_giga_pass": "Rolling GIGA PASS (owner directive): when outstanding CI blocks meaningful implementation, preserve that candidate and rotate immediately to other actionable active applications; check all outstanding exact-SHA runs at the beginning and end of subsequent active passes; return when evidence allows closure or a confirmed failure requires repair. Avoid superseding ongoing CI by unnecessary commits, manual reruns of active jobs, duplicate work, archived repos, OPSIS 3.0 changes and fictitious certification. No unattended execution implied.",
     "paused_applications": {
       "effective": "ROLLING-GIGA-PASS-04",
-      "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator.",
+      "owner_instruction": "Exclude GearWin and san-shmera (Chronikologio) from further implementation, CI checks, monitoring and rolling work until the user expressly resumes them. Other conversations own their development. No changes to their repos or automation; retain previously certified criteria and historical denominator. CLOSURE14 exception: owner resumes Chronikologio for published release reconciliation, CI repair and UI adoption preparation only; GearWin remains paused and broad rolling scope is unchanged.",
       "repos": [
-        "gs-applabs/GearWin",
-        "gs-applabs/san-shmera"
+        "gs-applabs/GearWin"
       ],
       "last_observed": [
         {
@@ -22547,5 +22549,42 @@
         }
       ]
     }
+  },
+  "chronikologio_release_reconciliation": {
+    "release": "v2.0.0",
+    "release_id": 470939518,
+    "url": "https://github.com/gs-applabs/san-shmera/releases/tag/v2.0.0",
+    "published_at": "2026-12-14T02:33:46Z",
+    "tag_source": "28110ef970f07f13cf4d10c69a45168abb2b1f3c",
+    "tag_signature_verified": false,
+    "main_source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+    "previous_main_source": "45a6c1886c961bf4e5f48619498c4ca8f08ed56f",
+    "installer": {
+      "id": 875840322,
+      "sha256": "sha256:21df61f7e16f0e27e1576b36d2da36116171c944a8ee4d3f2dc0ae7a56ab90c6",
+      "bytes": 226745720
+    },
+    "plugin": {
+      "id": 875840363,
+      "sha256": "sha256:c758a79489b55dbc5581e473e04873c5d378ae3ec8eb0a5073747a041a3ea82a",
+      "bytes": 219240414
+    },
+    "scope": "Official release metadata only; no independent download, physical acceptance, or signature certification. Owner resumes UI adoption preparation and release metadata updates; no broad rolling scope expansion.",
+    "ci": {
+      "prior_windows": 49199472938,
+      "prior_asset_policy": 49199472902,
+      "prior_plugin_e2e": 49199472858,
+      "prior_failure": "Legacy UI project expected 1.2.1 while successful installer registered 2.0.0; remaining host checks not reached.",
+      "fix": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+      "fix_status": "CI_NOT_YET_VERIFIED"
+    },
+    "known_limits": [
+      "1302 undocumented lives",
+      "content rights review incomplete",
+      "actual Opsis plugin use not physically tested",
+      "intro video not verified in Windows Sandbox",
+      "English machine translated",
+      "unsigned executables"
+    ]
   }
 }
