@@ -28,7 +28,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
         "tree": "PASS",
@@ -50,18 +50,18 @@
         "runs": [
           {
             "id": 49259448983,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259449021,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259449009,
-            "status": "in_progress"
+            "status": "success"
           }
         ],
-        "status": "INTEGRATED_CI_PENDING",
+        "status": "DEVELOPMENT_CI_PASS",
         "scope": "Exact current shared DLL remains. Corrected old branch-version regression and pinned current Crawler and Chronikologio integration commits for joint host acceptance; previous build/installer CI PASS not transferred to new exact source.",
         "dllSha256": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737",
         "rollbackSource": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
@@ -83,6 +83,20 @@
             "cause": "AboutUpdateActions.test.cjs expected old 3750-only branch selector"
           }
         ]
+      },
+      "current_source_upgrade": {
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "commit": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+        "previous": "4eb5a69cf28ba2cf0079c9d8a762649ed2f86c64",
+        "kind": "WinForms",
+        "status": "CURRENT_DEVELOPMENT_CI_PASS",
+        "runs": [
+          49259448983,
+          49259449021,
+          49259449009
+        ],
+        "scope": "Single loaded UI SHA and MVID, current hosted providers, core and installer; no published change"
       }
     },
     {
@@ -165,7 +179,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
         "tree": "PASS",
@@ -195,7 +209,25 @@
         "status": "DEVELOPMENT_CI_PASS",
         "scope": "Existing integration branch fast-forward from current main; exact WinForms DLL/target/release hash and file version guard updated; main and published tag unchanged.",
         "productionWrite": false,
-        "physicalAcceptance": "NOT_TESTED"
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
+      },
+      "current_source_upgrade": {
+        "repo": "OpsisNewsCrawler",
+        "branch": "main",
+        "commit": "45a076ddbd4c4268f7a5a8a0b399669a3be9cb9a",
+        "previous": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "kind": "WinForms",
+        "status": "MAIN_SOURCE_UPGRADED_BUILD_PASS_INSTALLER_PENDING",
+        "runs": [
+          49258867375,
+          49262559722
+        ],
+        "pending": [
+          49262559532
+        ],
+        "scope": "Exact single-commit FF from previously successful development candidate. No release"
       }
     },
     {
@@ -218,6 +250,26 @@
         "tree": "PASS",
         "dll": null,
         "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "current_source_upgrade": {
+        "repo": "Kombos",
+        "branch": "master",
+        "commit": "306bd907d2680998e0cc7367ebf9d6901a6f0cf1",
+        "previous": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_CI_PENDING",
+        "pending": [
+          49262873980,
+          49262873959
+        ],
+        "priorCandidate": {
+          "source": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+          "runs": [
+            49256898725,
+            49256898832
+          ]
+        },
+        "scope": "UI-only source transplant, not unrelated 33 commits; previous candidate passes not recertified as new main"
       }
     },
     {
@@ -249,7 +301,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
         "tree": "PASS",
@@ -319,6 +371,25 @@
         "tree": "PASS",
         "dll": null,
         "scope": "Remote tree and committed byte checks; not local checkout or runtime"
+      },
+      "current_source_upgrade": {
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "commit": "be4da78ebd047437120fc6f8e9a5b326c3b5e3f5",
+        "previous": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_CI_PENDING",
+        "pending": [
+          49262900747
+        ],
+        "priorCandidate": {
+          "source": "d92bce1aa81a3a060d2010fac7d61ecbda8c0f6d",
+          "runs": [
+            49257568424,
+            49257568387
+          ]
+        },
+        "scope": "UI-only source transplant, preserving parallel tax/E9 changes"
       }
     },
     {
@@ -350,7 +421,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "5c3310aea586c3341247d455f585e963bbcc7952",
         "tree": "PASS",
@@ -447,6 +518,18 @@
         "artifact": 16716909385,
         "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
         "distribution": "CI artifact, not stable release"
+      },
+      "current_source_upgrade": {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "commit": "cf03f54bc0ae40eb75d1aad85e0660cb2261601f",
+        "previous": "5369963f85ad1068114dadda0c15c0cd085483dc",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_SYNTHETIC_CI_PASS",
+        "runs": [
+          49262520180
+        ],
+        "scope": "Exact current reader source and immutable candidate gate; synthetic fixture, not real corpus"
       }
     },
     {
@@ -474,7 +557,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
         "tree": "PASS",
@@ -568,6 +651,21 @@
         "artifact": 16716909385,
         "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
         "distribution": "CI artifact, not stable release"
+      },
+      "current_source_upgrade": {
+        "repo": "Pagkosmia-Logotechnia",
+        "branch": "main",
+        "commit": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+        "previous": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_CI_PENDING_PRIOR_PRIVATE_GATE_BLOCKED",
+        "pending": [
+          49263045078,
+          49263045180,
+          49263045156,
+          49263045378
+        ],
+        "scope": "UI-only current source upgrade, no corpus changes. Prior 49257807401 failed within 3 seconds, no steps/logs available; no proven cause"
       }
     },
     {
@@ -599,7 +697,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "cbe9685852bfdb9491cc46a4ee832f600075049e",
         "tree": "PASS",
@@ -692,7 +790,27 @@
         "artifactSha256": "96b0c25755cf5659c062092a1e33f2c341167ae5afde2db5ee0dfbbe550ddc96",
         "distribution": "CI artifact, not stable release"
       },
-      "latest_observed_head_requires_review": "46f22f08acfe962b827d6a43092383919b839ec3"
+      "latest_observed_head_requires_review": "46f22f08acfe962b827d6a43092383919b839ec3",
+      "current_source_upgrade": {
+        "repo": "HELLENIKA",
+        "branch": "main",
+        "commit": "b2b560d9a42e54675802d35dfd23d08910121c31",
+        "observedHead": "769916f6ef46470e0ae7d7bd72bd22c402a67391",
+        "previous": "6596454f596860499b2d0ae139048c3d38085889",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_SYNTHETIC_CI_PASS_LATER_HEAD_PIN_CONFIRMED",
+        "runs": [
+          49262412409,
+          49262412643
+        ],
+        "pending": [
+          49262412462
+        ],
+        "cancelled": [
+          49262412469
+        ],
+        "scope": "UI-only update; subsequent parallel content HEAD retains exact DLL, manifest and project SHA pin; current HEAD build not inferred"
+      }
     },
     {
       "id": "HELLENIKA@integration/opsis-wpf061-net11",
@@ -719,7 +837,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
         "tree": "PASS",
@@ -782,7 +900,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
         "tree": "PASS",
@@ -806,17 +924,45 @@
         "runs": [
           {
             "id": 49259328877,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259328852,
-            "status": "in_progress"
+            "status": "success"
           }
         ],
-        "status": "INTEGRATED_CI_PENDING",
+        "status": "DEVELOPMENT_CI_PASS",
         "scope": "Existing integration branch fast-forward from current 2.0.0 main; plugin ABI guard updated; published release unchanged.",
         "productionWrite": false,
-        "physicalAcceptance": "NOT_TESTED"
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
+      },
+      "current_source_upgrade": {
+        "repo": "san-shmera",
+        "branch": "main",
+        "commit": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+        "previous": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "kind": "WinForms + WPF",
+        "status": "MAIN_SOURCE_UPGRADED_EXACT_CANDIDATE_CI_PASS",
+        "runs": [
+          49259328877,
+          49259328852,
+          49259328856,
+          49262630689
+        ],
+        "related": [
+          {
+            "id": 49259051483,
+            "source": "c5b05aaac8346590c914179db9642fd79f43013f",
+            "status": "success"
+          }
+        ],
+        "pending": [
+          49262630547,
+          49262630616
+        ],
+        "scope": "Exact two-commit FF after all three final candidate runs passed, WPF prior same code smoke passed. Published 2.0.0 tag/assets unchanged; main-triggered plugin installer test pending."
       }
     },
     {
@@ -844,7 +990,7 @@
       ],
       "production_write": false,
       "approval": "REQUIRED",
-      "next_action": "Development dependency integrated at listed branch. Preserve original rollback baseline; do not restage. Exact current CI and physical/production acceptance remain scoped separately.",
+      "next_action": "See CLOSURE20 main-source upgrade and exact CI receipts; retain rollback source. No published release change.",
       "remote_baseline": {
         "source": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
         "tree": "PASS",
@@ -878,11 +1024,11 @@
         "runs": [
           {
             "id": 49259328856,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259051483,
-            "status": "in_progress",
+            "status": "success",
             "source": "c5b05aaac8346590c914179db9642fd79f43013f"
           }
         ],
@@ -893,10 +1039,38 @@
             "cause": "Stale canonical WPF SHA check; corrected both exact checks. Draft metadata skipped."
           }
         ],
-        "status": "INTEGRATED_CI_PENDING",
+        "status": "DEVELOPMENT_CI_PASS",
         "scope": "Exact WPF DLL and manifest, corrected frozen candidate hash checks; no published release metadata mutation.",
         "productionWrite": false,
-        "physicalAcceptance": "NOT_TESTED"
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
+      },
+      "current_source_upgrade": {
+        "repo": "san-shmera",
+        "branch": "main",
+        "commit": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+        "previous": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "kind": "WinForms + WPF",
+        "status": "MAIN_SOURCE_UPGRADED_EXACT_CANDIDATE_CI_PASS",
+        "runs": [
+          49259328877,
+          49259328852,
+          49259328856,
+          49262630689
+        ],
+        "related": [
+          {
+            "id": 49259051483,
+            "source": "c5b05aaac8346590c914179db9642fd79f43013f",
+            "status": "success"
+          }
+        ],
+        "pending": [
+          49262630547,
+          49262630616
+        ],
+        "scope": "Exact two-commit FF after all three final candidate runs passed, WPF prior same code smoke passed. Published 2.0.0 tag/assets unchanged; main-triggered plugin installer test pending."
       }
     },
     {
@@ -960,6 +1134,18 @@
           "skipped": 0
         },
         "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+      },
+      "current_source_upgrade": {
+        "repo": "GearWin",
+        "branch": "feature/gearwin-7.3-ux-quick-wins",
+        "commit": "df6e4568ab8db7231dbd466dbc9f3919609a38d0",
+        "previous": "e7ace663598684b7ec85111f7bf247fdfca24394",
+        "kind": "WPF",
+        "status": "CURRENT_7_5_DEVELOPMENT_QA_INTEGRATED_CI_PENDING",
+        "pending": [
+          49262166319
+        ],
+        "scope": "Actual 7.5.0-dev.1 source, exact DLL/manifest/license committed and default reference for explicit candidate mode, existing shared resource loader and fail-closed build checks, isolated candidate tests in existing workflow. Normal production mode remains unchanged; no publish guard bypass"
       }
     }
   ],
@@ -1140,7 +1326,7 @@
     "rows_with_primary_pin": 14,
     "token_only_or_no_current_dll": 3,
     "actual_consumer_staging_runs": 8,
-    "actual_consumer_staging_scope": "8 distinct remote development branches / 9 component-level dependency integrations; 5 branches current CI PASS, 2 pending, 1 blocked. Historical primary-pin checks retained separately, no production promotion.",
+    "actual_consumer_staging_scope": "CLOSURE20: 8 earlier development branches, 7 exact branch gates PASS and 1 blocked; current source upgrades and GearWin 7.5 actual QA integration recorded separately. No stable publication.",
     "development_integration_receipts": [
       {
         "id": "Opsis@develop/3.6.0.3800",
@@ -1150,18 +1336,18 @@
         "runs": [
           {
             "id": 49259448983,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259449021,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259449009,
-            "status": "in_progress"
+            "status": "success"
           }
         ],
-        "status": "INTEGRATED_CI_PENDING",
+        "status": "DEVELOPMENT_CI_PASS",
         "scope": "Exact current shared DLL remains. Corrected old branch-version regression and pinned current Crawler and Chronikologio integration commits for joint host acceptance; previous build/installer CI PASS not transferred to new exact source.",
         "dllSha256": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737",
         "rollbackSource": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
@@ -1301,7 +1487,9 @@
         "status": "DEVELOPMENT_CI_PASS",
         "scope": "Existing integration branch fast-forward from current main; exact WinForms DLL/target/release hash and file version guard updated; main and published tag unchanged.",
         "productionWrite": false,
-        "physicalAcceptance": "NOT_TESTED"
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
       },
       {
         "id": "san-shmera@main/winforms",
@@ -1314,17 +1502,19 @@
         "runs": [
           {
             "id": 49259328877,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259328852,
-            "status": "in_progress"
+            "status": "success"
           }
         ],
-        "status": "INTEGRATED_CI_PENDING",
+        "status": "DEVELOPMENT_CI_PASS",
         "scope": "Existing integration branch fast-forward from current 2.0.0 main; plugin ABI guard updated; published release unchanged.",
         "productionWrite": false,
-        "physicalAcceptance": "NOT_TESTED"
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
       },
       {
         "id": "san-shmera@main/wpf",
@@ -1337,11 +1527,11 @@
         "runs": [
           {
             "id": 49259328856,
-            "status": "in_progress"
+            "status": "success"
           },
           {
             "id": 49259051483,
-            "status": "in_progress",
+            "status": "success",
             "source": "c5b05aaac8346590c914179db9642fd79f43013f"
           }
         ],
@@ -1352,10 +1542,12 @@
             "cause": "Stale canonical WPF SHA check; corrected both exact checks. Draft metadata skipped."
           }
         ],
-        "status": "INTEGRATED_CI_PENDING",
+        "status": "DEVELOPMENT_CI_PASS",
         "scope": "Exact WPF DLL and manifest, corrected frozen candidate hash checks; no published release metadata mutation.",
         "productionWrite": false,
-        "physicalAcceptance": "NOT_TESTED"
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
       }
     ]
   },
@@ -2048,5 +2240,679 @@
       "verified": 108,
       "implemented": 13
     }
+  },
+  "current_source_upgrades": [
+    {
+      "repo": "Opsis",
+      "branch": "develop/3.6.0.3800",
+      "commit": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+      "previous": "4eb5a69cf28ba2cf0079c9d8a762649ed2f86c64",
+      "kind": "WinForms",
+      "status": "CURRENT_DEVELOPMENT_CI_PASS",
+      "runs": [
+        49259448983,
+        49259449021,
+        49259449009
+      ],
+      "scope": "Single loaded UI SHA and MVID, current hosted providers, core and installer; no published change"
+    },
+    {
+      "repo": "OpsisNewsCrawler",
+      "branch": "main",
+      "commit": "45a076ddbd4c4268f7a5a8a0b399669a3be9cb9a",
+      "previous": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+      "kind": "WinForms",
+      "status": "MAIN_SOURCE_UPGRADED_BUILD_PASS_INSTALLER_PENDING",
+      "runs": [
+        49258867375,
+        49262559722
+      ],
+      "pending": [
+        49262559532
+      ],
+      "scope": "Exact single-commit FF from previously successful development candidate. No release"
+    },
+    {
+      "repo": "san-shmera",
+      "branch": "main",
+      "commit": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+      "previous": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+      "kind": "WinForms + WPF",
+      "status": "MAIN_SOURCE_UPGRADED_EXACT_CANDIDATE_CI_PASS",
+      "runs": [
+        49259328877,
+        49259328852,
+        49259328856,
+        49262630689
+      ],
+      "related": [
+        {
+          "id": 49259051483,
+          "source": "c5b05aaac8346590c914179db9642fd79f43013f",
+          "status": "success"
+        }
+      ],
+      "pending": [
+        49262630547,
+        49262630616
+      ],
+      "scope": "Exact two-commit FF after all three final candidate runs passed, WPF prior same code smoke passed. Published 2.0.0 tag/assets unchanged; main-triggered plugin installer test pending."
+    },
+    {
+      "repo": "Kombos",
+      "branch": "master",
+      "commit": "306bd907d2680998e0cc7367ebf9d6901a6f0cf1",
+      "previous": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+      "kind": "WPF",
+      "status": "MAIN_SOURCE_UPGRADED_CI_PENDING",
+      "pending": [
+        49262873980,
+        49262873959
+      ],
+      "priorCandidate": {
+        "source": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+        "runs": [
+          49256898725,
+          49256898832
+        ]
+      },
+      "scope": "UI-only source transplant, not unrelated 33 commits; previous candidate passes not recertified as new main"
+    },
+    {
+      "repo": "EnfiaPro",
+      "branch": "main",
+      "commit": "be4da78ebd047437120fc6f8e9a5b326c3b5e3f5",
+      "previous": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+      "kind": "WPF",
+      "status": "MAIN_SOURCE_UPGRADED_CI_PENDING",
+      "pending": [
+        49262900747
+      ],
+      "priorCandidate": {
+        "source": "d92bce1aa81a3a060d2010fac7d61ecbda8c0f6d",
+        "runs": [
+          49257568424,
+          49257568387
+        ]
+      },
+      "scope": "UI-only source transplant, preserving parallel tax/E9 changes"
+    },
+    {
+      "repo": "Pagkosmia-Logotechnia-App",
+      "branch": "main",
+      "commit": "cf03f54bc0ae40eb75d1aad85e0660cb2261601f",
+      "previous": "5369963f85ad1068114dadda0c15c0cd085483dc",
+      "kind": "WPF",
+      "status": "MAIN_SOURCE_UPGRADED_SYNTHETIC_CI_PASS",
+      "runs": [
+        49262520180
+      ],
+      "scope": "Exact current reader source and immutable candidate gate; synthetic fixture, not real corpus"
+    },
+    {
+      "repo": "Pagkosmia-Logotechnia",
+      "branch": "main",
+      "commit": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+      "previous": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+      "kind": "WPF",
+      "status": "MAIN_SOURCE_UPGRADED_CI_PENDING_PRIOR_PRIVATE_GATE_BLOCKED",
+      "pending": [
+        49263045078,
+        49263045180,
+        49263045156,
+        49263045378
+      ],
+      "scope": "UI-only current source upgrade, no corpus changes. Prior 49257807401 failed within 3 seconds, no steps/logs available; no proven cause"
+    },
+    {
+      "repo": "HELLENIKA",
+      "branch": "main",
+      "commit": "b2b560d9a42e54675802d35dfd23d08910121c31",
+      "observedHead": "769916f6ef46470e0ae7d7bd72bd22c402a67391",
+      "previous": "6596454f596860499b2d0ae139048c3d38085889",
+      "kind": "WPF",
+      "status": "MAIN_SOURCE_UPGRADED_SYNTHETIC_CI_PASS_LATER_HEAD_PIN_CONFIRMED",
+      "runs": [
+        49262412409,
+        49262412643
+      ],
+      "pending": [
+        49262412462
+      ],
+      "cancelled": [
+        49262412469
+      ],
+      "scope": "UI-only update; subsequent parallel content HEAD retains exact DLL, manifest and project SHA pin; current HEAD build not inferred"
+    },
+    {
+      "repo": "GearWin",
+      "branch": "feature/gearwin-7.3-ux-quick-wins",
+      "commit": "df6e4568ab8db7231dbd466dbc9f3919609a38d0",
+      "previous": "e7ace663598684b7ec85111f7bf247fdfca24394",
+      "kind": "WPF",
+      "status": "CURRENT_7_5_DEVELOPMENT_QA_INTEGRATED_CI_PENDING",
+      "pending": [
+        49262166319
+      ],
+      "scope": "Actual 7.5.0-dev.1 source, exact DLL/manifest/license committed and default reference for explicit candidate mode, existing shared resource loader and fail-closed build checks, isolated candidate tests in existing workflow. Normal production mode remains unchanged; no publish guard bypass"
+    }
+  ],
+  "closure20": {
+    "date": "2026-12-14",
+    "pass": "CLOSURE20",
+    "provider": {
+      "repo": "gs-applabs/Opsis.UI-public",
+      "main": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+      "delivery": "55271412f29883642949f5391263da029aaf33c5",
+      "privateArchived": true,
+      "stableRelease": false,
+      "physicalAcceptance": "NOT_TESTED",
+      "wpfAssemblyAbi": "0.6.1.0",
+      "winformsAssemblyAbi": "0.1.0.0",
+      "winformsFileVersion": "0.7.0.0"
+    },
+    "mainUpgrades": [
+      {
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "commit": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+        "previous": "4eb5a69cf28ba2cf0079c9d8a762649ed2f86c64",
+        "kind": "WinForms",
+        "status": "CURRENT_DEVELOPMENT_CI_PASS",
+        "runs": [
+          49259448983,
+          49259449021,
+          49259449009
+        ],
+        "scope": "Single loaded UI SHA and MVID, current hosted providers, core and installer; no published change"
+      },
+      {
+        "repo": "OpsisNewsCrawler",
+        "branch": "main",
+        "commit": "45a076ddbd4c4268f7a5a8a0b399669a3be9cb9a",
+        "previous": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "kind": "WinForms",
+        "status": "MAIN_SOURCE_UPGRADED_BUILD_PASS_INSTALLER_PENDING",
+        "runs": [
+          49258867375,
+          49262559722
+        ],
+        "pending": [
+          49262559532
+        ],
+        "scope": "Exact single-commit FF from previously successful development candidate. No release"
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "main",
+        "commit": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+        "previous": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "kind": "WinForms + WPF",
+        "status": "MAIN_SOURCE_UPGRADED_EXACT_CANDIDATE_CI_PASS",
+        "runs": [
+          49259328877,
+          49259328852,
+          49259328856,
+          49262630689
+        ],
+        "related": [
+          {
+            "id": 49259051483,
+            "source": "c5b05aaac8346590c914179db9642fd79f43013f",
+            "status": "success"
+          }
+        ],
+        "pending": [
+          49262630547,
+          49262630616
+        ],
+        "scope": "Exact two-commit FF after all three final candidate runs passed, WPF prior same code smoke passed. Published 2.0.0 tag/assets unchanged; main-triggered plugin installer test pending."
+      },
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "commit": "306bd907d2680998e0cc7367ebf9d6901a6f0cf1",
+        "previous": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_CI_PENDING",
+        "pending": [
+          49262873980,
+          49262873959
+        ],
+        "priorCandidate": {
+          "source": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+          "runs": [
+            49256898725,
+            49256898832
+          ]
+        },
+        "scope": "UI-only source transplant, not unrelated 33 commits; previous candidate passes not recertified as new main"
+      },
+      {
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "commit": "be4da78ebd047437120fc6f8e9a5b326c3b5e3f5",
+        "previous": "a6d7d5afab81995e0b13b6293b0faaae29c8d43d",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_CI_PENDING",
+        "pending": [
+          49262900747
+        ],
+        "priorCandidate": {
+          "source": "d92bce1aa81a3a060d2010fac7d61ecbda8c0f6d",
+          "runs": [
+            49257568424,
+            49257568387
+          ]
+        },
+        "scope": "UI-only source transplant, preserving parallel tax/E9 changes"
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "commit": "cf03f54bc0ae40eb75d1aad85e0660cb2261601f",
+        "previous": "5369963f85ad1068114dadda0c15c0cd085483dc",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_SYNTHETIC_CI_PASS",
+        "runs": [
+          49262520180
+        ],
+        "scope": "Exact current reader source and immutable candidate gate; synthetic fixture, not real corpus"
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia",
+        "branch": "main",
+        "commit": "ea3c35f0d44745b539c7d8ce0c82dc0bef0c69d8",
+        "previous": "93b5c14e1aedb0ee8b691533f196c2a13cba24e3",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_CI_PENDING_PRIOR_PRIVATE_GATE_BLOCKED",
+        "pending": [
+          49263045078,
+          49263045180,
+          49263045156,
+          49263045378
+        ],
+        "scope": "UI-only current source upgrade, no corpus changes. Prior 49257807401 failed within 3 seconds, no steps/logs available; no proven cause"
+      },
+      {
+        "repo": "HELLENIKA",
+        "branch": "main",
+        "commit": "b2b560d9a42e54675802d35dfd23d08910121c31",
+        "observedHead": "769916f6ef46470e0ae7d7bd72bd22c402a67391",
+        "previous": "6596454f596860499b2d0ae139048c3d38085889",
+        "kind": "WPF",
+        "status": "MAIN_SOURCE_UPGRADED_SYNTHETIC_CI_PASS_LATER_HEAD_PIN_CONFIRMED",
+        "runs": [
+          49262412409,
+          49262412643
+        ],
+        "pending": [
+          49262412462
+        ],
+        "cancelled": [
+          49262412469
+        ],
+        "scope": "UI-only update; subsequent parallel content HEAD retains exact DLL, manifest and project SHA pin; current HEAD build not inferred"
+      },
+      {
+        "repo": "GearWin",
+        "branch": "feature/gearwin-7.3-ux-quick-wins",
+        "commit": "df6e4568ab8db7231dbd466dbc9f3919609a38d0",
+        "previous": "e7ace663598684b7ec85111f7bf247fdfca24394",
+        "kind": "WPF",
+        "status": "CURRENT_7_5_DEVELOPMENT_QA_INTEGRATED_CI_PENDING",
+        "pending": [
+          49262166319
+        ],
+        "scope": "Actual 7.5.0-dev.1 source, exact DLL/manifest/license committed and default reference for explicit candidate mode, existing shared resource loader and fail-closed build checks, isolated candidate tests in existing workflow. Normal production mode remains unchanged; no publish guard bypass"
+      }
+    ],
+    "adoption": [
+      {
+        "id": "Opsis@develop/3.6.0.3800",
+        "commit": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+        "kind": "WinForms",
+        "dllBlob": "0a6bd61c1fa6e2de861643114b25643219552b00",
+        "runs": [
+          {
+            "id": 49259448983,
+            "status": "success"
+          },
+          {
+            "id": 49259449021,
+            "status": "success"
+          },
+          {
+            "id": 49259449009,
+            "status": "success"
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Exact current shared DLL remains. Corrected old branch-version regression and pinned current Crawler and Chronikologio integration commits for joint host acceptance; previous build/installer CI PASS not transferred to new exact source.",
+        "dllSha256": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737",
+        "rollbackSource": "c7a20401414cdf88aa947e837b8e51b0b0ded1c4",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED",
+        "priorIntegrationCommit": "4eb5a69cf28ba2cf0079c9d8a762649ed2f86c64",
+        "priorRuns": [
+          {
+            "id": 49258063770,
+            "status": "success"
+          },
+          {
+            "id": 49258063801,
+            "status": "success"
+          },
+          {
+            "id": 49258063840,
+            "status": "failure",
+            "cause": "AboutUpdateActions.test.cjs expected old 3750-only branch selector"
+          }
+        ]
+      },
+      {
+        "id": "Kombos@integration/opsis-wpf061-net11",
+        "commit": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+        "runs": [
+          {
+            "id": 49256898725,
+            "status": "success"
+          },
+          {
+            "id": 49256898832,
+            "status": "success"
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Build/tests and installer E2E",
+        "kind": "WPF",
+        "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "rollbackSource": "6190eb6fab543fd78623f942f9d84e289f1bbae2",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED"
+      },
+      {
+        "id": "EnfiaPro@integration/opsis-wpf061-net11",
+        "commit": "d92bce1aa81a3a060d2010fac7d61ecbda8c0f6d",
+        "runs": [
+          {
+            "id": 49257568424,
+            "status": "success"
+          },
+          {
+            "id": 49257568387,
+            "status": "success"
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Exact WPF build-copy hashes and existing tests; initial nested checkout polluted MSBuild glob, fixed immutable ZIP download.",
+        "kind": "WPF",
+        "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "rollbackSource": "5c3310aea586c3341247d455f585e963bbcc7952",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED"
+      },
+      {
+        "id": "Pagkosmia-Logotechnia-App@integration/opsis-wpf061-net11",
+        "commit": "f1f029fed68a1a2abf082f53c20b613f801e4409",
+        "runs": [
+          {
+            "id": 49257690582,
+            "status": "success"
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Synthetic reader, export, installer fixture only; updated obsolete resource-path assertions to exact pack URIs and pinned DLL hash.",
+        "kind": "WPF",
+        "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "rollbackSource": "efd5af45e9f976004e5e4a6bd399bd90db2f0440",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED"
+      },
+      {
+        "id": "HELLENIKA@integration/opsis-wpf061-net11",
+        "commit": "fc5089db214f671a7e27c1d836e28e974120bca5",
+        "runs": [
+          {
+            "id": 49257710852,
+            "status": "success"
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Synthetic library, WPF UI/export tests; exact DLL pin and pack URI; current main separately owned.",
+        "kind": "WPF",
+        "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "rollbackSource": "aec48809de5bcfcc6dbb5a16476be4c5175455f3",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED"
+      },
+      {
+        "id": "Pagkosmia-Logotechnia@integration/opsis-wpf061-net11",
+        "commit": "bdf83899827dc6f177fa320ca41f3e7ebd47b5d2",
+        "runs": [
+          {
+            "id": 49257807401,
+            "status": "failure",
+            "job": 151543824670,
+            "steps": null
+          }
+        ],
+        "status": "INTEGRATED_CI_BLOCKED",
+        "scope": "Exact committed DLL/manifest; CI job no steps returned, earlier log 404; no established code cause, no real corpus claim.",
+        "kind": "WPF",
+        "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "rollbackSource": "cbe9685852bfdb9491cc46a4ee832f600075049e",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED"
+      },
+      {
+        "id": "OpsisNewsCrawler@main",
+        "actualBranch": "integration/post-0301-pass61",
+        "commit": "45a076ddbd4c4268f7a5a8a0b399669a3be9cb9a",
+        "kind": "WinForms",
+        "dllBlob": "0a6bd61c1fa6e2de861643114b25643219552b00",
+        "dllSha256": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737",
+        "rollbackSource": "8e9d92f3ab162d2c4f98ee8518ac5b2a1f521b88",
+        "runs": [
+          {
+            "id": 49258867375,
+            "status": "success"
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Existing integration branch fast-forward from current main; exact WinForms DLL/target/release hash and file version guard updated; main and published tag unchanged.",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
+      },
+      {
+        "id": "san-shmera@main/winforms",
+        "actualBranch": "integration/2.0.0-r3-next15",
+        "commit": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+        "kind": "WinForms",
+        "dllBlob": "0a6bd61c1fa6e2de861643114b25643219552b00",
+        "dllSha256": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737",
+        "rollbackSource": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "runs": [
+          {
+            "id": 49259328877,
+            "status": "success"
+          },
+          {
+            "id": 49259328852,
+            "status": "success"
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Existing integration branch fast-forward from current 2.0.0 main; plugin ABI guard updated; published release unchanged.",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
+      },
+      {
+        "id": "san-shmera@main/wpf",
+        "actualBranch": "integration/2.0.0-r3-next15",
+        "commit": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+        "kind": "WPF",
+        "dllBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+        "dllSha256": "7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab",
+        "rollbackSource": "ffeab23d21eef6f13e5099ee7b37489adc610afb",
+        "runs": [
+          {
+            "id": 49259328856,
+            "status": "success"
+          },
+          {
+            "id": 49259051483,
+            "status": "success",
+            "source": "c5b05aaac8346590c914179db9642fd79f43013f"
+          }
+        ],
+        "priorRuns": [
+          {
+            "id": 49259051625,
+            "status": "failure",
+            "cause": "Stale canonical WPF SHA check; corrected both exact checks. Draft metadata skipped."
+          }
+        ],
+        "status": "DEVELOPMENT_CI_PASS",
+        "scope": "Exact WPF DLL and manifest, corrected frozen candidate hash checks; no published release metadata mutation.",
+        "productionWrite": false,
+        "physicalAcceptance": "NOT_TESTED",
+        "mainSourcePromoted": true,
+        "productionReleaseChanged": false
+      }
+    ],
+    "adoptionCounts": {
+      "previousDevelopmentBranches": 8,
+      "previousComponentPins": 9,
+      "previousDevelopmentBranchesCiPass": 7,
+      "previousDevelopmentBranchesCiBlocked": 1,
+      "distinctCurrentMainOrDevelopmentRepos": 9,
+      "mainSourceUpdated": 7,
+      "hostDevelopmentUpdated": 1,
+      "gearWinCurrentDevelopmentQaIntegrated": 1
+    },
+    "hostEvidence": {
+      "commit": "8d6bc850d38292efe785aa3480fd5cdad56e6c48",
+      "run": 49259448983,
+      "job": 151549413913,
+      "artifact": 16736324317,
+      "sharedUiSha256": "84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737",
+      "mvid": "ada440d1-8a97-404b-9e06-68b2bfcdcd28",
+      "crawler": {
+        "core": 850,
+        "plugin": 116
+      },
+      "chronikologio": {
+        "core": 484,
+        "plugin": 95
+      },
+      "singleDefaultLoadContext": true,
+      "liveFourApp": true,
+      "runtimePatchUpgrade": [
+        "11.0.0",
+        "11.0.1"
+      ]
+    },
+    "excluded": [
+      {
+        "repo": "OpsisMediaSuite",
+        "reason": "Electron, CSS/tokens only; no WinForms/WPF DLL injection"
+      },
+      {
+        "repo": "Opsis historical 3750 and published 3.0",
+        "reason": "Historical and owner-controlled; current canonical development is 3800"
+      },
+      {
+        "repo": "archived repositories",
+        "reason": "No active producer or consumer updates"
+      }
+    ],
+    "gearwin": {
+      "version": "7.5.0",
+      "last_completed_report": "PASS27",
+      "followup_report": "PASS28 in progress at last available session report",
+      "provenance": "Current 7.5.0-dev.1 branch identified despite historical branch name; actual source includes CORE PASS28/29 public candidate admission documentation. Previously reported 43/56 and 43/98 retained; no additional independent GearWin R2 verification until exact new CI.",
+      "core": {
+        "verified": 43,
+        "total": 56,
+        "percent": 76.79
+      },
+      "expanded": {
+        "verified": 43,
+        "total": 98,
+        "percent": 43.88
+      },
+      "remaining": {
+        "mixed": 4,
+        "external": 3,
+        "final": 6
+      },
+      "mixed_scope": [
+        "StatusService propagation",
+        "Recovery/undo protected journal",
+        "Universal Update Engine",
+        "Installer and production UI adoption"
+      ],
+      "reported_pass27": {
+        "code_commits": 5,
+        "roadmap_commits": 1,
+        "new_ci": 0,
+        "production_pin_changed": false
+      },
+      "reported_pass28": "Startup/security/reporting/Gaming status propagation changes reported; undo protected journal and installer startup updater reconciliation not certified.",
+      "external_scope": [
+        "ViVeTool/build compatibility",
+        "Exact WPF production promotion",
+        "Other external acceptance prerequisites; do not infer closure"
+      ],
+      "current_connected_gearwin": {
+        "branch": "integration/opsis-wpf061-net11",
+        "source": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "scope": "Existing 7.1 WPF offline candidate branch; not 7.5.0 release",
+        "test_source": "7fa9681146288964c4a278c073f776856b500a87",
+        "provider_ci": 49213215909,
+        "job": 151424644800,
+        "tests": {
+          "passed": 1971,
+          "failed": 0,
+          "skipped": 0
+        },
+        "evidence": "Actual job logs show exact candidate DLL and deployed build-copy hash checks plus all 1971 tests; not installed runtime or PASS27/PASS28 source"
+      },
+      "latest_parallel_report": "PASS28 reported completed 6 commits, 18 files, +640/-92, 3 offline WPF checks; no new CI or Windows compile, production pin not applied; exact new 7.5 ref not accessible. Existing 7.1 branch not modified.",
+      "current_7_5_source": {
+        "branch": "feature/gearwin-7.3-ux-quick-wins",
+        "base": "e7ace663598684b7ec85111f7bf247fdfca24394",
+        "commit": "df6e4568ab8db7231dbd466dbc9f3919609a38d0",
+        "version": "7.5.0-dev.1",
+        "run": 49262166319,
+        "scope": "Actual 7.5.0-dev.1 source, exact DLL/manifest/license committed and default reference for explicit candidate mode, existing shared resource loader and fail-closed build checks, isolated candidate tests in existing workflow. Normal production mode remains unchanged; no publish guard bypass"
+      }
+    },
+    "progressCredit": [
+      "GS3-O28.2",
+      "GS3-C05.3"
+    ],
+    "operationalCounts": {
+      "unassessed": 189,
+      "verified": 110,
+      "implemented": 13
+    },
+    "physicalAcceptance": "NOT_TESTED",
+    "stablePublication": "NOT_APPROVED",
+    "remaining": [
+      "GearWin normal production mode requires independent exact 7.5 candidate CI and acceptance; keep existing guard",
+      "Current main/installer CI for affected consumers, private PGK job diagnostics and real corpus separate",
+      "Physical compatibility and final stable release approval"
+    ]
   }
 }
