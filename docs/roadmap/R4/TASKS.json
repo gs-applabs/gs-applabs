@@ -6415,6 +6415,66 @@
       "unassessed": 187,
       "verified": 112,
       "implemented": 13
+    },
+    "cinematicSourceCandidate": {
+      "revision": "R4-CODE-FIRST-CE02",
+      "date": "2026-12-15",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "branch": "chatgpt/cinematic-code-first-r135",
+      "sourceHead": "37c826158e2f672f02696aa8012108e870c17281",
+      "evidenceCommit": "8591f31c4443e35fc15ffbfc97786f2b69461b0a",
+      "evidenceURL": "https://github.com/gs-applabs/Opsis.UI-public/blob/8591f31c4443e35fc15ffbfc97786f2b69461b0a/docs/cinematic-engine/PROGRESS.json",
+      "sourceFiles": 14,
+      "additions": 661,
+      "deletions": 36,
+      "originalPackageReferences": [
+        "GS3-U09",
+        "GS2-O11",
+        "GS2-O12",
+        "GS2-O13"
+      ],
+      "lanes": [
+        {
+          "pass": "R135 / CE01",
+          "delivered": "glTF triangle strips/fans, validated index accessors, KHR_materials_variants and recipe wiring",
+          "evidence": "8/8 local focused helper checks on exact source; full GLB runtime pending",
+          "commit": "0ff9e0cbaf7cc15339f1df307d1ee8ef872a43c0",
+          "status": "partial-source-implemented"
+        },
+        {
+          "pass": "R136 / CE03",
+          "delivered": "Wet/dry finite-volume hydrostatic shoreline, mesh filtering and foam integrated with Bore2D",
+          "evidence": "5/5 local numerical checks on exact solver; sixth integration check authored, not run; overturning/physical validation pending",
+          "commit": "6131fb3b4809d5dd56661b21c0149d4a05612126",
+          "status": "partial-source-implemented"
+        },
+        {
+          "pass": "R137 / CE06",
+          "delivered": "Opt-in Vulkan spatial strength/roughness/normal clearcoat, bounded eight shared UV pairs, resource/caching/dispatch",
+          "evidence": "Native WGSL compile, pixel parity and physical VRAM not run; tests authored",
+          "commit": "281686265fdd2e49b2f58f726c8974280ae5b515",
+          "status": "partial-source-implemented"
+        },
+        {
+          "pass": "R138 / CE07–08",
+          "delivered": "Draft NCNN model review manifest with exact SHA-256 inventory, code/weight license evidence",
+          "evidence": "No actual model acquired or inference; tests authored",
+          "commit": "37c826158e2f672f02696aa8012108e870c17281",
+          "status": "partial-source-implemented"
+        }
+      ],
+      "localFocusedTests": {
+        "passed": 13,
+        "scope": "8 glTF helper + 5 numerical shoreline, source blob readback verified; not whole-engine certification"
+      },
+      "remaining": "Remaining glTF extensions/conformance, physical breaking waves, GPU feature parity and resources, actual approved SR/RIFE/I2V models and inference, external inventories, production scenes, rights/visual and installer/recovery/Windows acceptance. No main merge or release.",
+      "counts": {
+        "implemented": 55,
+        "total": 75,
+        "percent": 73.33,
+        "open": 20,
+        "newCredit": 0
+      }
     }
   }
 }
