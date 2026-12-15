@@ -1,0 +1,117 @@
+[
+  {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "ref": "candidate/ui-0.7.0",
+    "sha": "1596abc36e18fc0bbe296df9abebb090013308a5",
+    "message": "UI 0.7.0: verify exact current consumer revisions, retain all existing acceptance gates",
+    "runs": [
+      {
+        "id": 49633121219,
+        "name": "ci",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49633121407,
+        "name": "Public WPF 0.7.0 NET 11 candidate certification",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49633121080,
+        "name": "Signature DirectComposition smoke",
+        "status": "queued",
+        "conclusion": null
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "ref": "main",
+    "sha": "ec1377dd58874c9fd7746adc90274d555b3c5e42",
+    "message": "R4 visual parity: canonical CSS and WPF readable foreground contract and forced colors [skip ci]",
+    "runs": []
+  },
+  {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "ref": "chatgpt/cinematic-code-first-r135",
+    "sha": "a576e8a409aa927aad3912a8d463a7922e5aef6a",
+    "message": "Cinematic R142–R143: record 11 exact local checks without milestone promotion",
+    "runs": []
+  },
+  {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "ref": "feat/cinematic-claude-r134",
+    "sha": "73c7a859871ba30206e299203a71f291ab3aa3b4",
+    "message": "PROGRESS: fill commit id",
+    "runs": [
+      {
+        "id": 47616251254,
+        "name": "Cinematic R134 verification and QA bootstrap",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/Opsis.UI-public",
+    "ref": "delivery/ui-0.7.0",
+    "sha": "55271412f29883642949f5391263da029aaf33c5",
+    "message": "Preserve exact accepted unified UI 0.7.0 development bytes",
+    "runs": []
+  },
+  {
+    "repo": "gs-applabs/Opsis",
+    "ref": "develop/3.6.0.3800",
+    "sha": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
+    "message": "Use actual OPSIS.UI 0.7.0 minimum; existing exact canonical WinForms binary verified",
+    "runs": [
+      {
+        "id": 49632744794,
+        "name": "OPSIS 3800 core foundation (development only)",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49632744787,
+        "name": "OPSIS 3800 actual installer upgrade acceptance",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49632744833,
+        "name": "Opsis RC plugin compatibility",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/GearWin",
+    "ref": "feature/gearwin-7.3-ux-quick-wins",
+    "sha": "917f32dbe5cf67c44664345cd4871284fae30dfb",
+    "message": "Require actual OPSIS.UI 0.7.0 file version for isolated WPF candidate integration",
+    "runs": [
+      {
+        "id": 49632684248,
+        "name": "GearWin focused development checks",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/OpsisMediaSuite",
+    "ref": "integration/collage-advanced-a3",
+    "sha": "0ccefcd6811504efebdb62c6c95c60ed5da246ae",
+    "message": "Media Suite: adopt canonical OPSIS.UI 0.7.0 design adapter without changing app skin",
+    "runs": [
+      {
+        "id": 49632042675,
+        "name": "CI",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  }
+]
