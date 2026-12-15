@@ -10,7 +10,7 @@
 | OPSIS Media Suite 3.0 | 15/24 (62.50%) | 17/24 (70.83%) | 7 | [Open](apps/OpsisMediaSuite.md) |
 | KOMBO 4.9.10 | 10/18 (55.56%) | 11/18 (61.11%) | 7 | [Open](apps/Kombos.md) |
 | OPSIS News Crawler | 8/21 (38.10%) | 9/21 (42.86%) | 12 | [Open](apps/OpsisNewsCrawler.md) |
-| Χρονολόγιο / Σαν Σήμερα 2.0 | 7/18 (38.89%) | 8/18 (44.44%) | 10 | [Open](apps/san-shmera.md) |
+| Χρονικολόγιο / Σαν Σήμερα 2.0 | 7/18 (38.89%) | 8/18 (44.44%) | 10 | [Open](apps/san-shmera.md) |
 | ΕΝΦΙΑ Pro | 9/24 (37.50%) | 9/24 (37.50%) | 15 | [Open](apps/EnfiaPro.md) |
 | HELLENIKA | 5/18 (27.78%) | 5/18 (27.78%) | 13 | [Open](apps/HELLENIKA.md) |
 | Παγκόσμια Λογοτεχνία — canonical public repository | 3/21 (14.29%) | 3/21 (14.29%) | 18 | [Open](apps/Pagkosmia-Logotechnia.md) |
@@ -267,3 +267,21 @@ Completed [021](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/2
 - User revised the plan to **20 GIGA passes per author**, preserving all existing work and continuing Aeschylus from AES12 rather than restarting. [AES12](https://github.com/gs-applabs/HELLENIKA/commit/22ffbf27bed7105a6f6464dd30f701281541d62f): 40 new full bilingual Choephori comparisons and 15 guarded EN revisions; 43/87 Choephori records, 44 remaining. Aeschylus: 381/631 catalogue records compared (60.38%), 7/10 works fully compared, 7/10 synopses revised, 10/10 present, 631/631 EL and EN covered. 250 records + 3 synopses remaining; 12/20 Aeschylus sessions. Independent certification 0/10. Other authors: separate up-to-20-pass allocations, reconcile their actual historical work before claiming progress; no automatic restart or duplicate credit.
 - [Cross-session recovery implementation](https://github.com/gs-applabs/HELLENIKA/commit/2b237fcf99fe37e54fb04c74c81a96933f0dfb51) and [reconciliation ledger](https://github.com/gs-applabs/HELLENIKA/blob/2b237fcf99fe37e54fb04c74c81a96933f0dfb51/docs/CROSS-SESSION-TRANSLATION-RECONCILIATION-EL.md). Verified 750 indexed Greek deltas (10,732 section records), 12 English packs (962 records), zero blob discrepancies/unindexed files in either active package directory. Two historical translation branches have zero commits ahead. Latest immutable audit P860/a22684e2a93e: 4,067 works, 735,090 source records, EL 51,733, EN 52,302, bilingual 1,316, two-paragraph synopses 1,586, individually certified 0. No new coverage claimed from reconciliation.
 - Thucydides already 3,587/3,587 EL and EN; 1,043 reviewed historical I–II entries + 464 eligible III entries after excluding 6 unresolved/mismatching records = 1,507 candidates for exact immutable-corpus matching, not additional translations. Herodotus 1,346/4,338 EL and 4,329/4,338 EN; nine missing EN refs to export. The existing audit now generates guarded base-correction candidates, exact Herodotus gaps, and historical section-draft residual inventory; these are **not activated or verified yet**. Conversation-only unrecovered texts and chapter-level mapping remain open. No claims of universal integration. AES11 inventory, WPF, snapshot, installer successful; offline/P0 not confirmed. HELLENIKA 5/18 operational baseline unchanged, no independent or A5 credit; no visual changes.
+
+
+## R4 UI 10–13 · 15 December 2026 — dropdown/button correction evidence
+
+| Repository | Source commit | Scope and exact CI observation |
+|---|---|---|
+| Opsis.UI-public | [ffdcc57](https://github.com/gs-applabs/Opsis.UI-public/commit/ffdcc57661c376865ffbd7b4b08a202cae76f4b8) | WPF controls; no exact push run returned |
+| GearWin | [09a8366](https://github.com/gs-applabs/GearWin/commit/09a8366c0b982d70726f47b249850c9f21d9ef74) | Dropdown template; no exact push run returned |
+| Opsis | [6f318dd](https://github.com/gs-applabs/Opsis/commit/6f318ddd236e61659e25c85bdfc408225a2bab78) | Secondary dialogs; no exact push run returned |
+| EnfiaPro | [6aa91f5](https://github.com/gs-applabs/EnfiaPro/commit/6aa91f561ea856671e19276a598a3abf3052d356) | Shared button/combobox; CI 49474862416 failed (880/881; Compare_DetectsNew_Changed_Deleted) |
+| Kombos | [ed56316](https://github.com/gs-applabs/Kombos/commit/ed56316c2f0cd2f0c7ef3e112c0dfd449a173b7b) | Both themes (light preceding commit 3ba5528); CI 49474873077 passed |
+| san-shmera | [b1c8fe2](https://github.com/gs-applabs/san-shmera/commit/b1c8fe2a92694e5328b6bf022312e9e2f817441e) | Chronikologio shared workspace; asset policy passed, Windows pending |
+| OpsisNewsCrawler | [5497436](https://github.com/gs-applabs/OpsisNewsCrawler/commit/54974368fa06c7240112d518d349fe32b308fa29) | Native combo theme; CI 49475277120 failed (849/850; RemovalCommitsBeforeNotificationAndPreservesMemoryOnWriteFailure), installer queued |
+| OpsisMediaSuite | [4d0ef32](https://github.com/gs-applabs/OpsisMediaSuite/commit/4d0ef3233e3dd13d379835fbe7ee3424c3bdb875) | Renderer contrast and focus; CI pending |
+| HELLENIKA | [e4031a7](https://github.com/gs-applabs/HELLENIKA/commit/e4031a7a8fb7d4ded72d8215009ed293ca3470d5) | Reader controls; preceding combo commit 7a91ab9; CI pending |
+| Pagkosmia-Logotechnia-App | [88dd462](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/88dd46204c103710a07f819c59adefc63832c05d) | Reader controls; CI queued; integration/full-public-corpus divergent, not merged |
+
+All ten target repositories have scoped source changes, not blanket visual acceptance or proof of exact 0.7.0 binary adoption. Existing library pins, release artifacts and archived repositories unchanged. Main/default branches only; reconcile active feature branches before production acceptance. No physical Windows rendering or full control inventory completed. The two failed tests need investigation by their functional owners; do not suppress them. No new operational criterion credit: retain 112/312 verified (35.90%) and 125/312 including implementation (40.06%) unless exact independent acceptance advances the ledger. Correct product spelling: Χρονικολόγιο / Chronikologio.
