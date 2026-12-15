@@ -225,7 +225,7 @@
     "repositories": 16,
     "branchNames": 539,
     "completeNames": true,
-    "sourceHeadsChecked": 23,
+    "sourceHeadsChecked": 36,
     "allBranchSourceAuditComplete": false,
     "files": [
       "audit/2026-12-15-branches-01.json",
@@ -234,8 +234,10 @@
       "audit/2026-12-15-branches-04.json",
       "audit/2026-12-15-heads-01.json",
       "audit/2026-12-15-heads-02.json",
-      "audit/2026-12-15-heads-03.json"
-    ]
+      "audit/2026-12-15-heads-03.json",
+      "audit/2026-12-15-ui-all-heads.json"
+    ],
+    "uiHeadsChecked": 18
   },
   "metrics": {
     "historicalAll": {
@@ -495,7 +497,7 @@
         "GS3-U10.3"
       ],
       "readerRequirements": [],
-      "state": "0.7.0 producer source parity; consumer remediation submitted; final exact candidate CI in progress",
+      "state": "0.7.0 producer and consumer remediation; latest full acceptance pending",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-01",
@@ -514,58 +516,50 @@
           "composition": "pending"
         },
         "latest": {
-          "source": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
-          "previousVerifiedSource": "1596abc36e18fc0bbe296df9abebb090013308a5",
-          "previousRuns": {
-            "winforms": {
-              "id": 49633121219,
+          "source": "69a905fca2b2c8c376cf4b69395de7defac97a28",
+          "previousSource": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
+          "previousCI": {
+            "core": 49636474379,
+            "result": "success",
+            "wpf": 49636474460,
+            "wpfProducer": "success",
+            "hellenika": "success",
+            "kombos": "success",
+            "pgk": "success",
+            "gearwin": {
+              "passed": 2780,
+              "total": 2782,
+              "failures": [
+                "stale canonical XAML pin",
+                "physical static DNS registry evidence unavailable for one runner adapter; mutation remains blocked"
+              ]
+            },
+            "enfia": "880/881",
+            "composition": 49636474289,
+            "native": "success",
+            "host": "success",
+            "unified": "blocked by WPF suite"
+          },
+          "newFixes": {
+            "gearwin": "852e0bc2dbee79b8a76b2e608372229d067642f0",
+            "canonicalMidnightBlob": "14c8d4e6e3cd6520f5504a1e616f37a734ade90f",
+            "enfia": "b907c5e5c6650cc08a7480c873b3b3526c81c862",
+            "enfiaCI": {
+              "id": 49638663773,
               "result": "success"
-            },
-            "wpf": {
-              "id": 49633121407,
-              "result": "failure",
-              "producer": "success",
-              "chronikologio": "success",
-              "kombos": "success",
-              "pgk": "success"
-            },
-            "composition": {
-              "id": 49633121080,
-              "result": "failure",
-              "native": "success",
-              "opsis3800Integration": "success",
-              "unifiedGate": "blocked"
             }
           },
           "latestRuns": {
-            "ci": 49636474379,
-            "composition": 49636474289,
-            "wpf": 49636474460,
-            "status": "in_progress at readback"
-          },
-          "consumerFixes": {
-            "HELLENIKA": [
-              "325963ca8c85436e2c11779974e8292985ffaf6f",
-              "24593355a9cbd224ba2a7ffff375a295e813f3bc"
-            ],
-            "GearWin": [
-              "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
-              "f2e26584c0ef2f74f095521fde9ec854359c5617"
-            ],
-            "EnfiaPro": [
-              "df065ae1f682870b42527085eb2e83feb35fbd30"
-            ]
-          },
-          "hellenikaIndependentRun": {
-            "id": 49635025244,
-            "result": "success at 325963ca"
-          },
-          "enfiaCandidateTests": {
-            "run": 49635300645,
-            "passed": 880,
-            "total": 881,
-            "failed": "Compare_DetectsNew_Changed_Deleted",
-            "exactDllHashGate": "passed"
+            "ci": 49638926672,
+            "wpf": 49638926716,
+            "composition": 49638926709,
+            "status": "in_progress at readback",
+            "wpfProducer": "success",
+            "kombos": "success",
+            "pgk": "success",
+            "hellenika": "in_progress",
+            "enfia": "in_progress",
+            "gearwin": "in_progress"
           },
           "productionPromotion": false
         }
@@ -875,20 +869,21 @@
         "passRange": "R135–R143",
         "newMilestoneCredit": 0,
         "latest": {
-          "source": "9256f39f5c22da1eafcdeedfe061baa43e2b96c9",
-          "ledger": "cea790473833279b783713f7882b0a062ae2dcf9",
-          "pass": "R144",
-          "localContractTests": {
-            "passed": 5,
-            "total": 5
+          "pass": "R145",
+          "source": "0e47489d13e0dc70a1f41f2dc887a9a039749edf",
+          "ledger": "87a20259e2f33e8340eaf8b506622f19161863b5",
+          "localTests": {
+            "pass": 6,
+            "total": 6,
+            "scope": "synthetic device and PIL frames; exact helper/test Git blobs"
           },
-          "modelInference": false,
-          "fullPipelineExecution": false,
+          "realModelInference": false,
           "physicalAcceptance": false,
-          "newMilestoneCredit": 0
+          "newMilestoneCredit": 0,
+          "remaining": "Actual reviewed model/ROCm inference, integrated tests, production media and physical GPU. R134 parallel diverged 7 ahead/101 behind at audit; no merge."
         }
       },
-      "next": "Validate R144 full pipeline with reviewed NCNN models; reconcile R134 and complete actual remaining renderer/AI/scene work; physical GPU and visual acceptance last. No milestone closure from contract tests."
+      "next": "Run full R144 and R145 with approved models; reconcile parallel R134 sources before renderer changes; actual GPU/production scenes and visual/physical acceptance last."
     },
     {
       "id": "Opsis-O14",
@@ -9484,80 +9479,156 @@
   "currentExecutionUpdate": {
     "date": "2026-12-15",
     "ui": {
-      "source": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
-      "previousVerifiedSource": "1596abc36e18fc0bbe296df9abebb090013308a5",
-      "previousRuns": {
-        "winforms": {
-          "id": 49633121219,
+      "source": "69a905fca2b2c8c376cf4b69395de7defac97a28",
+      "previousSource": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
+      "previousCI": {
+        "core": 49636474379,
+        "result": "success",
+        "wpf": 49636474460,
+        "wpfProducer": "success",
+        "hellenika": "success",
+        "kombos": "success",
+        "pgk": "success",
+        "gearwin": {
+          "passed": 2780,
+          "total": 2782,
+          "failures": [
+            "stale canonical XAML pin",
+            "physical static DNS registry evidence unavailable for one runner adapter; mutation remains blocked"
+          ]
+        },
+        "enfia": "880/881",
+        "composition": 49636474289,
+        "native": "success",
+        "host": "success",
+        "unified": "blocked by WPF suite"
+      },
+      "newFixes": {
+        "gearwin": "852e0bc2dbee79b8a76b2e608372229d067642f0",
+        "canonicalMidnightBlob": "14c8d4e6e3cd6520f5504a1e616f37a734ade90f",
+        "enfia": "b907c5e5c6650cc08a7480c873b3b3526c81c862",
+        "enfiaCI": {
+          "id": 49638663773,
           "result": "success"
-        },
-        "wpf": {
-          "id": 49633121407,
-          "result": "failure",
-          "producer": "success",
-          "chronikologio": "success",
-          "kombos": "success",
-          "pgk": "success"
-        },
-        "composition": {
-          "id": 49633121080,
-          "result": "failure",
-          "native": "success",
-          "opsis3800Integration": "success",
-          "unifiedGate": "blocked"
         }
       },
       "latestRuns": {
-        "ci": 49636474379,
-        "composition": 49636474289,
-        "wpf": 49636474460,
-        "status": "in_progress at readback"
-      },
-      "consumerFixes": {
-        "HELLENIKA": [
-          "325963ca8c85436e2c11779974e8292985ffaf6f",
-          "24593355a9cbd224ba2a7ffff375a295e813f3bc"
-        ],
-        "GearWin": [
-          "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
-          "f2e26584c0ef2f74f095521fde9ec854359c5617"
-        ],
-        "EnfiaPro": [
-          "df065ae1f682870b42527085eb2e83feb35fbd30"
-        ]
-      },
-      "hellenikaIndependentRun": {
-        "id": 49635025244,
-        "result": "success at 325963ca"
-      },
-      "enfiaCandidateTests": {
-        "run": 49635300645,
-        "passed": 880,
-        "total": 881,
-        "failed": "Compare_DetectsNew_Changed_Deleted",
-        "exactDllHashGate": "passed"
+        "ci": 49638926672,
+        "wpf": 49638926716,
+        "composition": 49638926709,
+        "status": "in_progress at readback",
+        "wpfProducer": "success",
+        "kombos": "success",
+        "pgk": "success",
+        "hellenika": "in_progress",
+        "enfia": "in_progress",
+        "gearwin": "in_progress"
       },
       "productionPromotion": false
     },
     "cinematic": {
-      "source": "9256f39f5c22da1eafcdeedfe061baa43e2b96c9",
-      "ledger": "cea790473833279b783713f7882b0a062ae2dcf9",
-      "pass": "R144",
-      "localContractTests": {
-        "passed": 5,
-        "total": 5
+      "pass": "R145",
+      "source": "0e47489d13e0dc70a1f41f2dc887a9a039749edf",
+      "ledger": "87a20259e2f33e8340eaf8b506622f19161863b5",
+      "localTests": {
+        "pass": 6,
+        "total": 6,
+        "scope": "synthetic device and PIL frames; exact helper/test Git blobs"
       },
-      "modelInference": false,
-      "fullPipelineExecution": false,
+      "realModelInference": false,
       "physicalAcceptance": false,
-      "newMilestoneCredit": 0
+      "newMilestoneCredit": 0,
+      "remaining": "Actual reviewed model/ROCm inference, integrated tests, production media and physical GPU. R134 parallel diverged 7 ahead/101 behind at audit; no merge."
     },
     "audit": {
       "repositories": 16,
       "branchNames": 539,
-      "selectedExactHeads": 23,
+      "exactBranchRefsChecked": 36,
+      "uiExactHeads": 18,
+      "uiTotalBranches": 18,
       "allBranchSourceAuditComplete": false
     },
     "certificationCreditAdded": 0
-  }
+  },
+  "currentExecutionUpdateHistory": [
+    {
+      "date": "2026-12-15",
+      "ui": {
+        "source": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
+        "previousVerifiedSource": "1596abc36e18fc0bbe296df9abebb090013308a5",
+        "previousRuns": {
+          "winforms": {
+            "id": 49633121219,
+            "result": "success"
+          },
+          "wpf": {
+            "id": 49633121407,
+            "result": "failure",
+            "producer": "success",
+            "chronikologio": "success",
+            "kombos": "success",
+            "pgk": "success"
+          },
+          "composition": {
+            "id": 49633121080,
+            "result": "failure",
+            "native": "success",
+            "opsis3800Integration": "success",
+            "unifiedGate": "blocked"
+          }
+        },
+        "latestRuns": {
+          "ci": 49636474379,
+          "composition": 49636474289,
+          "wpf": 49636474460,
+          "status": "in_progress at readback"
+        },
+        "consumerFixes": {
+          "HELLENIKA": [
+            "325963ca8c85436e2c11779974e8292985ffaf6f",
+            "24593355a9cbd224ba2a7ffff375a295e813f3bc"
+          ],
+          "GearWin": [
+            "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
+            "f2e26584c0ef2f74f095521fde9ec854359c5617"
+          ],
+          "EnfiaPro": [
+            "df065ae1f682870b42527085eb2e83feb35fbd30"
+          ]
+        },
+        "hellenikaIndependentRun": {
+          "id": 49635025244,
+          "result": "success at 325963ca"
+        },
+        "enfiaCandidateTests": {
+          "run": 49635300645,
+          "passed": 880,
+          "total": 881,
+          "failed": "Compare_DetectsNew_Changed_Deleted",
+          "exactDllHashGate": "passed"
+        },
+        "productionPromotion": false
+      },
+      "cinematic": {
+        "source": "9256f39f5c22da1eafcdeedfe061baa43e2b96c9",
+        "ledger": "cea790473833279b783713f7882b0a062ae2dcf9",
+        "pass": "R144",
+        "localContractTests": {
+          "passed": 5,
+          "total": 5
+        },
+        "modelInference": false,
+        "fullPipelineExecution": false,
+        "physicalAcceptance": false,
+        "newMilestoneCredit": 0
+      },
+      "audit": {
+        "repositories": 16,
+        "branchNames": 539,
+        "selectedExactHeads": 23,
+        "allBranchSourceAuditComplete": false
+      },
+      "certificationCreditAdded": 0
+    }
+  ]
 }
