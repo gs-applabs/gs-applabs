@@ -705,9 +705,16 @@
         "GS2-O03.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "source-integration-observed; residual and exact acceptance open",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
+        }
+      }
     },
     {
       "id": "Opsis-O04",
@@ -741,9 +748,16 @@
         "GS2-O05.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "source-integration-observed; residual and exact acceptance open",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        }
+      }
     },
     {
       "id": "Opsis-O06",
@@ -759,9 +773,16 @@
         "GS2-O06.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "source-integration-observed; residual and exact acceptance open",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        }
+      }
     },
     {
       "id": "Opsis-O07",
@@ -899,9 +920,16 @@
         "GS2-O14.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "source-integration-observed; residual and exact acceptance open",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated self-contained installer source; actual exact upgrade CI pending."
+        }
+      }
     },
     {
       "id": "Opsis-ACCEPT",
@@ -1758,9 +1786,16 @@
         "GS3-O19.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "source-integration-observed; residual and exact acceptance open",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        }
+      }
     },
     {
       "id": "Opsis-O20",
@@ -1776,9 +1811,16 @@
         "GS3-O20.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "source-integration-observed; residual and exact acceptance open",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
+        }
+      }
     },
     {
       "id": "Opsis-O21",
@@ -1884,9 +1926,16 @@
         "GS3-O26.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "source-integration-observed; residual and exact acceptance open",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        }
+      }
     },
     {
       "id": "Opsis-O27",
@@ -8906,10 +8955,10 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "7a3ae78d83dadf8e4c223757dca3f047c09b09d0",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/7a3ae78d83dadf8e4c223757dca3f047c09b09d0",
+        "sourceHead": "5346e7bca7e220b2f67e947b753aa3af531be544",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/5346e7bca7e220b2f67e947b753aa3af531be544",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
-        "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope.",
+        "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
           "GS2-O03",
           "GS2-O04",
@@ -8929,7 +8978,7 @@
           "GS3-O27",
           "GS3-O28"
         ],
-        "codingResidualOrReconcile": "Complete remaining supported Start replacement owner handoff/fallback, Explorer extensions, transactional theme marketplace, native Rainmeter conversion, Windhawk integration; reconcile actual 48-module gaps first. Only missing renderer/widget/DeskStrip/FLOAT/Tray functions; no duplicate engine or unsafe unsupported shell.",
+        "codingResidualOrReconcile": "Reconcile remaining native owner handoff at runtime, Explorer extensions, transactional theme marketplace, native Rainmeter conversion, Windhawk integration; review selected remaining divergent branches, preserve existing 48-module owners. No duplicate engines or unsupported shell.",
         "finalAcceptance": "Physical/native, mixed DPI, recovery, resource budgets, actual wallpapers/art approvals, exact installer."
       },
       {
@@ -9548,7 +9597,97 @@
       "uiTotalBranches": 18,
       "allBranchSourceAuditComplete": false
     },
-    "certificationCreditAdded": 0
+    "certificationCreditAdded": 0,
+    "opsis": {
+      "date": "2026-12-15",
+      "target": {
+        "percent": 60,
+        "minCriteria": 53,
+        "additionalVerifiedRequired": 24,
+        "additionalEvidencedRequired": 18
+      },
+      "branch": "develop/3.6.0.3800",
+      "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
+      "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+      "head": "5346e7bca7e220b2f67e947b753aa3af531be544",
+      "passes": [
+        {
+          "id": "OPSIS-3800-ULTRA01",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "pr": 80,
+          "method": "squash",
+          "sourceCommits": 47,
+          "files": 54,
+          "retainedTargetCommits": 7,
+          "overlappingPaths": 0,
+          "scope": "Native shell, Start and era experience, startup safety, self-contained installer, plugin and WebView2 reliability. Development only."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA02",
+          "sourceCommits": [
+            "6180a6df454e8fc33f5889e77578bb3d51c67f09",
+            "c5b4799ed006c509156aaba46a3f48b12d204560",
+            "ab6982d7feed4dee8aa1609208d9c023d3198b43",
+            "d1fd91e34d836f4fea7a0ea314db1252345faed3",
+            "3ef6fd038fd1c21e0051d327f21363d24a70e387",
+            "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef"
+          ],
+          "scope": "Common native/companion admission checks, journal/compatibility hold, classic Start and native gestures, two deterministic assertions added. Actual runtime simultaneous owner handoff not certified."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA03",
+          "sourceCommits": [
+            "f49e7013cb24c1eef67e947b753aa3af531be544",
+            "5346e7bca7e220b2f67e947b753aa3af531be544"
+          ],
+          "scope": "Native shell parity consolidated under current product name; former version-specific filename retired, historical Git retained. Source tree and selected sibling ancestry reconciliation."
+        }
+      ],
+      "branchAudit": {
+        "namesInventoried": 161,
+        "selectedComparisons": 32,
+        "method": "Paginated branch names; compare named current and relevant integration branches. Not full semantic review of every branch.",
+        "ancestry": "3750, core lifecycle, resource, SDK2, native and most Codex source branches already ancestors; old maintenance/presentation and installer-specific diverged branches held for precise reconciliation, no blind merges."
+      },
+      "ci": {
+        "preMerge": {
+          "source": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
+          "runs": [
+            49632744787,
+            49632744794,
+            49632744833
+          ],
+          "status": "3/3 success before integration only"
+        },
+        "merge": {
+          "source": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "runs": [
+            49640314504,
+            49640314423,
+            49640314454
+          ],
+          "status": "in progress at readback"
+        },
+        "guard": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "runs": [
+            49640747651,
+            49640747722,
+            49640747967
+          ],
+          "status": "in progress at readback"
+        }
+      },
+      "historicalCriteria": {
+        "verified": 29,
+        "implementedAdditional": 6,
+        "total": 87,
+        "unassessed": 52
+      },
+      "certificationCreditAdded": 0,
+      "releaseAuthorized": false,
+      "remaining": "Exact integrated Windows CI, actual single shell owner and recovery, further branch diff review, all remaining original criteria including Explorer, marketplace, Rainmeter, Windhawk, resource and art/native gates. No claim of 60% yet."
+    }
   },
   "currentExecutionUpdateHistory": [
     {
