@@ -7,7 +7,7 @@
 - [HELLENIKA] (βάση 1.1.2-beta): [base f46abb0](https://github.com/gs-applabs/HELLENIKA/commit/f46abb06a1348911f40bb237f9d4ce0eeca4ecbe), [branch](https://github.com/gs-applabs/HELLENIKA/tree/chatgpt/app-1.5-uiux), [πρώτο commit 26611a2](https://github.com/gs-applabs/HELLENIKA/commit/26611a26c1227b817af3c6a83d14ec5af7de7b0c). 16 αντικαταστάσεις εικονιδίων.
 - [Pagkosmia-Logotechnia-App] (βάση 0.8.0-beta): [base e2938a8](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57), [branch](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/tree/chatgpt/app-1.5-uiux), [πρώτο commit c70b66f](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c70b66feabc49a6a770440eacb309267ad0d5353). 23 αντικαταστάσεις εικονιδίων.
 
-- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.4. Καμία δημοσίευση ή αυτόματη συγχώνευση.
+- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.5. Καμία δημοσίευση ή αυτόματη συγχώνευση.
 - Απαγορεύονται εγγραφές από το R4.1 στα main, branches μετάφρασης/επιμέλειας, artwork, migration και Claude. Όχι αλλαγές σε canonical corpus, data, editorial contracts, δικαιώματα, κοινά pins OPSIS.UI ή public release feeds. Ενσωμάτωση μεταγενέστερων upstream αλλαγών μόνο με ελεγμένη μονόδρομη συμφιλίωση προς τους 1.5 branches, όχι cherry-pick/merge πίσω χωρίς έγκριση.
 - Η ενεργή PGK migration integration/full-public-corpus δεν θεωρείται ενσωματωμένη στην 0.8. Διατήρηση και μεταγενέστερη συμφιλίωση ελεγμένων δεδομένων. Καμία πλασματική πληρότητα.
 - Δοκιμές σε απομονωμένο Windows περιβάλλον. Preview installer/profile/updater δεν έχουν ακόμα απομονωθεί: απαγορεύεται διανομή/εγκατάσταση δίπλα στη σταθερή εφαρμογή μέχρι το σχετικό gate.
@@ -22,9 +22,9 @@
 | R41-LIB-03 | Vector icons, commands, buttons, focus and control states | 5% | partial |
 | R41-LIB-04 | Themes, palettes, typography and reader-specific appearance | 5% | partial |
 | R41-LIB-05 | Main window and navigation, DPI and responsive layouts | 5% | partial |
-| R41-LIB-06 | Home, reading resume and editorial features | 5% | planned |
-| R41-LIB-07 | Library, covers, filters and virtualization | 5% | planned |
-| R41-LIB-08 | Author and work detail pages | 5% | planned |
+| R41-LIB-06 | Home, reading resume and editorial features | 5% | partial |
+| R41-LIB-07 | Library, covers, filters and virtualization | 5% | partial |
+| R41-LIB-08 | Author and work detail pages | 5% | partial |
 | R41-LIB-09 | Reader engine, pagination, focus, progress and settings | 7% | planned |
 | R41-LIB-10 | Aligned parallel/trilingual reading, preserve existing modes | 6% | planned |
 | R41-LIB-11 | Search, indexing, ranking and polytonic normalization | 6% | planned |
@@ -40,7 +40,7 @@
 
 ## Πρόοδος και κριτήρια
 
-20 πακέτα, 6 σε μερική υλοποίηση, 14 σε αναμονή, 0 πλήρως ολοκληρωμένα, 0 πιστοποιημένα. Η ύπαρξη κώδικα δεν πιστοποιεί build/runtime. PASS 01: branches και pinned baseline, απομένουν πλήρης audit/compatibility. PASS 03: 45 vector substitutions σε MainWindow, απομένουν λοιπά controls, καταστάσεις, οπτικός έλεγχος. Ανεξάρτητη μέτρηση από τα R4 criteria. Acceptance ανά πακέτο: source diff, preserved bindings/handlers, exact Windows CI and relevant real-data UI tests; τελικό release μόνο μετά από αποδοχή χρήστη, corpus/rights gates και απομονωμένο installer.
+20 πακέτα, 9 σε μερική υλοποίηση, 11 σε αναμονή, 0 πλήρως ολοκληρωμένα, 0 πιστοποιημένα. Η ύπαρξη κώδικα δεν πιστοποιεί build/runtime. PASS 01: branches και pinned baseline, απομένουν πλήρης audit/compatibility. PASS 03: 45 vector substitutions σε MainWindow, απομένουν λοιπά controls, καταστάσεις, οπτικός έλεγχος. Ανεξάρτητη μέτρηση από τα R4 criteria. Acceptance ανά πακέτο: source diff, preserved bindings/handlers, exact Windows CI and relevant real-data UI tests; τελικό release μόνο μετά από αποδοχή χρήστη, corpus/rights gates και απομονωμένο installer.
 
 Machine-readable: [TASKS-CHATGPT.json](TASKS-CHATGPT.json).
 
@@ -59,3 +59,9 @@ User requirement: animated icons consistent with the GS App Labs family, not sta
 - HELLENIKA [74ec687](https://github.com/gs-applabs/HELLENIKA/commit/74ec6875a8612706a32bcd912185ef3388f1549e): three additional themes Marble/Aegean/Obsidian, ten total, stable enum ordinals, palette swatches, two extra reader fonts, three additional animated toolbar templates, separate search row and preview-specific roaming profile root.
 - PGK [d41ba39](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/d41ba399114a873f05afbd2e255950d68723dcfe): three additional themes Burgundy/Emerald/Marble, nine total, direct selection with swatches, local live theme/typography preview, separate search row; minimum checked contrast for new palette pairs 6.189:1 (source calculation only).
 - Both 1.5.0-alpha.4; no corpus or edition changes. Existing theme identities retained. Partial 04, 05 and 19; 6/20 started, 14 planned, 0 fully completed/certified. Windows CI and screenshots pending. Full responsive redesign and remaining local/cache/installer/updater isolation are not complete. Main and agent branches untouched by this pass.
+
+## PASS 06–08 — Library discovery & work details (15/12/2026)
+
+- HELLENIKA [9909d2b](https://github.com/gs-applabs/HELLENIKA/commit/9909d2b499c966c17687efe2cfbc038fd6689a45): selected-work dashboard, resume label based on saved position, actual catalogue metrics, larger cover tiles, author rows and source-backed work detail dialog.
+- PGK [c3b04b1](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c3b04b1e715833e2bb4a484e5eff3c2b205b5379): discovery home with up to four real recent or catalogue works, work details, author navigation, genre on cards and preview-specific reader profile.
+- Both 1.5.0-alpha.5. Source changes confined to four app files per repository, no corpus or agent branches touched. Partial 06, 07, 08; 9/20 started, 11 planned, zero fully completed or certified. Windows CI not run. Remaining: full author pages, richer editorial home, remaining dynamic control animations, Windows validation, upstream reconciliation and installer/updater isolation.
