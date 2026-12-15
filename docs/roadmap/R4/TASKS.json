@@ -6475,6 +6475,31 @@
         "open": 20,
         "newCredit": 0
       }
+    },
+    "cinematicWaterFlow": {
+      "revision": "R4-CODE-FIRST-CE03",
+      "pass": "R139",
+      "date": "2026-12-15",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "branch": "chatgpt/cinematic-code-first-r135",
+      "sourceHead": "9423c5d99faa7a36ba6d9f95e56a52f6498b9214",
+      "ledgerCommit": "a2f01e954f4d5d82ab65071395006631e46deee6",
+      "milestoneRefs": [
+        "CE03",
+        "CE11"
+      ],
+      "profiles": [
+        "faucet",
+        "millrace",
+        "river",
+        "stream",
+        "waterfall",
+        "fountain",
+        "canal"
+      ],
+      "state": "partial-source-implemented",
+      "tests": "6/6 local exact-blob tests; end-to-end PlateScene pending",
+      "remaining": "Actual scene production, natural spray/optics, 3D fluid/torque where required, FHD/UHD full-length visual acceptance and physical certification; no new milestone credit."
     }
   }
 }
