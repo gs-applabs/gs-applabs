@@ -7,7 +7,7 @@
 - [HELLENIKA] (βάση 1.1.2-beta): [base f46abb0](https://github.com/gs-applabs/HELLENIKA/commit/f46abb06a1348911f40bb237f9d4ce0eeca4ecbe), [branch](https://github.com/gs-applabs/HELLENIKA/tree/chatgpt/app-1.5-uiux), [πρώτο commit 26611a2](https://github.com/gs-applabs/HELLENIKA/commit/26611a26c1227b817af3c6a83d14ec5af7de7b0c). 16 αντικαταστάσεις εικονιδίων.
 - [Pagkosmia-Logotechnia-App] (βάση 0.8.0-beta): [base e2938a8](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57), [branch](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/tree/chatgpt/app-1.5-uiux), [πρώτο commit c70b66f](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c70b66feabc49a6a770440eacb309267ad0d5353). 23 αντικαταστάσεις εικονιδίων.
 
-- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.3. Καμία δημοσίευση ή αυτόματη συγχώνευση.
+- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.4. Καμία δημοσίευση ή αυτόματη συγχώνευση.
 - Απαγορεύονται εγγραφές από το R4.1 στα main, branches μετάφρασης/επιμέλειας, artwork, migration και Claude. Όχι αλλαγές σε canonical corpus, data, editorial contracts, δικαιώματα, κοινά pins OPSIS.UI ή public release feeds. Ενσωμάτωση μεταγενέστερων upstream αλλαγών μόνο με ελεγμένη μονόδρομη συμφιλίωση προς τους 1.5 branches, όχι cherry-pick/merge πίσω χωρίς έγκριση.
 - Η ενεργή PGK migration integration/full-public-corpus δεν θεωρείται ενσωματωμένη στην 0.8. Διατήρηση και μεταγενέστερη συμφιλίωση ελεγμένων δεδομένων. Καμία πλασματική πληρότητα.
 - Δοκιμές σε απομονωμένο Windows περιβάλλον. Preview installer/profile/updater δεν έχουν ακόμα απομονωθεί: απαγορεύεται διανομή/εγκατάσταση δίπλα στη σταθερή εφαρμογή μέχρι το σχετικό gate.
@@ -20,8 +20,8 @@
 | R41-LIB-01 | Baseline audit, branch isolation, Opsis.UI compatibility | 5% | partial |
 | R41-LIB-02 | Application logos, ICO sizes and branding | 4% | partial |
 | R41-LIB-03 | Vector icons, commands, buttons, focus and control states | 5% | partial |
-| R41-LIB-04 | Themes, palettes, typography and reader-specific appearance | 5% | planned |
-| R41-LIB-05 | Main window and navigation, DPI and responsive layouts | 5% | planned |
+| R41-LIB-04 | Themes, palettes, typography and reader-specific appearance | 5% | partial |
+| R41-LIB-05 | Main window and navigation, DPI and responsive layouts | 5% | partial |
 | R41-LIB-06 | Home, reading resume and editorial features | 5% | planned |
 | R41-LIB-07 | Library, covers, filters and virtualization | 5% | planned |
 | R41-LIB-08 | Author and work detail pages | 5% | planned |
@@ -35,12 +35,12 @@
 | R41-LIB-16 | A5 preview and export formats, preserve editorial contracts | 6% | planned |
 | R41-LIB-17 | Performance, caches, corpus validation and incremental updates | 5% | planned |
 | R41-LIB-18 | Accessibility, keyboard, contrast, speech | 4% | planned |
-| R41-LIB-19 | Installer, intro, updater, isolated preview profile and release identity | 3% | planned |
+| R41-LIB-19 | Installer, intro, updater, isolated preview profile and release identity | 3% | partial |
 | R41-LIB-20 | Final integration, Windows QA, real-corpus acceptance and release gates | 5% | planned |
 
 ## Πρόοδος και κριτήρια
 
-20 πακέτα, 3 σε μερική υλοποίηση, 17 σε αναμονή, 0 πλήρως ολοκληρωμένα, 0 πιστοποιημένα. Η ύπαρξη κώδικα δεν πιστοποιεί build/runtime. PASS 01: branches και pinned baseline, απομένουν πλήρης audit/compatibility. PASS 03: 45 vector substitutions σε MainWindow, απομένουν λοιπά controls, καταστάσεις, οπτικός έλεγχος. Ανεξάρτητη μέτρηση από τα R4 criteria. Acceptance ανά πακέτο: source diff, preserved bindings/handlers, exact Windows CI and relevant real-data UI tests; τελικό release μόνο μετά από αποδοχή χρήστη, corpus/rights gates και απομονωμένο installer.
+20 πακέτα, 6 σε μερική υλοποίηση, 14 σε αναμονή, 0 πλήρως ολοκληρωμένα, 0 πιστοποιημένα. Η ύπαρξη κώδικα δεν πιστοποιεί build/runtime. PASS 01: branches και pinned baseline, απομένουν πλήρης audit/compatibility. PASS 03: 45 vector substitutions σε MainWindow, απομένουν λοιπά controls, καταστάσεις, οπτικός έλεγχος. Ανεξάρτητη μέτρηση από τα R4 criteria. Acceptance ανά πακέτο: source diff, preserved bindings/handlers, exact Windows CI and relevant real-data UI tests; τελικό release μόνο μετά από αποδοχή χρήστη, corpus/rights gates και απομονωμένο installer.
 
 Machine-readable: [TASKS-CHATGPT.json](TASKS-CHATGPT.json).
 
@@ -53,3 +53,9 @@ Machine-readable: [TASKS-CHATGPT.json](TASKS-CHATGPT.json).
 ## PASS 03 — Animated GS App Labs icons (15/12/2026)
 
 User requirement: animated icons consistent with the GS App Labs family, not static-only glyphs. HELLENIKA [86919fd](https://github.com/gs-applabs/HELLENIKA/commit/86919fd3a32ed8811e463d6edcd3fdec650ad7f9) has 22 animated command instances and layered page motion; PGK [2233a15](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/2233a1517e632deab14e22d0add78cb629a7c250) has 23 and layered globe meridian motion. All 47 motion attachments confirmed in committed XAML. WPF RenderTransform keyframes on hover, focus and click; idle brand movement only while visible/active, honors Windows ClientAreaAnimation and HighContrast; detach and reset on unload. Static ICO remains for Windows shell. No shared binary, corpus or agent changes. No runtime certification; remaining controls and dialogs pending. PASS 03 partial; 3/20 started, 0 fully completed, 0 certified.
+
+## PASS 04–05 — Theme gallery & adaptive header (15/12/2026)
+
+- HELLENIKA [74ec687](https://github.com/gs-applabs/HELLENIKA/commit/74ec6875a8612706a32bcd912185ef3388f1549e): three additional themes Marble/Aegean/Obsidian, ten total, stable enum ordinals, palette swatches, two extra reader fonts, three additional animated toolbar templates, separate search row and preview-specific roaming profile root.
+- PGK [d41ba39](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/d41ba399114a873f05afbd2e255950d68723dcfe): three additional themes Burgundy/Emerald/Marble, nine total, direct selection with swatches, local live theme/typography preview, separate search row; minimum checked contrast for new palette pairs 6.189:1 (source calculation only).
+- Both 1.5.0-alpha.4; no corpus or edition changes. Existing theme identities retained. Partial 04, 05 and 19; 6/20 started, 14 planned, 0 fully completed/certified. Windows CI and screenshots pending. Full responsive redesign and remaining local/cache/installer/updater isolation are not complete. Main and agent branches untouched by this pass.
