@@ -1,3 +1,5 @@
+> **HISTORICAL / SUPERSEDED FOR EXECUTION — 15/12/2026.** The sole active plan is [MASTER ROADMAP 4.1 (UNIFIED)](../R4.1/MASTER-ROADMAP.md) and [TASKS.json](../R4.1/TASKS.json). Do not assign new work or update progress here. Original contents below retained as historical evidence.
+
 # GS App Labs — MASTER ROADMAP R4 · 14/12/2026
 
 104 matching historical package IDs and 312 operational criteria. 112 verified (35.90%), 13 implemented additional (125/312=40.06% verified+implemented), 187 unassessed. No new certification credit. Historical aliases combined, retired criteria preserved. 16 repositories: 12 active, 3 archived, 1 educational.
