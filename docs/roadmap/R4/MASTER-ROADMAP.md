@@ -206,3 +206,16 @@ All nine committed files matched on reread. Each comparison returned one changed
 ### 15/12/2026 — PGK historical original recovery closure and S34
 
 [Public source recovery](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/bd3edb5dd202384c72b769dec8731481510ebb3d) verified **1105/1105** missing French sources (1076 automated + 29 residual), 5256/5256 historical pairs available, Git readback and persistence CI PASS. [Historical workbooks](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/7517309fb566336fef502a3033a2a09d2ea2e4c9) now admit the exact overlay. [S34](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/5dd757cb20da0fbcb8afde6fe9241417f811016c) 75 reviews/33 corrections, S29–34 375/191, 900 unique historical ledger+candidate IDs, zero canonical credits. S33/S34 CI PASS. Existing private real installer retry failed before steps. Full R260 recovery and canonical replay still blocked; historical recovery scope is not full corpus. No change to 8.03% recorded editorial, 100% draft target, PGK 14.29% operational acceptance, global 35.90% verified /40.06% including implementation. [Full evidence](apps/Pagkosmia-Logotechnia.md).
+
+## R4 UI 06 · 15 December 2026
+
+**Eight application rows, GearWin through PGK** · 65/162 verified (40.12%), 71/162 including implementation (43.83%), 91 unassessed. PGK counted once. Shared UI, OPSIS, distribution, governance and reference rows excluded from this subtotal. Global 112/312 verified (35.90%), 125/312 including implementation (40.06%). These are operational criteria. Visual acceptance has no separate R4 denominator.
+
+| Application | Branch | Immediate parent | Commit | Scope |
+|---|---|---|---|---|
+| OpsisMediaSuite | `integration/collage-advanced-a3` | `af6f774b2d5ea7adc9f607ee6672011816497b7b` | [74b341a69d7a38be67e83ffe06611c127a4d292b](https://github.com/gs-applabs/OpsisMediaSuite/commit/74b341a69d7a38be67e83ffe06611c127a4d292b) | Responsive tutorial, localized text wrapping and keyboard focus |
+| Kombos | `master` | `3ef61d1fac5881e51ad6c4d13722bcb586736aad` | [d9787d98bcc1e2a31de4ff969d8bbaafe37176ae](https://github.com/gs-applabs/Kombos/commit/d9787d98bcc1e2a31de4ff969d8bbaafe37176ae) | Escape clears focused tool search after overlay handling |
+| EnfiaPro | `main` | `68dd7c09201a257af33c1c755e58510dc38ab520` | [3684d4254c36fc4eace57f02ec6a15a70d04fd52](https://github.com/gs-applabs/EnfiaPro/commit/3684d4254c36fc4eace57f02ec6a15a70d04fd52) | Adjustable text size and wrapping in both comparison viewers |
+| Pagkosmia-Logotechnia-App | `main` | `341a5a8b7b0661c87a919666a570f3316e9f596f` | [a34f913652c9fbf90c9149449f9c3caf28d5affc](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/a34f913652c9fbf90c9149449f9c3caf28d5affc) | Flexible library rows, title and author tooltips and visible result range |
+
+4/4 source files matched on readback. Each immediate-parent comparison showed one changed file. Two intervening PGK commits excluded. 15 CSS selector groups parsed. Three C# source delimiter checks only. At inspection Media Suite had 12 queued/pending [runs](https://github.com/gs-applabs/OpsisMediaSuite/commit/74b341a69d7a38be67e83ffe06611c127a4d292b/checks). No runs returned for the other three. No runtime, DPI or visual approval claimed. No operational credit added.
