@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "59f2b6834dcf9cd26d14e4e27038ac1857ef4ee4",
+      "head": "9379142f1115bbc1371ad489faceda081bbb15cc",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -195,7 +195,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "5b0068250921b6ca7f2fc9f18b760de7b16e02b9",
+      "head": "5286bcfe460407e3fdb925250b5e5eb1d998321f",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -391,9 +391,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Three-tree audit; zero overlaps at audit; unchanged exact WPF binary and manifest; isolated branch and fixture workflows; PGK exact pinned OPSIS.UI candidate, deployed DLL verification and native synthetic smoke all succeeded in 49539191574; full latest-head integration and eventual one-way reconciliation remain.",
+        "implementation": "Three-tree audit; zero overlaps at audit; unchanged exact WPF binary and manifest; isolated branch and fixture workflows; PGK exact pinned OPSIS.UI candidate, deployed DLL verification and native synthetic smoke all succeeded in 49539191574; full latest-head integration and eventual one-way reconciliation remain.; Both preview projects now have a post-build exact deployed OPSIS.UI SHA-256 check (PGK existing; HELLENIKA added). Existing 0.6.1 manifest and hash pin remain unchanged; 0.7.0 not substituted.",
         "remaining": "latest CI and eventual one-way upstream reconciliation; not performed in this scope",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Reader-first-03 source commits 9379142 / 5286bcf; uncompiled."
       }
     },
     {
@@ -646,9 +646,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled. PGK approved R5 original and new 1.5 SVG verified; old final logo visually located from actual poster. Review-only rendering pipeline and queued CI; HELLENIKA new SVG located, read-only verified installer inventory workflow added after branch/tag search.; PGK previous synthetic Windows build/install/uninstall gates passed, latest-head and real-profile release validation remain. Intro work excluded.",
+        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled. PGK approved R5 original and new 1.5 SVG verified; old final logo visually located from actual poster. Review-only rendering pipeline and queued CI; HELLENIKA new SVG located, read-only verified installer inventory workflow added after branch/tag search.; PGK previous synthetic Windows build/install/uninstall gates passed, latest-head and real-profile release validation remain. Intro work excluded.; Preview installer source now requires self-contained non-single-file publish payload, expected app/shared-library file versions, and core/runtime files. PGK additionally requires corpus index and rejects CI fixture marker. Existing isolated identities and intro logic retained. HELLENIKA requires existing packaging rename to HELLENIKA.exe.",
         "remaining": "Actual render artifact and full playback visual review, PGK opening HELLENIKA icon tracking, authentic HELLENIKA source recovery, app-specific splash approval and install/rollback/intro tests. Original masters and pins unchanged.",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Reader-first-03 source commits 9379142 / 5286bcf; uncompiled."
       }
     },
     {
@@ -660,9 +660,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.; PGK 49542263480 success on d896ef9; HELLENIKA 49542387503 60/60 unit tests passed, native layout failure; new exact heads pending.; Functional-development-first pass; no manual CI/test/certification started. All new commits use [skip ci]; prior/parallel CI status not assessed in this pass. Updated Greek guides in both apps.; Source-only reader safety/accessibility pass committed on both isolated branches; no manual CI or certification started.",
+        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.; PGK 49542263480 success on d896ef9; HELLENIKA 49542387503 60/60 unit tests passed, native layout failure; new exact heads pending.; Functional-development-first pass; no manual CI/test/certification started. All new commits use [skip ci]; prior/parallel CI status not assessed in this pass. Updated Greek guides in both apps.; Source-only reader safety/accessibility pass committed on both isolated branches; no manual CI or certification started.; Preview installer source guard and HELLENIKA deployed DLL check committed; Inno compiler, publish, native installation and rollback not executed. No promotion.",
         "remaining": "Functional metadata coverage and remaining specialist control review; final Windows and real corpus acceptance, no release authorization.",
-        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
+        "sourceCheck": "Reader-first-03 source commits 9379142 / 5286bcf; uncompiled."
       }
     }
   ],
@@ -673,7 +673,7 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "reader-first-02",
+    "pass": "reader-first-03",
     "date": "2026-12-15",
     "runs": [],
     "priorRuns": [
@@ -698,11 +698,11 @@
         }
       ]
     ],
-    "remaining": "Full sourced catalogue coverage, specialist controls, latest-head integration and native acceptance remain; no certification promoted. Intro excluded; no new tests initiated.",
-    "previousPass": "reader-first-01",
+    "remaining": "Full catalogue coverage, specialist controls, latest-head integration, installer publish and native acceptance remain; no certification promoted. No intro edits or new tests initiated.",
+    "previousPass": "reader-first-02",
     "sourceHeads": [
-      "59f2b6834dcf9cd26d14e4e27038ac1857ef4ee4",
-      "5b0068250921b6ca7f2fc9f18b760de7b16e02b9"
+      "9379142f1115bbc1371ad489faceda081bbb15cc",
+      "5286bcfe460407e3fdb925250b5e5eb1d998321f"
     ]
   },
   "readinessEstimate": {
