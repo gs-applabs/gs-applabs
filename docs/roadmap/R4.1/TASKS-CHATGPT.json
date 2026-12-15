@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "fbf002cc97818f940eaafe972a0fe42e3a4818bf",
+      "head": "d965aa0e97d0774892f4464132b6b4414ed2db8d",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -130,8 +130,8 @@
         {
           "id": 49539000733,
           "name": "Hellenika WPF .NET 11 Windows CI",
-          "status": "queued",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "failure",
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49539000733",
           "head": "fbf002cc97818f940eaafe972a0fe42e3a4818bf"
         },
@@ -158,6 +158,14 @@
           "conclusion": "failure",
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49529090025",
           "head": "2b4c7be4a108f1db36866fe1e4e5c4f4498cf05a"
+        },
+        {
+          "id": 49541020506,
+          "name": "Hellenika WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49541020506",
+          "head": "d965aa0e97d0774892f4464132b6b4414ed2db8d"
         }
       ],
       "motionXamlAttachments": 34,
@@ -410,9 +418,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Wide/compact adaptive headers, wrapped PGK reader controls, adaptive library and TOC, added runtime chrome assertions; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus header padding reduced, preview/export captions become icon-only with accessible names and tooltips, search and mode controls narrowed; full controls restored outside compact focus.",
+        "implementation": "Wide/compact adaptive headers, wrapped PGK reader controls, adaptive library and TOC, added runtime chrome assertions; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus header padding reduced, preview/export captions become icon-only with accessible names and tooltips, search and mode controls narrowed; full controls restored outside compact focus.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.",
         "remaining": "Windows smoke result, actual DPI/size screenshot and real-data layout acceptance; Native confirmation of unchanged 150px reader height and visual acceptance.",
-        "sourceCheck": "PGK 5bb33c7, run 49539191574 queued."
+        "sourceCheck": "HELLENIKA 49539000733 59/59 unit tests, native smoke failed; candidate 49541020506 queued; PGK 49539191574 queued."
       }
     },
     {
@@ -466,9 +474,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus layout candidate preserves reader controls and original smoke threshold.",
+        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus layout candidate preserves reader controls and original smoke threshold.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.",
         "remaining": "Actual Windows execution; resume/pagination and focus acceptance; Native verification and real corpus acceptance.",
-        "sourceCheck": "PGK 5bb33c7, CI queued."
+        "sourceCheck": "HELLENIKA 49539000733 59/59 unit tests, native smoke failed; candidate 49541020506 queued; PGK 49539191574 queued."
       }
     },
     {
@@ -480,9 +488,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK accessible aligned block labels; existing pair/triple modes retained; HELLENIKA triple pane width/height assertions at minimum window size; PGK paired/triple layout assertions for available modes at compact focused size; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact viewport candidate without altering paired/triple modes or geometry thresholds.",
+        "implementation": "PGK accessible aligned block labels; existing pair/triple modes retained; HELLENIKA triple pane width/height assertions at minimum window size; PGK paired/triple layout assertions for available modes at compact focused size; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact viewport candidate without altering paired/triple modes or geometry thresholds.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.",
         "remaining": "Native test execution and visual acceptance; no multi-DPI certification; Native paired/triple layout verification.",
-        "sourceCheck": "PGK 5bb33c7, CI queued."
+        "sourceCheck": "HELLENIKA 49539000733 59/59 unit tests, native smoke failed; candidate 49541020506 queued; PGK 49539191574 queued."
       }
     },
     {
@@ -620,9 +628,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed",
+        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.",
         "remaining": "Native tests, real-corpus visual acceptance, no release authorization",
-        "sourceCheck": "49529090025 failed pin contract; b2c304b then 38e69e9; new WPF run queued"
+        "sourceCheck": "HELLENIKA 49539000733 59/59 unit tests, native smoke failed; candidate 49541020506 queued; PGK 49539191574 queued."
       }
     }
   ],
@@ -633,17 +641,17 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "non-intro-closure-04",
+    "pass": "non-intro-closure-05",
     "date": "2026-12-15",
     "runs": [
       [
         {
-          "id": 49539000733,
+          "id": 49541020506,
           "name": "Hellenika WPF .NET 11 Windows CI",
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49539000733",
-          "head": "fbf002cc97818f940eaafe972a0fe42e3a4818bf"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49541020506",
+          "head": "d965aa0e97d0774892f4464132b6b4414ed2db8d"
         }
       ],
       [
@@ -657,7 +665,187 @@
         }
       ]
     ],
-    "remaining": "20/20 partial, 0% certified. Earlier PGK compact reader 143px failed; latest layout candidate queued. HELLENIKA previous 58/59 passed, action pin fix recorded in closure 03, latest CI queued. Intro excluded.",
-    "previousPass": "non-intro-closure-03"
+    "remaining": "20/20 partial, 0% formally certified; HELLENIKA earlier 59/59 unit tests passed, triple reader native smoke failed; focused shell candidate queued; PGK native candidate queued; intros untouched. See readinessEstimate for explicitly qualitative per-app and per-category scores.",
+    "previousPass": "non-intro-closure-04"
+  },
+  "readinessEstimate": {
+    "date": "2026-12-15",
+    "method": "Qualitative source-readiness rubric, not measured completion or certification: 50 significant functionality remains or final integration incomplete; 75 most functionality implemented but concrete gaps, failed/pending native or runtime checks; 90 core source implementation substantially present, mostly verification remains; 100 only when all required acceptance gates satisfied. Estimates assessed from current task closure evidence; not automatically derived from test count. LIB-19 is rated separately for non-intro work and excluded in weighted totals because original weight mixes intro and other features. N/A excluded.",
+    "rows": [
+      {
+        "id": "R41-LIB-01",
+        "weight": 5,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-02",
+        "weight": 4,
+        "HELLENIKA": 90,
+        "PGK": 90,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-03",
+        "weight": 5,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-04",
+        "weight": 5,
+        "HELLENIKA": 90,
+        "PGK": 90,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-05",
+        "weight": 5,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-06",
+        "weight": 5,
+        "HELLENIKA": 90,
+        "PGK": 90,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-07",
+        "weight": 5,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-08",
+        "weight": 5,
+        "HELLENIKA": 90,
+        "PGK": 90,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-09",
+        "weight": 7,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-10",
+        "weight": 6,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-11",
+        "weight": 6,
+        "HELLENIKA": 90,
+        "PGK": 90,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-12",
+        "weight": 5,
+        "HELLENIKA": 90,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-13",
+        "weight": 5,
+        "HELLENIKA": 50,
+        "PGK": null,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": null
+      },
+      {
+        "id": "R41-LIB-14",
+        "weight": 5,
+        "HELLENIKA": null,
+        "PGK": 75,
+        "certifiedHELLENIKA": null,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-15",
+        "weight": 4,
+        "HELLENIKA": 50,
+        "PGK": 50,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-16",
+        "weight": 6,
+        "HELLENIKA": 90,
+        "PGK": 90,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-17",
+        "weight": 5,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-18",
+        "weight": 4,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      },
+      {
+        "id": "R41-LIB-19",
+        "weight": 3,
+        "HELLENIKA": 75,
+        "PGK": 75,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0,
+        "scope": "non-intro installer/profile/updater/splash only; excluded from aggregate to avoid mixing intro weights"
+      },
+      {
+        "id": "R41-LIB-20",
+        "weight": 5,
+        "HELLENIKA": 50,
+        "PGK": 50,
+        "certifiedHELLENIKA": 0,
+        "certifiedPGK": 0
+      }
+    ],
+    "aggregate": {
+      "HELLENIKA": {
+        "weightedEstimate": 77,
+        "weight": 92,
+        "certified": 0
+      },
+      "PGK": {
+        "weightedEstimate": 78,
+        "weight": 92,
+        "certified": 0
+      }
+    },
+    "roadmapNonIntroComparableEstimate": 77
   }
 }
