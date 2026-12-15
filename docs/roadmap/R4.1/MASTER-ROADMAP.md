@@ -7,7 +7,7 @@
 - [HELLENIKA] (βάση 1.1.2-beta): [base f46abb0](https://github.com/gs-applabs/HELLENIKA/commit/f46abb06a1348911f40bb237f9d4ce0eeca4ecbe), [branch](https://github.com/gs-applabs/HELLENIKA/tree/chatgpt/app-1.5-uiux), [πρώτο commit 26611a2](https://github.com/gs-applabs/HELLENIKA/commit/26611a26c1227b817af3c6a83d14ec5af7de7b0c). 16 αντικαταστάσεις εικονιδίων.
 - [Pagkosmia-Logotechnia-App] (βάση 0.8.0-beta): [base e2938a8](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57), [branch](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/tree/chatgpt/app-1.5-uiux), [πρώτο commit c70b66f](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c70b66feabc49a6a770440eacb309267ad0d5353). 23 αντικαταστάσεις εικονιδίων.
 
-- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.8. Καμία δημοσίευση ή αυτόματη συγχώνευση.
+- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.9. Καμία δημοσίευση ή αυτόματη συγχώνευση.
 - Απαγορεύονται εγγραφές από το R4.1 στα main, branches μετάφρασης/επιμέλειας, artwork, migration και Claude. Όχι αλλαγές σε canonical corpus, data, editorial contracts, δικαιώματα, κοινά pins OPSIS.UI ή public release feeds. Ενσωμάτωση μεταγενέστερων upstream αλλαγών μόνο με ελεγμένη μονόδρομη συμφιλίωση προς τους 1.5 branches, όχι cherry-pick/merge πίσω χωρίς έγκριση.
 - Η ενεργή PGK migration integration/full-public-corpus δεν θεωρείται ενσωματωμένη στην 0.8. Διατήρηση και μεταγενέστερη συμφιλίωση ελεγμένων δεδομένων. Καμία πλασματική πληρότητα.
 - Δοκιμές σε απομονωμένο Windows περιβάλλον. Preview installer/profile/updater δεν έχουν ακόμα απομονωθεί: απαγορεύεται διανομή/εγκατάσταση δίπλα στη σταθερή εφαρμογή μέχρι το σχετικό gate.
@@ -97,3 +97,19 @@ User requirement: animated icons consistent with the GS App Labs family, not sta
 - 19: Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated. Remaining: Isolated installer identity, intro, update feed, full installation and rollback tests.
 - Exact push CI: [HELLENIKA 49496771374](https://github.com/gs-applabs/HELLENIKA/actions/runs/49496771374), [PGK 49496764755](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49496764755); queued at capture. No build/runtime certification. Commit paths verified; no corpus, shared UI pin, production or agent edits.
 - 20/20 tasks started (100% weight touched); 0/20 fully completed or certified. No release authorized. R4 and Claude handoff untouched.
+
+## FUNCTIONAL CLOSURE 01 — alpha.9 (15/12/2026)
+
+- HELLENIKA [d1684eb](https://github.com/gs-applabs/HELLENIKA/commit/d1684ebfee2e6a6dc4fc9b09d697228cb8f33484); PGK [869e17d](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/869e17dc6d4b4fb1f3669decad103a5cff94d3ce). Isolated preview branches only.
+- 7: PGK multiword metadata search includes genre; series filter from details. Remaining: Full real-corpus library visual acceptance and virtualization measurements.
+- 8: HELLENIKA author work list opens selected work; PGK series drill-down. Remaining: Richer source-backed author/series pages and real corpus review.
+- 11: HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache. Remaining: Persistent index, cross-corpus search ranking and benchmarks.
+- 12: PGK journal sanitization and explicit failed-save feedback. Remaining: Restore workflow and annotation migration; Windows persistence assertions pending.
+- 13: Glossary search includes meanings and ranks exact terms; source credits appended to citations; isolated manuscript extraction folder. Remaining: Expanded lexicon, manuscript navigation and source/edition review.
+- 14: PGK series drill-down and fixture journal persistence assertion. Remaining: Literary movements and richer series details; actual fixture execution.
+- 15: PGK multiword publication timeline filter. Remaining: Source-backed atlases and broader chronology acceptance.
+- 17: PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction. Remaining: Persistent index, incremental corpus updates and actual performance measurement.
+- 18: HELLENIKA keyboard result filter and author-list navigation. Remaining: Screen reader, speech, complete keyboard and specialized animation review.
+- 19: HELLENIKA preview-specific manuscript cache folder. Remaining: Isolated installer identity, intro, update feed and rollback tests.
+- Exact CI: [49497238434](https://github.com/gs-applabs/HELLENIKA/actions/runs/49497238434) queued; [49497244817](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49497244817) queued; prior alpha.7/.8 runs queued. No successful build/runtime asserted.
+- 20/20 packages remain partial; 100% weight touched; 0% completed/certified. No corpus, shared UI pin, production or agent edits. No release or installer distribution.
