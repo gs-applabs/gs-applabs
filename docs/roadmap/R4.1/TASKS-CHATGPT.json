@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "939e12b3e8cbc906f4c8b4cae29a5d2f6530b520",
+      "head": "55e21a09d483e080bba6340fada32b0c2df97867",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -92,6 +92,22 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49514403319",
           "head": "939e12b3e8cbc906f4c8b4cae29a5d2f6530b520"
+        },
+        {
+          "id": 49515720332,
+          "name": "HELLENIKA preview intro source recovery (read only)",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49515720332",
+          "head": "55e21a09d483e080bba6340fada32b0c2df97867"
+        },
+        {
+          "id": 49515720252,
+          "name": "Hellenika WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49515720252",
+          "head": "55e21a09d483e080bba6340fada32b0c2df97867"
         }
       ],
       "motionXamlAttachments": 34,
@@ -105,7 +121,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "c107cf26511cde7e6170313e6cceff478567604a",
+      "head": "6a3ea9689751fc8d27bc4fdcf3c4c371e78c9ffa",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -185,6 +201,22 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49514388747",
           "head": "c107cf26511cde7e6170313e6cceff478567604a"
+        },
+        {
+          "id": 49515642184,
+          "name": "PGK WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49515642184",
+          "head": "6a3ea9689751fc8d27bc4fdcf3c4c371e78c9ffa"
+        },
+        {
+          "id": 49515642075,
+          "name": "Preview 1.5 intro logo render (review only)",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49515642075",
+          "head": "6a3ea9689751fc8d27bc4fdcf3c4c371e78c9ffa"
         }
       ],
       "motionXamlAttachments": 30,
@@ -459,9 +491,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled.",
-        "remaining": "Authentic HELLENIKA intro and guide, app-specific splash visual approval, payload verification, install/uninstall/rollback and playback tests",
-        "sourceCheck": "Commit fetched; Windows CI queued"
+        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled. PGK approved R5 original and new 1.5 SVG verified; old final logo visually located from actual poster. Review-only rendering pipeline and queued CI; HELLENIKA new SVG located, read-only verified installer inventory workflow added after branch/tag search.",
+        "remaining": "Actual render artifact and full playback visual review, PGK opening HELLENIKA icon tracking, authentic HELLENIKA source recovery, app-specific splash approval and install/rollback/intro tests. Original masters and pins unchanged.",
+        "sourceCheck": "Commits fetched; workflows queued or not yet listed, no rendered output verified"
       }
     },
     {
@@ -486,28 +518,46 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "closure-13-20-01-startup-presentation",
+    "pass": "intro-logo-refresh-01",
     "date": "2026-12-15",
     "runs": [
       [
         {
-          "id": 49514403319,
+          "id": 49515720332,
+          "name": "HELLENIKA preview intro source recovery (read only)",
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49514403319",
-          "head": "939e12b3e8cbc906f4c8b4cae29a5d2f6530b520"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49515720332",
+          "head": "55e21a09d483e080bba6340fada32b0c2df97867"
+        },
+        {
+          "id": 49515720252,
+          "name": "Hellenika WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49515720252",
+          "head": "55e21a09d483e080bba6340fada32b0c2df97867"
         }
       ],
       [
         {
-          "id": 49514388747,
+          "id": 49515642184,
+          "name": "PGK WPF .NET 11 Windows CI",
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49514388747",
-          "head": "c107cf26511cde7e6170313e6cceff478567604a"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49515642184",
+          "head": "6a3ea9689751fc8d27bc4fdcf3c4c371e78c9ffa"
+        },
+        {
+          "id": 49515642075,
+          "name": "Preview 1.5 intro logo render (review only)",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49515642075",
+          "head": "6a3ea9689751fc8d27bc4fdcf3c4c371e78c9ffa"
         }
       ]
     ],
-    "remaining": "All 20 tasks partial; 06–12 deferred at user direction. No certification or release."
+    "remaining": "No rendered video accepted; HELLENIKA source absent in checked trees; 06–12 deferred; 0% certified."
   }
 }

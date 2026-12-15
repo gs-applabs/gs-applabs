@@ -179,3 +179,9 @@ User requirement: animated icons consistent with the GS App Labs family, not sta
 - 20: Branch commits and CI recorded. Remaining: Native tests, real-corpus visual acceptance, no release authorization.
 - Updated app USER-GUIDE-EL.md and APP-1.5-STARTUP-PRESENTATION.md. PGK original approved intro unchanged; HELLENIKA video not found in preview branch. Static splash provisional.
 - 06–12 deferred at user direction. CI: [49514403319](https://github.com/gs-applabs/HELLENIKA/actions/runs/49514403319) queued; [49514388747](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49514388747) queued. 20/20 partial, 0% certified. No release, installer distribution, corpus, shared UI or agent changes.
+
+## Intro logo refresh — 13–20 / 19 (15/12/2026)
+
+- PGK [6a3ea96](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/6a3ea9689751fc8d27bc4fdcf3c4c371e78c9ffa): approved R5 video and current preview SVG identified; old final mark visually verified in original poster. Review-only render workflow, exact audio packet preservation gate. No master, manifest, player pin or original poster replaced. Opening lineup remains pending.
+- HELLENIKA [55e21a0](https://github.com/gs-applabs/HELLENIKA/commit/55e21a09d483e080bba6340fada32b0c2df97867): new logo verified in source; original intro not found in checked branches and latest tag. Verified beta installer inventory workflow added (no execution or extraction/publication). No substitution.
+- Workflow evidence: [49515720332](https://github.com/gs-applabs/HELLENIKA/actions/runs/49515720332) queued; [49515720252](https://github.com/gs-applabs/HELLENIKA/actions/runs/49515720252) queued; [49515642184](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49515642184) queued; [49515642075](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49515642075) queued. No output or native acceptance verified. 20/20 partial, 0% certified. Agent branches unchanged.
