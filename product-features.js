@@ -417,7 +417,14 @@ window.GS_PRODUCT_FEATURES = {
         "Επίλεξε ημερολόγια και εισήγαγε ημερομηνία",
         "Review conversion and coverage",
         "Δες μετατροπή και όρια κάλυψης",
-        [],
+        [
+          [
+            "wpf/calendar-dark.webp",
+            "WPF calendar tools, development render",
+            "Εργαλεία ημερολογίου WPF — ανάπτυξη",
+            "wpf/calendar-light.webp"
+          ]
+        ],
         true
       ],
       [
@@ -430,7 +437,13 @@ window.GS_PRODUCT_FEATURES = {
         "Επίλεξε ημερομηνία και υποστηριζόμενη θέση",
         "Review phenomena and limits",
         "Δες υπολογισμένα φαινόμενα και περιορισμούς",
-        [],
+        [
+          [
+            "wpf/astronomy.webp",
+            "WPF astronomy — empty state",
+            "Αστρονομία WPF — κενή προβολή"
+          ]
+        ],
         true
       ],
       [
@@ -443,7 +456,13 @@ window.GS_PRODUCT_FEATURES = {
         "Δημιούργησε προσωπική εγγραφή",
         "Review dates or export a backup",
         "Δες ημερομηνίες ή εξήγαγε αντίγραφο",
-        [],
+        [
+          [
+            "wpf/personal.webp",
+            "WPF personal calendar — empty fixture",
+            "Προσωπικό ημερολόγιο WPF — δοκιμαστική κενή προβολή"
+          ]
+        ],
         true
       ],
       [
@@ -456,7 +475,13 @@ window.GS_PRODUCT_FEATURES = {
         "Επίλεξε φίλτρα και αναζήτηση",
         "Inspect source and review state",
         "Έλεγξε πηγή και κατάσταση επιμέλειας",
-        [],
+        [
+          [
+            "wpf/history-controls.webp",
+            "Historical library controls — cropped",
+            "Στοιχεία ελέγχου ιστορικής βιβλιοθήκης — περικοπή"
+          ]
+        ],
         true
       ],
       [
@@ -492,8 +517,1147 @@ window.GS_PRODUCT_FEATURES = {
         "Εγκατάστησε συμβατές εφαρμογές",
         "Enable and inspect the historical feed",
         "Ενεργοποίησε και έλεγξε την ιστορική ροή",
-        []
+        [
+          [
+            "wpf/feed-controls.webp",
+            "Feed controls — cropped development render",
+            "Στοιχεία ρύθμισης ροής — περικομμένη προβολή ανάπτυξης"
+          ]
+        ],
+        true
       ]
-    ]
+    ],
+    "captureOverrides": {
+      "wpf": {
+        "ref": "b1c8fe2a92694e5328b6bf022312e9e2f817441e",
+        "directory": "docs/website-previews/wpf-80eae07/"
+      }
+    }
+  },
+  "opsis": {
+    "repo": "Opsis",
+    "ref": "6f318ddd236e61659e25c85bdfc408225a2bab78",
+    "name": "OPSIS Desktop Customization",
+    "headline": [
+      "Your Windows. Reimagined.",
+      "Τα Windows στα μέτρα σου."
+    ],
+    "intro": [
+      "Personalize the desktop, organize windows and explore the OPSIS ecosystem.",
+      "Εξατομίκευσε την επιφάνεια, οργάνωσε τα παράθυρα και εξερεύνησε το οικοσύστημα OPSIS."
+    ],
+    "hero": [
+      "page-Wallpaper.webp",
+      "Wallpaper workspace — earlier build",
+      "Χώρος φόντων — παλαιότερο build"
+    ],
+    "features": [
+      [
+        "wallpapers",
+        "Wallpapers & weather scenes",
+        "Φόντα και σκηνές καιρού",
+        "Explore animated and static wallpaper collections and weather scenes. Availability depends on the selected build and assets.",
+        "Εξερεύνησε συλλογές κινούμενων και στατικών φόντων και σκηνές καιρού. Η διαθεσιμότητα εξαρτάται από την έκδοση και τα assets.",
+        "Browse wallpaper gallery",
+        "Άνοιξε τη συλλογή φόντων",
+        "Preview a scene and apply",
+        "Προεπισκόπησε και εφάρμοσε σκηνή",
+        [
+          [
+            "page-Wallpaper.webp",
+            "Wallpaper gallery",
+            "Συλλογή φόντων"
+          ]
+        ],
+        true
+      ],
+      [
+        "themes",
+        "Themes & Windows appearance",
+        "Θέματα και εμφάνιση Windows",
+        "Choose documented themes and personalization options; review Windows compatibility before system changes.",
+        "Επίλεξε τεκμηριωμένα θέματα και επιλογές εξατομίκευσης· έλεγξε συμβατότητα Windows πριν από αλλαγές.",
+        "Choose a theme",
+        "Επίλεξε θέμα",
+        "Review personalization options",
+        "Δες επιλογές εξατομίκευσης",
+        [
+          [
+            "page-Theme.webp",
+            "Theme page",
+            "Σελίδα θεμάτων"
+          ],
+          [
+            "page-Personalization.webp",
+            "Personalization",
+            "Εξατομίκευση"
+          ]
+        ],
+        true
+      ],
+      [
+        "widgets",
+        "Desktop widgets",
+        "Widgets επιφάνειας",
+        "Configure available desktop widgets and their presentation; integrations depend on compatible installed applications.",
+        "Ρύθμισε τα διαθέσιμα widgets και την εμφάνισή τους· οι διασυνδέσεις απαιτούν συμβατές εγκατεστημένες εφαρμογές.",
+        "Choose a widget",
+        "Επίλεξε widget",
+        "Adjust its layout",
+        "Ρύθμισε τη διάταξη",
+        [
+          [
+            "page-Widgets.webp",
+            "Widget workspace",
+            "Χώρος widgets"
+          ]
+        ],
+        true
+      ],
+      [
+        "containers",
+        "DeskContainers & DeskStrip",
+        "DeskContainers και DeskStrip",
+        "Organize shortcuts and workspace elements using the documented desktop containers and strip.",
+        "Οργάνωσε συντομεύσεις και στοιχεία χώρου εργασίας με τα τεκμηριωμένα DeskContainers και DeskStrip.",
+        "Choose a container or strip",
+        "Επίλεξε container ή strip",
+        "Organize desktop items",
+        "Οργάνωσε στοιχεία επιφάνειας",
+        [
+          [
+            "page-DeskContainers.webp",
+            "DeskContainers",
+            "DeskContainers"
+          ],
+          [
+            "page-DeskStrip.webp",
+            "DeskStrip",
+            "DeskStrip"
+          ]
+        ],
+        true
+      ],
+      [
+        "zones",
+        "DeskZones & window organization",
+        "DeskZones και οργάνωση παραθύρων",
+        "Explore workspace layout and window organization tools, including documented DeskZones and DeskFlip.",
+        "Εξερεύνησε διατάξεις χώρου εργασίας και εργαλεία οργάνωσης παραθύρων, όπως DeskZones και DeskFlip.",
+        "Choose a workspace layout",
+        "Επίλεξε διάταξη χώρου",
+        "Arrange compatible windows",
+        "Οργάνωσε συμβατά παράθυρα",
+        [
+          [
+            "page-DeskZones.webp",
+            "DeskZones",
+            "DeskZones"
+          ]
+        ],
+        true
+      ],
+      [
+        "automation",
+        "Profiles & automation",
+        "Προφίλ και αυτοματισμοί",
+        "Configure documented profiles and automation actions. Check effects before enabling automatic changes.",
+        "Ρύθμισε τεκμηριωμένα προφίλ και ενέργειες αυτοματισμού. Έλεγξε τα αποτελέσματα πριν ενεργοποιήσεις αυτόματες αλλαγές.",
+        "Choose a profile",
+        "Επίλεξε προφίλ",
+        "Review automation actions",
+        "Έλεγξε ενέργειες αυτοματισμού",
+        [
+          [
+            "page-Automation.webp",
+            "Automation workspace",
+            "Χώρος αυτοματισμών"
+          ]
+        ],
+        true
+      ],
+      [
+        "performance",
+        "Dashboard & performance",
+        "Πίνακας και απόδοση",
+        "Inspect the dashboard and documented performance monitoring views.",
+        "Έλεγξε τον πίνακα και τις τεκμηριωμένες προβολές παρακολούθησης απόδοσης.",
+        "Open dashboard",
+        "Άνοιξε τον πίνακα",
+        "Review resource information",
+        "Δες πληροφορίες πόρων",
+        [
+          [
+            "page-Dashboard.webp",
+            "Dashboard",
+            "Πίνακας"
+          ],
+          [
+            "page-Performance.webp",
+            "Performance",
+            "Απόδοση"
+          ]
+        ],
+        true
+      ],
+      [
+        "sound",
+        "Music visualization",
+        "Οπτικοποίηση μουσικής",
+        "Explore desktop music visualization and integration with compatible Media Suite installations.",
+        "Εξερεύνησε την οπτικοποίηση μουσικής στην επιφάνεια και τη διασύνδεση με συμβατό Media Suite.",
+        "Select a visualizer",
+        "Επίλεξε visualizer",
+        "Review playback integration",
+        "Έλεγξε διασύνδεση αναπαραγωγής",
+        [
+          [
+            "page-DeskMusicVisualizer.webp",
+            "Desktop visualizer",
+            "Visualizer επιφάνειας"
+          ]
+        ],
+        true
+      ],
+      [
+        "extensions",
+        "OPSIS family & plugins",
+        "Οικογένεια OPSIS και plugins",
+        "Optional family extensions use a shared plugin contract. Match host and plugin versions; preview changes are not certified releases.",
+        "Οι προαιρετικές επεκτάσεις χρησιμοποιούν κοινό συμβόλαιο plugin. Έλεγξε εκδόσεις host και plugin· οι αλλαγές ανάπτυξης δεν είναι πιστοποιημένες εκδόσεις.",
+        "Review compatibility",
+        "Έλεγξε συμβατότητα",
+        "Install approved compatible extensions",
+        "Εγκατάστησε εγκεκριμένες συμβατές επεκτάσεις",
+        [],
+        true
+      ]
+    ],
+    "channel": "released"
+  },
+  "gearwin": {
+    "repo": "GearWin",
+    "ref": "09a8366c0b982d70726f47b249850c9f21d9ef74",
+    "name": "GearWin",
+    "headline": [
+      "Your PC. Under control.",
+      "Ο υπολογιστής υπό τον έλεγχό σου."
+    ],
+    "intro": [
+      "Windows maintenance, diagnostics, updates and recovery in one workspace.",
+      "Συντήρηση Windows, διαγνωστικά, ενημερώσεις και ανάκτηση σε ένα περιβάλλον."
+    ],
+    "hero": [
+      "0-Home-0.webp",
+      "Dashboard — earlier build",
+      "Πίνακας — παλαιότερο build",
+      "1-Home-0.webp"
+    ],
+    "features": [
+      [
+        "dashboard",
+        "System dashboard",
+        "Πίνακας συστήματος",
+        "Review health indicators, maintenance shortcuts and network status.",
+        "Δες ενδείξεις υγείας, συντομεύσεις συντήρησης και κατάσταση δικτύου.",
+        "Open Home",
+        "Άνοιξε Αρχική",
+        "Review health and network indicators",
+        "Έλεγξε ενδείξεις υγείας και δικτύου",
+        [
+          [
+            "0-Home-0.webp",
+            "Home",
+            "Αρχική",
+            "1-Home-0.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "updates",
+        "Updates & application management",
+        "Ενημερώσεις και διαχείριση εφαρμογών",
+        "Scan documented application, Windows and driver sources. Review each proposed update and confirm changes.",
+        "Σάρωσε τεκμηριωμένες πηγές εφαρμογών, Windows και οδηγών. Έλεγξε κάθε προτεινόμενη ενημέρωση και επιβεβαίωσε αλλαγές.",
+        "Scan available updates",
+        "Σάρωσε διαθέσιμες ενημερώσεις",
+        "Review the source and confirm",
+        "Έλεγξε πηγή και επιβεβαίωσε",
+        [],
+        true
+      ],
+      [
+        "health",
+        "Health & repair",
+        "Υγεία και επισκευή",
+        "Review SFC, DISM, disk repair and startup/recovery tools. Use appropriate backups before repairs.",
+        "Δες εργαλεία SFC, DISM, ελέγχου δίσκου, εκκίνησης και ανάκτησης. Δημιούργησε κατάλληλα αντίγραφα πριν από επισκευές.",
+        "Inspect repair options",
+        "Έλεγξε επιλογές επισκευής",
+        "Review results and recovery options",
+        "Δες αποτελέσματα και επιλογές ανάκτησης",
+        [
+          [
+            "0-Health-0.webp",
+            "Health workspace",
+            "Χώρος υγείας",
+            "1-Health-0.webp"
+          ],
+          [
+            "0-Health-1.webp",
+            "Health subpage",
+            "Υποσελίδα υγείας",
+            "1-Health-1.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "cleanup",
+        "Cleanup & startup",
+        "Εκκαθάριση και εκκίνηση",
+        "Inspect cleanup and startup controls, review selected files and changes before confirmation.",
+        "Δες εργαλεία εκκαθάρισης και εκκίνησης, έλεγξε επιλεγμένα αρχεία και αλλαγές πριν την επιβεβαίωση.",
+        "Review candidate items",
+        "Έλεγξε υποψήφια στοιχεία",
+        "Confirm only selected actions",
+        "Επιβεβαίωσε μόνο επιλεγμένες ενέργειες",
+        [],
+        true
+      ],
+      [
+        "security",
+        "Security & privacy",
+        "Ασφάλεια και απόρρητο",
+        "Review documented Defender, firewall and network/privacy tools. Avoid weakening security protections.",
+        "Δες τεκμηριωμένα εργαλεία Defender, firewall, δικτύου και απορρήτου. Απόφυγε αποδυνάμωση προστασίας.",
+        "Inspect security status",
+        "Έλεγξε κατάσταση ασφαλείας",
+        "Review network controls",
+        "Δες στοιχεία δικτύου",
+        [
+          [
+            "0-Network-0.webp",
+            "Network workspace",
+            "Χώρος δικτύου",
+            "1-Network-0.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "gaming",
+        "Gaming & multimedia",
+        "Παιχνίδια και πολυμέσα",
+        "Explore documented game-library integration, launch profiles and save backup; new provider or mod features remain development scope.",
+        "Εξερεύνησε τεκμηριωμένη βιβλιοθήκη παιχνιδιών, προφίλ εκκίνησης και αντίγραφα saves· νέοι πάροχοι και mods παραμένουν υπό ανάπτυξη.",
+        "Choose a game library",
+        "Επίλεξε βιβλιοθήκη παιχνιδιών",
+        "Review profile and backup options",
+        "Έλεγξε προφίλ και αντίγραφα",
+        [
+          [
+            "0-GamesMedia-0.webp",
+            "Games & media",
+            "Παιχνίδια και πολυμέσα",
+            "1-GamesMedia-0.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "tweaks",
+        "Windows tweaks & rollback",
+        "Ρυθμίσεις Windows και επαναφορά",
+        "Review documented interface and performance tweaks. Keep original values and rollback information.",
+        "Έλεγξε τεκμηριωμένες ρυθμίσεις εμφάνισης και απόδοσης. Διατήρησε αρχικές τιμές και στοιχεία επαναφοράς.",
+        "Choose a reversible tweak",
+        "Επίλεξε αναστρέψιμη ρύθμιση",
+        "Review the restoration option",
+        "Έλεγξε επιλογή επαναφοράς",
+        [
+          [
+            "0-Tweaks-0.webp",
+            "Tweaks",
+            "Ρυθμίσεις",
+            "1-Tweaks-0.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "system",
+        "Hardware & system tools",
+        "Υλικό και εργαλεία συστήματος",
+        "Inspect hardware, OS, display, audio and other system information and documented toolbox utilities.",
+        "Δες πληροφορίες υλικού, λειτουργικού, οθόνης, ήχου και τεκμηριωμένα εργαλεία συστήματος.",
+        "Open system information",
+        "Άνοιξε πληροφορίες συστήματος",
+        "Inspect details or reports",
+        "Έλεγξε λεπτομέρειες ή αναφορές",
+        [
+          [
+            "0-System-0.webp",
+            "System tools",
+            "Εργαλεία συστήματος",
+            "1-System-0.webp"
+          ],
+          [
+            "0-System-1.webp",
+            "System subpage",
+            "Υποσελίδα συστήματος",
+            "1-System-1.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "backup",
+        "Backup & migration",
+        "Αντίγραφα και μεταφορά",
+        "Review documented system image, migration planner and offline cloning workflow. Actual hardware and restore tests remain distinct.",
+        "Δες τεκμηριωμένες ροές εικόνας συστήματος, σχεδιασμού μεταφοράς και offline κλωνοποίησης. Οι δοκιμές υλικού και επαναφοράς είναι χωριστές.",
+        "Review backup requirements",
+        "Έλεγξε απαιτήσεις αντιγράφου",
+        "Verify destination and recovery plan",
+        "Επαλήθευσε προορισμό και σχέδιο ανάκτησης",
+        [],
+        true
+      ]
+    ],
+    "channel": "released"
+  },
+  "media": {
+    "repo": "OpsisMediaSuite",
+    "ref": "4d0ef3233e3dd13d379835fbe7ee3424c3bdb875",
+    "name": "OPSIS Media Suite",
+    "headline": [
+      "Listen. Watch. Create.",
+      "Άκουσε. Δες. Δημιούργησε."
+    ],
+    "intro": [
+      "Audio, video, photo tools and visualizers in a creative media workspace.",
+      "Ήχος, βίντεο, φωτογραφίες και visualizers σε έναν δημιουργικό χώρο."
+    ],
+    "hero": [
+      "0-midnight-player.webp",
+      "Player — earlier build",
+      "Player — παλαιότερο build",
+      "1-light-player.webp"
+    ],
+    "features": [
+      [
+        "player",
+        "Playback & playlists",
+        "Αναπαραγωγή και λίστες",
+        "Open supported media, organize a playlist and review track metadata and playback controls.",
+        "Άνοιξε υποστηριζόμενα πολυμέσα, οργάνωσε playlist και δες μεταδεδομένα και χειριστήρια.",
+        "Open media",
+        "Άνοιξε πολυμέσα",
+        "Manage playback and playlist",
+        "Διαχειρίσου αναπαραγωγή και λίστα",
+        [
+          [
+            "0-midnight-player.webp",
+            "Player",
+            "Player",
+            "1-light-player.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "enhancer",
+        "Audio enhancer & EQ",
+        "Ενισχυτής ήχου και EQ",
+        "Shape sound with ten-band EQ, bass, loudness, dynamics and effects. Compare master bypass without losing settings.",
+        "Διαμόρφωσε ήχο με EQ δέκα ζωνών, μπάσα, loudness, δυναμική και εφέ. Σύγκρινε master bypass χωρίς απώλεια ρυθμίσεων.",
+        "Choose audio effects",
+        "Επίλεξε εφέ ήχου",
+        "Compare output and bypass",
+        "Σύγκρινε έξοδο και bypass",
+        [
+          [
+            "0-midnight-enhance.webp",
+            "Audio enhancement",
+            "Ενίσχυση ήχου",
+            "1-light-enhance.webp"
+          ],
+          [
+            "demo-audio-enhancement.webp",
+            "EQ demonstration",
+            "Παρουσίαση EQ"
+          ]
+        ],
+        true
+      ],
+      [
+        "visualizers",
+        "Music visualizers",
+        "Οπτικοποιήσεις μουσικής",
+        "Explore documented visualizer styles and the picker with playback.",
+        "Εξερεύνησε τεκμηριωμένες οπτικοποιήσεις και τον επιλογέα κατά την αναπαραγωγή.",
+        "Choose a visualizer",
+        "Επίλεξε visualizer",
+        "Preview the effect",
+        "Δες το εφέ",
+        [
+          [
+            "demo-visualizer-bars.webp",
+            "Bars",
+            "Μπάρες"
+          ],
+          [
+            "demo-visualizer-kaleidoscope.webp",
+            "Kaleidoscope",
+            "Καλειδοσκόπιο"
+          ]
+        ],
+        true
+      ],
+      [
+        "video",
+        "Video & subtitles",
+        "Βίντεο και υπότιτλοι",
+        "Use the documented video workspace with playback, subtitle options, bookmarks and speed controls.",
+        "Χρησιμοποίησε τον τεκμηριωμένο χώρο βίντεο με αναπαραγωγή, υπότιτλους, σελιδοδείκτες και ταχύτητα.",
+        "Open a video",
+        "Άνοιξε βίντεο",
+        "Configure playback and subtitles",
+        "Ρύθμισε αναπαραγωγή και υπότιτλους",
+        [
+          [
+            "0-midnight-video.webp",
+            "Video workspace",
+            "Χώρος βίντεο",
+            "1-light-video.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "photo",
+        "Photo editing",
+        "Επεξεργασία φωτογραφιών",
+        "Adjust exposure, contrast, color, crop and rotation; save a separate edited image.",
+        "Ρύθμισε έκθεση, αντίθεση, χρώμα, περικοπή και περιστροφή· αποθήκευσε ξεχωριστή επεξεργασμένη εικόνα.",
+        "Open a photo",
+        "Άνοιξε φωτογραφία",
+        "Apply adjustments and save",
+        "Εφάρμοσε ρυθμίσεις και αποθήκευσε",
+        [
+          [
+            "0-midnight-photo.webp",
+            "Photo editor",
+            "Επεξεργαστής φωτογραφιών",
+            "1-light-photo.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "conversion",
+        "Audio & video conversion",
+        "Μετατροπή ήχου και βίντεο",
+        "Select documented codecs and presets, queue conversions and preserve the original file. Codec and acceleration availability vary.",
+        "Επίλεξε τεκμηριωμένους codecs και προρυθμίσεις, βάλε μετατροπές σε ουρά και διατήρησε το πρωτότυπο. Η διαθεσιμότητα codecs και επιτάχυνσης ποικίλλει.",
+        "Choose an output preset",
+        "Επίλεξε προρύθμιση εξόδου",
+        "Review queue and output location",
+        "Έλεγξε ουρά και θέση εξόδου",
+        [
+          [
+            "0-midnight-converter.webp",
+            "Converter",
+            "Μετατροπέας",
+            "1-light-converter.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "themes",
+        "Themes & accessibility",
+        "Θέματα και προσβασιμότητα",
+        "Explore documented skins, layouts, language choices and keyboard controls.",
+        "Εξερεύνησε τεκμηριωμένα skins, διατάξεις, γλώσσες και χειρισμό πληκτρολογίου.",
+        "Open appearance settings",
+        "Άνοιξε ρυθμίσεις εμφάνισης",
+        "Choose theme and layout",
+        "Επίλεξε θέμα και διάταξη",
+        [
+          [
+            "0-midnight-settings.webp",
+            "Settings",
+            "Ρυθμίσεις",
+            "1-light-settings.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "collage",
+        "Collage Studio — development",
+        "Collage Studio — ανάπτυξη",
+        "The R4 development plan includes collage design, templates and editing. This is a roadmap preview, not a released capability claim.",
+        "Το σχέδιο ανάπτυξης R4 περιλαμβάνει σχεδίαση κολάζ, πρότυπα και επεξεργασία. Πρόκειται για προεπισκόπηση roadmap, όχι δήλωση διαθέσιμης έκδοσης.",
+        "Choose a planned template",
+        "Επίλεξε σχεδιαζόμενο πρότυπο",
+        "Arrange images and review layout",
+        "Οργάνωσε εικόνες και έλεγξε διάταξη",
+        [],
+        true
+      ]
+    ],
+    "channel": "released"
+  },
+  "kombos": {
+    "repo": "Kombos",
+    "ref": "ed56316c2f0cd2f0c7ef3e112c0dfd449a173b7b",
+    "name": "Kombos AI",
+    "headline": [
+      "Many agents. One workspace.",
+      "Πολλοί βοηθοί. Ένας χώρος εργασίας."
+    ],
+    "intro": [
+      "Discover AI tools and configure local project workflows. Provider access and charges vary.",
+      "Ανακάλυψε εργαλεία AI και ρύθμισε τοπικές ροές έργων. Η πρόσβαση και οι χρεώσεις παρόχων ποικίλλουν."
+    ],
+    "hero": [
+      "0-catalog-agents.webp",
+      "Tool catalogue — earlier build",
+      "Κατάλογος εργαλείων — παλαιότερο build",
+      "1-catalog-agents.webp"
+    ],
+    "features": [
+      [
+        "catalog",
+        "AI tool catalogue",
+        "Κατάλογος εργαλείων AI",
+        "Explore documented categories such as text, image, audio, video, code, agents, research and design.",
+        "Εξερεύνησε τεκμηριωμένες κατηγορίες κειμένου, εικόνας, ήχου, βίντεο, κώδικα, agents, έρευνας και σχεδιασμού.",
+        "Choose a category",
+        "Επίλεξε κατηγορία",
+        "Inspect tools and requirements",
+        "Δες εργαλεία και απαιτήσεις",
+        [
+          [
+            "0-catalog-text.webp",
+            "Text tools",
+            "Εργαλεία κειμένου",
+            "1-catalog-text.webp"
+          ],
+          [
+            "0-catalog-agents.webp",
+            "Agent catalogue",
+            "Κατάλογος agents",
+            "1-catalog-agents.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "agents",
+        "Chat & agents",
+        "Συνομιλία και agents",
+        "Configure supported provider endpoints using your own authorized credentials. Availability depends on provider capabilities.",
+        "Ρύθμισε υποστηριζόμενα endpoints παρόχων με δικά σου εγκεκριμένα κλειδιά. Η διαθεσιμότητα εξαρτάται από τον πάροχο.",
+        "Configure a provider",
+        "Ρύθμισε πάροχο",
+        "Choose an agent and start chat",
+        "Επίλεξε agent και ξεκίνησε συνομιλία",
+        [],
+        true
+      ],
+      [
+        "compare",
+        "Compare & handoff",
+        "Σύγκριση και handoff",
+        "The documented workflow sends a prompt to configured agents and supports draft/refinement handoff; provider calls may incur costs.",
+        "Η τεκμηριωμένη ροή στέλνει prompt σε ρυθμισμένους agents και υποστηρίζει πρόχειρο/βελτίωση· οι κλήσεις μπορεί να έχουν κόστος.",
+        "Select configured agents",
+        "Επίλεξε ρυθμισμένους agents",
+        "Review and compare responses",
+        "Έλεγξε και σύγκρινε απαντήσεις",
+        [],
+        true
+      ],
+      [
+        "projects",
+        "Projects & local memory",
+        "Projects και τοπική μνήμη",
+        "Organize conversations and documented project file indexing. Only include files you intend to use.",
+        "Οργάνωσε συνομιλίες και τεκμηριωμένο ευρετήριο αρχείων έργου. Συμπερίλαβε μόνο επιθυμητά αρχεία.",
+        "Choose a project",
+        "Επίλεξε έργο",
+        "Review available project context",
+        "Έλεγξε διαθέσιμο περιβάλλον έργου",
+        [],
+        true
+      ],
+      [
+        "gateway",
+        "Local gateway & extensions",
+        "Τοπική πύλη και επεκτάσεις",
+        "Review the documented localhost gateway and configurable extensions. Do not expose credentials or localhost services publicly.",
+        "Δες την τεκμηριωμένη τοπική πύλη και τις επεκτάσεις. Μην εκθέτεις κλειδιά ή τοπικές υπηρεσίες δημόσια.",
+        "Review local gateway configuration",
+        "Έλεγξε ρύθμιση τοπικής πύλης",
+        "Connect an authorized compatible client",
+        "Σύνδεσε εγκεκριμένο συμβατό client",
+        [],
+        true
+      ],
+      [
+        "anywhere",
+        "Anywhere & focus",
+        "Anywhere και εστίαση",
+        "Explore documented quick-capture shortcuts, focus mode and local voice options.",
+        "Εξερεύνησε τεκμηριωμένες συντομεύσεις γρήγορης καταγραφής, εστίασης και τοπικές επιλογές φωνής.",
+        "Choose a shortcut or focus mode",
+        "Επίλεξε συντόμευση ή εστίαση",
+        "Return to the workspace",
+        "Επίστρεψε στον χώρο εργασίας",
+        [
+          [
+            "0-focus.webp",
+            "Focus view",
+            "Προβολή εστίασης",
+            "1-focus.webp"
+          ]
+        ],
+        true
+      ],
+      [
+        "usage",
+        "Usage & settings",
+        "Χρήση και ρυθμίσεις",
+        "Review documented token dashboard, theme options and local credential protection. Provider costs are separate.",
+        "Δες τεκμηριωμένο πίνακα tokens, θέματα και τοπική προστασία κλειδιών. Οι χρεώσεις παρόχων είναι χωριστές.",
+        "Open settings",
+        "Άνοιξε ρυθμίσεις",
+        "Review usage and preferences",
+        "Έλεγξε χρήση και προτιμήσεις",
+        [
+          [
+            "settings-SettingsWindow.webp",
+            "Settings",
+            "Ρυθμίσεις"
+          ],
+          [
+            "analytics-AnalyticsWindow.webp",
+            "Usage analytics",
+            "Ανάλυση χρήσης"
+          ]
+        ],
+        true
+      ]
+    ],
+    "channel": "released"
+  },
+  "hellenika": {
+    "repo": "HELLENIKA",
+    "ref": "ac62f9530ba72219dd755a8ef891e14d6b401f26",
+    "name": "HELLENIKA · Ελληνική Γραμματεία",
+    "headline": [
+      "Discover classical Greek literature.",
+      "Ανακάλυψε την ελληνική γραμματεία."
+    ],
+    "intro": [
+      "Beta reader and library. Test screenshots use synthetic content; translation and editorial work is ongoing.",
+      "Αναγνωστήριο και βιβλιοθήκη BETA. Οι εικόνες χρησιμοποιούν δοκιμαστικό περιεχόμενο· η μετάφραση και επιμέλεια συνεχίζονται."
+    ],
+    "hero": [
+      "Dark-library.webp",
+      "Synthetic CI library preview",
+      "Δοκιμαστική βιβλιοθήκη CI",
+      "Light-library.webp"
+    ],
+    "features": [
+      [
+        "library",
+        "Library & authors",
+        "Βιβλιοθήκη και συγγραφείς",
+        "Browse author and work catalogues, cover tiles and collections. The preview uses synthetic test texts.",
+        "Δες καταλόγους συγγραφέων και έργων, εξώφυλλα και συλλογές. Η προεπισκόπηση χρησιμοποιεί συνθετικά δοκιμαστικά κείμενα.",
+        "Choose author or collection",
+        "Επίλεξε συγγραφέα ή συλλογή",
+        "Filter available works",
+        "Φίλτραρε διαθέσιμα έργα",
+        [
+          [
+            "authors.webp",
+            "Synthetic author catalogue",
+            "Δοκιμαστικός κατάλογος συγγραφέων"
+          ],
+          [
+            "library-list.webp",
+            "Synthetic library list",
+            "Δοκιμαστική λίστα βιβλιοθήκης"
+          ]
+        ],
+        true
+      ],
+      [
+        "reading",
+        "Original & translated reading",
+        "Πρωτότυπο και μεταφράσεις",
+        "Read original Greek and available modern Greek or English translations. Completion varies by work.",
+        "Διάβασε πρωτότυπο και διαθέσιμες αποδόσεις στα νέα ελληνικά ή αγγλικά. Η ολοκλήρωση διαφέρει ανά έργο.",
+        "Choose a work",
+        "Επίλεξε έργο",
+        "Select an available language",
+        "Επίλεξε διαθέσιμη γλώσσα",
+        [
+          [
+            "reader-ancient.webp",
+            "Synthetic original-text view",
+            "Δοκιμαστική προβολή πρωτοτύπου"
+          ],
+          [
+            "reader-modern.webp",
+            "Synthetic translated view",
+            "Δοκιμαστική μεταφρασμένη προβολή"
+          ]
+        ],
+        true
+      ],
+      [
+        "parallel",
+        "Parallel & triple reading",
+        "Παράλληλη και τρίγλωσση ανάγνωση",
+        "Compare aligned original and translated passages where available; the display is not a philological certification.",
+        "Σύγκρινε ευθυγραμμισμένα πρωτότυπα και μεταφρασμένα χωρία όπου υπάρχουν· η προβολή δεν είναι φιλολογική πιστοποίηση.",
+        "Choose a parallel mode",
+        "Επίλεξε παράλληλη λειτουργία",
+        "Compare available passages",
+        "Σύγκρινε διαθέσιμα χωρία",
+        [
+          [
+            "reader-parallel-modern.webp",
+            "Synthetic parallel view",
+            "Δοκιμαστική παράλληλη προβολή"
+          ],
+          [
+            "reader-triple.webp",
+            "Synthetic triple view",
+            "Δοκιμαστική τρίγλωσση προβολή"
+          ]
+        ],
+        true
+      ],
+      [
+        "themes",
+        "Reading themes & notes",
+        "Θέματα ανάγνωσης και σημειώσεις",
+        "Explore themes and documented local bookmarks, annotations and highlights.",
+        "Εξερεύνησε θέματα και τεκμηριωμένους τοπικούς σελιδοδείκτες, σημειώσεις και επισημάνσεις.",
+        "Choose a reading theme",
+        "Επίλεξε θέμα ανάγνωσης",
+        "Review reading preferences",
+        "Δες προτιμήσεις ανάγνωσης",
+        [
+          [
+            "Dark-library.webp",
+            "Synthetic dark library",
+            "Δοκιμαστική σκούρα βιβλιοθήκη",
+            "Light-library.webp"
+          ],
+          [
+            "Parchment-library.webp",
+            "Synthetic parchment theme",
+            "Δοκιμαστική περγαμηνή"
+          ]
+        ],
+        true
+      ],
+      [
+        "book",
+        "A5 book layout & artwork",
+        "Σελιδοποίηση A5 και εικονογράφηση",
+        "The documented editorial plan includes covers, title pages, contents and back covers. Book-specific approval remains separate.",
+        "Το τεκμηριωμένο εκδοτικό σχέδιο περιλαμβάνει εξώφυλλα, σελίδες τίτλου, περιεχόμενα και οπισθόφυλλα. Η έγκριση ανά βιβλίο παραμένει χωριστή.",
+        "Select a work",
+        "Επίλεξε έργο",
+        "Review approved layout and artwork",
+        "Έλεγξε εγκεκριμένη σελιδοποίηση και εικόνες",
+        [],
+        true
+      ],
+      [
+        "exports",
+        "Exports & manuscripts",
+        "Εξαγωγές και χειρόγραφα",
+        "Documented export formats include TXT, HTML, EPUB and DOCX, plus printing. Manuscript identification and rights require separate verification.",
+        "Τεκμηριώνονται εξαγωγές TXT, HTML, EPUB, DOCX και εκτύπωση. Ταυτοποίηση χειρογράφων και δικαιώματα χρειάζονται χωριστή επαλήθευση.",
+        "Choose permitted content",
+        "Επίλεξε επιτρεπόμενο περιεχόμενο",
+        "Review export format",
+        "Έλεγξε μορφή εξαγωγής",
+        [],
+        true
+      ]
+    ],
+    "channel": "beta"
+  },
+  "world-literature": {
+    "repo": "Pagkosmia-Logotechnia-App",
+    "ref": "1379631effbfd9fa85345d1738f607cf4675112f",
+    "name": "Παγκόσμια Λογοτεχνία",
+    "headline": [
+      "A world of stories.",
+      "Ένας κόσμος λογοτεχνίας."
+    ],
+    "intro": [
+      "Beta offline reader. Public code and editorial tooling; book redistribution is subject to rights review.",
+      "Offline αναγνωστήριο BETA. Δημόσιος κώδικας και εκδοτικά εργαλεία· η διανομή βιβλίων υπόκειται σε έλεγχο δικαιωμάτων."
+    ],
+    "hero": null,
+    "features": [
+      [
+        "catalogue",
+        "Literary catalogue",
+        "Λογοτεχνικός κατάλογος",
+        "Explore the planned and documented catalogue of authors and works. Public code does not imply access to the full book corpus.",
+        "Εξερεύνησε τον σχεδιαζόμενο και τεκμηριωμένο κατάλογο συγγραφέων και έργων. Ο δημόσιος κώδικας δεν συνεπάγεται πρόσβαση στο πλήρες corpus.",
+        "Choose a collection",
+        "Επίλεξε συλλογή",
+        "Review available authorised works",
+        "Δες διαθέσιμα εγκεκριμένα έργα",
+        [],
+        true
+      ],
+      [
+        "reading",
+        "Offline & parallel reading",
+        "Offline και παράλληλη ανάγνωση",
+        "The documented reader supports original texts and Greek translations where permitted and available.",
+        "Το τεκμηριωμένο αναγνωστήριο υποστηρίζει πρωτότυπα και ελληνικές αποδόσεις όπου επιτρέπονται και διατίθενται.",
+        "Select an authorised work",
+        "Επίλεξε εγκεκριμένο έργο",
+        "Choose reading mode",
+        "Επίλεξε τρόπο ανάγνωσης",
+        [],
+        true
+      ],
+      [
+        "themes",
+        "Reading themes & annotations",
+        "Θέματα και σημειώσεις",
+        "The public application documents reading themes and local annotations; the preview uses explanatory diagrams, not private library screens.",
+        "Η δημόσια εφαρμογή τεκμηριώνει θέματα ανάγνωσης και τοπικές σημειώσεις· η προεπισκόπηση χρησιμοποιεί διαγράμματα, όχι ιδιωτικές οθόνες βιβλιοθήκης.",
+        "Choose reading appearance",
+        "Επίλεξε εμφάνιση ανάγνωσης",
+        "Review local annotations",
+        "Δες τοπικές σημειώσεις",
+        [],
+        true
+      ],
+      [
+        "publishing",
+        "A5 publishing & artwork",
+        "Εκδοτική μορφή A5 και εικονογράφηση",
+        "R4 includes book layout, original covers, summaries and illustrations with per-work approval and rights checks.",
+        "Το R4 περιλαμβάνει σελιδοποίηση, πρωτότυπα εξώφυλλα, συνόψεις και εικονογραφήσεις με έγκριση και έλεγχο δικαιωμάτων ανά έργο.",
+        "Review an approved book plan",
+        "Έλεγξε εγκεκριμένο σχέδιο βιβλίου",
+        "Review layout and artwork",
+        "Έλεγξε διάταξη και εικόνες",
+        [],
+        true
+      ],
+      [
+        "exports",
+        "Book exports",
+        "Εξαγωγές βιβλίων",
+        "A5 book export is documented; actual content availability and redistribution depend on approval. No private books are included on this site.",
+        "Τεκμηριώνεται εξαγωγή βιβλίου A5· η διαθεσιμότητα και διανομή περιεχομένου εξαρτώνται από έγκριση. Ο ιστότοπος δεν περιέχει ιδιωτικά βιβλία.",
+        "Select permitted material",
+        "Επίλεξε επιτρεπόμενο υλικό",
+        "Review output and rights",
+        "Έλεγξε έξοδο και δικαιώματα",
+        [],
+        true
+      ]
+    ],
+    "channel": "beta"
+  },
+  "enfia": {
+    "repo": "EnfiaPro",
+    "ref": "6aa91f561ea856671e19276a598a3abf3052d356",
+    "name": "ΕΝΦΙΑ Pro",
+    "headline": [
+      "Property tax workflows.",
+      "Εργαλεία φορολογίας ακινήτων."
+    ],
+    "intro": [
+      "Development overview only. Not a tax calculation validation, legal advice or approved release.",
+      "Μόνο επισκόπηση ανάπτυξης. Δεν αποτελεί πιστοποίηση φορολογικού υπολογισμού, νομική συμβουλή ή εγκεκριμένη έκδοση."
+    ],
+    "hero": null,
+    "features": [
+      [
+        "records",
+        "Property records & E9",
+        "Ακίνητα και Ε9",
+        "The documented project covers property records, Excel import/export and completeness checks. Use synthetic data for previews.",
+        "Το τεκμηριωμένο έργο καλύπτει μητρώο ακινήτων, εισαγωγή/εξαγωγή Excel και ελέγχους πληρότητας. Για προεπισκόπηση χρησιμοποίησε συνθετικά δεδομένα.",
+        "Review property fields",
+        "Έλεγξε πεδία ακινήτων",
+        "Review year and completeness",
+        "Έλεγξε έτος και πληρότητα",
+        [],
+        true
+      ],
+      [
+        "years",
+        "Yearly E9 comparison",
+        "Σύγκριση Ε9 ανά έτος",
+        "Documented yearly records support comparisons and change codes. Review actual filing obligations with a qualified professional.",
+        "Τεκμηριώνονται δηλώσεις ανά έτος, συγκρίσεις και κωδικοί μεταβολής. Έλεγξε πραγματικές υποχρεώσεις με αρμόδιο επαγγελματία.",
+        "Choose comparison years",
+        "Επίλεξε έτη σύγκρισης",
+        "Review changes",
+        "Έλεγξε μεταβολές",
+        [],
+        true
+      ],
+      [
+        "enfia",
+        "ENFIA estimates",
+        "Υπολογισμοί ΕΝΦΙΑ",
+        "The development scope includes year-specific calculation breakdown and legal rule references. No result here is a certified tax assessment.",
+        "Το πεδίο ανάπτυξης περιλαμβάνει ανάλυση υπολογισμού ανά έτος και παραπομπές κανόνων. Κανένα αποτέλεσμα εδώ δεν είναι πιστοποιημένη πράξη φόρου.",
+        "Choose tax year",
+        "Επίλεξε φορολογικό έτος",
+        "Review rule references",
+        "Έλεγξε παραπομπές κανόνων",
+        [],
+        true
+      ],
+      [
+        "inheritance",
+        "Inheritance",
+        "Κληρονομιά",
+        "The documented project covers shares, relationships and inheritance calculation workflows. Actual cases require current legal and tax review.",
+        "Το έργο καλύπτει μερίδες, συγγένεια και ροές υπολογισμού κληρονομιάς. Οι πραγματικές υποθέσεις απαιτούν επίκαιρο νομικό και φορολογικό έλεγχο.",
+        "Review inheritance inputs",
+        "Έλεγξε στοιχεία κληρονομιάς",
+        "Review applicable rule period",
+        "Έλεγξε περίοδο κανόνων",
+        [],
+        true
+      ],
+      [
+        "gifts",
+        "Gifts & parental transfers",
+        "Δωρεές και γονικές παροχές",
+        "Development documentation describes property and cash gift workflows based on transaction date.",
+        "Η τεκμηρίωση ανάπτυξης περιγράφει ροές δωρεών ακινήτων και χρημάτων βάσει ημερομηνίας πράξης.",
+        "Select transaction date",
+        "Επίλεξε ημερομηνία πράξης",
+        "Review gift category and evidence",
+        "Έλεγξε κατηγορία και τεκμηρίωση",
+        [],
+        true
+      ],
+      [
+        "transfers",
+        "Property transfers",
+        "Μεταβιβάσεις ακινήτων",
+        "The documented project covers transfer and auction tax workflows and potential exemptions, subject to applicable rules.",
+        "Το έργο καλύπτει ροές φόρου μεταβίβασης και πλειστηριασμού και πιθανές απαλλαγές, ανάλογα με τους κανόνες.",
+        "Choose transaction type",
+        "Επίλεξε είδος πράξης",
+        "Review required inputs",
+        "Έλεγξε απαιτούμενα στοιχεία",
+        [],
+        true
+      ],
+      [
+        "rules",
+        "Legal rules & evidence",
+        "Νομικοί κανόνες και τεκμηρίωση",
+        "Review the documented offline legal-library concept, rule history and source references. It does not replace professional advice.",
+        "Δες την τεκμηριωμένη έννοια offline νομικής βιβλιοθήκης, ιστορικού κανόνων και παραπομπών. Δεν αντικαθιστά επαγγελματική συμβουλή.",
+        "Select rule period",
+        "Επίλεξε περίοδο κανόνα",
+        "Consult original source",
+        "Συμβουλεύσου αρχική πηγή",
+        [],
+        true
+      ]
+    ],
+    "channel": "development"
+  },
+  "opsis-ui": {
+    "repo": "Opsis.UI-public",
+    "ref": "2af5a130cf93b6f169b28784991ec1899dad9d9a",
+    "name": "OPSIS.UI",
+    "headline": [
+      "One shared design system.",
+      "Ένα κοινό σύστημα σχεδιασμού."
+    ],
+    "intro": [
+      "Developer library for shared WinForms and WPF controls. Development candidates are not certified releases.",
+      "Βιβλιοθήκη ανάπτυξης κοινών στοιχείων WinForms και WPF. Τα υποψήφια builds δεν είναι πιστοποιημένες εκδόσεις."
+    ],
+    "hero": null,
+    "features": [
+      [
+        "controls",
+        "Shared controls",
+        "Κοινά στοιχεία ελέγχου",
+        "The public library documents buttons, toggles, sliders, combos, tabs and window chrome for the OPSIS family.",
+        "Η δημόσια βιβλιοθήκη τεκμηριώνει κουμπιά, toggles, sliders, combos, tabs και πλαίσια παραθύρων για την οικογένεια OPSIS.",
+        "Choose a compatible control",
+        "Επίλεξε συμβατό στοιχείο",
+        "Use shared design tokens",
+        "Χρησιμοποίησε κοινά design tokens",
+        [],
+        true
+      ],
+      [
+        "themes",
+        "WinForms & WPF themes",
+        "Θέματα WinForms και WPF",
+        "Shared theme tokens and WPF/WinForms integration remain subject to exact consumer compatibility gates.",
+        "Τα κοινά theme tokens και η ενσωμάτωση WPF/WinForms υπόκεινται σε ελέγχους συμβατότητας εφαρμογών.",
+        "Review theme contract",
+        "Έλεγξε συμβόλαιο θέματος",
+        "Validate the consumer layout",
+        "Επαλήθευσε διάταξη εφαρμογής",
+        [],
+        true
+      ],
+      [
+        "composition",
+        "Composition & Glass",
+        "Composition και Glass",
+        "Optional cinematic tooling is experimental development, distinct from certified shared controls.",
+        "Τα προαιρετικά κινηματογραφικά εργαλεία βρίσκονται σε πειραματική ανάπτυξη, χωριστά από πιστοποιημένα στοιχεία.",
+        "Review experimental design scope",
+        "Έλεγξε πειραματικό σχεδιασμό",
+        "Test supported composition paths",
+        "Δοκίμασε υποστηριζόμενες διαδρομές composition",
+        [],
+        true
+      ],
+      [
+        "compatibility",
+        "Host & plugin compatibility",
+        "Συμβατότητα host και plugin",
+        "Host and plugin must use the compatible shared DLL; review version pins and exact consumer acceptance before upgrades.",
+        "Host και plugin πρέπει να χρησιμοποιούν συμβατό κοινό DLL· έλεγξε δεσμευμένες εκδόσεις και αποδοχή εφαρμογών πριν την αναβάθμιση.",
+        "Review ABI and version pins",
+        "Έλεγξε ABI και δεσμευμένες εκδόσεις",
+        "Validate integration in the host",
+        "Επαλήθευσε ενσωμάτωση στο host",
+        [],
+        true
+      ]
+    ],
+    "channel": "library"
   }
 };
