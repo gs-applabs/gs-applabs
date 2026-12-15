@@ -5,23 +5,45 @@
   "owner": "ChatGPT",
   "claudeAssigned": false,
   "targetVersion": "1.5.0",
-  "developmentVersion": "1.5.0-alpha.1",
+  "developmentVersion": "1.5.0-alpha.2",
   "apps": [
     {
       "repository": "gs-applabs/HELLENIKA",
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "26611a26c1227b817af3c6a83d14ec5af7de7b0c",
-      "vectorReplacements": 16
+      "head": "712f78f12cc8a7625ccbb2f0a0da16bdba3919c0",
+      "vectorReplacements": 22,
+      "reusableGeometries": 18,
+      "previewIconSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
+      "windowsCI": "not-run"
     },
     {
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "c70b66feabc49a6a770440eacb309267ad0d5353",
-      "vectorReplacements": 23
+      "head": "b3df0071407650ab613473e181f00e59af68b156",
+      "vectorReplacements": 23,
+      "reusableGeometries": 18,
+      "previewIconSizes": [
+        16,
+        24,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
+      "windowsCI": "not-run"
     }
   ],
   "tasks": [
@@ -39,7 +61,7 @@
       "title": "Application logos, ICO sizes and branding",
       "weight": 4,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
       "scope": "both"
     },
@@ -208,8 +230,17 @@
   ],
   "certifiedWeight": 0,
   "completedWeight": 0,
-  "partialTasks": 2,
-  "plannedTasks": 18,
+  "partialTasks": 3,
+  "plannedTasks": 17,
   "releaseAuthorized": false,
-  "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval."
+  "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
+  "latestEvidence": {
+    "pass": "02",
+    "date": "2026-12-15",
+    "sourceReferencesChecked": 45,
+    "unresolvedGeometryReferences": 0,
+    "windowsCI": "not-run; workflow push filters exclude isolated branch; dispatch not available in current connection",
+    "branding": "provisional; approval and Windows validation pending",
+    "upstreamReconciliation": "main advanced; no merges in this pass"
+  }
 }
