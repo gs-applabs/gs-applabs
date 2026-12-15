@@ -121,3 +121,7 @@ Chromium component checks passed at three widths for 20 skins and 20 locales sep
 ## R4.1 · Signature Glass · 15/12/2026
 
 [db7aeec](https://github.com/gs-applabs/OpsisMediaSuite/commit/db7aeec9021e7c7f2242de028122dd0790a84626) adds optional main-window Mica/Acrylic with guarded defaults and backup validation. Chromium selector checks passed at five device scales from 100% to 200%. Simulated native policy and backup tests passed. Local Node run 579/580 with the same Linux subtitleFile incompatibility as the baseline. Physical Windows compositor, whole-window scaling and installer evidence pending. No change to 15/24 certified criteria.
+
+## R4.1 · External SRT regression resolved
+
+[8432c1b](https://github.com/gs-applabs/OpsisMediaSuite/commit/8432c1bdcb394777a0d05b3639b38cb08bf3b62f) closes the Linux subtitleFile failure reproduced at db7aeec. Absolute POSIX paths are accepted in non-Windows Node. The sandboxed renderer and Windows retain drive-based validation. FFmpeg 7.1.6 with libass verified embedded MP4 subtitles and SRT burn-in, including a Greek temporary path. A black test clip verifies text visibility during the cue and absence before and after. Local npm test ran 585 cases with 581 passes, zero failures and four skipped (two native DSP and two Windows updater cases). No Windows certification change.
