@@ -21,7 +21,7 @@ Owner requested actual coding before consolidated certification. R4.1 is still a
 | R41-LIB-10 | both | code_partial | HELLENIKA three-pane responsive layout same fix as LIB-05, not another coding task; preserve parallel reading modes. |
 | R41-LIB-11 | both | reconcile_first | Search and indexes implemented; HELLENIKA ordinary substring scan may need bounded indexing after current source check; no unmeasured optimization. |
 | R41-LIB-12 | both | source_present | Notes, highlights, bookmarks, backup and stable-ID logic present; ambiguous identifiers are data reconciliation, not automatic reassignment. |
-| R41-LIB-13 | HELLENIKA | code_partial | HELLENIKA sourced historical lexicon and manuscript navigation remain documented missing; concordance already exists. |
+| R41-LIB-13 | HELLENIKA | source_present | Reader glossary, passage citations and concordance; standalone historical lexicon and manuscript navigation transferred to Chronikologio. |
 | R41-LIB-14 | PGK | code_partial | PGK sourced movement classification missing/partial; series and reading journal exist; do not infer movements. |
 | R41-LIB-15 | both | code_partial | Both: sourced geographic atlas and its navigation remain missing/partial; existing timelines/chronology filters must be reused. |
 | R41-LIB-16 | both | source_present | A5/export source present; real book/print acceptance last. |
@@ -30,7 +30,7 @@ Owner requested actual coding before consolidated certification. R4.1 is still a
 | R41-LIB-19 | both | code_partial | App-specific splash/intro wiring or missing settings only; authentic intro recovery/render is media production, not software. Existing preview installer identity kept. |
 | R41-LIB-20 | both | final_acceptance | Consolidated native CI, real corpus, physical/visual review and release approval last; fixes only for actual defects. |
 
-**Coding priority:** (1) HELLENIKA compact reader geometry (LIB-05/09/10, single owner and single patch), (2) HELLENIKA manuscript/lexicon LIB-13 and PGK sourced movements LIB-14, (3) shared geographic atlas LIB-15 using existing chronology, (4) remaining specialized controls and app-specific intro/splash wiring after existing-source check. Existing branding/themes/search/reader/export/notes must not be rewritten. Data, source licensing, actual intro video production and artwork are separate lanes. Final tests, visual acceptance and distribution at end (LIB-20); narrow safety checks and real defect repro remain active.
+**Coding priority:** (1) HELLENIKA compact reader geometry (LIB-05/09/10, single owner and single patch), (2) HELLENIKA reading aids LIB-13 and PGK sourced movements LIB-14, (3) shared geographic atlas LIB-15 using existing chronology, (4) remaining specialized controls and app-specific intro/splash wiring after existing-source check. Existing branding/themes/search/reader/export/notes must not be rewritten. Data, source licensing, actual intro video production and artwork are separate lanes. Final tests, visual acceptance and distribution at end (LIB-20); narrow safety checks and real defect repro remain active.
 
 Exact preview workflow reconciliation: [HELLENIKA 49542387503](https://github.com/gs-applabs/HELLENIKA/actions/runs/49542387503) failed at XAML/window startup smoke; [PGK 49542263480](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49542263480) succeeded. No real corpus or final approval claimed. [Machine register](TASKS-CHATGPT.json) ([65e85ad](https://github.com/gs-applabs/gs-applabs/commit/65e85ada365dfef646c4cd4762073e227c794c16)). This is a reconciliation of documented evidence, not exhaustive source audit; no product code, corpus or release modified.
 
@@ -62,7 +62,7 @@ Exact preview workflow reconciliation: [HELLENIKA 49542387503](https://github.co
 | R41-LIB-10 | Aligned parallel/trilingual reading, preserve existing modes | 6% | partial |
 | R41-LIB-11 | Search, indexing, ranking and polytonic normalization | 6% | partial |
 | R41-LIB-12 | Notes, highlights, bookmarks, collections, stable IDs and backup | 5% | partial |
-| R41-LIB-13 | HELLENIKA philology, manuscripts, citations and lexicon | 5% | partial |
+| R41-LIB-13 | HELLENIKA reader-focused glossary, concordance and passage citations | 5% | partial |
 | R41-LIB-14 | PGK literary movements, series and reading journal | 5% | partial |
 | R41-LIB-15 | Atlases and timelines, preserve existing chronology | 4% | partial |
 | R41-LIB-16 | A5 preview and export formats, preserve editorial contracts | 6% | partial |
@@ -305,3 +305,10 @@ Both latest branches already include Natural Earth land-map implementation from 
 ## R4 — source-first visual GIGA PASS 03 · 2026-12-15
 
 - HELLENIKA [ffc1486](https://github.com/gs-applabs/HELLENIKA/commit/ffc148646649e1db0e44e2c31cf0b0f12d49851d) and PGK [f16ef2d](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/f16ef2de121164713d21c03c7bc95c8a2d7bea03): refine existing animated-icon lifecycle by removing completed clocks, protecting against superseded callbacks and retaining reduced-motion/high-contrast policy. Latest parallel work retained. No certification, artwork, corpus, intro or installer changes; previous R4.1 estimates retained, no new criterion credit.
+
+
+## Owner scope correction — reader-first — 15/12/2026
+HELLENIKA and PGK are readers, not encyclopedias. Standalone historical LSJ and manuscript navigation now belong exclusively to Chronikologio. Preserve contextual glossary, concordance, passage citations and reading navigation. Prior historical implementation records above are audit history, not active scope.
+- HELLENIKA preview: remove standalone reference controls, UI, two services and PdfPig dependency, [1ac36aa](https://github.com/gs-applabs/HELLENIKA/commit/1ac36aa21ce02627f8678190b90794956a00ef5d). Original manuscript resources and overlay/installer contracts intentionally remain until verified payload migration; no corpus deletion. Stable product branches unchanged.
+- Chronikologio: isolated [chatgpt/historical-reference-transfer](https://github.com/gs-applabs/san-shmera/tree/chatgpt/historical-reference-transfer), source and WPF navigation [e63a1aa](https://github.com/gs-applabs/san-shmera/commit/e63a1aabfc130cc9f3b96c47611b526a675e9174). Explicit LSJ download/import and local PDF selection; original PDF payload transfer and native acceptance remain open there, not as reader features. Chronikologio roadmap [ea44173](https://github.com/gs-applabs/san-shmera/commit/ea441737501ce33b9f17d07cbde1ba765d986133) (see branch for exact current revision).
+- Machine scope updated [6ddb566](https://github.com/gs-applabs/gs-applabs/commit/6ddb5660fa3f727a754217fccf56c375b6c9df05). Prior 81% overall / 80% HELLENIKA / 83% PGK comparable estimates preserved, not re-scored after scope change. 0 certified; tests at end. No intro changes or agent-branch writes.
