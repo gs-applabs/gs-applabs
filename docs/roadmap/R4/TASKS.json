@@ -6544,6 +6544,36 @@
         "rawFramesOnly": true
       },
       "remaining": "Full PlateScene integration test, actual Mantaflow/Cycles native bake/render (Blender unavailable locally), 3D spray/optics and calibrated scene geometry, wheel torque coupling where required, real 1080p/4K60 full-duration production visual and physical approval. No new milestone credit."
+    },
+    "cinematicWaterOptics": {
+      "revision": "R4-CODE-FIRST-CE05",
+      "passes": [
+        "R142",
+        "R143"
+      ],
+      "date": "2026-12-15",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "branch": "chatgpt/cinematic-code-first-r135",
+      "sourceHead": "4c1c793eec3b274884288e6483bea86e1b74cc1f",
+      "ledgerCommit": "a576e8a409aa927aad3912a8d463a7922e5aef6a",
+      "milestoneRefs": [
+        "CE03",
+        "CE11"
+      ],
+      "state": "partial-source-implemented",
+      "files": 6,
+      "additions": 284,
+      "deletions": 1,
+      "deliverables": [
+        "R142 explicit bottom/reflection optical plates, dielectric Fresnel and Snell transmitted cosine, depth-dependent absorption, bounded local caustic proxy and linear-light composition, named-flow integration",
+        "R143 stationary obstacle wakes and foam in flow coordinates, masked fixed rocks and banks, named-flow integration"
+      ],
+      "localTests": {
+        "pass": 11,
+        "total": 11,
+        "scope": "6 optical helper and 5 obstacle helper tests against exact local Git blobs; synthetic drive fixtures"
+      },
+      "remaining": "Integrated PlateScene regression authored but not executed, resource and combined ROI budget at 1080p/4K, actual 3D fluid/solid and optical physics, full production scenes and final acceptance. No new milestone credit."
     }
   }
 }
