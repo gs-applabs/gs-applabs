@@ -5,14 +5,14 @@
   "owner": "ChatGPT",
   "claudeAssigned": false,
   "targetVersion": "1.5.0",
-  "developmentVersion": "1.5.0-alpha.7",
+  "developmentVersion": "1.5.0-alpha.8",
   "apps": [
     {
       "repository": "gs-applabs/HELLENIKA",
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "88e83151cefb5eab21d3345555d05a8f055086e0",
+      "head": "f1885625ec092ff7a81385d91ec1609ac2b68d09",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -36,18 +36,26 @@
           "status": "queued",
           "conclusion": null,
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49495811031"
+        },
+        {
+          "id": 49496771374,
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49496771374",
+          "head": "f1885625ec092ff7a81385d91ec1609ac2b68d09"
         }
       ],
       "motionXamlAttachments": 34,
       "readerPaperModes": 4,
-      "previewUserReducedMotion": true
+      "previewUserReducedMotion": true,
+      "previewUpdaterEntryBlocked": true
     },
     {
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "060345236e6c3ca0038c9ca780b00a14fa89c728",
+      "head": "dfa9cd84ca57c4b8a4667ddc1212923338067b27",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -71,11 +79,19 @@
           "status": "queued",
           "conclusion": null,
           "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49495817895"
+        },
+        {
+          "id": 49496764755,
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49496764755",
+          "head": "dfa9cd84ca57c4b8a4667ddc1212923338067b27"
         }
       ],
       "motionXamlAttachments": 30,
       "readerPaperModes": 4,
-      "previewUserReducedMotion": true
+      "previewUserReducedMotion": true,
+      "previewUpdaterEntryBlocked": true
     }
   ],
   "tasks": [
@@ -213,61 +229,96 @@
       "owner": "ChatGPT",
       "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "PGK explicit local JSON snapshot to new file outside active profile; HELLENIKA already provides export",
+        "remaining": "Restore workflow, Windows snapshot acceptance and stable-ID reconciliation",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-13",
       "title": "HELLENIKA philology, manuscripts, citations and lexicon",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
-      "scope": "HELLENIKA"
+      "scope": "HELLENIKA",
+      "closureEvidence": {
+        "implementation": "HELLENIKA copy section citation with actual local IDs and keyboard concordance navigation",
+        "remaining": "Manuscript navigation, expanded lexicon and source/edition citation review",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-14",
       "title": "PGK literary movements, series and reading journal",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
-      "scope": "PGK"
+      "scope": "PGK",
+      "closureEvidence": {
+        "implementation": "PGK persistent local dated reading journal with add/delete/open",
+        "remaining": "Literary movements and richer series details; runtime journal persistence verification",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-15",
       "title": "Atlases and timelines, preserve existing chronology",
       "weight": 4,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit",
+        "remaining": "Source-backed atlases and broader chronology acceptance",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-16",
       "title": "A5 preview and export formats, preserve editorial contracts",
       "weight": 6,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "HELLENIKA preview mode and A5 dimensions; PGK page jump/first/last and keyboard navigation",
+        "remaining": "Real-book A5 layout, all export formats and print/visual acceptance",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-17",
       "title": "Performance, caches, corpus validation and incremental updates",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "PGK bounded full-text search prioritizes works matching metadata",
+        "remaining": "Persistent index, cache/incremental validation and performance measurements in both apps",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-18",
       "title": "Accessibility, keyboard, contrast, speech",
       "weight": 4,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls",
+        "remaining": "Screen-reader, speech, contrast and complete keyboard/animation review",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-19",
@@ -276,7 +327,12 @@
       "owner": "ChatGPT",
       "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated",
+        "remaining": "Isolated installer identity, intro, update feed, full installation and rollback tests",
+        "sourceCheck": "commit fetched; Windows CI queued, not certified"
+      }
     },
     {
       "id": "R41-LIB-20",
@@ -290,49 +346,74 @@
   ],
   "certifiedWeight": 0,
   "completedWeight": 0,
-  "partialTasks": 14,
-  "plannedTasks": 6,
+  "partialTasks": 20,
+  "plannedTasks": 0,
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "01-05-closure",
+    "pass": "13-19-alpha8",
     "date": "2026-12-15",
-    "sourceAudit": {
-      "upstreamChangedPaths": [
-        642,
-        61
+    "previous": {
+      "pass": "01-05-closure",
+      "date": "2026-12-15",
+      "sourceAudit": {
+        "upstreamChangedPaths": [
+          642,
+          61
+        ],
+        "overlapsAtAudit": 0,
+        "mainAudit": [
+          "98a104dcd538aa917bed0d133fbe1b742740b289",
+          "812ced0e1f9182eb937f14b9f46ffd1e08584078"
+        ],
+        "pinnedWpfBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+        "iconFramesValidated": 14,
+        "missingIconKeys": 0,
+        "handlerReferences": 71,
+        "missingHandlers": 0,
+        "motionXamlAttachments": 64,
+        "readerPaperMinContrast": 7.8522
+      },
+      "runs": [
+        [
+          {
+            "id": 49495811031,
+            "status": "queued",
+            "conclusion": null,
+            "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49495811031"
+          }
+        ],
+        [
+          {
+            "id": 49495817895,
+            "status": "queued",
+            "conclusion": null,
+            "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49495817895"
+          }
+        ]
       ],
-      "overlapsAtAudit": 0,
-      "mainAudit": [
-        "98a104dcd538aa917bed0d133fbe1b742740b289",
-        "812ced0e1f9182eb937f14b9f46ffd1e08584078"
-      ],
-      "pinnedWpfBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
-      "iconFramesValidated": 14,
-      "missingIconKeys": 0,
-      "handlerReferences": 71,
-      "missingHandlers": 0,
-      "motionXamlAttachments": 64,
-      "readerPaperMinContrast": 7.8522
+      "remaining": "queued Windows CI; physical DPI/real corpus acceptance and final branding approval; specialized dialog review; no release or upstream merge"
     },
     "runs": [
       [
         {
-          "id": 49495811031,
+          "id": 49496771374,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49495811031"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49496771374",
+          "head": "f1885625ec092ff7a81385d91ec1609ac2b68d09"
         }
       ],
       [
         {
-          "id": 49495817895,
+          "id": 49496764755,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49495817895"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49496764755",
+          "head": "dfa9cd84ca57c4b8a4667ddc1212923338067b27"
         }
       ]
     ],
-    "remaining": "queued Windows CI; physical DPI/real corpus acceptance and final branding approval; specialized dialog review; no release or upstream merge"
+    "remaining": "All 20 tasks partial; no complete or certified task. Windows CI queued; no installation, publication or upstream merge."
   }
 }
