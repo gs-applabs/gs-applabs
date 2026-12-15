@@ -1,0 +1,125 @@
+[
+  {
+    "repo": "gs-applabs/OpsisNewsCrawler",
+    "ref": "main",
+    "sha": "d15a2aaebf49a1edf519e3939d1fb7d1d4264b43",
+    "message": "Use actual OPSIS.UI 0.7.0 minimum; existing exact canonical WinForms binary verified",
+    "runs": [
+      {
+        "id": 49632754472,
+        "name": "installer-e2e",
+        "status": "queued",
+        "conclusion": null
+      },
+      {
+        "id": 49632754277,
+        "name": "Windows build and tests",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/san-shmera",
+    "ref": "main",
+    "sha": "3aab31e246e6c1c08b81f796753551b5a0b8785c",
+    "message": "Use actual OPSIS.UI 0.7.0 minimum; existing exact canonical WinForms binary verified",
+    "runs": [
+      {
+        "id": 49632764440,
+        "name": "WebP WebM asset policy",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 49632764660,
+        "name": "windows-tests",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/san-shmera",
+    "ref": "chatgpt/historical-reference-transfer",
+    "sha": "ea441737501ce33b9f17d07cbde1ba765d986133",
+    "message": "Record historical reference ownership transfer and payload gate [skip ci]",
+    "runs": []
+  },
+  {
+    "repo": "gs-applabs/Kombos",
+    "ref": "master",
+    "sha": "75b9d543545e32dfc7c6477417958a360b355fd9",
+    "message": "Require actual OPSIS.UI 0.7.0 file version for isolated WPF candidate integration",
+    "runs": [
+      {
+        "id": 49632638438,
+        "name": "Windows build and tests",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/EnfiaPro",
+    "ref": "main",
+    "sha": "238160c7451936f4c3c9160f498668c85419d3f9",
+    "message": "Require actual OPSIS.UI 0.7.0 file version for isolated WPF candidate integration",
+    "runs": [
+      {
+        "id": 49632644642,
+        "name": "ci",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/HELLENIKA",
+    "ref": "chatgpt/app-1.5-uiux",
+    "sha": "00259fc1d778cc9eb4c57d8ff93f6e64c618ceee",
+    "message": "Require actual OPSIS.UI 0.7.0 file version for isolated WPF candidate integration",
+    "runs": [
+      {
+        "id": 49632653194,
+        "name": "Hellenika WPF .NET 11 Windows CI",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+    "ref": "chatgpt/app-1.5-uiux",
+    "sha": "aaab63f0d3a8b447ecbdd4597b916f090237d677",
+    "message": "Require actual OPSIS.UI 0.7.0 file version for isolated WPF candidate integration",
+    "runs": [
+      {
+        "id": 49632660661,
+        "name": "PGK WPF .NET 11 Windows CI",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/Pagkosmia-Logotechnia",
+    "ref": "main",
+    "sha": "b60e40500cc3e5ed6bed8c72f4a096b294b7b2f3",
+    "message": "Add private R260 release integrity audit",
+    "runs": [
+      {
+        "id": 49533490488,
+        "name": "Private R260 recovery audit",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 49533490438,
+        "name": "PGK WPF .NET 11 Windows CI",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  }
+]
