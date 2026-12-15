@@ -2,6 +2,39 @@
 
 15/12/2026 · Πρόσθετο, ανεξάρτητο πρόγραμμα του R4. **Αποκλειστικός υπεύθυνος: ChatGPT.** Δεν ανατίθεται σε Claude ή άλλους agents. Το [R4](../R4/MASTER-ROADMAP.md), TASKS.json και Claude handoff δεν αλλάζουν. Δεν αντικαθιστά το ενεργό R4 ούτε μεταβάλλει την πιστοποιημένη πρόοδό του.
 
+
+## Active execution priority — R41-CODE-FIRST-01 (15/12/2026)
+
+Owner requested actual coding before consolidated certification. R4.1 is still additive and ChatGPT-owned only; no merge into R4 or product main. Existing 20 partial tasks, original 100 weighted points, 0 certified, comparable non-intro source readiness HELLENIKA 77%, PGK 82%, overall 79% remain unchanged. No readiness increase from the CI update alone. Source progress must be recorded with exact commits and original LIB IDs after every pass. Only confirmed missing/partial product code is queued; no duplicate implementation, no invented missing functionality based on pending tests.
+
+| LIB | Scope | Source classification | Next work |
+|---|---|---|---|
+| R41-LIB-01 | both | reconcile_first | Keep isolated 1.5 branches, reconcile upstream once permitted; no repeated baseline audit. |
+| R41-LIB-02 | both | source_present | Branding and logo source present; final visual approval, no speculative replacement. |
+| R41-LIB-03 | both | code_partial | Review remaining specialized dialog controls; close real keyboard/focus/motion control gaps only. |
+| R41-LIB-04 | both | source_present | Themes and typography present; only fix evidenced defects. |
+| R41-LIB-05 | both | code_partial | HELLENIKA compact reader geometry remains a real native startup failure; fix without lowering existing minimum thresholds. PGK passed its latest exact workflow. |
+| R41-LIB-06 | both | source_present | Home and reading resume source exists; defer real-profile acceptance. |
+| R41-LIB-07 | both | reconcile_first | Library, covers, filters and virtualization present; implement only measured functional gaps; content and artwork separate. |
+| R41-LIB-08 | both | source_present | Author and work detail pages exist; defer real-corpus acceptance. |
+| R41-LIB-09 | both | code_partial | HELLENIKA compact triple reader geometry shared with LIB-05/10; one fix, one owner. PGK source present, no duplicate reader. |
+| R41-LIB-10 | both | code_partial | HELLENIKA three-pane responsive layout same fix as LIB-05, not another coding task; preserve parallel reading modes. |
+| R41-LIB-11 | both | reconcile_first | Search and indexes implemented; HELLENIKA ordinary substring scan may need bounded indexing after current source check; no unmeasured optimization. |
+| R41-LIB-12 | both | source_present | Notes, highlights, bookmarks, backup and stable-ID logic present; ambiguous identifiers are data reconciliation, not automatic reassignment. |
+| R41-LIB-13 | HELLENIKA | code_partial | HELLENIKA sourced historical lexicon and manuscript navigation remain documented missing; concordance already exists. |
+| R41-LIB-14 | PGK | code_partial | PGK sourced movement classification missing/partial; series and reading journal exist; do not infer movements. |
+| R41-LIB-15 | both | code_partial | Both: sourced geographic atlas and its navigation remain missing/partial; existing timelines/chronology filters must be reused. |
+| R41-LIB-16 | both | source_present | A5/export source present; real book/print acceptance last. |
+| R41-LIB-17 | both | reconcile_first | Caches exist; actual incremental/performance gaps need source or profiling evidence before coding. |
+| R41-LIB-18 | both | reconcile_first | Existing accessibility and keyboard work present; only concrete screen-reader/speech/control deficits require code; final full matrix last. |
+| R41-LIB-19 | both | code_partial | App-specific splash/intro wiring or missing settings only; authentic intro recovery/render is media production, not software. Existing preview installer identity kept. |
+| R41-LIB-20 | both | final_acceptance | Consolidated native CI, real corpus, physical/visual review and release approval last; fixes only for actual defects. |
+
+**Coding priority:** (1) HELLENIKA compact reader geometry (LIB-05/09/10, single owner and single patch), (2) HELLENIKA manuscript/lexicon LIB-13 and PGK sourced movements LIB-14, (3) shared geographic atlas LIB-15 using existing chronology, (4) remaining specialized controls and app-specific intro/splash wiring after existing-source check. Existing branding/themes/search/reader/export/notes must not be rewritten. Data, source licensing, actual intro video production and artwork are separate lanes. Final tests, visual acceptance and distribution at end (LIB-20); narrow safety checks and real defect repro remain active.
+
+Exact preview workflow reconciliation: [HELLENIKA 49542387503](https://github.com/gs-applabs/HELLENIKA/actions/runs/49542387503) failed at XAML/window startup smoke; [PGK 49542263480](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49542263480) succeeded. No real corpus or final approval claimed. [Machine register](TASKS-CHATGPT.json) ([65e85ad](https://github.com/gs-applabs/gs-applabs/commit/65e85ada365dfef646c4cd4762073e227c794c16)). This is a reconciliation of documented evidence, not exhaustive source audit; no product code, corpus or release modified.
+
+
 ## Απομόνωση
 
 - [HELLENIKA] (βάση 1.1.2-beta): [base f46abb0](https://github.com/gs-applabs/HELLENIKA/commit/f46abb06a1348911f40bb237f9d4ce0eeca4ecbe), [branch](https://github.com/gs-applabs/HELLENIKA/tree/chatgpt/app-1.5-uiux), [πρώτο commit 26611a2](https://github.com/gs-applabs/HELLENIKA/commit/26611a26c1227b817af3c6a83d14ec5af7de7b0c). 16 αντικαταστάσεις εικονιδίων.
