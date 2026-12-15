@@ -78,3 +78,9 @@ Dependencies: GS2-L06, GS2-U07; original acceptance not fully certified.
 | GS3-L10.3 | unassessed | Run exact production corpus accessibility acceptance |
 
 Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).
+
+
+## HELLENIKA · AES01–AES11 Aeschylus reconciliation · 15 December 2026
+
+- [AES11 source commit](https://github.com/gs-applabs/HELLENIKA/commit/a22684e2a93ebde36f4c0900c9784c081a30e430) includes the parallel head c1c5c301 and completes the 19 remaining Eumenides catalogue records, 2 EL and 11 EN targeted revisions, and one two-paragraph synopsis. [Author roadmap](https://github.com/gs-applabs/HELLENIKA/blob/a22684e2a93ebde36f4c0900c9784c081a30e430/docs/AESCHYLUS-EDITORIAL-ROADMAP-AES01-EL.md). AES01–11 cumulative: 631/631 EL and 631/631 EN translation coverage at the verified AES02 audit (26 EN additions), 341/631 catalogue records compared (54.04%), 7/10 works fully compared, 10/10 synopses present, 7/10 synopses revised. Two repeated catalogue anchors in Eumenides are retained, not counted as distinct ancient passages. Remaining: Choephori 84, Agamemnon 99, Suppliants 107 = 290 catalogue records; three synopses. 11/20 sessions elapsed, not 55% editorial completion of the four-author plan. No new graphics or independent/A5 certification.
+- AES09 audit 49457590568, installer 49457590587, snapshot 49457590590 and WPF 49457590441 passed; offline/P0 cancelled. AES10 snapshot 49472636090 passed, Windows 49472635494 failed on two unpinned Actions, P0 49472635473 failed on invalid English draft overlay. AES11 new CI not yet verified. Translation coverage is historical verified inventory, not fresh successful production staging; keep technical blockers separate. No operational criterion credit: HELLENIKA 5/18 (27.78%), R4 baseline unchanged. Do not treat AI source review as independent acceptance. Continue remaining Aeschylus records and reconcile parallel technical fixes before certifying.
