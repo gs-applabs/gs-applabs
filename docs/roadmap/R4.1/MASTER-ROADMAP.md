@@ -7,7 +7,7 @@
 - [HELLENIKA] (βάση 1.1.2-beta): [base f46abb0](https://github.com/gs-applabs/HELLENIKA/commit/f46abb06a1348911f40bb237f9d4ce0eeca4ecbe), [branch](https://github.com/gs-applabs/HELLENIKA/tree/chatgpt/app-1.5-uiux), [πρώτο commit 26611a2](https://github.com/gs-applabs/HELLENIKA/commit/26611a26c1227b817af3c6a83d14ec5af7de7b0c). 16 αντικαταστάσεις εικονιδίων.
 - [Pagkosmia-Logotechnia-App] (βάση 0.8.0-beta): [base e2938a8](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57), [branch](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/tree/chatgpt/app-1.5-uiux), [πρώτο commit c70b66f](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c70b66feabc49a6a770440eacb309267ad0d5353). 23 αντικαταστάσεις εικονιδίων.
 
-- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.10. Καμία δημοσίευση ή αυτόματη συγχώνευση.
+- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.11. Καμία δημοσίευση ή αυτόματη συγχώνευση.
 - Απαγορεύονται εγγραφές από το R4.1 στα main, branches μετάφρασης/επιμέλειας, artwork, migration και Claude. Όχι αλλαγές σε canonical corpus, data, editorial contracts, δικαιώματα, κοινά pins OPSIS.UI ή public release feeds. Ενσωμάτωση μεταγενέστερων upstream αλλαγών μόνο με ελεγμένη μονόδρομη συμφιλίωση προς τους 1.5 branches, όχι cherry-pick/merge πίσω χωρίς έγκριση.
 - Η ενεργή PGK migration integration/full-public-corpus δεν θεωρείται ενσωματωμένη στην 0.8. Διατήρηση και μεταγενέστερη συμφιλίωση ελεγμένων δεδομένων. Καμία πλασματική πληρότητα.
 - Δοκιμές σε απομονωμένο Windows περιβάλλον. Preview installer/profile/updater δεν έχουν ακόμα απομονωθεί: απαγορεύεται διανομή/εγκατάσταση δίπλα στη σταθερή εφαρμογή μέχρι το σχετικό gate.
@@ -125,4 +125,15 @@ User requirement: animated icons consistent with the GS App Labs family, not sta
 - 11: HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache. Remaining: Persistent index, relevance and performance measurement.
 - 12: Both apps additive snapshot recovery with conflict preservation; xUnit/native fixture assertions; PGK live highlight count. Remaining: Windows execution and stable-ID reconciliation across corpus revisions.
 - Exact CI: [49498037688](https://github.com/gs-applabs/HELLENIKA/actions/runs/49498037688) queued; [49498006019](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49498006019) queued. No successful build/runtime asserted.
+- 20/20 packages remain partial; 100% weight touched; 0% completed/certified. No corpus, shared UI pin, production or agent edits. No release or installer distribution.
+
+## CLOSURE 06–12 — pass 02, alpha.11 (15/12/2026)
+
+- HELLENIKA [2b8185a](https://github.com/gs-applabs/HELLENIKA/commit/2b8185ae84cdc567f271e4d197072a52cf8ab058); PGK [42f210a](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/42f210afbc9c562cb2353d24f1c82c89979a1457). Isolated preview branches only.
+- 6: HELLENIKA startup prefers most recent actually opened work over last catalogue selection. Remaining: Real-profile startup and visual acceptance.
+- 9: HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference. Remaining: Real-book resume, pagination and focus tests.
+- 11: Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions. Remaining: Native CI, real corpus relevance/latency benchmarks; not a persistent inverted index; full-text scan still bounded to 300 results.
+- 12: Stable search navigation by section reference; previously added additive snapshot recovery remains. Remaining: Windows execution of backup recovery and stable-ID reconciliation across revisions.
+- Index limits: 128 MiB, 2048 entries and 16 MiB per entry, per app; no private data or query persistence. Index is a per-work text cache rather than an inverted index. Native regression tests added, not yet executed.
+- Exact CI: [49503364588](https://github.com/gs-applabs/HELLENIKA/actions/runs/49503364588) queued; [49503356797](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49503356797) queued. No successful build/runtime asserted.
 - 20/20 packages remain partial; 100% weight touched; 0% completed/certified. No corpus, shared UI pin, production or agent edits. No release or installer distribution.

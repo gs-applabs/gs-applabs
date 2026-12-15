@@ -5,14 +5,14 @@
   "owner": "ChatGPT",
   "claudeAssigned": false,
   "targetVersion": "1.5.0",
-  "developmentVersion": "1.5.0-alpha.10",
+  "developmentVersion": "1.5.0-alpha.11",
   "apps": [
     {
       "repository": "gs-applabs/HELLENIKA",
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "78211a56b02dec72a2de9f4059dd3b77920d5766",
+      "head": "2b8185ae84cdc567f271e4d197072a52cf8ab058",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -57,6 +57,13 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49498037688",
           "head": "78211a56b02dec72a2de9f4059dd3b77920d5766"
+        },
+        {
+          "id": 49503364588,
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49503364588",
+          "head": "2b8185ae84cdc567f271e4d197072a52cf8ab058"
         }
       ],
       "motionXamlAttachments": 34,
@@ -69,7 +76,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "63e145ff5dfe116e9a1dd7964c187bf9cf834d33",
+      "head": "42f210afbc9c562cb2353d24f1c82c89979a1457",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -114,6 +121,13 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49498006019",
           "head": "63e145ff5dfe116e9a1dd7964c187bf9cf834d33"
+        },
+        {
+          "id": 49503356797,
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49503356797",
+          "head": "42f210afbc9c562cb2353d24f1c82c89979a1457"
         }
       ],
       "motionXamlAttachments": 30,
@@ -205,9 +219,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Explicit opened-work history and resume; PGK catalogue coverage count",
-        "remaining": "Editorial home visual review and real-profile resume validation",
-        "sourceCheck": "Commit fetched; Windows CI queued, not certified"
+        "implementation": "Explicit opened-work history and resume; PGK catalogue coverage count; HELLENIKA startup prefers most recent actually opened work over last catalogue selection",
+        "remaining": "Real-profile startup and visual acceptance",
+        "sourceCheck": "Commit fetched; Windows CI pending"
       }
     },
     {
@@ -247,9 +261,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation",
-        "remaining": "Pagination, focus, resume and real-book runtime acceptance",
-        "sourceCheck": "Commit fetched; Windows CI queued, not certified"
+        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference",
+        "remaining": "Real-book resume, pagination and focus tests",
+        "sourceCheck": "Commit fetched; Windows CI pending"
       }
     },
     {
@@ -275,9 +289,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache",
-        "remaining": "Persistent index, relevance and performance measurement",
-        "sourceCheck": "Commit fetched; Windows CI queued, not certified"
+        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache; Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions",
+        "remaining": "Native CI, real corpus relevance/latency benchmarks; not a persistent inverted index; full-text scan still bounded to 300 results",
+        "sourceCheck": "Commit fetched; Windows CI pending"
       }
     },
     {
@@ -289,9 +303,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK explicit local JSON snapshot to new file outside active profile; HELLENIKA already provides export; PGK journal sanitization and explicit failed-save feedback; Both apps additive snapshot recovery with conflict preservation; xUnit/native fixture assertions; PGK live highlight count",
-        "remaining": "Windows execution and stable-ID reconciliation across corpus revisions",
-        "sourceCheck": "Commit fetched; Windows CI queued, not certified"
+        "implementation": "PGK explicit local JSON snapshot to new file outside active profile; HELLENIKA already provides export; PGK journal sanitization and explicit failed-save feedback; Both apps additive snapshot recovery with conflict preservation; xUnit/native fixture assertions; PGK live highlight count; Stable search navigation by section reference; previously added additive snapshot recovery remains",
+        "remaining": "Windows execution of backup recovery and stable-ID reconciliation across revisions",
+        "sourceCheck": "Commit fetched; Windows CI pending"
       }
     },
     {
@@ -409,28 +423,28 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "closure-06-12-alpha10",
+    "pass": "closure-06-12-02-alpha11",
     "date": "2026-12-15",
     "runs": [
       [
         {
-          "id": 49498037688,
+          "id": 49503364588,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49498037688",
-          "head": "78211a56b02dec72a2de9f4059dd3b77920d5766"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49503364588",
+          "head": "2b8185ae84cdc567f271e4d197072a52cf8ab058"
         }
       ],
       [
         {
-          "id": 49498006019,
+          "id": 49503356797,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49498006019",
-          "head": "63e145ff5dfe116e9a1dd7964c187bf9cf834d33"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49503356797",
+          "head": "42f210afbc9c562cb2353d24f1c82c89979a1457"
         }
       ]
     ],
-    "remaining": "06–12 partial pending acceptance and remaining indexing/visual work. No completed/certified weight. No release or upstream merge."
+    "remaining": "All 20 tasks remain partial; no completed/certified weight. Exact Windows CI not successful; no release or upstream merge."
   }
 }
