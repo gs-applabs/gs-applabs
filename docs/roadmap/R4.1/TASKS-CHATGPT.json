@@ -5,14 +5,14 @@
   "owner": "ChatGPT",
   "claudeAssigned": false,
   "targetVersion": "1.5.0",
-  "developmentVersion": "1.5.0-alpha.4",
+  "developmentVersion": "1.5.0-alpha.5",
   "apps": [
     {
       "repository": "gs-applabs/HELLENIKA",
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "74ec6875a8612706a32bcd912185ef3388f1549e",
+      "head": "9909d2b499c966c17687efe2cfbc038fd6689a45",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -28,14 +28,15 @@
       "animatedCommandIcons": 25,
       "animatedBrandMarks": 1,
       "themeCount": 10,
-      "newThemes": 3
+      "newThemes": 3,
+      "previewReaderProfile": true
     },
     {
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "d41ba399114a873f05afbd2e255950d68723dcfe",
+      "head": "c3b04b1e715833e2bb4a484e5eff3c2b205b5379",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -51,7 +52,8 @@
       "animatedCommandIcons": 23,
       "animatedBrandMarks": 1,
       "themeCount": 9,
-      "newThemes": 3
+      "newThemes": 3,
+      "previewReaderProfile": true
     }
   ],
   "tasks": [
@@ -108,7 +110,7 @@
       "title": "Home, reading resume and editorial features",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
       "scope": "both"
     },
@@ -117,7 +119,7 @@
       "title": "Library, covers, filters and virtualization",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
       "scope": "both"
     },
@@ -126,7 +128,7 @@
       "title": "Author and work detail pages",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
       "scope": "both"
     },
@@ -241,20 +243,16 @@
   ],
   "certifiedWeight": 0,
   "completedWeight": 0,
-  "partialTasks": 6,
-  "plannedTasks": 14,
+  "partialTasks": 9,
+  "plannedTasks": 11,
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "04-05",
+    "pass": "06-08",
     "date": "2026-12-15",
-    "newThemes": 6,
-    "pgkNewPaletteMinimumCheckedContrast": 6.189,
-    "header": "two-row search/actions",
-    "pgkLocalThemePreview": true,
-    "hellenikaAdditionalAnimatedTemplates": 3,
-    "hellenikaRoamingPreviewProfile": true,
+    "hellenika": "selected-work hero, resume label based on saved position, catalogue metrics, larger cover tiles, author rows and source-backed work detail",
+    "pgk": "discovery home, up to four real recent or catalog works, catalogue counts, work detail and author navigation, preview reader profile",
     "windowsCI": "not-run",
-    "remaining": "Windows acceptance, complete application redesign, other profile paths and installer/updater isolation, upstream reconciliation"
+    "remaining": "full author pages, richer editorial home, animation of remaining dynamic controls, Windows UI validation, upstream reconciliation and installer/updater isolation"
   }
 }
