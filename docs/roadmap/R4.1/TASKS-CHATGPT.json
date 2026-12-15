@@ -1054,5 +1054,13 @@
     "sourceTransfer": "e63a1aabfc130cc9f3b96c47611b526a675e9174",
     "originalPdfPayload": "pending; preserve existing resources",
     "certified": false
+  },
+  "supersededForExecution": {
+    "active": false,
+    "date": "2026-12-15",
+    "successor": "docs/roadmap/R4.1/TASKS.json",
+    "master": "docs/roadmap/R4.1/MASTER-ROADMAP.md",
+    "originalSnapshot": "2e306b7259fc49683ba59bf57dd4e10d4a686b35",
+    "rule": "Historical evidence only; all future execution and progress in unified R4.1; no duplicate queue."
   }
 }
