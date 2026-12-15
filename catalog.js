@@ -187,5 +187,82 @@ window.GS_APPS = [
       "details-dark-0325.webp",
       "panel-light-1206.webp"
     ]
+  },
+  {
+    "repo": "HELLENIKA",
+    "branch": "main",
+    "id": "hellenika",
+    "name": "HELLENIKA · Ελληνική Γραμματεία",
+    "logo": "hellenika",
+    "color": "#d5a74d",
+    "category": "culture",
+    "en": [
+      "Discover classical Greek literature.",
+      "Beta reader and library. Test screenshots use synthetic content; translation and editorial work is ongoing.",
+      "Library & authors",
+      "Original & translated reading",
+      "Parallel & triple reading"
+    ],
+    "el": [
+      "Ανακάλυψε την ελληνική γραμματεία.",
+      "Αναγνωστήριο και βιβλιοθήκη BETA. Οι εικόνες χρησιμοποιούν δοκιμαστικό περιεχόμενο· η μετάφραση και επιμέλεια συνεχίζονται.",
+      "Βιβλιοθήκη και συγγραφείς",
+      "Πρωτότυπο και μεταφράσεις",
+      "Παράλληλη και τρίγλωσση ανάγνωση"
+    ],
+    "shots": [
+      "Dark-library.webp"
+    ],
+    "channel": "beta"
+  },
+  {
+    "repo": "Pagkosmia-Logotechnia-App",
+    "branch": "main",
+    "id": "world-literature",
+    "name": "Παγκόσμια Λογοτεχνία",
+    "logo": "world-literature",
+    "color": "#d5a74d",
+    "category": "culture",
+    "en": [
+      "A world of stories.",
+      "Beta offline reader. Public code and editorial tooling; book redistribution is subject to rights review.",
+      "Literary catalogue",
+      "Offline & parallel reading",
+      "Reading themes & annotations"
+    ],
+    "el": [
+      "Ένας κόσμος λογοτεχνίας.",
+      "Offline αναγνωστήριο BETA. Δημόσιος κώδικας και εκδοτικά εργαλεία· η διανομή βιβλίων υπόκειται σε έλεγχο δικαιωμάτων.",
+      "Λογοτεχνικός κατάλογος",
+      "Offline και παράλληλη ανάγνωση",
+      "Θέματα και σημειώσεις"
+    ],
+    "shots": [],
+    "channel": "beta"
+  },
+  {
+    "repo": "EnfiaPro",
+    "branch": "main",
+    "id": "enfia",
+    "name": "ΕΝΦΙΑ Pro",
+    "logo": "enfia",
+    "color": "#74b9a2",
+    "category": "finance",
+    "en": [
+      "Property tax workflows.",
+      "Development overview only. Not a tax calculation validation, legal advice or approved release.",
+      "Property records & E9",
+      "Yearly E9 comparison",
+      "ENFIA estimates"
+    ],
+    "el": [
+      "Εργαλεία φορολογίας ακινήτων.",
+      "Μόνο επισκόπηση ανάπτυξης. Δεν αποτελεί πιστοποίηση φορολογικού υπολογισμού, νομική συμβουλή ή εγκεκριμένη έκδοση.",
+      "Ακίνητα και Ε9",
+      "Σύγκριση Ε9 ανά έτος",
+      "Υπολογισμοί ΕΝΦΙΑ"
+    ],
+    "shots": [],
+    "channel": "development"
   }
 ];
