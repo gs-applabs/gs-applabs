@@ -6500,6 +6500,50 @@
       "state": "partial-source-implemented",
       "tests": "6/6 local exact-blob tests; end-to-end PlateScene pending",
       "remaining": "Actual scene production, natural spray/optics, 3D fluid/torque where required, FHD/UHD full-length visual acceptance and physical certification; no new milestone credit."
+    },
+    "cinematicWaterImpact": {
+      "revision": "R4-CODE-FIRST-CE04",
+      "passes": [
+        "R140",
+        "R141"
+      ],
+      "date": "2026-12-15",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "branch": "chatgpt/cinematic-code-first-r135",
+      "sourceHead": "b40705f07564f34bcd29aa0feb2ed1bdf69a9f20",
+      "ledgerCommit": "bcdc217bb491df438c241094ca65bbd65e9fb9a2",
+      "milestoneRefs": [
+        "CE03",
+        "CE11"
+      ],
+      "state": "partial-source-implemented",
+      "files": 11,
+      "additions": 496,
+      "deletions": 12,
+      "deliverables": [
+        "Projected ballistic droplets for seven water profiles, approximate mist, impact ripples and existing PlateScene mask/occlusion integration",
+        "Optional continuous Mantaflow liquid inflow and 1–4 drains, initial velocity and actual-settings evidence validation, three native diagnostic fixture specs"
+      ],
+      "localTests": {
+        "pass": 12,
+        "total": 12,
+        "scope": "6 water impact tests and 6 continuous-flow contract tests on exact blobs"
+      },
+      "syntheticTemporal": {
+        "width": 128,
+        "height": 96,
+        "fps": 60,
+        "seconds": 30,
+        "distinctFrames": 1800,
+        "totalFrames": 1800,
+        "noExactShorterRepeat": true,
+        "staticAnchors": true,
+        "endpointsEqual": true,
+        "seamMAE": 0.046142578125,
+        "adjacentP99": 0.10278428819444445,
+        "rawFramesOnly": true
+      },
+      "remaining": "Full PlateScene integration test, actual Mantaflow/Cycles native bake/render (Blender unavailable locally), 3D spray/optics and calibrated scene geometry, wheel torque coupling where required, real 1080p/4K60 full-duration production visual and physical approval. No new milestone credit."
     }
   }
 }
