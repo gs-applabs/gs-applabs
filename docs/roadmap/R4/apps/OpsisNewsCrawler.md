@@ -80,3 +80,9 @@ Dependencies: GS2-N02, GS2-N03; original acceptance not fully certified.
 | GS3-N07.3 | unassessed | Validate live provider coverage |
 
 Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).
+
+## R4 — source-first cross-application visual GIGA PASS · 2026-12-15
+
+[Source a2a0b54](https://github.com/gs-applabs/OpsisNewsCrawler/commit/a2a0b54d555af02a36905952eca0f244607eb1ac) — Adaptive two-row live preview header/toolbar, DPI sizing, corrected dock order, themed channel picker, accessible play/pause/maximize/restore/channel labels and tooltips, five new localized strings in each of 14 shipped locale files (70). Remaining ticker/widget/finance/weather visual review. No navigation or privacy policy change.
+
+User directs visual implementation first, all certification last. All new source commits carry [skip ci]; no new CI requested, no installer/release/intro or approved-media changes. Source diff readback only, not compile/native/visual approval. 16 source commits, 26 branch-file changes (includes 14 locale files and independent Media branches), +250/−53 lines across 10/11 active visual objects; GearWin existing 8/8 source packages unchanged, no duplicate work. 10/11 (90.91%) is pass coverage only, not visual backlog completion. No operational criteria credited: R4 112/312 verified (35.90%), 125/312 including implementation (40.06%); app metrics retained. OPSIS.UI 16/18, 17/18 including implementation; Cinematic 55/75 implemented unchanged. R4.1 prior estimates retained (77% HELLENIKA, 82% PGK, 79% roadmap, 20/20 partial, 0 certified weighted points).

@@ -93,3 +93,9 @@ Dependencies: GS2-M03, GS2-M04, GS2-M05; original acceptance not fully certified
 | GS3-M08.3 | verified | Run creative and codec regression matrix |
 
 Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).
+
+## R4 — source-first cross-application visual GIGA PASS · 2026-12-15
+
+[Source ca26e38](https://github.com/gs-applabs/OpsisMediaSuite/commit/ca26e3817d85fcc6532f3a5f39d5eb8fe6831435) — Isolated chatgpt/r4-visual-closure based on R16.31 dd4b46c: compact Video/Photo layouts, transport, selected states, converter grids/status/progress, wrapping, reduced motion and forced colors. Separate Collage A3 visual branch [e0d59cc](https://github.com/gs-applabs/OpsisMediaSuite/commit/e0d59cc6876913196d9de5d1722924efd9b03523) based on 60ea0bf: bounded canvas, compact inspector, focus, selected layers, 20-locale long label wrapping. R16.31 does not contain Collage; no blind merge or unified artifact asserted. Remaining reconciliation of those branches, all player skins/visualizers and actual creative surface review.
+
+User directs visual implementation first, all certification last. All new source commits carry [skip ci]; no new CI requested, no installer/release/intro or approved-media changes. Source diff readback only, not compile/native/visual approval. 16 source commits, 26 branch-file changes (includes 14 locale files and independent Media branches), +250/−53 lines across 10/11 active visual objects; GearWin existing 8/8 source packages unchanged, no duplicate work. 10/11 (90.91%) is pass coverage only, not visual backlog completion. No operational criteria credited: R4 112/312 verified (35.90%), 125/312 including implementation (40.06%); app metrics retained. OPSIS.UI 16/18, 17/18 including implementation; Cinematic 55/75 implemented unchanged. R4.1 prior estimates retained (77% HELLENIKA, 82% PGK, 79% roadmap, 20/20 partial, 0 certified weighted points).

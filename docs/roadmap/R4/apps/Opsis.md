@@ -286,3 +286,9 @@ Dependencies: GS3-O28, GS2-O14, GS2-G07; original acceptance not fully certified
 | GS3-O29.3 | unassessed | Complete distribution acceptance |
 
 Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.json).
+
+## R4 — source-first cross-application visual GIGA PASS · 2026-12-15
+
+[Source 4a2145b](https://github.com/gs-applabs/Opsis/commit/4a2145b2c06ef7d9269b553a4dcd73a8ab0836d8) — Visualizer gallery: selected tile marker plus preset mode, accessible selection description, adaptive summary, keyboard default apply. Source-only. Remaining all-surface parity, shell previews, approved wallpaper recovery and cinematic visual work.
+
+User directs visual implementation first, all certification last. All new source commits carry [skip ci]; no new CI requested, no installer/release/intro or approved-media changes. Source diff readback only, not compile/native/visual approval. 16 source commits, 26 branch-file changes (includes 14 locale files and independent Media branches), +250/−53 lines across 10/11 active visual objects; GearWin existing 8/8 source packages unchanged, no duplicate work. 10/11 (90.91%) is pass coverage only, not visual backlog completion. No operational criteria credited: R4 112/312 verified (35.90%), 125/312 including implementation (40.06%); app metrics retained. OPSIS.UI 16/18, 17/18 including implementation; Cinematic 55/75 implemented unchanged. R4.1 prior estimates retained (77% HELLENIKA, 82% PGK, 79% roadmap, 20/20 partial, 0 certified weighted points).
