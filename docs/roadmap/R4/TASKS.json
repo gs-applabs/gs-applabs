@@ -6574,6 +6574,63 @@
         "scope": "6 optical helper and 5 obstacle helper tests against exact local Git blobs; synthetic drive fixtures"
       },
       "remaining": "Integrated PlateScene regression authored but not executed, resource and combined ROI budget at 1080p/4K, actual 3D fluid/solid and optical physics, full production scenes and final acceptance. No new milestone credit."
+    },
+    "ui070Parity": {
+      "revision": "R4-UI070-PARITY-01",
+      "date": "2026-12-15",
+      "source": "1596abc36e18fc0bbe296df9abebb090013308a5",
+      "branch": "candidate/ui-0.7.0",
+      "state": "source-candidate-integrated; new binaries and consumer promotion pending",
+      "scope": "Canonical 0.7.0 product/package/file versions, CSS/JSON/7 XAML exact design manifest, native resource, unified packager and current consumer CI",
+      "compatibility": "Managed assembly ABI remains 0.1.0.0 WinForms/Composition and 0.6.1.0 WPF, deliberately distinct from product version. Historical delivery immutable.",
+      "apps": [
+        {
+          "app": "OPSIS",
+          "commit": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
+          "status": "Existing exact WinForms 0.7.0; minimum version corrected; new provider CI pending"
+        },
+        {
+          "app": "OpsisMediaSuite",
+          "commit": "0ccefcd6811504efebdb62c6c95c60ed5da246ae",
+          "status": "Exact canonical 0.7.0 CSS copied; Electron acceptance pending"
+        },
+        {
+          "app": "GearWin",
+          "commit": "917f32dbe5cf67c44645cd4871284fae30dfb",
+          "status": "Canonical midnight XAML; conditional exact-hash WPF candidate reference and actual file version; production fallback retained"
+        },
+        {
+          "app": "OpsisNewsCrawler",
+          "commit": "d15a2aaebf49a1edf519e3939d1fb7d1d4264b43",
+          "status": "Existing exact WinForms 0.7.0; minimum version corrected; new provider CI pending"
+        },
+        {
+          "app": "san-shmera",
+          "commit": "3aab31e246e6c1c08b81f796753551b5a0b8785c",
+          "status": "WinForms minimum 0.7.0; exact-hash WPF candidate admission, version check; old production pin retained"
+        },
+        {
+          "app": "Kombos",
+          "commit": "75b9d543545e32dfc7c6477417958a360b355fd9",
+          "status": "Candidate WPF 0.7.0 actual file version gate"
+        },
+        {
+          "app": "EnfiaPro",
+          "commit": "238160c7451936f4c3c9160f498668c85419d3f9",
+          "status": "Candidate WPF 0.7.0 actual file version gate"
+        },
+        {
+          "app": "HELLENIKA",
+          "commit": "00259fc1d778cc9eb4c57d8ff93f6e64c618ceee",
+          "status": "R4.1 isolated 1.5 branch WPF candidate version gate"
+        },
+        {
+          "app": "Pagkosmia-Logotechnia-App",
+          "commit": "aaab63f0d3a8b447ecbdd4597b916f090237d677",
+          "status": "R4.1 isolated 1.5 branch WPF candidate version gate"
+        }
+      ],
+      "remaining": "Exact new CI artifacts, native/managed build and distribution, verify actual consumer binaries and replace approved hashes together. No new milestone credit. No evidence of CI run at candidate ref update. Website/private PGK/other unlocated apps not yet migrated."
     }
   }
 }
