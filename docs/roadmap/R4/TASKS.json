@@ -6632,5 +6632,13 @@
       ],
       "remaining": "Exact new CI artifacts, native/managed build and distribution, verify actual consumer binaries and replace approved hashes together. No new milestone credit. No evidence of CI run at candidate ref update. Website/private PGK/other unlocated apps not yet migrated."
     }
+  },
+  "supersededForExecution": {
+    "active": false,
+    "date": "2026-12-15",
+    "successor": "docs/roadmap/R4.1/TASKS.json",
+    "master": "docs/roadmap/R4.1/MASTER-ROADMAP.md",
+    "originalSnapshot": "2e306b7259fc49683ba59bf57dd4e10d4a686b35",
+    "rule": "Historical evidence only; all future execution and progress in unified R4.1; no duplicate queue."
   }
 }
