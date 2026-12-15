@@ -1,0 +1,215 @@
+{
+  "revision": "R4.1",
+  "parent": "R4",
+  "mode": "additive-only",
+  "owner": "ChatGPT",
+  "claudeAssigned": false,
+  "targetVersion": "1.5.0",
+  "developmentVersion": "1.5.0-alpha.1",
+  "apps": [
+    {
+      "repository": "gs-applabs/HELLENIKA",
+      "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
+      "baseVersion": "1.1.2-beta",
+      "branch": "chatgpt/app-1.5-uiux",
+      "head": "26611a26c1227b817af3c6a83d14ec5af7de7b0c",
+      "vectorReplacements": 16
+    },
+    {
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
+      "baseVersion": "0.8.0-beta",
+      "branch": "chatgpt/app-1.5-uiux",
+      "head": "c70b66feabc49a6a770440eacb309267ad0d5353",
+      "vectorReplacements": 23
+    }
+  ],
+  "tasks": [
+    {
+      "id": "R41-LIB-01",
+      "title": "Baseline audit, branch isolation, Opsis.UI compatibility",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "partial",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-02",
+      "title": "Application logos, ICO sizes and branding",
+      "weight": 4,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-03",
+      "title": "Vector icons, commands, buttons, focus and control states",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "partial",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-04",
+      "title": "Themes, palettes, typography and reader-specific appearance",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-05",
+      "title": "Main window and navigation, DPI and responsive layouts",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-06",
+      "title": "Home, reading resume and editorial features",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-07",
+      "title": "Library, covers, filters and virtualization",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-08",
+      "title": "Author and work detail pages",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-09",
+      "title": "Reader engine, pagination, focus, progress and settings",
+      "weight": 7,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-10",
+      "title": "Aligned parallel/trilingual reading, preserve existing modes",
+      "weight": 6,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-11",
+      "title": "Search, indexing, ranking and polytonic normalization",
+      "weight": 6,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-12",
+      "title": "Notes, highlights, bookmarks, collections, stable IDs and backup",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-13",
+      "title": "HELLENIKA philology, manuscripts, citations and lexicon",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "HELLENIKA"
+    },
+    {
+      "id": "R41-LIB-14",
+      "title": "PGK literary movements, series and reading journal",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "PGK"
+    },
+    {
+      "id": "R41-LIB-15",
+      "title": "Atlases and timelines, preserve existing chronology",
+      "weight": 4,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-16",
+      "title": "A5 preview and export formats, preserve editorial contracts",
+      "weight": 6,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-17",
+      "title": "Performance, caches, corpus validation and incremental updates",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-18",
+      "title": "Accessibility, keyboard, contrast, speech",
+      "weight": 4,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-19",
+      "title": "Installer, intro, updater, isolated preview profile and release identity",
+      "weight": 3,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    },
+    {
+      "id": "R41-LIB-20",
+      "title": "Final integration, Windows QA, real-corpus acceptance and release gates",
+      "weight": 5,
+      "owner": "ChatGPT",
+      "status": "planned",
+      "verified": false,
+      "scope": "both"
+    }
+  ],
+  "certifiedWeight": 0,
+  "completedWeight": 0,
+  "partialTasks": 2,
+  "plannedTasks": 18,
+  "releaseAuthorized": false,
+  "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval."
+}
