@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "2b4c7be4a108f1db36866fe1e4e5c4f4498cf05a",
+      "head": "f7632f961e82eb0f0092936752bce68b60a79cad",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -116,6 +116,14 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49528883452",
           "head": "7c8081a10c8ece08484cbff8383d36b9f9a8a496"
+        },
+        {
+          "id": 49533557261,
+          "name": "Hellenika WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49533557261",
+          "head": "f7632f961e82eb0f0092936752bce68b60a79cad"
         }
       ],
       "motionXamlAttachments": 34,
@@ -129,7 +137,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "76f2943990a083445674154182f8be18abaf841a",
+      "head": "0bd89521e1eb84a114d2f37473c9f47585c4b63a",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -233,6 +241,14 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49528990060",
           "head": "76f2943990a083445674154182f8be18abaf841a"
+        },
+        {
+          "id": 49533424253,
+          "name": "PGK WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49533424253",
+          "head": "0bd89521e1eb84a114d2f37473c9f47585c4b63a"
         }
       ],
       "motionXamlAttachments": 30,
@@ -367,9 +383,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged",
+        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work",
         "remaining": "Actual Windows execution; resume/pagination and focus acceptance",
-        "sourceCheck": "PGK CI 49514388747 failed --smoke-reader; diagnostic/timing candidate 76f2943; confirmation pending"
+        "sourceCheck": "Latest source committed; Windows CI queued"
       }
     },
     {
@@ -395,9 +411,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache; Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions; Both apps rank entire eligible corpus with bounded top 300 and total matches, whole-word/title/author/heading signals; PGK persistent per-work trigram postings with exact verification and fallback for short, supplementary-Unicode and oversized cases; independent repository fork, progress and skipped-work count; HELLENIKA Greek CompareInfo retained; regression assertions added; HELLENIKA explicit whole-token mode with persistent Greek CompareInfo sort-key inverted postings, collation revision key, exact token verification and bounded fallback; ordinary substring mode preserved; Explicit alias for HELLENIKA Services.TextSearch resolves four observed CS0104 compile diagnostics",
-        "remaining": "Windows build and search tests; real-corpus latency/relevance and completeness; HELLENIKA ordinary substring scan and PGK path deduplication",
-        "sourceCheck": "Failed CI 49514403319; source correction committed 7c8081a; new run queued"
+        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache; Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions; Both apps rank entire eligible corpus with bounded top 300 and total matches, whole-word/title/author/heading signals; PGK persistent per-work trigram postings with exact verification and fallback for short, supplementary-Unicode and oversized cases; independent repository fork, progress and skipped-work count; HELLENIKA Greek CompareInfo retained; regression assertions added; HELLENIKA explicit whole-token mode with persistent Greek CompareInfo sort-key inverted postings, collation revision key, exact token verification and bounded fallback; ordinary substring mode preserved; Explicit alias for HELLENIKA Services.TextSearch resolves four observed CS0104 compile diagnostics; PGK groups exact path and source-language for reuse of decoding, ranks every catalogue identity and reports per-work counts, added shared-path/language regression assertion; HELLENIKA validates unique work and section refs against current book before changing reader selection",
+        "remaining": "Native CI, real-corpus latency/relevance and completeness; HELLENIKA ordinary substring scan",
+        "sourceCheck": "PGK 0bd8952 / HELLENIKA f7632f9 committed; latest CI queued"
       }
     },
     {
@@ -479,9 +495,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12",
+        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12; PGK shares source decoding only for exact path and language, retaining each work's ranking",
         "remaining": "Real-corpus performance and incremental update measurements",
-        "sourceCheck": "Commit fetched; Windows CI queued"
+        "sourceCheck": "Latest source committed; Windows CI queued"
       }
     },
     {
@@ -493,9 +509,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names",
+        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting",
         "remaining": "Full keyboard, speech, screen reader and contrast review",
-        "sourceCheck": "Commit fetched; Windows CI queued"
+        "sourceCheck": "Latest source committed; Windows CI queued"
       }
     },
     {
@@ -534,31 +550,31 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "non-intro-closure-01",
+    "pass": "non-intro-closure-02",
     "date": "2026-12-15",
     "runs": [
       [
         {
-          "id": 49528883452,
+          "id": 49533557261,
           "name": "Hellenika WPF .NET 11 Windows CI",
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49528883452",
-          "head": "7c8081a10c8ece08484cbff8383d36b9f9a8a496"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49533557261",
+          "head": "f7632f961e82eb0f0092936752bce68b60a79cad"
         }
       ],
       [
         {
-          "id": 49528990060,
+          "id": 49533424253,
           "name": "PGK WPF .NET 11 Windows CI",
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49528990060",
-          "head": "76f2943990a083445674154182f8be18abaf841a"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49533424253",
+          "head": "0bd89521e1eb84a114d2f37473c9f47585c4b63a"
         }
       ]
     ],
-    "remaining": "20/20 partial, 0% certified; PGK layout root cause not yet verified; HELLENIKA latest A5 build pending. Intro work explicitly excluded; prior intro evidence retained in app ciRuns and roadmap history.",
-    "previousPass": "intro-logo-refresh-01"
+    "remaining": "20/20 partial, 0% certified; prior compact-reader failure and latest WPF build not yet verified; intro excluded.",
+    "previousPass": "non-intro-closure-01"
   }
 }
