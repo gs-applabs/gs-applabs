@@ -1,0 +1,45 @@
+# MASTER ROADMAP R4.1 — HELLENIKA & Παγκόσμια Λογοτεχνία 1.5.0
+
+15/12/2026 · Πρόσθετο, ανεξάρτητο πρόγραμμα του R4. **Αποκλειστικός υπεύθυνος: ChatGPT.** Δεν ανατίθεται σε Claude ή άλλους agents. Το [R4](../R4/MASTER-ROADMAP.md), TASKS.json και Claude handoff δεν αλλάζουν. Δεν αντικαθιστά το ενεργό R4 ούτε μεταβάλλει την πιστοποιημένη πρόοδό του.
+
+## Απομόνωση
+
+- [HELLENIKA] (βάση 1.1.2-beta): [base f46abb0](https://github.com/gs-applabs/HELLENIKA/commit/f46abb06a1348911f40bb237f9d4ce0eeca4ecbe), [branch](https://github.com/gs-applabs/HELLENIKA/tree/chatgpt/app-1.5-uiux), [πρώτο commit 26611a2](https://github.com/gs-applabs/HELLENIKA/commit/26611a26c1227b817af3c6a83d14ec5af7de7b0c). 16 αντικαταστάσεις εικονιδίων.
+- [Pagkosmia-Logotechnia-App] (βάση 0.8.0-beta): [base e2938a8](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57), [branch](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/tree/chatgpt/app-1.5-uiux), [πρώτο commit c70b66f](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c70b66feabc49a6a770440eacb309267ad0d5353). 23 αντικαταστάσεις εικονιδίων.
+
+- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.1. Καμία δημοσίευση ή αυτόματη συγχώνευση.
+- Απαγορεύονται εγγραφές από το R4.1 στα main, branches μετάφρασης/επιμέλειας, artwork, migration και Claude. Όχι αλλαγές σε canonical corpus, data, editorial contracts, δικαιώματα, κοινά pins OPSIS.UI ή public release feeds. Ενσωμάτωση μεταγενέστερων upstream αλλαγών μόνο με ελεγμένη μονόδρομη συμφιλίωση προς τους 1.5 branches, όχι cherry-pick/merge πίσω χωρίς έγκριση.
+- Η ενεργή PGK migration integration/full-public-corpus δεν θεωρείται ενσωματωμένη στην 0.8. Διατήρηση και μεταγενέστερη συμφιλίωση ελεγμένων δεδομένων. Καμία πλασματική πληρότητα.
+- Δοκιμές σε απομονωμένο Windows περιβάλλον. Preview installer/profile/updater δεν έχουν ακόμα απομονωθεί: απαγορεύεται διανομή/εγκατάσταση δίπλα στη σταθερή εφαρμογή μέχρι το σχετικό gate.
+- Υπάρχουσες δυνατότητες (π.χ. triple HELLENIKA, chronology, PGK tabs/TTS, themes, A5) διατηρούνται και βελτιώνονται, όχι επανυλοποίηση. Διακριτές εικαστικές ταυτότητες με κοινά OPSIS.UI contracts και προσβασιμότητα. Οι προτεινόμενες παλέτες/λογότυπα παραμένουν προς έγκριση. Offline first, no required account or paid API.
+
+## Πρόσθετες εργασίες
+
+| ID | Αντικείμενο | Βάρος | Κατάσταση |
+|---|---|---:|---|
+| R41-LIB-01 | Baseline audit, branch isolation, Opsis.UI compatibility | 5% | partial |
+| R41-LIB-02 | Application logos, ICO sizes and branding | 4% | planned |
+| R41-LIB-03 | Vector icons, commands, buttons, focus and control states | 5% | partial |
+| R41-LIB-04 | Themes, palettes, typography and reader-specific appearance | 5% | planned |
+| R41-LIB-05 | Main window and navigation, DPI and responsive layouts | 5% | planned |
+| R41-LIB-06 | Home, reading resume and editorial features | 5% | planned |
+| R41-LIB-07 | Library, covers, filters and virtualization | 5% | planned |
+| R41-LIB-08 | Author and work detail pages | 5% | planned |
+| R41-LIB-09 | Reader engine, pagination, focus, progress and settings | 7% | planned |
+| R41-LIB-10 | Aligned parallel/trilingual reading, preserve existing modes | 6% | planned |
+| R41-LIB-11 | Search, indexing, ranking and polytonic normalization | 6% | planned |
+| R41-LIB-12 | Notes, highlights, bookmarks, collections, stable IDs and backup | 5% | planned |
+| R41-LIB-13 | HELLENIKA philology, manuscripts, citations and lexicon | 5% | planned |
+| R41-LIB-14 | PGK literary movements, series and reading journal | 5% | planned |
+| R41-LIB-15 | Atlases and timelines, preserve existing chronology | 4% | planned |
+| R41-LIB-16 | A5 preview and export formats, preserve editorial contracts | 6% | planned |
+| R41-LIB-17 | Performance, caches, corpus validation and incremental updates | 5% | planned |
+| R41-LIB-18 | Accessibility, keyboard, contrast, speech | 4% | planned |
+| R41-LIB-19 | Installer, intro, updater, isolated preview profile and release identity | 3% | planned |
+| R41-LIB-20 | Final integration, Windows QA, real-corpus acceptance and release gates | 5% | planned |
+
+## Πρόοδος και κριτήρια
+
+20 πακέτα, 2 σε μερική υλοποίηση, 18 σε αναμονή, 0 πλήρως ολοκληρωμένα, 0 πιστοποιημένα. Η ύπαρξη κώδικα δεν πιστοποιεί build/runtime. PASS 01: branches και pinned baseline, απομένουν πλήρης audit/compatibility. PASS 03: 39 vector substitutions σε MainWindow, απομένουν λοιπά controls, καταστάσεις, οπτικός έλεγχος. Ανεξάρτητη μέτρηση από τα R4 criteria. Acceptance ανά πακέτο: source diff, preserved bindings/handlers, exact Windows CI and relevant real-data UI tests; τελικό release μόνο μετά από αποδοχή χρήστη, corpus/rights gates και απομονωμένο installer.
+
+Machine-readable: [TASKS-CHATGPT.json](TASKS-CHATGPT.json).
