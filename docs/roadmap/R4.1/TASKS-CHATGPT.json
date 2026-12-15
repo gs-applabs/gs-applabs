@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "346a4630071534c9b1eddf772aa4d13cf515af07",
+      "head": "8095b3a5f4cb63b1a5752bd1af7278e9ad750c76",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -195,7 +195,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "5e5f003ff7e82a32e394a29313ee17a268170de0",
+      "head": "9affc0164848e4a3c8c8c22b8bee1c67206b9f55",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -422,9 +422,9 @@
         "GS App Labs animated vector icons: semantic hover/focus/click motion, layered active-window animated brand, Windows reduced-motion and high-contrast respect; all remaining controls and Windows QA required"
       ],
       "closureEvidence": {
-        "implementation": "64 XAML motion attachments, reusable geometry/templates, semantic motion, secondary menu/dialog helper, persisted reduced-motion option",
+        "implementation": "64 XAML motion attachments, reusable geometry/templates, semantic motion, secondary menu/dialog helper, persisted reduced-motion option; Semantic animated glyphs and accessible captions for the newly added historical lexicon, manuscript and map dialogs; parallel HELLENIKA visual closure b2abf49 added keyboard-resizable panels and visible focus before this pass.",
         "remaining": "Windows runtime and review of remaining specialized dialog controls",
-        "sourceCheck": "checked committed files; CI pending"
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     },
     {
@@ -478,9 +478,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK multiword metadata search includes genre; series filter from details; Cover failures preserve catalogue entries",
+        "implementation": "PGK multiword metadata search includes genre; series filter from details; Cover failures preserve catalogue entries; Parallel HELLENIKA b2abf49 adds keyboard-resizable library and reading panels; actual visual/virtualization acceptance remains.",
         "remaining": "Real corpus visual/virtualization measurement",
-        "sourceCheck": "Commit fetched; Windows CI queued, not certified"
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     },
     {
@@ -562,9 +562,9 @@
       "verified": false,
       "scope": "HELLENIKA",
       "closureEvidence": {
-        "implementation": "HELLENIKA copy section citation with actual local IDs and keyboard concordance navigation; Glossary search includes meanings and ranks exact terms; source credits appended to citations; isolated manuscript extraction folder; 40 introductory glossary terms and keyboard concordance; HELLENIKA concordance counts, accessible result status, unique live reference validation and actual reader navigation; HELLENIKA concordance now counts every occurrence and matching section even beyond display limit, asynchronous cancellation on replacement/close, regression test; historical sourced lexicon and manuscript workflow still incomplete.; HELLENIKA explicit user-triggered external scholarly dictionary access via Perseus/Scaife ATLAS; offline introductory glossary remains. Full offline historical lexicon and verified manuscript page index still missing.",
-        "remaining": "Sourced lexicon and manuscript navigation; native concordance acceptance",
-        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
+        "implementation": "HELLENIKA copy section citation with actual local IDs and keyboard concordance navigation; Glossary search includes meanings and ranks exact terms; source credits appended to citations; isolated manuscript extraction folder; 40 introductory glossary terms and keyboard concordance; HELLENIKA concordance counts, accessible result status, unique live reference validation and actual reader navigation; HELLENIKA concordance now counts every occurrence and matching section even beyond display limit, asynchronous cancellation on replacement/close, regression test; historical sourced lexicon and manuscript workflow still incomplete.; HELLENIKA explicit user-triggered external scholarly dictionary access via Perseus/Scaife ATLAS; offline introductory glossary remains. Full offline historical lexicon and verified manuscript page index still missing.; Offline LSJ workflow: explicit download/import of pinned Perseus XML, exact byte-size/Git blob validation, bounded TEI query and results, cancellation, attribution and preview storage (be9a465,1d09a29). Manuscripts: pinned PdfPig 0.1.16, true page count, cancellable embedded-text search, textless/unreadable reporting, original-page navigation with Edge/fallback, exact SHA-256 citations and verified content (bc8bf78,9e00415,b17d19f,e5e3380). No OCR or fabricated manuscript references.",
+        "remaining": "Actual pinned LSJ file installation and TEI completeness/format, real PDF extraction/navigation and dependency/build acceptance; lexicon/manual page OCR not implemented, page image opening relies on PDF viewer; no claim of full lexical corpus coverage.",
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     },
     {
@@ -576,9 +576,9 @@
       "verified": false,
       "scope": "PGK",
       "closureEvidence": {
-        "implementation": "PGK persistent local dated reading journal with add/delete/open; PGK series drill-down and fixture journal persistence assertion; PGK actual series counts and genre/series browser; PGK journal multiword search, current-work filter, edit preserving entry ID/time, unique-work opening and filter fixture; PGK catalogue explorer now groups by six dimensions including original language, plot decade and author, with independent work filter and counts. Sourced literary movements still incomplete.; PGK sourced movement and literary-tradition browser with 7 initial author associations, exact normalized aliases, unknown status, source display and regression checks (5e5f003). Full catalogue classification remains incomplete.",
-        "remaining": "Sourced movement classification and native journal tests",
-        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
+        "implementation": "PGK persistent local dated reading journal with add/delete/open; PGK series drill-down and fixture journal persistence assertion; PGK actual series counts and genre/series browser; PGK journal multiword search, current-work filter, edit preserving entry ID/time, unique-work opening and filter fixture; PGK catalogue explorer now groups by six dimensions including original language, plot decade and author, with independent work filter and counts. Sourced literary movements still incomplete.; PGK sourced movement and literary-tradition browser with 7 initial author associations, exact normalized aliases, unknown status, source display and regression checks (5e5f003). Full catalogue classification remains incomplete.; PGK context browser now covers 12 starter author records, including Kafka/Doyle/Leblanc/Chesterton/Wells; dynamic categories, separates genres from literary movements; sourced geographical browser and per-author works. Actual catalogue coverage still incomplete.",
+        "remaining": "Full sourced author/work classification and alias reconciliation across real catalogue; native journal and context UI acceptance.",
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     },
     {
@@ -590,9 +590,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.; HELLENIKA searchable geographic author index of six sourced place associations across three authors, with coverage and catalogue navigation (346a463). PGK sourced literary tradition grouping; geographical atlas map and broader validated geographic records remain incomplete. PGK chronology/explorer previous CI passed.",
-        "remaining": "Sourced geographic atlas and historical validation",
-        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
+        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.; HELLENIKA searchable geographic author index of six sourced place associations across three authors, with coverage and catalogue navigation (346a463). PGK sourced literary tradition grouping; geographical atlas map and broader validated geographic records remain incomplete. PGK chronology/explorer previous CI passed.; Both native atlas controls with selectable grouped pins, offline embedded Natural Earth 1:50m physical land polygons (1421 polygons, 31807 vertices after simplification), explicit source links, approximate modern coordinates and actual unknown coverage. HELLENIKA six initial place associations, PGK twelve initial author birthplace entries. Real-corpus data extension still needed, not certification only.",
+        "remaining": "Extend sourced geographic metadata beyond initial six HELLENIKA associations and 12 PGK authors, validate actual catalogue matches and coordinates, native map/visual acceptance.",
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     },
     {
@@ -618,9 +618,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12; PGK shares source decoding only for exact path and language, retaining each work's ranking; Both apps close cache read stream before touching eviction timestamp; regression tests set old timestamp then check recency. PGK bounded trigram query planning.",
+        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12; PGK shares source decoding only for exact path and language, retaining each work's ranking; Both apps close cache read stream before touching eviction timestamp; regression tests set old timestamp then check recency. PGK bounded trigram query planning.; Both persistent cache eviction restricts removal to owned SHA-256 digest-named non-reparse-point files; no new runtime benchmarks.",
         "remaining": "Real-corpus performance and incremental update measurements; Native CI and real corpus performance measurement.",
-        "sourceCheck": "HELLENIKA fbf002c / PGK 644e4a3, CI queued."
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     },
     {
@@ -632,9 +632,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.; New geographic and movement browser filters, keyboard navigation and source display. Full accessibility review remains.",
+        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.; New geographic and movement browser filters, keyboard navigation and source display. Full accessibility review remains.; New specialist dialog controls carry accessible names, keyboard navigation, cancellation/progress and source labels; atlas selection preserves focus. No native screen reader or contrast certification yet.",
         "remaining": "Full keyboard, speech, screen reader and contrast review",
-        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     },
     {
@@ -660,9 +660,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.; PGK 49542263480 success on d896ef9; HELLENIKA 49542387503 60/60 unit tests passed, native layout failure; new exact heads pending.",
-        "remaining": "Native tests, real-corpus visual acceptance, no release authorization",
-        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
+        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.; PGK 49542263480 success on d896ef9; HELLENIKA 49542387503 60/60 unit tests passed, native layout failure; new exact heads pending.; Functional-development-first pass; no manual CI/test/certification started. All new commits use [skip ci]; prior/parallel CI status not assessed in this pass. Updated Greek guides in both apps.",
+        "remaining": "Functional metadata coverage and remaining specialist control review; final Windows and real corpus acceptance, no release authorization.",
+        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
       }
     }
   ],
@@ -673,9 +673,10 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "non-intro-closure-07",
+    "pass": "non-intro-closure-08",
     "date": "2026-12-15",
-    "runs": [
+    "runs": [],
+    "priorRuns": [
       [
         {
           "id": 49546123530,
@@ -697,8 +698,12 @@
         }
       ]
     ],
-    "remaining": "20/20 partial, 0% formally certified; new native layout correction pending, full geographic atlas and metadata coverage, offline lexicon and manuscript navigation remain implementation gaps. User target: functional closure before certification. Intro excluded.",
-    "previousPass": "non-intro-closure-06"
+    "remaining": "20/20 partial, 0% formally certified; no new tests initiated per user instruction. Geographic and literary classification full catalogue data, offline lexicon actual dataset acceptance, specialized controls, real-corpus performance and final integration remain. Intros excluded.",
+    "previousPass": "non-intro-closure-07",
+    "sourceHeads": [
+      "8095b3a5f4cb63b1a5752bd1af7278e9ad750c76",
+      "9affc0164848e4a3c8c8c22b8bee1c67206b9f55"
+    ]
   },
   "readinessEstimate": {
     "date": "2026-12-15",
@@ -803,7 +808,7 @@
       {
         "id": "R41-LIB-13",
         "weight": 5,
-        "HELLENIKA": 50,
+        "HELLENIKA": 75,
         "PGK": null,
         "certifiedHELLENIKA": 0,
         "certifiedPGK": null
@@ -819,8 +824,8 @@
       {
         "id": "R41-LIB-15",
         "weight": 4,
-        "HELLENIKA": 50,
-        "PGK": 50,
+        "HELLENIKA": 75,
+        "PGK": 75,
         "certifiedHELLENIKA": 0,
         "certifiedPGK": 0
       },
@@ -868,18 +873,18 @@
     ],
     "aggregate": {
       "HELLENIKA": {
-        "weightedEstimate": 77,
+        "weightedEstimate": 80,
         "weight": 92,
         "certified": 0
       },
       "PGK": {
-        "weightedEstimate": 82,
+        "weightedEstimate": 83,
         "weight": 92,
         "certified": 0
       }
     },
-    "roadmapNonIntroComparableEstimate": 79,
-    "note": "Closure 07: newly implemented sourced starter datasets and margin correction are not scored as closure of remaining full requirements; prior estimates preserved. PGK latest completed predecessor CI green."
+    "roadmapNonIntroComparableEstimate": 81,
+    "note": "Closure 08: source implementation of offline LSJ, manuscript index and native atlas moves LIB-13/15 from 50 to 75 (core code present; dataset/compatibility gaps remain). Other estimates preserved; no certification initiated."
   },
   "codeFirstReconciliation": {
     "revision": "R41-CODE-FIRST-01",
