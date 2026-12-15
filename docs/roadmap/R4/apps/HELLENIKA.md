@@ -106,3 +106,9 @@ Full criterion evidence, history, next actions and route: [TASKS.json](../TASKS.
 
 - Target 250 catalogue sections/session; actual 150 new comparisons (99 Agamemnon, 51 Suppliants), 4 EL + 61 EN staged corrections, one revised two-paragraph synopsis. Source commits `6f8f964fbb4ed5e0760a71b5d6dcf8292905d4a8`, `a78463f96a84d0cb9d2c8760d894bdb0d57152e0`.
 - Aeschylus: 575/631 comparisons (91.13%), 9/10 works and 9/10 revised synopses; translation coverage remains 631/631 both languages. Remaining 56 Suppliants catalogue records, final synopsis review and independent editorial certification. No new graphics or publication certification. 250 target not met; no fabricated completion.
+
+### HELLENIKA — AES15 (2026-12-15)
+
+- Aeschylus first-pass textual comparison complete: 631/631 catalogue records, 10/10 works, 10/10 revised two-paragraph synopses, 631/631 draft translations in each language; 15/20 numbered passes. New 56 Suppliants comparisons, 3 EL and 19 EN staged revisions; commit `b3a032408c59bf3d6e8da08e14dfcf439b728aee`. Independent editorial review, correction integration verification and A5 certification remain open; no new graphics.
+- Offline CI 49477438120 failed at checkpoint/index mismatch (P860 vs P861); exact indexed blob and sums verified, checkpoint reconciled to 10,733 EL delta sections and 636,062 words, no new translation count. Canonical export expanded to Sophocles, Theocritus and Teles, commit `fe8f3f690ac3ec132a172e685630c96bdd62f6fa`. AES14B WPF/snapshot succeeded. New CI pending.
+- Sophocles baseline author registry: 506/506 EL, 309/506 EN, 197 missing EN; 10 works and 10 existing synopses. Await actual canonical exports before claiming new translations or comparisons. Actual session output 56/250; remaining target 194 not credited.
