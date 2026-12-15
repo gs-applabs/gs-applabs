@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "fa725419e54757f10096d1680e9e2d5151a9fa93",
+      "head": "59f2b6834dcf9cd26d14e4e27038ac1857ef4ee4",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -195,7 +195,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "4519c9802a6c9f78202c0df436a122f2578277b5",
+      "head": "5b0068250921b6ca7f2fc9f18b760de7b16e02b9",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -422,9 +422,9 @@
         "GS App Labs animated vector icons: semantic hover/focus/click motion, layered active-window animated brand, Windows reduced-motion and high-contrast respect; all remaining controls and Windows QA required"
       ],
       "closureEvidence": {
-        "implementation": "64 XAML motion attachments, reusable geometry/templates, semantic motion, secondary menu/dialog helper, persisted reduced-motion option; Semantic animated glyphs and accessible captions for the newly added historical lexicon, manuscript and map dialogs; parallel HELLENIKA visual closure b2abf49 added keyboard-resizable panels and visible focus before this pass.",
+        "implementation": "64 XAML motion attachments, reusable geometry/templates, semantic motion, secondary menu/dialog helper, persisted reduced-motion option; Semantic animated glyphs and accessible captions for the newly added historical lexicon, manuscript and map dialogs; parallel HELLENIKA visual closure b2abf49 added keyboard-resizable panels and visible focus before this pass.; HELLENIKA atlas author button now uses animated semantic icon and named list; PGK literary context selection gates open button.",
         "remaining": "Windows runtime and review of remaining specialized dialog controls",
-        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
+        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
       }
     },
     {
@@ -506,9 +506,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus layout candidate preserves reader controls and original smoke threshold.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK native reader smoke passed on 5bb33c7; HELLENIKA tool-row geometry correction is pending CI.; HELLENIKA compact reader frame spacing candidate after measured 174px failure; PGK 49542263480 passed. Both readers implement bounded section-number jump by Ctrl+G and clickable position indicator; PGK tracks illustration, separator and note anchors and the last section at scroll boundary.",
+        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus layout candidate preserves reader controls and original smoke threshold.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK native reader smoke passed on 5bb33c7; HELLENIKA tool-row geometry correction is pending CI.; HELLENIKA compact reader frame spacing candidate after measured 174px failure; PGK 49542263480 passed. Both readers implement bounded section-number jump by Ctrl+G and clickable position indicator; PGK tracks illustration, separator and note anchors and the last section at scroll boundary.; PGK rejects ambiguous work/section IDs before navigation, and only restores a unique section ID; HELLENIKA stops old spoken passage on reader text change.",
         "remaining": "Actual Windows execution; resume/pagination and focus acceptance; Native verification and real corpus acceptance.",
-        "sourceCheck": "Reader-first pass 01: source commits and readback only; runtime unverified."
+        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
       }
     },
     {
@@ -548,9 +548,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK explicit local JSON snapshot to new file outside active profile; HELLENIKA already provides export; PGK journal sanitization and explicit failed-save feedback; Both apps additive snapshot recovery with conflict preservation; xUnit/native fixture assertions; PGK live highlight count; Stable search navigation by section reference; previously added additive snapshot recovery remains; PGK search navigation uses stable block ID, rejects missing references; additive snapshot recovery remains; HELLENIKA snapshot import validates same bounded byte buffer and rejects duplicate JSON keys; PGK read-only reference audit for missing/duplicate IDs, changed hashes and unreadable works, null annotation filtering and duplicate snapshot assertion; HELLENIKA read-only audit of missing/duplicate work/section IDs, changed highlight fingerprints, unreadable works, cancellable worker; profile-byte-preservation fixture. PGK audit moved off UI thread with cancellation and duplicate-work detection; PGK synthetic reader and native integration tests succeeded on 5bb33c7, real-profile validation remains. PGK updates stable reading position on viewport movement and includes illustrated blocks.",
+        "implementation": "PGK explicit local JSON snapshot to new file outside active profile; HELLENIKA already provides export; PGK journal sanitization and explicit failed-save feedback; Both apps additive snapshot recovery with conflict preservation; xUnit/native fixture assertions; PGK live highlight count; Stable search navigation by section reference; previously added additive snapshot recovery remains; PGK search navigation uses stable block ID, rejects missing references; additive snapshot recovery remains; HELLENIKA snapshot import validates same bounded byte buffer and rejects duplicate JSON keys; PGK read-only reference audit for missing/duplicate IDs, changed hashes and unreadable works, null annotation filtering and duplicate snapshot assertion; HELLENIKA read-only audit of missing/duplicate work/section IDs, changed highlight fingerprints, unreadable works, cancellable worker; profile-byte-preservation fixture. PGK audit moved off UI thread with cancellation and duplicate-work detection; PGK synthetic reader and native integration tests succeeded on 5bb33c7, real-profile validation remains. PGK updates stable reading position on viewport movement and includes illustrated blocks.; PGK saved-position resolution refuses duplicate block identifiers; no profile migration or reassignment.",
         "remaining": "Native recovery and audit tests; manual reconciliation of ambiguous identifiers; no automatic reassignment",
-        "sourceCheck": "Reader-first pass 01: source commits and readback only; runtime unverified."
+        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
       }
     },
     {
@@ -590,9 +590,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.; HELLENIKA searchable geographic author index of six sourced place associations across three authors, with coverage and catalogue navigation (346a463). PGK sourced literary tradition grouping; geographical atlas map and broader validated geographic records remain incomplete. PGK chronology/explorer previous CI passed.; Both native atlas controls with selectable grouped pins, offline embedded Natural Earth 1:50m physical land polygons (1421 polygons, 31807 vertices after simplification), explicit source links, approximate modern coordinates and actual unknown coverage. HELLENIKA six initial place associations, PGK twelve initial author birthplace entries. Real-corpus data extension still needed, not certification only.",
+        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.; HELLENIKA searchable geographic author index of six sourced place associations across three authors, with coverage and catalogue navigation (346a463). PGK sourced literary tradition grouping; geographical atlas map and broader validated geographic records remain incomplete. PGK chronology/explorer previous CI passed.; Both native atlas controls with selectable grouped pins, offline embedded Natural Earth 1:50m physical land polygons (1421 polygons, 31807 vertices after simplification), explicit source links, approximate modern coordinates and actual unknown coverage. HELLENIKA six initial place associations, PGK twelve initial author birthplace entries. Real-corpus data extension still needed, not certification only.; HELLENIKA geographic lookup refuses nonunique author IDs; PGK atlas source has accessible name and Dickinson birthplace citation points to the museum. Catalogue coverage remains incomplete.",
         "remaining": "Extend sourced geographic metadata beyond initial six HELLENIKA associations and 12 PGK authors, validate actual catalogue matches and coordinates, native map/visual acceptance.",
-        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
+        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
       }
     },
     {
@@ -632,9 +632,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.; New geographic and movement browser filters, keyboard navigation and source display. Full accessibility review remains.; New specialist dialog controls carry accessible names, keyboard navigation, cancellation/progress and source labels; atlas selection preserves focus. No native screen reader or contrast certification yet. Both readers add accessible named position controls, keyboard accelerators and validation feedback.",
+        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.; New geographic and movement browser filters, keyboard navigation and source display. Full accessibility review remains.; New specialist dialog controls carry accessible names, keyboard navigation, cancellation/progress and source labels; atlas selection preserves focus. No native screen reader or contrast certification yet. Both readers add accessible named position controls, keyboard accelerators and validation feedback.; Named HELLENIKA atlas and PGK context lists, selection-dependent controls and HELLENIKA speech stop on passage change.",
         "remaining": "Full keyboard, speech, screen reader and contrast review",
-        "sourceCheck": "Reader-first pass 01: source commits and readback only; runtime unverified."
+        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
       }
     },
     {
@@ -660,9 +660,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.; PGK 49542263480 success on d896ef9; HELLENIKA 49542387503 60/60 unit tests passed, native layout failure; new exact heads pending.; Functional-development-first pass; no manual CI/test/certification started. All new commits use [skip ci]; prior/parallel CI status not assessed in this pass. Updated Greek guides in both apps.",
+        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.; PGK 49542263480 success on d896ef9; HELLENIKA 49542387503 60/60 unit tests passed, native layout failure; new exact heads pending.; Functional-development-first pass; no manual CI/test/certification started. All new commits use [skip ci]; prior/parallel CI status not assessed in this pass. Updated Greek guides in both apps.; Source-only reader safety/accessibility pass committed on both isolated branches; no manual CI or certification started.",
         "remaining": "Functional metadata coverage and remaining specialist control review; final Windows and real corpus acceptance, no release authorization.",
-        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
+        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
       }
     }
   ],
@@ -673,7 +673,7 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "reader-first-01",
+    "pass": "reader-first-02",
     "date": "2026-12-15",
     "runs": [],
     "priorRuns": [
@@ -698,11 +698,11 @@
         }
       ]
     ],
-    "remaining": "Reader runtime and corpus acceptance pending; no new tests initiated. Original manuscript PDF payload still pending in Chronikologio; no source PDF bytes in inspected HELLENIKA branch tree.",
-    "previousPass": "reader-scope-transfer",
+    "remaining": "Full sourced catalogue coverage, specialist controls, latest-head integration and native acceptance remain; no certification promoted. Intro excluded; no new tests initiated.",
+    "previousPass": "reader-first-01",
     "sourceHeads": [
-      "fa725419e54757f10096d1680e9e2d5151a9fa93",
-      "4519c9802a6c9f78202c0df436a122f2578277b5"
+      "59f2b6834dcf9cd26d14e4e27038ac1857ef4ee4",
+      "5b0068250921b6ca7f2fc9f18b760de7b16e02b9"
     ]
   },
   "readinessEstimate": {
