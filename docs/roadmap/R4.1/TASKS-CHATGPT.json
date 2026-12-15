@@ -171,7 +171,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "644e4a3dfce5e36c9fedd0d3d4a968b8c88b68fa",
+      "head": "5bb33c74311abdc6d09f925273aa0432a48ae985",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -324,6 +324,14 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49538795163",
           "head": "862d68c58a5bea74127a3e517dc643dfedb058fd"
+        },
+        {
+          "id": 49539191574,
+          "name": "PGK WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49539191574",
+          "head": "5bb33c74311abdc6d09f925273aa0432a48ae985"
         }
       ],
       "motionXamlAttachments": 30,
@@ -402,9 +410,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Wide/compact adaptive headers, wrapped PGK reader controls, adaptive library and TOC, added runtime chrome assertions; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained",
-        "remaining": "Windows smoke result, actual DPI/size screenshot and real-data layout acceptance",
-        "sourceCheck": "862d68c committed; latest native acceptance pending"
+        "implementation": "Wide/compact adaptive headers, wrapped PGK reader controls, adaptive library and TOC, added runtime chrome assertions; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus header padding reduced, preview/export captions become icon-only with accessible names and tooltips, search and mode controls narrowed; full controls restored outside compact focus.",
+        "remaining": "Windows smoke result, actual DPI/size screenshot and real-data layout acceptance; Native confirmation of unchanged 150px reader height and visual acceptance.",
+        "sourceCheck": "PGK 5bb33c7, run 49539191574 queued."
       }
     },
     {
@@ -458,9 +466,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained",
-        "remaining": "Actual Windows execution; resume/pagination and focus acceptance",
-        "sourceCheck": "862d68c committed; latest native acceptance pending"
+        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus layout candidate preserves reader controls and original smoke threshold.",
+        "remaining": "Actual Windows execution; resume/pagination and focus acceptance; Native verification and real corpus acceptance.",
+        "sourceCheck": "PGK 5bb33c7, CI queued."
       }
     },
     {
@@ -472,9 +480,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK accessible aligned block labels; existing pair/triple modes retained; HELLENIKA triple pane width/height assertions at minimum window size; PGK paired/triple layout assertions for available modes at compact focused size; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained",
-        "remaining": "Native test execution and visual acceptance; no multi-DPI certification",
-        "sourceCheck": "862d68c committed; latest native acceptance pending"
+        "implementation": "PGK accessible aligned block labels; existing pair/triple modes retained; HELLENIKA triple pane width/height assertions at minimum window size; PGK paired/triple layout assertions for available modes at compact focused size; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact viewport candidate without altering paired/triple modes or geometry thresholds.",
+        "remaining": "Native test execution and visual acceptance; no multi-DPI certification; Native paired/triple layout verification.",
+        "sourceCheck": "PGK 5bb33c7, CI queued."
       }
     },
     {
@@ -486,9 +494,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache; Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions; Both apps rank entire eligible corpus with bounded top 300 and total matches, whole-word/title/author/heading signals; PGK persistent per-work trigram postings with exact verification and fallback for short, supplementary-Unicode and oversized cases; independent repository fork, progress and skipped-work count; HELLENIKA Greek CompareInfo retained; regression assertions added; HELLENIKA explicit whole-token mode with persistent Greek CompareInfo sort-key inverted postings, collation revision key, exact token verification and bounded fallback; ordinary substring mode preserved; Explicit alias for HELLENIKA Services.TextSearch resolves four observed CS0104 compile diagnostics; PGK groups exact path and source-language for reuse of decoding, ranks every catalogue identity and reports per-work counts, added shared-path/language regression assertion; HELLENIKA validates unique work and section refs against current book before changing reader selection",
-        "remaining": "Native CI, real-corpus latency/relevance and completeness; HELLENIKA ordinary substring scan",
-        "sourceCheck": "PGK 0bd8952 / HELLENIKA f7632f9 committed; latest CI queued"
+        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache; Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions; Both apps rank entire eligible corpus with bounded top 300 and total matches, whole-word/title/author/heading signals; PGK persistent per-work trigram postings with exact verification and fallback for short, supplementary-Unicode and oversized cases; independent repository fork, progress and skipped-work count; HELLENIKA Greek CompareInfo retained; regression assertions added; HELLENIKA explicit whole-token mode with persistent Greek CompareInfo sort-key inverted postings, collation revision key, exact token verification and bounded fallback; ordinary substring mode preserved; Explicit alias for HELLENIKA Services.TextSearch resolves four observed CS0104 compile diagnostics; PGK groups exact path and source-language for reuse of decoding, ranks every catalogue identity and reports per-work counts, added shared-path/language regression assertion; HELLENIKA validates unique work and section refs against current book before changing reader selection; PGK deduplicates trigram query planning, bounded to 64 distinct grams and first 4096 positions, with full exact verification; regression for long pasted text.",
+        "remaining": "Native CI, real-corpus latency/relevance and completeness; HELLENIKA ordinary substring scan; Native CI and real corpus relevance/latency.",
+        "sourceCheck": "PGK d49ff93 / 644e4a3, CI queued."
       }
     },
     {
@@ -570,9 +578,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12; PGK shares source decoding only for exact path and language, retaining each work's ranking",
-        "remaining": "Real-corpus performance and incremental update measurements",
-        "sourceCheck": "Latest source committed; Windows CI queued"
+        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12; PGK shares source decoding only for exact path and language, retaining each work's ranking; Both apps close cache read stream before touching eviction timestamp; regression tests set old timestamp then check recency. PGK bounded trigram query planning.",
+        "remaining": "Real-corpus performance and incremental update measurements; Native CI and real corpus performance measurement.",
+        "sourceCheck": "HELLENIKA fbf002c / PGK 644e4a3, CI queued."
       }
     },
     {
@@ -625,7 +633,7 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "non-intro-closure-03",
+    "pass": "non-intro-closure-04",
     "date": "2026-12-15",
     "runs": [
       [
@@ -636,44 +644,20 @@
           "conclusion": null,
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49539000733",
           "head": "fbf002cc97818f940eaafe972a0fe42e3a4818bf"
-        },
-        {
-          "id": 49538892758,
-          "name": "Hellenika WPF .NET 11 Windows CI",
-          "status": "queued",
-          "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49538892758",
-          "head": "38e69e9b06496e3e669c6925d135324ee5b36b44"
         }
       ],
       [
         {
-          "id": 49539052521,
+          "id": 49539191574,
           "name": "PGK WPF .NET 11 Windows CI",
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49539052521",
-          "head": "644e4a3dfce5e36c9fedd0d3d4a968b8c88b68fa"
-        },
-        {
-          "id": 49538965355,
-          "name": "PGK WPF .NET 11 Windows CI",
-          "status": "queued",
-          "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49538965355",
-          "head": "c08394c34443ef493672cfd4a0694ca610313c70"
-        },
-        {
-          "id": 49538795163,
-          "name": "PGK WPF .NET 11 Windows CI",
-          "status": "queued",
-          "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49538795163",
-          "head": "862d68c58a5bea74127a3e517dc643dfedb058fd"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49539191574",
+          "head": "5bb33c74311abdc6d09f925273aa0432a48ae985"
         }
       ]
     ],
-    "remaining": "20/20 partial, 0% certified; prior 58/59 tests; PGK geometry candidate and journal not yet verified. No intro production; CI metadata pins only. Concurrent LIB-17 descendants preserved; no certification attributed.",
-    "previousPass": "non-intro-closure-02"
+    "remaining": "20/20 partial, 0% certified. Earlier PGK compact reader 143px failed; latest layout candidate queued. HELLENIKA previous 58/59 passed, action pin fix recorded in closure 03, latest CI queued. Intro excluded.",
+    "previousPass": "non-intro-closure-03"
   }
 }
