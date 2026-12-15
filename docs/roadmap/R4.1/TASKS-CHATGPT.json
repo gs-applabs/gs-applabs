@@ -5,14 +5,14 @@
   "owner": "ChatGPT",
   "claudeAssigned": false,
   "targetVersion": "1.5.0",
-  "developmentVersion": "1.5.0-alpha.3",
+  "developmentVersion": "1.5.0-alpha.4",
   "apps": [
     {
       "repository": "gs-applabs/HELLENIKA",
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "86919fd3a32ed8811e463d6edcd3fdec650ad7f9",
+      "head": "74ec6875a8612706a32bcd912185ef3388f1549e",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -25,15 +25,17 @@
         256
       ],
       "windowsCI": "not-run",
-      "animatedCommandIcons": 22,
-      "animatedBrandMarks": 1
+      "animatedCommandIcons": 25,
+      "animatedBrandMarks": 1,
+      "themeCount": 10,
+      "newThemes": 3
     },
     {
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "2233a1517e632deab14e22d0add78cb629a7c250",
+      "head": "d41ba399114a873f05afbd2e255950d68723dcfe",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -47,7 +49,9 @@
       ],
       "windowsCI": "not-run",
       "animatedCommandIcons": 23,
-      "animatedBrandMarks": 1
+      "animatedBrandMarks": 1,
+      "themeCount": 9,
+      "newThemes": 3
     }
   ],
   "tasks": [
@@ -86,7 +90,7 @@
       "title": "Themes, palettes, typography and reader-specific appearance",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
       "scope": "both"
     },
@@ -95,7 +99,7 @@
       "title": "Main window and navigation, DPI and responsive layouts",
       "weight": 5,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
       "scope": "both"
     },
@@ -221,7 +225,7 @@
       "title": "Installer, intro, updater, isolated preview profile and release identity",
       "weight": 3,
       "owner": "ChatGPT",
-      "status": "planned",
+      "status": "partial",
       "verified": false,
       "scope": "both"
     },
@@ -237,16 +241,20 @@
   ],
   "certifiedWeight": 0,
   "completedWeight": 0,
-  "partialTasks": 3,
-  "plannedTasks": 17,
+  "partialTasks": 6,
+  "plannedTasks": 14,
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "03-motion",
+    "pass": "04-05",
     "date": "2026-12-15",
-    "animatedCommandIcons": 45,
-    "animatedBrandMarks": 2,
+    "newThemes": 6,
+    "pgkNewPaletteMinimumCheckedContrast": 6.189,
+    "header": "two-row search/actions",
+    "pgkLocalThemePreview": true,
+    "hellenikaAdditionalAnimatedTemplates": 3,
+    "hellenikaRoamingPreviewProfile": true,
     "windowsCI": "not-run",
-    "remaining": "dynamic dialog/other controls, runtime verification, brand approval, isolated profile/installer; no certified credit"
+    "remaining": "Windows acceptance, complete application redesign, other profile paths and installer/updater isolation, upstream reconciliation"
   }
 }
