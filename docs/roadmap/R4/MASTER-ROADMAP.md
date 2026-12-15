@@ -232,3 +232,8 @@ Branch `feature/gearwin-7.3-ux-quick-wins` · `207e5bc712f1bc08f5c0a1529713972c0
 Historical [focused job](https://github.com/gs-applabs/GearWin/actions/runs/49267863555/job/151578190132) lacked IPv4 and IPv6 registry evidence for one of three adapters. [Windows 2022 sweep](https://github.com/gs-applabs/GearWin/actions/runs/49267863555/job/151578190822) found zero eligible UWP entries from 32, zero distinct binding errors. Windows 2025 matrix passed for that earlier run only. Separate Claude branch 752726b has additional DNS diagnostics. No bulk merge, protected mutation change or weakened check. Reconcile functional changes and run exact Windows acceptance before release.
 
 GearWin 8/18 verified (44.44%), 9/18 including implementation (50.00%). R4 112/312 verified (35.90%), 125/312 including implementation (40.06%). No new acceptance credit.
+
+
+### 15/12/2026 — PGK E003 S36 recovered-source editing
+
+Completed [015](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/7a368ba1e4fece5dfd23a2c7fa983f460d2fb7eb) and [016](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/6c47d9744e16ea9708376e319552b70f0fa54857): 150 reviews, 74 corrections, exact recovered source hashes, no ledger overlap. S29–36 675/328; 1200 unique historical evidence IDs (229+1031−60) of 1900 Barre historical rows (63.16%), zero canonical credits. S35 CI passed, S36 CI pending. Full R260 still unavailable. No change to 8.03% snapshot review, 100% draft target, PGK 14.29% operational acceptance, global 35.90% verified /40.06% including implementation. [Full evidence](apps/Pagkosmia-Logotechnia.md).
