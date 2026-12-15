@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-15",
+  "repositories": [
+    {
+      "repository": "gs-applabs/HELLENIKA",
+      "branches": [
+        "artwork/active-authors-a5-20261215",
+        "chatgpt/app-1.5-uiux",
+        "ci/editorial-audit-timeout",
+        "codex/installer-integrity-qa",
+        "fix/data-pins-and-action-shas",
+        "fix/data-safety-reader-layout",
+        "fix/gearwin-release-updater",
+        "fix/smoke-time-limit",
+        "integration/opsis-wpf061-net11",
+        "main",
+        "translation/antiphon-stepmother",
+        "translation/thucydides-open-seven"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; not source or certification audit"
+    },
+    {
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branches": [
+        "archive/reconstructed-r260",
+        "chatgpt/app-1.5-uiux",
+        "claude/intro-mp4",
+        "fix/gearwin-release-updater",
+        "integration/full-public-corpus",
+        "integration/opsis-wpf061-net11",
+        "integration/public-unification-r3-next14",
+        "main",
+        "migration/legacy-branch-tip-history-20261215",
+        "migration/original-product-snapshots-20261215",
+        "migration/reassemble-original-history-20261215",
+        "migration/remaining-original-artifacts-20261215"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; not source or certification audit"
+    },
+    {
+      "repository": "gs-applabs/Pagkosmia-Logotechnia",
+      "branches": [
+        "backup/2026-11-30-pre-P001-I",
+        "corpus/r376-813-recovered-9c7778a",
+        "fix/corpus-materialization-diagnostic",
+        "fix/gearwin-release-updater",
+        "integration/opsis-wpf061-net11",
+        "main",
+        "pgk-cover-review-aiguille",
+        "pgk-illustration-pass35",
+        "transfer/r376-replay-inputs-5a1c350",
+        "translations/staging-r169-r170"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; not source or certification audit"
+    },
+    {
+      "repository": "gs-applabs/gs-applabs",
+      "branches": [
+        "docs/gearwin-updater-standard",
+        "main"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; not source or certification audit"
+    }
+  ]
+}
