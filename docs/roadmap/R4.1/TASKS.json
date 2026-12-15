@@ -495,7 +495,7 @@
         "GS3-U10.3"
       ],
       "readerRequirements": [],
-      "state": "source-version-parity-implemented; current CI partial",
+      "state": "0.7.0 producer source parity; consumer remediation submitted; final exact candidate CI in progress",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-01",
@@ -512,6 +512,62 @@
           "chronikologioSmoke": "success step",
           "wholeMatrix": "pending",
           "composition": "pending"
+        },
+        "latest": {
+          "source": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
+          "previousVerifiedSource": "1596abc36e18fc0bbe296df9abebb090013308a5",
+          "previousRuns": {
+            "winforms": {
+              "id": 49633121219,
+              "result": "success"
+            },
+            "wpf": {
+              "id": 49633121407,
+              "result": "failure",
+              "producer": "success",
+              "chronikologio": "success",
+              "kombos": "success",
+              "pgk": "success"
+            },
+            "composition": {
+              "id": 49633121080,
+              "result": "failure",
+              "native": "success",
+              "opsis3800Integration": "success",
+              "unifiedGate": "blocked"
+            }
+          },
+          "latestRuns": {
+            "ci": 49636474379,
+            "composition": 49636474289,
+            "wpf": 49636474460,
+            "status": "in_progress at readback"
+          },
+          "consumerFixes": {
+            "HELLENIKA": [
+              "325963ca8c85436e2c11779974e8292985ffaf6f",
+              "24593355a9cbd224ba2a7ffff375a295e813f3bc"
+            ],
+            "GearWin": [
+              "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
+              "f2e26584c0ef2f74f095521fde9ec854359c5617"
+            ],
+            "EnfiaPro": [
+              "df065ae1f682870b42527085eb2e83feb35fbd30"
+            ]
+          },
+          "hellenikaIndependentRun": {
+            "id": 49635025244,
+            "result": "success at 325963ca"
+          },
+          "enfiaCandidateTests": {
+            "run": 49635300645,
+            "passed": 880,
+            "total": 881,
+            "failed": "Compare_DetectsNew_Changed_Deleted",
+            "exactDllHashGate": "passed"
+          },
+          "productionPromotion": false
         }
       },
       "next": "Finish exact candidate CI, preserve frozen ABI, canonical main reconciliation without touching historical delivery, then verified binary promotion and consumer matrices."
@@ -530,9 +586,15 @@
         "GS2-U03.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "candidate integration fixes committed; final exact verification pending",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "commits": [
+          "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
+          "f2e26584c0ef2f74f095521fde9ec854359c5617"
+        ]
+      }
     },
     {
       "id": "Kombos-UI-ADOPTION",
@@ -566,9 +628,14 @@
         "GS2-U05.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "candidate integration fixes committed; final exact verification pending",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "commits": [
+          "df065ae1f682870b42527085eb2e83feb35fbd30"
+        ]
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia-App-UI-ADOPTION",
@@ -806,9 +873,22 @@
         "total": 75,
         "percent": 73.33,
         "passRange": "R135–R143",
-        "newMilestoneCredit": 0
+        "newMilestoneCredit": 0,
+        "latest": {
+          "source": "9256f39f5c22da1eafcdeedfe061baa43e2b96c9",
+          "ledger": "cea790473833279b783713f7882b0a062ae2dcf9",
+          "pass": "R144",
+          "localContractTests": {
+            "passed": 5,
+            "total": 5
+          },
+          "modelInference": false,
+          "fullPipelineExecution": false,
+          "physicalAcceptance": false,
+          "newMilestoneCredit": 0
+        }
       },
-      "next": "Reconcile parallel R134 with candidate, complete actual renderer/optics/AI/scene code and resource bounds, then physical GPU and production visual acceptance. R135–R143 are source candidates, not completed milestones."
+      "next": "Validate R144 full pipeline with reviewed NCNN models; reconcile R134 and complete actual remaining renderer/AI/scene work; physical GPU and visual acceptance last. No milestone closure from contract tests."
     },
     {
       "id": "Opsis-O14",
@@ -2064,10 +2144,16 @@
           "app": "HELLENIKA"
         }
       ],
-      "state": "reconcile-current-source",
+      "state": "candidate integration fixes committed; final exact verification pending",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "evidence": {
+        "commits": [
+          "325963ca8c85436e2c11779974e8292985ffaf6f",
+          "24593355a9cbd224ba2a7ffff375a295e813f3bc"
+        ]
+      }
     },
     {
       "id": "HELLENIKA-BRANDING",
@@ -2201,7 +2287,12 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "evidence": {
+        "fix": "325963ca8c85436e2c11779974e8292985ffaf6f",
+        "independentWindowsRun": 49635025244,
+        "result": "success; not full reader acceptance"
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia-App-READER-LAYOUT",
@@ -9389,5 +9480,84 @@
       "app": "MotionDesk Studio",
       "state": "repository not located; do not assume completion"
     }
-  ]
+  ],
+  "currentExecutionUpdate": {
+    "date": "2026-12-15",
+    "ui": {
+      "source": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
+      "previousVerifiedSource": "1596abc36e18fc0bbe296df9abebb090013308a5",
+      "previousRuns": {
+        "winforms": {
+          "id": 49633121219,
+          "result": "success"
+        },
+        "wpf": {
+          "id": 49633121407,
+          "result": "failure",
+          "producer": "success",
+          "chronikologio": "success",
+          "kombos": "success",
+          "pgk": "success"
+        },
+        "composition": {
+          "id": 49633121080,
+          "result": "failure",
+          "native": "success",
+          "opsis3800Integration": "success",
+          "unifiedGate": "blocked"
+        }
+      },
+      "latestRuns": {
+        "ci": 49636474379,
+        "composition": 49636474289,
+        "wpf": 49636474460,
+        "status": "in_progress at readback"
+      },
+      "consumerFixes": {
+        "HELLENIKA": [
+          "325963ca8c85436e2c11779974e8292985ffaf6f",
+          "24593355a9cbd224ba2a7ffff375a295e813f3bc"
+        ],
+        "GearWin": [
+          "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
+          "f2e26584c0ef2f74f095521fde9ec854359c5617"
+        ],
+        "EnfiaPro": [
+          "df065ae1f682870b42527085eb2e83feb35fbd30"
+        ]
+      },
+      "hellenikaIndependentRun": {
+        "id": 49635025244,
+        "result": "success at 325963ca"
+      },
+      "enfiaCandidateTests": {
+        "run": 49635300645,
+        "passed": 880,
+        "total": 881,
+        "failed": "Compare_DetectsNew_Changed_Deleted",
+        "exactDllHashGate": "passed"
+      },
+      "productionPromotion": false
+    },
+    "cinematic": {
+      "source": "9256f39f5c22da1eafcdeedfe061baa43e2b96c9",
+      "ledger": "cea790473833279b783713f7882b0a062ae2dcf9",
+      "pass": "R144",
+      "localContractTests": {
+        "passed": 5,
+        "total": 5
+      },
+      "modelInference": false,
+      "fullPipelineExecution": false,
+      "physicalAcceptance": false,
+      "newMilestoneCredit": 0
+    },
+    "audit": {
+      "repositories": 16,
+      "branchNames": 539,
+      "selectedExactHeads": 23,
+      "allBranchSourceAuditComplete": false
+    },
+    "certificationCreditAdded": 0
+  }
 }
