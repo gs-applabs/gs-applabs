@@ -7,7 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index.html','showcase.html','support.html']+[p for slug in ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature','enfia','opsis-ui'] for p in (slug+'.html',slug+'/index.html')]
+PAGES = ['index.html','showcase.html','support.html','features.html','features/index.html']+[p for slug in ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature','enfia','opsis-ui'] for p in (slug+'.html',slug+'/index.html')]
 PRODUCTS = ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature']
 errors = []
 def require(condition, message):
@@ -72,7 +72,7 @@ def main():
     require(not list((ROOT/'assets').rglob('*.png')), 'Legacy PNG present in public branding assets')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print('Branding checks passed: 23 website pages, 12 adaptive pairs, 9 application listings, 7 social assets.')
+    print('Branding checks passed: 25 website pages, 12 adaptive pairs, 9 application listings, 7 social assets.')
 
 if __name__ == '__main__':
     main()

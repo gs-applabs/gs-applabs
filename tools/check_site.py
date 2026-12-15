@@ -7,7 +7,7 @@ root=Path(__file__).resolve().parents[1]
 apps={"Opsis","GearWin","OpsisMediaSuite","OpsisNewsCrawler","Kombos","san-shmera"}
 preview_repos={"HELLENIKA","Pagkosmia-Logotechnia-App","EnfiaPro","Opsis.UI-public"}
 products={"crawler":(16,"OpsisNewsCrawler"),"chronikologio":(13,"san-shmera"),"opsis":(14,"Opsis"),"gearwin":(12,"GearWin"),"media":(10,"OpsisMediaSuite"),"kombos":(9,"Kombos"),"hellenika":(11,"HELLENIKA"),"world-literature":(10,"Pagkosmia-Logotechnia-App"),"enfia":(9,"EnfiaPro"),"opsis-ui":(5,"Opsis.UI-public")}
-pages=["index.html","support.html","showcase.html"]+[p for slug in products for p in (slug+".html",slug+"/index.html")]
+pages=["index.html","support.html","showcase.html","features.html","features/index.html"]+[p for slug in products for p in (slug+".html",slug+"/index.html")]
 data=json.loads((root/"release-data.js").read_text().split("=",1)[1].strip().rstrip(";"))
 assert set(data["releases"])==apps
 for repo,r in data["releases"].items():
@@ -74,3 +74,5 @@ for slug,(expected,repo) in products.items():
         if repo in preview_repos: assert 'data-download=' not in html
 assert 'class="development-notice"' in (root/"index.html").read_text(encoding="utf-8")
 print("PASS: 23 pages, nine apps and developer library, 109 bilingual feature groups; public-release allowlist and development labels")
+
+assert "feature-explorer.js" in (root/"features/index.html").read_text(encoding="utf-8")

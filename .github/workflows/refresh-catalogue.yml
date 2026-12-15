@@ -2,7 +2,7 @@ name: GS App Labs site - validate and publish
 on:
   push:
     branches: [main]
-    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/check_site.py', 'tools/browser_test.py', 'tools/refresh_releases.py', '.github/workflows/refresh-catalogue.yml']
+    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/check_site.py', 'tools/package_public_site.py', 'tools/browser_test.py', 'tools/refresh_releases.py', '.github/workflows/refresh-catalogue.yml']
   workflow_dispatch:
   schedule:
     - cron: '21 5 * * 1,4'
@@ -33,6 +33,7 @@ jobs:
           node --check release-data.js
           node --check product-features.js
           node --check product.js
+          node --check feature-explorer.js
           python tools/check_site.py
       - name: Build educational feature videos and images
         run: |
@@ -46,13 +47,15 @@ jobs:
           path: assets/feature-demos/
           if-no-files-found: error
           compression-level: 1
+      - name: Assemble and hash public-only static files
+        run: python tools/package_public_site.py /tmp/gs-public
       - name: Install Chromium browser test
         run: |
           python -m pip install playwright==1.51.0
           python -m playwright install --with-deps chromium
       - name: Verify the actual website on desktop and mobile
         run: |
-          python -m http.server 8765 --bind 127.0.0.1 > /tmp/gs-site.log 2>&1 &
+          python -m http.server 8765 --bind 127.0.0.1 --directory /tmp/gs-public > /tmp/gs-site.log 2>&1 &
           python tools/browser_test.py
       - uses: actions/upload-artifact@v4
         if: always()
@@ -60,12 +63,6 @@ jobs:
           name: website-previews
           path: /tmp/gs-website-previews/*.png
           if-no-files-found: warn
-      - name: Assemble public-only static files
-        run: |
-          mkdir -p /tmp/gs-public
-          cp *.html site.css product.css catalog.js release-data.js site.js product.js product-features.js .nojekyll /tmp/gs-public/
-          cp -r crawler chronikologio opsis gearwin media kombos hellenika world-literature enfia opsis-ui /tmp/gs-public/
-          cp -r assets /tmp/gs-public/
       - uses: actions/upload-artifact@v4
         with:
           name: gs-applabs-website-with-feature-videos

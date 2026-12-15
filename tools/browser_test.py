@@ -35,6 +35,25 @@ with sync_playwright() as p:
         assert page.locator("html").get_attribute("data-theme")=="glass"
         page.locator("#theme").click();page.locator("#lang").click()
         page.screenshot(path=str(out/f"home-{name}.png"),full_page=True)
+        page.goto(base+"features/",wait_until="domcontentloaded")
+        assert page.locator(".explorer-result").count()==109
+        page.locator("#feature-stage").select_option("r41")
+        assert page.locator(".explorer-result").count()==10
+        page.locator("#feature-product").select_option("hellenika")
+        assert page.locator(".explorer-result").count()==5
+        page.locator("#feature-reset").click()
+        page.locator("#feature-query").fill("χρονολογιο")
+        assert page.locator(".explorer-result").count()>0
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
+        page.locator("#feature-reset").click()
+        page.locator("#feature-product").select_option("crawler")
+        assert page.locator(".explorer-result").count()==16
+        page.locator(".explorer-result h2 a").first.click()
+        assert page.locator("[data-product-tour=crawler]").count()==1
+        assert page.locator("#product-switch").input_value()=="crawler"
+        page.locator("#product-switch").select_option("gearwin")
+        page.locator(".product-switcher button").click()
+        assert page.locator("[data-product-tour=gearwin]").count()==1
         for slug in ["opsis","gearwin","media","crawler","kombos","chronikologio"]:
             page.goto(base+slug+".html",wait_until="domcontentloaded")
             assert page.locator("[data-download]").first.get_attribute("href").startswith("https://github.com/gs-applabs/")
