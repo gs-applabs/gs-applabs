@@ -1498,7 +1498,47 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "editorialProgressEvidence": [
+        {
+          "date": "2026-12-15",
+          "workstream": "HELLENIKA-CORPUS",
+          "pass": "MULTI1500-01I",
+          "commit": "65c828972be93c7684beefdb61f05f55f5e472ef",
+          "sections": 17,
+          "changedGreek": 12,
+          "works": 5,
+          "exactSourceHashes": 17,
+          "remoteOverlayReadback": true,
+          "previousEvidence": [
+            {
+              "pass": "MULTI1500-01G",
+              "commit": "119e162eb1b1a90cd0045750b7a42db5f4ebe01a",
+              "sections": 14,
+              "changedGreek": 11
+            },
+            {
+              "pass": "MULTI1500-01H",
+              "commit": "9b806b4c27841d41da86b6703311d779261d04bd",
+              "sections": 15,
+              "changedGreek": 12
+            }
+          ],
+          "scope": "Five short catalogue works, P790–794; recovered rye-am from P777. Eight recent active correction files screened; full historical deduplication pending. Reader-active correction data, not verified production exports.",
+          "runs": {
+            "windows": {
+              "id": 49642131148,
+              "status": "queued"
+            },
+            "export": {
+              "id": 49642130921,
+              "status": "pending"
+            }
+          },
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-CORPUS",
@@ -9828,6 +9868,44 @@
         "allBranchSourceAuditComplete": false
       },
       "certificationCreditAdded": 0
+    },
+    {
+      "date": "2026-12-15",
+      "workstream": "HELLENIKA-CORPUS",
+      "pass": "MULTI1500-01I",
+      "commit": "65c828972be93c7684beefdb61f05f55f5e472ef",
+      "sections": 17,
+      "changedGreek": 12,
+      "works": 5,
+      "exactSourceHashes": 17,
+      "remoteOverlayReadback": true,
+      "previousEvidence": [
+        {
+          "pass": "MULTI1500-01G",
+          "commit": "119e162eb1b1a90cd0045750b7a42db5f4ebe01a",
+          "sections": 14,
+          "changedGreek": 11
+        },
+        {
+          "pass": "MULTI1500-01H",
+          "commit": "9b806b4c27841d41da86b6703311d779261d04bd",
+          "sections": 15,
+          "changedGreek": 12
+        }
+      ],
+      "scope": "Five short catalogue works, P790–794; recovered rye-am from P777. Eight recent active correction files screened; full historical deduplication pending. Reader-active correction data, not verified production exports.",
+      "runs": {
+        "windows": {
+          "id": 49642131148,
+          "status": "queued"
+        },
+        "export": {
+          "id": 49642130921,
+          "status": "pending"
+        }
+      },
+      "certificationCreditAdded": 0,
+      "productionRelease": false
     }
   ]
 }
