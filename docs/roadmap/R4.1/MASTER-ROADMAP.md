@@ -165,3 +165,17 @@ User requirement: animated icons consistent with the GS App Labs family, not sta
 - 12: HELLENIKA read-only audit of missing/duplicate work/section IDs, changed highlight fingerprints, unreadable works, cancellable worker; profile-byte-preservation fixture. PGK audit moved off UI thread with cancellation and duplicate-work detection. Remaining: Native recovery and audit tests; manual reconciliation of ambiguous identifiers; no automatic reassignment.
 - Exact CI: [49511901492](https://github.com/gs-applabs/HELLENIKA/actions/runs/49511901492) queued; [49511879119](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49511879119) queued. No successful build/runtime asserted.
 - 20/20 packages remain partial; 100% weight touched; 0% completed/certified. No corpus, shared UI pin, production or agent edits. No release or installer distribution.
+
+## CLOSURE 13–20 — pass 01 (15/12/2026)
+
+- gs-applabs/HELLENIKA 1.5.0-alpha.15 [939e12b](https://github.com/gs-applabs/HELLENIKA/commit/939e12b3e8cbc906f4c8b4cae29a5d2f6530b520); gs-applabs/Pagkosmia-Logotechnia-App 1.5.0-alpha.16 [c107cf2](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c107cf26511cde7e6170313e6cceff478567604a).
+- 13: 40 introductory glossary terms and keyboard concordance. Remaining: Sourced lexicon and manuscript navigation.
+- 14: PGK actual series counts and genre/series browser. Remaining: Sourced movement classification and journal tests.
+- 15: HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer. Remaining: Sourced geographic atlas and historical validation.
+- 16: PGK A5 preview zoom and animated accessible navigation. Remaining: Real-book export and print acceptance; HELLENIKA preview controls.
+- 17: Reconciled persistent search caches, word/trigram indexes from 06–12. Remaining: Real-corpus performance and incremental update measurements.
+- 18: Animated glossary and A5 controls; startup settings accessible names. Remaining: Full keyboard, speech, screen reader and contrast review.
+- 19: Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled.. Remaining: Authentic HELLENIKA intro and guide, app-specific splash visual approval, payload verification, install/uninstall/rollback and playback tests.
+- 20: Branch commits and CI recorded. Remaining: Native tests, real-corpus visual acceptance, no release authorization.
+- Updated app USER-GUIDE-EL.md and APP-1.5-STARTUP-PRESENTATION.md. PGK original approved intro unchanged; HELLENIKA video not found in preview branch. Static splash provisional.
+- 06–12 deferred at user direction. CI: [49514403319](https://github.com/gs-applabs/HELLENIKA/actions/runs/49514403319) queued; [49514388747](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49514388747) queued. 20/20 partial, 0% certified. No release, installer distribution, corpus, shared UI or agent changes.
