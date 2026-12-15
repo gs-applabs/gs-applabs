@@ -6180,5 +6180,241 @@
         "scope": "Profile snapshot integrated; preserve new editorial work."
       }
     ]
+  },
+  "codeFirstReconciliation": {
+    "revision": "R4-CODE-FIRST-01",
+    "date": "2026-12-15",
+    "authority": "Owner requested all implementations recorded, priority on product coding. Preserve original 104 packages / 312 acceptance criteria and R4.1 separately. No new weights or certification.",
+    "statusVocabulary": {
+      "source_present": "Observed scoped implementation, not entire criterion closed",
+      "code_partial": "Documented concrete residual requiring code after current-owner check",
+      "reconcile_first": "Unassessed or old report; not proof of missing code",
+      "content_or_external": "Data/art/source/rights/migration, not product coding",
+      "final_acceptance": "Run consolidated final gates after implementation; safety checks remain active"
+    },
+    "evidenceScope": "Central master and app ledgers, named commits and selected local roadmaps; no full all-branch source audit. Do not automatically promote criterion states or repeat an existing feature. Record future exact commit/file/criterion and source status on each pass.",
+    "apps": [
+      {
+        "app": "Opsis.UI-public",
+        "priority": "P0",
+        "sourceHead": "ab8b195c3d43fb9bcf06a4009dfaf33c3b75ff40",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/ab8b195c3d43fb9bcf06a4009dfaf33c3b75ff40",
+        "localEvidence": "https://github.com/gs-applabs/Opsis.UI-public/blob/main/docs/cinematic-engine/PROGRESS.json",
+        "existingImplementation": "Unified 0.7 producer, WinForms/WPF shared controls, high contrast/motion fixes, current consumer workflows; 55/75 cinematic milestones (separate).",
+        "existingPackageIds": [
+          "GS2-U08",
+          "GS3-U09",
+          "GS3-U10"
+        ],
+        "codingResidualOrReconcile": "Close actual consumer admission differences without changing frozen DLLs; specialized control parity only where missing; cinematic open shader/glTF or wave functionality only if reproducible source gap and permitted assets, otherwise external gate.",
+        "finalAcceptance": "Current WPF matrix, mixed DPI/GPU, cinematic rights/physical/model approval; no second producer."
+      },
+      {
+        "app": "GearWin",
+        "priority": "P0",
+        "sourceHead": "ed78dc982525e5faf12954ed22e5a86239d3c87b",
+        "sourceEvidence": "https://github.com/gs-applabs/GearWin/commit/ed78dc982525e5faf12954ed22e5a86239d3c87b",
+        "localEvidence": "https://github.com/gs-applabs/GearWin/blob/feature/gearwin-7.3-ux-quick-wins/docs/gearwin-7.3-progress.json",
+        "existingImplementation": "PASS28 ancestry already integrated; 8/8 visual source packages, animation cleanup, hardware graphs, Health/Cleanup/Gaming UI. Status/recovery/updater and ViVeTool foundations exist.",
+        "existingPackageIds": [
+          "GS2-W01",
+          "GS2-W02",
+          "GS2-W03",
+          "GS2-W04",
+          "GS3-W05",
+          "GS2-U03"
+        ],
+        "codingResidualOrReconcile": "Finish confirmed System & Tools diagnostic launch wiring; reconcile StatusService/updater/recovery/ViVeTool residuals against active branch; implement missing Smart Update provider paths, device identity/ranking, OEM support and Gaming provider/game/DLC/mod operations only where absent. Older SU04/SU11 planned labels are not current proof.",
+        "finalAcceptance": "Exact 7.5 GitVM/native and privilege/rollback, installer, visual acceptance; maintenance 7.1.0.3 separate."
+      },
+      {
+        "app": "Opsis",
+        "priority": "P0",
+        "sourceHead": "7a3ae78d83dadf8e4c223757dca3f047c09b09d0",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/7a3ae78d83dadf8e4c223757dca3f047c09b09d0",
+        "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
+        "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope.",
+        "existingPackageIds": [
+          "GS2-O03",
+          "GS2-O04",
+          "GS2-O05",
+          "GS2-O06",
+          "GS2-O07",
+          "GS2-O08",
+          "GS2-O09",
+          "GS2-O11",
+          "GS2-O12",
+          "GS2-O13",
+          "GS3-O18",
+          "GS3-O19",
+          "GS3-O20",
+          "GS3-O24",
+          "GS3-O26",
+          "GS3-O27",
+          "GS3-O28"
+        ],
+        "codingResidualOrReconcile": "Complete remaining supported Start replacement owner handoff/fallback, Explorer extensions, transactional theme marketplace, native Rainmeter conversion, Windhawk integration; reconcile actual 48-module gaps first. Only missing renderer/widget/DeskStrip/FLOAT/Tray functions; no duplicate engine or unsafe unsupported shell.",
+        "finalAcceptance": "Physical/native, mixed DPI, recovery, resource budgets, actual wallpapers/art approvals, exact installer."
+      },
+      {
+        "app": "OpsisMediaSuite",
+        "priority": "P1",
+        "sourceHead": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+        "sourceEvidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/867c5fb24fdffb3d5612036f779c0e614971d1ae",
+        "localEvidence": "https://github.com/gs-applabs/OpsisMediaSuite/blob/integration/collage-advanced-a3/docs/MEDIA-SUITE-3.0-MASTER-ROADMAP-EL.md",
+        "existingImplementation": "571 core +15 plugin tests historical success, transport/session, native DSP/converter, A3 foundations; deterministic packaging on master separately.",
+        "existingPackageIds": [
+          "GS2-M01",
+          "GS2-M03",
+          "GS2-M04",
+          "GS2-M05",
+          "GS3-M07",
+          "GS3-M08"
+        ],
+        "codingResidualOrReconcile": "Reconcile master/development patch divergence before edits; complete missing 0.7 media/widget adapter and any real lifecycle/config gaps. Photo TIFF gallery/batch already exists; local R16.31 explicitly excludes RAW/HEIC/high-bit-depth/ICC parity and drag/drop, implement approved missing scope only after latest source check. Do not recode transport or Collage from scratch.",
+        "finalAcceptance": "Real audio endpoints/print/codecs, Electron security, host integration and installer."
+      },
+      {
+        "app": "Kombos",
+        "priority": "P1",
+        "sourceHead": "ed56316c2f0cd2f0c7ef3e112c0dfd449a173b7b",
+        "sourceEvidence": "https://github.com/gs-applabs/Kombos/commit/ed56316c2f0cd2f0c7ef3e112c0dfd449a173b7b",
+        "localEvidence": null,
+        "existingImplementation": "Gateway discovery, encrypted settings, fallback and AnywhereBar UI/source exist; prior 200 tests passed.",
+        "existingPackageIds": [
+          "GS2-K02",
+          "GS2-K03",
+          "GS3-K05"
+        ],
+        "codingResidualOrReconcile": "Complete authorized per-app gateway client/permission/fallback, opt-in local provider and budget limits, typed tool/command consent, memory/conversation import/export where not already present; close shell negotiation/shutdown wiring only for real gaps.",
+        "finalAcceptance": "Cross-app privacy and fallback, physical usability and installer."
+      },
+      {
+        "app": "OpsisNewsCrawler",
+        "priority": "P1",
+        "sourceHead": "54974368fa06c7240112d518d349fe32b308fa29",
+        "sourceEvidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/54974368fa06c7240112d518d349fe32b308fa29",
+        "localEvidence": null,
+        "existingImplementation": "Standalone/plugin, saved articles cross-session atomic recovery, UI and provider foundations.",
+        "existingPackageIds": [
+          "GS2-N03",
+          "GS2-N04",
+          "GS3-N06",
+          "GS3-N07"
+        ],
+        "codingResidualOrReconcile": "Implement missing approved optional KOMBO bridge and 0.7 ticker/widget capability in existing plugin; close actual calendar/alert dedup persistence and provider backoff gaps after owner check. Do not rebuild existing RSS/financial provider.",
+        "finalAcceptance": "Live provider cadence/coverage and cross-app feed/host, installer."
+      },
+      {
+        "app": "san-shmera",
+        "priority": "P1",
+        "sourceHead": "b1c8fe2a92694e5328b6bf022312e9e2f817441e",
+        "sourceEvidence": "https://github.com/gs-applabs/san-shmera/commit/b1c8fe2a92694e5328b6bf022312e9e2f817441e",
+        "localEvidence": "https://github.com/gs-applabs/san-shmera/blob/main/docs/FINAL-TECHNICAL-LANES-EL.md",
+        "existingImplementation": "2.0 publication metadata, ICS durations/timezones, calendar feed and GEDCOM foundations; local technical closure 10/10 prior CI.",
+        "existingPackageIds": [
+          "GS2-C03",
+          "GS3-C05",
+          "GS3-C06"
+        ],
+        "codingResidualOrReconcile": "Complete missing supported 0.7 calendar host adapter and cultural atlas/offline data wiring only if absent. Existing ICS/GEDCOM/calendar not new work; rights/biographies/illustrations data lane.",
+        "finalAcceptance": "Rights, source provenance, physical host, calendar/DST/accessibility, installer."
+      },
+      {
+        "app": "EnfiaPro",
+        "priority": "P0",
+        "sourceHead": "6aa91f561ea856671e19276a598a3abf3052d356",
+        "sourceEvidence": "https://github.com/gs-applabs/EnfiaPro/commit/6aa91f561ea856671e19276a598a3abf3052d356",
+        "localEvidence": "https://github.com/gs-applabs/EnfiaPro/blob/main/ROADMAP.md",
+        "existingImplementation": "E9 all-field comparison, numeric input guards, UI; local A/B/C/D roadmap identifies implemented tax engines, LawAnalyzer, DocLibrary, existing zone lookup/cache.",
+        "existingPackageIds": [
+          "GS2-E02",
+          "GS2-E03",
+          "GS3-E06",
+          "GS3-E07"
+        ],
+        "codingResidualOrReconcile": "B3 full <=2022 E9 column layout (needs official forms); B6 administrative/commerciality mapping (needs authoritative data); B8 value linkage beyond existing KAEK geometry only with lawful source; D4 human-reviewed draft rules completion; D5 manifest server absent, deployment decision required; A8 category D and historical amendments only with primary law. No invented law or duplicate calculator.",
+        "finalAcceptance": "Legal acceptance, actual assessments, current WPF and installer; pre-1979 source gap blocked."
+      },
+      {
+        "app": "HELLENIKA",
+        "priority": "P1",
+        "sourceHead": "d3804f4946f3d94f8b2952d5421a97407295dc2f",
+        "sourceEvidence": "https://github.com/gs-applabs/HELLENIKA/commit/d3804f4946f3d94f8b2952d5421a97407295dc2f",
+        "localEvidence": null,
+        "existingImplementation": "P861 4067 works; EL 51734/735090 EN 52508/735090, 1322 bilingual complete, 1586 synopses; MULTI04 248/300, 1160 cumulative comparisons. These are content, not code certification.",
+        "existingPackageIds": [
+          "GS2-L01",
+          "GS2-L02",
+          "GS2-L06",
+          "GS3-L09",
+          "GS3-L10"
+        ],
+        "codingResidualOrReconcile": "Finish confirmed shared reader/importer/overlay staging or stable ID integration gaps only after exact current source check; R4.1 UI work stays in separate roadmap. Editorial translations, summaries and illustrations remain separate from coding queue.",
+        "finalAcceptance": "Actual corpus offline, per-book editorial and render approval, exact build/installer."
+      },
+      {
+        "app": "Pagkosmia-Logotechnia-App",
+        "priority": "P0",
+        "sourceHead": "17dea9a1eb33c11b82a64e61150334233f6155f9",
+        "sourceEvidence": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/17dea9a1eb33c11b82a64e61150334233f6155f9",
+        "localEvidence": null,
+        "existingImplementation": "528/528 R260 path/blob identities; 56/56 tag content inventories; Barnett staged 1766/1766, Theatre 1800/2263, 117/117 synopsis candidates. Legacy graph/tags/assets not transferred.",
+        "existingPackageIds": [
+          "GS2-U06",
+          "GS2-L03",
+          "GS2-L04",
+          "GS2-L05",
+          "GS2-L08",
+          "GS3-L11",
+          "GS3-L12"
+        ],
+        "codingResidualOrReconcile": "Complete guarded real corpus R260/R376 replay, exact source IDs and deterministic public projection with rights allowlist; wire approved editorial/art integration, avoid duplicate reader. Git graph/tags/45 assets transfer is operational recovery, not code; connector limits remain.",
+        "finalAcceptance": "Independent source/archive hashes, real corpus WPF/installer/export and rights/editorial approval."
+      },
+      {
+        "app": "gs-applabs",
+        "priority": "P1",
+        "sourceHead": "106dd0e3a8f6073b586aae54d1c5a7d4cd63c0bc",
+        "sourceEvidence": "https://github.com/gs-applabs/gs-applabs/commit/106dd0e3a8f6073b586aae54d1c5a7d4cd63c0bc",
+        "localEvidence": null,
+        "existingImplementation": "9 apps + UI library, 109 tour groups, 51 real screenshot-backed; preview/release separation implemented.",
+        "existingPackageIds": [
+          "GS2-D01",
+          "GS3-D03",
+          "GS2-G04",
+          "GS2-G07"
+        ],
+        "codingResidualOrReconcile": "Complete approved release manifest/updater catalog integration and missing verified metadata/admission; no preview download claims. 58 screenshots and true video recordings are media production, not coding.",
+        "finalAcceptance": "Browser, media, links, SHA-256, deploy/release acceptance."
+      },
+      {
+        "app": "governance",
+        "priority": "P0",
+        "sourceHead": null,
+        "sourceEvidence": null,
+        "localEvidence": null,
+        "existingImplementation": "104 IDs/312 criteria preserved; 2 historical verified; shared package/ownership foundations.",
+        "existingPackageIds": [
+          "GS2-G03",
+          "GS2-G04",
+          "GS2-G07",
+          "GS3-G08",
+          "GS3-G09"
+        ],
+        "codingResidualOrReconcile": "Implement missing atomic file-scope lease/stale recovery, shared manifest/preflight and per-app adoption, capability ownership/adapters. Original 56 requirements recovery and full branch audit are reconciliation, not coding.",
+        "finalAcceptance": "Security/SBOM, exact CI, install/rollback/physical, approval."
+      }
+    ],
+    "excludedFromCoding": [
+      "Archived Opsis.UI, OpsisAppearance, OpsisMediaPlayerPro and educational repo: no independent development",
+      "SoftOne/MotionDesk: source not located; no fabricated status",
+      "Translations, covers, screenshots, release-asset transport and legal-source acquisition tracked separately"
+    ],
+    "officialCountsUnchanged": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    }
   }
 }
