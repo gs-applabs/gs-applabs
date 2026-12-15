@@ -7,7 +7,7 @@
 - [HELLENIKA] (βάση 1.1.2-beta): [base f46abb0](https://github.com/gs-applabs/HELLENIKA/commit/f46abb06a1348911f40bb237f9d4ce0eeca4ecbe), [branch](https://github.com/gs-applabs/HELLENIKA/tree/chatgpt/app-1.5-uiux), [πρώτο commit 26611a2](https://github.com/gs-applabs/HELLENIKA/commit/26611a26c1227b817af3c6a83d14ec5af7de7b0c). 16 αντικαταστάσεις εικονιδίων.
 - [Pagkosmia-Logotechnia-App] (βάση 0.8.0-beta): [base e2938a8](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57), [branch](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/tree/chatgpt/app-1.5-uiux), [πρώτο commit c70b66f](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c70b66feabc49a6a770440eacb309267ad0d5353). 23 αντικαταστάσεις εικονιδίων.
 
-- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.5. Καμία δημοσίευση ή αυτόματη συγχώνευση.
+- Στόχος και των δύο: 1.5.0. Τρέχον development assembly: 1.5.0-alpha.6. Καμία δημοσίευση ή αυτόματη συγχώνευση.
 - Απαγορεύονται εγγραφές από το R4.1 στα main, branches μετάφρασης/επιμέλειας, artwork, migration και Claude. Όχι αλλαγές σε canonical corpus, data, editorial contracts, δικαιώματα, κοινά pins OPSIS.UI ή public release feeds. Ενσωμάτωση μεταγενέστερων upstream αλλαγών μόνο με ελεγμένη μονόδρομη συμφιλίωση προς τους 1.5 branches, όχι cherry-pick/merge πίσω χωρίς έγκριση.
 - Η ενεργή PGK migration integration/full-public-corpus δεν θεωρείται ενσωματωμένη στην 0.8. Διατήρηση και μεταγενέστερη συμφιλίωση ελεγμένων δεδομένων. Καμία πλασματική πληρότητα.
 - Δοκιμές σε απομονωμένο Windows περιβάλλον. Preview installer/profile/updater δεν έχουν ακόμα απομονωθεί: απαγορεύεται διανομή/εγκατάσταση δίπλα στη σταθερή εφαρμογή μέχρι το σχετικό gate.
@@ -25,10 +25,10 @@
 | R41-LIB-06 | Home, reading resume and editorial features | 5% | partial |
 | R41-LIB-07 | Library, covers, filters and virtualization | 5% | partial |
 | R41-LIB-08 | Author and work detail pages | 5% | partial |
-| R41-LIB-09 | Reader engine, pagination, focus, progress and settings | 7% | planned |
-| R41-LIB-10 | Aligned parallel/trilingual reading, preserve existing modes | 6% | planned |
-| R41-LIB-11 | Search, indexing, ranking and polytonic normalization | 6% | planned |
-| R41-LIB-12 | Notes, highlights, bookmarks, collections, stable IDs and backup | 5% | planned |
+| R41-LIB-09 | Reader engine, pagination, focus, progress and settings | 7% | partial |
+| R41-LIB-10 | Aligned parallel/trilingual reading, preserve existing modes | 6% | partial |
+| R41-LIB-11 | Search, indexing, ranking and polytonic normalization | 6% | partial |
+| R41-LIB-12 | Notes, highlights, bookmarks, collections, stable IDs and backup | 5% | partial |
 | R41-LIB-13 | HELLENIKA philology, manuscripts, citations and lexicon | 5% | planned |
 | R41-LIB-14 | PGK literary movements, series and reading journal | 5% | planned |
 | R41-LIB-15 | Atlases and timelines, preserve existing chronology | 4% | planned |
@@ -36,11 +36,11 @@
 | R41-LIB-17 | Performance, caches, corpus validation and incremental updates | 5% | planned |
 | R41-LIB-18 | Accessibility, keyboard, contrast, speech | 4% | planned |
 | R41-LIB-19 | Installer, intro, updater, isolated preview profile and release identity | 3% | partial |
-| R41-LIB-20 | Final integration, Windows QA, real-corpus acceptance and release gates | 5% | planned |
+| R41-LIB-20 | Final integration, Windows QA, real-corpus acceptance and release gates | 5% | partial |
 
 ## Πρόοδος και κριτήρια
 
-20 πακέτα, 9 σε μερική υλοποίηση, 11 σε αναμονή, 0 πλήρως ολοκληρωμένα, 0 πιστοποιημένα. Η ύπαρξη κώδικα δεν πιστοποιεί build/runtime. PASS 01: branches και pinned baseline, απομένουν πλήρης audit/compatibility. PASS 03: 45 vector substitutions σε MainWindow, απομένουν λοιπά controls, καταστάσεις, οπτικός έλεγχος. Ανεξάρτητη μέτρηση από τα R4 criteria. Acceptance ανά πακέτο: source diff, preserved bindings/handlers, exact Windows CI and relevant real-data UI tests; τελικό release μόνο μετά από αποδοχή χρήστη, corpus/rights gates και απομονωμένο installer.
+20 πακέτα, 14 σε μερική υλοποίηση, 6 σε αναμονή, 0 πλήρως ολοκληρωμένα, 0 πιστοποιημένα. Η ύπαρξη κώδικα δεν πιστοποιεί build/runtime. PASS 01: branches και pinned baseline, απομένουν πλήρης audit/compatibility. PASS 03: 45 vector substitutions σε MainWindow, απομένουν λοιπά controls, καταστάσεις, οπτικός έλεγχος. Ανεξάρτητη μέτρηση από τα R4 criteria. Acceptance ανά πακέτο: source diff, preserved bindings/handlers, exact Windows CI and relevant real-data UI tests; τελικό release μόνο μετά από αποδοχή χρήστη, corpus/rights gates και απομονωμένο installer.
 
 Machine-readable: [TASKS-CHATGPT.json](TASKS-CHATGPT.json).
 
@@ -65,3 +65,10 @@ User requirement: animated icons consistent with the GS App Labs family, not sta
 - HELLENIKA [9909d2b](https://github.com/gs-applabs/HELLENIKA/commit/9909d2b499c966c17687efe2cfbc038fd6689a45): selected-work dashboard, resume label based on saved position, actual catalogue metrics, larger cover tiles, author rows and source-backed work detail dialog.
 - PGK [c3b04b1](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c3b04b1e715833e2bb4a484e5eff3c2b205b5379): discovery home with up to four real recent or catalogue works, work details, author navigation, genre on cards and preview-specific reader profile.
 - Both 1.5.0-alpha.5. Source changes confined to four app files per repository, no corpus or agent branches touched. Partial 06, 07, 08; 9/20 started, 11 planned, zero fully completed or certified. Windows CI not run. Remaining: full author pages, richer editorial home, remaining dynamic control animations, Windows validation, upstream reconciliation and installer/updater isolation.
+
+## PASS 09–12 — Reader and annotation experience (15/12/2026)
+
+- HELLENIKA [603f503](https://github.com/gs-applabs/HELLENIKA/commit/603f503692629b1dd6d5111488c860f0fcecaf37): search result list with up to 300 section/language matches and direct navigation, position percentage and bar, animated favorite/bookmark/search tools and annotation counts.
+- PGK [192640e](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/192640ecc9d6f35de6896b3a6080e7a67974030a): language headers in existing parallel/triple reader, position percentage and bar, annotation counts, bookmark toggle and active theme-aware indicators, animated current-note shortcut, empty-note removal.
+- Existing fixture CI enabled only on the isolated preview branches: HELLENIKA [be9e99b](https://github.com/gs-applabs/HELLENIKA/commit/be9e99b4a53f6b9b1d41f9762fc529f2278c85e3), [run 49494257723](https://github.com/gs-applabs/HELLENIKA/actions/runs/49494257723); PGK [fb1f5e8](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/fb1f5e87c99a632a405baeea8912b55f1980ca20), [run 49494264512](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49494264512). Both queued at evidence capture; no successful certification asserted.
+- Both 1.5.0-alpha.6. Source event-handler reference checks found no missing named handlers. No corpus, agent or edition changes. Partial 09, 10, 11, 12, 20; 14/20 started (70% by count, 71% by assigned weight), six planned, zero fully completed/certified. Remaining: actual CI results, real corpus UI acceptance, search indexing/ranking, further alignment and profile backup work, earlier outstanding work, installer/updater isolation and upstream reconciliation.
