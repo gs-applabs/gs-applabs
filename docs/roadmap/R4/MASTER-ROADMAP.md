@@ -696,3 +696,8 @@ Historical Theatre packets 023–024: 150 newly reviewed bilingual rows, 44 prop
 ### 15/12/2026 — PGK E003 S74
 
 Historical Theatre packets 025–026: 150 newly reviewed bilingual rows, 47 proposed Greek corrections, 103 retained; remote readback confirms 150 unique IDs within the two packets. [025](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/d62d36bab0329e43a533def14026a573f653b16c), [026](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/abe0042caae93840d87c322bb2d4b739caf4243a). Theatre historical coverage 1950/2263 (86.17%), 313 remaining; combined 3716/4029 (92.23%). Independent SHA-256 and canonical alignment pending; no new canonical credit or production certification. Next packet 027 index 0. Combined review milestone 90% exceeded; Act IV remains incomplete.
+
+
+### 15/12/2026 — PGK E003 S75
+
+Historical Theatre packets 027–028: 150 newly reviewed bilingual rows, 41 proposed Greek corrections, 109 retained; remote readback confirms 150 unique IDs within the two packets. [027](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/62c4c4d0017c57ef744168cbd116da8bd54bb866), [028](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/f57fac9e771b57f021fac1b9b403dcb73b67875a). Theatre historical coverage 2100/2263 (92.80%), 163 remaining; combined 3866/4029 (95.95%). Independent SHA-256 and canonical alignment pending; no new canonical credit or production certification. Next packet 029 index 0. Full residual target not achieved.
