@@ -1,0 +1,90 @@
+[
+  {
+    "repo": "gs-applabs/HELLENIKA",
+    "ref": "main",
+    "sha": "e4569868ad799147ace372b9bfc7fbc3f134618d",
+    "message": "MULTI300-05I: integrate 24 source-bound correction candidates",
+    "runs": [
+      {
+        "id": 49633101903,
+        "name": "P0 real book editorial and export certification",
+        "status": "pending",
+        "conclusion": null
+      },
+      {
+        "id": 49633101968,
+        "name": "Hellenika WPF .NET 11 Windows CI",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+    "ref": "main",
+    "sha": "bae247bf76d98e823598818460f61f9858e7519e",
+    "message": "E003 S85: refine five Greek agreement and register issues after readback [skip ci]",
+    "runs": []
+  },
+  {
+    "repo": "gs-applabs/gs-applabs",
+    "ref": "main",
+    "sha": "9e05f1daa69e5c4f063638eaae4e63a4017cf442",
+    "message": "R4.1 audit: pin current application heads and exact push CI",
+    "runs": []
+  },
+  {
+    "repo": "gs-applabs/Opsis.UI",
+    "ref": "master",
+    "sha": "563151d41b96ed77256617da9e4927fb402fc636",
+    "message": "Retire automatic legacy private-master UI distribution; retain explicit recovery only",
+    "runs": []
+  },
+  {
+    "repo": "gs-applabs/OpsisAppearance",
+    "ref": "main",
+    "sha": "a32ecc281192007f83d60bb2b1fd27ccc5f8becf",
+    "message": "README: Opsis Appearance merged into Opsis Personalization (final notice, repo archived)\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+    "runs": [
+      {
+        "id": 44034378799,
+        "name": "Windows build and tests",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 44034372152,
+        "name": "Windows build and tests",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/OpsisMediaPlayerPro",
+    "ref": "main",
+    "sha": "874221fb2ee8233f4e3469858e412669cdc4d219",
+    "message": "README: Media Player Pro moved to Opsis Media Suite (final notice, repo archived)\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>",
+    "runs": [
+      {
+        "id": 42806857182,
+        "name": "Windows build and tests",
+        "status": "completed",
+        "conclusion": "cancelled"
+      },
+      {
+        "id": 42806854042,
+        "name": "Windows build and tests",
+        "status": "completed",
+        "conclusion": "cancelled"
+      }
+    ]
+  },
+  {
+    "repo": "gs-applabs/-",
+    "ref": "main",
+    "sha": "12629fa30cbba70fb7825a5d8bcc51865673a8fb",
+    "message": "Apply adaptive GS App Labs light and dark product presentation",
+    "runs": []
+  }
+]
