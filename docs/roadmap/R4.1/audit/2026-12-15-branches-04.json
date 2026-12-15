@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-15",
+  "repositories": [
+    {
+      "repository": "gs-applabs/Opsis.UI",
+      "branches": [
+        "cinematic/r48-resource-limit-hardening",
+        "claude/hardening",
+        "compat/ui061-net10-candidate",
+        "feat/cinematic-claude-r134",
+        "feat/shared-visualization-settings-045",
+        "feat/signature-glass-ui6",
+        "feat/wpf-shared-controls",
+        "fix/ui-061-refresh-safe-combo",
+        "fix/ui061-3600-host-verification",
+        "fix/ui061-live-load-evidence",
+        "fix/wpf-theme-scope-resource-replacement",
+        "fix/wpf-toggle-content-alignment",
+        "integration/ui061-pass57-current",
+        "integration/ui061-r37-compatible",
+        "master",
+        "opsis-2.6.0-beta",
+        "opsis-ci-2.6.0-app",
+        "opsis-ci-2.6.0-app-2",
+        "opsis-ci-e2e-fix",
+        "opsis-ci-plugin-e2e",
+        "opsis-ci-ui-audit",
+        "opsis-claude-2-6-0-app-418714",
+        "opsis-claude-pensive-carson",
+        "opsis-claude-security-hardening",
+        "opsis-main",
+        "opsisu-280-ci-matrix-2026-11-23",
+        "release/ui061-net11-independent",
+        "release/wpf-0.6.1-net11"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; archived/educational reference; not active implementation credit"
+    },
+    {
+      "repository": "gs-applabs/OpsisAppearance",
+      "branches": [
+        "claude/hardening",
+        "main"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; archived/educational reference; not active implementation credit"
+    },
+    {
+      "repository": "gs-applabs/OpsisMediaPlayerPro",
+      "branches": [
+        "main"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; archived/educational reference; not active implementation credit"
+    },
+    {
+      "repository": "gs-applabs/-",
+      "branches": [
+        "main"
+      ],
+      "inventoryComplete": true,
+      "scope": "names only; archived/educational reference; not active implementation credit"
+    }
+  ]
+}
