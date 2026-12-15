@@ -24,7 +24,7 @@
         128,
         256
       ],
-      "windowsCI": "pending",
+      "windowsCI": "failure",
       "animatedCommandIcons": 25,
       "animatedBrandMarks": 1,
       "themeCount": 10,
@@ -170,8 +170,8 @@
         {
           "id": 49542387503,
           "name": "Hellenika WPF .NET 11 Windows CI",
-          "status": "queued",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "failure",
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49542387503",
           "head": "1a6c91e5e3e7857ce02bcd25cb792ee57604f1fd"
         }
@@ -199,7 +199,7 @@
         128,
         256
       ],
-      "windowsCI": "pending",
+      "windowsCI": "success",
       "animatedCommandIcons": 23,
       "animatedBrandMarks": 1,
       "themeCount": 9,
@@ -352,8 +352,8 @@
         {
           "id": 49542263480,
           "name": "PGK WPF .NET 11 Windows CI",
-          "status": "in_progress",
-          "conclusion": null,
+          "status": "completed",
+          "conclusion": "success",
           "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49542263480",
           "head": "d896ef9301f416e9e415139fa414d86e18274e0a"
         }
@@ -864,5 +864,162 @@
     },
     "roadmapNonIntroComparableEstimate": 79,
     "note": "Conservative score changes only where previous PGK native and synthetic CI closed concrete gates; newly added features with substantial remaining gaps retain prior scores. Latest heads not certified."
+  },
+  "codeFirstReconciliation": {
+    "revision": "R41-CODE-FIRST-01",
+    "date": "2026-12-15",
+    "owner": "ChatGPT",
+    "rule": "Product coding first; preserve existing 20 tasks/weights, independent R4.1 branches and authority, final acceptance last. Source-present is not certified. Do not duplicate LIB-05/09/10 geometry fix. No changes to R4 task definitions.",
+    "tasks": [
+      {
+        "id": "R41-LIB-01",
+        "scope": "both",
+        "status": "reconcile_first",
+        "next": "Keep isolated 1.5 branches, reconcile upstream once permitted; no repeated baseline audit."
+      },
+      {
+        "id": "R41-LIB-02",
+        "scope": "both",
+        "status": "source_present",
+        "next": "Branding and logo source present; final visual approval, no speculative replacement."
+      },
+      {
+        "id": "R41-LIB-03",
+        "scope": "both",
+        "status": "code_partial",
+        "next": "Review remaining specialized dialog controls; close real keyboard/focus/motion control gaps only."
+      },
+      {
+        "id": "R41-LIB-04",
+        "scope": "both",
+        "status": "source_present",
+        "next": "Themes and typography present; only fix evidenced defects."
+      },
+      {
+        "id": "R41-LIB-05",
+        "scope": "both",
+        "status": "code_partial",
+        "next": "HELLENIKA compact reader geometry remains a real native startup failure; fix without lowering existing minimum thresholds. PGK passed its latest exact workflow."
+      },
+      {
+        "id": "R41-LIB-06",
+        "scope": "both",
+        "status": "source_present",
+        "next": "Home and reading resume source exists; defer real-profile acceptance."
+      },
+      {
+        "id": "R41-LIB-07",
+        "scope": "both",
+        "status": "reconcile_first",
+        "next": "Library, covers, filters and virtualization present; implement only measured functional gaps; content and artwork separate."
+      },
+      {
+        "id": "R41-LIB-08",
+        "scope": "both",
+        "status": "source_present",
+        "next": "Author and work detail pages exist; defer real-corpus acceptance."
+      },
+      {
+        "id": "R41-LIB-09",
+        "scope": "both",
+        "status": "code_partial",
+        "next": "HELLENIKA compact triple reader geometry shared with LIB-05/10; one fix, one owner. PGK source present, no duplicate reader."
+      },
+      {
+        "id": "R41-LIB-10",
+        "scope": "both",
+        "status": "code_partial",
+        "next": "HELLENIKA three-pane responsive layout same fix as LIB-05, not another coding task; preserve parallel reading modes."
+      },
+      {
+        "id": "R41-LIB-11",
+        "scope": "both",
+        "status": "reconcile_first",
+        "next": "Search and indexes implemented; HELLENIKA ordinary substring scan may need bounded indexing after current source check; no unmeasured optimization."
+      },
+      {
+        "id": "R41-LIB-12",
+        "scope": "both",
+        "status": "source_present",
+        "next": "Notes, highlights, bookmarks, backup and stable-ID logic present; ambiguous identifiers are data reconciliation, not automatic reassignment."
+      },
+      {
+        "id": "R41-LIB-13",
+        "scope": "HELLENIKA",
+        "status": "code_partial",
+        "next": "HELLENIKA sourced historical lexicon and manuscript navigation remain documented missing; concordance already exists."
+      },
+      {
+        "id": "R41-LIB-14",
+        "scope": "PGK",
+        "status": "code_partial",
+        "next": "PGK sourced movement classification missing/partial; series and reading journal exist; do not infer movements."
+      },
+      {
+        "id": "R41-LIB-15",
+        "scope": "both",
+        "status": "code_partial",
+        "next": "Both: sourced geographic atlas and its navigation remain missing/partial; existing timelines/chronology filters must be reused."
+      },
+      {
+        "id": "R41-LIB-16",
+        "scope": "both",
+        "status": "source_present",
+        "next": "A5/export source present; real book/print acceptance last."
+      },
+      {
+        "id": "R41-LIB-17",
+        "scope": "both",
+        "status": "reconcile_first",
+        "next": "Caches exist; actual incremental/performance gaps need source or profiling evidence before coding."
+      },
+      {
+        "id": "R41-LIB-18",
+        "scope": "both",
+        "status": "reconcile_first",
+        "next": "Existing accessibility and keyboard work present; only concrete screen-reader/speech/control deficits require code; final full matrix last."
+      },
+      {
+        "id": "R41-LIB-19",
+        "scope": "both",
+        "status": "code_partial",
+        "next": "App-specific splash/intro wiring or missing settings only; authentic intro recovery/render is media production, not software. Existing preview installer identity kept."
+      },
+      {
+        "id": "R41-LIB-20",
+        "scope": "both",
+        "status": "final_acceptance",
+        "next": "Consolidated native CI, real corpus, physical/visual review and release approval last; fixes only for actual defects."
+      }
+    ],
+    "latestExactCI": [
+      {
+        "id": 49542387503,
+        "status": "completed",
+        "conclusion": "failure",
+        "scope": "Windows XAML/window startup smoke",
+        "app": "HELLENIKA"
+      },
+      {
+        "id": 49542263480,
+        "status": "completed",
+        "conclusion": "success",
+        "scope": "Exact PGK preview workflow; not final corpus certification",
+        "app": "PGK"
+      }
+    ],
+    "readinessUnchanged": {
+      "HELLENIKA": {
+        "weightedEstimate": 77,
+        "weight": 92,
+        "certified": 0
+      },
+      "PGK": {
+        "weightedEstimate": 82,
+        "weight": 92,
+        "certified": 0
+      }
+    },
+    "limits": "Source/roadmap reconciliation, not exhaustive code audit; code partial based on documented residuals. No new test run, release, corpus or product code change."
   }
 }
