@@ -14,7 +14,12 @@ with sync_playwright() as p:
         page=browser.new_page(viewport=size,locale="en-US",color_scheme="dark")
         errors=[];page.on("pageerror",lambda e: errors.append(str(e)))
         page.goto(base,wait_until="domcontentloaded")
-        assert page.locator(".appcard:visible").count()==6
+        assert page.locator(".appcard:visible").count()==9
+        assert page.locator(".development-notice").is_visible()
+        assert page.locator(".appcard .product-stage").count()==9
+        assert page.locator("#downloads tbody tr").count()==6
+        page.locator('[data-filter="finance"]').click()
+        assert page.locator(".appcard:visible").count()==1
         page.locator('[data-filter="media"]').click()
         assert page.locator(".appcard:visible").count()==1
         page.locator('[data-filter="all"]').click()
@@ -38,7 +43,7 @@ with sync_playwright() as p:
             page.keyboard.press("Escape")
             assert not page.locator("dialog").is_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
-        for slug,count in [("crawler",14),("chronikologio",10)]:
+        for slug,count in [("crawler",14),("chronikologio",10),("opsis",9),("gearwin",9),("media",8),("kombos",7),("hellenika",6),("world-literature",5),("enfia",7),("opsis-ui",4)]:
             page.goto(base+slug+"/",wait_until="domcontentloaded")
             assert page.locator(".feature-row").count()==count
             assert page.locator("[data-demo]").count()==count
@@ -49,16 +54,23 @@ with sync_playwright() as p:
                     assert response.ok,(file,response.status)
             assert page.locator(".appcard").count()==0
             assert page.locator(".feature-index-grid a").count()==count
-            assert page.locator("[data-download]").first.get_attribute("href").startswith("https://github.com/gs-applabs/")
+            assert page.locator(".development-notice").is_visible()
+            assert page.locator(".product-stage").is_visible()
+            if slug in {"hellenika","world-literature","enfia","opsis-ui"}:
+                assert page.locator("[data-download]").count()==0
+            else:
+                assert page.locator("[data-download]").first.get_attribute("href").startswith("https://github.com/gs-applabs/")
             page.evaluate("localStorage.removeItem('gs-theme')")
             page.emulate_media(color_scheme="light")
             page.reload(wait_until="domcontentloaded")
             assert page.locator("html").get_attribute("data-theme")=="light"
-            assert page.locator(".product-banner").get_attribute("src").endswith("-light.svg")
+            if page.locator(".product-banner").count():
+                assert page.locator(".product-banner").get_attribute("src").endswith("-light.svg")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
             page.screenshot(path=str(out/f"{slug}-{name}-light.png"))
             page.locator("#lang").click()
             assert page.locator("html").get_attribute("lang")=="el"
+            assert "ΥΠΟ ΑΝΑΠΤΥΞΗ" in page.locator(".development-label").inner_text()
             page.locator("[data-next]").first.click()
             assert page.locator("[data-counter]").first.inner_text()=="2 / 2"
             page.locator("[data-prev]").first.click()
@@ -76,7 +88,8 @@ with sync_playwright() as p:
             assert not page.locator("dialog").is_visible()
             page.emulate_media(color_scheme="dark")
             page.wait_for_function("document.documentElement.dataset.theme==='dark'")
-            assert page.locator(".product-banner").get_attribute("src").endswith("-dark.svg")
+            if page.locator(".product-banner").count():
+                assert page.locator(".product-banner").get_attribute("src").endswith("-dark.svg")
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
             page.screenshot(path=str(out/f"{slug}-{name}-dark.png"))
             page.locator("#lang").click()
@@ -94,4 +107,4 @@ with sync_playwright() as p:
         assert not errors,errors
         page.close()
     browser.close()
-print("PASS: desktop/mobile filters, translations, themes, download links, lightbox, FAQ, two feature routes and video playback.")
+print("PASS: desktop/mobile filters, translations, themes, download links, lightbox, FAQ, ten product routes, development labels, preview-only download policy and video playback.")

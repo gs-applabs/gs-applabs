@@ -30,12 +30,18 @@ def block(draw,xy,text,f,fill,width,spacing=5):
         y+=f.size+spacing
     return y
 def load(app,p):
-    assert app['repo'] in {'OpsisNewsCrawler','san-shmera'}
+    assert app['repo'] in {'OpsisNewsCrawler','san-shmera','Opsis','GearWin','OpsisMediaSuite','Kombos','HELLENIKA','Pagkosmia-Logotechnia-App','EnfiaPro','Opsis.UI-public'}
     assert re.fullmatch('[a-f0-9]{40}',app['ref'])
     assert re.fullmatch(r'[A-Za-z0-9_/-]+\.webp',p) and '..' not in p
-    key=(app['repo'],app['ref'],p)
+    prefix,_,rest=p.partition('/')
+    override=app.get('captureOverrides',{}).get(prefix)
+    ref=override['ref'] if override else app['ref']
+    path=override['directory']+rest if override else 'docs/product-snapshots/'+p
+    assert re.fullmatch('[a-f0-9]{40}',ref)
+    assert path.startswith(('docs/product-snapshots/','docs/website-previews/')) and '..' not in path
+    key=(app['repo'],ref,path)
     if key not in CACHE:
-        url='https://raw.githubusercontent.com/gs-applabs/'+key[0]+'/'+key[1]+'/docs/product-snapshots/'+key[2]
+        url='https://raw.githubusercontent.com/gs-applabs/'+key[0]+'/'+key[1]+'/'+key[2]
         req=urllib.request.Request(url,headers={'User-Agent':'GS-App-Labs-feature-tours'})
         with urllib.request.urlopen(req,timeout=45) as response:
             payload=response.read(12*1024*1024+1)
@@ -45,7 +51,7 @@ def load(app,p):
             CACHE[key]=image.convert('RGB')
     return CACHE[key].copy()
 def slide(slug,app,f,index,overview=False):
-    accent='#61d9c9' if slug=='crawler' else '#f0ce7d'
+    accent={'crawler':'#61d9c9','chronikologio':'#f0ce7d','opsis':'#67e8f9','gearwin':'#93c5fd','media':'#c4b5fd','kombos':'#f9a8d4','hellenika':'#f0ce7d','world-literature':'#f0ce7d','enfia':'#86d8bc','opsis-ui':'#93c5fd'}[slug]
     im=Image.new('RGB',(W,H),'#101a2b')
     d=ImageDraw.Draw(im)
     d.rectangle((0,0,W,5),fill=accent)
@@ -101,7 +107,7 @@ def main():
             assert 7.9<=float(meta['format']['duration'])<=8.2
             assert meta['streams'][0]['codec_type']=='video' and len(meta['streams'])==1
             assert video.stat().st_size>1000
-            report.append({'product':slug,'feature':ident,'source_commit':app['ref'],'kind':'screenshot_sequence' if f[9] else 'illustrative_diagram','video':str(video.relative_to(ROOT)),'poster':str(poster.relative_to(ROOT)),'bytes':video.stat().st_size,'duration':float(meta['format']['duration'])})
+            report.append({'product':slug,'feature':ident,'source_commit':app['ref'],'capture_sources':app.get('captureOverrides',{}),'kind':'screenshot_sequence' if f[9] else 'illustrative_diagram','video':str(video.relative_to(ROOT)),'poster':str(poster.relative_to(ROOT)),'bytes':video.stat().st_size,'duration':float(meta['format']['duration'])})
             print('Built',slug,ident,video.stat().st_size,flush=True)
     assert len(report)==sum(len(a['features']) for a in DATA.values())
     (OUT/'manifest.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')

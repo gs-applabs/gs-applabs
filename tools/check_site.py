@@ -5,7 +5,9 @@ from urllib.parse import urlsplit,unquote
 import json,re
 root=Path(__file__).resolve().parents[1]
 apps={"Opsis","GearWin","OpsisMediaSuite","OpsisNewsCrawler","Kombos","san-shmera"}
-pages=["index.html","opsis.html","gearwin.html","media.html","crawler.html","kombos.html","chronikologio.html","support.html","showcase.html","crawler/index.html","chronikologio/index.html"]
+preview_repos={"HELLENIKA","Pagkosmia-Logotechnia-App","EnfiaPro","Opsis.UI-public"}
+products={"crawler":(14,"OpsisNewsCrawler"),"chronikologio":(10,"san-shmera"),"opsis":(9,"Opsis"),"gearwin":(9,"GearWin"),"media":(8,"OpsisMediaSuite"),"kombos":(7,"Kombos"),"hellenika":(6,"HELLENIKA"),"world-literature":(5,"Pagkosmia-Logotechnia-App"),"enfia":(7,"EnfiaPro"),"opsis-ui":(4,"Opsis.UI-public")}
+pages=["index.html","support.html","showcase.html"]+[p for slug in products for p in (slug+".html",slug+"/index.html")]
 data=json.loads((root/"release-data.js").read_text().split("=",1)[1].strip().rstrip(";"))
 assert set(data["releases"])==apps
 for repo,r in data["releases"].items():
@@ -28,7 +30,7 @@ class Check(HTMLParser):
                 assert u.scheme=="https",val
                 assert u.hostname in ("github.com","raw.githubusercontent.com"),val
                 bits=u.path.strip("/").split("/")
-                if bits and bits[0]=="gs-applabs" and len(bits)>1 and bits[1] not in ("gs-applabs",*apps):
+                if bits and bits[0]=="gs-applabs" and len(bits)>1 and bits[1] not in ("gs-applabs",*apps,*preview_repos):
                     raise AssertionError("Unexpected repository: "+val)
             elif u.path:
                 target=(self.parent/unquote(u.path)).resolve()
@@ -39,11 +41,18 @@ for page in pages:
     c=Check(page);c.feed((root/page).read_text(encoding="utf-8"))
     assert "main" in c.ids,page
 features=json.loads((root/"product-features.js").read_text(encoding="utf-8").split("=",1)[1].strip().rstrip(";"))
-assert set(features)=={"crawler","chronikologio"}
-for slug, expected, repo in [("crawler",14,"OpsisNewsCrawler"),("chronikologio",10,"san-shmera")]:
+assert set(features)==set(products)
+assert sum(len(a["features"]) for a in features.values())==79
+for slug,(expected,repo) in products.items():
     app=features[slug]
     assert app["repo"]==repo and re.fullmatch(r"[a-f0-9]{40}",app["ref"])
     assert len(app["features"])==expected
+    if repo in preview_repos: assert app["channel"] in {"beta","development","library"}
+    if repo in {"Pagkosmia-Logotechnia-App","EnfiaPro","Opsis.UI-public"}:
+        assert app["hero"] is None and all(not f[9] for f in app["features"])
+    for key,override in app.get("captureOverrides",{}).items():
+        assert key=="wpf" and repo=="san-shmera" and re.fullmatch(r"[a-f0-9]{40}",override["ref"])
+        assert override["directory"]=="docs/website-previews/wpf-80eae07/"
     ids=set()
     for f in app["features"]:
         assert len(f) in (10,11) and re.fullmatch(r"[a-z0-9-]+",f[0]) and f[0] not in ids
@@ -54,5 +63,9 @@ for slug, expected, repo in [("crawler",14,"OpsisNewsCrawler"),("chronikologio",
             for p in [shot[0]]+(shot[3:] if len(shot)==4 else []):
                 assert re.fullmatch(r"[A-Za-z0-9_/-]+\.webp",p) and ".." not in p
     for p in [root/(slug+".html"),root/slug/"index.html"]:
-        assert ('data-product-tour="'+slug+'"') in p.read_text(encoding="utf-8")
-print("PASS: eleven pages, public repository allowlist, asset/link integrity and 24 bilingual feature groups")
+        html=p.read_text(encoding="utf-8")
+        assert ('data-product-tour="'+slug+'"') in html
+        assert 'class="development-notice"' in html and 'class="product-stage"' in html
+        if repo in preview_repos: assert 'data-download=' not in html
+assert 'class="development-notice"' in (root/"index.html").read_text(encoding="utf-8")
+print("PASS: 23 pages, nine apps and developer library, 79 bilingual feature groups; public-release allowlist and development labels")

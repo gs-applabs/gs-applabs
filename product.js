@@ -3,7 +3,7 @@ const host=document.querySelector('[data-product-tour]');if(!host)return;
 const slug=host.dataset.productTour,app=window.GS_PRODUCT_FEATURES?.[slug];if(!app)return;
 const root=document.documentElement,all=(s,p=document)=>[...p.querySelectorAll(s)],esc=v=>String(v).replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
 const tr=(tag,en,el,attr='')=>'<'+tag+' '+attr+' data-en="'+esc(en)+'" data-el="'+esc(el)+'">'+esc(en)+'</'+tag+'>';
-const raw=p=>'https://raw.githubusercontent.com/gs-applabs/'+app.repo+'/'+app.ref+'/docs/product-snapshots/'+p;
+const raw=p=>{const [key,...parts]=p.split('/'),o=app.captureOverrides?.[key];return 'https://raw.githubusercontent.com/gs-applabs/'+app.repo+'/'+(o?o.ref+'/'+o.directory+parts.join('/'):app.ref+'/docs/product-snapshots/'+p)};
 const pic=s=>'<img src="'+raw(s[0])+'"'+(s[3]?' data-dark-src="'+raw(s[0])+'" data-light-src="'+raw(s[3])+'"':'')+' alt="'+esc(s[1])+'" loading="lazy" decoding="async">';
 const shot=s=>'<figure class="evidence"><button class="shot" type="button" data-tour-image="'+raw(s[0])+'"'+(s[3]?' data-dark-image="'+raw(s[0])+'" data-light-image="'+raw(s[3])+'"':'')+' data-caption-en="'+esc(s[1])+'" data-caption-el="'+esc(s[2])+'">'+pic(s)+'</button>'+tr('figcaption',s[1],s[2])+'</figure>';
 const steps=f=>[[f[5],f[6]],[f[7],f[8]]];

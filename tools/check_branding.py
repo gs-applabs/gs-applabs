@@ -7,7 +7,7 @@ import re
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ['index.html','opsis.html','gearwin.html','media.html','crawler.html','kombos.html','chronikologio.html','showcase.html','support.html','crawler/index.html','chronikologio/index.html']
+PAGES = ['index.html','showcase.html','support.html']+[p for slug in ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature','enfia','opsis-ui'] for p in (slug+'.html',slug+'/index.html')]
 PRODUCTS = ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature']
 errors = []
 def require(condition, message):
@@ -57,7 +57,8 @@ def main():
                 errors.append(str(error))
     catalog = (ROOT/'catalog.js').read_text(encoding='utf-8')
     apps = json.loads(catalog[catalog.index('['):catalog.rindex(']')+1])
-    require(len(apps)==6,'Unexpected released application catalogue count')
+    require(len(apps)==9,'Unexpected application catalogue count')
+    require(sum(a.get('channel') in ('beta','development') for a in apps)==3,'Preview channel labels missing')
     for app in apps:
         for shot in app['shots']:
             require(shot.endswith('.webp'),f"{app['repo']}: non-WebP gallery entry {shot}")
@@ -71,7 +72,7 @@ def main():
     require(not list((ROOT/'assets').rglob('*.png')), 'Legacy PNG present in public branding assets')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print('Branding checks passed: 12 pages, 12 adaptive pairs, 6 galleries, 7 social assets.')
+    print('Branding checks passed: 23 website pages, 12 adaptive pairs, 9 application listings, 7 social assets.')
 
 if __name__ == '__main__':
     main()

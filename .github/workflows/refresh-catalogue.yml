@@ -2,7 +2,7 @@ name: GS App Labs site - validate and publish
 on:
   push:
     branches: [main]
-    paths: ['*.html', '*.js', '*.css', 'crawler/**', 'chronikologio/**', 'assets/**', 'tools/build_feature_videos.py', 'tools/check_site.py', 'tools/browser_test.py', 'tools/refresh_releases.py', '.github/workflows/refresh-catalogue.yml']
+    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/check_site.py', 'tools/browser_test.py', 'tools/refresh_releases.py', '.github/workflows/refresh-catalogue.yml']
   workflow_dispatch:
   schedule:
     - cron: '21 5 * * 1,4'
@@ -14,7 +14,7 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -64,7 +64,7 @@ jobs:
         run: |
           mkdir -p /tmp/gs-public
           cp *.html site.css product.css catalog.js release-data.js site.js product.js product-features.js .nojekyll /tmp/gs-public/
-          cp -r crawler chronikologio /tmp/gs-public/
+          cp -r crawler chronikologio opsis gearwin media kombos hellenika world-literature enfia opsis-ui /tmp/gs-public/
           cp -r assets /tmp/gs-public/
       - uses: actions/upload-artifact@v4
         with:
