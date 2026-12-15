@@ -713,6 +713,10 @@
           "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
           "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
+        },
+        "latestScopedSource": {
+          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "scope": "Area-specific conflict admission; runtime acceptance open"
         }
       }
     },
@@ -756,6 +760,10 @@
           "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
           "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        },
+        "latestScopedSource": {
+          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "scope": "Area-specific conflict admission; runtime acceptance open"
         }
       }
     },
@@ -781,6 +789,10 @@
           "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
           "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        },
+        "latestScopedSource": {
+          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "scope": "Area-specific conflict admission; runtime acceptance open"
         }
       }
     },
@@ -1819,6 +1831,10 @@
           "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
           "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
+        },
+        "latestScopedSource": {
+          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "scope": "Area-specific conflict admission; runtime acceptance open"
         }
       }
     },
@@ -1910,7 +1926,13 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "scope": "Bounded Rainmeter scalar parameters"
+        }
+      }
     },
     {
       "id": "Opsis-O26",
@@ -1934,6 +1956,10 @@
           "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
           "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        },
+        "latestScopedSource": {
+          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "scope": "Area-specific conflict admission; runtime acceptance open"
         }
       }
     },
@@ -9608,8 +9634,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
-      "head": "5346e7bca7e220b2f67e947b753aa3af531be544",
+      "source": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+      "head": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -9641,6 +9667,40 @@
             "5346e7bca7e220b2f67e947b753aa3af531be544"
           ],
           "scope": "Native shell parity consolidated under current product name; former version-specific filename retired, historical Git retained. Source tree and selected sibling ancestry reconciliation."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA04",
+          "date": "2026-12-15",
+          "base": "5346e7bca7e220b2f67e947b753aa3af531be544",
+          "head": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "sourceCommits": [
+            "5f274210ffc73f7f48c22b26188995c276ad4a1f",
+            "26d09364e9f64741f6e9998bf3c88771bea504b1",
+            "8a252281d7101cc4cd50161e0ee6cc9f4c5b81b1",
+            "e7779355252d246242993078eccd81788ca8bfac",
+            "e76e33be1c964eaf43b5aaba1709111880b9dfa7",
+            "43094412341b23363c698530de9a5fe8dc051b53",
+            "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a"
+          ],
+          "files": 7,
+          "scope": "Existing area-specific native mod admission now shared by taskbar, Start appearance, classic Start and taskbar gestures; reject internal transition before/after fresh scan. Rainmeter literal parameters only for supported Time format, total CPU index and used memory mode. Six new regression assertions; exact-head CI pending. No new runtime or polling.",
+          "ci": {
+            "mergedSuccess": [
+              49640314504,
+              49640314454
+            ],
+            "priorGuardSuccess": [
+              49640747967
+            ],
+            "priorGuardJob": 152886676120,
+            "pendingLatest": [
+              49641783975,
+              49641783707,
+              49641783648
+            ]
+          },
+          "certificationCreditAdded": 0,
+          "remaining": "Exact CI, actual native coexistence, physical gates, additional Rainmeter parity, Explorer and marketplace, criterion reconciliation."
         }
       ],
       "branchAudit": {
