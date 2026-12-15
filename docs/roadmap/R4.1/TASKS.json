@@ -890,7 +890,7 @@
         "GS2-O13.3"
       ],
       "readerRequirements": [],
-      "state": "partial-source-implemented",
+      "state": "partial-source-implemented; R146–R147 candidate",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-02",
@@ -914,9 +914,42 @@
           "physicalAcceptance": false,
           "newMilestoneCredit": 0,
           "remaining": "Actual reviewed model/ROCm inference, integrated tests, production media and physical GPU. R134 parallel diverged 7 ahead/101 behind at audit; no merge."
-        }
+        },
+        "sourceExtensions": [
+          {
+            "date": "2026-12-15",
+            "passes": [
+              "R146",
+              "R147"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "827f66d7defdcc4f6326c7ca7ca59e9b582f852f",
+            "ledger": "2ed1dbe4e4231a10a2c72ad1dd5ce0bb689dad5b",
+            "milestoneRefs": [
+              "CE01"
+            ],
+            "files": 7,
+            "additions": 334,
+            "deletions": 21,
+            "implementation": [
+              "Four/eight-weight shared skin blend for positions, normals and tangents with bounded allocation and attribute checks",
+              "Bounded GLB reader with structural validation and embedded-buffer limits"
+            ],
+            "localTests": {
+              "pass": 14,
+              "total": 14,
+              "scope": "Exact source/test Git blobs, standalone numerical and file-container tests"
+            },
+            "integrationTests": {
+              "authored": 2,
+              "executed": false
+            },
+            "newMilestoneCredit": 0,
+            "remaining": "Actual GLB/PBR integration regression, broader extension conformance, GPU renderer parity, real scene acceptance; no GPU or approved model inference."
+          }
+        ]
       },
-      "next": "Run full R144 and R145 with approved models; reconcile parallel R134 sources before renderer changes; actual GPU/production scenes and visual/physical acceptance last."
+      "next": "Run full GLB/PBR integration, reconcile parallel renderer, implement residual features, validate real AI and scene media; physical certification last."
     },
     {
       "id": "Opsis-O14",
@@ -9953,5 +9986,36 @@
       "certificationCreditAdded": 0,
       "productionRelease": false
     }
-  ]
+  ],
+  "cinematicLatestExecution": {
+    "date": "2026-12-15",
+    "passes": [
+      "R146",
+      "R147"
+    ],
+    "branch": "chatgpt/cinematic-code-first-r135",
+    "source": "827f66d7defdcc4f6326c7ca7ca59e9b582f852f",
+    "ledger": "2ed1dbe4e4231a10a2c72ad1dd5ce0bb689dad5b",
+    "milestoneRefs": [
+      "CE01"
+    ],
+    "files": 7,
+    "additions": 334,
+    "deletions": 21,
+    "implementation": [
+      "Four/eight-weight shared skin blend for positions, normals and tangents with bounded allocation and attribute checks",
+      "Bounded GLB reader with structural validation and embedded-buffer limits"
+    ],
+    "localTests": {
+      "pass": 14,
+      "total": 14,
+      "scope": "Exact source/test Git blobs, standalone numerical and file-container tests"
+    },
+    "integrationTests": {
+      "authored": 2,
+      "executed": false
+    },
+    "newMilestoneCredit": 0,
+    "remaining": "Actual GLB/PBR integration regression, broader extension conformance, GPU renderer parity, real scene acceptance; no GPU or approved model inference."
+  }
 }
