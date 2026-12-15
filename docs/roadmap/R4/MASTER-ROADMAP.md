@@ -817,3 +817,22 @@ Recovered all 2,526 distinct nonempty Greek draft rows from 19 historical packag
 ### HELLENIKA — MULTI300-05I (2026-12-15)
 
 58 new catalogue comparisons across four works (05I1: 8, 05I2: 50), 24 correction candidates. [I1](https://github.com/gs-applabs/HELLENIKA/commit/7cf5bc7fca67b72ae63606dea52ea7c4dd6ed948), [I2](https://github.com/gs-applabs/HELLENIKA/commit/c9df1daa24b89f2b90dab65661d6787db003bd3d), [overlay](https://github.com/gs-applabs/HELLENIKA/commit/e4569868ad799147ace372b9bfc7fbc3f134618d). 32 earlier MULTI300 review files and aggregate audits screened; no selected work-ID overlap within MULTI300. All 58 exact UTF-8 SHA-256 recomputations from P369 source exports matched source and P564–567 delta fields; 58 distinct work/ref keys, 44 distinct exact source hashes, zero mismatches; review and overlay files read back. The two comic compilations are substantially parallel: no independent literary-passage credit for their parallel witnesses. No immutable corpus extraction, new English, runtime replay, or independent certification. MULTI300-05: 266/300 (88.67%), 34 remaining; cumulative MULTI300-01–05I: 1479 catalogue comparisons and 137 correction candidates, on the previous reported baseline. Overall master roadmap percentage not recalculated.
+
+
+## R4-UI070-PARITY-01 — unified version correction and consumer migration (15/12/2026)
+
+[Exact source candidate 1596abc](https://github.com/gs-applabs/Opsis.UI-public/commit/1596abc36e18fc0bbe296df9abebb090013308a5) fast-forwarded to candidate/ui-0.7.0 without losing prior history. Common product version 0.7.0 for managed components, native version resource, generated CSS/JSON/seven XAML files, deterministic WPF and unified distribution contracts. Stable assembly ABI retained separately for binary compatibility; historical delivery not rewritten. Existing source and hash admission gates retained. Nine actual consumer changes:
+
+| Application | Commit | State |
+|---|---|---|
+| OPSIS | [c0bd25e](https://github.com/gs-applabs/Opsis/commit/c0bd25e0b6cf7e4474b76fab7b86e961d87db363) | Existing exact WinForms 0.7.0; minimum version corrected; new provider CI pending |
+| OpsisMediaSuite | [0ccefcd](https://github.com/gs-applabs/OpsisMediaSuite/commit/0ccefcd6811504efebdb62c6c95c60ed5da246ae) | Exact canonical 0.7.0 CSS copied; Electron acceptance pending |
+| GearWin | [917f32d](https://github.com/gs-applabs/GearWin/commit/917f32dbe5cf67c44645cd4871284fae30dfb) | Canonical midnight XAML; conditional exact-hash WPF candidate reference and actual file version; production fallback retained |
+| OpsisNewsCrawler | [d15a2aa](https://github.com/gs-applabs/OpsisNewsCrawler/commit/d15a2aaebf49a1edf519e3939d1fb7d1d4264b43) | Existing exact WinForms 0.7.0; minimum version corrected; new provider CI pending |
+| san-shmera | [3aab31e](https://github.com/gs-applabs/san-shmera/commit/3aab31e246e6c1c08b81f796753551b5a0b8785c) | WinForms minimum 0.7.0; exact-hash WPF candidate admission, version check; old production pin retained |
+| Kombos | [75b9d54](https://github.com/gs-applabs/Kombos/commit/75b9d543545e32dfc7c6477417958a360b355fd9) | Candidate WPF 0.7.0 actual file version gate |
+| EnfiaPro | [238160c](https://github.com/gs-applabs/EnfiaPro/commit/238160c7451936f4c3c9160f498668c85419d3f9) | Candidate WPF 0.7.0 actual file version gate |
+| HELLENIKA | [00259fc](https://github.com/gs-applabs/HELLENIKA/commit/00259fc1d778cc9eb4c57d8ff93f6e64c618ceee) | R4.1 isolated 1.5 branch WPF candidate version gate |
+| Pagkosmia-Logotechnia-App | [aaab63f](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/aaab63f0d3a8b447ecbdd4597b916f090237d677) | R4.1 isolated 1.5 branch WPF candidate version gate |
+
+New exact provider build, native and consumer validation, production pin promotion and coordinated binary replacement remain pending; no fresh CI observed immediately after ref update. Existing historical DLLs are not relabeled. Website/private PGK and unlocated applications remain outside this completed source change. No certification or milestone promotion. R4/R4.1 kept separate.
