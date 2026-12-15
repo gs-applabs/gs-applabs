@@ -219,3 +219,8 @@ All nine committed files matched on reread. Each comparison returned one changed
 | Pagkosmia-Logotechnia-App | `main` | `341a5a8b7b0661c87a919666a570f3316e9f596f` | [a34f913652c9fbf90c9149449f9c3caf28d5affc](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/a34f913652c9fbf90c9149449f9c3caf28d5affc) | Flexible library rows, title and author tooltips and visible result range |
 
 4/4 source files matched on readback. Each immediate-parent comparison showed one changed file. Two intervening PGK commits excluded. 15 CSS selector groups parsed. Three C# source delimiter checks only. At inspection Media Suite had 12 queued/pending [runs](https://github.com/gs-applabs/OpsisMediaSuite/commit/74b341a69d7a38be67e83ffe06611c127a4d292b/checks). No runs returned for the other three. No runtime, DPI or visual approval claimed. No operational credit added.
+
+
+### 15/12/2026 — PGK E003 S35 recovered-source editing
+
+Completed two actual bilingual packets [013](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/c143e0f392c2f9b4232086a1c4fb1c4348bd19d9) and [014](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/d3a0c88d2bf74d932ee56d53bffdc150a7bbc282): 150 reviews, 63 corrections, exact recovered source hashes, no ledger overlap. S29–35 525/254; 1050 unique historical evidence IDs (229+881−60) of 1900 Barre historical rows (55.26%), zero canonical credits. Full historical workbook integration CI 49458975870 PASS; current S35 CI pending. Full R260 still unavailable. No change to 8.03% snapshot review, 100% draft target, PGK 14.29% operational acceptance, global 35.90% verified /40.06% including implementation. [Full evidence](apps/Pagkosmia-Logotechnia.md).
