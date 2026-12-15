@@ -62,6 +62,8 @@ Cinematic distinct 55/75 implemented-or-observed milestones (73.33%); R135–R14
 
 ### Media Suite
 
+- [Candidate 0ae3910](https://github.com/gs-applabs/OpsisMediaSuite/commit/0ae3910a22e9455377010347baf51916a096594c). Shared 20 themes across main window, flyout and Help. Localized tab navigation in 20 languages, keyboard search and 340 px layout checked in Chromium. DSP preset validation, subtitle round-trip and batch copy planning updated. Node 588 passed, four skipped, zero failures. Verified 35 renderer files against local ASAR fixtures including changed and missing CSS. Full Windows installer lifecycle and installed host acceptance remain open.
+
 - [Candidate c93540f](https://github.com/gs-applabs/OpsisMediaSuite/commit/c93540fdec16031b78a2119ab1a7080056c16d35). Partial passes 02-04: theme switches, live seek and volume feedback, Equalizer APO gain handling and adjacent numbered SRT cues. 584 Node tests passed, four skipped, zero failures. Chromium checks passed across 20 skins. Installed host and physical acceptance remain open.
 
 - [Candidate b1ed975](https://github.com/gs-applabs/OpsisMediaSuite/commit/b1ed975dfeb5799cc4967cafbc3d3dfcf9d86ac5) · [Windows CI](https://github.com/gs-applabs/OpsisMediaSuite/actions/runs/49636705411). Merged A3 into chatgpt/r4-collage-visual-closure with UI 0.7.0 CSS. Added session-aware page and widget controls with host pause and stop. Node 581 passed, 4 skipped, 0 failed. Windows plugin tests 20/20 passed. Package identity and ZIP SHA-256 verified (484635044b60185fb3eef5bfb03236c3bf29c8096c0ffa36e69a7f93f3803acd). Physical acceptance remains open.
