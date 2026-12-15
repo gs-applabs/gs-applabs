@@ -237,3 +237,8 @@ GearWin 8/18 verified (44.44%), 9/18 including implementation (50.00%). R4 112/3
 ### 15/12/2026 — PGK E003 S36 recovered-source editing
 
 Completed [015](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/7a368ba1e4fece5dfd23a2c7fa983f460d2fb7eb) and [016](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/6c47d9744e16ea9708376e319552b70f0fa54857): 150 reviews, 74 corrections, exact recovered source hashes, no ledger overlap. S29–36 675/328; 1200 unique historical evidence IDs (229+1031−60) of 1900 Barre historical rows (63.16%), zero canonical credits. S35 CI passed, S36 CI pending. Full R260 still unavailable. No change to 8.03% snapshot review, 100% draft target, PGK 14.29% operational acceptance, global 35.90% verified /40.06% including implementation. [Full evidence](apps/Pagkosmia-Logotechnia.md).
+
+
+### 15/12/2026 — PGK E003 S37 recovered-source editing
+
+Completed [017](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/970539ef8df040273f050c606e8b4a0d21b7364c) and [018](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/fe199a825ab6a9f8f3d6aabc0e4489e3fbee4e35): 150 reviews, 72 corrections, exact recovered source hashes, no ledger overlap. S29–37 825/400; 1350 unique historical evidence IDs (229+1181−60) of 1900 Barre historical rows (71.05%), zero canonical credits. S36 CI passed, S37 CI pending. Full R260 still unavailable. No change to 8.03% snapshot review, 100% draft target, PGK 14.29% operational acceptance, global 35.90% verified /40.06% including implementation. [Full evidence](apps/Pagkosmia-Logotechnia.md).
