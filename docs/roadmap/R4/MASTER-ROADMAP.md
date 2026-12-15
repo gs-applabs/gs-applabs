@@ -630,3 +630,8 @@ Historical bilingual coverage 1,766/1,766 (100%); independently hashed the recov
 ### 15/12/2026 — PGK E003 S71 (requested S68; synchronized with S70)
 
 Reviewed historical Theatre packet 020, 75 new rows, 17 proposed Greek corrections, 58 retained. [Candidate](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/1379631effbfd9fa85345d1738f607cf4675112f). Theatre historical coverage 1500/2263 (66.28%), 763 remaining; combined 3266/4029 (81.06%). Packet readback confirms 75 unique IDs; independent SHA-256 recomputation and canonical alignment pending. No new canonical credit. CI 49530275146 completed successfully in all three jobs, including synthetic install/uninstall and exact WPF synthetic smoke; this is not full R376 production replay or distribution certification. Next Theatre packet 021 index 0.
+
+
+### 15/12/2026 — PGK E003 S72
+
+Historical Theatre packets 021–022: 150 newly reviewed bilingual rows, 37 proposed Greek corrections, 113 retained; remote readback confirms 150 unique IDs within the two packets. [021](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/78939453a88a0f5786b8a7345e0e8096bd347701), [022](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/06d2b8f35b2265a40fc59b69d1c6546f7da4199c). Theatre historical coverage 1650/2263 (72.91%), 613 remaining; combined 3416/4029 (84.79%). Independent SHA-256 and canonical alignment pending; no new canonical credit or production certification. Next packet 023 index 0. Target 500 not achieved in this pass.
