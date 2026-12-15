@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "1a6c91e5e3e7857ce02bcd25cb792ee57604f1fd",
+      "head": "346a4630071534c9b1eddf772aa4d13cf515af07",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -174,6 +174,14 @@
           "conclusion": "failure",
           "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49542387503",
           "head": "1a6c91e5e3e7857ce02bcd25cb792ee57604f1fd"
+        },
+        {
+          "id": 49546123530,
+          "name": "Hellenika WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49546123530",
+          "head": "346a4630071534c9b1eddf772aa4d13cf515af07"
         }
       ],
       "motionXamlAttachments": 34,
@@ -187,7 +195,7 @@
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "d896ef9301f416e9e415139fa414d86e18274e0a",
+      "head": "5e5f003ff7e82a32e394a29313ee17a268170de0",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -356,6 +364,14 @@
           "conclusion": "success",
           "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49542263480",
           "head": "d896ef9301f416e9e415139fa414d86e18274e0a"
+        },
+        {
+          "id": 49546219287,
+          "name": "PGK WPF .NET 11 Windows CI",
+          "status": "queued",
+          "conclusion": null,
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49546219287",
+          "head": "5e5f003ff7e82a32e394a29313ee17a268170de0"
         }
       ],
       "motionXamlAttachments": 30,
@@ -434,9 +450,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Wide/compact adaptive headers, wrapped PGK reader controls, adaptive library and TOC, added runtime chrome assertions; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus header padding reduced, preview/export captions become icon-only with accessible names and tooltips, search and mode controls narrowed; full controls restored outside compact focus.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; HELLENIKA native diagnostics measured three 286/287px wide panes but 134px height at 960x620; compact reader tool/action strips are now horizontally scrollable, commands preserved, no threshold relaxation. PGK prior compact candidate 5bb33c7 passed all three CI jobs.",
+        "implementation": "Wide/compact adaptive headers, wrapped PGK reader controls, adaptive library and TOC, added runtime chrome assertions; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus header padding reduced, preview/export captions become icon-only with accessible names and tooltips, search and mode controls narrowed; full controls restored outside compact focus.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; HELLENIKA native diagnostics measured three 286/287px wide panes but 134px height at 960x620; compact reader tool/action strips are now horizontally scrollable, commands preserved, no threshold relaxation. PGK prior compact candidate 5bb33c7 passed all three CI jobs.; HELLENIKA prior native pane height increased 134 to 174px; latest compact reader frame margins reclaim another 18 DIP without reducing original 180px threshold (1883bc6).",
         "remaining": "Windows smoke result, actual DPI/size screenshot and real-data layout acceptance; Native confirmation of unchanged 150px reader height and visual acceptance.",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     },
     {
@@ -490,9 +506,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus layout candidate preserves reader controls and original smoke threshold.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK native reader smoke passed on 5bb33c7; HELLENIKA tool-row geometry correction is pending CI.",
+        "implementation": "PGK reader bounds; HELLENIKA recent-work navigation; HELLENIKA opening tab explicitly saves position; full-corpus search navigates by stable section reference; PGK ranked corpus results resolve stable block IDs; missing IDs reported without opening a new tab; PGK within-work and annotation results navigate by stable block identifier; Compact reader native smoke assertions expanded on both apps; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; HELLENIKA rejects missing/ambiguous search references before changing selected work; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact focus layout candidate preserves reader controls and original smoke threshold.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK native reader smoke passed on 5bb33c7; HELLENIKA tool-row geometry correction is pending CI.; HELLENIKA compact reader frame spacing candidate after measured 174px failure; PGK 49542263480 passed.",
         "remaining": "Actual Windows execution; resume/pagination and focus acceptance; Native verification and real corpus acceptance.",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     },
     {
@@ -504,9 +520,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK accessible aligned block labels; existing pair/triple modes retained; HELLENIKA triple pane width/height assertions at minimum window size; PGK paired/triple layout assertions for available modes at compact focused size; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact viewport candidate without altering paired/triple modes or geometry thresholds.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK paired/triple geometry gate passed on 5bb33c7 synthetic fixture; HELLENIKA 134px vs required 180px, new scrollable compact rows pending.",
+        "implementation": "PGK accessible aligned block labels; existing pair/triple modes retained; HELLENIKA triple pane width/height assertions at minimum window size; PGK paired/triple layout assertions for available modes at compact focused size; PGK compact reader smoke now settles the dispatcher before measuring and logs actual viewport and column widths; thresholds unchanged; PGK diagnostic confirmed scroll height 143 at 1000x650; compact focus header eliminates third row and keeps all commands; test added, original geometry thresholds retained; PGK compact viewport candidate without altering paired/triple modes or geometry thresholds.; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK paired/triple geometry gate passed on 5bb33c7 synthetic fixture; HELLENIKA 134px vs required 180px, new scrollable compact rows pending.; HELLENIKA 60/60 unit tests passed but 174px vs 180px triple-reader smoke failed. New margin candidate 1883bc6 pending.",
         "remaining": "Native test execution and visual acceptance; no multi-DPI certification; Native paired/triple layout verification.",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     },
     {
@@ -546,9 +562,9 @@
       "verified": false,
       "scope": "HELLENIKA",
       "closureEvidence": {
-        "implementation": "HELLENIKA copy section citation with actual local IDs and keyboard concordance navigation; Glossary search includes meanings and ranks exact terms; source credits appended to citations; isolated manuscript extraction folder; 40 introductory glossary terms and keyboard concordance; HELLENIKA concordance counts, accessible result status, unique live reference validation and actual reader navigation; HELLENIKA concordance now counts every occurrence and matching section even beyond display limit, asynchronous cancellation on replacement/close, regression test; historical sourced lexicon and manuscript workflow still incomplete.",
+        "implementation": "HELLENIKA copy section citation with actual local IDs and keyboard concordance navigation; Glossary search includes meanings and ranks exact terms; source credits appended to citations; isolated manuscript extraction folder; 40 introductory glossary terms and keyboard concordance; HELLENIKA concordance counts, accessible result status, unique live reference validation and actual reader navigation; HELLENIKA concordance now counts every occurrence and matching section even beyond display limit, asynchronous cancellation on replacement/close, regression test; historical sourced lexicon and manuscript workflow still incomplete.; HELLENIKA explicit user-triggered external scholarly dictionary access via Perseus/Scaife ATLAS; offline introductory glossary remains. Full offline historical lexicon and verified manuscript page index still missing.",
         "remaining": "Sourced lexicon and manuscript navigation; native concordance acceptance",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     },
     {
@@ -560,9 +576,9 @@
       "verified": false,
       "scope": "PGK",
       "closureEvidence": {
-        "implementation": "PGK persistent local dated reading journal with add/delete/open; PGK series drill-down and fixture journal persistence assertion; PGK actual series counts and genre/series browser; PGK journal multiword search, current-work filter, edit preserving entry ID/time, unique-work opening and filter fixture; PGK catalogue explorer now groups by six dimensions including original language, plot decade and author, with independent work filter and counts. Sourced literary movements still incomplete.",
+        "implementation": "PGK persistent local dated reading journal with add/delete/open; PGK series drill-down and fixture journal persistence assertion; PGK actual series counts and genre/series browser; PGK journal multiword search, current-work filter, edit preserving entry ID/time, unique-work opening and filter fixture; PGK catalogue explorer now groups by six dimensions including original language, plot decade and author, with independent work filter and counts. Sourced literary movements still incomplete.; PGK sourced movement and literary-tradition browser with 7 initial author associations, exact normalized aliases, unknown status, source display and regression checks (5e5f003). Full catalogue classification remains incomplete.",
         "remaining": "Sourced movement classification and native journal tests",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     },
     {
@@ -574,9 +590,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.",
+        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.; HELLENIKA searchable geographic author index of six sourced place associations across three authors, with coverage and catalogue navigation (346a463). PGK sourced literary tradition grouping; geographical atlas map and broader validated geographic records remain incomplete. PGK chronology/explorer previous CI passed.",
         "remaining": "Sourced geographic atlas and historical validation",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     },
     {
@@ -616,9 +632,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.",
+        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.; New geographic and movement browser filters, keyboard navigation and source display. Full accessibility review remains.",
         "remaining": "Full keyboard, speech, screen reader and contrast review",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     },
     {
@@ -644,9 +660,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.",
+        "implementation": "Branch commits and CI recorded; HELLENIKA WPF compiled and 58/59 tests passed on prior head; sole failure pinned-actions contract fixed with two exact SHA substitutions using skip ci, no intro content or process changed; HELLENIKA CI 49539000733: build and all 59 tests passed, native triple-pane min-size smoke failed; compact focused header changes (two rows, shorter search, smaller margins), dispatcher settle and explicit geometry diagnostics committed d965aa0; thresholds unchanged.; PGK 49539191574 completed all three jobs successfully on previous head; latest 49542263480 in progress. HELLENIKA previous build/59 tests passed but native triple-pane failed; next CI 49542387503 queued.; PGK 49542263480 success on d896ef9; HELLENIKA 49542387503 60/60 unit tests passed, native layout failure; new exact heads pending.",
         "remaining": "Native tests, real-corpus visual acceptance, no release authorization",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "Non-intro closure 07; PGK d896ef9 CI success, HELLENIKA 1a6c91e CI native failure; new heads pending."
       }
     }
   ],
@@ -657,32 +673,32 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "non-intro-closure-06",
+    "pass": "non-intro-closure-07",
     "date": "2026-12-15",
     "runs": [
       [
         {
-          "id": 49542387503,
+          "id": 49546123530,
           "name": "Hellenika WPF .NET 11 Windows CI",
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49542387503",
-          "head": "1a6c91e5e3e7857ce02bcd25cb792ee57604f1fd"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49546123530",
+          "head": "346a4630071534c9b1eddf772aa4d13cf515af07"
         }
       ],
       [
         {
-          "id": 49542263480,
+          "id": 49546219287,
           "name": "PGK WPF .NET 11 Windows CI",
-          "status": "in_progress",
+          "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49542263480",
-          "head": "d896ef9301f416e9e415139fa414d86e18274e0a"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49546219287",
+          "head": "5e5f003ff7e82a32e394a29313ee17a268170de0"
         }
       ]
     ],
-    "remaining": "20/20 partial, 0% formally certified; PGK previous exact-head 5bb33c7 all 3 jobs successful, latest candidate pending; HELLENIKA native triple pane height failed (134px vs 180px), latest scrollable-tool correction and reference/chronology additions pending; geographic atlas and historical lexicon/movement data remain incomplete; intro excluded.",
-    "previousPass": "non-intro-closure-05"
+    "remaining": "20/20 partial, 0% formally certified; new native layout correction pending, full geographic atlas and metadata coverage, offline lexicon and manuscript navigation remain implementation gaps. User target: functional closure before certification. Intro excluded.",
+    "previousPass": "non-intro-closure-06"
   },
   "readinessEstimate": {
     "date": "2026-12-15",
@@ -863,7 +879,7 @@
       }
     },
     "roadmapNonIntroComparableEstimate": 79,
-    "note": "Conservative score changes only where previous PGK native and synthetic CI closed concrete gates; newly added features with substantial remaining gaps retain prior scores. Latest heads not certified."
+    "note": "Closure 07: newly implemented sourced starter datasets and margin correction are not scored as closure of remaining full requirements; prior estimates preserved. PGK latest completed predecessor CI green."
   },
   "codeFirstReconciliation": {
     "revision": "R41-CODE-FIRST-01",
