@@ -43,7 +43,7 @@ with sync_playwright() as p:
             page.keyboard.press("Escape")
             assert not page.locator("dialog").is_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
-        for slug,count in [("crawler",14),("chronikologio",10),("opsis",9),("gearwin",9),("media",8),("kombos",7),("hellenika",6),("world-literature",5),("enfia",7),("opsis-ui",4)]:
+        for slug,count in [("crawler",16),("chronikologio",13),("opsis",14),("gearwin",12),("media",10),("kombos",9),("hellenika",11),("world-literature",10),("enfia",9),("opsis-ui",5)]:
             page.goto(base+slug+"/",wait_until="domcontentloaded")
             assert page.locator(".feature-row").count()==count
             assert page.locator("[data-demo]").count()==count
@@ -56,6 +56,9 @@ with sync_playwright() as p:
             assert page.locator(".feature-index-grid a").count()==count
             assert page.locator(".development-notice").is_visible()
             assert page.locator(".product-stage").is_visible()
+            if slug in {"hellenika","world-literature"}:
+                assert page.locator(".roadmap-preview").is_visible()
+                assert "1.5.0" in page.locator(".roadmap-preview").inner_text()
             if slug in {"hellenika","world-literature","enfia","opsis-ui"}:
                 assert page.locator("[data-download]").count()==0
             else:

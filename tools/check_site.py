@@ -6,7 +6,7 @@ import json,re
 root=Path(__file__).resolve().parents[1]
 apps={"Opsis","GearWin","OpsisMediaSuite","OpsisNewsCrawler","Kombos","san-shmera"}
 preview_repos={"HELLENIKA","Pagkosmia-Logotechnia-App","EnfiaPro","Opsis.UI-public"}
-products={"crawler":(14,"OpsisNewsCrawler"),"chronikologio":(10,"san-shmera"),"opsis":(9,"Opsis"),"gearwin":(9,"GearWin"),"media":(8,"OpsisMediaSuite"),"kombos":(7,"Kombos"),"hellenika":(6,"HELLENIKA"),"world-literature":(5,"Pagkosmia-Logotechnia-App"),"enfia":(7,"EnfiaPro"),"opsis-ui":(4,"Opsis.UI-public")}
+products={"crawler":(16,"OpsisNewsCrawler"),"chronikologio":(13,"san-shmera"),"opsis":(14,"Opsis"),"gearwin":(12,"GearWin"),"media":(10,"OpsisMediaSuite"),"kombos":(9,"Kombos"),"hellenika":(11,"HELLENIKA"),"world-literature":(10,"Pagkosmia-Logotechnia-App"),"enfia":(9,"EnfiaPro"),"opsis-ui":(5,"Opsis.UI-public")}
 pages=["index.html","support.html","showcase.html"]+[p for slug in products for p in (slug+".html",slug+"/index.html")]
 data=json.loads((root/"release-data.js").read_text().split("=",1)[1].strip().rstrip(";"))
 assert set(data["releases"])==apps
@@ -42,11 +42,13 @@ for page in pages:
     assert "main" in c.ids,page
 features=json.loads((root/"product-features.js").read_text(encoding="utf-8").split("=",1)[1].strip().rstrip(";"))
 assert set(features)==set(products)
-assert sum(len(a["features"]) for a in features.values())==79
+assert sum(len(a["features"]) for a in features.values())==109
 for slug,(expected,repo) in products.items():
     app=features[slug]
     assert app["repo"]==repo and re.fullmatch(r"[a-f0-9]{40}",app["ref"])
     assert len(app["features"])==expected
+    if slug in {"hellenika","world-literature"}:
+        assert app["roadmapPreview"]=={"target":"1.5.0","revision":"R4.1","status":"development-only","noInstaller":True}
     if repo in preview_repos: assert app["channel"] in {"beta","development","library"}
     if repo in {"Pagkosmia-Logotechnia-App","EnfiaPro","Opsis.UI-public"}:
         assert app["hero"] is None and all(not f[9] for f in app["features"])
@@ -55,6 +57,9 @@ for slug,(expected,repo) in products.items():
         assert override["directory"]=="docs/website-previews/wpf-80eae07/"
     ids=set()
     for f in app["features"]:
+        if len(f)==11 and isinstance(f[10],str):
+            assert f[10] in {"planned-r4","preview-r41"} and not f[9]
+            if f[10]=="preview-r41": assert slug in {"hellenika","world-literature"}
         assert len(f) in (10,11) and re.fullmatch(r"[a-z0-9-]+",f[0]) and f[0] not in ids
         ids.add(f[0])
         assert all(isinstance(s,str) and s.strip() for s in f[1:9])
@@ -68,4 +73,4 @@ for slug,(expected,repo) in products.items():
         assert 'class="development-notice"' in html and 'class="product-stage"' in html
         if repo in preview_repos: assert 'data-download=' not in html
 assert 'class="development-notice"' in (root/"index.html").read_text(encoding="utf-8")
-print("PASS: 23 pages, nine apps and developer library, 79 bilingual feature groups; public-release allowlist and development labels")
+print("PASS: 23 pages, nine apps and developer library, 109 bilingual feature groups; public-release allowlist and development labels")

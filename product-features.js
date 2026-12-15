@@ -297,6 +297,32 @@ window.GS_PRODUCT_FEATURES = {
             "Παράδειγμα οδηγού"
           ]
         ]
+      ],
+      [
+        "source-quality",
+        "Source quality & offline resilience",
+        "Ποιότητα πηγών και offline ανθεκτικότητα",
+        "R4 includes source timestamps, shared request budgets, cache, failure handling and clear delayed-data indications. Final provider tests remain distinct.",
+        "Το R4 περιλαμβάνει χρονικές σημάνσεις πηγών, κοινά όρια αιτημάτων, cache, χειρισμό αστοχιών και σαφείς ενδείξεις καθυστέρησης. Οι τελικοί έλεγχοι παρόχων είναι χωριστοί.",
+        "Inspect source timestamp",
+        "Έλεγξε χρονική σήμανση πηγής",
+        "Review cached or delayed state",
+        "Δες κατάσταση cache ή καθυστέρησης",
+        [],
+        "planned-r4"
+      ],
+      [
+        "ai-gateway",
+        "Optional AI assistance",
+        "Προαιρετική υποστήριξη AI",
+        "The roadmap includes optional KOMBO integration and user-controlled AI assistance. It does not imply free external API access or fact checking.",
+        "Το roadmap περιλαμβάνει προαιρετική διασύνδεση KOMBO και βοήθεια AI με έλεγχο χρήστη. Δεν συνεπάγεται δωρεάν εξωτερικά API ή επαλήθευση ειδήσεων.",
+        "Review optional provider consent",
+        "Έλεγξε συναίνεση προαιρετικού παρόχου",
+        "Inspect source-linked assistance",
+        "Δες υποστήριξη με παραπομπές",
+        [],
+        "planned-r4"
       ]
     ]
   },
@@ -525,6 +551,45 @@ window.GS_PRODUCT_FEATURES = {
           ]
         ],
         true
+      ],
+      [
+        "atlas",
+        "Cultural atlas & museum",
+        "Πολιτιστικός άτλαντας και μουσείο",
+        "R4 includes offline maps, cultural collections and source-backed illustrations, subject to provenance and rights review.",
+        "Το R4 περιλαμβάνει offline χάρτες, πολιτιστικές συλλογές και τεκμηριωμένες εικόνες, με έλεγχο προέλευσης και δικαιωμάτων.",
+        "Choose a cultural region",
+        "Επίλεξε πολιτιστική περιοχή",
+        "Review approved source and map",
+        "Έλεγξε εγκεκριμένη πηγή και χάρτη",
+        [],
+        "planned-r4"
+      ],
+      [
+        "genealogy",
+        "Private genealogy",
+        "Ιδιωτική γενεαλογία",
+        "The development roadmap includes local GEDCOM and family views with explicit privacy and consent boundaries. No family data is shared in this presentation.",
+        "Το roadmap περιλαμβάνει τοπικό GEDCOM και οικογενειακές προβολές με σαφή όρια ιδιωτικότητας και συναίνεσης. Δεν κοινοποιούνται οικογενειακά δεδομένα.",
+        "Review local import scope",
+        "Έλεγξε τοπική εισαγωγή",
+        "Inspect private family relationships",
+        "Δες ιδιωτικές οικογενειακές σχέσεις",
+        [],
+        "planned-r4"
+      ],
+      [
+        "ics",
+        "Calendar import & export",
+        "Εισαγωγή και εξαγωγή ημερολογίου",
+        "Documented development includes bounded ICS import/export, date and time-zone handling and private-calendar safeguards.",
+        "Η ανάπτυξη περιλαμβάνει οριοθετημένη εισαγωγή/εξαγωγή ICS, ημερομηνίες, ζώνες ώρας και προστασία ιδιωτικού ημερολογίου.",
+        "Review event selection",
+        "Έλεγξε επιλογή γεγονότων",
+        "Verify dates and export scope",
+        "Επαλήθευσε ημερομηνίες και εξαγωγή",
+        [],
+        "planned-r4"
       ]
     ],
     "captureOverrides": {
@@ -731,6 +796,71 @@ window.GS_PRODUCT_FEATURES = {
         "Εγκατάστησε εγκεκριμένες συμβατές επεκτάσεις",
         [],
         true
+      ],
+      [
+        "start-shell",
+        "Start & launcher",
+        "Έναρξη και εκκινητής",
+        "R4 includes Start replacement, launcher and search with native fallback and compatibility checks. This is a development objective.",
+        "Το R4 περιλαμβάνει αντικατάσταση Έναρξης, εκκινητή και αναζήτηση με εγγενή εναλλακτική και ελέγχους συμβατότητας. Στόχος ανάπτυξης.",
+        "Choose compatible shell option",
+        "Επίλεξε συμβατή λειτουργία κελύφους",
+        "Verify native fallback",
+        "Έλεγξε εγγενή επαναφορά",
+        [],
+        "planned-r4"
+      ],
+      [
+        "explorer-studio",
+        "Explorer Studio",
+        "Explorer Studio",
+        "The roadmap covers Explorer tabs, command bar, context actions and session handling; final acceptance is separate.",
+        "Το roadmap καλύπτει καρτέλες Explorer, γραμμή εντολών, μενού περιβάλλοντος και συνεδρίες· η τελική αποδοχή είναι χωριστή.",
+        "Explore planned tabs and commands",
+        "Εξερεύνησε σχεδιαζόμενες καρτέλες και εντολές",
+        "Review session compatibility",
+        "Έλεγξε συμβατότητα συνεδρίας",
+        [],
+        "planned-r4"
+      ],
+      [
+        "shell-surfaces",
+        "Taskbar & shell surfaces",
+        "Γραμμή εργασιών και επιφάνειες κελύφους",
+        "R4 covers taskbar, quick settings, notifications, volume and tray presentation with recovery and native fallback.",
+        "Το R4 καλύπτει γραμμή εργασιών, γρήγορες ρυθμίσεις, ειδοποιήσεις, ένταση και tray με ανάκτηση και εγγενή επαναφορά.",
+        "Review supported surfaces",
+        "Έλεγξε υποστηριζόμενες επιφάνειες",
+        "Check fallback and compatibility",
+        "Έλεγξε επαναφορά και συμβατότητα",
+        [],
+        "planned-r4"
+      ],
+      [
+        "rainmeter-windhawk",
+        "Rainmeter & Windhawk integration",
+        "Διασύνδεση Rainmeter και Windhawk",
+        "Optional integrations and their independent preview frames are in the roadmap. Third-party compatibility and actual module support must be verified.",
+        "Οι προαιρετικές διασυνδέσεις και τα ανεξάρτητα πλαίσια προεπισκόπησης περιλαμβάνονται στο roadmap. Απαιτείται έλεγχος συμβατότητας και πραγματικής υποστήριξης modules.",
+        "Review optional integration",
+        "Έλεγξε προαιρετική διασύνδεση",
+        "Inspect compatible module preview",
+        "Δες προεπισκόπηση συμβατού module",
+        [],
+        "planned-r4"
+      ],
+      [
+        "spectrum",
+        "Spectrum visual experience",
+        "Οπτική εμπειρία Spectrum",
+        "R4 includes animated wallpaper art, weather and seasonal scenes, cinematic effects, resource budgets and 2K/4K visual acceptance.",
+        "Το R4 περιλαμβάνει κινούμενα φόντα, καιρικές και εποχικές σκηνές, κινηματογραφικά εφέ, όρια πόρων και οπτική αποδοχή 2K/4K.",
+        "Explore planned scene collections",
+        "Εξερεύνησε σχεδιαζόμενες συλλογές",
+        "Review visual and resource quality",
+        "Έλεγξε ποιότητα και πόρους",
+        [],
+        "planned-r4"
       ]
     ],
     "channel": "released"
@@ -924,6 +1054,45 @@ window.GS_PRODUCT_FEATURES = {
         "Επαλήθευσε προορισμό και σχέδιο ανάκτησης",
         [],
         true
+      ],
+      [
+        "vivetool",
+        "ViVeTool compatibility & rollback",
+        "Συμβατότητα ViVeTool και επαναφορά",
+        "R4 plans per-Windows-build admission, dependency awareness, explicit confirmation and safe rollback. No unsupported changes are promised.",
+        "Το R4 προβλέπει έλεγχο ανά Windows build, εξαρτήσεις, ρητή επιβεβαίωση και ασφαλή επαναφορά. Δεν υπόσχεται μη υποστηριζόμενες αλλαγές.",
+        "Check build compatibility",
+        "Έλεγξε συμβατότητα build",
+        "Review dependencies and rollback",
+        "Έλεγξε εξαρτήσεις και επαναφορά",
+        [],
+        "planned-r4"
+      ],
+      [
+        "mods",
+        "Gaming Center & mods",
+        "Gaming Center και mods",
+        "The development scope includes expanded game providers, add-ons, mod and texture management, backups and offline operation. Actual provider support needs acceptance.",
+        "Η ανάπτυξη περιλαμβάνει επέκταση παρόχων παιχνιδιών, πρόσθετα, mods, υφές, αντίγραφα και offline λειτουργία. Απαιτείται αποδοχή ανά πάροχο.",
+        "Review supported games and add-ons",
+        "Έλεγξε υποστηριζόμενα παιχνίδια και πρόσθετα",
+        "Inspect backup and removal plan",
+        "Έλεγξε αντίγραφα και σχέδιο αφαίρεσης",
+        [],
+        "planned-r4"
+      ],
+      [
+        "recovery-status",
+        "Recovery & status intelligence",
+        "Ανάκτηση και ενδείξεις κατάστασης",
+        "R4 extends actual service status, transaction recovery, update admission and hardware-aware presentation. Final native checks are separate.",
+        "Το R4 επεκτείνει πραγματικές ενδείξεις υπηρεσιών, ανάκτηση συναλλαγών, έγκριση ενημερώσεων και απεικόνιση υλικού. Οι τελικές εγγενείς δοκιμές είναι χωριστές.",
+        "Review reported health and state",
+        "Έλεγξε υγεία και κατάσταση",
+        "Review safe recovery options",
+        "Έλεγξε ασφαλείς επιλογές ανάκτησης",
+        [],
+        "planned-r4"
       ]
     ],
     "channel": "released"
@@ -1108,6 +1277,32 @@ window.GS_PRODUCT_FEATURES = {
         "Οργάνωσε εικόνες και έλεγξε διάταξη",
         [],
         true
+      ],
+      [
+        "unified-player",
+        "Unified media player",
+        "Ενιαίος player πολυμέσων",
+        "R4 includes a mixed audio/video queue, native playback controls, bookmarks, chapters and track handling. Candidate behavior must pass exact runtime checks.",
+        "Το R4 περιλαμβάνει μικτή ουρά ήχου/βίντεο, εγγενή χειριστήρια, σελιδοδείκτες, κεφάλαια και διαχείριση tracks. Απαιτούνται δοκιμές της υποψήφιας έκδοσης.",
+        "Explore planned mixed queue",
+        "Εξερεύνησε τη σχεδιαζόμενη μικτή ουρά",
+        "Review track and chapter controls",
+        "Δες χειριστήρια tracks και κεφαλαίων",
+        [],
+        "planned-r4"
+      ],
+      [
+        "creative-studio",
+        "Creative Studio workflows",
+        "Ροές Creative Studio",
+        "Photo metadata, ratings, color management, recipes, print and richer collage templates/export remain in development scope.",
+        "Μεταδεδομένα φωτογραφιών, αξιολογήσεις, διαχείριση χρώματος, συνταγές, εκτύπωση και πλουσιότερα πρότυπα/εξαγωγές κολάζ περιλαμβάνονται στην ανάπτυξη.",
+        "Review planned editing workflow",
+        "Δες σχεδιαζόμενη ροή επεξεργασίας",
+        "Review output and undo options",
+        "Έλεγξε έξοδο και αναίρεση",
+        [],
+        "planned-r4"
       ]
     ],
     "channel": "released"
@@ -1252,6 +1447,32 @@ window.GS_PRODUCT_FEATURES = {
           ]
         ],
         true
+      ],
+      [
+        "permissions",
+        "Provider consent & local AI",
+        "Συναίνεση παρόχων και τοπικό AI",
+        "R4 includes per-client authorization, optional local models, budget limits and controlled tool permissions. Paid or external calls are not assumed.",
+        "Το R4 περιλαμβάνει εξουσιοδότηση ανά client, προαιρετικά τοπικά μοντέλα, όρια κόστους και ελεγχόμενες άδειες εργαλείων. Δεν προϋποθέτει πληρωμένες ή εξωτερικές κλήσεις.",
+        "Review provider and tool permissions",
+        "Έλεγξε άδειες παρόχων και εργαλείων",
+        "Review budget and local options",
+        "Έλεγξε όρια και τοπικές επιλογές",
+        [],
+        "planned-r4"
+      ],
+      [
+        "family-integration",
+        "OPSIS family integration",
+        "Διασύνδεση οικογένειας OPSIS",
+        "Optional authorized client and shell integration, including Crawler, is in development; compatible version and permission checks are required.",
+        "Η προαιρετική εγκεκριμένη διασύνδεση clients και κελύφους, συμπεριλαμβανομένου Crawler, βρίσκεται υπό ανάπτυξη· απαιτούνται συμβατές εκδόσεις και άδειες.",
+        "Choose compatible integration",
+        "Επίλεξε συμβατή διασύνδεση",
+        "Review consent and connection state",
+        "Έλεγξε συναίνεση και σύνδεση",
+        [],
+        "planned-r4"
       ]
     ],
     "channel": "released"
@@ -1397,9 +1618,80 @@ window.GS_PRODUCT_FEATURES = {
         "Έλεγξε μορφή εξαγωγής",
         [],
         true
+      ],
+      [
+        "r41-discovery",
+        "1.5 · Discovery & work details",
+        "1.5 · Ανακάλυψη και στοιχεία έργων",
+        "R4.1 targets adaptive navigation, home/resume, cover tiles, author and work details, and richer filters. The isolated preview is not a released upgrade.",
+        "Το R4.1 στοχεύει σε προσαρμοστική πλοήγηση, αρχική/συνέχιση, εξώφυλλα, στοιχεία συγγραφέων και έργων και πλουσιότερα φίλτρα. Η απομονωμένη προεπισκόπηση δεν είναι κυκλοφορία.",
+        "Review planned discovery view",
+        "Δες σχεδιαζόμενη προβολή ανακάλυψης",
+        "Inspect work details and resume",
+        "Δες στοιχεία έργου και συνέχιση",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-reader",
+        "1.5 · Reader, progress & search",
+        "1.5 · Αναγνωστήριο, πρόοδος και αναζήτηση",
+        "R4.1 preserves existing parallel/triple modes and develops pagination, progress, stable-reference navigation, polytonic search and focus. Native and corpus acceptance remains open.",
+        "Το R4.1 διατηρεί παράλληλη/τρίγλωσση ανάγνωση και αναπτύσσει σελιδοποίηση, πρόοδο, πλοήγηση σταθερών αναφορών, πολυτονική αναζήτηση και εστίαση. Εκκρεμεί εγγενής αποδοχή και έλεγχος corpus.",
+        "Review reading mode",
+        "Δες τρόπο ανάγνωσης",
+        "Review search and progress",
+        "Δες αναζήτηση και πρόοδο",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-notes",
+        "1.5 · Personal reading tools",
+        "1.5 · Προσωπικά εργαλεία ανάγνωσης",
+        "R4.1 covers notes, highlights, bookmarks, collections, stable IDs and local backup. Restore and real-profile acceptance are separate gates.",
+        "Το R4.1 καλύπτει σημειώσεις, επισημάνσεις, σελιδοδείκτες, συλλογές, σταθερά IDs και τοπικά αντίγραφα. Η επαναφορά και αποδοχή πραγματικού προφίλ είναι χωριστές.",
+        "Review a personal annotation",
+        "Δες προσωπική σημείωση",
+        "Review collection and backup scope",
+        "Δες συλλογή και αντίγραφο",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-philology",
+        "1.5 · Philology & chronology",
+        "1.5 · Φιλολογία και χρονολόγιο",
+        "The plan includes citations, manuscripts, lexicon, timelines and atlas work. Editorial review, source rights and actual coverage remain separate.",
+        "Το σχέδιο περιλαμβάνει παραπομπές, χειρόγραφα, λεξικό, χρονολόγια και άτλαντα. Η φιλολογική επιμέλεια, τα δικαιώματα και η πραγματική κάλυψη παραμένουν χωριστά.",
+        "Review a source reference",
+        "Δες παραπομπή πηγής",
+        "Explore planned timeline tools",
+        "Εξερεύνησε σχεδιαζόμενα χρονολόγια",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-design",
+        "1.5 · Visual identity & accessibility",
+        "1.5 · Οπτική ταυτότητα και προσβασιμότητα",
+        "The isolated R4.1 preview develops animated icons, new palettes, typography, compact layouts, speech and keyboard accessibility. Artwork and Windows acceptance remain pending.",
+        "Η απομονωμένη προεπισκόπηση R4.1 αναπτύσσει κινούμενα εικονίδια, παλέτες, τυπογραφία, συμπαγείς διατάξεις, ομιλία και πληκτρολόγιο. Εκκρεμούν έγκριση γραφικών και Windows.",
+        "Review palette and reader settings",
+        "Δες παλέτα και ρυθμίσεις ανάγνωσης",
+        "Review motion and accessibility",
+        "Δες κίνηση και προσβασιμότητα",
+        [],
+        "preview-r41"
       ]
     ],
-    "channel": "beta"
+    "channel": "beta",
+    "roadmapPreview": {
+      "target": "1.5.0",
+      "revision": "R4.1",
+      "status": "development-only",
+      "noInstaller": true
+    }
   },
   "world-literature": {
     "repo": "Pagkosmia-Logotechnia-App",
@@ -1479,9 +1771,80 @@ window.GS_PRODUCT_FEATURES = {
         "Έλεγξε έξοδο και δικαιώματα",
         [],
         true
+      ],
+      [
+        "r41-discovery",
+        "1.5 · Library discovery & series",
+        "1.5 · Ανακάλυψη βιβλιοθήκης και σειρές",
+        "R4.1 develops discovery, resume, author/work details, catalogue filters and series navigation in the isolated preview. It does not promise full corpus availability.",
+        "Το R4.1 αναπτύσσει ανακάλυψη, συνέχιση, στοιχεία συγγραφέων/έργων, φίλτρα και πλοήγηση σειρών στην απομονωμένη προεπισκόπηση. Δεν υπόσχεται πλήρες corpus.",
+        "Review planned catalogue filters",
+        "Δες σχεδιαζόμενα φίλτρα",
+        "Review series and work details",
+        "Δες σειρές και στοιχεία έργων",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-reader",
+        "1.5 · Reader & search",
+        "1.5 · Αναγνωστήριο και αναζήτηση",
+        "R4.1 preserves existing reading modes while developing pagination, progress, focus, ranked search and stable-reference navigation. Real-book acceptance remains separate.",
+        "Το R4.1 διατηρεί υπάρχοντες τρόπους ανάγνωσης και αναπτύσσει σελιδοποίηση, πρόοδο, εστίαση, ταξινόμηση αναζήτησης και σταθερές αναφορές. Η αποδοχή πραγματικών βιβλίων παραμένει χωριστή.",
+        "Review planned reader modes",
+        "Δες σχεδιαζόμενους τρόπους ανάγνωσης",
+        "Review search and position",
+        "Δες αναζήτηση και θέση",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-journal",
+        "1.5 · Reading journal & notes",
+        "1.5 · Ημερολόγιο ανάγνωσης και σημειώσεις",
+        "The plan covers local reading journal, annotations, highlights, bookmarks, collections and backup; actual data migration is not implied.",
+        "Το σχέδιο καλύπτει τοπικό ημερολόγιο ανάγνωσης, σημειώσεις, επισημάνσεις, σελιδοδείκτες, συλλογές και αντίγραφα· δεν συνεπάγεται μεταφορά πραγματικών δεδομένων.",
+        "Review a journal entry",
+        "Δες εγγραφή ημερολογίου",
+        "Review personal backup options",
+        "Δες επιλογές προσωπικού αντιγράφου",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-timeline",
+        "1.5 · Literary movements & timelines",
+        "1.5 · Λογοτεχνικά ρεύματα και χρονολόγια",
+        "R4.1 includes literary movements, publication chronology, series and source-backed atlas work. Unknown dates and rights boundaries remain explicit.",
+        "Το R4.1 περιλαμβάνει λογοτεχνικά ρεύματα, χρονολογία έκδοσης, σειρές και τεκμηριωμένο άτλαντα. Άγνωστες ημερομηνίες και δικαιώματα παραμένουν σαφή.",
+        "Explore a planned literary period",
+        "Εξερεύνησε σχεδιαζόμενη λογοτεχνική περίοδο",
+        "Review chronology and sources",
+        "Δες χρονολόγιο και πηγές",
+        [],
+        "preview-r41"
+      ],
+      [
+        "r41-design",
+        "1.5 · Visual identity & accessibility",
+        "1.5 · Οπτική ταυτότητα και προσβασιμότητα",
+        "The isolated preview develops animated command icons, palettes, typography, compact reading layouts and accessibility; no final logo or release approval is implied.",
+        "Η απομονωμένη προεπισκόπηση αναπτύσσει κινούμενα εικονίδια, παλέτες, τυπογραφία, συμπαγείς διατάξεις και προσβασιμότητα· δεν συνεπάγεται έγκριση λογοτύπου ή έκδοσης.",
+        "Review appearance preferences",
+        "Δες προτιμήσεις εμφάνισης",
+        "Review motion and reading access",
+        "Δες κίνηση και προσβασιμότητα",
+        [],
+        "preview-r41"
       ]
     ],
-    "channel": "beta"
+    "channel": "beta",
+    "roadmapPreview": {
+      "target": "1.5.0",
+      "revision": "R4.1",
+      "status": "development-only",
+      "noInstaller": true
+    }
   },
   "enfia": {
     "repo": "EnfiaPro",
@@ -1587,6 +1950,32 @@ window.GS_PRODUCT_FEATURES = {
         "Συμβουλεύσου αρχική πηγή",
         [],
         true
+      ],
+      [
+        "law-intake",
+        "Legal source updates",
+        "Ενημέρωση νομικών πηγών",
+        "R4 covers versioned official law intake, source evidence, review and rollback. Changes require human and legal validation; no automatic legal approval.",
+        "Το R4 καλύπτει έκδοση επίσημων νομικών πηγών, τεκμηρίωση, έλεγχο και επαναφορά. Απαιτείται ανθρώπινη και νομική επαλήθευση· όχι αυτόματη έγκριση.",
+        "Review official source evidence",
+        "Έλεγξε τεκμηρίωση επίσημης πηγής",
+        "Review effective dates and changes",
+        "Έλεγξε ημερομηνίες ισχύος και αλλαγές",
+        [],
+        "planned-r4"
+      ],
+      [
+        "historical-rules",
+        "Historical rules & evidence",
+        "Ιστορικοί κανόνες και τεκμήρια",
+        "Development includes historical rule coverage, historical E9 forms and verification against approved examples. Coverage gaps and legal review remain explicit.",
+        "Η ανάπτυξη περιλαμβάνει ιστορικούς κανόνες, παλαιότερα έντυπα Ε9 και επαλήθευση με εγκεκριμένα παραδείγματα. Τα κενά κάλυψης και ο νομικός έλεγχος παραμένουν σαφή.",
+        "Select documented period",
+        "Επίλεξε τεκμηριωμένη περίοδο",
+        "Review coverage and source",
+        "Έλεγξε κάλυψη και πηγή",
+        [],
+        "planned-r4"
       ]
     ],
     "channel": "development"
@@ -1656,6 +2045,19 @@ window.GS_PRODUCT_FEATURES = {
         "Επαλήθευσε ενσωμάτωση στο host",
         [],
         true
+      ],
+      [
+        "consumer-parity",
+        "Consumer visual parity",
+        "Οπτική συνέπεια εφαρμογών",
+        "R4 includes consistent WinForms/WPF states, DPI, high contrast, reduced motion and responsive layouts across consumers. Each consumer needs exact visual acceptance.",
+        "Το R4 περιλαμβάνει συνεπείς καταστάσεις WinForms/WPF, DPI, υψηλή αντίθεση, μειωμένη κίνηση και προσαρμοστικές διατάξεις. Κάθε εφαρμογή απαιτεί ξεχωριστή αποδοχή.",
+        "Review shared control states",
+        "Έλεγξε κοινές καταστάσεις ελέγχου",
+        "Validate DPI and accessibility",
+        "Επαλήθευσε DPI και προσβασιμότητα",
+        [],
+        "planned-r4"
       ]
     ],
     "channel": "library"

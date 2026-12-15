@@ -81,7 +81,8 @@ def slide(slug,app,f,index,overview=False):
     d.line((30,475,930,475),fill='#42536a',width=1)
     d.text((30,493),note,font=font(14),fill='#b2c2d6')
     if f[10:]:
-        d.text((930,520),'Development documentation',font=font(12),fill=accent,anchor='rs')
+        label='R4.1 / 1.5.0 development preview' if f[10]=='preview-r41' else 'R4 roadmap / development' if f[10]=='planned-r4' else 'Development documentation'
+        d.text((930,520),label,font=font(12),fill=accent,anchor='rs')
     return im
 
 def main():
@@ -107,7 +108,7 @@ def main():
             assert 7.9<=float(meta['format']['duration'])<=8.2
             assert meta['streams'][0]['codec_type']=='video' and len(meta['streams'])==1
             assert video.stat().st_size>1000
-            report.append({'product':slug,'feature':ident,'source_commit':app['ref'],'capture_sources':app.get('captureOverrides',{}),'kind':'screenshot_sequence' if f[9] else 'illustrative_diagram','video':str(video.relative_to(ROOT)),'poster':str(poster.relative_to(ROOT)),'bytes':video.stat().st_size,'duration':float(meta['format']['duration'])})
+            report.append({'product':slug,'feature':ident,'source_commit':app['ref'],'capture_sources':app.get('captureOverrides',{}),'stage':f[10] if len(f)>10 else False,'kind':'screenshot_sequence' if f[9] else 'illustrative_diagram','video':str(video.relative_to(ROOT)),'poster':str(poster.relative_to(ROOT)),'bytes':video.stat().st_size,'duration':float(meta['format']['duration'])})
             print('Built',slug,ident,video.stat().st_size,flush=True)
     assert len(report)==sum(len(a['features']) for a in DATA.values())
     (OUT/'manifest.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
