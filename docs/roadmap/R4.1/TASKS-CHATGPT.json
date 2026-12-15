@@ -5,14 +5,14 @@
   "owner": "ChatGPT",
   "claudeAssigned": false,
   "targetVersion": "1.5.0",
-  "developmentVersion": "1.5.0-alpha.6",
+  "developmentVersion": "1.5.0-alpha.7",
   "apps": [
     {
       "repository": "gs-applabs/HELLENIKA",
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "be9e99b4a53f6b9b1d41f9762fc529f2278c85e3",
+      "head": "88e83151cefb5eab21d3345555d05a8f055086e0",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -32,19 +32,22 @@
       "previewReaderProfile": true,
       "ciRuns": [
         {
-          "id": 49494257723,
+          "id": 49495811031,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49494257723"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49495811031"
         }
-      ]
+      ],
+      "motionXamlAttachments": 34,
+      "readerPaperModes": 4,
+      "previewUserReducedMotion": true
     },
     {
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "base": "e2938a8fd7e4b4d1a1bd7150d1a5b30fdbec3e57",
       "baseVersion": "0.8.0-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "fb1f5e87c99a632a405baeea8912b55f1980ca20",
+      "head": "060345236e6c3ca0038c9ca780b00a14fa89c728",
       "vectorReplacements": 23,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -64,12 +67,15 @@
       "previewReaderProfile": true,
       "ciRuns": [
         {
-          "id": 49494264512,
+          "id": 49495817895,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49494264512"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49495817895"
         }
-      ]
+      ],
+      "motionXamlAttachments": 30,
+      "readerPaperModes": 4,
+      "previewUserReducedMotion": true
     }
   ],
   "tasks": [
@@ -80,7 +86,12 @@
       "owner": "ChatGPT",
       "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "Three-tree audit; zero overlaps at audit; unchanged exact WPF binary and manifest; isolated branch and fixture workflows",
+        "remaining": "latest CI and eventual one-way upstream reconciliation; not performed in this scope",
+        "sourceCheck": "checked committed files; CI pending"
+      }
     },
     {
       "id": "R41-LIB-02",
@@ -89,7 +100,12 @@
       "owner": "ChatGPT",
       "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "Two SVG marks, each 7 valid ICO frames, animated headers; legacy assets unchanged",
+        "remaining": "aesthetic acceptance and Windows rendering",
+        "sourceCheck": "checked committed files; CI pending"
+      }
     },
     {
       "id": "R41-LIB-03",
@@ -101,7 +117,12 @@
       "scope": "both",
       "requirements": [
         "GS App Labs animated vector icons: semantic hover/focus/click motion, layered active-window animated brand, Windows reduced-motion and high-contrast respect; all remaining controls and Windows QA required"
-      ]
+      ],
+      "closureEvidence": {
+        "implementation": "64 XAML motion attachments, reusable geometry/templates, semantic motion, secondary menu/dialog helper, persisted reduced-motion option",
+        "remaining": "Windows runtime and review of remaining specialized dialog controls",
+        "sourceCheck": "checked committed files; CI pending"
+      }
     },
     {
       "id": "R41-LIB-04",
@@ -110,7 +131,12 @@
       "owner": "ChatGPT",
       "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "10 and 9 app themes, four independent paper modes, min 7.852:1 on three new reader pairs, preferences persisted",
+        "remaining": "Windows theme smoke and visual acceptance",
+        "sourceCheck": "checked committed files; CI pending"
+      }
     },
     {
       "id": "R41-LIB-05",
@@ -119,7 +145,12 @@
       "owner": "ChatGPT",
       "status": "partial",
       "verified": false,
-      "scope": "both"
+      "scope": "both",
+      "closureEvidence": {
+        "implementation": "Wide/compact adaptive headers, wrapped PGK reader controls, adaptive library and TOC, added runtime chrome assertions",
+        "remaining": "Windows smoke result, actual DPI/size screenshot and real-data layout acceptance",
+        "sourceCheck": "checked committed files; CI pending"
+      }
     },
     {
       "id": "R41-LIB-06",
@@ -264,29 +295,44 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "09-12",
+    "pass": "01-05-closure",
     "date": "2026-12-15",
-    "hellenika": "section/language search results capped at 300, navigation, reading position label/bar and animated personal tools",
-    "pgk": "aligned language headers, safe reading position bar, note editing/deletion and bookmark toggle with theme-aware indicators",
-    "ci": "existing fixture workflow branch trigger enabled only in isolated branch",
+    "sourceAudit": {
+      "upstreamChangedPaths": [
+        642,
+        61
+      ],
+      "overlapsAtAudit": 0,
+      "mainAudit": [
+        "98a104dcd538aa917bed0d133fbe1b742740b289",
+        "812ced0e1f9182eb937f14b9f46ffd1e08584078"
+      ],
+      "pinnedWpfBlob": "98dffb9006d9075bab9b2983c9d951feae027ab4",
+      "iconFramesValidated": 14,
+      "missingIconKeys": 0,
+      "handlerReferences": 71,
+      "missingHandlers": 0,
+      "motionXamlAttachments": 64,
+      "readerPaperMinContrast": 7.8522
+    },
     "runs": [
       [
         {
-          "id": 49494257723,
+          "id": 49495811031,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49494257723"
+          "url": "https://github.com/gs-applabs/HELLENIKA/actions/runs/49495811031"
         }
       ],
       [
         {
-          "id": 49494264512,
+          "id": 49495817895,
           "status": "queued",
           "conclusion": null,
-          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49494264512"
+          "url": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/actions/runs/49495817895"
         }
       ]
     ],
-    "remaining": "real-data acceptance, complete search indexing/ranking, aligned reader refinements, personal backup and remaining author/home UI, full installer/updater isolation"
+    "remaining": "queued Windows CI; physical DPI/real corpus acceptance and final branding approval; specialized dialog review; no release or upstream merge"
   }
 }
