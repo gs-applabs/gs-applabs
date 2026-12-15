@@ -62,7 +62,9 @@ Cinematic distinct 55/75 implemented-or-observed milestones (73.33%); R135–R14
 
 ### Media Suite
 
-- Source reconciliation: Reconcile master/development patch divergence before edits; complete missing 0.7 media/widget adapter and any real lifecycle/config gaps. Photo TIFF gallery/batch already exists; local R16.31 explicitly excludes RAW/HEIC/high-bit-depth/ICC parity and drag/drop, implement approved missing scope only after latest source check. Do not recode transport or Collage from scratch.
+- [Candidate b1ed975](https://github.com/gs-applabs/OpsisMediaSuite/commit/b1ed975dfeb5799cc4967cafbc3d3dfcf9d86ac5) · [Windows CI](https://github.com/gs-applabs/OpsisMediaSuite/actions/runs/49636705411). Merged A3 into chatgpt/r4-collage-visual-closure with UI 0.7.0 CSS. Added session-aware page and widget controls with host pause and stop. Node 581 passed, 4 skipped, 0 failed. Windows plugin tests 20/20 passed. Package identity and ZIP SHA-256 verified (484635044b60185fb3eef5bfb03236c3bf29c8096c0ffa36e69a7f93f3803acd). Physical acceptance remains open.
+
+- Source reconciliation: Check master packaging and configuration deltas, finish shared UI adapter alignment and verify installed AUMID, multiple players, restart and disposal in Opsis. Photo TIFF gallery/batch already exists; local R16.31 explicitly excludes RAW/HEIC/high-bit-depth/ICC parity and drag/drop, implement approved missing scope only after latest source check. Do not recode transport or Collage from scratch.
 - Final gates: Real audio endpoints/print/codecs, Electron security, host integration and installer.
 
 ### KOMBO
