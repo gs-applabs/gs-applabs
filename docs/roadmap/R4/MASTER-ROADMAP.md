@@ -350,3 +350,8 @@ Dents residual 442 rows: French source available but matching Greek base not rec
 ### 15/12/2026 — PGK E003 S42 / QUICK CLOSURE 02
 
 Retour historical bilingual review: 225 additional unique rows, 60 corrections, packets [004](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/3b127ecd36b0b236cc7947c10be31f1db012517b), [005](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/a847935ef3f00db21d3759ebe6949ad29238c0c8), [006](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/15461ec2d83a55f67d1427dd433cceebf0c685b6). All source hashes checked; 450 distinct IDs cumulatively (60.08%), 126 corrected, 299 remaining, next 007. [Readback and source QA ledger](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/a3b73e010afdb1244e945220679a8f46d7959711). SYN02 latest CI 49477463173 completed successfully (synthetic application checks only, no real corpus integration). Previous review CI pending, new candidate data commits skip redundant Windows CI. No canonical credit; R260 alignment and source transcription flags unresolved; snapshot editorial 8.03% unchanged.
+
+### HELLENIKA — AES14 / AES14B (2026-12-15)
+
+- Target 250 catalogue sections/session; actual 150 new comparisons (99 Agamemnon, 51 Suppliants), 4 EL + 61 EN staged corrections, one revised two-paragraph synopsis. Source commits `6f8f964fbb4ed5e0760a71b5d6dcf8292905d4a8`, `a78463f96a84d0cb9d2c8760d894bdb0d57152e0`.
+- Aeschylus: 575/631 comparisons (91.13%), 9/10 works and 9/10 revised synopses; translation coverage remains 631/631 both languages. Remaining 56 Suppliants catalogue records, final synopsis review and independent editorial certification. No new graphics or publication certification. 250 target not met; no fabricated completion.
