@@ -12,7 +12,7 @@
       "base": "f46abb06a1348911f40bb237f9d4ce0eeca4ecbe",
       "baseVersion": "1.1.2-beta",
       "branch": "chatgpt/app-1.5-uiux",
-      "head": "8095b3a5f4cb63b1a5752bd1af7278e9ad750c76",
+      "head": "1ac36aa21ce02627f8678190b90794956a00ef5d",
       "vectorReplacements": 22,
       "reusableGeometries": 18,
       "previewIconSizes": [
@@ -555,16 +555,16 @@
     },
     {
       "id": "R41-LIB-13",
-      "title": "HELLENIKA philology, manuscripts, citations and lexicon",
+      "title": "HELLENIKA reader-focused philology, glossary, concordance and passage citations",
       "weight": 5,
       "owner": "ChatGPT",
       "status": "partial",
       "verified": false,
       "scope": "HELLENIKA",
       "closureEvidence": {
-        "implementation": "HELLENIKA copy section citation with actual local IDs and keyboard concordance navigation; Glossary search includes meanings and ranks exact terms; source credits appended to citations; isolated manuscript extraction folder; 40 introductory glossary terms and keyboard concordance; HELLENIKA concordance counts, accessible result status, unique live reference validation and actual reader navigation; HELLENIKA concordance now counts every occurrence and matching section even beyond display limit, asynchronous cancellation on replacement/close, regression test; historical sourced lexicon and manuscript workflow still incomplete.; HELLENIKA explicit user-triggered external scholarly dictionary access via Perseus/Scaife ATLAS; offline introductory glossary remains. Full offline historical lexicon and verified manuscript page index still missing.; Offline LSJ workflow: explicit download/import of pinned Perseus XML, exact byte-size/Git blob validation, bounded TEI query and results, cancellation, attribution and preview storage (be9a465,1d09a29). Manuscripts: pinned PdfPig 0.1.16, true page count, cancellable embedded-text search, textless/unreadable reporting, original-page navigation with Edge/fallback, exact SHA-256 citations and verified content (bc8bf78,9e00415,b17d19f,e5e3380). No OCR or fabricated manuscript references.",
-        "remaining": "Actual pinned LSJ file installation and TEI completeness/format, real PDF extraction/navigation and dependency/build acceptance; lexicon/manual page OCR not implemented, page image opening relies on PDF viewer; no claim of full lexical corpus coverage.",
-        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
+        "implementation": "Introductory reading glossary, passage citations and concordance remain. Standalone historical LSJ and PDF manuscript UI/services/PdfPig removed from isolated HELLENIKA preview at 1ac36aa. Transferred source to Chronikologio isolated branch at e63a1aa.",
+        "remaining": "Reader-focused native acceptance only for this task; original PDF payload migration and LSJ runtime validation now belong to Chronikologio, not R4.1 reader feature implementation. Original PDF resources retained pending safe migration.",
+        "sourceCheck": "Source only, no build or runtime acceptance."
       }
     },
     {
@@ -673,7 +673,7 @@
   "releaseAuthorized": false,
   "upstreamPolicy": "Reviewed one-way reconciliation into isolated branches; no writes to upstream editorial or Claude work; do not merge back without approval.",
   "latestEvidence": {
-    "pass": "non-intro-closure-08",
+    "pass": "reader-scope-transfer",
     "date": "2026-12-15",
     "runs": [],
     "priorRuns": [
@@ -698,11 +698,11 @@
         }
       ]
     ],
-    "remaining": "20/20 partial, 0% formally certified; no new tests initiated per user instruction. Geographic and literary classification full catalogue data, offline lexicon actual dataset acceptance, specialized controls, real-corpus performance and final integration remain. Intros excluded.",
-    "previousPass": "non-intro-closure-07",
+    "remaining": "Reader-specific remaining work only; independent LSJ and manuscript transfer tracked in Chronikologio. No final certification.",
+    "previousPass": "non-intro-closure-08",
     "sourceHeads": [
-      "8095b3a5f4cb63b1a5752bd1af7278e9ad750c76",
-      "9affc0164848e4a3c8c8c22b8bee1c67206b9f55"
+      "1ac36aa21ce02627f8678190b90794956a00ef5d",
+      "2324364a064952ca6a521a45649f6db64fbc9d1c"
     ]
   },
   "readinessEstimate": {
@@ -884,7 +884,7 @@
       }
     },
     "roadmapNonIntroComparableEstimate": 81,
-    "note": "Closure 08: source implementation of offline LSJ, manuscript index and native atlas moves LIB-13/15 from 50 to 75 (core code present; dataset/compatibility gaps remain). Other estimates preserved; no certification initiated."
+    "note": "Prior 81% overall / 80% HELLENIKA / 83% PGK estimates retained as last comparable baseline; scope changed by owner, no recalculated uplift or certification."
   },
   "codeFirstReconciliation": {
     "revision": "R41-CODE-FIRST-01",
@@ -967,8 +967,8 @@
       {
         "id": "R41-LIB-13",
         "scope": "HELLENIKA",
-        "status": "code_partial",
-        "next": "HELLENIKA sourced historical lexicon and manuscript navigation remain documented missing; concordance already exists."
+        "status": "source_present",
+        "next": "Preserve reader glossary, concordance and passage citations; standalone historical reference belongs to Chronikologio. Native reader acceptance last."
       },
       {
         "id": "R41-LIB-14",
@@ -1042,5 +1042,17 @@
       }
     },
     "limits": "Source/roadmap reconciliation, not exhaustive code audit; code partial based on documented residuals. No new test run, release, corpus or product code change."
+  },
+  "readerScopeDecision": {
+    "date": "2026-12-15",
+    "readerApps": [
+      "HELLENIKA",
+      "PGK"
+    ],
+    "historicalReferenceOwner": "gs-applabs/san-shmera",
+    "branch": "chatgpt/historical-reference-transfer",
+    "sourceTransfer": "e63a1aabfc130cc9f3b96c47611b526a675e9174",
+    "originalPdfPayload": "pending; preserve existing resources",
+    "certified": false
   }
 }
