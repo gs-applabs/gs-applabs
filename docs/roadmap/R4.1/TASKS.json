@@ -2460,6 +2460,23 @@
             "R41-LIB-12"
           ],
           "scope": "New local personal passages browser over existing profile references, cross-work filtering by type and normalized metadata/note text, full selected note/quote preview and stable direct passage opening. Existing records preserved; no automatic migration."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-05",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "fc27fac760d12221287b86f21249d9ae2f3d983f",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "criteria": [
+            "R41-LIB-11"
+          ],
+          "commits": [
+            "66502519231d2d8c7c522d8dfc9946c748522c6e",
+            "e741c082d6243f82e2a337084b9d73ea32f63ba7"
+          ],
+          "scope": "Corpus phrase/whole-word search now supports pre-scan language, author and genre scopes; scoped progress and existing exact matching/ranking."
         }
       ]
     },
@@ -3505,6 +3522,24 @@
             "R41-LIB-17"
           ],
           "scope": "Cache root and entry reparse-point checks (not a race-proof filesystem boundary); cancellation before fingerprint reads; cache unique section IDs once per selected work. Runtime benchmarks pending."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-05",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "fc27fac760d12221287b86f21249d9ae2f3d983f",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "criteria": [
+            "R41-LIB-17"
+          ],
+          "commits": [
+            "9740c2fac8fd0a135b272ac2712958c5627d33eb",
+            "1bdc8a6e2a20d19b9d3ffc5a6fc7bcc6516e15ce",
+            "fc27fac760d12221287b86f21249d9ae2f3d983f"
+          ],
+          "scope": "Incremental per-edition index reuse via exact edition bytes and deterministic validated per-work overlay input fingerprint; explicit projection schema revision must change with text extraction semantics; no runtime claim."
         }
       ]
     },
