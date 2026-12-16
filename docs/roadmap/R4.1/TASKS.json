@@ -902,7 +902,7 @@
         "GS2-O13.3"
       ],
       "readerRequirements": [],
-      "state": "partial-source-implemented; R148 Vulkan holdout/ambient candidate",
+      "state": "source-first; R149–R152 implemented, residual source still open; Claude QA deferred",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-02",
@@ -994,10 +994,41 @@
             },
             "newMilestoneCredit": 0,
             "remaining": "Exact host integration, native Vulkan pixel/depth diagnostics, full PBR feature parity, physical GPU and visual/production acceptance."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R149",
+              "R150",
+              "R151",
+              "R152"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "9440172f69fac89f93a840ef3e48f83b60d34c3c",
+            "ledger": "b938a81903bb19c1fb0698074306af51990c6bfe",
+            "files": 10,
+            "additions": 234,
+            "deletions": 34,
+            "implementation": [
+              "glTF material sidedness, common CPU/Vulkan winding and UV0 tangent basis",
+              "Bounded PNG/JPEG/WebP admission and decoded image cache",
+              "Reduced periodic hydraulic wheel drive coupled to millrace phase and static PBR wheel",
+              "Eleven independent transformed UV pairs in Vulkan spatial clearcoat, packed storage and material uniform"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "ownerDirective": "Finish all genuine implementation residuals first; Claude handles consolidated tests and corrective iteration afterwards. No new test execution until source closure.",
+            "stagedHandoff": {
+              "commit": "6232c40cf8154b2fdfb0740effbdcffbc2c91ef4",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "See staged handoff CE01/03/05/06/07/08/09/10/11/13/14; separate genuine code gaps, external assets/models/runtime and final validation. 55/75 historical milestones unchanged."
           }
         ]
       },
-      "next": "Run full GLB/PBR and R148 host integration, native Vulkan pixel diagnostics, reconcile parallel renderer, implement residual features, validate real AI and scene media; physical certification last."
+      "next": "Complete genuine residual source, reconcile actual gallery/model inputs and installer source; then owner-directed consolidated Claude QA on pinned exact candidate. No new testing before source closure."
     },
     {
       "id": "Opsis-O14",
@@ -10602,37 +10633,32 @@
   "cinematicLatestExecution": {
     "date": "2026-12-16",
     "passes": [
-      "R148"
+      "R149",
+      "R150",
+      "R151",
+      "R152"
     ],
     "branch": "chatgpt/cinematic-code-first-r135",
-    "source": "44445a6feb12f92bdf15a726ee6feedbba31da51",
-    "ledger": "88cfb500b21838ba5b4642f7a1a66d8760f91d76",
-    "milestoneRefs": [
-      "CE06",
-      "CE04"
-    ],
-    "files": 5,
-    "additions": 271,
-    "deletions": 11,
+    "source": "9440172f69fac89f93a840ef3e48f83b60d34c3c",
+    "ledger": "b938a81903bb19c1fb0698074306af51990c6bfe",
+    "files": 10,
+    "additions": 234,
+    "deletions": 34,
     "implementation": [
-      "Camera-only per-mesh screen-space holdout in existing Vulkan shader with exact CPU threshold, explicit resource requirements and cache separation",
-      "Exclusive HDR environment or fallback ambient for base/scalar/spatial clearcoat, including zero-strength HDR"
+      "glTF material sidedness, common CPU/Vulkan winding and UV0 tangent basis",
+      "Bounded PNG/JPEG/WebP admission and decoded image cache",
+      "Reduced periodic hydraulic wheel drive coupled to millrace phase and static PBR wheel",
+      "Eleven independent transformed UV pairs in Vulkan spatial clearcoat, packed storage and material uniform"
     ],
-    "localTests": {
-      "pass": 6,
-      "total": 6,
-      "scope": "Exact helper/test Git blobs, mask and synthetic shader contract tests, not WGSL compile"
-    },
-    "integrationTests": {
-      "authored": 3,
-      "executed": false
-    },
-    "nativeDiagnostic": {
-      "authored": true,
-      "executed": false,
-      "commit": "44445a6feb12f92bdf15a726ee6feedbba31da51"
-    },
+    "testsExecuted": 0,
     "newMilestoneCredit": 0,
-    "remaining": "Exact host integration, native Vulkan pixel/depth diagnostics, full PBR feature parity, physical GPU and visual/production acceptance."
+    "sourceClosure": false,
+    "ownerDirective": "Finish all genuine implementation residuals first; Claude handles consolidated tests and corrective iteration afterwards. No new test execution until source closure.",
+    "stagedHandoff": {
+      "commit": "6232c40cf8154b2fdfb0740effbdcffbc2c91ef4",
+      "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+      "claudeInvoked": false
+    },
+    "remaining": "See staged handoff CE01/03/05/06/07/08/09/10/11/13/14; separate genuine code gaps, external assets/models/runtime and final validation. 55/75 historical milestones unchanged."
   }
 }
