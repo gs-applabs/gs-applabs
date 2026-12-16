@@ -2292,6 +2292,19 @@
             "a7b68a7ddd00b1a8d043396d377f08ae82508191"
           ],
           "scope": "Importer software only, no content credit: private same-filesystem staging, exact verification of all ZIP members, writable-handle flush and atomic no-overwrite publication; no fallback to replace. Preview one-way reconciliation pending."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-02",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "9bbaae529f792e05e631ce3e1f927893e2c50d49",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "e97e5548046795102cd7573f5ccd3abf592b5f84"
+          ],
+          "scope": "Exact existing production importer blob c2cf96b3ab1564cca8d101adc5937352640ffbe2 reconciled into isolated preview, no new content credit."
         }
       ]
     },
@@ -2402,6 +2415,33 @@
             "R41-LIB-12"
           ],
           "scope": "Live profile duplicate-key and shape checks; null legacy record handling; stable within-book result navigation; preserve unresolved saved position until valid explicit navigation. Exact source-only candidates; preview branch remains isolated."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-02",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "9bbaae529f792e05e631ce3e1f927893e2c50d49",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "fee56b1aedb598cf7a3b970d478acc2769759eb2",
+            "8efeef2eefaec63b93d02f7c228b4818eea03b8a",
+            "a725d9bd98c52210fbfcbe53b74c524318beedd2",
+            "fa01000ed64be42a50e8e1ec875cbdeb9a9971e6",
+            "579ec1a5d84a0a47bc8f55d33bbda7d5555341b5",
+            "310afeb8c19514441e0911ad6fe1489c1dbf3b47",
+            "9bbaae529f792e05e631ce3e1f927893e2c50d49"
+          ],
+          "criteria": [
+            "R41-LIB-06",
+            "R41-LIB-09",
+            "R41-LIB-11",
+            "R41-LIB-12",
+            "R41-LIB-13",
+            "R41-LIB-16"
+          ],
+          "scope": "Unique work/ref admission for annotations, collections and recent/related work; shared stable resolver for within-work, corpus and concordance hits; reject unsupported edition modes rather than silently exporting a different language; preserve bilingual A5 and screen-only triple contract; retain ambiguous highlight IDs and report real snapshot flush result. Source readback only."
         }
       ]
     },
@@ -3411,7 +3451,25 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-02",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "9bbaae529f792e05e631ce3e1f927893e2c50d49",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "8efeef2eefaec63b93d02f7c228b4818eea03b8a"
+          ],
+          "criteria": [
+            "R41-LIB-18"
+          ],
+          "scope": "Disable annotation text input on unresolved references and expose polite accessible feedback; native accessibility validation remains."
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-ACCESSIBILITY",
