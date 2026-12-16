@@ -564,7 +564,24 @@
           "productionPromotion": false
         }
       },
-      "next": "Finish exact candidate CI, preserve frozen ABI, canonical main reconciliation without touching historical delivery, then verified binary promotion and consumer matrices."
+      "next": "Finish exact candidate CI, preserve frozen ABI, canonical main reconciliation without touching historical delivery, then verified binary promotion and consumer matrices.",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "OPSIS-UI070-SOURCE-CONSOLIDATION-01",
+          "state": "source-consolidation-partial",
+          "branch": "candidate/ui-0.7.0",
+          "head": "c6189bf0de616da4b82be09567dbf0e2c7dc47de",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "13794e6f8f59b2075c8afab05e842d0ee52748cf",
+            "2b0158fe81d52a7734b0d2f8642d408dc86ff801",
+            "c6189bf0de616da4b82be09567dbf0e2c7dc47de"
+          ],
+          "scope": "Canonical 0.7.0 candidate contains candidate/ui-0.6.1 ancestry. Reconciled exact FlatSlider and CompositionGlassRenderer blobs, merged CompositionPaneBinding lifetime callbacks with current DPI and transparency policy. No duplicate control implementation. Legacy evidence/delivery branches and frozen WPF ABI 0.6.1.0 retained. Cinematic engine remains separate parallel feature lane, not a legacy UI release. No test or workflow changes. No exact approved WPF 0.7.0 binary available."
+        }
+      ]
     },
     {
       "id": "GearWin-UI-ADOPTION",
@@ -3203,6 +3220,21 @@
             "9b16bbd0c8771ffaed06d9c657bdd8fa548d960f"
           ],
           "scope": "Exact WPF 0.7.0 package staging consumer, independently supplied producer source and DLL SHA256, exact manifest/member checks, no overwrite, candidate-only build arguments. Historical delivery 55271412 WPF manifest version/fileVersion 0.6.1/0.6.1.0; latest approved 0.7.0 binary not found. Existing ABI, pins and candidate gate unchanged."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "OPSIS-UI070-SOURCE-CONSOLIDATION-01",
+          "state": "source-consolidation-partial",
+          "branch": "candidate/ui-0.7.0",
+          "head": "c6189bf0de616da4b82be09567dbf0e2c7dc47de",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "13794e6f8f59b2075c8afab05e842d0ee52748cf",
+            "2b0158fe81d52a7734b0d2f8642d408dc86ff801",
+            "c6189bf0de616da4b82be09567dbf0e2c7dc47de"
+          ],
+          "scope": "Consumer dependency: unified candidate source head c6189bf0; existing HELLENIKA staging and ABI admission unchanged pending approved exact package. No consumer pin or source changes in this pass."
         }
       ]
     },
