@@ -1538,7 +1538,24 @@
           "originalPdfPayload": "pending; preserve existing resources",
           "certified": false
         },
-        "refinement": "Standalone historical references/PDF/LSJ migration here only; reader-facing glossary/concordance remains in HELLENIKA. No duplicate implementation or double credit."
+        "refinement": "Standalone historical references/PDF/LSJ migration here only; reader-facing glossary/concordance remains in HELLENIKA. No duplicate implementation or double credit.",
+        "pgkAtlasTransfer": {
+          "date": "2026-12-16",
+          "owner": "gs-applabs/san-shmera",
+          "branch": "chatgpt/historical-reference-transfer",
+          "commit": "12c7815faa7216a213cd84395ae4d68559088dec",
+          "readerBranch": "chatgpt/app-1.5-uiux",
+          "readerCommits": [
+            "c8a636347dcf90df91cf708195842be12494aba1",
+            "bc624add0946e31695293a2640d271e3ceb40d5a"
+          ],
+          "authorRecords": 16,
+          "existingAtlasReused": true,
+          "independentSourceReview": false,
+          "compiled": false,
+          "certified": false,
+          "scope": "PGK author birthplace map transferred to existing Chronikologio atlas as a separate modern literary layer; PGK retains bibliography, author birthplace text, literary movements and publication timeline. No HELLENIKA scope change."
+        }
       }
     },
     {
@@ -3292,7 +3309,7 @@
     {
       "id": "Pagkosmia-Logotechnia-App-ATLAS-READER",
       "owner": "Pagkosmia-Logotechnia-App",
-      "title": "Reader-only geography and chronology links; historical reference lives in Chronikologio",
+      "title": "Reader-only biography and publication chronology; standalone atlas owned by Chronikologio",
       "kind": "software",
       "legacyPackages": [],
       "legacyCriteria": [],
@@ -3302,10 +3319,27 @@
           "app": "Pagkosmia-Logotechnia-App"
         }
       ],
-      "state": "reconcile-current-source",
+      "state": "source-transfer-implemented-preview; acceptance pending",
       "codeComplete": null,
-      "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "acceptanceComplete": false,
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "evidence": {
+        "date": "2026-12-16",
+        "owner": "gs-applabs/san-shmera",
+        "branch": "chatgpt/historical-reference-transfer",
+        "commit": "12c7815faa7216a213cd84395ae4d68559088dec",
+        "readerBranch": "chatgpt/app-1.5-uiux",
+        "readerCommits": [
+          "c8a636347dcf90df91cf708195842be12494aba1",
+          "bc624add0946e31695293a2640d271e3ceb40d5a"
+        ],
+        "authorRecords": 16,
+        "existingAtlasReused": true,
+        "independentSourceReview": false,
+        "compiled": false,
+        "certified": false,
+        "scope": "PGK author birthplace map transferred to existing Chronikologio atlas as a separate modern literary layer; PGK retains bibliography, author birthplace text, literary movements and publication timeline. No HELLENIKA scope change."
+      }
     },
     {
       "id": "HELLENIKA-PERFORMANCE",
@@ -9699,9 +9733,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.; HELLENIKA searchable geographic author index of six sourced place associations across three authors, with coverage and catalogue navigation (346a463). PGK sourced literary tradition grouping; geographical atlas map and broader validated geographic records remain incomplete. PGK chronology/explorer previous CI passed.; Both native atlas controls with selectable grouped pins, offline embedded Natural Earth 1:50m physical land polygons (1421 polygons, 31807 vertices after simplification), explicit source links, approximate modern coordinates and actual unknown coverage. HELLENIKA six initial place associations, PGK twelve initial author birthplace entries. Real-corpus data extension still needed, not certification only.; HELLENIKA geographic lookup refuses nonunique author IDs; PGK atlas source has accessible name and Dickinson birthplace citation points to the museum. Catalogue coverage remains incomplete.",
-        "remaining": "Extend sourced geographic metadata beyond initial six HELLENIKA associations and 12 PGK authors, validate actual catalogue matches and coordinates, native map/visual acceptance.",
-        "sourceCheck": "Reader-first-02 source commits 59f2b68 / 5b00682; runtime not executed."
+        "implementation": "HELLENIKA chronology text filter; PGK catalogue publication-year browser, unknown dates explicit; PGK multiword publication timeline filter; HELLENIKA unknown dates explicitly listed; PGK catalogue decade explorer; HELLENIKA chronology includes century filter, real catalogue coverage and known/unknown filtered rows, keyboard navigation; PGK separates publication decade and plot decade, adds language and author grouping and independent result filter. Sourced geographic atlas still absent.; HELLENIKA searchable geographic author index of six sourced place associations across three authors, with coverage and catalogue navigation (346a463). PGK sourced literary tradition grouping; geographical atlas map and broader validated geographic records remain incomplete. PGK chronology/explorer previous CI passed.; Both native atlas controls with selectable grouped pins, offline embedded Natural Earth 1:50m physical land polygons (1421 polygons, 31807 vertices after simplification), explicit source links, approximate modern coordinates and actual unknown coverage. HELLENIKA six initial place associations, PGK twelve initial author birthplace entries. Real-corpus data extension still needed, not certification only.; HELLENIKA geographic lookup refuses nonunique author IDs; PGK atlas source has accessible name and Dickinson birthplace citation points to the museum. Catalogue coverage remains incomplete.; PGK author birthplace map transferred to existing Chronikologio atlas as a separate modern literary layer; PGK retains bibliography, author birthplace text, literary movements and publication timeline. No HELLENIKA scope change.",
+        "remaining": "HELLENIKA reader scope unchanged. PGK validate bibliography and publication chronology on real catalogue; Chronikologio owns modern literary layer source review and native atlas acceptance.",
+        "sourceCheck": "PGK and Chronikologio source commits recorded; build and Windows acceptance pending."
       }
     },
     {
@@ -9785,7 +9819,24 @@
     "branch": "chatgpt/historical-reference-transfer",
     "sourceTransfer": "e63a1aabfc130cc9f3b96c47611b526a675e9174",
     "originalPdfPayload": "pending; preserve existing resources",
-    "certified": false
+    "certified": false,
+    "pgkAtlasTransfer": {
+      "date": "2026-12-16",
+      "owner": "gs-applabs/san-shmera",
+      "branch": "chatgpt/historical-reference-transfer",
+      "commit": "12c7815faa7216a213cd84395ae4d68559088dec",
+      "readerBranch": "chatgpt/app-1.5-uiux",
+      "readerCommits": [
+        "c8a636347dcf90df91cf708195842be12494aba1",
+        "bc624add0946e31695293a2640d271e3ceb40d5a"
+      ],
+      "authorRecords": 16,
+      "existingAtlasReused": true,
+      "independentSourceReview": false,
+      "compiled": false,
+      "certified": false,
+      "scope": "PGK author birthplace map transferred to existing Chronikologio atlas as a separate modern literary layer; PGK retains bibliography, author birthplace text, literary movements and publication timeline. No HELLENIKA scope change."
+    }
   },
   "sourceReconciliation": {
     "revision": "R4-CODE-FIRST-01",
@@ -10891,6 +10942,23 @@
         }
       ],
       "next": "R166 after chapter-11-033; target 1500 actual comparisons, no fabricated credit. Complete remaining historical packets, then canonical reconciliation. Whole-library deduplicated ledger pending."
+    },
+    "pgkAtlasTransfer": {
+      "date": "2026-12-16",
+      "owner": "gs-applabs/san-shmera",
+      "branch": "chatgpt/historical-reference-transfer",
+      "commit": "12c7815faa7216a213cd84395ae4d68559088dec",
+      "readerBranch": "chatgpt/app-1.5-uiux",
+      "readerCommits": [
+        "c8a636347dcf90df91cf708195842be12494aba1",
+        "bc624add0946e31695293a2640d271e3ceb40d5a"
+      ],
+      "authorRecords": 16,
+      "existingAtlasReused": true,
+      "independentSourceReview": false,
+      "compiled": false,
+      "certified": false,
+      "scope": "PGK author birthplace map transferred to existing Chronikologio atlas as a separate modern literary layer; PGK retains bibliography, author birthplace text, literary movements and publication timeline. No HELLENIKA scope change."
     }
   },
   "currentExecutionUpdateHistory": [
@@ -11611,6 +11679,25 @@
       },
       "certificationCreditAdded": 0,
       "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "owner": "gs-applabs/san-shmera",
+      "branch": "chatgpt/historical-reference-transfer",
+      "commit": "12c7815faa7216a213cd84395ae4d68559088dec",
+      "readerBranch": "chatgpt/app-1.5-uiux",
+      "readerCommits": [
+        "c8a636347dcf90df91cf708195842be12494aba1",
+        "bc624add0946e31695293a2640d271e3ceb40d5a"
+      ],
+      "authorRecords": 16,
+      "existingAtlasReused": true,
+      "independentSourceReview": false,
+      "compiled": false,
+      "certified": false,
+      "scope": "PGK author birthplace map transferred to existing Chronikologio atlas as a separate modern literary layer; PGK retains bibliography, author birthplace text, literary movements and publication timeline. No HELLENIKA scope change.",
+      "workstream": "R41-LIB-15 / san-shmera-CULTURAL",
+      "certificationCreditAdded": 0
     }
   ],
   "cinematicLatestExecution": {
