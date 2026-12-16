@@ -739,8 +739,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
-          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
+          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
         }
       }
     },
@@ -768,8 +768,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
-          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
+          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
         }
       }
     },
@@ -797,8 +797,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
-          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
+          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
         }
       }
     },
@@ -821,8 +821,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
-          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
+          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
         }
       }
     },
@@ -2446,8 +2446,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
-          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
+          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
         }
       }
     },
@@ -9469,8 +9469,8 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+        "sourceHead": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/2558743f2fd98469cf16f83bac0ec4f18a18740c",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
         "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
@@ -10122,8 +10122,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
-      "head": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+      "source": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+      "head": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -10384,6 +10384,24 @@
           "ownership": "User clarified: ChatGPT produces implementation code, graphics/assets and other necessary implementation deliverables; Claude performs testing and certification. Implementation commits use [skip ci] where supported; no new tests or certification work in this pass. Existing workflows and tests retained.",
           "certificationCreditAdded": 0,
           "remaining": "Production: custom Explorer file browser and window chrome, navigation art routing, full icon and taskbar/flyout coverage, advanced Windhawk integration. Verification and certification: Claude."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA10-EXPLORER",
+          "date": "2026-12-16",
+          "base": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+          "head": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+          "sourceCommits": [
+            "9f3517cd69228f67439d979e1b59fdf2b419e2cc",
+            "13ba2f9d3ffc9a584170f16a80ec942e5d4b11f0",
+            "f10a650667c108bcd82732a0ce7063e490caeb01",
+            "67ffdaa579cc8c4ecf3dd89fa1a0a6ebd10c175a",
+            "2558743f2fd98469cf16f83bac0ec4f18a18740c"
+          ],
+          "files": 4,
+          "scope": "New independent on-demand OPSIS local read-only file browser with existing six era profiles, shared icon role art, address and local navigation, bounded history (64) and folder listing (2500), background enumeration, filtering, sorting, three list views, item metadata, common places and existing named session folder picker. File activation reveals in native Explorer, no file mutation. Links/network paths rejected for navigation; no shell replacement or native registry changes. Integrated into existing Explorer page, Explorer Studio and original OPSIS Start action rail; native Explorer action retained. Existing window styling owner remains in place. No tests added or deliberately run; source commits marked [skip ci].",
+          "ownership": "ChatGPT production; Claude tests and certification.",
+          "certificationCreditAdded": 0,
+          "remaining": "Production: full browser operations, tabs, visual refinement and window chrome, broader icon routing, remaining advanced Windhawk integration. Claude: compilation, resource, functionality and visual validation."
         }
       ],
       "branchAudit": {
