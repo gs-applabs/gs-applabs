@@ -3300,7 +3300,19 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-INTRO-SOURCE-ADMISSION",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "1e42cfd7d2aaad5657be64f91e5cedc2be7a1b10",
+          "state": "source-import-implemented-original-unavailable",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "scope": "Exact original MP4 or explicit member of pinned owner ZIP import, reviewed external video hash, no transcoding/overwrite, existing resources/approval contract. Prior conversation records HELLENIKA v2 in GS-App-Labs-Intros-30fps.zip; 1920x1080 30fps 15s H264/AAC; actual bytes/hash not recovered. Existing recovery workflow 49515720332 verified legacy installer SHA256 but innoextract failed; no media inventory proven. Full-tree comparison of main truncated; five known production source differences already reconciled; no repeat edits. Exact UI 0.7.0 producer approval remains absent."
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-BRANDING",
@@ -3790,6 +3802,16 @@
             "R41-LIB-19"
           ],
           "scope": "Preview-specific mutex admission; isolated startup settings; update staging and PE admission (not Authenticode, preview updater remains disabled); optional local MP4 playback with embedded approved SHA-256, startup opt-in/replay/setup-only switch and bounded timeout. No original MP4 or approved digest supplied; no video active or certified. Installer/codec/actual file acceptance pending."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-INTRO-SOURCE-ADMISSION",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "1e42cfd7d2aaad5657be64f91e5cedc2be7a1b10",
+          "state": "source-import-implemented-original-unavailable",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "scope": "Exact original MP4 or explicit member of pinned owner ZIP import, reviewed external video hash, no transcoding/overwrite, existing resources/approval contract. Prior conversation records HELLENIKA v2 in GS-App-Labs-Intros-30fps.zip; 1920x1080 30fps 15s H264/AAC; actual bytes/hash not recovered. Existing recovery workflow 49515720332 verified legacy installer SHA256 but innoextract failed; no media inventory proven. Full-tree comparison of main truncated; five known production source differences already reconciled; no repeat edits. Exact UI 0.7.0 producer approval remains absent."
         }
       ]
     },
