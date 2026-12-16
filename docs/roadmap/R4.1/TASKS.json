@@ -2173,6 +2173,45 @@
           },
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-16",
+          "workstream": "HELLENIKA-CORPUS",
+          "pass": "MULTI1500-01S",
+          "commit": "49d285bd965991e3c7a21d8ec571656f20ad0ce9",
+          "sections": 18,
+          "changedGreek": 18,
+          "works": 3,
+          "fullCatalogueWorks": 3,
+          "exactSourceHashes": 18,
+          "remoteOverlayReadback": true,
+          "activeOverlayFilesScreened": 59,
+          "priorReviewFilesScreened": 86,
+          "activeOverlayHits": 0,
+          "scope": "P842/P843/P850, three complete catalogue works at extant source scope. P840/P845 already present in EP01; P849/P846 deferred. Historical/base overlay deduplication not exhaustive. Below 1500-section target; no global percentage inferred.",
+          "priorProduction": {
+            "commit": "e3b72dd1b7a319a4ee7b64a82f0ac9cf8d32eaeb",
+            "windows": {
+              "id": 49710227351,
+              "status": "in_progress_at_check"
+            },
+            "export": {
+              "id": 49710227342,
+              "result": "cancelled"
+            }
+          },
+          "runs": {
+            "windows": {
+              "id": 49710737080,
+              "status": "queued"
+            },
+            "export": {
+              "id": 49710736991,
+              "status": "pending"
+            }
+          },
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -11418,6 +11457,45 @@
       "next": "R166 after chapter-11-033; target 1500 actual comparisons, no fabricated credit. Complete remaining historical packets, then canonical reconciliation. Whole-library deduplicated ledger pending.",
       "workstream": "PGK-EDITORIAL",
       "pass": "S103",
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "workstream": "HELLENIKA-CORPUS",
+      "pass": "MULTI1500-01S",
+      "commit": "49d285bd965991e3c7a21d8ec571656f20ad0ce9",
+      "sections": 18,
+      "changedGreek": 18,
+      "works": 3,
+      "fullCatalogueWorks": 3,
+      "exactSourceHashes": 18,
+      "remoteOverlayReadback": true,
+      "activeOverlayFilesScreened": 59,
+      "priorReviewFilesScreened": 86,
+      "activeOverlayHits": 0,
+      "scope": "P842/P843/P850, three complete catalogue works at extant source scope. P840/P845 already present in EP01; P849/P846 deferred. Historical/base overlay deduplication not exhaustive. Below 1500-section target; no global percentage inferred.",
+      "priorProduction": {
+        "commit": "e3b72dd1b7a319a4ee7b64a82f0ac9cf8d32eaeb",
+        "windows": {
+          "id": 49710227351,
+          "status": "in_progress_at_check"
+        },
+        "export": {
+          "id": 49710227342,
+          "result": "cancelled"
+        }
+      },
+      "runs": {
+        "windows": {
+          "id": 49710737080,
+          "status": "queued"
+        },
+        "export": {
+          "id": 49710736991,
+          "status": "pending"
+        }
+      },
       "certificationCreditAdded": 0,
       "productionRelease": false
     }
