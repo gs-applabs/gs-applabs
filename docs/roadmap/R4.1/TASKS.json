@@ -736,7 +736,13 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
+          "scope": "Explorer ordered session collision reporting without overwrite; exact acceptance open."
+        }
+      }
     },
     {
       "id": "Opsis-O05",
@@ -762,8 +768,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
-          "scope": "Area-specific conflict admission; runtime acceptance open"
+          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
+          "scope": "Existing theme transaction compensation and recovery diagnostics; exact acceptance open."
         }
       }
     },
@@ -812,7 +818,13 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
+          "scope": "Explorer ordered session collision reporting without overwrite; exact acceptance open."
+        }
+      }
     },
     {
       "id": "Opsis-O08",
@@ -2031,8 +2043,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
-          "scope": "Area-specific conflict admission; runtime acceptance open"
+          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
+          "scope": "Existing theme transaction compensation and recovery diagnostics; exact acceptance open."
         }
       }
     },
@@ -9054,8 +9066,8 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "5346e7bca7e220b2f67e947b753aa3af531be544",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/5346e7bca7e220b2f67e947b753aa3af531be544",
+        "sourceHead": "18be09c75524399735fc9e7f734b37e147c55f40",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/18be09c75524399735fc9e7f734b37e147c55f40",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
         "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
@@ -9707,8 +9719,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
-      "head": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+      "source": "18be09c75524399735fc9e7f734b37e147c55f40",
+      "head": "18be09c75524399735fc9e7f734b37e147c55f40",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -9774,6 +9786,32 @@
           },
           "certificationCreditAdded": 0,
           "remaining": "Exact CI, actual native coexistence, physical gates, additional Rainmeter parity, Explorer and marketplace, criterion reconciliation."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA05",
+          "date": "2026-12-16",
+          "base": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "head": "18be09c75524399735fc9e7f734b37e147c55f40",
+          "sourceCommits": [
+            "a9afc3a0cf04aff6b2e5ec083d6839c81083b890",
+            "36242f574ac29a3dc28f25172d60206f2cd86bc0",
+            "a0a58e254dcaa5c9189e1b5d92fbc6e4bc37000b",
+            "18be09c75524399735fc9e7f734b37e147c55f40"
+          ],
+          "files": 4,
+          "scope": "Explorer library import distinguishes identical retained sessions from same-name different ordered folders; non-destructive import retained, UI reports skipped conflicts. Theme install/remove/import compensation attempts each independent recovery and retains original and recovery errors. Three regression assertions added; not yet run on exact head. Existing Gallery, session store and theme owners retained.",
+          "ci": {
+            "previousHead": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+            "previousSuccess": [
+              49641783975,
+              49641783707,
+              49641783648
+            ],
+            "coreJob": 152890364382,
+            "latestStatus": "No push runs visible at initial readback; exact current validation pending. Physical gates not run."
+          },
+          "certificationCreditAdded": 0,
+          "remaining": "Exact current CI; physical native Explorer and shell, online publisher acceptance and full transaction crash recovery; criterion-level reconciliation."
         }
       ],
       "branchAudit": {
