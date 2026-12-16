@@ -902,7 +902,7 @@
         "GS2-O13.3"
       ],
       "readerRequirements": [],
-      "state": "partial-source-implemented; R146–R147 candidate",
+      "state": "partial-source-implemented; R148 Vulkan holdout/ambient candidate",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-02",
@@ -958,10 +958,46 @@
             },
             "newMilestoneCredit": 0,
             "remaining": "Actual GLB/PBR integration regression, broader extension conformance, GPU renderer parity, real scene acceptance; no GPU or approved model inference."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R148"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "44445a6feb12f92bdf15a726ee6feedbba31da51",
+            "ledger": "88cfb500b21838ba5b4642f7a1a66d8760f91d76",
+            "milestoneRefs": [
+              "CE06",
+              "CE04"
+            ],
+            "files": 5,
+            "additions": 271,
+            "deletions": 11,
+            "implementation": [
+              "Camera-only per-mesh screen-space holdout in existing Vulkan shader with exact CPU threshold, explicit resource requirements and cache separation",
+              "Exclusive HDR environment or fallback ambient for base/scalar/spatial clearcoat, including zero-strength HDR"
+            ],
+            "localTests": {
+              "pass": 6,
+              "total": 6,
+              "scope": "Exact helper/test Git blobs, mask and synthetic shader contract tests, not WGSL compile"
+            },
+            "integrationTests": {
+              "authored": 3,
+              "executed": false
+            },
+            "nativeDiagnostic": {
+              "authored": true,
+              "executed": false,
+              "commit": "44445a6feb12f92bdf15a726ee6feedbba31da51"
+            },
+            "newMilestoneCredit": 0,
+            "remaining": "Exact host integration, native Vulkan pixel/depth diagnostics, full PBR feature parity, physical GPU and visual/production acceptance."
           }
         ]
       },
-      "next": "Run full GLB/PBR integration, reconcile parallel renderer, implement residual features, validate real AI and scene media; physical certification last."
+      "next": "Run full GLB/PBR and R148 host integration, native Vulkan pixel diagnostics, reconcile parallel renderer, implement residual features, validate real AI and scene media; physical certification last."
     },
     {
       "id": "Opsis-O14",
@@ -10171,34 +10207,39 @@
     }
   ],
   "cinematicLatestExecution": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "passes": [
-      "R146",
-      "R147"
+      "R148"
     ],
     "branch": "chatgpt/cinematic-code-first-r135",
-    "source": "827f66d7defdcc4f6326c7ca7ca59e9b582f852f",
-    "ledger": "2ed1dbe4e4231a10a2c72ad1dd5ce0bb689dad5b",
+    "source": "44445a6feb12f92bdf15a726ee6feedbba31da51",
+    "ledger": "88cfb500b21838ba5b4642f7a1a66d8760f91d76",
     "milestoneRefs": [
-      "CE01"
+      "CE06",
+      "CE04"
     ],
-    "files": 7,
-    "additions": 334,
-    "deletions": 21,
+    "files": 5,
+    "additions": 271,
+    "deletions": 11,
     "implementation": [
-      "Four/eight-weight shared skin blend for positions, normals and tangents with bounded allocation and attribute checks",
-      "Bounded GLB reader with structural validation and embedded-buffer limits"
+      "Camera-only per-mesh screen-space holdout in existing Vulkan shader with exact CPU threshold, explicit resource requirements and cache separation",
+      "Exclusive HDR environment or fallback ambient for base/scalar/spatial clearcoat, including zero-strength HDR"
     ],
     "localTests": {
-      "pass": 14,
-      "total": 14,
-      "scope": "Exact source/test Git blobs, standalone numerical and file-container tests"
+      "pass": 6,
+      "total": 6,
+      "scope": "Exact helper/test Git blobs, mask and synthetic shader contract tests, not WGSL compile"
     },
     "integrationTests": {
-      "authored": 2,
+      "authored": 3,
       "executed": false
     },
+    "nativeDiagnostic": {
+      "authored": true,
+      "executed": false,
+      "commit": "44445a6feb12f92bdf15a726ee6feedbba31da51"
+    },
     "newMilestoneCredit": 0,
-    "remaining": "Actual GLB/PBR integration regression, broader extension conformance, GPU renderer parity, real scene acceptance; no GPU or approved model inference."
+    "remaining": "Exact host integration, native Vulkan pixel/depth diagnostics, full PBR feature parity, physical GPU and visual/production acceptance."
   }
 }
