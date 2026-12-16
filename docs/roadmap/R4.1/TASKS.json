@@ -3067,7 +3067,16 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "closureSourceIncrements": [
+          {
+            "pass": "R41-CROSSAPP-SOURCE-08",
+            "commit": "a9b86519a1af1b93d591eefe2d21112ebfda55d8",
+            "scope": "Host Pause/Resume now stops scheduled snapshot work, retains snapshot, queues deferred refreshes, suppresses new feed publication during pause and resumes background rebuild/midnight schedule. In-flight build may finish; no new calendar database owner. Claude owns lifecycle concurrency and native host acceptance."
+          }
+        ]
+      }
     },
     {
       "id": "GearWin-W05",
@@ -3121,7 +3130,16 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "closureSourceIncrements": [
+          {
+            "pass": "R41-CROSSAPP-SOURCE-08",
+            "commit": "fc5f0b594d2c37ef99b29ca3b703c6142309ba16",
+            "scope": "D5 offline rules publication staging: bind reviewer record to exact version and SHA256, reject drafts, generate compatible manifest plus immutable named rules payload and ready marker. No deployment, no legal validation, no new tax coefficients; reviewer evidence and hosting decision external."
+          }
+        ]
+      }
     },
     {
       "id": "EnfiaPro-E07",
@@ -12279,5 +12297,149 @@
       "claudeInvoked": false
     },
     "remaining": "No new skeletal assets, root-motion extraction or foot IK, physical cloth collision or tearing, local point-light/GI, native CPU/GPU certification, full 3D fluid/rigid coupling, residual glTF semantics, production assets or installer closure. Historical 55/75 unchanged."
+  },
+  "crossAppSourceHistory": [
+    {
+      "id": "R41-CROSSAPP-SOURCE-08",
+      "closurePass": 1,
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "repo": "EnfiaPro",
+          "branch": "main",
+          "commit": "fc5f0b594d2c37ef99b29ca3b703c6142309ba16",
+          "workstream": "EnfiaPro-E06",
+          "scope": "D5 offline rules publication staging: bind reviewer record to exact version and SHA256, reject drafts, generate compatible manifest plus immutable named rules payload and ready marker. No deployment, no legal validation, no new tax coefficients; reviewer evidence and hosting decision external."
+        },
+        {
+          "repo": "san-shmera",
+          "branch": "main",
+          "commit": "a9b86519a1af1b93d591eefe2d21112ebfda55d8",
+          "workstream": "san-shmera-UI-ADOPTION",
+          "scope": "Host Pause/Resume now stops scheduled snapshot work, retains snapshot, queues deferred refreshes, suppresses new feed publication during pause and resumes background rebuild/midnight schedule. In-flight build may finish; no new calendar database owner. Claude owns lifecycle concurrency and native host acceptance."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
+    }
+  ],
+  "crossAppSourceLatest": {
+    "id": "R41-CROSSAPP-SOURCE-08",
+    "closurePass": 1,
+    "date": "2026-12-16",
+    "entries": [
+      {
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "commit": "fc5f0b594d2c37ef99b29ca3b703c6142309ba16",
+        "workstream": "EnfiaPro-E06",
+        "scope": "D5 offline rules publication staging: bind reviewer record to exact version and SHA256, reject drafts, generate compatible manifest plus immutable named rules payload and ready marker. No deployment, no legal validation, no new tax coefficients; reviewer evidence and hosting decision external."
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "main",
+        "commit": "a9b86519a1af1b93d591eefe2d21112ebfda55d8",
+        "workstream": "san-shmera-UI-ADOPTION",
+        "scope": "Host Pause/Resume now stops scheduled snapshot work, retains snapshot, queues deferred refreshes, suppresses new feed publication during pause and resumes background rebuild/midnight schedule. In-flight build may finish; no new calendar database owner. Claude owns lifecycle concurrency and native host acceptance."
+      }
+    ],
+    "sourceClosure": false,
+    "newCertificationCredit": 0,
+    "testsExecuted": 0
+  },
+  "sourceClosurePlan": {
+    "schema": 1,
+    "date": "2026-12-16",
+    "baseline": "0ea6ac863ff1bfc8118ae6eebd359f057ef8e103",
+    "target": "12 implementation passes, not a guarantee of full source closure; classify blockers and do not inflate metrics",
+    "excluded": [
+      "HELLENIKA",
+      "Pagkosmia-Logotechnia",
+      "Pagkosmia-Logotechnia-App"
+    ],
+    "policy": "implementation only; final corrections, refinements, tests, builds and certification delegated to Claude; no release approval; no duplicate implementation",
+    "passes": [
+      {
+        "number": 1,
+        "owner": "EnfiaPro and Chronikologio",
+        "scope": "Rules publication staging; calendar host pause/resume",
+        "state": "two source increments committed; remaining scope open"
+      },
+      {
+        "number": 2,
+        "owner": "GearWin",
+        "scope": "Smart Update provider and OEM/device identity paths, exact missing operations",
+        "state": "open"
+      },
+      {
+        "number": 3,
+        "owner": "GearWin",
+        "scope": "Core StatusService, Recovery, ViVeTool, Gaming functional residuals",
+        "state": "open"
+      },
+      {
+        "number": 4,
+        "owner": "OPSIS",
+        "scope": "Native owner handoff, Shell Picker, Start/Explorer and era source gaps",
+        "state": "open"
+      },
+      {
+        "number": 5,
+        "owner": "OPSIS",
+        "scope": "Theme marketplace, Rainmeter conversion, Windhawk integrations and remaining owner modules",
+        "state": "open"
+      },
+      {
+        "number": 6,
+        "owner": "OPSIS.UI",
+        "scope": "Missing shared WinForms/WPF controls, animations and consumer adoption; preserve frozen producer",
+        "state": "open"
+      },
+      {
+        "number": 7,
+        "owner": "Cinematic Engine",
+        "scope": "Remaining glTF extensions, Vulkan resource/renderer source",
+        "state": "open"
+      },
+      {
+        "number": 8,
+        "owner": "Cinematic Engine",
+        "scope": "3D water, atmosphere, combustion, actor/prop motion and production recipe machinery",
+        "state": "open"
+      },
+      {
+        "number": 9,
+        "owner": "Media Suite",
+        "scope": "Missing approved media tools, host adapter and packaging/configuration",
+        "state": "open"
+      },
+      {
+        "number": 10,
+        "owner": "Kombos and News Crawler",
+        "scope": "Remaining permission/tool consent, provider and cross-app capability source",
+        "state": "open"
+      },
+      {
+        "number": 11,
+        "owner": "Chronikologio and EnfiaPro",
+        "scope": "Remaining data adapters and rule/form software; authoritative inputs separated",
+        "state": "open"
+      },
+      {
+        "number": 12,
+        "owner": "Website and governance",
+        "scope": "Manifest/catalog integration, installers/updaters, shared ownership and final source inventory",
+        "state": "open"
+      }
+    ],
+    "currentSourceCompletionPercent": null,
+    "externalGates": [
+      "law and authoritative tax/geographic data",
+      "reviewed rights and models",
+      "hosting decision",
+      "actual hardware/native acceptance (Claude)",
+      "unlocated SoftOne Scheduled Importer and MotionDesk Studio"
+    ]
   }
 }

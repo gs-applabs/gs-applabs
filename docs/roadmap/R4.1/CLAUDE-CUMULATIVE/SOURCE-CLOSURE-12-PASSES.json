@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "date": "2026-12-16",
+  "baseline": "0ea6ac863ff1bfc8118ae6eebd359f057ef8e103",
+  "target": "12 implementation passes, not a guarantee of full source closure; classify blockers and do not inflate metrics",
+  "excluded": [
+    "HELLENIKA",
+    "Pagkosmia-Logotechnia",
+    "Pagkosmia-Logotechnia-App"
+  ],
+  "policy": "implementation only; final corrections, refinements, tests, builds and certification delegated to Claude; no release approval; no duplicate implementation",
+  "passes": [
+    {
+      "number": 1,
+      "owner": "EnfiaPro and Chronikologio",
+      "scope": "Rules publication staging; calendar host pause/resume",
+      "state": "two source increments committed; remaining scope open"
+    },
+    {
+      "number": 2,
+      "owner": "GearWin",
+      "scope": "Smart Update provider and OEM/device identity paths, exact missing operations",
+      "state": "open"
+    },
+    {
+      "number": 3,
+      "owner": "GearWin",
+      "scope": "Core StatusService, Recovery, ViVeTool, Gaming functional residuals",
+      "state": "open"
+    },
+    {
+      "number": 4,
+      "owner": "OPSIS",
+      "scope": "Native owner handoff, Shell Picker, Start/Explorer and era source gaps",
+      "state": "open"
+    },
+    {
+      "number": 5,
+      "owner": "OPSIS",
+      "scope": "Theme marketplace, Rainmeter conversion, Windhawk integrations and remaining owner modules",
+      "state": "open"
+    },
+    {
+      "number": 6,
+      "owner": "OPSIS.UI",
+      "scope": "Missing shared WinForms/WPF controls, animations and consumer adoption; preserve frozen producer",
+      "state": "open"
+    },
+    {
+      "number": 7,
+      "owner": "Cinematic Engine",
+      "scope": "Remaining glTF extensions, Vulkan resource/renderer source",
+      "state": "open"
+    },
+    {
+      "number": 8,
+      "owner": "Cinematic Engine",
+      "scope": "3D water, atmosphere, combustion, actor/prop motion and production recipe machinery",
+      "state": "open"
+    },
+    {
+      "number": 9,
+      "owner": "Media Suite",
+      "scope": "Missing approved media tools, host adapter and packaging/configuration",
+      "state": "open"
+    },
+    {
+      "number": 10,
+      "owner": "Kombos and News Crawler",
+      "scope": "Remaining permission/tool consent, provider and cross-app capability source",
+      "state": "open"
+    },
+    {
+      "number": 11,
+      "owner": "Chronikologio and EnfiaPro",
+      "scope": "Remaining data adapters and rule/form software; authoritative inputs separated",
+      "state": "open"
+    },
+    {
+      "number": 12,
+      "owner": "Website and governance",
+      "scope": "Manifest/catalog integration, installers/updaters, shared ownership and final source inventory",
+      "state": "open"
+    }
+  ],
+  "currentSourceCompletionPercent": null,
+  "externalGates": [
+    "law and authoritative tax/geographic data",
+    "reviewed rights and models",
+    "hosting decision",
+    "actual hardware/native acceptance (Claude)",
+    "unlocated SoftOne Scheduled Importer and MotionDesk Studio"
+  ]
+}
