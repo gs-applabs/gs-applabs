@@ -715,8 +715,8 @@
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
         },
         "latestScopedSource": {
-          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
-          "scope": "Area-specific conflict admission; runtime acceptance open"
+          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
         }
       }
     },
@@ -768,8 +768,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
-          "scope": "Existing theme transaction compensation and recovery diagnostics; exact acceptance open."
+          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
         }
       }
     },
@@ -797,8 +797,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
-          "scope": "Area-specific conflict admission; runtime acceptance open"
+          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
         }
       }
     },
@@ -821,8 +821,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
-          "scope": "Explorer ordered session collision reporting without overwrite; exact acceptance open."
+          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "scope": "Explorer staged edits, undo and checked partial apply draft preservation; exact acceptance pending."
         }
       }
     },
@@ -2045,8 +2045,8 @@
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
         },
         "latestScopedSource": {
-          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
-          "scope": "Area-specific conflict admission; runtime acceptance open"
+          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
         }
       }
     },
@@ -2170,8 +2170,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
-          "scope": "Existing theme transaction compensation and recovery diagnostics; exact acceptance open."
+          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
         }
       }
     },
@@ -9193,8 +9193,8 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "18be09c75524399735fc9e7f734b37e147c55f40",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/18be09c75524399735fc9e7f734b37e147c55f40",
+        "sourceHead": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/79fc5b58bf8571824633a05cf1b905e2c1c43494",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
         "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
@@ -9846,8 +9846,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "18be09c75524399735fc9e7f734b37e147c55f40",
-      "head": "18be09c75524399735fc9e7f734b37e147c55f40",
+      "source": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+      "head": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -9939,6 +9939,84 @@
           },
           "certificationCreditAdded": 0,
           "remaining": "Exact current CI; physical native Explorer and shell, online publisher acceptance and full transaction crash recovery; criterion-level reconciliation."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA06-WINDHAWK",
+          "date": "2026-12-16",
+          "base": "18be09c75524399735fc9e7f734b37e147c55f40",
+          "head": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "sourceCommits": [
+            "fe85c42db19ba0059685d5a33d29398b30c33cb7",
+            "1a9d1240bcf6c599486e8d9e0e0ad438238f6159",
+            "58d2dac0358732fe6613fb4dca0aa89cb7361d26",
+            "1a4c9461ad54c177f1d193b956e3b80733a17436",
+            "9a4c877d965e9ebf4db17bfd4a482a49a475b3e1",
+            "e33051c5a330d4fe980d00aa5db1aa30a386d4a3",
+            "79fc5b58bf8571824633a05cf1b905e2c1c43494"
+          ],
+          "files": 5,
+          "referenceAudit": {
+            "stable": "v1.7.3",
+            "beta": "2.0.0-beta.1",
+            "comparison": "11 commits ahead, 300 file records returned (API limit; not exhaustive source audit)",
+            "stableSource": {
+              "path": "src/vscode-windhawk/src/utils/modConfigUtils.ts",
+              "blob": "062809970b06afeb282816339eb26824e6204357"
+            },
+            "betaSource": [
+              {
+                "path": "src/windhawk-core/core/src/services/storage.rs",
+                "blob": "29e6132f516ce318bf6c703ccb2eb9c6d6e15cf1"
+              },
+              {
+                "path": "src/windhawk-core/core/src/services/mods.rs",
+                "blob": "f2e306439f10a88ee40192eebf4b2c42215ffffe"
+              },
+              {
+                "path": "src/windhawk-core/cli/src/commands/mods/settings.rs",
+                "blob": "c2a4fc0c8a7e151b6a066529aedc2e198795459f"
+              },
+              {
+                "path": "src/windhawk-core/domain/src/settings/conditions.rs",
+                "blob": "56879df9f2b1e8311c3df2a4908718b97b4f38eb"
+              },
+              {
+                "path": "src/windhawk-core/domain/src/settings/marker.rs",
+                "blob": "d9194e0387cedaac95bf335fe5a17751cacc41f2"
+              },
+              {
+                "path": "src/windhawk-core/domain/src/settings/validate.rs",
+                "blob": "398efe92553efaba4d6b08dbfa8b725527185fe0"
+              }
+            ],
+            "releaseNotes": [
+              "https://github.com/ramensoftware/windhawk/releases/tag/v1.7.3",
+              "https://github.com/ramensoftware/windhawk/releases/tag/2.0.0-beta.1"
+            ],
+            "approach": "Independent OPSIS implementation, no upstream GPL code copied or bundled, no new engine, injection or elevated CLI."
+          },
+          "scope": "Installed configuration requires nonempty library name in existing read-only registry and portable inventory. Native Recovery Hub grouped/searchable snapshot and state counts on demand. Explorer Studio seven staged settings, per-row and all-draft undo, close/reload warning, retain unchecked edits on unchanged readback baseline. Existing signed optional CLI bridge rejects conflicting OPSIS owners and validates beta previous/new write receipt; post-write evidence, not atomic CAS. Three focused regression assertions added; not run at exact head yet.",
+          "ci": {
+            "previousHead": "18be09c75524399735fc9e7f734b37e147c55f40",
+            "previousSuccess": [
+              49703226180,
+              49703226139,
+              49703226135
+            ],
+            "intermediateRuns": [
+              49704157253,
+              49704157407,
+              49704157255
+            ],
+            "latestRuns": [
+              49704298386,
+              49704298388,
+              49704298523
+            ],
+            "latestStatus": "Queued at readback. Native UI physical testing and actual Windhawk 1.7.3/2.0 beta installed-provider runtime acceptance not completed."
+          },
+          "certificationCreditAdded": 0,
+          "remaining": "Actual dual-version Windows compatibility tests, accessible UI/DPI review, typed setting metadata and conditional presentation, reusable grouped editor and density, original per-user scope visibility, gallery lifecycle and recovery. No parity or 60% claim."
         }
       ],
       "branchAudit": {
