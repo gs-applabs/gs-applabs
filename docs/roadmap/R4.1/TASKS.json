@@ -902,7 +902,7 @@
         "GS2-O13.3"
       ],
       "readerRequirements": [],
-      "state": "source-first; R156–R159 implemented; remaining source open, Claude QA deferred",
+      "state": "source-first; R160–R162 implemented; remaining source open, Claude QA deferred",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-02",
@@ -1083,6 +1083,34 @@
               "claudeInvoked": false
             },
             "remaining": "Existing CE01/03/05/06/07/08/09/10/11/13/14 source/external input and acceptance residuals remain. Native renderer parity, nonlinear fluid coupling, reviewed models, production assets/recipes and installer integration still open; 55/75 historical milestones unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R160",
+              "R161",
+              "R162"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "a493b143a26a971622740ebd8bb120b95b98bdfa",
+            "ledger": "f9f7919de49042d512cc0c0e8820b9a7dda29447",
+            "files": 4,
+            "additions": 363,
+            "deletions": 14,
+            "implementation": [
+              "Nonlinear depth-averaged 2D water/hull horizontal momentum exchange with opposite impulse, hydrostatic hull pose, conservation audit, PlateScene integration",
+              "Authored multi-emitter reactive combustion with fresh air/exhaust reservoir and wind, explicit species mass accounting",
+              "Spatial spray impact-driven perspective-projected water rings, separate mask and ROI, periodic event phases"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "f9f7919de49042d512cc0c0e8820b9a7dda29447",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "Full 3D overturning/breaking waves and six-DOF fluid-rigid coupling, native Vulkan parity and instrumentation, approved AI models and inference, glTF residual semantics, production assets/recipes and host installer integration remain open; historical 55/75 unchanged."
           }
         ]
       },
@@ -10967,31 +10995,29 @@
   "cinematicLatestExecution": {
     "date": "2026-12-16",
     "passes": [
-      "R156",
-      "R157",
-      "R158",
-      "R159"
+      "R160",
+      "R161",
+      "R162"
     ],
     "branch": "chatgpt/cinematic-code-first-r135",
-    "source": "de1fcb342e64e24f7e8616a51c919b184c09e5c1",
-    "ledger": "e66af3cdba00adff4444bba67825c3720eca9f8d",
-    "files": 8,
-    "additions": 365,
-    "deletions": 48,
+    "source": "a493b143a26a971622740ebd8bb120b95b98bdfa",
+    "ledger": "f9f7919de49042d512cc0c0e8820b9a7dda29447",
+    "files": 4,
+    "additions": 363,
+    "deletions": 14,
     "implementation": [
-      "Explicit negotiated Vulkan required limits and bounded reusable device envelope",
-      "Bounded AI draft encode/probe/decode with shared deadline and strict inference admission",
-      "Metric 3D ballistic spray with drag, impact plane/events and existing PlateScene integration",
-      "Pinned production recipe and reviewed single-file assets snapshot in batch renderer, no rights or approval granted"
+      "Nonlinear depth-averaged 2D water/hull horizontal momentum exchange with opposite impulse, hydrostatic hull pose, conservation audit, PlateScene integration",
+      "Authored multi-emitter reactive combustion with fresh air/exhaust reservoir and wind, explicit species mass accounting",
+      "Spatial spray impact-driven perspective-projected water rings, separate mask and ROI, periodic event phases"
     ],
     "testsExecuted": 0,
     "newMilestoneCredit": 0,
     "sourceClosure": false,
     "stagedHandoff": {
-      "commit": "e66af3cdba00adff4444bba67825c3720eca9f8d",
+      "commit": "f9f7919de49042d512cc0c0e8820b9a7dda29447",
       "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
       "claudeInvoked": false
     },
-    "remaining": "Existing CE01/03/05/06/07/08/09/10/11/13/14 source/external input and acceptance residuals remain. Native renderer parity, nonlinear fluid coupling, reviewed models, production assets/recipes and installer integration still open; 55/75 historical milestones unchanged."
+    "remaining": "Full 3D overturning/breaking waves and six-DOF fluid-rigid coupling, native Vulkan parity and instrumentation, approved AI models and inference, glTF residual semantics, production assets/recipes and host installer integration remain open; historical 55/75 unchanged."
   }
 }
