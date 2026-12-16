@@ -739,8 +739,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "c368bda95587426713a4673b81a86e1716289121",
-          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
+          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
         }
       }
     },
@@ -768,8 +768,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
-          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
+          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
         }
       }
     },
@@ -797,8 +797,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
-          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
+          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
         }
       }
     },
@@ -821,8 +821,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
-          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
+          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
         }
       }
     },
@@ -2378,8 +2378,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
-          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
+          "commit": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+          "scope": "Ten additional shell icon roles, Explorer Studio shortcut routing and Spectrum identity; verification delegated to Claude."
         }
       }
     },
@@ -9401,8 +9401,8 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+        "sourceHead": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
         "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
@@ -10054,8 +10054,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
-      "head": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+      "source": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+      "head": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -10300,6 +10300,22 @@
           },
           "remaining": "Exact CI; visual fidelity review across historic profiles; Vista/7 and 8/10 shell surfaces, additional folder, drive, recycle bin, tray and window controls; custom Explorer and Windhawk advanced integration. No third-party artwork copied and no native desktop icon changes.",
           "certificationCreditAdded": 0
+        },
+        {
+          "id": "OPSIS-3800-ULTRA09-ART",
+          "date": "2026-12-16",
+          "base": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+          "head": "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e",
+          "sourceCommits": [
+            "d97be660ab80a52f2e968ae93501a750cef373c1",
+            "8884191964eaa941f4bad79c205b1a1cbce471d8",
+            "8893e99498cc66b06fc7b8f95b00c2c1fcffd12e"
+          ],
+          "files": 3,
+          "scope": "Ten additional shell art roles (folder/open folder, drive, two recycle states, desktop and four navigation actions), distinct era palettes, 24 roles over five era inputs. Explorer Studio shortcuts route four shell roles through existing era art; high contrast preserves text-only presentation. Vista/7 text-only places retain original layout except OPSIS entry using Spectrum. No registry icon change or custom file-browser completion claimed.",
+          "ownership": "User clarified: ChatGPT produces implementation code, graphics/assets and other necessary implementation deliverables; Claude performs testing and certification. Implementation commits use [skip ci] where supported; no new tests or certification work in this pass. Existing workflows and tests retained.",
+          "certificationCreditAdded": 0,
+          "remaining": "Production: custom Explorer file browser and window chrome, navigation art routing, full icon and taskbar/flyout coverage, advanced Windhawk integration. Verification and certification: Claude."
         }
       ],
       "branchAudit": {
@@ -10345,7 +10361,12 @@
       },
       "certificationCreditAdded": 0,
       "releaseAuthorized": false,
-      "remaining": "Exact integrated Windows CI, actual single shell owner and recovery, further branch diff review, all remaining original criteria including Explorer, marketplace, Rainmeter, Windhawk, resource and art/native gates. No claim of 60% yet."
+      "remaining": "Exact integrated Windows CI, actual single shell owner and recovery, further branch diff review, all remaining original criteria including Explorer, marketplace, Rainmeter, Windhawk, resource and art/native gates. No claim of 60% yet.",
+      "executionOwnership": {
+        "implementation": "ChatGPT — source, visual assets, functional integration and necessary implementation deliverables",
+        "verification": "Claude — tests and certifications; no fabricated certification",
+        "source": "User instruction 2026-12-16"
+      }
     },
     "pgkEditorial": {
       "date": "2026-12-16",
