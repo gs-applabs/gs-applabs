@@ -1880,6 +1880,43 @@
           },
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-16",
+          "workstream": "HELLENIKA-CORPUS",
+          "pass": "MULTI1500-01O",
+          "commit": "b551ce509ad77c669786b9835407b8e9eb97c2e8",
+          "sections": 19,
+          "changedGreek": 12,
+          "works": 3,
+          "exactSourceHashes": 19,
+          "remoteOverlayReadback": true,
+          "priorReviewFilesScreened": 86,
+          "excludedPreviouslyReviewedWorks": 6,
+          "scope": "P829,837,838; P837 full source-section scope, P829/P838 partial catalogue works. P830,834,839 deferred. Exhaustive historical deduplication and active overlay audit pending.",
+          "priorProduction": {
+            "commit": "b6592fc9a51a29f8c8d201538e2f05dbde658a86",
+            "windows": {
+              "id": 49705609203,
+              "result": "success"
+            },
+            "export": {
+              "id": 49705609170,
+              "result": "cancelled"
+            }
+          },
+          "runs": {
+            "windows": {
+              "id": 49706596562,
+              "status": "in_progress"
+            },
+            "export": {
+              "id": 49706596508,
+              "status": "pending"
+            }
+          },
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -10862,6 +10899,43 @@
         },
         "export": {
           "id": 49705609170,
+          "status": "pending"
+        }
+      },
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "workstream": "HELLENIKA-CORPUS",
+      "pass": "MULTI1500-01O",
+      "commit": "b551ce509ad77c669786b9835407b8e9eb97c2e8",
+      "sections": 19,
+      "changedGreek": 12,
+      "works": 3,
+      "exactSourceHashes": 19,
+      "remoteOverlayReadback": true,
+      "priorReviewFilesScreened": 86,
+      "excludedPreviouslyReviewedWorks": 6,
+      "scope": "P829,837,838; P837 full source-section scope, P829/P838 partial catalogue works. P830,834,839 deferred. Exhaustive historical deduplication and active overlay audit pending.",
+      "priorProduction": {
+        "commit": "b6592fc9a51a29f8c8d201538e2f05dbde658a86",
+        "windows": {
+          "id": 49705609203,
+          "result": "success"
+        },
+        "export": {
+          "id": 49705609170,
+          "result": "cancelled"
+        }
+      },
+      "runs": {
+        "windows": {
+          "id": 49706596562,
+          "status": "in_progress"
+        },
+        "export": {
+          "id": 49706596508,
           "status": "pending"
         }
       },
