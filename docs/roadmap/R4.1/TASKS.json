@@ -738,6 +738,16 @@
           "scope": "Windows Aero independent appearance card: persistent validated tint, tint strength and reflection controls with preview, live refresh of custom era captions, explicit Aero Flip 3D action reusing DeskFlip owner and privacy gates without changing shortcut preferences, existing Explorer DWM effect setting, links to native Snap/Shake and visual effect settings. Tint/shine are painted caption effects, not true compositor transparency; native links are not implementation of missing behavior. Real system-wide Aero, Peek, full optical rendering and crash/physical/compile verification pending.",
           "tests": "not run",
           "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga14_15": {
+          "commits": [
+            "dbdf362f4587e6485dc319259b9e64e6a8884f92",
+            "b187c0aeab18984812a2386167d2ed1b6bee5ad5"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -796,6 +806,16 @@
           "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
           "branch": "develop/3.6.0.3800",
           "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga14_15": {
+          "commits": [
+            "dbdf362f4587e6485dc319259b9e64e6a8884f92",
+            "b187c0aeab18984812a2386167d2ed1b6bee5ad5"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
           "tests": "not run",
           "certificationCreditAdded": 0
         }
@@ -2728,6 +2748,16 @@
           "commit": "a4540a677cb7f6e0ceec9d0a8988752e4eb113aa",
           "branch": "develop/3.6.0.3800",
           "scope": "Windows Aero independent appearance card: persistent validated tint, tint strength and reflection controls with preview, live refresh of custom era captions, explicit Aero Flip 3D action reusing DeskFlip owner and privacy gates without changing shortcut preferences, existing Explorer DWM effect setting, links to native Snap/Shake and visual effect settings. Tint/shine are painted caption effects, not true compositor transparency; native links are not implementation of missing behavior. Real system-wide Aero, Peek, full optical rendering and crash/physical/compile verification pending.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga14_15": {
+          "commits": [
+            "dbdf362f4587e6485dc319259b9e64e6a8884f92",
+            "b187c0aeab18984812a2386167d2ed1b6bee5ad5"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
           "tests": "not run",
           "certificationCreditAdded": 0
         }
