@@ -715,8 +715,8 @@
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
         },
         "latestScopedSource": {
-          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
       }
     },
@@ -739,8 +739,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "18be09c75524399735fc9e7f734b37e147c55f40",
-          "scope": "Explorer ordered session collision reporting without overwrite; exact acceptance open."
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
       }
     },
@@ -768,8 +768,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
       }
     },
@@ -797,8 +797,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
       }
     },
@@ -821,8 +821,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-          "scope": "Explorer staged edits, undo and checked partial apply draft preservation; exact acceptance pending."
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
       }
     },
@@ -2150,8 +2150,8 @@
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
         },
         "latestScopedSource": {
-          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
       }
     },
@@ -2275,8 +2275,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-          "scope": "Windhawk stable/beta inventory, native UI and signed CLI owner/receipt checks; exact runtime acceptance pending."
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
       }
     },
@@ -9298,8 +9298,8 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/79fc5b58bf8571824633a05cf1b905e2c1c43494",
+        "sourceHead": "c368bda95587426713a4673b81a86e1716289121",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/c368bda95587426713a4673b81a86e1716289121",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
         "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
@@ -9951,8 +9951,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
-      "head": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+      "source": "c368bda95587426713a4673b81a86e1716289121",
+      "head": "c368bda95587426713a4673b81a86e1716289121",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -10122,6 +10122,47 @@
           },
           "certificationCreditAdded": 0,
           "remaining": "Actual dual-version Windows compatibility tests, accessible UI/DPI review, typed setting metadata and conditional presentation, reusable grouped editor and density, original per-user scope visibility, gallery lifecycle and recovery. No parity or 60% claim."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA07-SHELL-WINDHAWK",
+          "date": "2026-12-16",
+          "base": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+          "head": "c368bda95587426713a4673b81a86e1716289121",
+          "sourceCommits": [
+            "284a2559e99cdabe1f6dc2ac7b11e439e4b47b7e",
+            "a995bd7504483367f7c52bf6a816ee56f5f74cea",
+            "74f523306fc38e0260fd6098b4d4fa215b048b89",
+            "818dba5e241c282f67c42053b9f11550f2fe362c",
+            "b62018f9d3e1af6b69918052a8f88a6f6ead6094",
+            "dbba4e55936a9306235f34375bc8a8b63eb3bdf3",
+            "f4f77df4e89d358a1b03118f53331e6292c9b518",
+            "2748bfe55e99bfcae6cb7550f6a0026be9cbc64b",
+            "9db0eebcdf3a522ef637165e2fa63bec2940e586",
+            "c368bda95587426713a4673b81a86e1716289121"
+          ],
+          "files": 10,
+          "scope": "Independent six-style companion Start appearance (Opsis, XP, Vista, 7, 8, 10), separate from native invocation and existing shell admission. Original OPSIS Start two-column action rail; existing classic menu lifecycle bound to companion monitor, anchor and work area, conservative small-screen and high-contrast fallback. Five era-inspired GDI emblems, total 23; hover/pressed/focus states. Existing Explorer staged preferences grouped in two collapsible sections. Windhawk portable config read bounded to 256 KiB with reparse checks, duplicate key refusal and per-file unknown state; beta CLI restore readback before receipt validation. Two new focused assertions and existing art count updated. No second shell engine or external code copied.",
+          "ci": {
+            "previousHead": "79fc5b58bf8571824633a05cf1b905e2c1c43494",
+            "previousSuccess": [
+              49704298523,
+              49704298386,
+              49704298388
+            ],
+            "intermediateRuns": [
+              49705395150,
+              49705395213,
+              49705395154
+            ],
+            "latestRuns": [
+              49705509948,
+              49705509924,
+              49705509971
+            ],
+            "latestStatus": "In progress at readback. No current head or physical certification."
+          },
+          "remaining": "Physical all-era UI, DPI, owner coexistence and actual dual Windhawk version tests; original custom file browser/Explorer chrome, native window appearance and taskbar/flyouts, typed conditional settings, full feature parity reconciliation, criterion-level assessment. No unsupported global window replacement, no release authorization.",
+          "certificationCreditAdded": 0
         }
       ],
       "branchAudit": {
