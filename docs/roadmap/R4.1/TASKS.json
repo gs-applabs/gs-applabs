@@ -9805,9 +9805,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA preview mode and A5 dimensions; PGK page jump/first/last and keyboard navigation; PGK A5 preview zoom and animated accessible navigation; HELLENIKA A5 animated navigation controls, current page/total binding, validated page jump with Enter, zoom 25–300%; PGK prior exact native smoke and synthetic Windows build/export gates passed; latest CI and real-book review remain.",
+        "implementation": "HELLENIKA preview mode and A5 dimensions; PGK page jump/first/last and keyboard navigation; PGK A5 preview zoom and animated accessible navigation; HELLENIKA A5 animated navigation controls, current page/total binding, validated page jump with Enter, zoom 25–300%; PGK prior exact native smoke and synthetic Windows build/export gates passed; latest CI and real-book review remain.; PGK: responsive A5 fit and zoom, synchronized page number and navigation boundaries, selected physical print range, explicit supported A5 edition menu for trilingual reader; HTML/TXT approved synopsis parity and durable temp-file flush; export extension consistency; PDF worker lifecycle.",
         "remaining": "Native navigation, real-book export/print and visual acceptance",
-        "sourceCheck": "Non-intro closure 06: previous PGK CI 49539191574 passed; HELLENIKA 49541020506 native smoke failed; latest heads 1a6c91e / d896ef9 await full CI."
+        "sourceCheck": "PGK exact blob readback, source-only pass; no build or acceptance credit."
       }
     },
     {
@@ -9833,9 +9833,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.; New geographic and movement browser filters, keyboard navigation and source display. Full accessibility review remains.; New specialist dialog controls carry accessible names, keyboard navigation, cancellation/progress and source labels; atlas selection preserves focus. No native screen reader or contrast certification yet. Both readers add accessible named position controls, keyboard accelerators and validation feedback.; Named HELLENIKA atlas and PGK context lists, selection-dependent controls and HELLENIKA speech stop on passage change.; Named controls and polite live statuses on HELLENIKA highlights/collections and PGK author/timeline lists; native assistive technology validation remains.",
+        "implementation": "Keyboard navigation and accessible names in new reference/timeline/journal/preview controls; HELLENIKA keyboard result filter and author-list navigation; Animated glossary and A5 controls; startup settings accessible names; HELLENIKA full-text result list and progress named for accessibility, polite status live setting; Accessible glossary/journal status and controls; HELLENIKA accessible scroll strips and concordance status/chronology controls; PGK named group selectors and filtered lists, polite status.; New geographic and movement browser filters, keyboard navigation and source display. Full accessibility review remains.; New specialist dialog controls carry accessible names, keyboard navigation, cancellation/progress and source labels; atlas selection preserves focus. No native screen reader or contrast certification yet. Both readers add accessible named position controls, keyboard accelerators and validation feedback.; Named HELLENIKA atlas and PGK context lists, selection-dependent controls and HELLENIKA speech stop on passage change.; Named controls and polite live statuses on HELLENIKA highlights/collections and PGK author/timeline lists; native assistive technology validation remains.; PGK: A5 live page counter, named chapter selector, keyboard first/last; accessible PDF status and progress; explicit speech language selection in bilingual/trilingual modes, stop on passage change, exact installed SAPI locale preferred.",
         "remaining": "Full keyboard, speech, screen reader and contrast review",
-        "sourceCheck": "Reader-first-04 source commits 540cd50 / 89bd69f; uncompiled."
+        "sourceCheck": "PGK exact blob readback, source-only pass; no build or acceptance credit."
       }
     },
     {
@@ -11032,6 +11032,23 @@
       "compiled": false,
       "certified": false,
       "certificationCreditAdded": 0
+    },
+    "pgkExportAccessibilityClosure": {
+      "date": "2026-12-16",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "chatgpt/app-1.5-uiux",
+      "commits": [
+        "cee8a455756fa3c5181d6c09623025f3ddaafa1b",
+        "c5f650d9cf7b2bdb1c3bac6fd0af14e6f42f965f",
+        "1c420c172fa30fa23d8633a6d2c423103cc571ad",
+        "94460ff019944014b2512878cda2823c4394e44e",
+        "afdd14e144f454216c9e144ab2ba8a899af1c945"
+      ],
+      "remoteReadbackExactBlob": true,
+      "scope": "A5 page/width fit, 50–300% zoom, bounded navigation, keyboard shortcuts, print page range; explicit supported physical edition selection from trilingual reader; speech language chooser and stop on passage change; prefer exact local SAPI locale; HTML/TXT synopsis parity and durable flush; format extension guard; accessible PDF progress and single worker start.",
+      "compiled": false,
+      "certified": false,
+      "certificationCreditAdded": 0
     }
   },
   "currentExecutionUpdateHistory": [
@@ -11787,6 +11804,24 @@
       "certified": false,
       "certificationCreditAdded": 0,
       "workstream": "PGK R4.1 reader safety and catalogue closure"
+    },
+    {
+      "date": "2026-12-16",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "chatgpt/app-1.5-uiux",
+      "commits": [
+        "cee8a455756fa3c5181d6c09623025f3ddaafa1b",
+        "c5f650d9cf7b2bdb1c3bac6fd0af14e6f42f965f",
+        "1c420c172fa30fa23d8633a6d2c423103cc571ad",
+        "94460ff019944014b2512878cda2823c4394e44e",
+        "afdd14e144f454216c9e144ab2ba8a899af1c945"
+      ],
+      "remoteReadbackExactBlob": true,
+      "scope": "A5 page/width fit, 50–300% zoom, bounded navigation, keyboard shortcuts, print page range; explicit supported physical edition selection from trilingual reader; speech language chooser and stop on passage change; prefer exact local SAPI locale; HTML/TXT synopsis parity and durable flush; format extension guard; accessible PDF progress and single worker start.",
+      "compiled": false,
+      "certified": false,
+      "certificationCreditAdded": 0,
+      "workstream": "PGK R4.1 LIB16/18 export and accessibility"
     }
   ],
   "cinematicLatestExecution": {
