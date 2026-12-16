@@ -930,7 +930,7 @@
         "GS2-O13.3"
       ],
       "readerRequirements": [],
-      "state": "source-first; R163–R170 source increment, residual implementation open; Claude QA deferred",
+      "state": "source-first; R171–R173 source increment, residual implementation open; Claude QA deferred",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-02",
@@ -1167,6 +1167,34 @@
               "claudeInvoked": false
             },
             "remaining": "No full physical geophysical/meteorological solver, autonomous steering/collision avoidance, new skeletal rigs, flocking, articulated suspension or native acceptance. Prior residuals remain; historical 55/75 unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R171",
+              "R172",
+              "R173"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "221fe1c3a0fa7bd0208236f4db254d7bc1010663",
+            "ledger": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
+            "files": 5,
+            "additions": 384,
+            "deletions": 0,
+            "implementation": [
+              "Group steering and swept-sphere centre avoidance; flock, herd, crowd, convoy",
+              "Passive wind, vortex and nonlinear-water prop transport using cached actual fluid velocities",
+              "Shared vehicle body and wheel pose rig with curvature steering and cosmetic suspension"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "No mesh-level collision assurance, autonomous destination planning, forward-only seamless crowd physics, contact/terrain/tire solver, differential wheel speeds, new skeletal rigs, fluid feedback or full CFD; native Vulkan, glTF, production assets and installer residuals remain. Historic 55/75 unchanged."
           }
         ]
       },
@@ -11336,29 +11364,29 @@
   "cinematicLatestExecution": {
     "date": "2026-12-16",
     "passes": [
-      "R163/R164/R166",
-      "R165",
-      "R167–R170"
+      "R171",
+      "R172",
+      "R173"
     ],
     "branch": "chatgpt/cinematic-code-first-r135",
-    "source": "5d1642f12a56421326ab55a70e92ac4b69701a18",
-    "ledger": "2d28d3aa593a5ef629884190b7c84b0a7603d8ac",
-    "files": 4,
-    "additions": 289,
-    "deletions": 4,
+    "source": "221fe1c3a0fa7bd0208236f4db254d7bc1010663",
+    "ledger": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
+    "files": 5,
+    "additions": 384,
+    "deletions": 0,
     "implementation": [
-      "11 natural phenomenon profiles with masked linear-light renderer",
-      "8 artistic fire presets reusing existing R161 reaction and transport",
-      "Closed actor paths with heading, bob and periodic wheel rotation reusing static/animated GLB and sprites"
+      "Group steering and swept-sphere centre avoidance; flock, herd, crowd, convoy",
+      "Passive wind, vortex and nonlinear-water prop transport using cached actual fluid velocities",
+      "Shared vehicle body and wheel pose rig with curvature steering and cosmetic suspension"
     ],
     "testsExecuted": 0,
     "newMilestoneCredit": 0,
     "sourceClosure": false,
     "stagedHandoff": {
-      "commit": "2d28d3aa593a5ef629884190b7c84b0a7603d8ac",
+      "commit": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
       "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
       "claudeInvoked": false
     },
-    "remaining": "No full physical geophysical/meteorological solver, autonomous steering/collision avoidance, new skeletal rigs, flocking, articulated suspension or native acceptance. Prior residuals remain; historical 55/75 unchanged."
+    "remaining": "No mesh-level collision assurance, autonomous destination planning, forward-only seamless crowd physics, contact/terrain/tire solver, differential wheel speeds, new skeletal rigs, fluid feedback or full CFD; native Vulkan, glTF, production assets and installer residuals remain. Historic 55/75 unchanged."
   }
 }
