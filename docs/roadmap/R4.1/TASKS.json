@@ -12372,24 +12372,46 @@
       "sourceClosure": false,
       "newCertificationCredit": 0,
       "testsExecuted": 0
+    },
+    {
+      "id": "R41-CROSSAPP-SOURCE-10",
+      "closurePass": 3,
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "repo": "GearWin",
+          "branch": "feature/gearwin-7.3-ux-quick-wins",
+          "commit": "3d34c5928983fe2d0444cf78ff956a6a7ba5bf24",
+          "scope": "Recovery: user-selected ZIP read-only inspection, exact existing four-entry set, bounded streaming hashes, compare installed recovery kit assets, UI report with per-entry hash and local match status. No extraction/execution, disk restore or publisher authentication. Final localization and integration review deferred."
+        },
+        {
+          "repo": "GearWin",
+          "branch": "feature/gearwin-7.3-ux-quick-wins",
+          "commit": "8c6e3aa685657c6130fbbffc5f6e4794fecc5a82",
+          "scope": "Gaming: export existing local scanned library to bounded JSON with provider/ID, reported size/build/update evidence and incomplete-provider/omitted-row flags. Excludes install paths, launch targets and account fields; no rescan, download, entitlement claim or mutations. Existing launcher and mod engines preserved. Final localization and UI review deferred."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
     }
   ],
   "crossAppSourceLatest": {
-    "id": "R41-CROSSAPP-SOURCE-09",
-    "closurePass": 2,
+    "id": "R41-CROSSAPP-SOURCE-10",
+    "closurePass": 3,
     "date": "2026-12-16",
     "entries": [
       {
         "repo": "GearWin",
         "branch": "feature/gearwin-7.3-ux-quick-wins",
-        "commit": "686fd38d2743db731c7523769898ef7c3b14aa91",
-        "scope": "Secondary hardware ID discovery via existing Microsoft Catalog cache, ranking, throttle and retry. Up to three alternative IDs per device and 96 secondary attempts per scan. Only if primary ID offers no newer candidate. Secondary suggestions are review-only, browser navigation, excluded from installation and saved selection; install service rejects explicit secondary review flag. Not full Windows PnP ranking or complete all-ID coverage."
+        "commit": "3d34c5928983fe2d0444cf78ff956a6a7ba5bf24",
+        "scope": "Recovery: user-selected ZIP read-only inspection, exact existing four-entry set, bounded streaming hashes, compare installed recovery kit assets, UI report with per-entry hash and local match status. No extraction/execution, disk restore or publisher authentication. Final localization and integration review deferred."
       },
       {
         "repo": "GearWin",
         "branch": "feature/gearwin-7.3-ux-quick-wins",
-        "commit": "37ad6cee6effc165845adef59e19a994e0036886",
-        "scope": "Extend existing OEM detection and local model display to Dell, Lenovo, HP, ASUS, Acer, MSI; fixed official support destinations via existing shell launcher. Manual provider handoff, no additional vendor-specific package APIs or applicability proof, no transmission of serial/model by GearWin in links. Existing Lenovo count/Dell/SDIO paths retained."
+        "commit": "8c6e3aa685657c6130fbbffc5f6e4794fecc5a82",
+        "scope": "Gaming: export existing local scanned library to bounded JSON with provider/ID, reported size/build/update evidence and incomplete-provider/omitted-row flags. Excludes install paths, launch targets and account fields; no rescan, download, entitlement claim or mutations. Existing launcher and mod engines preserved. Final localization and UI review deferred."
       }
     ],
     "sourceClosure": false,
@@ -12424,7 +12446,7 @@
         "number": 3,
         "owner": "GearWin",
         "scope": "Core StatusService, Recovery, ViVeTool, Gaming functional residuals",
-        "state": "open"
+        "state": "two new source increments committed; remaining StatusService owner audit, native ViVeTool compatibility/transaction integration and Gaming provider/operation scope not closed"
       },
       {
         "number": 4,
