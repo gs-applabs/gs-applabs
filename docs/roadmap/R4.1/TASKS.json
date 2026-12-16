@@ -2442,6 +2442,24 @@
             "R41-LIB-16"
           ],
           "scope": "Unique work/ref admission for annotations, collections and recent/related work; shared stable resolver for within-work, corpus and concordance hits; reject unsupported edition modes rather than silently exporting a different language; preserve bilingual A5 and screen-only triple contract; retain ambiguous highlight IDs and report real snapshot flush result. Source readback only."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-04",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "afa3f4422d3721736fef6b5167e558844c346cd3",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "820f4e2bfc5c45db095aa01555266007d1761d09",
+            "f8e716a56b13e675507ef1174c26e0c7e1a93980",
+            "794952282482beeaf5d96908fb6af553f5db734f"
+          ],
+          "criteria": [
+            "R41-LIB-12"
+          ],
+          "scope": "New local personal passages browser over existing profile references, cross-work filtering by type and normalized metadata/note text, full selected note/quote preview and stable direct passage opening. Existing records preserved; no automatic migration."
         }
       ]
     },
@@ -3338,7 +3356,28 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-04",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "afa3f4422d3721736fef6b5167e558844c346cd3",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "e3a7b09ced2862215f9842a0a883d52057a3e585",
+            "168ade78131341c73731715bd480d74340b415bf",
+            "0a54b4e8ef033797b2acceb00918f9b01cde8a23",
+            "afa3f4422d3721736fef6b5167e558844c346cd3"
+          ],
+          "criteria": [
+            "R41-LIB-08"
+          ],
+          "scope": "New standalone author page with actual catalogue counts, translation coverage, searchable works, genre and coverage filters, direct book opening and library navigation, linked from author and work details."
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-LIBRARY",
@@ -3378,7 +3417,25 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-04",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "afa3f4422d3721736fef6b5167e558844c346cd3",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "e3a7b09ced2862215f9842a0a883d52057a3e585"
+          ],
+          "criteria": [
+            "R41-LIB-15"
+          ],
+          "scope": "Author page consumes existing chronology/place metadata and preserves citations; missing metadata explicitly shown. No invented or additional biographical data."
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-ATLAS-READER",
