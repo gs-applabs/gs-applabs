@@ -2,6 +2,7 @@
 No apply, commit, push, build, install or publish operation is provided.
 """
 import argparse
+from contextlib import nullcontext
 import importlib.util
 import io
 import json
@@ -11,6 +12,7 @@ import subprocess
 import tempfile
 import zipfile
 import xml.etree.ElementTree as ET
+from file_scope_lease import file_scope_lease
 
 SPEC = importlib.util.spec_from_file_location('verifier', Path(__file__).with_name('verify-unified-adoption.py'))
 V = importlib.util.module_from_spec(SPEC)
@@ -103,6 +105,9 @@ def main():
         ap.add_argument('--' + option, type=Path, required=True)
     ap.add_argument('--wpf-archive', type=Path)
     ap.add_argument('--consumer', required=True)
+    ap.add_argument('--lease-registry', type=Path, help='Shared local coordination directory outside checkout')
+    ap.add_argument('--lease-repository', help='Canonical owner/repository identity used by all cooperating workers')
+    ap.add_argument('--lease-wait', type=float, default=0)
     a = ap.parse_args()
     lock = json.loads(a.lock.read_text(encoding='utf-8'))
     plan = json.loads(a.plan.read_text(encoding='utf-8'))
@@ -115,7 +120,17 @@ def main():
     for f in (a.archive, a.wpf_archive):
         if f is not None:
             require(f.stat().st_size <= 32 * 1024 * 1024, 'Archive too large')
-    changes, original, scope = stage(root, rows[0], lock, a.archive.read_bytes(), a.wpf_archive.read_bytes() if a.wpf_archive else None)
+    require(bool(a.lease_registry) == bool(a.lease_repository), 'Specify both lease registry and repository')
+    require(a.lease_registry or a.lease_wait == 0, 'Lease wait requires registry')
+    if a.lease_registry:
+        registry = a.lease_registry.resolve()
+        require(not registry.is_relative_to(root) and not root.is_relative_to(registry), 'Lease registry must be separate from checkout')
+        paths = [f['path'] for f in rows[0].get('baseline_files', [])]
+        lease = file_scope_lease(registry, a.lease_repository, paths, wait_seconds=a.lease_wait)
+    else:
+        lease = nullcontext(())
+    with lease:
+        changes, original, scope = stage(root, rows[0], lock, a.archive.read_bytes(), a.wpf_archive.read_bytes() if a.wpf_archive else None)
     require(set(changes) == set(original), 'Incomplete rollback set')
     output.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=output.parent, prefix='.opsis-stage-') as tmp:
