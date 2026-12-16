@@ -12394,24 +12394,46 @@
       "sourceClosure": false,
       "newCertificationCredit": 0,
       "testsExecuted": 0
+    },
+    {
+      "id": "R41-CROSSAPP-SOURCE-11",
+      "closurePass": 4,
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "repo": "Opsis",
+          "branch": "develop/3.6.0.3800",
+          "commit": "91c2a96915023bafcf3617a207b3509d4eb07006",
+          "scope": "Distinct Windows 11-inspired companion Start presentation, pinned shortcut grid, all apps, search, user/settings/power footer, theme-aware palette. Integrated into existing ClassicStartMenu and StartStudioPreferences plus unified Shell Picker. Existing high-contrast/limited-space fallback retained. No native Start replacement, no fake recommendations or Microsoft artwork."
+        },
+        {
+          "repo": "Opsis",
+          "branch": "develop/3.6.0.3800",
+          "commit": "6d42af8082c31672d18ee13b0a1770f1b9f2e54c",
+          "scope": "Non-mutating graphical Shell Picker schematic: selected era's representative Start menu, taskbar alignment, window and Explorer artwork, actual shared Start button drawing. Adds Windows 11 palette to existing era icon renderer. Preview is schematic, not native screenshot or exact authentic assets; native profile does not invent a Windows screenshot. Aero restoration remains independent."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
     }
   ],
   "crossAppSourceLatest": {
-    "id": "R41-CROSSAPP-SOURCE-10",
-    "closurePass": 3,
+    "id": "R41-CROSSAPP-SOURCE-11",
+    "closurePass": 4,
     "date": "2026-12-16",
     "entries": [
       {
-        "repo": "GearWin",
-        "branch": "feature/gearwin-7.3-ux-quick-wins",
-        "commit": "3d34c5928983fe2d0444cf78ff956a6a7ba5bf24",
-        "scope": "Recovery: user-selected ZIP read-only inspection, exact existing four-entry set, bounded streaming hashes, compare installed recovery kit assets, UI report with per-entry hash and local match status. No extraction/execution, disk restore or publisher authentication. Final localization and integration review deferred."
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "commit": "91c2a96915023bafcf3617a207b3509d4eb07006",
+        "scope": "Distinct Windows 11-inspired companion Start presentation, pinned shortcut grid, all apps, search, user/settings/power footer, theme-aware palette. Integrated into existing ClassicStartMenu and StartStudioPreferences plus unified Shell Picker. Existing high-contrast/limited-space fallback retained. No native Start replacement, no fake recommendations or Microsoft artwork."
       },
       {
-        "repo": "GearWin",
-        "branch": "feature/gearwin-7.3-ux-quick-wins",
-        "commit": "8c6e3aa685657c6130fbbffc5f6e4794fecc5a82",
-        "scope": "Gaming: export existing local scanned library to bounded JSON with provider/ID, reported size/build/update evidence and incomplete-provider/omitted-row flags. Excludes install paths, launch targets and account fields; no rescan, download, entitlement claim or mutations. Existing launcher and mod engines preserved. Final localization and UI review deferred."
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "commit": "6d42af8082c31672d18ee13b0a1770f1b9f2e54c",
+        "scope": "Non-mutating graphical Shell Picker schematic: selected era's representative Start menu, taskbar alignment, window and Explorer artwork, actual shared Start button drawing. Adds Windows 11 palette to existing era icon renderer. Preview is schematic, not native screenshot or exact authentic assets; native profile does not invent a Windows screenshot. Aero restoration remains independent."
       }
     ],
     "sourceClosure": false,
@@ -12452,7 +12474,7 @@
         "number": 4,
         "owner": "OPSIS",
         "scope": "Native owner handoff, Shell Picker, Start/Explorer and era source gaps",
-        "state": "open"
+        "state": "two new source increments committed; native owner handoff and full Explorer/era graphical fidelity source scope remain open"
       },
       {
         "number": 5,

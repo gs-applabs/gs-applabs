@@ -1,0 +1,8 @@
+# R41-CROSSAPP-SOURCE-11 / closure pass 04 of 12
+
+Implementation-only. Two new commits; cumulative cross-app increments 30. No tests, builds, certification or release. Reader lanes excluded. Global source closure remains false.
+
+- [91c2a96](https://github.com/gs-applabs/Opsis/commit/91c2a96915023bafcf3617a207b3509d4eb07006): Distinct Windows 11-inspired companion Start presentation, pinned shortcut grid, all apps, search, user/settings/power footer, theme-aware palette. Integrated into existing ClassicStartMenu and StartStudioPreferences plus unified Shell Picker. Existing high-contrast/limited-space fallback retained. No native Start replacement, no fake recommendations or Microsoft artwork.
+- [6d42af8](https://github.com/gs-applabs/Opsis/commit/6d42af8082c31672d18ee13b0a1770f1b9f2e54c): Non-mutating graphical Shell Picker schematic: selected era's representative Start menu, taskbar alignment, window and Explorer artwork, actual shared Start button drawing. Adds Windows 11 palette to existing era icon renderer. Preview is schematic, not native screenshot or exact authentic assets; native profile does not invent a Windows screenshot. Aero restoration remains independent.
+
+Claude: integration and build, focus/keyboard, pin/unpin, multi-monitor/DPI and small workspace, high contrast, dark/light and menu power actions, preview sizing and representative artwork; final localization and graphical fidelity. Existing native Start key and Explorer tab lifecycle owners retained. Native owner handoff and full era fidelity remain open. No new criterion credit. Historical coverage 117/264 (44.32%); current code completion unknown.
