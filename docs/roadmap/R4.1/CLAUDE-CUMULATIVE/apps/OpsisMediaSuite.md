@@ -1,0 +1,30 @@
+# OpsisMediaSuite
+
+Priority: P1
+
+## Selected branch refs (live observation, not acceptance)
+- chatgpt/r4-collage-visual-closure: https://github.com/gs-applabs/OpsisMediaSuite/commit/0ae3910a22e9455377010347baf51916a096594c
+- chatgpt/r4-visual-closure: https://github.com/gs-applabs/OpsisMediaSuite/commit/e8f2e6b492360948302102b005f5ddb459a3b354
+- integration/collage-advanced-a3: https://github.com/gs-applabs/OpsisMediaSuite/commit/0ccefcd6811504efebdb62c6c95c60ed5da246ae
+- master: https://github.com/gs-applabs/OpsisMediaSuite/commit/4d0ef3233e3dd13d379835fbe7ee3424c3bdb875
+
+## Existing implementation (historical roadmap evidence, reconcile exact head)
+Shared 20 themes across main window, flyout and Help. Localized tab navigation in 20 languages, keyboard search and 340 px layout checked in Chromium. DSP preset validation, subtitle round-trip and batch copy planning updated. Node 588 passed, four skipped, zero failures. Verified 35 renderer files against local ASAR fixtures including changed and missing CSS. Full Windows installer lifecycle and installed host acceptance remain open. Earlier c93540f evidence: Partial passes 02-04: theme switches, live seek and volume feedback, Equalizer APO gain handling and adjacent numbered SRT cues. 584 Node tests passed, four skipped, zero failures. Chromium checks passed across 20 skins. Installed host and physical acceptance remain open. Earlier b1ed975 evidence: Merged A3 into chatgpt/r4-collage-visual-closure with UI 0.7.0 CSS. Added session-aware page and widget controls with host pause and stop. Node 581 passed, 4 skipped, 0 failed. Windows plugin tests 20/20 passed. Package identity and ZIP SHA-256 verified (484635044b60185fb3eef5bfb03236c3bf29c8096c0ffa36e69a7f93f3803acd). https://github.com/gs-applabs/OpsisMediaSuite/actions/runs/49636705411
+
+## Source residuals
+Check master packaging and configuration deltas, finish shared UI adapter alignment and verify installed AUMID, multiple players, restart and disposal in Opsis. Photo TIFF gallery/batch already exists; local R16.31 explicitly excludes RAW/HEIC/high-bit-depth/ICC parity and drag/drop, implement approved missing scope only after latest source check. Do not recode transport or Collage from scratch.
+
+## Claude acceptance
+Real audio endpoints/print/codecs, Electron security, host integration and installer.
+
+## Workstreams
+- OpsisMediaSuite-M01: Συμφιλίωση PR/native candidate — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- OpsisMediaSuite-M02: Media transport/session — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- OpsisMediaSuite-M03: Native DSP/converters/subtitles — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- OpsisMediaSuite-M04: Creative/Collage A3 — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- OpsisMediaSuite-M05: Electron security — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- OpsisMediaSuite-ACCEPT: Product release and acceptance — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- OpsisMediaSuite-UI-ADOPTION: Canonical shared UI/host integration — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- OpsisMediaSuite-M08: Native media/creative/physical — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+
+No new certification; no release approval.

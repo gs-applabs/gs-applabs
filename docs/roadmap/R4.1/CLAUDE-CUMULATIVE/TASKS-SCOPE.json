@@ -1,0 +1,2353 @@
+{
+  "baseline": "f33d6d5bf0749fe90165be05ec45280fc4d430ae",
+  "scope": [
+    "Opsis.UI-public",
+    "GearWin",
+    "Opsis",
+    "OpsisMediaSuite",
+    "Kombos",
+    "OpsisNewsCrawler",
+    "san-shmera",
+    "EnfiaPro",
+    "gs-applabs",
+    "governance"
+  ],
+  "excluded": [
+    "HELLENIKA",
+    "Pagkosmia-Logotechnia",
+    "Pagkosmia-Logotechnia-App"
+  ],
+  "refs": {
+    "Opsis": [
+      [
+        "develop/3.6.0.3800",
+        "b187c0aeab18984812a2386167d2ed1b6bee5ad5"
+      ]
+    ],
+    "Opsis.UI-public": [
+      [
+        "candidate/ui-0.7.0",
+        "ea692b7edb730419dc8449c4c36ed752fab73baa"
+      ],
+      [
+        "chatgpt/cinematic-code-first-r135",
+        "2f0e12c6930adeaca5556bbda8910def4786ec8e"
+      ],
+      [
+        "chatgpt/ui070-version-parity",
+        "1596abc36e18fc0bbe296df9abebb090013308a5"
+      ],
+      [
+        "main",
+        "ec1377dd58874c9fd7746adc90274d555b3c5e42"
+      ]
+    ],
+    "GearWin": [
+      [
+        "feature/gearwin-7.3-ux-quick-wins",
+        "22046d72ab4aac57fc73be63b5562fe74a6c173a"
+      ],
+      [
+        "master",
+        "09a8366c0b982d70726f47b249850c9f21d9ef74"
+      ]
+    ],
+    "OpsisMediaSuite": [
+      [
+        "chatgpt/r4-collage-visual-closure",
+        "0ae3910a22e9455377010347baf51916a096594c"
+      ],
+      [
+        "chatgpt/r4-visual-closure",
+        "e8f2e6b492360948302102b005f5ddb459a3b354"
+      ],
+      [
+        "integration/collage-advanced-a3",
+        "0ccefcd6811504efebdb62c6c95c60ed5da246ae"
+      ],
+      [
+        "master",
+        "4d0ef3233e3dd13d379835fbe7ee3424c3bdb875"
+      ]
+    ],
+    "Kombos": [
+      [
+        "master",
+        "75b9d543545e32dfc7c6477417958a360b355fd9"
+      ]
+    ],
+    "OpsisNewsCrawler": [
+      [
+        "main",
+        "d15a2aaebf49a1edf519e3939d1fb7d1d4264b43"
+      ]
+    ],
+    "san-shmera": [
+      [
+        "main",
+        "3aab31e246e6c1c08b81f796753551b5a0b8785c"
+      ],
+      [
+        "chatgpt/historical-reference-transfer",
+        "ea441737501ce33b9f17d07cbde1ba765d986133"
+      ]
+    ],
+    "EnfiaPro": [
+      [
+        "main",
+        "b907c5e5c6650cc08a7480c873b3b3526c81c862"
+      ]
+    ],
+    "gs-applabs": [
+      [
+        "main",
+        "f33d6d5bf0749fe90165be05ec45280fc4d430ae"
+      ]
+    ]
+  },
+  "workstreams": [
+    {
+      "id": "GOV-AUDIT",
+      "owner": "governance",
+      "title": "Governance / G",
+      "kind": "governance",
+      "legacyPackages": [
+        "GS2-G01",
+        "GS2-G02"
+      ],
+      "legacyCriteria": [
+        "GS2-G01.1",
+        "GS2-G01.2",
+        "GS2-G01.3",
+        "GS2-G02.1",
+        "GS2-G02.2",
+        "GS2-G02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GOV-OWNERSHIP",
+      "owner": "governance",
+      "title": "Governance / G",
+      "kind": "governance",
+      "legacyPackages": [
+        "GS2-G03",
+        "GS3-G09"
+      ],
+      "legacyCriteria": [
+        "GS2-G03.1",
+        "GS2-G03.2",
+        "GS2-G03.3",
+        "GS3-G09.1",
+        "GS3-G09.2",
+        "GS3-G09.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GOV-DISTRIBUTION",
+      "owner": "governance",
+      "title": "Governance / G",
+      "kind": "governance",
+      "legacyPackages": [
+        "GS2-G04",
+        "GS2-G07"
+      ],
+      "legacyCriteria": [
+        "GS2-G04.1",
+        "GS2-G04.2",
+        "GS2-G04.3",
+        "GS2-G07.1",
+        "GS2-G07.2",
+        "GS2-G07.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GOV-SECURITY",
+      "owner": "governance",
+      "title": "Governance / G",
+      "kind": "governance",
+      "legacyPackages": [
+        "GS2-G05"
+      ],
+      "legacyCriteria": [
+        "GS2-G05.1",
+        "GS2-G05.2",
+        "GS2-G05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GOV-QA",
+      "owner": "governance",
+      "title": "Governance / G",
+      "kind": "governance",
+      "legacyPackages": [
+        "GS2-G06",
+        "GS3-G08"
+      ],
+      "legacyCriteria": [
+        "GS2-G06.1",
+        "GS2-G06.2",
+        "GS2-G06.3",
+        "GS3-G08.1",
+        "GS3-G08.2",
+        "GS3-G08.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "UI-PRODUCER",
+      "owner": "Opsis.UI-public",
+      "title": "One canonical OPSIS.UI 0.7.0 producer and distribution",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-U01",
+        "GS2-U02",
+        "GS2-U07",
+        "GS2-U08",
+        "GS3-U09",
+        "GS3-U10"
+      ],
+      "legacyCriteria": [
+        "GS2-U01.1",
+        "GS2-U01.2",
+        "GS2-U01.3",
+        "GS2-U02.1",
+        "GS2-U02.2",
+        "GS2-U02.3",
+        "GS2-U07.1",
+        "GS2-U07.2",
+        "GS2-U07.3",
+        "GS2-U08.1",
+        "GS2-U08.2",
+        "GS2-U08.3",
+        "GS3-U09.1",
+        "GS3-U09.2",
+        "GS3-U09.3",
+        "GS3-U10.1",
+        "GS3-U10.2",
+        "GS3-U10.3"
+      ],
+      "readerRequirements": [],
+      "state": "0.7.0 producer and consumer remediation; latest full acceptance pending",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "priority": "P0-01",
+      "evidence": {
+        "source": "1596abc36e18fc0bbe296df9abebb090013308a5",
+        "designExportsVerified": 9,
+        "designExportsTotal": 9,
+        "ci": {
+          "winformsJob": 152859361805,
+          "winforms": "success",
+          "wpfJob": 152859363333,
+          "wpfNativeSmoke": "success step",
+          "wpfReproduciblePackage": "success step",
+          "chronikologioSmoke": "success step",
+          "wholeMatrix": "pending",
+          "composition": "pending"
+        },
+        "latest": {
+          "source": "69a905fca2b2c8c376cf4b69395de7defac97a28",
+          "previousSource": "a8d5bedee2a9fd9cae7bb30525facb8d6ac95408",
+          "previousCI": {
+            "core": 49636474379,
+            "result": "success",
+            "wpf": 49636474460,
+            "wpfProducer": "success",
+            "hellenika": "success",
+            "kombos": "success",
+            "pgk": "success",
+            "gearwin": {
+              "passed": 2780,
+              "total": 2782,
+              "failures": [
+                "stale canonical XAML pin",
+                "physical static DNS registry evidence unavailable for one runner adapter; mutation remains blocked"
+              ]
+            },
+            "enfia": "880/881",
+            "composition": 49636474289,
+            "native": "success",
+            "host": "success",
+            "unified": "blocked by WPF suite"
+          },
+          "newFixes": {
+            "gearwin": "852e0bc2dbee79b8a76b2e608372229d067642f0",
+            "canonicalMidnightBlob": "14c8d4e6e3cd6520f5504a1e616f37a734ade90f",
+            "enfia": "b907c5e5c6650cc08a7480c873b3b3526c81c862",
+            "enfiaCI": {
+              "id": 49638663773,
+              "result": "success"
+            }
+          },
+          "latestRuns": {
+            "ci": 49638926672,
+            "wpf": 49638926716,
+            "composition": 49638926709,
+            "status": "in_progress at readback",
+            "wpfProducer": "success",
+            "kombos": "success",
+            "pgk": "success",
+            "hellenika": "in_progress",
+            "enfia": "in_progress",
+            "gearwin": "in_progress"
+          },
+          "productionPromotion": false
+        }
+      },
+      "next": "Finish exact candidate CI, preserve frozen ABI, canonical main reconciliation without touching historical delivery, then verified binary promotion and consumer matrices."
+    },
+    {
+      "id": "GearWin-UI-ADOPTION",
+      "owner": "GearWin",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-U03"
+      ],
+      "legacyCriteria": [
+        "GS2-U03.1",
+        "GS2-U03.2",
+        "GS2-U03.3"
+      ],
+      "readerRequirements": [],
+      "state": "candidate integration fixes committed; final exact verification pending",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "commits": [
+          "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
+          "f2e26584c0ef2f74f095521fde9ec854359c5617"
+        ]
+      }
+    },
+    {
+      "id": "Kombos-UI-ADOPTION",
+      "owner": "Kombos",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-U04"
+      ],
+      "legacyCriteria": [
+        "GS2-U04.1",
+        "GS2-U04.2",
+        "GS2-U04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-UI-ADOPTION",
+      "owner": "EnfiaPro",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-U05"
+      ],
+      "legacyCriteria": [
+        "GS2-U05.1",
+        "GS2-U05.2",
+        "GS2-U05.3"
+      ],
+      "readerRequirements": [],
+      "state": "candidate integration fixes committed; final exact verification pending",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "commits": [
+          "df065ae1f682870b42527085eb2e83feb35fbd30"
+        ]
+      }
+    },
+    {
+      "id": "Opsis-O01",
+      "owner": "Opsis",
+      "title": "RC Windows 2025 gate",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O01"
+      ],
+      "legacyCriteria": [
+        "GS2-O01.1",
+        "GS2-O01.2",
+        "GS2-O01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O02",
+      "owner": "Opsis",
+      "title": "Native containers/recovery",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O02"
+      ],
+      "legacyCriteria": [
+        "GS2-O02.1",
+        "GS2-O02.2",
+        "GS2-O02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O03",
+      "owner": "Opsis",
+      "title": "Shell Authority / reservation broker",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O03"
+      ],
+      "legacyCriteria": [
+        "GS2-O03.1",
+        "GS2-O03.2",
+        "GS2-O03.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-integration-observed; residual and exact acceptance open",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
+        },
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroScopeCorrection": {
+          "commit": "2a049143c3d44d850725bdaaa95df50d2b2d1014",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Owner correction: Windows Aero is an independent opt-in restoration effect in Personalization > Appearance, not a shell or frame style. Remove Opsis Aero from all three selectors; migrate saved legacy style to Opsis frame plus Aero preference. Shell Picker preserves the independent preference. Reuse existing modern DWM backdrop on supported OPSIS windows, high contrast/transparency/safe mode gates. Actual original Vista/7 compositor, system-wide Aero parity, compile and runtime acceptance remain open.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroVisualPass": {
+          "commit": "a4540a677cb7f6e0ceec9d0a8988752e4eb113aa",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Windows Aero independent appearance card: persistent validated tint, tint strength and reflection controls with preview, live refresh of custom era captions, explicit Aero Flip 3D action reusing DeskFlip owner and privacy gates without changing shortcut preferences, existing Explorer DWM effect setting, links to native Snap/Shake and visual effect settings. Tint/shine are painted caption effects, not true compositor transparency; native links are not implementation of missing behavior. Real system-wide Aero, Peek, full optical rendering and crash/physical/compile verification pending.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga14_15": {
+          "commits": [
+            "dbdf362f4587e6485dc319259b9e64e6a8884f92",
+            "b187c0aeab18984812a2386167d2ed1b6bee5ad5"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        }
+      }
+    },
+    {
+      "id": "Opsis-O04",
+      "owner": "Opsis",
+      "title": "DeskStrip και FLOAT",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O04"
+      ],
+      "legacyCriteria": [
+        "GS2-O04.1",
+        "GS2-O04.2",
+        "GS2-O04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        }
+      }
+    },
+    {
+      "id": "Opsis-O05",
+      "owner": "Opsis",
+      "title": "Native Taskbar / alternate appearance",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O05"
+      ],
+      "legacyCriteria": [
+        "GS2-O05.1",
+        "GS2-O05.2",
+        "GS2-O05.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-integration-observed; residual and exact acceptance open",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        },
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga14_15": {
+          "commits": [
+            "dbdf362f4587e6485dc319259b9e64e6a8884f92",
+            "b187c0aeab18984812a2386167d2ed1b6bee5ad5"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        }
+      }
+    },
+    {
+      "id": "Opsis-O06",
+      "owner": "Opsis",
+      "title": "Start, launcher, search",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O06"
+      ],
+      "legacyCriteria": [
+        "GS2-O06.1",
+        "GS2-O06.2",
+        "GS2-O06.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-integration-observed; residual and exact acceptance open",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        },
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        }
+      }
+    },
+    {
+      "id": "Opsis-O07",
+      "owner": "Opsis",
+      "title": "Explorer tabs/command bar/context",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O07"
+      ],
+      "legacyCriteria": [
+        "GS2-O07.1",
+        "GS2-O07.2",
+        "GS2-O07.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        }
+      }
+    },
+    {
+      "id": "Opsis-O08",
+      "owner": "Opsis",
+      "title": "Quick Settings, Notifications, Volume, Spotlight",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O08"
+      ],
+      "legacyCriteria": [
+        "GS2-O08.1",
+        "GS2-O08.2",
+        "GS2-O08.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O09",
+      "owner": "Opsis",
+      "title": "Global tray/context menu",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O09"
+      ],
+      "legacyCriteria": [
+        "GS2-O09.1",
+        "GS2-O09.2",
+        "GS2-O09.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O10",
+      "owner": "Opsis",
+      "title": "Plugin SDK/ABI",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O10"
+      ],
+      "legacyCriteria": [
+        "GS2-O10.1",
+        "GS2-O10.2",
+        "GS2-O10.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "CINEMATIC",
+      "owner": "Opsis.UI-public",
+      "title": "Cinematic engine and OPSIS wallpaper integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O11",
+        "GS2-O12",
+        "GS2-O13"
+      ],
+      "legacyCriteria": [
+        "GS2-O11.1",
+        "GS2-O11.2",
+        "GS2-O11.3",
+        "GS2-O12.1",
+        "GS2-O12.2",
+        "GS2-O12.3",
+        "GS2-O13.1",
+        "GS2-O13.2",
+        "GS2-O13.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-first; R174–R176 source increment, residual implementation open; Claude QA deferred",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "priority": "P0-02",
+      "evidence": {
+        "source": "a576e8a409aa927aad3912a8d463a7922e5aef6a",
+        "implementedOrObserved": 55,
+        "total": 75,
+        "percent": 73.33,
+        "passRange": "R135–R143",
+        "newMilestoneCredit": 0,
+        "latest": {
+          "pass": "R145",
+          "source": "0e47489d13e0dc70a1f41f2dc887a9a039749edf",
+          "ledger": "87a20259e2f33e8340eaf8b506622f19161863b5",
+          "localTests": {
+            "pass": 6,
+            "total": 6,
+            "scope": "synthetic device and PIL frames; exact helper/test Git blobs"
+          },
+          "realModelInference": false,
+          "physicalAcceptance": false,
+          "newMilestoneCredit": 0,
+          "remaining": "Actual reviewed model/ROCm inference, integrated tests, production media and physical GPU. R134 parallel diverged 7 ahead/101 behind at audit; no merge."
+        },
+        "sourceExtensions": [
+          {
+            "date": "2026-12-15",
+            "passes": [
+              "R146",
+              "R147"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "827f66d7defdcc4f6326c7ca7ca59e9b582f852f",
+            "ledger": "2ed1dbe4e4231a10a2c72ad1dd5ce0bb689dad5b",
+            "milestoneRefs": [
+              "CE01"
+            ],
+            "files": 7,
+            "additions": 334,
+            "deletions": 21,
+            "implementation": [
+              "Four/eight-weight shared skin blend for positions, normals and tangents with bounded allocation and attribute checks",
+              "Bounded GLB reader with structural validation and embedded-buffer limits"
+            ],
+            "localTests": {
+              "pass": 14,
+              "total": 14,
+              "scope": "Exact source/test Git blobs, standalone numerical and file-container tests"
+            },
+            "integrationTests": {
+              "authored": 2,
+              "executed": false
+            },
+            "newMilestoneCredit": 0,
+            "remaining": "Actual GLB/PBR integration regression, broader extension conformance, GPU renderer parity, real scene acceptance; no GPU or approved model inference."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R148"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "44445a6feb12f92bdf15a726ee6feedbba31da51",
+            "ledger": "88cfb500b21838ba5b4642f7a1a66d8760f91d76",
+            "milestoneRefs": [
+              "CE06",
+              "CE04"
+            ],
+            "files": 5,
+            "additions": 271,
+            "deletions": 11,
+            "implementation": [
+              "Camera-only per-mesh screen-space holdout in existing Vulkan shader with exact CPU threshold, explicit resource requirements and cache separation",
+              "Exclusive HDR environment or fallback ambient for base/scalar/spatial clearcoat, including zero-strength HDR"
+            ],
+            "localTests": {
+              "pass": 6,
+              "total": 6,
+              "scope": "Exact helper/test Git blobs, mask and synthetic shader contract tests, not WGSL compile"
+            },
+            "integrationTests": {
+              "authored": 3,
+              "executed": false
+            },
+            "nativeDiagnostic": {
+              "authored": true,
+              "executed": false,
+              "commit": "44445a6feb12f92bdf15a726ee6feedbba31da51"
+            },
+            "newMilestoneCredit": 0,
+            "remaining": "Exact host integration, native Vulkan pixel/depth diagnostics, full PBR feature parity, physical GPU and visual/production acceptance."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R149",
+              "R150",
+              "R151",
+              "R152"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "9440172f69fac89f93a840ef3e48f83b60d34c3c",
+            "ledger": "b938a81903bb19c1fb0698074306af51990c6bfe",
+            "files": 10,
+            "additions": 234,
+            "deletions": 34,
+            "implementation": [
+              "glTF material sidedness, common CPU/Vulkan winding and UV0 tangent basis",
+              "Bounded PNG/JPEG/WebP admission and decoded image cache",
+              "Reduced periodic hydraulic wheel drive coupled to millrace phase and static PBR wheel",
+              "Eleven independent transformed UV pairs in Vulkan spatial clearcoat, packed storage and material uniform"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "ownerDirective": "Finish all genuine implementation residuals first; Claude handles consolidated tests and corrective iteration afterwards. No new test execution until source closure.",
+            "stagedHandoff": {
+              "commit": "6232c40cf8154b2fdfb0740effbdcffbc2c91ef4",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "See staged handoff CE01/03/05/06/07/08/09/10/11/13/14; separate genuine code gaps, external assets/models/runtime and final validation. 55/75 historical milestones unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R153",
+              "R154",
+              "R155"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "5e759a2f1c715a8d3fd43b0f296ceb022e51ee60",
+            "ledger": "de9e8322a7a5d2d316a112c6c41fe374f7942789",
+            "files": 5,
+            "additions": 249,
+            "deletions": 41,
+            "implementation": [
+              "Bounded iterative glTF hierarchy and typed animation channel admission",
+              "Whole scene or subtree shared-depth PBR integration with common frame pose and geometry budgets",
+              "KHR_mesh_quantization candidate and morphed UV decoding"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "f527d871f42b96c4cf2f0d48e59ba571281ddc53",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "Existing R152 handoff CE residuals and external inputs remain; native and integrated tests deferred."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R156",
+              "R157",
+              "R158",
+              "R159"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "de1fcb342e64e24f7e8616a51c919b184c09e5c1",
+            "ledger": "e66af3cdba00adff4444bba67825c3720eca9f8d",
+            "files": 8,
+            "additions": 365,
+            "deletions": 48,
+            "implementation": [
+              "Explicit negotiated Vulkan required limits and bounded reusable device envelope",
+              "Bounded AI draft encode/probe/decode with shared deadline and strict inference admission",
+              "Metric 3D ballistic spray with drag, impact plane/events and existing PlateScene integration",
+              "Pinned production recipe and reviewed single-file assets snapshot in batch renderer, no rights or approval granted"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "e66af3cdba00adff4444bba67825c3720eca9f8d",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "Existing CE01/03/05/06/07/08/09/10/11/13/14 source/external input and acceptance residuals remain. Native renderer parity, nonlinear fluid coupling, reviewed models, production assets/recipes and installer integration still open; 55/75 historical milestones unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R160",
+              "R161",
+              "R162"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "a493b143a26a971622740ebd8bb120b95b98bdfa",
+            "ledger": "f9f7919de49042d512cc0c0e8820b9a7dda29447",
+            "files": 4,
+            "additions": 363,
+            "deletions": 14,
+            "implementation": [
+              "Nonlinear depth-averaged 2D water/hull horizontal momentum exchange with opposite impulse, hydrostatic hull pose, conservation audit, PlateScene integration",
+              "Authored multi-emitter reactive combustion with fresh air/exhaust reservoir and wind, explicit species mass accounting",
+              "Spatial spray impact-driven perspective-projected water rings, separate mask and ROI, periodic event phases"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "f9f7919de49042d512cc0c0e8820b9a7dda29447",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "Full 3D overturning/breaking waves and six-DOF fluid-rigid coupling, native Vulkan parity and instrumentation, approved AI models and inference, glTF residual semantics, production assets/recipes and host installer integration remain open; historical 55/75 unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R163/R164/R166",
+              "R165",
+              "R167–R170"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "5d1642f12a56421326ab55a70e92ac4b69701a18",
+            "ledger": "2d28d3aa593a5ef629884190b7c84b0a7603d8ac",
+            "files": 4,
+            "additions": 289,
+            "deletions": 4,
+            "implementation": [
+              "11 natural phenomenon profiles with masked linear-light renderer",
+              "8 artistic fire presets reusing existing R161 reaction and transport",
+              "Closed actor paths with heading, bob and periodic wheel rotation reusing static/animated GLB and sprites"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "2d28d3aa593a5ef629884190b7c84b0a7603d8ac",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "No full physical geophysical/meteorological solver, autonomous steering/collision avoidance, new skeletal rigs, flocking, articulated suspension or native acceptance. Prior residuals remain; historical 55/75 unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R171",
+              "R172",
+              "R173"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "221fe1c3a0fa7bd0208236f4db254d7bc1010663",
+            "ledger": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
+            "files": 5,
+            "additions": 384,
+            "deletions": 0,
+            "implementation": [
+              "Group steering and swept-sphere centre avoidance; flock, herd, crowd, convoy",
+              "Passive wind, vortex and nonlinear-water prop transport using cached actual fluid velocities",
+              "Shared vehicle body and wheel pose rig with curvature steering and cosmetic suspension"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "No mesh-level collision assurance, autonomous destination planning, forward-only seamless crowd physics, contact/terrain/tire solver, differential wheel speeds, new skeletal rigs, fluid feedback or full CFD; native Vulkan, glTF, production assets and installer residuals remain. Historic 55/75 unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R174",
+              "R175",
+              "R176"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "4d481089e8a3de201e52e6a93fbd50b8c02b2d74",
+            "ledger": "2f0e12c6930adeaca5556bbda8910def4786ec8e",
+            "files": 7,
+            "additions": 250,
+            "deletions": 6,
+            "implementation": [
+              "Distance-synchronized authored in-place GLB animation clips using actual actor travel, loop stride admission",
+              "Anchored wind deformation with six vegetation/fabric profiles and analytic normals/tangents",
+              "Named luminous phenomenon synchronized directional light and exposure using existing CPU/Vulkan shadow renderers"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "2f0e12c6930adeaca5556bbda8910def4786ec8e",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "No new skeletal assets, root-motion extraction or foot IK, physical cloth collision or tearing, local point-light/GI, native CPU/GPU certification, full 3D fluid/rigid coupling, residual glTF semantics, production assets or installer closure. Historical 55/75 unchanged."
+          }
+        ]
+      },
+      "next": "Complete residual implementation, assets/model integration and installer source reconciliation, then consolidated Claude QA of final pinned candidate."
+    },
+    {
+      "id": "Opsis-O14",
+      "owner": "Opsis",
+      "title": "Family integration/safe installer",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-O14"
+      ],
+      "legacyCriteria": [
+        "GS2-O14.1",
+        "GS2-O14.2",
+        "GS2-O14.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-integration-observed; residual and exact acceptance open",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated self-contained installer source; actual exact upgrade CI pending."
+        }
+      }
+    },
+    {
+      "id": "Opsis-ACCEPT",
+      "owner": "Opsis",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-O15",
+        "GS3-O29"
+      ],
+      "legacyCriteria": [
+        "GS2-O15.1",
+        "GS2-O15.2",
+        "GS2-O15.3",
+        "GS3-O29.1",
+        "GS3-O29.2",
+        "GS3-O29.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M01",
+      "owner": "OpsisMediaSuite",
+      "title": "Συμφιλίωση PR/native candidate",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M01"
+      ],
+      "legacyCriteria": [
+        "GS2-M01.1",
+        "GS2-M01.2",
+        "GS2-M01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M02",
+      "owner": "OpsisMediaSuite",
+      "title": "Media transport/session",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M02"
+      ],
+      "legacyCriteria": [
+        "GS2-M02.1",
+        "GS2-M02.2",
+        "GS2-M02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M03",
+      "owner": "OpsisMediaSuite",
+      "title": "Native DSP/converters/subtitles",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M03"
+      ],
+      "legacyCriteria": [
+        "GS2-M03.1",
+        "GS2-M03.2",
+        "GS2-M03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M04",
+      "owner": "OpsisMediaSuite",
+      "title": "Creative/Collage A3",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M04"
+      ],
+      "legacyCriteria": [
+        "GS2-M04.1",
+        "GS2-M04.2",
+        "GS2-M04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M05",
+      "owner": "OpsisMediaSuite",
+      "title": "Electron security",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M05"
+      ],
+      "legacyCriteria": [
+        "GS2-M05.1",
+        "GS2-M05.2",
+        "GS2-M05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-ACCEPT",
+      "owner": "OpsisMediaSuite",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-M06"
+      ],
+      "legacyCriteria": [
+        "GS2-M06.1",
+        "GS2-M06.2",
+        "GS2-M06.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisNewsCrawler-N01",
+      "owner": "OpsisNewsCrawler",
+      "title": "0.31 host/UI compatibility",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-N01"
+      ],
+      "legacyCriteria": [
+        "GS2-N01.1",
+        "GS2-N01.2",
+        "GS2-N01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisNewsCrawler-N02",
+      "owner": "OpsisNewsCrawler",
+      "title": "Canonical news/weather/economy provider",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-N02"
+      ],
+      "legacyCriteria": [
+        "GS2-N02.1",
+        "GS2-N02.2",
+        "GS2-N02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisNewsCrawler-N03",
+      "owner": "OpsisNewsCrawler",
+      "title": "Calendar/alert feed",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-N03"
+      ],
+      "legacyCriteria": [
+        "GS2-N03.1",
+        "GS2-N03.2",
+        "GS2-N03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisNewsCrawler-N04",
+      "owner": "OpsisNewsCrawler",
+      "title": "Optional AI gateway",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-N04"
+      ],
+      "legacyCriteria": [
+        "GS2-N04.1",
+        "GS2-N04.2",
+        "GS2-N04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisNewsCrawler-ACCEPT",
+      "owner": "OpsisNewsCrawler",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-N05"
+      ],
+      "legacyCriteria": [
+        "GS2-N05.1",
+        "GS2-N05.2",
+        "GS2-N05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "san-shmera-CULTURAL",
+      "owner": "san-shmera",
+      "title": "Cultural atlas and historical reference, rights and privacy",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-C01",
+        "GS2-C03",
+        "GS3-C06"
+      ],
+      "legacyCriteria": [
+        "GS2-C01.1",
+        "GS2-C01.2",
+        "GS2-C01.3",
+        "GS2-C03.1",
+        "GS2-C03.2",
+        "GS2-C03.3",
+        "GS3-C06.1",
+        "GS3-C06.2",
+        "GS3-C06.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "relatedReaderScope": {
+        "decision": {
+          "date": "2026-12-15",
+          "readerApps": [
+            "HELLENIKA",
+            "PGK"
+          ],
+          "historicalReferenceOwner": "gs-applabs/san-shmera",
+          "branch": "chatgpt/historical-reference-transfer",
+          "sourceTransfer": "e63a1aabfc130cc9f3b96c47611b526a675e9174",
+          "originalPdfPayload": "pending; preserve existing resources",
+          "certified": false
+        },
+        "refinement": "Standalone historical references/PDF/LSJ migration here only; reader-facing glossary/concordance remains in HELLENIKA. No duplicate implementation or double credit."
+      }
+    },
+    {
+      "id": "san-shmera-C02",
+      "owner": "san-shmera",
+      "title": "Canonical calendar/feed",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-C02"
+      ],
+      "legacyCriteria": [
+        "GS2-C02.1",
+        "GS2-C02.2",
+        "GS2-C02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "san-shmera-ACCEPT",
+      "owner": "san-shmera",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-C04"
+      ],
+      "legacyCriteria": [
+        "GS2-C04.1",
+        "GS2-C04.2",
+        "GS2-C04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GearWin-W01",
+      "owner": "GearWin",
+      "title": "Maintenance authority",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-W01"
+      ],
+      "legacyCriteria": [
+        "GS2-W01.1",
+        "GS2-W01.2",
+        "GS2-W01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GearWin-W02",
+      "owner": "GearWin",
+      "title": "Migration/diagnostics",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-W02"
+      ],
+      "legacyCriteria": [
+        "GS2-W02.1",
+        "GS2-W02.2",
+        "GS2-W02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GearWin-W03",
+      "owner": "GearWin",
+      "title": "7.1 closure queue",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-W03"
+      ],
+      "legacyCriteria": [
+        "GS2-W03.1",
+        "GS2-W03.2",
+        "GS2-W03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GearWin-ACCEPT",
+      "owner": "GearWin",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-W04"
+      ],
+      "legacyCriteria": [
+        "GS2-W04.1",
+        "GS2-W04.2",
+        "GS2-W04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Kombos-K01",
+      "owner": "Kombos",
+      "title": "AI provider/privacy/plugin trust",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-K01"
+      ],
+      "legacyCriteria": [
+        "GS2-K01.1",
+        "GS2-K01.2",
+        "GS2-K01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Kombos-K02",
+      "owner": "Kombos",
+      "title": "Shared opt-in gateway",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-K02"
+      ],
+      "legacyCriteria": [
+        "GS2-K02.1",
+        "GS2-K02.2",
+        "GS2-K02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Kombos-K03",
+      "owner": "Kombos",
+      "title": "AnywhereBar/commands",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-K03"
+      ],
+      "legacyCriteria": [
+        "GS2-K03.1",
+        "GS2-K03.2",
+        "GS2-K03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Kombos-ACCEPT",
+      "owner": "Kombos",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-K04"
+      ],
+      "legacyCriteria": [
+        "GS2-K04.1",
+        "GS2-K04.2",
+        "GS2-K04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E01",
+      "owner": "EnfiaPro",
+      "title": "Legal/WPF baselines",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E01"
+      ],
+      "legacyCriteria": [
+        "GS2-E01.1",
+        "GS2-E01.2",
+        "GS2-E01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E02",
+      "owner": "EnfiaPro",
+      "title": "Official law intake",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E02"
+      ],
+      "legacyCriteria": [
+        "GS2-E02.1",
+        "GS2-E02.2",
+        "GS2-E02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E03",
+      "owner": "EnfiaPro",
+      "title": "Versioned tax rule engine",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E03"
+      ],
+      "legacyCriteria": [
+        "GS2-E03.1",
+        "GS2-E03.2",
+        "GS2-E03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E04",
+      "owner": "EnfiaPro",
+      "title": "E9/accessibility",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E04"
+      ],
+      "legacyCriteria": [
+        "GS2-E04.1",
+        "GS2-E04.2",
+        "GS2-E04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E05",
+      "owner": "EnfiaPro",
+      "title": "ENFIA production",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E05"
+      ],
+      "legacyCriteria": [
+        "GS2-E05.1",
+        "GS2-E05.2",
+        "GS2-E05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "gs-applabs-D01",
+      "owner": "gs-applabs",
+      "title": "Published catalog",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-D01"
+      ],
+      "legacyCriteria": [
+        "GS2-D01.1",
+        "GS2-D01.2",
+        "GS2-D01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "gs-applabs-ACCEPT",
+      "owner": "gs-applabs",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-D02",
+        "GS3-D03"
+      ],
+      "legacyCriteria": [
+        "GS2-D02.1",
+        "GS2-D02.2",
+        "GS2-D02.3",
+        "GS3-D03.1",
+        "GS3-D03.2",
+        "GS3-D03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O16",
+      "owner": "Opsis",
+      "title": "Controlled 3750/3800 Core baseline",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O16"
+      ],
+      "legacyCriteria": [
+        "GS3-O16.1",
+        "GS3-O16.2",
+        "GS3-O16.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O17",
+      "owner": "Opsis",
+      "title": "Dependency Manager/Windows abstraction",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O17"
+      ],
+      "legacyCriteria": [
+        "GS3-O17.1",
+        "GS3-O17.2",
+        "GS3-O17.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O18",
+      "owner": "Opsis",
+      "title": "Core lifecycle/module graph",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O18"
+      ],
+      "legacyCriteria": [
+        "GS3-O18.1",
+        "GS3-O18.2",
+        "GS3-O18.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O19",
+      "owner": "Opsis",
+      "title": "Resources/events/settings",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O19"
+      ],
+      "legacyCriteria": [
+        "GS3-O19.1",
+        "GS3-O19.2",
+        "GS3-O19.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-integration-observed; residual and exact acceptance open",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        }
+      }
+    },
+    {
+      "id": "Opsis-O20",
+      "owner": "Opsis",
+      "title": "Security/compatibility/recovery",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O20"
+      ],
+      "legacyCriteria": [
+        "GS3-O20.1",
+        "GS3-O20.2",
+        "GS3-O20.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-integration-observed; residual and exact acceptance open",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
+        },
+        "latestScopedSource": {
+          "commit": "c368bda95587426713a4673b81a86e1716289121",
+          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
+        }
+      }
+    },
+    {
+      "id": "Opsis-O21",
+      "owner": "Opsis",
+      "title": "Core integration/diagnostics/update",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O21"
+      ],
+      "legacyCriteria": [
+        "GS3-O21.1",
+        "GS3-O21.2",
+        "GS3-O21.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O22",
+      "owner": "Opsis",
+      "title": "Independent Core QA",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O22"
+      ],
+      "legacyCriteria": [
+        "GS3-O22.1",
+        "GS3-O22.2",
+        "GS3-O22.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-UI-ADOPTION",
+      "owner": "Opsis",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O23"
+      ],
+      "legacyCriteria": [
+        "GS3-O23.1",
+        "GS3-O23.2",
+        "GS3-O23.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O24",
+      "owner": "Opsis",
+      "title": "Layout/rendering substrate + Spectrum/splash",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O24"
+      ],
+      "legacyCriteria": [
+        "GS3-O24.1",
+        "GS3-O24.2",
+        "GS3-O24.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        }
+      }
+    },
+    {
+      "id": "Opsis-O25",
+      "owner": "Opsis",
+      "title": "Widget host/dashboard",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O25"
+      ],
+      "legacyCriteria": [
+        "GS3-O25.1",
+        "GS3-O25.2",
+        "GS3-O25.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
+          "scope": "Bounded Rainmeter scalar parameters"
+        }
+      }
+    },
+    {
+      "id": "Opsis-O26",
+      "owner": "Opsis",
+      "title": "Appearance/profiles/alternate shells",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O26"
+      ],
+      "legacyCriteria": [
+        "GS3-O26.1",
+        "GS3-O26.2",
+        "GS3-O26.3"
+      ],
+      "readerRequirements": [],
+      "state": "source-integration-observed; residual and exact acceptance open",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestIntegration": {
+          "source": "3d421f39d41610a5da3f3e59efb9c8c8ac0a41ef",
+          "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
+        },
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroScopeCorrection": {
+          "commit": "2a049143c3d44d850725bdaaa95df50d2b2d1014",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Owner correction: Windows Aero is an independent opt-in restoration effect in Personalization > Appearance, not a shell or frame style. Remove Opsis Aero from all three selectors; migrate saved legacy style to Opsis frame plus Aero preference. Shell Picker preserves the independent preference. Reuse existing modern DWM backdrop on supported OPSIS windows, high contrast/transparency/safe mode gates. Actual original Vista/7 compositor, system-wide Aero parity, compile and runtime acceptance remain open.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroVisualPass": {
+          "commit": "a4540a677cb7f6e0ceec9d0a8988752e4eb113aa",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Windows Aero independent appearance card: persistent validated tint, tint strength and reflection controls with preview, live refresh of custom era captions, explicit Aero Flip 3D action reusing DeskFlip owner and privacy gates without changing shortcut preferences, existing Explorer DWM effect setting, links to native Snap/Shake and visual effect settings. Tint/shine are painted caption effects, not true compositor transparency; native links are not implementation of missing behavior. Real system-wide Aero, Peek, full optical rendering and crash/physical/compile verification pending.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga14_15": {
+          "commits": [
+            "dbdf362f4587e6485dc319259b9e64e6a8884f92",
+            "b187c0aeab18984812a2386167d2ed1b6bee5ad5"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        }
+      }
+    },
+    {
+      "id": "Opsis-O27",
+      "owner": "Opsis",
+      "title": "Audio visualizers/media widgets",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O27"
+      ],
+      "legacyCriteria": [
+        "GS3-O27.1",
+        "GS3-O27.2",
+        "GS3-O27.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Opsis-O28",
+      "owner": "Opsis",
+      "title": "Four-app shell integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-O28"
+      ],
+      "legacyCriteria": [
+        "GS3-O28.1",
+        "GS3-O28.2",
+        "GS3-O28.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisNewsCrawler-UI-ADOPTION",
+      "owner": "OpsisNewsCrawler",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-N06"
+      ],
+      "legacyCriteria": [
+        "GS3-N06.1",
+        "GS3-N06.2",
+        "GS3-N06.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisNewsCrawler-N07",
+      "owner": "OpsisNewsCrawler",
+      "title": "Feed quality/economy/alerts",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-N07"
+      ],
+      "legacyCriteria": [
+        "GS3-N07.1",
+        "GS3-N07.2",
+        "GS3-N07.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-UI-ADOPTION",
+      "owner": "OpsisMediaSuite",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-M07"
+      ],
+      "legacyCriteria": [
+        "GS3-M07.1",
+        "GS3-M07.2",
+        "GS3-M07.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M08",
+      "owner": "OpsisMediaSuite",
+      "title": "Native media/creative/physical",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-M08"
+      ],
+      "legacyCriteria": [
+        "GS3-M08.1",
+        "GS3-M08.2",
+        "GS3-M08.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "san-shmera-UI-ADOPTION",
+      "owner": "san-shmera",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-C05"
+      ],
+      "legacyCriteria": [
+        "GS3-C05.1",
+        "GS3-C05.2",
+        "GS3-C05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "GearWin-W05",
+      "owner": "GearWin",
+      "title": "Privileged maintenance/recovery",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-W05"
+      ],
+      "legacyCriteria": [
+        "GS3-W05.1",
+        "GS3-W05.2",
+        "GS3-W05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "Kombos-K05",
+      "owner": "Kombos",
+      "title": "Provider resilience/local AI/tool permissions",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-K05"
+      ],
+      "legacyCriteria": [
+        "GS3-K05.1",
+        "GS3-K05.2",
+        "GS3-K05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E06",
+      "owner": "EnfiaPro",
+      "title": "Legal evidence/review/rollback",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-E06"
+      ],
+      "legacyCriteria": [
+        "GS3-E06.1",
+        "GS3-E06.2",
+        "GS3-E06.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E07",
+      "owner": "EnfiaPro",
+      "title": "E9/calculation/accessibility",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-E07"
+      ],
+      "legacyCriteria": [
+        "GS3-E07.1",
+        "GS3-E07.2",
+        "GS3-E07.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    }
+  ],
+  "sourceReconciliation": [
+    {
+      "app": "Opsis.UI-public",
+      "priority": "P0",
+      "sourceHead": "ab8b195c3d43fb9bcf06a4009dfaf33c3b75ff40",
+      "sourceEvidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/ab8b195c3d43fb9bcf06a4009dfaf33c3b75ff40",
+      "localEvidence": "https://github.com/gs-applabs/Opsis.UI-public/blob/main/docs/cinematic-engine/PROGRESS.json",
+      "existingImplementation": "Unified 0.7 producer, WinForms/WPF shared controls, high contrast/motion fixes, current consumer workflows; 55/75 cinematic milestones (separate).",
+      "existingPackageIds": [
+        "GS2-U08",
+        "GS3-U09",
+        "GS3-U10"
+      ],
+      "codingResidualOrReconcile": "Close actual consumer admission differences without changing frozen DLLs; specialized control parity only where missing; cinematic open shader/glTF or wave functionality only if reproducible source gap and permitted assets, otherwise external gate.",
+      "finalAcceptance": "Current WPF matrix, mixed DPI/GPU, cinematic rights/physical/model approval; no second producer."
+    },
+    {
+      "app": "GearWin",
+      "priority": "P0",
+      "sourceHead": "ed78dc982525e5faf12954ed22e5a86239d3c87b",
+      "sourceEvidence": "https://github.com/gs-applabs/GearWin/commit/ed78dc982525e5faf12954ed22e5a86239d3c87b",
+      "localEvidence": "https://github.com/gs-applabs/GearWin/blob/feature/gearwin-7.3-ux-quick-wins/docs/gearwin-7.3-progress.json",
+      "existingImplementation": "PASS28 ancestry already integrated; 8/8 visual source packages, animation cleanup, hardware graphs, Health/Cleanup/Gaming UI. Status/recovery/updater and ViVeTool foundations exist.",
+      "existingPackageIds": [
+        "GS2-W01",
+        "GS2-W02",
+        "GS2-W03",
+        "GS2-W04",
+        "GS3-W05",
+        "GS2-U03"
+      ],
+      "codingResidualOrReconcile": "Finish confirmed System & Tools diagnostic launch wiring; reconcile StatusService/updater/recovery/ViVeTool residuals against active branch; implement missing Smart Update provider paths, device identity/ranking, OEM support and Gaming provider/game/DLC/mod operations only where absent. Older SU04/SU11 planned labels are not current proof.",
+      "finalAcceptance": "Exact 7.5 GitVM/native and privilege/rollback, installer, visual acceptance; maintenance 7.1.0.3 separate."
+    },
+    {
+      "app": "Opsis",
+      "priority": "P0",
+      "sourceHead": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+      "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+      "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
+      "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
+      "existingPackageIds": [
+        "GS2-O03",
+        "GS2-O04",
+        "GS2-O05",
+        "GS2-O06",
+        "GS2-O07",
+        "GS2-O08",
+        "GS2-O09",
+        "GS2-O11",
+        "GS2-O12",
+        "GS2-O13",
+        "GS3-O18",
+        "GS3-O19",
+        "GS3-O20",
+        "GS3-O24",
+        "GS3-O26",
+        "GS3-O27",
+        "GS3-O28"
+      ],
+      "codingResidualOrReconcile": "Reconcile remaining native owner handoff at runtime, Explorer extensions, transactional theme marketplace, native Rainmeter conversion, Windhawk integration; review selected remaining divergent branches, preserve existing 48-module owners. No duplicate engines or unsupported shell.",
+      "finalAcceptance": "Physical/native, mixed DPI, recovery, resource budgets, actual wallpapers/art approvals, exact installer."
+    },
+    {
+      "app": "OpsisMediaSuite",
+      "priority": "P1",
+      "sourceHead": "0ae3910a22e9455377010347baf51916a096594c",
+      "sourceEvidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/0ae3910a22e9455377010347baf51916a096594c",
+      "localEvidence": "https://github.com/gs-applabs/OpsisMediaSuite/blob/integration/collage-advanced-a3/docs/MEDIA-SUITE-3.0-MASTER-ROADMAP-EL.md",
+      "existingImplementation": "Shared 20 themes across main window, flyout and Help. Localized tab navigation in 20 languages, keyboard search and 340 px layout checked in Chromium. DSP preset validation, subtitle round-trip and batch copy planning updated. Node 588 passed, four skipped, zero failures. Verified 35 renderer files against local ASAR fixtures including changed and missing CSS. Full Windows installer lifecycle and installed host acceptance remain open. Earlier c93540f evidence: Partial passes 02-04: theme switches, live seek and volume feedback, Equalizer APO gain handling and adjacent numbered SRT cues. 584 Node tests passed, four skipped, zero failures. Chromium checks passed across 20 skins. Installed host and physical acceptance remain open. Earlier b1ed975 evidence: Merged A3 into chatgpt/r4-collage-visual-closure with UI 0.7.0 CSS. Added session-aware page and widget controls with host pause and stop. Node 581 passed, 4 skipped, 0 failed. Windows plugin tests 20/20 passed. Package identity and ZIP SHA-256 verified (484635044b60185fb3eef5bfb03236c3bf29c8096c0ffa36e69a7f93f3803acd). https://github.com/gs-applabs/OpsisMediaSuite/actions/runs/49636705411",
+      "existingPackageIds": [
+        "GS2-M01",
+        "GS2-M03",
+        "GS2-M04",
+        "GS2-M05",
+        "GS3-M07",
+        "GS3-M08"
+      ],
+      "codingResidualOrReconcile": "Check master packaging and configuration deltas, finish shared UI adapter alignment and verify installed AUMID, multiple players, restart and disposal in Opsis. Photo TIFF gallery/batch already exists; local R16.31 explicitly excludes RAW/HEIC/high-bit-depth/ICC parity and drag/drop, implement approved missing scope only after latest source check. Do not recode transport or Collage from scratch.",
+      "finalAcceptance": "Real audio endpoints/print/codecs, Electron security, host integration and installer."
+    },
+    {
+      "app": "Kombos",
+      "priority": "P1",
+      "sourceHead": "ed56316c2f0cd2f0c7ef3e112c0dfd449a173b7b",
+      "sourceEvidence": "https://github.com/gs-applabs/Kombos/commit/ed56316c2f0cd2f0c7ef3e112c0dfd449a173b7b",
+      "localEvidence": null,
+      "existingImplementation": "Gateway discovery, encrypted settings, fallback and AnywhereBar UI/source exist; prior 200 tests passed.",
+      "existingPackageIds": [
+        "GS2-K02",
+        "GS2-K03",
+        "GS3-K05"
+      ],
+      "codingResidualOrReconcile": "Complete authorized per-app gateway client/permission/fallback, opt-in local provider and budget limits, typed tool/command consent, memory/conversation import/export where not already present; close shell negotiation/shutdown wiring only for real gaps.",
+      "finalAcceptance": "Cross-app privacy and fallback, physical usability and installer."
+    },
+    {
+      "app": "OpsisNewsCrawler",
+      "priority": "P1",
+      "sourceHead": "54974368fa06c7240112d518d349fe32b308fa29",
+      "sourceEvidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/54974368fa06c7240112d518d349fe32b308fa29",
+      "localEvidence": null,
+      "existingImplementation": "Standalone/plugin, saved articles cross-session atomic recovery, UI and provider foundations.",
+      "existingPackageIds": [
+        "GS2-N03",
+        "GS2-N04",
+        "GS3-N06",
+        "GS3-N07"
+      ],
+      "codingResidualOrReconcile": "Implement missing approved optional KOMBO bridge and 0.7 ticker/widget capability in existing plugin; close actual calendar/alert dedup persistence and provider backoff gaps after owner check. Do not rebuild existing RSS/financial provider.",
+      "finalAcceptance": "Live provider cadence/coverage and cross-app feed/host, installer."
+    },
+    {
+      "app": "san-shmera",
+      "priority": "P1",
+      "sourceHead": "b1c8fe2a92694e5328b6bf022312e9e2f817441e",
+      "sourceEvidence": "https://github.com/gs-applabs/san-shmera/commit/b1c8fe2a92694e5328b6bf022312e9e2f817441e",
+      "localEvidence": "https://github.com/gs-applabs/san-shmera/blob/main/docs/FINAL-TECHNICAL-LANES-EL.md",
+      "existingImplementation": "2.0 publication metadata, ICS durations/timezones, calendar feed and GEDCOM foundations; local technical closure 10/10 prior CI.",
+      "existingPackageIds": [
+        "GS2-C03",
+        "GS3-C05",
+        "GS3-C06"
+      ],
+      "codingResidualOrReconcile": "Complete missing supported 0.7 calendar host adapter and cultural atlas/offline data wiring only if absent. Existing ICS/GEDCOM/calendar not new work; rights/biographies/illustrations data lane.",
+      "finalAcceptance": "Rights, source provenance, physical host, calendar/DST/accessibility, installer."
+    },
+    {
+      "app": "EnfiaPro",
+      "priority": "P0",
+      "sourceHead": "6aa91f561ea856671e19276a598a3abf3052d356",
+      "sourceEvidence": "https://github.com/gs-applabs/EnfiaPro/commit/6aa91f561ea856671e19276a598a3abf3052d356",
+      "localEvidence": "https://github.com/gs-applabs/EnfiaPro/blob/main/ROADMAP.md",
+      "existingImplementation": "E9 all-field comparison, numeric input guards, UI; local A/B/C/D roadmap identifies implemented tax engines, LawAnalyzer, DocLibrary, existing zone lookup/cache.",
+      "existingPackageIds": [
+        "GS2-E02",
+        "GS2-E03",
+        "GS3-E06",
+        "GS3-E07"
+      ],
+      "codingResidualOrReconcile": "B3 full <=2022 E9 column layout (needs official forms); B6 administrative/commerciality mapping (needs authoritative data); B8 value linkage beyond existing KAEK geometry only with lawful source; D4 human-reviewed draft rules completion; D5 manifest server absent, deployment decision required; A8 category D and historical amendments only with primary law. No invented law or duplicate calculator.",
+      "finalAcceptance": "Legal acceptance, actual assessments, current WPF and installer; pre-1979 source gap blocked."
+    },
+    {
+      "app": "gs-applabs",
+      "priority": "P1",
+      "sourceHead": "106dd0e3a8f6073b586aae54d1c5a7d4cd63c0bc",
+      "sourceEvidence": "https://github.com/gs-applabs/gs-applabs/commit/106dd0e3a8f6073b586aae54d1c5a7d4cd63c0bc",
+      "localEvidence": null,
+      "existingImplementation": "9 apps + UI library, 109 tour groups, 51 real screenshot-backed; preview/release separation implemented.",
+      "existingPackageIds": [
+        "GS2-D01",
+        "GS3-D03",
+        "GS2-G04",
+        "GS2-G07"
+      ],
+      "codingResidualOrReconcile": "Complete approved release manifest/updater catalog integration and missing verified metadata/admission; no preview download claims. 58 screenshots and true video recordings are media production, not coding.",
+      "finalAcceptance": "Browser, media, links, SHA-256, deploy/release acceptance."
+    },
+    {
+      "app": "governance",
+      "priority": "P0",
+      "sourceHead": null,
+      "sourceEvidence": null,
+      "localEvidence": null,
+      "existingImplementation": "104 IDs/312 criteria preserved; 2 historical verified; shared package/ownership foundations.",
+      "existingPackageIds": [
+        "GS2-G03",
+        "GS2-G04",
+        "GS2-G07",
+        "GS3-G08",
+        "GS3-G09"
+      ],
+      "codingResidualOrReconcile": "Implement missing atomic file-scope lease/stale recovery, shared manifest/preflight and per-app adoption, capability ownership/adapters. Original 56 requirements recovery and full branch audit are reconciliation, not coding.",
+      "finalAcceptance": "Security/SBOM, exact CI, install/rollback/physical, approval."
+    }
+  ],
+  "metrics": {
+    "historicalAll": {
+      "unassessed": 187,
+      "verified": 112,
+      "implemented": 13
+    },
+    "activeHistorical": {
+      "total": 303,
+      "verified": 112,
+      "implemented": 13,
+      "unassessed": 178
+    },
+    "perAppHistorical": {
+      "governance": {
+        "total": 27,
+        "verified": 2,
+        "implemented": 0,
+        "unassessed": 25
+      },
+      "Opsis.UI-public": {
+        "total": 18,
+        "verified": 16,
+        "implemented": 1,
+        "unassessed": 1
+      },
+      "GearWin": {
+        "total": 18,
+        "verified": 8,
+        "implemented": 1,
+        "unassessed": 9
+      },
+      "Kombos": {
+        "total": 18,
+        "verified": 10,
+        "implemented": 1,
+        "unassessed": 7
+      },
+      "EnfiaPro": {
+        "total": 24,
+        "verified": 9,
+        "implemented": 0,
+        "unassessed": 15
+      },
+      "Pagkosmia-Logotechnia-App": {
+        "total": 21,
+        "verified": 3,
+        "implemented": 0,
+        "unassessed": 18
+      },
+      "Opsis": {
+        "total": 87,
+        "verified": 29,
+        "implemented": 6,
+        "unassessed": 52
+      },
+      "OpsisMediaSuite": {
+        "total": 24,
+        "verified": 15,
+        "implemented": 2,
+        "unassessed": 7
+      },
+      "OpsisNewsCrawler": {
+        "total": 21,
+        "verified": 8,
+        "implemented": 1,
+        "unassessed": 12
+      },
+      "san-shmera": {
+        "total": 18,
+        "verified": 7,
+        "implemented": 1,
+        "unassessed": 10
+      },
+      "HELLENIKA": {
+        "total": 18,
+        "verified": 5,
+        "implemented": 0,
+        "unassessed": 13
+      },
+      "gs-applabs": {
+        "total": 9,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 9
+      },
+      "OpsisAppearance": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      },
+      "OpsisMediaPlayerPro": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      },
+      "-": {
+        "total": 3,
+        "verified": 0,
+        "implemented": 0,
+        "unassessed": 3
+      }
+    },
+    "currentFullSourceCompletionPercent": null,
+    "currentFullCertificationPercent": null,
+    "readerComparableEstimate": 81,
+    "cinematic": {
+      "implementedOrObserved": 55,
+      "total": 75
+    },
+    "uiVersionParity": {
+      "verifiedDesignExports": 9,
+      "total": 9,
+      "scope": "version/design byte contract only"
+    }
+  },
+  "unlocated": [
+    {
+      "app": "SoftOne Scheduled Importer",
+      "state": "repository not located; do not assume completion"
+    },
+    {
+      "app": "MotionDesk Studio",
+      "state": "repository not located; do not assume completion"
+    }
+  ],
+  "fullCompletion": null
+}

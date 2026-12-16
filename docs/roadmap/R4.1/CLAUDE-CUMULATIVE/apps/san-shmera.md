@@ -1,0 +1,24 @@
+# san-shmera
+
+Priority: P1
+
+## Selected branch refs (live observation, not acceptance)
+- main: https://github.com/gs-applabs/san-shmera/commit/3aab31e246e6c1c08b81f796753551b5a0b8785c
+- chatgpt/historical-reference-transfer: https://github.com/gs-applabs/san-shmera/commit/ea441737501ce33b9f17d07cbde1ba765d986133
+
+## Existing implementation (historical roadmap evidence, reconcile exact head)
+2.0 publication metadata, ICS durations/timezones, calendar feed and GEDCOM foundations; local technical closure 10/10 prior CI.
+
+## Source residuals
+Complete missing supported 0.7 calendar host adapter and cultural atlas/offline data wiring only if absent. Existing ICS/GEDCOM/calendar not new work; rights/biographies/illustrations data lane.
+
+## Claude acceptance
+Rights, source provenance, physical host, calendar/DST/accessibility, installer.
+
+## Workstreams
+- san-shmera-CULTURAL: Cultural atlas and historical reference, rights and privacy — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- san-shmera-C02: Canonical calendar/feed — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- san-shmera-ACCEPT: Product release and acceptance — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+- san-shmera-UI-ADOPTION: Canonical shared UI/host integration — reconcile-current-source; source=unmeasured, acceptance=unmeasured
+
+No new certification; no release approval.
