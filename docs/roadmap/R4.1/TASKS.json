@@ -902,7 +902,7 @@
         "GS2-O13.3"
       ],
       "readerRequirements": [],
-      "state": "source-first; R149–R152 implemented, residual source still open; Claude QA deferred",
+      "state": "source-first; R153–R155 implemented; remaining source open, Claude QA deferred",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-02",
@@ -1025,10 +1025,38 @@
               "claudeInvoked": false
             },
             "remaining": "See staged handoff CE01/03/05/06/07/08/09/10/11/13/14; separate genuine code gaps, external assets/models/runtime and final validation. 55/75 historical milestones unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R153",
+              "R154",
+              "R155"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "5e759a2f1c715a8d3fd43b0f296ceb022e51ee60",
+            "ledger": "de9e8322a7a5d2d316a112c6c41fe374f7942789",
+            "files": 5,
+            "additions": 249,
+            "deletions": 41,
+            "implementation": [
+              "Bounded iterative glTF hierarchy and typed animation channel admission",
+              "Whole scene or subtree shared-depth PBR integration with common frame pose and geometry budgets",
+              "KHR_mesh_quantization candidate and morphed UV decoding"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "f527d871f42b96c4cf2f0d48e59ba571281ddc53",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "Existing R152 handoff CE residuals and external inputs remain; native and integrated tests deferred."
           }
         ]
       },
-      "next": "Complete genuine residual source, reconcile actual gallery/model inputs and installer source; then owner-directed consolidated Claude QA on pinned exact candidate. No new testing before source closure."
+      "next": "Complete residual implementation, assets/model integration and installer source reconciliation, then consolidated Claude QA of final pinned candidate."
     },
     {
       "id": "Opsis-O14",
@@ -10810,32 +10838,29 @@
   "cinematicLatestExecution": {
     "date": "2026-12-16",
     "passes": [
-      "R149",
-      "R150",
-      "R151",
-      "R152"
+      "R153",
+      "R154",
+      "R155"
     ],
     "branch": "chatgpt/cinematic-code-first-r135",
-    "source": "9440172f69fac89f93a840ef3e48f83b60d34c3c",
-    "ledger": "b938a81903bb19c1fb0698074306af51990c6bfe",
-    "files": 10,
-    "additions": 234,
-    "deletions": 34,
+    "source": "5e759a2f1c715a8d3fd43b0f296ceb022e51ee60",
+    "ledger": "de9e8322a7a5d2d316a112c6c41fe374f7942789",
+    "files": 5,
+    "additions": 249,
+    "deletions": 41,
     "implementation": [
-      "glTF material sidedness, common CPU/Vulkan winding and UV0 tangent basis",
-      "Bounded PNG/JPEG/WebP admission and decoded image cache",
-      "Reduced periodic hydraulic wheel drive coupled to millrace phase and static PBR wheel",
-      "Eleven independent transformed UV pairs in Vulkan spatial clearcoat, packed storage and material uniform"
+      "Bounded iterative glTF hierarchy and typed animation channel admission",
+      "Whole scene or subtree shared-depth PBR integration with common frame pose and geometry budgets",
+      "KHR_mesh_quantization candidate and morphed UV decoding"
     ],
     "testsExecuted": 0,
     "newMilestoneCredit": 0,
     "sourceClosure": false,
-    "ownerDirective": "Finish all genuine implementation residuals first; Claude handles consolidated tests and corrective iteration afterwards. No new test execution until source closure.",
     "stagedHandoff": {
-      "commit": "6232c40cf8154b2fdfb0740effbdcffbc2c91ef4",
+      "commit": "f527d871f42b96c4cf2f0d48e59ba571281ddc53",
       "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
       "claudeInvoked": false
     },
-    "remaining": "See staged handoff CE01/03/05/06/07/08/09/10/11/13/14; separate genuine code gaps, external assets/models/runtime and final validation. 55/75 historical milestones unchanged."
+    "remaining": "Existing R152 handoff CE residuals and external inputs remain; native and integrated tests deferred."
   }
 }
