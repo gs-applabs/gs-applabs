@@ -10350,238 +10350,38 @@
     "pgkEditorial": {
       "date": "2026-12-16",
       "work": "lupin/comtesse.json",
-      "session": 97,
+      "session": 98,
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "sourceCommits": [
+        "4c0d96244f5054d72a613ba87750526dc3f0ccd4"
+      ],
+      "previousSession": 97,
+      "materializedRows": 355,
+      "newReviewRecords": 185,
+      "structuralRepeatedTitleRecords": 2,
+      "changedRows": 32,
+      "recoveredUnreviewedRows": 170,
+      "historicalVariantExactGreekMatches": 355,
+      "remoteReadbackExact": true,
+      "greekRowSha256Computed": true,
+      "canonicalFrenchSourceHashesVerified": false,
+      "productionIntegrated": false,
+      "canonicalUniqueReviewCredit": 0,
+      "remaining": {
+        "R173": 170,
+        "R183": 337,
+        "R183Note": "alignment to prior S90–S91 reviews, not automatically new editorial credit",
+        "fullBookExpectedHistoricalRows": 2767,
+        "footnotesAndCanonicalFrenchBytes": "pending"
+      },
+      "estimatedAdditionalPassesForCurrentBook": "2–3, conditional on canonical source availability; not whole library",
+      "priorSessionEvidence": [
         "064cb75038883a4f0aa8cac82730ca915aa20d01",
         "7f444d59ec956847cb65858f5082590664ed9544",
         "3417c323ecca9460431fb663e1c4712a2e61c9be",
         "29c59636e89268bdcf51e69781833227fcfbf563"
       ],
-      "readbackCommit": "99b0d25f2098e2024e5e4b0dcba80bdc002c844b",
-      "materializedRows": 644,
-      "newReviewRecords": 644,
-      "structuralRepeatedTitleRecords": 4,
-      "changedRows": 65,
-      "packets": [
-        {
-          "revision": "R176",
-          "reviewedInS97": 240,
-          "remaining": 0,
-          "changedInS97": 21,
-          "sha256": "aea672a20a6e3dcd781fb28c450b86bff19604a9704aea4e9325eef7e79a0590"
-        },
-        {
-          "revision": "R175",
-          "reviewedInS97": 200,
-          "remaining": 0,
-          "changedInS97": 21,
-          "sha256": "26bbecfbdcd4750112898e22283f7ead0acb6d0745a86fbbfa55ad63d6104de4"
-        },
-        {
-          "revision": "R174",
-          "reviewedInS97": 204,
-          "remaining": 0,
-          "changedInS97": 23,
-          "sha256": "dddab1ddf5513d826d28c983b3bcf7fd70928811602f6ebc0dc36ea3fb294dde"
-        }
-      ],
-      "publicWitnesses": [
-        "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_III&oldid=10215137",
-        "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_IV&oldid=10215160",
-        "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_V&oldid=10215167",
-        "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_VI&oldid=10215172",
-        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_VII"
-      ],
-      "historicalSubset": {
-        "revisions": "R174–R180",
-        "uniqueIds": 1749,
-        "recordedReviewed": 1749,
-        "remaining": 0,
-        "changedRows": 215,
-        "qualification": "Seven final packets read back; distinct historical IDs and recorded review counts checked; earlier session philological judgments not independently re-performed."
-      },
-      "canonicalUniqueReviewCredit": 0,
-      "canonicalFrenchSourceHashesVerified": false,
-      "productionIntegrated": false,
-      "publisherCertificationRequired": false,
-      "priorEvidence": {
-        "date": "2026-12-16",
-        "work": "lupin/comtesse.json",
-        "session": 96,
-        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "sourceCommits": [
-          "f8e57ccdc98d472286c687b5756b36b297d5b942",
-          "af01ba02c60d9d326d5794b9d261d58747f85ca3",
-          "93a73d815e0ac222c8b0355c9c9485946e0473b2"
-        ],
-        "readbackCommit": "3e2756c4e78968b3eb6eeadc0788afd4a6d02289",
-        "materializedRows": 505,
-        "newReviewRecords": 332,
-        "structuralRepeatedTitleRecords": 1,
-        "changedRows": 34,
-        "packets": [
-          {
-            "revision": "R178",
-            "reviewedInS96": 127,
-            "priorReviewed": 173,
-            "reviewedTotal": 300,
-            "remaining": 0,
-            "changedInS96": 8,
-            "changedTotal": 23,
-            "sha256": "5c8569e4a79128ada8498135f4dad78e15ba6bb3eeb8a19d4fc081cfca69a851"
-          },
-          {
-            "revision": "R177",
-            "reviewedInS96": 205,
-            "remaining": 0,
-            "changedInS96": 26,
-            "sha256": "1707b53517a2c3f631ca36aea73a10e0d942ea7d8086249db670fab0f7f62a5b"
-          }
-        ],
-        "publicWitnesses": [
-          "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_VII&oldid=10215183",
-          "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_VIII&oldid=10215199"
-        ],
-        "canonicalUniqueReviewCredit": 0,
-        "canonicalFrenchSourceHashesVerified": false,
-        "productionIntegrated": false,
-        "publisherCertificationRequired": false,
-        "priorEvidence": {
-          "date": "2026-12-16",
-          "work": "lupin/comtesse.json",
-          "session": 95,
-          "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-          "sourceCommits": [
-            "e85907413566b9cab638631b858301e8bc643e96",
-            "4d3a27b1da10427663b995b588ea19151ae7168a"
-          ],
-          "readbackCommit": "22b699afd3088c51fd951e90d99b23b800e5253e",
-          "materializedRows": 600,
-          "newReviewRecords": 396,
-          "structuralRepeatedTitleRecords": 2,
-          "changedRows": 41,
-          "packets": [
-            {
-              "revision": "R179",
-              "reviewedInS95": 223,
-              "priorReviewed": 77,
-              "reviewedTotal": 300,
-              "remaining": 0,
-              "changedInS95": 26,
-              "changedTotal": 48,
-              "sha256": "81e0279e53a170c8cb958243302c339069fa764b5db7def46fdb99019bca51c3"
-            },
-            {
-              "revision": "R178",
-              "reviewedInS95": 173,
-              "remaining": 127,
-              "changedInS95": 15,
-              "sha256": "db2099be759a337f9463166d607062e120a4d144b92751d8e8fd48ed360894bd"
-            }
-          ],
-          "publicWitnesses": [
-            "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_IX&oldid=10215213",
-            "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_X&oldid=10215225"
-          ],
-          "canonicalUniqueReviewCredit": 0,
-          "canonicalFrenchSourceHashesVerified": false,
-          "productionIntegrated": false,
-          "publisherCertificationRequired": false,
-          "priorEvidence": {
-            "date": "2026-12-16",
-            "work": "lupin/comtesse.json",
-            "session": 94,
-            "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-            "sourceCommits": [
-              "4c89a4d6eed4728e62b609f92eb8524dc1b9b0a0",
-              "5a415b8643a13293f0c05cd67a76436e459fab9a"
-            ],
-            "readbackCommit": "5c1ca4d3cd7a6b5a11497667548ee5d17baeb4da",
-            "materializedRows": 600,
-            "newReviewRecords": 207,
-            "structuralRepeatedTitleRecords": 1,
-            "changedRows": 40,
-            "packets": [
-              {
-                "revision": "R180",
-                "reviewedInS94": 130,
-                "priorReviewed": 170,
-                "reviewedTotal": 300,
-                "remaining": 0,
-                "changedInS94": 18,
-                "changedTotal": 53,
-                "sha256": "87462c96e11cea643a2183da3c5d7603268fe79d818bdbb913eae084a1dea0d1"
-              },
-              {
-                "revision": "R179",
-                "reviewedInS94": 77,
-                "remaining": 223,
-                "changedInS94": 22,
-                "sha256": "3681e88d04d198eff10a4bb0ac9e3faafe542e037d0bd74f412d037fa307825c"
-              }
-            ],
-            "publicWitnesses": [
-              "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XI",
-              "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII"
-            ],
-            "canonicalUniqueReviewCredit": 0,
-            "canonicalFrenchSourceHashesVerified": false,
-            "productionIntegrated": false,
-            "publisherCertificationRequired": false,
-            "priorEvidence": {
-              "date": "2026-12-15",
-              "work": "lupin/comtesse.json",
-              "session": 93,
-              "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-              "sourceCommit": "1655fb587389230a3e0ffac74361029079982237",
-              "readbackCommit": "648ca0b516679c4b14370f0a4ecfbf1b01997b60",
-              "materializedRows": 300,
-              "reviewedRows": 170,
-              "changedRows": 35,
-              "unreviewedRows": 130,
-              "structuralHeadingIncluded": 1,
-              "correctedFileSha256": "be59fdf416b84c1a412436e204cda3bb5b67c85acfbb24823c8d3e850abecd3d",
-              "canonicalUniqueReviewCredit": 0,
-              "canonicalFrenchSourceHashesVerified": false,
-              "productionIntegrated": false,
-              "publisherCertificationRequired": false,
-              "priorEvidence": [
-                {
-                  "session": 90,
-                  "reviewed": 189,
-                  "changed": 27,
-                  "commits": [
-                    "998d1475c92cacbb11c7b3b1078d8dd7f04af7eb",
-                    "0d9f9b6f820431cf54620a825a41e9ba03995105",
-                    "b9efde48bff60c3355addc6290a964e43ba8c962"
-                  ]
-                },
-                {
-                  "session": 91,
-                  "reviewed": 415,
-                  "changed": 56,
-                  "restored": 1,
-                  "readback": "dc0e18603e8abb1d385510abfeb4883f7c32f444"
-                },
-                {
-                  "session": 92,
-                  "reviewed": 242,
-                  "reconciledPrior": 84,
-                  "newCorrections": 41,
-                  "priorCorrectionsMaterialized": 12,
-                  "readback": "91255b79568d5d9e16d464eee186e51eeb0bcb71"
-                }
-              ],
-              "qualification": "Historical drafts and public French witness review only; no canonical production or global criterion credit. Prior session evidence referenced once, not summed into a global metric. R174–R179 and remaining R180 review pending; R183 alignment pending."
-            },
-            "qualification": "207 new reviewed records, including one repeated structural title; verified against public French witnesses in S94. The 170 S93 records are inherited historical review claims; not recredited or independently re-certified. No global criterion credit. R179 remaining 223, R174–R178 and R183 canonical alignment pending."
-          },
-          "qualification": "396 new review records including two repeated structural titles; manual comparison to public French witnesses in S95. Earlier 77 R179 records inherited from S94, not independently re-certified. No global criterion credit. Remaining R178–R174 subset: 976 records. R183 alignment and canonical integration pending."
-        },
-        "qualification": "332 new review records including one repeated structural title; manual comparison to displayed public French witnesses in S96. Earlier 173 R178 records inherited from S95, not independently re-certified. No global criterion credit. Remaining R176–R174 subset: 644 records. R183 alignment and canonical integration pending."
-      },
-      "qualification": "644 historical records, 640 narrative or witness heading records plus four repeated structural title records. All 65 changes written into Greek text and verified against original historical records and review ledgers, per-row SHA-256. R174–R180 subset complete only; early records through R173 and R183 reconciliation remain; canonical integration and exact canonical French-source hash checks pending. Concurrent cover work preserved; no global criterion or percentage change."
+      "previousReadback": "99b0d25f2098e2024e5e4b0dcba80bdc002c844b"
     }
   },
   "currentExecutionUpdateHistory": [
@@ -10939,6 +10739,46 @@
           "status": "pending"
         }
       },
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "work": "lupin/comtesse.json",
+      "session": 98,
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "sourceCommits": [
+        "4c0d96244f5054d72a613ba87750526dc3f0ccd4"
+      ],
+      "previousSession": 97,
+      "materializedRows": 355,
+      "newReviewRecords": 185,
+      "structuralRepeatedTitleRecords": 2,
+      "changedRows": 32,
+      "recoveredUnreviewedRows": 170,
+      "historicalVariantExactGreekMatches": 355,
+      "remoteReadbackExact": true,
+      "greekRowSha256Computed": true,
+      "canonicalFrenchSourceHashesVerified": false,
+      "productionIntegrated": false,
+      "canonicalUniqueReviewCredit": 0,
+      "remaining": {
+        "R173": 170,
+        "R183": 337,
+        "R183Note": "alignment to prior S90–S91 reviews, not automatically new editorial credit",
+        "fullBookExpectedHistoricalRows": 2767,
+        "footnotesAndCanonicalFrenchBytes": "pending"
+      },
+      "estimatedAdditionalPassesForCurrentBook": "2–3, conditional on canonical source availability; not whole library",
+      "priorSessionEvidence": [
+        "064cb75038883a4f0aa8cac82730ca915aa20d01",
+        "7f444d59ec956847cb65858f5082590664ed9544",
+        "3417c323ecca9460431fb663e1c4712a2e61c9be",
+        "29c59636e89268bdcf51e69781833227fcfbf563"
+      ],
+      "previousReadback": "99b0d25f2098e2024e5e4b0dcba80bdc002c844b",
+      "workstream": "PGK-EDITORIAL",
+      "pass": "S98",
       "certificationCreditAdded": 0,
       "productionRelease": false
     }
