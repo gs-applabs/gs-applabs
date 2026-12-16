@@ -1814,6 +1814,44 @@
           },
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-16",
+          "workstream": "HELLENIKA-CORPUS",
+          "pass": "MULTI1500-01N",
+          "commit": "b6592fc9a51a29f8c8d201538e2f05dbde658a86",
+          "sections": 13,
+          "changedGreek": 11,
+          "works": 2,
+          "exactSourceHashes": 13,
+          "remoteOverlayReadback": true,
+          "priorReviewFilesScreened": 84,
+          "activeNonBaseOverlayFilesScreened": 55,
+          "activeOverlayHits": 0,
+          "scope": "Deferred P822/P828 completed at delta scope; both partial catalogue works. Prior 01M review screening reused; current active non-base overlays screened. Not exhaustive of all historical reviews or base overlays. Historical medical caveats retained.",
+          "priorProduction": {
+            "commit": "3875d3be44a26bb42c8ce292472be80a5731d53e",
+            "windows": {
+              "id": 49705174752,
+              "result": "success"
+            },
+            "export": {
+              "id": 49705175084,
+              "result": "cancelled"
+            }
+          },
+          "runs": {
+            "windows": {
+              "id": 49705609203,
+              "status": "in_progress"
+            },
+            "export": {
+              "id": 49705609170,
+              "status": "pending"
+            }
+          },
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -10664,6 +10702,44 @@
         },
         "export": {
           "id": 49705175084,
+          "status": "pending"
+        }
+      },
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "workstream": "HELLENIKA-CORPUS",
+      "pass": "MULTI1500-01N",
+      "commit": "b6592fc9a51a29f8c8d201538e2f05dbde658a86",
+      "sections": 13,
+      "changedGreek": 11,
+      "works": 2,
+      "exactSourceHashes": 13,
+      "remoteOverlayReadback": true,
+      "priorReviewFilesScreened": 84,
+      "activeNonBaseOverlayFilesScreened": 55,
+      "activeOverlayHits": 0,
+      "scope": "Deferred P822/P828 completed at delta scope; both partial catalogue works. Prior 01M review screening reused; current active non-base overlays screened. Not exhaustive of all historical reviews or base overlays. Historical medical caveats retained.",
+      "priorProduction": {
+        "commit": "3875d3be44a26bb42c8ce292472be80a5731d53e",
+        "windows": {
+          "id": 49705174752,
+          "result": "success"
+        },
+        "export": {
+          "id": 49705175084,
+          "result": "cancelled"
+        }
+      },
+      "runs": {
+        "windows": {
+          "id": 49705609203,
+          "status": "in_progress"
+        },
+        "export": {
+          "id": 49705609170,
           "status": "pending"
         }
       },
