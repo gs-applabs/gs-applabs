@@ -10515,37 +10515,33 @@
     },
     "pgkEditorial": {
       "date": "2026-12-16",
-      "work": "lupin/comtesse.json",
-      "session": 100,
+      "work": "lupin/femme.json",
+      "session": 101,
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "sourceCommits": [
-        "ea390ea8519bfc4d7731c679a133a962e7a3b2e7",
-        "eb439ed242bd69e925c2df9dcb7a518ed65e0a58",
-        "af8a8c838c472ae501f1d3ff53c9706d2976cd24",
-        "9b4ad7c70c083e03e44a48e4d79282874e079ec9"
+        "fae00ed812b41ed113ef95cd62b7ee5851325e2f"
       ],
       "targetNewPhilologicalSectionsPerPass": 1500,
       "targetScope": "all 117 existing library works; 3 catalogue-only entries tracked separately pending lawful source; prioritize complete Leblanc books, then other authors",
-      "newReviewRecordsS99": 170,
-      "changedRowsS99": 27,
-      "newReviewRecordsS100": 0,
-      "reconciledPriorReviewRowsS100": 337,
-      "completeStagedBookRows": 2767,
-      "uniqueHistoricalIds": 2767,
-      "historicalGreekDifferences": 387,
-      "externalFootnotes": 2,
-      "bookSha256": "1f5710f13b584d10a5b3db7262c415e179da02c5513343ae9dc29e57a0741fd2",
-      "remoteReadbackExactRowCount": true,
-      "recordedSourceRangeRecipeChecks": 2,
-      "individualSourceHashMetadataRows": 355,
-      "replayScript": "tools/integrate_comtesse_editorial.py",
-      "replayRuntimeExecuted": false,
-      "canonicalFrenchSourceHashesVerified": false,
+      "reviewedHistoricalRows": 261,
+      "structuralRepeatedTitleRecords": 3,
+      "changedRows": 40,
+      "remoteReadbackExact": true,
+      "correctedTextBlob": "3bbd83ec702a03db92586bd38c87a7b4740d4370",
+      "reviewBlob": "8549283375fe0564899b84d29353a288a3440e53",
+      "historicalBookRows": 2685,
+      "remainingHistoricalRows": 2424,
+      "canonicalUniqueReviewCredit": 0,
+      "canonicalSourceHashesVerified": false,
       "productionIntegrated": false,
       "publisherCertificationRequired": false,
-      "canonicalUniqueReviewCredit": 0,
-      "remaining": "Actual verified corpus preflight and apply, canonical note mapping, whole-library deduplicated review ledger; next pass targets 1500 genuinely new sections, not re-counting reconciliation, recovery or hash checks.",
-      "estimate": "Historical baseline 118564 unreviewed at S23 implies ceil(118564/1500)=80 passes; stale scenario, not current residual estimate."
+      "previousBookPending": {
+        "work": "lupin/comtesse.json",
+        "session": 100,
+        "replayScript": "tools/integrate_comtesse_editorial.py",
+        "productionIntegrated": false
+      },
+      "next": "R163 from chapter-03-128; continue non-overlapping historical ranges; target 1500 actual comparisons, no fabricated credit. Whole-library deduplicated ledger still pending."
     }
   },
   "currentExecutionUpdateHistory": [
@@ -11019,6 +11015,40 @@
       "estimate": "Historical baseline 118564 unreviewed at S23 implies ceil(118564/1500)=80 passes; stale scenario, not current residual estimate.",
       "workstream": "PGK-EDITORIAL",
       "pass": "S99–S100",
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "work": "lupin/femme.json",
+      "session": 101,
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "sourceCommits": [
+        "fae00ed812b41ed113ef95cd62b7ee5851325e2f"
+      ],
+      "targetNewPhilologicalSectionsPerPass": 1500,
+      "targetScope": "all 117 existing library works; 3 catalogue-only entries tracked separately pending lawful source; prioritize complete Leblanc books, then other authors",
+      "reviewedHistoricalRows": 261,
+      "structuralRepeatedTitleRecords": 3,
+      "changedRows": 40,
+      "remoteReadbackExact": true,
+      "correctedTextBlob": "3bbd83ec702a03db92586bd38c87a7b4740d4370",
+      "reviewBlob": "8549283375fe0564899b84d29353a288a3440e53",
+      "historicalBookRows": 2685,
+      "remainingHistoricalRows": 2424,
+      "canonicalUniqueReviewCredit": 0,
+      "canonicalSourceHashesVerified": false,
+      "productionIntegrated": false,
+      "publisherCertificationRequired": false,
+      "previousBookPending": {
+        "work": "lupin/comtesse.json",
+        "session": 100,
+        "replayScript": "tools/integrate_comtesse_editorial.py",
+        "productionIntegrated": false
+      },
+      "next": "R163 from chapter-03-128; continue non-overlapping historical ranges; target 1500 actual comparisons, no fabricated credit. Whole-library deduplicated ledger still pending.",
+      "workstream": "PGK-EDITORIAL",
+      "pass": "S101",
       "certificationCreditAdded": 0,
       "productionRelease": false
     }
