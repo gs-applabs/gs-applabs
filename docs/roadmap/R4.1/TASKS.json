@@ -10602,21 +10602,24 @@
     "pgkEditorial": {
       "date": "2026-12-16",
       "work": "lupin/femme.json",
-      "session": 101,
+      "session": 102,
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "sourceCommits": [
-        "fae00ed812b41ed113ef95cd62b7ee5851325e2f"
+        "fb8f2ee45c062455b90abb75b8b2b0c51a7bf148",
+        "dd2eb8f7aa305cb75a9e5b4b1884d38abab4fa03"
       ],
       "targetNewPhilologicalSectionsPerPass": 1500,
       "targetScope": "all 117 existing library works; 3 catalogue-only entries tracked separately pending lawful source; prioritize complete Leblanc books, then other authors",
-      "reviewedHistoricalRows": 261,
-      "structuralRepeatedTitleRecords": 3,
-      "changedRows": 40,
+      "reviewedHistoricalRows": 523,
+      "structuralRepeatedTitleRecords": 5,
+      "changedRows": 73,
       "remoteReadbackExact": true,
-      "correctedTextBlob": "3bbd83ec702a03db92586bd38c87a7b4740d4370",
-      "reviewBlob": "8549283375fe0564899b84d29353a288a3440e53",
+      "cumulativeReviewedHistoricalRows": 784,
+      "cumulativeChangedRows": 113,
+      "uniqueHistoricalIds": 784,
+      "contiguousIds": true,
       "historicalBookRows": 2685,
-      "remainingHistoricalRows": 2424,
+      "remainingHistoricalRows": 1901,
       "canonicalUniqueReviewCredit": 0,
       "canonicalSourceHashesVerified": false,
       "productionIntegrated": false,
@@ -10627,7 +10630,23 @@
         "replayScript": "tools/integrate_comtesse_editorial.py",
         "productionIntegrated": false
       },
-      "next": "R163 from chapter-03-128; continue non-overlapping historical ranges; target 1500 actual comparisons, no fabricated credit. Whole-library deduplicated ledger still pending."
+      "packets": [
+        {
+          "revision": "R163",
+          "rows": 275,
+          "changedRows": 39,
+          "textBlob": "3f07fd6ecd5abf2a396bc53a40aa8e67db9423de",
+          "reviewBlob": "c62f7d5e4ce8a5308023040e55c4ce8a790111fe"
+        },
+        {
+          "revision": "R164",
+          "rows": 248,
+          "changedRows": 34,
+          "textBlob": "b75a596b0aa4febbc77b9aba68be701e6fbe4710",
+          "reviewBlob": "3667690a2d89f3ea2be55660d74f3e03233a7715"
+        }
+      ],
+      "next": "R165 from chapter-08-072; continue non-overlapping historical ranges; target 1500 actual comparisons, no fabricated credit. Whole-library deduplicated ledger pending."
     }
   },
   "currentExecutionUpdateHistory": [
@@ -11165,6 +11184,59 @@
       "runs": {
         "status": "not_observed"
       },
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "work": "lupin/femme.json",
+      "session": 102,
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "sourceCommits": [
+        "fb8f2ee45c062455b90abb75b8b2b0c51a7bf148",
+        "dd2eb8f7aa305cb75a9e5b4b1884d38abab4fa03"
+      ],
+      "targetNewPhilologicalSectionsPerPass": 1500,
+      "targetScope": "all 117 existing library works; 3 catalogue-only entries tracked separately pending lawful source; prioritize complete Leblanc books, then other authors",
+      "reviewedHistoricalRows": 523,
+      "structuralRepeatedTitleRecords": 5,
+      "changedRows": 73,
+      "remoteReadbackExact": true,
+      "cumulativeReviewedHistoricalRows": 784,
+      "cumulativeChangedRows": 113,
+      "uniqueHistoricalIds": 784,
+      "contiguousIds": true,
+      "historicalBookRows": 2685,
+      "remainingHistoricalRows": 1901,
+      "canonicalUniqueReviewCredit": 0,
+      "canonicalSourceHashesVerified": false,
+      "productionIntegrated": false,
+      "publisherCertificationRequired": false,
+      "previousBookPending": {
+        "work": "lupin/comtesse.json",
+        "session": 100,
+        "replayScript": "tools/integrate_comtesse_editorial.py",
+        "productionIntegrated": false
+      },
+      "packets": [
+        {
+          "revision": "R163",
+          "rows": 275,
+          "changedRows": 39,
+          "textBlob": "3f07fd6ecd5abf2a396bc53a40aa8e67db9423de",
+          "reviewBlob": "c62f7d5e4ce8a5308023040e55c4ce8a790111fe"
+        },
+        {
+          "revision": "R164",
+          "rows": 248,
+          "changedRows": 34,
+          "textBlob": "b75a596b0aa4febbc77b9aba68be701e6fbe4710",
+          "reviewBlob": "3667690a2d89f3ea2be55660d74f3e03233a7715"
+        }
+      ],
+      "next": "R165 from chapter-08-072; continue non-overlapping historical ranges; target 1500 actual comparisons, no fabricated credit. Whole-library deduplicated ledger pending.",
+      "workstream": "PGK-EDITORIAL",
+      "pass": "S102",
       "certificationCreditAdded": 0,
       "productionRelease": false
     }
