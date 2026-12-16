@@ -9989,91 +9989,134 @@
     "pgkEditorial": {
       "date": "2026-12-16",
       "work": "lupin/comtesse.json",
-      "session": 94,
+      "session": 95,
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "sourceCommits": [
-        "4c89a4d6eed4728e62b609f92eb8524dc1b9b0a0",
-        "5a415b8643a13293f0c05cd67a76436e459fab9a"
+        "e85907413566b9cab638631b858301e8bc643e96",
+        "4d3a27b1da10427663b995b588ea19151ae7168a"
       ],
-      "readbackCommit": "5c1ca4d3cd7a6b5a11497667548ee5d17baeb4da",
+      "readbackCommit": "22b699afd3088c51fd951e90d99b23b800e5253e",
       "materializedRows": 600,
-      "newReviewRecords": 207,
-      "structuralRepeatedTitleRecords": 1,
-      "changedRows": 40,
+      "newReviewRecords": 396,
+      "structuralRepeatedTitleRecords": 2,
+      "changedRows": 41,
       "packets": [
         {
-          "revision": "R180",
-          "reviewedInS94": 130,
-          "priorReviewed": 170,
+          "revision": "R179",
+          "reviewedInS95": 223,
+          "priorReviewed": 77,
           "reviewedTotal": 300,
           "remaining": 0,
-          "changedInS94": 18,
-          "changedTotal": 53,
-          "sha256": "87462c96e11cea643a2183da3c5d7603268fe79d818bdbb913eae084a1dea0d1"
+          "changedInS95": 26,
+          "changedTotal": 48,
+          "sha256": "81e0279e53a170c8cb958243302c339069fa764b5db7def46fdb99019bca51c3"
         },
         {
-          "revision": "R179",
-          "reviewedInS94": 77,
-          "remaining": 223,
-          "changedInS94": 22,
-          "sha256": "3681e88d04d198eff10a4bb0ac9e3faafe542e037d0bd74f412d037fa307825c"
+          "revision": "R178",
+          "reviewedInS95": 173,
+          "remaining": 127,
+          "changedInS95": 15,
+          "sha256": "db2099be759a337f9463166d607062e120a4d144b92751d8e8fd48ed360894bd"
         }
       ],
       "publicWitnesses": [
-        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XI",
-        "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII"
+        "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_IX&oldid=10215213",
+        "https://fr.wikisource.org/w/index.php?title=La_Comtesse_de_Cagliostro/Chapitre_X&oldid=10215225"
       ],
       "canonicalUniqueReviewCredit": 0,
       "canonicalFrenchSourceHashesVerified": false,
       "productionIntegrated": false,
       "publisherCertificationRequired": false,
       "priorEvidence": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "work": "lupin/comtesse.json",
-        "session": 93,
+        "session": 94,
         "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-        "sourceCommit": "1655fb587389230a3e0ffac74361029079982237",
-        "readbackCommit": "648ca0b516679c4b14370f0a4ecfbf1b01997b60",
-        "materializedRows": 300,
-        "reviewedRows": 170,
-        "changedRows": 35,
-        "unreviewedRows": 130,
-        "structuralHeadingIncluded": 1,
-        "correctedFileSha256": "be59fdf416b84c1a412436e204cda3bb5b67c85acfbb24823c8d3e850abecd3d",
+        "sourceCommits": [
+          "4c89a4d6eed4728e62b609f92eb8524dc1b9b0a0",
+          "5a415b8643a13293f0c05cd67a76436e459fab9a"
+        ],
+        "readbackCommit": "5c1ca4d3cd7a6b5a11497667548ee5d17baeb4da",
+        "materializedRows": 600,
+        "newReviewRecords": 207,
+        "structuralRepeatedTitleRecords": 1,
+        "changedRows": 40,
+        "packets": [
+          {
+            "revision": "R180",
+            "reviewedInS94": 130,
+            "priorReviewed": 170,
+            "reviewedTotal": 300,
+            "remaining": 0,
+            "changedInS94": 18,
+            "changedTotal": 53,
+            "sha256": "87462c96e11cea643a2183da3c5d7603268fe79d818bdbb913eae084a1dea0d1"
+          },
+          {
+            "revision": "R179",
+            "reviewedInS94": 77,
+            "remaining": 223,
+            "changedInS94": 22,
+            "sha256": "3681e88d04d198eff10a4bb0ac9e3faafe542e037d0bd74f412d037fa307825c"
+          }
+        ],
+        "publicWitnesses": [
+          "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XI",
+          "https://fr.wikisource.org/wiki/La_Comtesse_de_Cagliostro/Chapitre_XII"
+        ],
         "canonicalUniqueReviewCredit": 0,
         "canonicalFrenchSourceHashesVerified": false,
         "productionIntegrated": false,
         "publisherCertificationRequired": false,
-        "priorEvidence": [
-          {
-            "session": 90,
-            "reviewed": 189,
-            "changed": 27,
-            "commits": [
-              "998d1475c92cacbb11c7b3b1078d8dd7f04af7eb",
-              "0d9f9b6f820431cf54620a825a41e9ba03995105",
-              "b9efde48bff60c3355addc6290a964e43ba8c962"
-            ]
-          },
-          {
-            "session": 91,
-            "reviewed": 415,
-            "changed": 56,
-            "restored": 1,
-            "readback": "dc0e18603e8abb1d385510abfeb4883f7c32f444"
-          },
-          {
-            "session": 92,
-            "reviewed": 242,
-            "reconciledPrior": 84,
-            "newCorrections": 41,
-            "priorCorrectionsMaterialized": 12,
-            "readback": "91255b79568d5d9e16d464eee186e51eeb0bcb71"
-          }
-        ],
-        "qualification": "Historical drafts and public French witness review only; no canonical production or global criterion credit. Prior session evidence referenced once, not summed into a global metric. R174–R179 and remaining R180 review pending; R183 alignment pending."
+        "priorEvidence": {
+          "date": "2026-12-15",
+          "work": "lupin/comtesse.json",
+          "session": 93,
+          "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "sourceCommit": "1655fb587389230a3e0ffac74361029079982237",
+          "readbackCommit": "648ca0b516679c4b14370f0a4ecfbf1b01997b60",
+          "materializedRows": 300,
+          "reviewedRows": 170,
+          "changedRows": 35,
+          "unreviewedRows": 130,
+          "structuralHeadingIncluded": 1,
+          "correctedFileSha256": "be59fdf416b84c1a412436e204cda3bb5b67c85acfbb24823c8d3e850abecd3d",
+          "canonicalUniqueReviewCredit": 0,
+          "canonicalFrenchSourceHashesVerified": false,
+          "productionIntegrated": false,
+          "publisherCertificationRequired": false,
+          "priorEvidence": [
+            {
+              "session": 90,
+              "reviewed": 189,
+              "changed": 27,
+              "commits": [
+                "998d1475c92cacbb11c7b3b1078d8dd7f04af7eb",
+                "0d9f9b6f820431cf54620a825a41e9ba03995105",
+                "b9efde48bff60c3355addc6290a964e43ba8c962"
+              ]
+            },
+            {
+              "session": 91,
+              "reviewed": 415,
+              "changed": 56,
+              "restored": 1,
+              "readback": "dc0e18603e8abb1d385510abfeb4883f7c32f444"
+            },
+            {
+              "session": 92,
+              "reviewed": 242,
+              "reconciledPrior": 84,
+              "newCorrections": 41,
+              "priorCorrectionsMaterialized": 12,
+              "readback": "91255b79568d5d9e16d464eee186e51eeb0bcb71"
+            }
+          ],
+          "qualification": "Historical drafts and public French witness review only; no canonical production or global criterion credit. Prior session evidence referenced once, not summed into a global metric. R174–R179 and remaining R180 review pending; R183 alignment pending."
+        },
+        "qualification": "207 new reviewed records, including one repeated structural title; verified against public French witnesses in S94. The 170 S93 records are inherited historical review claims; not recredited or independently re-certified. No global criterion credit. R179 remaining 223, R174–R178 and R183 canonical alignment pending."
       },
-      "qualification": "207 new reviewed records, including one repeated structural title; verified against public French witnesses in S94. The 170 S93 records are inherited historical review claims; not recredited or independently re-certified. No global criterion credit. R179 remaining 223, R174–R178 and R183 canonical alignment pending."
+      "qualification": "396 new review records including two repeated structural titles; manual comparison to public French witnesses in S95. Earlier 77 R179 records inherited from S94, not independently re-certified. No global criterion credit. Remaining R178–R174 subset: 976 records. R183 alignment and canonical integration pending."
     }
   },
   "currentExecutionUpdateHistory": [
