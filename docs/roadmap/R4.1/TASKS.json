@@ -2467,7 +2467,22 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-03",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "951c39386f742eac0f7d4067fa49f9ce71529158",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "3f2119088fc0407a347556b522c3f839ebd37c63"
+          ],
+          "scope": "Background integrity check now covers appended corpus as well as sidecar for enforced builds; no acceptance credit; native run pending."
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-ACCEPT",
@@ -3207,7 +3222,26 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-03",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "951c39386f742eac0f7d4067fa49f9ce71529158",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "57bfc0ebd4d5f1d16e5bd49395cb13b3590a9874",
+            "3f2119088fc0407a347556b522c3f839ebd37c63"
+          ],
+          "criteria": [
+            "R41-LIB-04"
+          ],
+          "scope": "Windows high contrast effective shell/reader theme with preference preserved; live OS change handling and bounded/flushed preference IO."
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-THEMES",
@@ -3468,6 +3502,26 @@
             "R41-LIB-18"
           ],
           "scope": "Disable annotation text input on unresolved references and expose polite accessible feedback; native accessibility validation remains."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-03",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "951c39386f742eac0f7d4067fa49f9ce71529158",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "8dac1ec9286506c207cf26d20c4986ca588d4324",
+            "57bfc0ebd4d5f1d16e5bd49395cb13b3590a9874",
+            "3f2119088fc0407a347556b522c3f839ebd37c63",
+            "89bdcc5ec7a86572cc792763ebdcf1d12a734ed3",
+            "ec297ed3300b7aa142044604af42c6ac80561409"
+          ],
+          "criteria": [
+            "R41-LIB-18"
+          ],
+          "scope": "System contrast handling, accessible themed startup/update dialogs, splash, bounded cancellable intro with accessible skip and reduced-motion startup gate; native acceptance pending."
         }
       ]
     },
@@ -3505,7 +3559,32 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-03",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "951c39386f742eac0f7d4067fa49f9ce71529158",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "commits": [
+            "b4d18a2023e375a20f015ad2859612ff5878be24",
+            "8dac1ec9286506c207cf26d20c4986ca588d4324",
+            "89bdcc5ec7a86572cc792763ebdcf1d12a734ed3",
+            "ec297ed3300b7aa142044604af42c6ac80561409",
+            "a244c845e89fa14ebbae9bd70d757d0e5aeeab26",
+            "695ff37e15e742f137b499d43a9f5dd17ef21e2e",
+            "d0828f37390960f4864303c9bf55dd0eb5f4b141",
+            "951c39386f742eac0f7d4067fa49f9ce71529158"
+          ],
+          "criteria": [
+            "R41-LIB-19"
+          ],
+          "scope": "Preview-specific mutex admission; isolated startup settings; update staging and PE admission (not Authenticode, preview updater remains disabled); optional local MP4 playback with embedded approved SHA-256, startup opt-in/replay/setup-only switch and bounded timeout. No original MP4 or approved digest supplied; no video active or certified. Installer/codec/actual file acceptance pending."
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-INSTALLER",
