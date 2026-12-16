@@ -715,8 +715,8 @@
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
         },
         "latestScopedSource": {
-          "commit": "c368bda95587426713a4673b81a86e1716289121",
-          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
+          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
         }
       }
     },
@@ -768,8 +768,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "c368bda95587426713a4673b81a86e1716289121",
-          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
+          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
         }
       }
     },
@@ -797,8 +797,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "c368bda95587426713a4673b81a86e1716289121",
-          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
+          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
         }
       }
     },
@@ -821,8 +821,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "c368bda95587426713a4673b81a86e1716289121",
-          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
+          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
         }
       }
     },
@@ -2341,8 +2341,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "c368bda95587426713a4673b81a86e1716289121",
-          "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
+          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
         }
       }
     },
@@ -9364,8 +9364,8 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "c368bda95587426713a4673b81a86e1716289121",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/c368bda95587426713a4673b81a86e1716289121",
+        "sourceHead": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
         "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
@@ -10017,8 +10017,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "c368bda95587426713a4673b81a86e1716289121",
-      "head": "c368bda95587426713a4673b81a86e1716289121",
+      "source": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+      "head": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -10228,6 +10228,40 @@
             "latestStatus": "In progress at readback. No current head or physical certification."
           },
           "remaining": "Physical all-era UI, DPI, owner coexistence and actual dual Windhawk version tests; original custom file browser/Explorer chrome, native window appearance and taskbar/flyouts, typed conditional settings, full feature parity reconciliation, criterion-level assessment. No unsupported global window replacement, no release authorization.",
+          "certificationCreditAdded": 0
+        },
+        {
+          "id": "OPSIS-3800-ULTRA08-ERA-ART",
+          "date": "2026-12-16",
+          "base": "c368bda95587426713a4673b81a86e1716289121",
+          "head": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
+          "sourceCommits": [
+            "adac27f8f71df3af66ea1e141bb56036422c41e3",
+            "562ee1288e31278d96878c113f46b3e418f2d11f",
+            "a589167cae6883dc6d8ab13b491083b1d0ba9fd5",
+            "e0587119a0ccc4ecd0712217564f2fef0272c9ed",
+            "b68b82344752af584fe9b3d5b77bedcfe080e909",
+            "fe76316e2932f92aab81af09d43a3a5d40b77b61",
+            "6faddd665ab298bf9fe457e3b226246ed85f598a",
+            "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8"
+          ],
+          "files": 7,
+          "scope": "Fix confirmed CS0136 StartButtonArt compile failure by extracting era drawing. Redraw XP wide green button with colored panes and label, Vista/7 circular glossy orbs, 8/10 flat perspective marks; default new settings to canonical Spectrum Original, preserve existing explicit selections and 23 designs. Fourteen original shell-role drawing paths over five era inputs, 70 render combinations (not 70 independently designed assets); ClassicStartMenu uses them for icon-enabled place rows, currently XP. OPSIS-exclusive role uses canonical Spectrum. Native desktop registry IconAtlas/ShellAssetPack remains unchanged. Added render and preference checks, exact current execution pending.",
+          "ci": {
+            "previousHead": "c368bda95587426713a4673b81a86e1716289121",
+            "failed": [
+              49705509924,
+              49705509971
+            ],
+            "diagnostic": "CS0136 top/bottom local shadowing in OpsisStartButtonArt.cs; source fix committed; no claim of successful rerun yet.",
+            "latestRuns": [
+              49706316381,
+              49706316422,
+              49706316426
+            ],
+            "latestStatus": "In progress at readback."
+          },
+          "remaining": "Exact CI; visual fidelity review across historic profiles; Vista/7 and 8/10 shell surfaces, additional folder, drive, recycle bin, tray and window controls; custom Explorer and Windhawk advanced integration. No third-party artwork copied and no native desktop icon changes.",
           "certificationCreditAdded": 0
         }
       ],
