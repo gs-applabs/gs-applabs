@@ -265,3 +265,9 @@ Owner sets a permanent target of **1,500 genuinely new philological comparisons 
 ### HELLENIKA — MULTI1500-01Q (2026-12-16)
 
 [01Q](https://github.com/gs-applabs/HELLENIKA/commit/75f465680efac3ec36454f7b3a58fbb4f5724753): P847 Archimedes, Stomachion, all 3 extant catalogue sections compared, 3 active Greek replacements and 3 exact SHA-256 source matches; overlay read back remotely. 64 targeted correction files screened; P841 excluded because EP02 already reviewed it. Historical review deduplication not exhaustive. Below 1,500-section target. Prior Windows CI 49707150417 succeeded; production run 49707150219 cancelled. Current push runs not yet observed. No new certification credit, global percentage, release or production ZIP. See [TASKS.json](TASKS.json).
+
+
+### OPSIS 3800 — PASS 12 / Shell Picker (2026-12-16)
+
+- Source candidate [95eef28](https://github.com/gs-applabs/Opsis/commit/95eef28afec53877c0b3735b94fb2dd4f637f1af) on `develop/3.6.0.3800`. Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.
+- Historical scores remain 35/87 evidenced (40.23%), 29/87 verified (33.33%) for OPSIS; active portfolio historical 125/303 evidenced (41.25%), 112/303 verified (36.96%). Current normalized code and acceptance percentages remain unmeasured. No tests or certification executed by ChatGPT for this pass; Claude owns verification.

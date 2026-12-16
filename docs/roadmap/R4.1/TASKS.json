@@ -717,6 +717,13 @@
         "latestScopedSource": {
           "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
           "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -770,6 +777,13 @@
         "latestScopedSource": {
           "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
           "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -799,6 +813,13 @@
         "latestScopedSource": {
           "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
           "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -2512,6 +2533,13 @@
         "latestScopedSource": {
           "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
           "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        },
+        "shellPickerPass12": {
+          "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
         }
       }
     },
