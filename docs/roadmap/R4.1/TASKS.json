@@ -2099,6 +2099,45 @@
           },
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-16",
+          "workstream": "HELLENIKA-CORPUS",
+          "pass": "MULTI1500-01R",
+          "commit": "e3b72dd1b7a319a4ee7b64a82f0ac9cf8d32eaeb",
+          "sections": 15,
+          "changedGreek": 15,
+          "works": 4,
+          "fullCatalogueWorks": 2,
+          "exactSourceHashes": 15,
+          "remoteOverlayReadback": true,
+          "activeOverlayFilesScreened": 58,
+          "priorReviewFilesScreened": 83,
+          "activeOverlayHits": 0,
+          "scope": "P848/P851/P852/P853, two complete and two partial catalogue works. P849/P850 not processed; historical deduplication not exhaustive. Below 1500-section target; no global percentage inferred.",
+          "priorProduction": {
+            "commit": "75f465680efac3ec36454f7b3a58fbb4f5724753",
+            "windows": {
+              "id": 49709234278,
+              "result": "success"
+            },
+            "export": {
+              "id": 49709234497,
+              "status": "pending_at_check"
+            }
+          },
+          "runs": {
+            "windows": {
+              "id": 49710227351,
+              "status": "queued"
+            },
+            "export": {
+              "id": 49710227342,
+              "status": "pending"
+            }
+          },
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -11251,6 +11290,45 @@
       "next": "R165 from chapter-08-072; continue non-overlapping historical ranges; target 1500 actual comparisons, no fabricated credit. Whole-library deduplicated ledger pending.",
       "workstream": "PGK-EDITORIAL",
       "pass": "S102",
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "workstream": "HELLENIKA-CORPUS",
+      "pass": "MULTI1500-01R",
+      "commit": "e3b72dd1b7a319a4ee7b64a82f0ac9cf8d32eaeb",
+      "sections": 15,
+      "changedGreek": 15,
+      "works": 4,
+      "fullCatalogueWorks": 2,
+      "exactSourceHashes": 15,
+      "remoteOverlayReadback": true,
+      "activeOverlayFilesScreened": 58,
+      "priorReviewFilesScreened": 83,
+      "activeOverlayHits": 0,
+      "scope": "P848/P851/P852/P853, two complete and two partial catalogue works. P849/P850 not processed; historical deduplication not exhaustive. Below 1500-section target; no global percentage inferred.",
+      "priorProduction": {
+        "commit": "75f465680efac3ec36454f7b3a58fbb4f5724753",
+        "windows": {
+          "id": 49709234278,
+          "result": "success"
+        },
+        "export": {
+          "id": 49709234497,
+          "status": "pending_at_check"
+        }
+      },
+      "runs": {
+        "windows": {
+          "id": 49710227351,
+          "status": "queued"
+        },
+        "export": {
+          "id": 49710227342,
+          "status": "pending"
+        }
+      },
       "certificationCreditAdded": 0,
       "productionRelease": false
     }

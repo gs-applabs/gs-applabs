@@ -284,3 +284,7 @@ Owner sets a permanent target of **1,500 genuinely new philological comparisons 
 ### OPSIS 3800 — Windows Aero scope correction (2026-12-16)
 
 - [2a04914](https://github.com/gs-applabs/Opsis/commit/2a049143c3d44d850725bdaaa95df50d2b2d1014) on `develop/3.6.0.3800`. Owner correction: Windows Aero is an independent opt-in restoration effect in Personalization > Appearance, not a shell or frame style. Remove Opsis Aero from all three selectors; migrate saved legacy style to Opsis frame plus Aero preference. Shell Picker preserves the independent preference. Reuse existing modern DWM backdrop on supported OPSIS windows, high contrast/transparency/safe mode gates. Actual original Vista/7 compositor, system-wide Aero parity, compile and runtime acceptance remain open. No certification or additional criterion credit.
+
+### HELLENIKA — MULTI1500-01R (2026-12-16)
+
+[01R](https://github.com/gs-applabs/HELLENIKA/commit/e3b72dd1b7a319a4ee7b64a82f0ac9cf8d32eaeb): 15 source-bound comparisons and active Greek replacements across P848/P851/P852/P853 (two complete and two partial catalogue works); 15 exact SHA-256 source matches and 15 remote overlay readbacks. Screened 58 targeted correction files and 83 historical MULTI/EP reviews; not exhaustive of all historical/base overlays. P849/P850 not processed. 1% of the 1,500-section target. Windows CI 49710227351 queued; P0 49710227342 pending. Prior Windows CI 49709234278 succeeded. No new certification credit, global percentage, release or production ZIP. See [TASKS.json](TASKS.json).
