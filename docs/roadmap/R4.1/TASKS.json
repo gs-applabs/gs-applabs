@@ -10457,38 +10457,36 @@
     "pgkEditorial": {
       "date": "2026-12-16",
       "work": "lupin/comtesse.json",
-      "session": 98,
+      "session": 100,
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
       "sourceCommits": [
-        "4c0d96244f5054d72a613ba87750526dc3f0ccd4"
+        "ea390ea8519bfc4d7731c679a133a962e7a3b2e7",
+        "eb439ed242bd69e925c2df9dcb7a518ed65e0a58",
+        "af8a8c838c472ae501f1d3ff53c9706d2976cd24",
+        "9b4ad7c70c083e03e44a48e4d79282874e079ec9"
       ],
-      "previousSession": 97,
-      "materializedRows": 355,
-      "newReviewRecords": 185,
-      "structuralRepeatedTitleRecords": 2,
-      "changedRows": 32,
-      "recoveredUnreviewedRows": 170,
-      "historicalVariantExactGreekMatches": 355,
-      "remoteReadbackExact": true,
-      "greekRowSha256Computed": true,
+      "targetNewPhilologicalSectionsPerPass": 1500,
+      "targetScope": "all 117 existing library works; 3 catalogue-only entries tracked separately pending lawful source; prioritize complete Leblanc books, then other authors",
+      "newReviewRecordsS99": 170,
+      "changedRowsS99": 27,
+      "newReviewRecordsS100": 0,
+      "reconciledPriorReviewRowsS100": 337,
+      "completeStagedBookRows": 2767,
+      "uniqueHistoricalIds": 2767,
+      "historicalGreekDifferences": 387,
+      "externalFootnotes": 2,
+      "bookSha256": "1f5710f13b584d10a5b3db7262c415e179da02c5513343ae9dc29e57a0741fd2",
+      "remoteReadbackExactRowCount": true,
+      "recordedSourceRangeRecipeChecks": 2,
+      "individualSourceHashMetadataRows": 355,
+      "replayScript": "tools/integrate_comtesse_editorial.py",
+      "replayRuntimeExecuted": false,
       "canonicalFrenchSourceHashesVerified": false,
       "productionIntegrated": false,
+      "publisherCertificationRequired": false,
       "canonicalUniqueReviewCredit": 0,
-      "remaining": {
-        "R173": 170,
-        "R183": 337,
-        "R183Note": "alignment to prior S90–S91 reviews, not automatically new editorial credit",
-        "fullBookExpectedHistoricalRows": 2767,
-        "footnotesAndCanonicalFrenchBytes": "pending"
-      },
-      "estimatedAdditionalPassesForCurrentBook": "2–3, conditional on canonical source availability; not whole library",
-      "priorSessionEvidence": [
-        "064cb75038883a4f0aa8cac82730ca915aa20d01",
-        "7f444d59ec956847cb65858f5082590664ed9544",
-        "3417c323ecca9460431fb663e1c4712a2e61c9be",
-        "29c59636e89268bdcf51e69781833227fcfbf563"
-      ],
-      "previousReadback": "99b0d25f2098e2024e5e4b0dcba80bdc002c844b"
+      "remaining": "Actual verified corpus preflight and apply, canonical note mapping, whole-library deduplicated review ledger; next pass targets 1500 genuinely new sections, not re-counting reconciliation, recovery or hash checks.",
+      "estimate": "Historical baseline 118564 unreviewed at S23 implies ceil(118564/1500)=80 passes; stale scenario, not current residual estimate."
     }
   },
   "currentExecutionUpdateHistory": [
@@ -10924,6 +10922,44 @@
           "status": "pending"
         }
       },
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "work": "lupin/comtesse.json",
+      "session": 100,
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "sourceCommits": [
+        "ea390ea8519bfc4d7731c679a133a962e7a3b2e7",
+        "eb439ed242bd69e925c2df9dcb7a518ed65e0a58",
+        "af8a8c838c472ae501f1d3ff53c9706d2976cd24",
+        "9b4ad7c70c083e03e44a48e4d79282874e079ec9"
+      ],
+      "targetNewPhilologicalSectionsPerPass": 1500,
+      "targetScope": "all 117 existing library works; 3 catalogue-only entries tracked separately pending lawful source; prioritize complete Leblanc books, then other authors",
+      "newReviewRecordsS99": 170,
+      "changedRowsS99": 27,
+      "newReviewRecordsS100": 0,
+      "reconciledPriorReviewRowsS100": 337,
+      "completeStagedBookRows": 2767,
+      "uniqueHistoricalIds": 2767,
+      "historicalGreekDifferences": 387,
+      "externalFootnotes": 2,
+      "bookSha256": "1f5710f13b584d10a5b3db7262c415e179da02c5513343ae9dc29e57a0741fd2",
+      "remoteReadbackExactRowCount": true,
+      "recordedSourceRangeRecipeChecks": 2,
+      "individualSourceHashMetadataRows": 355,
+      "replayScript": "tools/integrate_comtesse_editorial.py",
+      "replayRuntimeExecuted": false,
+      "canonicalFrenchSourceHashesVerified": false,
+      "productionIntegrated": false,
+      "publisherCertificationRequired": false,
+      "canonicalUniqueReviewCredit": 0,
+      "remaining": "Actual verified corpus preflight and apply, canonical note mapping, whole-library deduplicated review ledger; next pass targets 1500 genuinely new sections, not re-counting reconciliation, recovery or hash checks.",
+      "estimate": "Historical baseline 118564 unreviewed at S23 implies ceil(118564/1500)=80 passes; stale scenario, not current residual estimate.",
+      "workstream": "PGK-EDITORIAL",
+      "pass": "S99–S100",
       "certificationCreditAdded": 0,
       "productionRelease": false
     }
