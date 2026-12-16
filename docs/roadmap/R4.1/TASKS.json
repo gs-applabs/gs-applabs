@@ -9926,9 +9926,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled. PGK approved R5 original and new 1.5 SVG verified; old final logo visually located from actual poster. Review-only rendering pipeline and queued CI; HELLENIKA new SVG located, read-only verified installer inventory workflow added after branch/tag search.; PGK previous synthetic Windows build/install/uninstall gates passed, latest-head and real-profile release validation remain. Intro work excluded.; Preview installer source now requires self-contained non-single-file publish payload, expected app/shared-library file versions, and core/runtime files. PGK additionally requires corpus index and rejects CI fixture marker. Existing isolated identities and intro logic retained. HELLENIKA requires existing packaging rename to HELLENIKA.exe.",
+        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled. PGK approved R5 original and new 1.5 SVG verified; old final logo visually located from actual poster. Review-only rendering pipeline and queued CI; HELLENIKA new SVG located, read-only verified installer inventory workflow added after branch/tag search.; PGK previous synthetic Windows build/install/uninstall gates passed, latest-head and real-profile release validation remain. Intro work excluded.; Preview installer source now requires self-contained non-single-file publish payload, expected app/shared-library file versions, and core/runtime files. PGK additionally requires corpus index and rejects CI fixture marker. Existing isolated identities and intro logic retained. HELLENIKA requires existing packaging rename to HELLENIKA.exe.; PGK: Interactive preview lease before corpus access, asynchronous managed catalogue loading during splash, preview installer mutex and optional postinstall launch, persisted intro mute preference, bounded durable startup settings, high-contrast splash, full local intro asset availability, player start guard and explicit resource whitelist.",
         "remaining": "Actual render artifact and full playback visual review, PGK opening HELLENIKA icon tracking, authentic HELLENIKA source recovery, app-specific splash approval and install/rollback/intro tests. Original masters and pins unchanged.",
-        "sourceCheck": "Reader-first-03 source commits 9379142 / 5286bcf; uncompiled."
+        "sourceCheck": "Source commits recorded; no build, tests or acceptance executed. Final verification and corrections assigned to Claude."
       }
     },
     {
@@ -11128,6 +11128,28 @@
       "compiled": false,
       "certified": false,
       "certificationCreditAdded": 0
+    },
+    "pgkStartupInstallerClosure": {
+      "date": "2026-12-16",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "chatgpt/app-1.5-uiux",
+      "commits": [
+        "af1a376c7e46dc88bbd78411ad9e2cfb58622610",
+        "918a8bb634424687ebedc975946b4dcca42b700d",
+        "046861f1c7650481b2fde5d1c49724eac180656d",
+        "9f277f0ca48c872b14b1c37082bf44671e7d2cba",
+        "e5a6d6f2edf09fedca5cf16e922ff5e6d39070b6",
+        "ad70c7e0556837faf7ac205bfea1808166153e9d"
+      ],
+      "scope": "Interactive preview lease before corpus access, asynchronous managed catalogue loading during splash, preview installer mutex and optional postinstall launch, persisted intro mute preference, bounded durable startup settings, high-contrast splash, full local intro asset availability, player start guard and explicit resource whitelist.",
+      "compiled": false,
+      "certified": false,
+      "certificationCreditAdded": 0,
+      "testsRun": false,
+      "approvedMediaChanged": false,
+      "opsisPinChanged": false,
+      "releasePromoted": false,
+      "finalReviewOwner": "Claude"
     }
   },
   "currentExecutionUpdateHistory": [
@@ -11901,6 +11923,29 @@
       "certified": false,
       "certificationCreditAdded": 0,
       "workstream": "PGK R4.1 LIB16/18 export and accessibility"
+    },
+    {
+      "date": "2026-12-16",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "chatgpt/app-1.5-uiux",
+      "commits": [
+        "af1a376c7e46dc88bbd78411ad9e2cfb58622610",
+        "918a8bb634424687ebedc975946b4dcca42b700d",
+        "046861f1c7650481b2fde5d1c49724eac180656d",
+        "9f277f0ca48c872b14b1c37082bf44671e7d2cba",
+        "e5a6d6f2edf09fedca5cf16e922ff5e6d39070b6",
+        "ad70c7e0556837faf7ac205bfea1808166153e9d"
+      ],
+      "scope": "Interactive preview lease before corpus access, asynchronous managed catalogue loading during splash, preview installer mutex and optional postinstall launch, persisted intro mute preference, bounded durable startup settings, high-contrast splash, full local intro asset availability, player start guard and explicit resource whitelist.",
+      "compiled": false,
+      "certified": false,
+      "certificationCreditAdded": 0,
+      "testsRun": false,
+      "approvedMediaChanged": false,
+      "opsisPinChanged": false,
+      "releasePromoted": false,
+      "finalReviewOwner": "Claude",
+      "workstream": "PGK R4.1 LIB19 startup and installer"
     }
   ],
   "cinematicLatestExecution": {
