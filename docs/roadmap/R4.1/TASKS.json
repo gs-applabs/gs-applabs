@@ -724,6 +724,13 @@
           "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
           "tests": "not run",
           "certificationCreditAdded": 0
+        },
+        "windowsAeroScopeCorrection": {
+          "commit": "2a049143c3d44d850725bdaaa95df50d2b2d1014",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Owner correction: Windows Aero is an independent opt-in restoration effect in Personalization > Appearance, not a shell or frame style. Remove Opsis Aero from all three selectors; migrate saved legacy style to Opsis frame plus Aero preference. Shell Picker preserves the independent preference. Reuse existing modern DWM backdrop on supported OPSIS windows, high contrast/transparency/safe mode gates. Actual original Vista/7 compositor, system-wide Aero parity, compile and runtime acceptance remain open.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -2566,6 +2573,13 @@
           "commit": "95eef28afec53877c0b3735b94fb2dd4f637f1af",
           "branch": "develop/3.6.0.3800",
           "scope": "Central companion Shell Picker: eight coordinated visual profiles plus native fallback, single atomic Start appearance write, global and per-monitor taskbar visual settings, existing authority/compatibility admission, snapshot and exception rollback; shared entry points in all Personalization categories, Theme, DeskStrip, Start/Taskbar/Explorer studios. Exact compile/runtime, crash recovery, native owner handoff, complete native shell parity, real Aero and remaining Windhawk work pending; no criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroScopeCorrection": {
+          "commit": "2a049143c3d44d850725bdaaa95df50d2b2d1014",
+          "branch": "develop/3.6.0.3800",
+          "scope": "Owner correction: Windows Aero is an independent opt-in restoration effect in Personalization > Appearance, not a shell or frame style. Remove Opsis Aero from all three selectors; migrate saved legacy style to Opsis frame plus Aero preference. Shell Picker preserves the independent preference. Reuse existing modern DWM backdrop on supported OPSIS windows, high contrast/transparency/safe mode gates. Actual original Vista/7 compositor, system-wide Aero parity, compile and runtime acceptance remain open.",
           "tests": "not run",
           "certificationCreditAdded": 0
         }
