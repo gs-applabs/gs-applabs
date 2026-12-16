@@ -1917,6 +1917,44 @@
           },
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-16",
+          "workstream": "HELLENIKA-CORPUS",
+          "pass": "MULTI1500-01P",
+          "commit": "16e1f0d01f669fc5cdccd1ee3ae5e00d46b59372",
+          "sections": 17,
+          "changedGreek": 13,
+          "works": 3,
+          "exactSourceHashes": 17,
+          "remoteOverlayReadback": true,
+          "priorReviewFilesScreened": 86,
+          "activeNonBaseOverlayFilesScreened": 57,
+          "activeOverlayHits": 0,
+          "scope": "Deferred P830/P834/P839 completed at delta scope; three partial catalogue works. Prior 01O historical review screening reused; current active non-base overlays screened. Not exhaustive of all historical reviews or base overlays. Historical contextual annotations distinguished from source.",
+          "priorProduction": {
+            "commit": "b551ce509ad77c669786b9835407b8e9eb97c2e8",
+            "windows": {
+              "id": 49706596562,
+              "result": "success"
+            },
+            "export": {
+              "id": 49706596508,
+              "result": "cancelled"
+            }
+          },
+          "runs": {
+            "windows": {
+              "id": 49707150417,
+              "status": "in_progress"
+            },
+            "export": {
+              "id": 49707150219,
+              "status": "pending"
+            }
+          },
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -10800,6 +10838,44 @@
       "previousReadback": "99b0d25f2098e2024e5e4b0dcba80bdc002c844b",
       "workstream": "PGK-EDITORIAL",
       "pass": "S98",
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "workstream": "HELLENIKA-CORPUS",
+      "pass": "MULTI1500-01P",
+      "commit": "16e1f0d01f669fc5cdccd1ee3ae5e00d46b59372",
+      "sections": 17,
+      "changedGreek": 13,
+      "works": 3,
+      "exactSourceHashes": 17,
+      "remoteOverlayReadback": true,
+      "priorReviewFilesScreened": 86,
+      "activeNonBaseOverlayFilesScreened": 57,
+      "activeOverlayHits": 0,
+      "scope": "Deferred P830/P834/P839 completed at delta scope; three partial catalogue works. Prior 01O historical review screening reused; current active non-base overlays screened. Not exhaustive of all historical reviews or base overlays. Historical contextual annotations distinguished from source.",
+      "priorProduction": {
+        "commit": "b551ce509ad77c669786b9835407b8e9eb97c2e8",
+        "windows": {
+          "id": 49706596562,
+          "result": "success"
+        },
+        "export": {
+          "id": 49706596508,
+          "result": "cancelled"
+        }
+      },
+      "runs": {
+        "windows": {
+          "id": 49707150417,
+          "status": "in_progress"
+        },
+        "export": {
+          "id": 49707150219,
+          "status": "pending"
+        }
+      },
       "certificationCreditAdded": 0,
       "productionRelease": false
     }
