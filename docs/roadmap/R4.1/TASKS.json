@@ -937,7 +937,7 @@
         "GS2-O13.3"
       ],
       "readerRequirements": [],
-      "state": "source-first; R171–R173 source increment, residual implementation open; Claude QA deferred",
+      "state": "source-first; R174–R176 source increment, residual implementation open; Claude QA deferred",
       "codeComplete": null,
       "acceptanceComplete": null,
       "priority": "P0-02",
@@ -1202,6 +1202,34 @@
               "claudeInvoked": false
             },
             "remaining": "No mesh-level collision assurance, autonomous destination planning, forward-only seamless crowd physics, contact/terrain/tire solver, differential wheel speeds, new skeletal rigs, fluid feedback or full CFD; native Vulkan, glTF, production assets and installer residuals remain. Historic 55/75 unchanged."
+          },
+          {
+            "date": "2026-12-16",
+            "passes": [
+              "R174",
+              "R175",
+              "R176"
+            ],
+            "branch": "chatgpt/cinematic-code-first-r135",
+            "source": "4d481089e8a3de201e52e6a93fbd50b8c02b2d74",
+            "ledger": "2f0e12c6930adeaca5556bbda8910def4786ec8e",
+            "files": 7,
+            "additions": 250,
+            "deletions": 6,
+            "implementation": [
+              "Distance-synchronized authored in-place GLB animation clips using actual actor travel, loop stride admission",
+              "Anchored wind deformation with six vegetation/fabric profiles and analytic normals/tangents",
+              "Named luminous phenomenon synchronized directional light and exposure using existing CPU/Vulkan shadow renderers"
+            ],
+            "testsExecuted": 0,
+            "newMilestoneCredit": 0,
+            "sourceClosure": false,
+            "stagedHandoff": {
+              "commit": "2f0e12c6930adeaca5556bbda8910def4786ec8e",
+              "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+              "claudeInvoked": false
+            },
+            "remaining": "No new skeletal assets, root-motion extraction or foot IK, physical cloth collision or tearing, local point-light/GI, native CPU/GPU certification, full 3D fluid/rigid coupling, residual glTF semantics, production assets or installer closure. Historical 55/75 unchanged."
           }
         ]
       },
@@ -11503,29 +11531,29 @@
   "cinematicLatestExecution": {
     "date": "2026-12-16",
     "passes": [
-      "R171",
-      "R172",
-      "R173"
+      "R174",
+      "R175",
+      "R176"
     ],
     "branch": "chatgpt/cinematic-code-first-r135",
-    "source": "221fe1c3a0fa7bd0208236f4db254d7bc1010663",
-    "ledger": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
-    "files": 5,
-    "additions": 384,
-    "deletions": 0,
+    "source": "4d481089e8a3de201e52e6a93fbd50b8c02b2d74",
+    "ledger": "2f0e12c6930adeaca5556bbda8910def4786ec8e",
+    "files": 7,
+    "additions": 250,
+    "deletions": 6,
     "implementation": [
-      "Group steering and swept-sphere centre avoidance; flock, herd, crowd, convoy",
-      "Passive wind, vortex and nonlinear-water prop transport using cached actual fluid velocities",
-      "Shared vehicle body and wheel pose rig with curvature steering and cosmetic suspension"
+      "Distance-synchronized authored in-place GLB animation clips using actual actor travel, loop stride admission",
+      "Anchored wind deformation with six vegetation/fabric profiles and analytic normals/tangents",
+      "Named luminous phenomenon synchronized directional light and exposure using existing CPU/Vulkan shadow renderers"
     ],
     "testsExecuted": 0,
     "newMilestoneCredit": 0,
     "sourceClosure": false,
     "stagedHandoff": {
-      "commit": "591dd7d7ad4e0d28805e9da175bb7b169724bacf",
+      "commit": "2f0e12c6930adeaca5556bbda8910def4786ec8e",
       "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
       "claudeInvoked": false
     },
-    "remaining": "No mesh-level collision assurance, autonomous destination planning, forward-only seamless crowd physics, contact/terrain/tire solver, differential wheel speeds, new skeletal rigs, fluid feedback or full CFD; native Vulkan, glTF, production assets and installer residuals remain. Historic 55/75 unchanged."
+    "remaining": "No new skeletal assets, root-motion extraction or foot IK, physical cloth collision or tearing, local point-light/GI, native CPU/GPU certification, full 3D fluid/rigid coupling, residual glTF semantics, production assets or installer closure. Historical 55/75 unchanged."
   }
 }
