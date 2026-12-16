@@ -715,8 +715,8 @@
           "scope": "Shared native/companion admission and focused regression assertions; exact runtime acceptance pending."
         },
         "latestScopedSource": {
-          "commit": "8bb7e3fd9bf712ce2d85a41d1e0adb685f4634c8",
-          "scope": "Spectrum default, five era Start redraws, role renderer and XP menu integration; exact build and physical visual acceptance pending."
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
       }
     },
@@ -739,8 +739,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
-          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
       }
     },
@@ -768,8 +768,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
-          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
       }
     },
@@ -797,8 +797,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
-          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
       }
     },
@@ -821,8 +821,8 @@
       "acceptanceComplete": null,
       "evidence": {
         "latestScopedSource": {
-          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
-          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
       }
     },
@@ -2424,7 +2424,13 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "latestScopedSource": {
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
+        }
+      }
     },
     {
       "id": "Opsis-O25",
@@ -2474,8 +2480,8 @@
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         },
         "latestScopedSource": {
-          "commit": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
-          "scope": "Independent local read-only OPSIS Explorer; existing era icons/session store and Start/Studio navigation; validation delegated to Claude."
+          "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
       }
     },
@@ -9497,8 +9503,8 @@
       {
         "app": "Opsis",
         "priority": "P0",
-        "sourceHead": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
-        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/2558743f2fd98469cf16f83bac0ec4f18a18740c",
+        "sourceHead": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+        "sourceEvidence": "https://github.com/gs-applabs/Opsis/commit/f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
         "localEvidence": "https://github.com/gs-applabs/gs-applabs/blob/main/docs/roadmap/OPSIS-3750-CORE-COVERAGE.json",
         "existingImplementation": "3800 foundation and 50 capitals; current core/installer/plugin CI pass; 48-module registry, native declarations do not certify scope. Consolidated native shell/Start/era, installer and reliability source plus shared owner admission; exact CI pending.",
         "existingPackageIds": [
@@ -10150,8 +10156,8 @@
       },
       "branch": "develop/3.6.0.3800",
       "base": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363",
-      "source": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
-      "head": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+      "source": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+      "head": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
       "passes": [
         {
           "id": "OPSIS-3800-ULTRA01",
@@ -10430,6 +10436,31 @@
           "ownership": "ChatGPT production; Claude tests and certification.",
           "certificationCreditAdded": 0,
           "remaining": "Production: full browser operations, tabs, visual refinement and window chrome, broader icon routing, remaining advanced Windhawk integration. Claude: compilation, resource, functionality and visual validation."
+        },
+        {
+          "id": "OPSIS-3800-ULTRA11-WINDOW-AERO",
+          "date": "2026-12-16",
+          "base": "2558743f2fd98469cf16f83bac0ec4f18a18740c",
+          "head": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
+          "sourceCommits": [
+            "df6db974314c08051705640fa01a582cdbd213a8",
+            "86bbac26638a817b4e43d06031bf116f9b4a8f10",
+            "55e02b8a1897d4042f70a295a8f6cb62c21cfc45",
+            "79d563e782a867df8e3273ad9fab75adc8312ffa",
+            "253785e27741c9e52d34b5066a51f2effd2d22a5",
+            "3741da2f6dc41f19459c8231317b8dd364fb9e49",
+            "694f4db468845a8f55eef51415dfd4ea871254c2",
+            "49b4cdd126384f958a5b1920e23e3e6aecab9b1f",
+            "88b6d507eaae90046ea30009e7b456c1454fbac4",
+            "8b1518b198ead154b053e06cc418db1664997fec",
+            "ee8da94726dce94230b9b6285029cb650cdf1081",
+            "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44"
+          ],
+          "files": 6,
+          "scope": "Reusable opt-in EraChromeWindow for OPSIS Explorer, Explorer Studio and Start Studio. Eight window profiles XP/Vista/7/8/10/11/Opsis/Opsis Aero, separate saved frame preference plus Follow mode. Custom authored caption/buttons with era-specific sizing, colors, gloss, inactive and hover/pressed/focus states, minimize/maximize/restore/close, native hit-test and system commands. Native frame fallback in high contrast. Existing SecondaryWindowStyler retains control styling and applies era palette/corners to other eligible dialogs without changing their button geometry. Existing GlassBlur requests supported DWM backdrop for glass profiles, painted gradient fallback; DWM acceptance and visible glass in WinForms not established. No system-wide chrome replacement, pixel-identical Microsoft assets or full Aero parity claim.",
+          "ownership": "ChatGPT production; Claude tests and certification. No tests added or deliberately run; source commits marked [skip ci].",
+          "certificationCreditAdded": 0,
+          "remaining": "Production: actual glass visibility/stronger Aero surface composition, remaining main/shared windows and native shell surfaces, visual fidelity and additional full era components; custom Explorer file operations/tabs; advanced Windhawk integration. Claude: compilation, input/resize/DPI and visual/runtime verification."
         }
       ],
       "branchAudit": {
