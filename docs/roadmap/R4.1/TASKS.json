@@ -1582,6 +1582,57 @@
           },
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-16",
+          "workstream": "HELLENIKA-CORPUS",
+          "pass": "MULTI1500-01J",
+          "commit": "0445ab8e53c50cf7586ba13545a52ea3af8a553b",
+          "head": "00d457a2d058986e29895141b0055433bda64dfb",
+          "sections": 14,
+          "changedGreek": 8,
+          "works": 2,
+          "exactSourceHashes": 14,
+          "remoteOverlayReadback": true,
+          "overlapReconciliation": {
+            "commits": [
+              "a1b5b12614d66c06a74e451ab450bc5bc36a6895",
+              "00d457a2d058986e29895141b0055433bda64dfb"
+            ],
+            "duplicateTargetsResolved": 8,
+            "priorP0Failures": [
+              {
+                "run": 49642130921,
+                "key": "uxw-af:1"
+              },
+              {
+                "run": 49703189218,
+                "key": "tco-ac:2"
+              }
+            ],
+            "newComparisons": 0
+          },
+          "scope": "P788–789, source-bound review; selected IDs screened against 51 non-base overlay files; historical review-only uniqueness remains unverified. No full production replay success yet.",
+          "runs": [
+            {
+              "id": 49703395699,
+              "name": "P0 real book editorial and export certification",
+              "status": "pending",
+              "conclusion": null
+            },
+            {
+              "id": 49703395676,
+              "name": "Hellenika WPF .NET 11 Windows CI",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "priorWindows": {
+            "id": 49642131148,
+            "result": "success"
+          },
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -10063,6 +10114,57 @@
           "id": 49642130921,
           "status": "pending"
         }
+      },
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    {
+      "date": "2026-12-16",
+      "workstream": "HELLENIKA-CORPUS",
+      "pass": "MULTI1500-01J",
+      "commit": "0445ab8e53c50cf7586ba13545a52ea3af8a553b",
+      "head": "00d457a2d058986e29895141b0055433bda64dfb",
+      "sections": 14,
+      "changedGreek": 8,
+      "works": 2,
+      "exactSourceHashes": 14,
+      "remoteOverlayReadback": true,
+      "overlapReconciliation": {
+        "commits": [
+          "a1b5b12614d66c06a74e451ab450bc5bc36a6895",
+          "00d457a2d058986e29895141b0055433bda64dfb"
+        ],
+        "duplicateTargetsResolved": 8,
+        "priorP0Failures": [
+          {
+            "run": 49642130921,
+            "key": "uxw-af:1"
+          },
+          {
+            "run": 49703189218,
+            "key": "tco-ac:2"
+          }
+        ],
+        "newComparisons": 0
+      },
+      "scope": "P788–789, source-bound review; selected IDs screened against 51 non-base overlay files; historical review-only uniqueness remains unverified. No full production replay success yet.",
+      "runs": [
+        {
+          "id": 49703395699,
+          "name": "P0 real book editorial and export certification",
+          "status": "pending",
+          "conclusion": null
+        },
+        {
+          "id": 49703395676,
+          "name": "Hellenika WPF .NET 11 Windows CI",
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "priorWindows": {
+        "id": 49642131148,
+        "result": "success"
       },
       "certificationCreditAdded": 0,
       "productionRelease": false
