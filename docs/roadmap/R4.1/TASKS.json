@@ -9728,9 +9728,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Three-tree audit; zero overlaps at audit; unchanged exact WPF binary and manifest; isolated branch and fixture workflows; PGK exact pinned OPSIS.UI candidate, deployed DLL verification and native synthetic smoke all succeeded in 49539191574; full latest-head integration and eventual one-way reconciliation remain.; Both preview projects now have a post-build exact deployed OPSIS.UI SHA-256 check (PGK existing; HELLENIKA added). Existing 0.6.1 manifest and hash pin remain unchanged; 0.7.0 not substituted.",
+        "implementation": "Three-tree audit; zero overlaps at audit; unchanged exact WPF binary and manifest; isolated branch and fixture workflows; PGK exact pinned OPSIS.UI candidate, deployed DLL verification and native synthetic smoke all succeeded in 49539191574; full latest-head integration and eventual one-way reconciliation remain.; Both preview projects now have a post-build exact deployed OPSIS.UI SHA-256 check (PGK existing; HELLENIKA added). Existing 0.6.1 manifest and hash pin remain unchanged; 0.7.0 not substituted.; PGK: explicit deployed WPF identity contract; public provider main WPF project still 0.6.1, WinForms product 0.7.0 is not a WPF substitute.",
         "remaining": "latest CI and eventual one-way upstream reconciliation; not performed in this scope",
-        "sourceCheck": "Reader-first-03 source commits 9379142 / 5286bcf; uncompiled."
+        "sourceCheck": "Implementation-only commits; no new native build, tests or acceptance."
       }
     },
     {
@@ -9829,9 +9829,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA author work list opens selected work; PGK series drill-down; Actual author header; PGK source-backed year and languages; PGK searchable author browser supports multiword normalized name filter and Enter navigation.; PGK: Author browser and author filters unify recognized aliases.",
+        "implementation": "HELLENIKA author work list opens selected work; PGK series drill-down; Actual author header; PGK source-backed year and languages; PGK searchable author browser supports multiword normalized name filter and Enter navigation.; PGK: Author browser and author filters unify recognized aliases.; PGK: dedicated author profiles with source links, bibliography coverage, filter, selected-work opening and return to catalogue.",
         "remaining": "Real corpus author/series page acceptance",
-        "sourceCheck": "PGK source readback on fa7f38b26cd278e74c8f79a7d4d196fb510ed0da, c44e315685aa2a85af0d68fd5f9376c7118483ac, 9aa5253dd44634761720d2aa583d5759200a0b9c; uncompiled, no new acceptance credit."
+        "sourceCheck": "Implementation-only commits; no new native build, tests or acceptance."
       }
     },
     {
@@ -9913,9 +9913,9 @@
       "verified": false,
       "scope": "PGK",
       "closureEvidence": {
-        "implementation": "PGK persistent local dated reading journal with add/delete/open; PGK series drill-down and fixture journal persistence assertion; PGK actual series counts and genre/series browser; PGK journal multiword search, current-work filter, edit preserving entry ID/time, unique-work opening and filter fixture; PGK catalogue explorer now groups by six dimensions including original language, plot decade and author, with independent work filter and counts. Sourced literary movements still incomplete.; PGK sourced movement and literary-tradition browser with 7 initial author associations, exact normalized aliases, unknown status, source display and regression checks (5e5f003). Full catalogue classification remains incomplete.; PGK context browser now covers 12 starter author records, including Kafka/Doyle/Leblanc/Chesterton/Wells; dynamic categories, separates genres from literary movements; sourced geographical browser and per-author works. Actual catalogue coverage still incomplete.",
+        "implementation": "PGK persistent local dated reading journal with add/delete/open; PGK series drill-down and fixture journal persistence assertion; PGK actual series counts and genre/series browser; PGK journal multiword search, current-work filter, edit preserving entry ID/time, unique-work opening and filter fixture; PGK catalogue explorer now groups by six dimensions including original language, plot decade and author, with independent work filter and counts. Sourced literary movements still incomplete.; PGK sourced movement and literary-tradition browser with 7 initial author associations, exact normalized aliases, unknown status, source display and regression checks (5e5f003). Full catalogue classification remains incomplete.; PGK context browser now covers 12 starter author records, including Kafka/Doyle/Leblanc/Chesterton/Wells; dynamic categories, separates genres from literary movements; sourced geographical browser and per-author works. Actual catalogue coverage still incomplete.; PGK: author-profile work list with exact aliases and source links; full real-corpus source metadata coverage not established.",
         "remaining": "Full sourced author/work classification and alias reconciliation across real catalogue; native journal and context UI acceptance.",
-        "sourceCheck": "Source commits only, non-intro closure 08; no new test execution requested or initiated; actual runtime unverified."
+        "sourceCheck": "Implementation-only commits; no new native build, tests or acceptance."
       }
     },
     {
@@ -9983,9 +9983,9 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled. PGK approved R5 original and new 1.5 SVG verified; old final logo visually located from actual poster. Review-only rendering pipeline and queued CI; HELLENIKA new SVG located, read-only verified installer inventory workflow added after branch/tag search.; PGK previous synthetic Windows build/install/uninstall gates passed, latest-head and real-profile release validation remain. Intro work excluded.; Preview installer source now requires self-contained non-single-file publish payload, expected app/shared-library file versions, and core/runtime files. PGK additionally requires corpus index and rejects CI fixture marker. Existing isolated identities and intro logic retained. HELLENIKA requires existing packaging rename to HELLENIKA.exe.; PGK: Interactive preview lease before corpus access, asynchronous managed catalogue loading during splash, preview installer mutex and optional postinstall launch, persisted intro mute preference, bounded durable startup settings, high-contrast splash, full local intro asset availability, player start guard and explicit resource whitelist.",
+        "implementation": "Preview production updater entry blocked; HELLENIKA separate mutex; PGK session and per-save lock separated; HELLENIKA preview-specific manuscript cache folder; Both: isolated draft Inno installers, local startup preferences, provisional static splash, updated user guides. PGK reuses approved 15.028s Spectrum V2 Footer R5 intro, startup/replay/setup opt-in. HELLENIKA video unavailable and disabled. PGK approved R5 original and new 1.5 SVG verified; old final logo visually located from actual poster. Review-only rendering pipeline and queued CI; HELLENIKA new SVG located, read-only verified installer inventory workflow added after branch/tag search.; PGK previous synthetic Windows build/install/uninstall gates passed, latest-head and real-profile release validation remain. Intro work excluded.; Preview installer source now requires self-contained non-single-file publish payload, expected app/shared-library file versions, and core/runtime files. PGK additionally requires corpus index and rejects CI fixture marker. Existing isolated identities and intro logic retained. HELLENIKA requires existing packaging rename to HELLENIKA.exe.; PGK: Interactive preview lease before corpus access, asynchronous managed catalogue loading during splash, preview installer mutex and optional postinstall launch, persisted intro mute preference, bounded durable startup settings, high-contrast splash, full local intro asset availability, player start guard and explicit resource whitelist.; PGK: integrated updater status UI, disabled network/install commands when release channel not authorized; stable updater code retained, no preview/production distribution.",
         "remaining": "Actual render artifact and full playback visual review, PGK opening HELLENIKA icon tracking, authentic HELLENIKA source recovery, app-specific splash approval and install/rollback/intro tests. Original masters and pins unchanged.",
-        "sourceCheck": "Source commits recorded; no build, tests or acceptance executed. Final verification and corrections assigned to Claude."
+        "sourceCheck": "Implementation-only commits; no new native build, tests or acceptance."
       }
     },
     {
@@ -11207,6 +11207,77 @@
       "opsisPinChanged": false,
       "releasePromoted": false,
       "finalReviewOwner": "Claude"
+    },
+    "pgkUpdaterAuthorClosure": {
+      "date": "2026-12-16",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "chatgpt/app-1.5-uiux",
+      "commits": [
+        "4cb7f5b4fe5932473bcdd9344812a6acd1ac9f6a",
+        "eaef45719470088cd3c83ca60533475ddf704c37",
+        "618fea79032e011d6f7602fe91cbf85a55e97f46"
+      ],
+      "scope": "Offline updater status UI with explicit stable-channel authorization guard; actual author profile with work list, aliases, coverage and source links; explicit deployed WPF assembly identity check. No change to binary pin, approved media, production channel or release.",
+      "compiled": false,
+      "testsRun": false,
+      "certified": false,
+      "certificationCreditAdded": 0,
+      "assessment": {
+        "method": "Provisional source-scope assessment from existing implementation evidence and remaining roadmap descriptions, not an exhaustive source audit or proof of code completion. Covered means substantial planned implementation exists and recorded residual is predominantly native acceptance/final specialist review assigned to Claude. No certification credit, no whole-library corpus/editorial credit.",
+        "eligible": [
+          "R41-LIB-01",
+          "R41-LIB-02",
+          "R41-LIB-03",
+          "R41-LIB-04",
+          "R41-LIB-05",
+          "R41-LIB-06",
+          "R41-LIB-07",
+          "R41-LIB-08",
+          "R41-LIB-09",
+          "R41-LIB-10",
+          "R41-LIB-11",
+          "R41-LIB-12",
+          "R41-LIB-14",
+          "R41-LIB-15",
+          "R41-LIB-16",
+          "R41-LIB-17",
+          "R41-LIB-18",
+          "R41-LIB-19"
+        ],
+        "excluded": {
+          "R41-LIB-13": "HELLENIKA only",
+          "R41-LIB-20": "final integration/acceptance; still open, not counted as feature implementation"
+        },
+        "covered": [
+          "R41-LIB-02",
+          "R41-LIB-03",
+          "R41-LIB-04",
+          "R41-LIB-05",
+          "R41-LIB-06",
+          "R41-LIB-07",
+          "R41-LIB-08",
+          "R41-LIB-09",
+          "R41-LIB-10",
+          "R41-LIB-11",
+          "R41-LIB-12",
+          "R41-LIB-15",
+          "R41-LIB-16",
+          "R41-LIB-17",
+          "R41-LIB-18"
+        ],
+        "unresolved": {
+          "R41-LIB-01": "Actual approved 0.7.0 WPF provider and upstream reconciliation not established; keep 0.6.1 ABI and pin.",
+          "R41-LIB-14": "Full sourced real-catalogue author/work classification and alias reconciliation not established.",
+          "R41-LIB-19": "Distribution channel unauthorized and release media final acceptance pending; no production enablement."
+        },
+        "totalCriteria": 18,
+        "coveredCriteria": 15,
+        "totalWeight": 90,
+        "coveredWeight": 77,
+        "weightedCoveragePct": 85.56,
+        "fullyCertifiedCriteria": 0,
+        "finalCodeComplete": false
+      }
     }
   },
   "currentExecutionUpdateHistory": [
@@ -12003,6 +12074,78 @@
       "releasePromoted": false,
       "finalReviewOwner": "Claude",
       "workstream": "PGK R4.1 LIB19 startup and installer"
+    },
+    {
+      "date": "2026-12-16",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branch": "chatgpt/app-1.5-uiux",
+      "commits": [
+        "4cb7f5b4fe5932473bcdd9344812a6acd1ac9f6a",
+        "eaef45719470088cd3c83ca60533475ddf704c37",
+        "618fea79032e011d6f7602fe91cbf85a55e97f46"
+      ],
+      "scope": "Offline updater status UI with explicit stable-channel authorization guard; actual author profile with work list, aliases, coverage and source links; explicit deployed WPF assembly identity check. No change to binary pin, approved media, production channel or release.",
+      "compiled": false,
+      "testsRun": false,
+      "certified": false,
+      "certificationCreditAdded": 0,
+      "assessment": {
+        "method": "Provisional source-scope assessment from existing implementation evidence and remaining roadmap descriptions, not an exhaustive source audit or proof of code completion. Covered means substantial planned implementation exists and recorded residual is predominantly native acceptance/final specialist review assigned to Claude. No certification credit, no whole-library corpus/editorial credit.",
+        "eligible": [
+          "R41-LIB-01",
+          "R41-LIB-02",
+          "R41-LIB-03",
+          "R41-LIB-04",
+          "R41-LIB-05",
+          "R41-LIB-06",
+          "R41-LIB-07",
+          "R41-LIB-08",
+          "R41-LIB-09",
+          "R41-LIB-10",
+          "R41-LIB-11",
+          "R41-LIB-12",
+          "R41-LIB-14",
+          "R41-LIB-15",
+          "R41-LIB-16",
+          "R41-LIB-17",
+          "R41-LIB-18",
+          "R41-LIB-19"
+        ],
+        "excluded": {
+          "R41-LIB-13": "HELLENIKA only",
+          "R41-LIB-20": "final integration/acceptance; still open, not counted as feature implementation"
+        },
+        "covered": [
+          "R41-LIB-02",
+          "R41-LIB-03",
+          "R41-LIB-04",
+          "R41-LIB-05",
+          "R41-LIB-06",
+          "R41-LIB-07",
+          "R41-LIB-08",
+          "R41-LIB-09",
+          "R41-LIB-10",
+          "R41-LIB-11",
+          "R41-LIB-12",
+          "R41-LIB-15",
+          "R41-LIB-16",
+          "R41-LIB-17",
+          "R41-LIB-18"
+        ],
+        "unresolved": {
+          "R41-LIB-01": "Actual approved 0.7.0 WPF provider and upstream reconciliation not established; keep 0.6.1 ABI and pin.",
+          "R41-LIB-14": "Full sourced real-catalogue author/work classification and alias reconciliation not established.",
+          "R41-LIB-19": "Distribution channel unauthorized and release media final acceptance pending; no production enablement."
+        },
+        "totalCriteria": 18,
+        "coveredCriteria": 15,
+        "totalWeight": 90,
+        "coveredWeight": 77,
+        "weightedCoveragePct": 85.56,
+        "fullyCertifiedCriteria": 0,
+        "finalCodeComplete": false
+      },
+      "workstream": "PGK R4.1 source scope and release guard"
     }
   ],
   "cinematicLatestExecution": {
