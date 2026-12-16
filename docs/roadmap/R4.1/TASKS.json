@@ -2305,6 +2305,25 @@
             "e97e5548046795102cd7573f5ccd3abf592b5f84"
           ],
           "scope": "Exact existing production importer blob c2cf96b3ab1564cca8d101adc5937352640ffbe2 reconciled into isolated preview, no new content credit."
+        },
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-06",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "9b16bbd0c8771ffaed06d9c657bdd8fa548d960f",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "criteria": [
+            "R41-LIB-01"
+          ],
+          "commits": [
+            "fe375fd603751e80b5e5b00ae37e4f8a7f8f8e97",
+            "141b9be41f27fdc4cfe32b3f337818a497b46d77",
+            "cb2b65b29a3620b0cacda208b0da15d5398a1289",
+            "f236983ca58e37651da87f7ac5e564998b502997"
+          ],
+          "scope": "Forward source reconciliation of four identified production code differences (English credit/note propagation, overlay cache identity, exact Python scripts). Comparison of top-level application, services, models, viewmodels, views, resources, tools and installer directories against common base; two changed upstream test scripts intentionally not transferred. Full tree/content/branch reconciliation not claimed."
         }
       ]
     },
@@ -3167,7 +3186,25 @@
           "325963ca8c85436e2c11779974e8292985ffaf6f",
           "24593355a9cbd224ba2a7ffff375a295e813f3bc"
         ]
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-16",
+          "pass": "HELLENIKA-CODE-FIRST-06",
+          "state": "partial-source-changes",
+          "branch": "chatgpt/app-1.5-uiux",
+          "head": "9b16bbd0c8771ffaed06d9c657bdd8fa548d960f",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "criteria": [
+            "R41-LIB-01"
+          ],
+          "commits": [
+            "9b16bbd0c8771ffaed06d9c657bdd8fa548d960f"
+          ],
+          "scope": "Exact WPF 0.7.0 package staging consumer, independently supplied producer source and DLL SHA256, exact manifest/member checks, no overwrite, candidate-only build arguments. Historical delivery 55271412 WPF manifest version/fileVersion 0.6.1/0.6.1.0; latest approved 0.7.0 binary not found. Existing ABI, pins and candidate gate unchanged."
+        }
+      ]
     },
     {
       "id": "HELLENIKA-BRANDING",
