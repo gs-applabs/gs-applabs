@@ -12350,26 +12350,46 @@
       "sourceClosure": false,
       "newCertificationCredit": 0,
       "testsExecuted": 0
+    },
+    {
+      "id": "R41-CROSSAPP-SOURCE-09",
+      "closurePass": 2,
+      "date": "2026-12-16",
+      "entries": [
+        {
+          "repo": "GearWin",
+          "branch": "feature/gearwin-7.3-ux-quick-wins",
+          "commit": "686fd38d2743db731c7523769898ef7c3b14aa91",
+          "scope": "Secondary hardware ID discovery via existing Microsoft Catalog cache, ranking, throttle and retry. Up to three alternative IDs per device and 96 secondary attempts per scan. Only if primary ID offers no newer candidate. Secondary suggestions are review-only, browser navigation, excluded from installation and saved selection; install service rejects explicit secondary review flag. Not full Windows PnP ranking or complete all-ID coverage."
+        },
+        {
+          "repo": "GearWin",
+          "branch": "feature/gearwin-7.3-ux-quick-wins",
+          "commit": "37ad6cee6effc165845adef59e19a994e0036886",
+          "scope": "Extend existing OEM detection and local model display to Dell, Lenovo, HP, ASUS, Acer, MSI; fixed official support destinations via existing shell launcher. Manual provider handoff, no additional vendor-specific package APIs or applicability proof, no transmission of serial/model by GearWin in links. Existing Lenovo count/Dell/SDIO paths retained."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
     }
   ],
   "crossAppSourceLatest": {
-    "id": "R41-CROSSAPP-SOURCE-08",
-    "closurePass": 1,
+    "id": "R41-CROSSAPP-SOURCE-09",
+    "closurePass": 2,
     "date": "2026-12-16",
     "entries": [
       {
-        "repo": "EnfiaPro",
-        "branch": "main",
-        "commit": "fc5f0b594d2c37ef99b29ca3b703c6142309ba16",
-        "workstream": "EnfiaPro-E06",
-        "scope": "D5 offline rules publication staging: bind reviewer record to exact version and SHA256, reject drafts, generate compatible manifest plus immutable named rules payload and ready marker. No deployment, no legal validation, no new tax coefficients; reviewer evidence and hosting decision external."
+        "repo": "GearWin",
+        "branch": "feature/gearwin-7.3-ux-quick-wins",
+        "commit": "686fd38d2743db731c7523769898ef7c3b14aa91",
+        "scope": "Secondary hardware ID discovery via existing Microsoft Catalog cache, ranking, throttle and retry. Up to three alternative IDs per device and 96 secondary attempts per scan. Only if primary ID offers no newer candidate. Secondary suggestions are review-only, browser navigation, excluded from installation and saved selection; install service rejects explicit secondary review flag. Not full Windows PnP ranking or complete all-ID coverage."
       },
       {
-        "repo": "san-shmera",
-        "branch": "main",
-        "commit": "a9b86519a1af1b93d591eefe2d21112ebfda55d8",
-        "workstream": "san-shmera-UI-ADOPTION",
-        "scope": "Host Pause/Resume now stops scheduled snapshot work, retains snapshot, queues deferred refreshes, suppresses new feed publication during pause and resumes background rebuild/midnight schedule. In-flight build may finish; no new calendar database owner. Claude owns lifecycle concurrency and native host acceptance."
+        "repo": "GearWin",
+        "branch": "feature/gearwin-7.3-ux-quick-wins",
+        "commit": "37ad6cee6effc165845adef59e19a994e0036886",
+        "scope": "Extend existing OEM detection and local model display to Dell, Lenovo, HP, ASUS, Acer, MSI; fixed official support destinations via existing shell launcher. Manual provider handoff, no additional vendor-specific package APIs or applicability proof, no transmission of serial/model by GearWin in links. Existing Lenovo count/Dell/SDIO paths retained."
       }
     ],
     "sourceClosure": false,
@@ -12398,7 +12418,7 @@
         "number": 2,
         "owner": "GearWin",
         "scope": "Smart Update provider and OEM/device identity paths, exact missing operations",
-        "state": "open"
+        "state": "two source increments committed; automatic OEM package discovery and exact eligibility/ranking scope remain open"
       },
       {
         "number": 3,

@@ -20,7 +20,7 @@
       "number": 2,
       "owner": "GearWin",
       "scope": "Smart Update provider and OEM/device identity paths, exact missing operations",
-      "state": "open"
+      "state": "two source increments committed; automatic OEM package discovery and exact eligibility/ranking scope remain open"
     },
     {
       "number": 3,
