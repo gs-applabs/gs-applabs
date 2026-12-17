@@ -395,5 +395,159 @@
       }
     ],
     "lastSync": "SYNC02"
+  },
+  "keyboardCompatibility": {
+    "date": "2026-12-17",
+    "scope": "R4.1 keyboard compatibility interrupt, before PASS22",
+    "policy": "Windows and Microsoft 365 have priority. No process-global keyboard capture, remapping or availability probe in the compatibility build, including when hidden/tray/minimized, after upgrade, or from legacy settings. Standard foreground editing/navigation remains local. Keep explicit tray, menu, button and system media-session actions. Never infer Office safety from RegisterHotKey success or an incomplete reserved-list table. Audit exact source revisions and parallel branches before editing; no duplicate manager or duplicate implementation. Retain prior history and frozen DLL/source pins until approved exact adoption. Runtime Windows/Office compatibility must be established separately.",
+    "sourceCommits": [
+      {
+        "repository": "gs-applabs/Opsis",
+        "branch": "develop/3.6.0.3800",
+        "sha": "9433508c981209199fa3024c066df03f531898af",
+        "observedHead": "9433508c981209199fa3024c066df03f531898af"
+      },
+      {
+        "repository": "gs-applabs/Opsis",
+        "branch": "claude/3800-r4-nonvisual",
+        "sha": "24cb61922e53ad1e357c84de61f94909f81cb7bb",
+        "observedHead": "24cb61922e53ad1e357c84de61f94909f81cb7bb"
+      },
+      {
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "branch": "main",
+        "sha": "05b46606f418a437b0eaba62316c662476ea34d7",
+        "observedHead": "05b46606f418a437b0eaba62316c662476ea34d7"
+      },
+      {
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "branch": "feat/r4-sync01-nonvisual",
+        "sha": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
+        "observedHead": "0eb99a87420dc76ce3185782cca3f7c41126d8d4"
+      },
+      {
+        "repository": "gs-applabs/Kombos",
+        "branch": "master",
+        "sha": "3850a7816205762d25877e224b5a84809e8b4d7b",
+        "observedHead": "3850a7816205762d25877e224b5a84809e8b4d7b"
+      },
+      {
+        "repository": "gs-applabs/Kombos",
+        "branch": "claude/r4-kombos",
+        "sha": "bc7b1c7c9369a094558f3296aecff28c00ea6315",
+        "observedHead": "bc7b1c7c9369a094558f3296aecff28c00ea6315"
+      },
+      {
+        "repository": "gs-applabs/Opsis.UI-public",
+        "branch": "chatgpt/cinematic-code-first-r135",
+        "sha": "607b04eda1be4b400e5422bf899eb473429d8399",
+        "observedHead": "607b04eda1be4b400e5422bf899eb473429d8399"
+      },
+      {
+        "repository": "gs-applabs/Opsis.UI-public",
+        "branch": "feat/ui-nonvisual-sync01",
+        "sha": "607b04eda1be4b400e5422bf899eb473429d8399",
+        "observedHead": "607b04eda1be4b400e5422bf899eb473429d8399"
+      }
+    ],
+    "confirmedOwners": [
+      {
+        "app": "OPSIS",
+        "chords": [
+          "Ctrl+Alt+M",
+          "Ctrl+Alt+G",
+          "Ctrl+Alt+F",
+          "Ctrl+Alt+Shift+J",
+          "Ctrl+Alt+Shift+arrows",
+          "Ctrl+Shift+arrows",
+          "Ctrl+Alt+Shift+H",
+          "Ctrl+Alt+Shift+Space",
+          "Ctrl+Alt+Shift+N",
+          "Ctrl+`",
+          "Ctrl+Alt+Shift+F",
+          "Ctrl+Alt+Shift+K",
+          "Ctrl+Alt+Shift+[",
+          "Ctrl+Alt+Shift+]",
+          "Alt+Tab",
+          "Alt+Shift+Tab",
+          "Win+Tab",
+          "Win+Shift+Tab",
+          "Windows key tap"
+        ],
+        "disposition": "central native gate denies every global registration/probe; reserved remap denied; Start keyboard hook not installed; explicit classic Start mouse action retained; local shortcuts retained"
+      },
+      {
+        "app": "News Crawler",
+        "chords": [
+          "Ctrl+Alt+N"
+        ],
+        "disposition": "disabled at registration, owner and settings; legacy config cannot reopen"
+      },
+      {
+        "app": "Kombos",
+        "chords": [
+          "Ctrl+Alt+K",
+          "Ctrl+Alt+Space"
+        ],
+        "disposition": "disabled native registration/dispatch; existing tray actions and window-sizing hook retained"
+      },
+      {
+        "app": "OPSIS.UI",
+        "disposition": "existing shared registrar refuses global registration, including unknown chords and prior soft conflicts; exact DLL adoption pending; frozen candidates untouched"
+      }
+    ],
+    "reviewedWithoutRewrite": [
+      {
+        "app": "Media Suite",
+        "ref": "04053b4685f27fdbbec587513080a2ca58559506",
+        "paths": [
+          "main.js",
+          "taskbar-policy.js",
+          "renderer/app.js"
+        ],
+        "result": "Windows existing MediaSession policy skips globalShortcut registration; retain it"
+      },
+      {
+        "app": "GearWin",
+        "ref": "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
+        "paths": [
+          "wpf/OptimizerWpf/MainWindow.xaml.cs",
+          "wpf/OptimizerWpf/Services/TrayIconService.cs",
+          "wpf/OptimizerWpf/App.xaml.cs",
+          "wpf/OptimizerWpf/SidebarShortcuts.cs"
+        ],
+        "result": "observed window-local handlers; no global owner identified in reviewed paths"
+      },
+      {
+        "app": "Chronikologio",
+        "ref": "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
+        "result": "reviewed MainWindow/Windows/WPF entry points; observed local ProcessCmdKey"
+      },
+      {
+        "app": "HELLENIKA",
+        "ref": "97682064d3f3f4232a02f6f6a0691c386e169ace",
+        "result": "reviewed WPF main window and app entry point; observed local keyboard bindings"
+      },
+      {
+        "app": "PGK App",
+        "ref": "3d276d97ae6d255e43d42b391c2d66080bb05d09",
+        "result": "reviewed WPF main window and app entry point; observed local shortcuts"
+      },
+      {
+        "app": "ENFIA Pro",
+        "ref": "65a8c628805f065a68fc02cc71b0082b9f277d6f",
+        "result": "reviewed app/main/menu/shell entry points; observed local keyboard handlers"
+      }
+    ],
+    "limitations": [
+      "16 visible repository branch/PR metadata refreshed; full per-file review of all branches not completed",
+      "native shell modules, external Windhawk modifications and binary dependencies need independent inspection",
+      "other historical/reader branches and all localized help/shortcut legends need reconciliation",
+      "shared UI producer main/frozen candidates and existing installed DLLs are not changed by the development source commit",
+      "tests, builds, actual Windows/Office validation and release not performed",
+      "some preexisting hotkey tests and help text may reflect obsolete shortcut behavior; reconcile in acceptance"
+    ],
+    "allShortcutsAudited": false,
+    "pass22Closed": false
   }
 }
