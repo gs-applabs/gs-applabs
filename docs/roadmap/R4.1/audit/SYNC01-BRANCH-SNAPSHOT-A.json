@@ -1,0 +1,3464 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "scope": "complete paginated visible refs and open PR inventory; not per-file reconciliation or live lease",
+  "repositories": [
+    {
+      "repository": "gs-applabs/GearWin",
+      "branches": [
+        {
+          "name": "acceptance/gearwin-7.3.0",
+          "sha": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+          "protected": false
+        },
+        {
+          "name": "audit/7.1.0-endurance-retry-20261202",
+          "sha": "1d372c8ce9e87ce962c41337ad92d97b226d9cda",
+          "protected": false
+        },
+        {
+          "name": "audit/7.1.0-inapp-retry-20261202",
+          "sha": "c4ffde332d0970c441a9627d190e26ef56bced67",
+          "protected": false
+        },
+        {
+          "name": "audit/7.1.0-password-display-20261202",
+          "sha": "36d9913b602ae92d13f5f02fe5863c8723537d5f",
+          "protected": false
+        },
+        {
+          "name": "audit/7.1.0-stability-20261202",
+          "sha": "dfad469c445c402a9d94022f2d7412369757382d",
+          "protected": false
+        },
+        {
+          "name": "audit/7.1.0-ui-routing-20261202",
+          "sha": "3dab9680a702eb3945e57a2d314157bf8d799c0f",
+          "protected": false
+        },
+        {
+          "name": "claude/full-audit",
+          "sha": "5f29c176d7e087ed6869c37eb594a86c61814309",
+          "protected": false
+        },
+        {
+          "name": "claude/gearwin-7.5-sync01",
+          "sha": "c202a0d58af2ef8000e0354f307c0923a30445f4",
+          "protected": false
+        },
+        {
+          "name": "claude/probe-weekly-7103",
+          "sha": "f070c69d3b20689b3245e485e5ed0cd81121866d",
+          "protected": false
+        },
+        {
+          "name": "claude/security-hardening",
+          "sha": "c0878f5ee5eb8617efb46d61b137bef3d778a322",
+          "protected": false
+        },
+        {
+          "name": "claude/7.1.0.2-release",
+          "sha": "7cf0813a55d08725d3c3c95e9a67f8dbbaf1ff9b",
+          "protected": false
+        },
+        {
+          "name": "claude/7.1.0.4-release",
+          "sha": "995f6cccdfc22816373cb60e3273bfa81727c056",
+          "protected": false
+        },
+        {
+          "name": "codex/installer-integrity-qa",
+          "sha": "6e2a10f8b09822a5b692ebd13ceadc775c0bed69",
+          "protected": false
+        },
+        {
+          "name": "dev/gearwin-7.3.0",
+          "sha": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-audit-baseline-20261202",
+          "sha": "f4b3396688618681667cdb4c8d9356b56ff40027",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-audit-native-20261202",
+          "sha": "dfad469c445c402a9d94022f2d7412369757382d",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-audit-reconcile-20261202",
+          "sha": "ff1a0899569baa4fac592cb44a351db0126748b5",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-core-discovery-20261201",
+          "sha": "71d96130c86996cb5bce4be14732db90215e4d5d",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-driver-lifecycle-20261202",
+          "sha": "890a0d9b7d2c9eb23c3532da67c191d91c601133",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-endurance-retry-20261202",
+          "sha": "2c571a025f7b374c45f2ae6e70a75a8138e82eeb",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-git-readback-20261201",
+          "sha": "dddc2c2319ed23ac5057f40140027873c272d21b",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-inapp-binding-fix-20261202",
+          "sha": "c4ffde332d0970c441a9627d190e26ef56bced67",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-inapp-fixture-20261202",
+          "sha": "b6f439a9535bd6aa69ef890e1f30e04aba4d585c",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-native-cleanup-20261201",
+          "sha": "0f80c3938eebd080ab5b0400ebf3432dd37374d1",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-password-display-20261202",
+          "sha": "36d9913b602ae92d13f5f02fe5863c8723537d5f",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-registry-backup-20261201",
+          "sha": "1948c40865fb69dc407f2517bb9305264bc0d9e7",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-registry-restore-ui-20261201",
+          "sha": "5dd9b00270e1c24b5a316c6393487460fd00c487",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-scheduled-maintenance-20261201",
+          "sha": "6968466e3af9f48a58fb8d34c1a024c9389e683a",
+          "protected": false
+        },
+        {
+          "name": "dev/giga-ui-routing-20261202",
+          "sha": "3dab9680a702eb3945e57a2d314157bf8d799c0f",
+          "protected": false
+        },
+        {
+          "name": "docs/gearwin-7.3-acceptance-evidence",
+          "sha": "11956c81d04811f4268f0fe45fca44c2ef42385e",
+          "protected": false
+        },
+        {
+          "name": "feat/migration-package-plan",
+          "sha": "be723003c6b87c5b7067151d71c656a8392a5775",
+          "protected": false
+        },
+        {
+          "name": "feature/gearwin-7.3-board-scan-aura",
+          "sha": "efee075febebd2b708ea8e5e7dc4ed2e9a968618",
+          "protected": false
+        },
+        {
+          "name": "feature/gearwin-7.3-home-tile-artwork",
+          "sha": "ad166fe4fa2cbe1814fbcbf50d19d8694b0f74f8",
+          "protected": false
+        },
+        {
+          "name": "feature/gearwin-7.3-recovery-safety",
+          "sha": "9400e44821201439f45a720f00c40e527b45a350",
+          "protected": false
+        },
+        {
+          "name": "feature/gearwin-7.3-release-engineering",
+          "sha": "c36b1347622beefb1b79e8df38675e7dc0bf2979",
+          "protected": false
+        },
+        {
+          "name": "feature/gearwin-7.3-roadmap-closure",
+          "sha": "d294ed9a760fae1afc9dd0e85b4deaae59b6962f",
+          "protected": false
+        },
+        {
+          "name": "feature/gearwin-7.3-universal-update",
+          "sha": "cef557503601ed7ff93b34fc6454b24c219879eb",
+          "protected": false
+        },
+        {
+          "name": "feature/gearwin-7.3-ux-quick-wins",
+          "sha": "c202a0d58af2ef8000e0354f307c0923a30445f4",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-7.3-responsiveness",
+          "sha": "fb091dcfe25b1b276073cd6bcb954c0a59b38245",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-7102-maintenance-stability",
+          "sha": "631c0c480800f5645e1c3f805de06cfb7569e099",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-7102-recovery-stability",
+          "sha": "6d4212fafdc3ae7566c25091bd13e2313158a2c6",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-7102-stability-20261209",
+          "sha": "1ba7306181726da6be1f96dbd8d755d725988292",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "cb5d9b3763eccc61b27cb13e8926d36745943ebd",
+          "protected": false
+        },
+        {
+          "name": "fix/opsis-3600-gearwin-rc2-version-test",
+          "sha": "5e2af8942905da88473b214fd2295c3a6de8889c",
+          "protected": false
+        },
+        {
+          "name": "fix/opsis-3600-gearwin-ultra-compile",
+          "sha": "c1f84ad9978be233da2a6e3a3229fadc88a63c76",
+          "protected": false
+        },
+        {
+          "name": "fix/r3-wpf061-exact-candidate",
+          "sha": "e6b9c3b9283a0dd3da6078336b8dff4cc40a0e00",
+          "protected": false
+        },
+        {
+          "name": "fix/r5-installer-current-logo",
+          "sha": "2ef24ef444c76895c909b761b85c37659a6acf86",
+          "protected": false
+        },
+        {
+          "name": "fix/tray-popup-reentrant-close-20261209",
+          "sha": "85e6f7804967b0efe823c281c6f505541ad45aeb",
+          "protected": false
+        },
+        {
+          "name": "installer-app-logo",
+          "sha": "e090ef379d47872b86d00936827d9e759191c51d",
+          "protected": false
+        },
+        {
+          "name": "installer-dark-mode",
+          "sha": "c8dea013a14b0889f6fe04ae92f0382fd63b9fa5",
+          "protected": false
+        },
+        {
+          "name": "integration/gearwin-7.1.0.2-stability",
+          "sha": "ebb4d233bddd67922d4ad9b5f88a913f9a5781d5",
+          "protected": false
+        },
+        {
+          "name": "integration/gearwin-7.3-functional-smartupdate",
+          "sha": "cc33aaf9cb8eedd3410eafd2020ead44f18c2787",
+          "protected": false
+        },
+        {
+          "name": "integration/gearwin-7.3-visual-performance",
+          "sha": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-ui6-wpf-tokens",
+          "sha": "348f1e68882468a762dbc19b130b35f09876ece8",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-wpf061-net11",
+          "sha": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+          "protected": false
+        },
+        {
+          "name": "master",
+          "sha": "09a8366c0b982d70726f47b249850c9f21d9ef74",
+          "protected": false
+        },
+        {
+          "name": "opsis-detect-exe-only",
+          "sha": "bd63f7195a92b9363349fa957c233925925b5f6c",
+          "protected": false
+        },
+        {
+          "name": "opsis-intro",
+          "sha": "04db7a2990999d45ec6bae92fe2d9bb771f8aa53",
+          "protected": false
+        },
+        {
+          "name": "qa/7102-intro-fc443017",
+          "sha": "6d2b47296caed150fc6c55b39aabc114c6f8d6cb",
+          "protected": false
+        },
+        {
+          "name": "release/7.0.0-net11",
+          "sha": "57e48151b467d0c8b1f5e031299ee7c4ca5c77e2",
+          "protected": false
+        },
+        {
+          "name": "release/7.0.0-validation",
+          "sha": "80ca071092c2613a489b5160cd709d36b9d444b0",
+          "protected": false
+        },
+        {
+          "name": "release/7.1.0-certification",
+          "sha": "b1cf7f52c629475f9e3cf76aca64fda2a5978421",
+          "protected": false
+        },
+        {
+          "name": "release/7.1.0-final",
+          "sha": "392567db685d84002f87f7bdb947ba92056a3e87",
+          "protected": false
+        },
+        {
+          "name": "release/7.1.0-rc1",
+          "sha": "41cff0db87606c2b8249517f6300caf07e0c6099",
+          "protected": false
+        },
+        {
+          "name": "release/7.1.0-rc2",
+          "sha": "9b104ee8934afcb50951f76501771d4ae375ffcf",
+          "protected": false
+        },
+        {
+          "name": "release/7.1.0-ultra",
+          "sha": "e3588ac4e52cc2c9ad924cd55a3cec8bfeea8116",
+          "protected": false
+        },
+        {
+          "name": "release/7.1.0.2-certification",
+          "sha": "fc443017c79f1c38b182b328491dfd990555a908",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 19,
+          "head": "fix/r3-wpf061-exact-candidate",
+          "headSha": "e6b9c3b9283a0dd3da6078336b8dff4cc40a0e00",
+          "base": "integration/opsis-wpf061-net11",
+          "baseSha": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+          "draft": true,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 18,
+          "head": "fix/gearwin-release-updater",
+          "headSha": "cb5d9b3763eccc61b27cb13e8926d36745943ebd",
+          "base": "master",
+          "baseSha": "4c9b3ad21bd8d0c265611e29354770145918d207",
+          "draft": true,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 12,
+          "head": "codex/installer-integrity-qa",
+          "headSha": "6e2a10f8b09822a5b692ebd13ceadc775c0bed69",
+          "base": "master",
+          "baseSha": "c373be6cf157f212655650c6c67c7f6d63b8faf0",
+          "draft": true,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 9,
+          "head": "fix/opsis-3600-gearwin-ultra-compile",
+          "headSha": "c1f84ad9978be233da2a6e3a3229fadc88a63c76",
+          "base": "release/7.1.0-ultra",
+          "baseSha": "e3588ac4e52cc2c9ad924cd55a3cec8bfeea8116",
+          "draft": false,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 8,
+          "head": "fix/opsis-3600-gearwin-rc2-version-test",
+          "headSha": "5e2af8942905da88473b214fd2295c3a6de8889c",
+          "base": "release/7.1.0-rc2",
+          "baseSha": "9b104ee8934afcb50951f76501771d4ae375ffcf",
+          "draft": false,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 7,
+          "head": "opsis-intro",
+          "headSha": "04db7a2990999d45ec6bae92fe2d9bb771f8aa53",
+          "base": "master",
+          "baseSha": "7cf0813a55d08725d3c3c95e9a67f8dbbaf1ff9b",
+          "draft": false,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 6,
+          "head": "release/7.1.0-ultra",
+          "headSha": "e3588ac4e52cc2c9ad924cd55a3cec8bfeea8116",
+          "base": "release/7.0.0-validation",
+          "baseSha": "80ca071092c2613a489b5160cd709d36b9d444b0",
+          "draft": true,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 4,
+          "head": "opsis-detect-exe-only",
+          "headSha": "bd63f7195a92b9363349fa957c233925925b5f6c",
+          "base": "master",
+          "baseSha": "9d5441faa5501f79c9d1343116bfe3310c188fba",
+          "draft": false,
+          "headRepository": "gs-applabs/GearWin"
+        },
+        {
+          "number": 2,
+          "head": "feat/migration-package-plan",
+          "headSha": "be723003c6b87c5b7067151d71c656a8392a5775",
+          "base": "master",
+          "baseSha": "e0af18e2cb3a7e128f456d2686b3f004d36a8349",
+          "draft": true,
+          "headRepository": "gs-applabs/GearWin"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/Opsis",
+      "branches": [
+        {
+          "name": "2.6.0-beta",
+          "sha": "21ffd696b16871788075567895c83b16b60deef2",
+          "protected": false
+        },
+        {
+          "name": "archive/3.0.0.3200-rc-7a055f1",
+          "sha": "ef07bdaf005abe30f25ac28a435d4a0ddb2a6ae9",
+          "protected": false
+        },
+        {
+          "name": "authoring/seasonal-source-recovery-r7",
+          "sha": "44255f8cc1f5b1e17ae19a320174c7e9c700abef",
+          "protected": false
+        },
+        {
+          "name": "authoring/spectrum-intro-app-variants",
+          "sha": "d504ca934895864ebf3038ae00717dfdc5a919dd",
+          "protected": false
+        },
+        {
+          "name": "chore/spectrum-r5-asset-consolidation",
+          "sha": "2e47dbdbfa82fe1ed072d25542c643d420039c85",
+          "protected": false
+        },
+        {
+          "name": "ci/crawler-pass23-exact-host-r81",
+          "sha": "bea52a8ba9c124df6299dbbd76ffd89f4805ed81",
+          "protected": false
+        },
+        {
+          "name": "ci/dormant-opsis-palette-windows",
+          "sha": "522f9bebff9314fa485071cebd3c3805e2f1c9a8",
+          "protected": false
+        },
+        {
+          "name": "ci/dormant-opsis-windows",
+          "sha": "f72897174ad802163061b33315629a010d9fc782",
+          "protected": false
+        },
+        {
+          "name": "ci/opsis-rc2-extra-gates",
+          "sha": "163c4ea5242f428d268e9f5206cca7195b2a9ead",
+          "protected": false
+        },
+        {
+          "name": "ci/rc-validation-base",
+          "sha": "727d9164da360be95e0cbdc026050e6194dc1431",
+          "protected": false
+        },
+        {
+          "name": "cinematic/r87-video-recovery",
+          "sha": "64a3f7bebab16e2672ad9257281e24507d5177ea",
+          "protected": false
+        },
+        {
+          "name": "claude/uninstall-autostart",
+          "sha": "017f415efae77ec54a88ec7c7b62547628605911",
+          "protected": false
+        },
+        {
+          "name": "claude/3620-dark-installer",
+          "sha": "d2212b7f6981036c1c9a10d5cde0ae3b53debef1",
+          "protected": false
+        },
+        {
+          "name": "claude/3620-splash",
+          "sha": "340465f088af108d43f6fa1c4c78e897d20a5083",
+          "protected": false
+        },
+        {
+          "name": "claude/3800-r4-nonvisual",
+          "sha": "449808396c60bca78ca2c08abddc6fa018bc7d0c",
+          "protected": false
+        },
+        {
+          "name": "codex/3600-installer-integrity",
+          "sha": "7afbb2a2a7a462d5530b6cb2bcdd1198f4aee6e1",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-09-sdk2-diagnostics",
+          "sha": "312b7b38c7c73c332489ff427f17c31841953ad0",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-10-durable-recovery",
+          "sha": "a9867a5e93907cbe8c6c0e8e42d4c2a0c232be7a",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-10-explorer-restart",
+          "sha": "b01834ca9c3cf8167632741b71479b4e6484bfc2",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-11-lifecycle",
+          "sha": "8bb2c09befc04a39c4b4e0df2d02d2e3f6ff7b2b",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-12-spectrum",
+          "sha": "a4a4cd0723ffe85ad85aa1aa8f502e3dcc39ea22",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-13-lifecycle",
+          "sha": "df885ff88cb176c766d3c757b29358ce8be39333",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-14-terminal",
+          "sha": "39d2be800a076bd8c8f89fe8c41a7b4ecdb1e8d0",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-15-resources",
+          "sha": "2f1438f0c43635c23f7d4d896222df55bc0e3561",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-16-regression",
+          "sha": "f12a9b6ab291f3ae085b3adf2b98482cf4c391a6",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-17-resource-owners",
+          "sha": "d5e5168b269ffe87c25841161d8017248bad4744",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-18-widget-audio",
+          "sha": "3a5f889b326ae4553b08a0125cc1df1f4f4fc64b",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-19-media-lifecycle",
+          "sha": "e44817c413d7a9c96054e0f68ca24694e89a6d8f",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-20-resource-hotspots",
+          "sha": "8d82ab7c4b845110ffa06032de68e3abbd3e440b",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-21-shell-owners",
+          "sha": "ffbb0ff955a746fafc7b0566a5d46431512f430b",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-22-consent-shell-snapshot",
+          "sha": "04abb34b517b7475a3f98a646931df3488aa65f8",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-23-float-media-coexistence",
+          "sha": "b27628400318e1f931d0e2d196e3ade8e4d51a72",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-24-live-media-matrix",
+          "sha": "9f0d89532017859540807c9c6f0be758597d96c7",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-25-installer-acceptance",
+          "sha": "e21fe981dce000d991924140637a55ad41b4a40c",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-27-physical-qa",
+          "sha": "d69fc3872d338df5632212f63c5caef012ed279c",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-installer-integrity",
+          "sha": "78fa45514651ded94206cfed00d3b4595297d8bc",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-r3-next-12-unified",
+          "sha": "ae3878970d08941748bb6b987099ff607e3083de",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-spectrum-only-intro",
+          "sha": "1a5b394b4f201ab707943513b67af72f32e2e570",
+          "protected": false
+        },
+        {
+          "name": "delivery/3645-certified-rc1",
+          "sha": "9526df8ee4d053b4e42ff6c0fc22eb62212ca2da",
+          "protected": false
+        },
+        {
+          "name": "develop/3.6.0.3750",
+          "sha": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+          "protected": false
+        },
+        {
+          "name": "develop/3.6.0.3800",
+          "sha": "20d7d6a3fdcbb8eccb49db5da1727437a2ef33d1",
+          "protected": false
+        },
+        {
+          "name": "feat/athens-weather-europe-addon-split",
+          "sha": "c55e405ce30b2dbed6a0f51ead42ef0f04f2813c",
+          "protected": false
+        },
+        {
+          "name": "feat/europe-photo-acquisition-r17",
+          "sha": "5c1aefb4f587df83bb2b43a9a5ddd3ce1a76ca07",
+          "protected": false
+        },
+        {
+          "name": "feat/europe-photo-installer-r24",
+          "sha": "e72ee5877526c03ead97ce8bbdd098fe41b49838",
+          "protected": false
+        },
+        {
+          "name": "feat/p0-crawler-28-bridge-20261124",
+          "sha": "9fa970b8a2f046fa6b8dcddc6acfa7ca62bd4f69",
+          "protected": false
+        },
+        {
+          "name": "feat/p0-explorer-view-profiles",
+          "sha": "3eba0c1297a02bd9005ed0bb3f7cfc7c37595acd",
+          "protected": false
+        },
+        {
+          "name": "feat/p0-from-2.8.0.2510",
+          "sha": "a38631f50fddf25945faf781773a8a1e7adf81a1",
+          "protected": false
+        },
+        {
+          "name": "feat/p0-p1-unified-capability-switcher",
+          "sha": "96bd979a03b736c8d879add9e8af888295196e2f",
+          "protected": false
+        },
+        {
+          "name": "feat/p1-shell-customization-2.8.0.2510",
+          "sha": "92f87bc148321d5316ffdbeec49ab8e09ce21a24",
+          "protected": false
+        },
+        {
+          "name": "feat/p1-start-button-gallery",
+          "sha": "3f31f82376917b46a66c6e3782d6181d602df7c2",
+          "protected": false
+        },
+        {
+          "name": "feat/p2-win11-square-start-presets",
+          "sha": "2a1fb13a9606ad7f52387c6ddc8417f7f10a7c13",
+          "protected": false
+        },
+        {
+          "name": "feat/p3-p5-unified-experience",
+          "sha": "98f055026d37cff4b801e33e2b0b99b9d81076e4",
+          "protected": false
+        },
+        {
+          "name": "feat/unified-mod-core-update-guard",
+          "sha": "d9dea2318e96dba231b95d4a5aefa196a502e7ef",
+          "protected": false
+        },
+        {
+          "name": "feat/weather-wallpaper-25d-3d",
+          "sha": "e883bf6ea3f53c37bfccb76a6b152d0f25ca8c23",
+          "protected": false
+        },
+        {
+          "name": "feat/3.0-wallpaper-webm-output",
+          "sha": "4aba6194c09eaeadaf90487d49847339d3b54ec4",
+          "protected": false
+        },
+        {
+          "name": "feat/3.0.0.3200-integration",
+          "sha": "25f90e7219743b80ee852a3ced9e1054b06f1c7f",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-claude-addon-recovery",
+          "sha": "e958a04e622e104f126d1855b9423bef428b2a44",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-claude-integration",
+          "sha": "8a403880d57c6197fe08cf9ce204927d1711068f",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-claude-mechanical-r2",
+          "sha": "ec4a5b4de8cb1b3b2074003026d2fc75bab7dcee",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-claude-native",
+          "sha": "c900ba90ef580d749961814d28ed72a8738ede9f",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-claude-open-items",
+          "sha": "487c8e9b3bf0944913eabcca88cd21e5e4dd19e7",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-claude-sdk2",
+          "sha": "e0b07d191003de8b88bc1e6c8b791c953f03d86f",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-claude-upgrade",
+          "sha": "e7478214f89066e28e5caaff8304ab4483c5bcd4",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-sdk2-async-ipc",
+          "sha": "690bc626552fa7b513b6890a64f6297306679280",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-sdk2-async-lifecycle",
+          "sha": "79f5b14aad69560922137957686358ff127f6c69",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-sdk2-feed-host-validation",
+          "sha": "c1a266b71d271dc3f3de107c9c6708526598d259",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-sdk2-host-events",
+          "sha": "7f713f777d4b7005eb99974cb31af6429160bb0c",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-sdk2-return-events",
+          "sha": "f97a1529dd8b6667785d7ce719eaaab7121061a4",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-shell-preview-cursor-polish",
+          "sha": "cef65c0863ad6a369f4ce92d9217d1df9b8edf9d",
+          "protected": false
+        },
+        {
+          "name": "feat/3600-tray-icon-studio",
+          "sha": "c06d45f8c8650fc2170da606d01caba76bdc6dc3",
+          "protected": false
+        },
+        {
+          "name": "fix/command-palette-selection-identity",
+          "sha": "cc87a1641a8f1e3f63b96870fc0c9563e771fd23",
+          "protected": false
+        },
+        {
+          "name": "fix/r28-winforms-radio-appearance-crawler-gate",
+          "sha": "69defc1d500a547124e7edda2e727b605e3cbbb7",
+          "protected": false
+        },
+        {
+          "name": "fix/rainmeter-hex-colors",
+          "sha": "2b3dc47098fc5c1d312d60751c58b1e089810a8a",
+          "protected": false
+        },
+        {
+          "name": "fix/rc3-user-acceptance",
+          "sha": "f4b62613f167a3f46315ca9dd25689f108dfa01c",
+          "protected": false
+        },
+        {
+          "name": "fix/u51-evidence-gates-90plus",
+          "sha": "37f636e1c30d66912e7da086f0b9110fb4221037",
+          "protected": false
+        },
+        {
+          "name": "fix/u52-g22-qa-stress",
+          "sha": "64a81329efe75c6565bf0fabd709520e5afc766d",
+          "protected": false
+        },
+        {
+          "name": "fix/u57-gallery-admission",
+          "sha": "d10b724857199f1a3c7c392c3c019ec90de71eff",
+          "protected": false
+        },
+        {
+          "name": "fix/u58-installer-metadata",
+          "sha": "398eb4f58e5ad1e287c337929846fe7391ec11ac",
+          "protected": false
+        },
+        {
+          "name": "fix/u59-context-help",
+          "sha": "28cd11bfe2456c417a30dd37aabc27e8dc5157ef",
+          "protected": false
+        },
+        {
+          "name": "fix/u60-consolidated-qa",
+          "sha": "1269c1d0b9622004aaf38ae521ab5e87160a7862",
+          "protected": false
+        },
+        {
+          "name": "fix/u61-rainmeter-shape-variables",
+          "sha": "f280287a344008c7930dceb9029cc15d2ec04183",
+          "protected": false
+        },
+        {
+          "name": "fix/u62-verified-installer-path",
+          "sha": "64cf64c04c8af062a560b62b8cdc6da15e752325",
+          "protected": false
+        },
+        {
+          "name": "fix/u63-automation-live-theme",
+          "sha": "fdc84f80ddf8bed578cdb5cade3c46ca3ed76b90",
+          "protected": false
+        },
+        {
+          "name": "fix/u64-automation-bounded-scheduler",
+          "sha": "c5c3c3031ee80cb3b8f910288bb65cadb66ff98b",
+          "protected": false
+        },
+        {
+          "name": "fix/u65-automation-execution-tests",
+          "sha": "7ed1ba3abbf614d41dcef1db6e89309358453ffa",
+          "protected": false
+        },
+        {
+          "name": "fix/u66-deskflip-capture-admission",
+          "sha": "fff27dd522902298735c8be03747f118a5ba5ba6",
+          "protected": false
+        },
+        {
+          "name": "fix/u67-media-suite-3-audio-profile",
+          "sha": "869a3b08f68f0a23bf65e0fc9ca314fe39971fed",
+          "protected": false
+        },
+        {
+          "name": "fix/u76-taskbar-preview-privacy",
+          "sha": "227104a44a239be7ace24c7c91fb72753380907d",
+          "protected": false
+        },
+        {
+          "name": "fix/u80-intro-authoring-bounds",
+          "sha": "06a8dbd7fcf8ae9593cca0b1fac1549eb858c99b",
+          "protected": false
+        },
+        {
+          "name": "fix/u82-family-deskflip-budget",
+          "sha": "5a025423c24a09643dca2b2befd169f619913998",
+          "protected": false
+        },
+        {
+          "name": "fix/u84-wallpaper-preview",
+          "sha": "dfbbc0aef7768317bbcbf3181dda775c5636f2fc",
+          "protected": false
+        },
+        {
+          "name": "fix/u88-physical-caption-fit",
+          "sha": "0e50c69f891b1aa321649e91adf8e7e9399e2619",
+          "protected": false
+        },
+        {
+          "name": "fix/wallpaper-water-discharge-reference-20261208",
+          "sha": "266641fe97fb98c1669ae7cc7c5b4737668857f4",
+          "protected": false
+        },
+        {
+          "name": "fix/weather-overlay-white-text",
+          "sha": "869b752efc67d4c94b0d32a0651d1ef499e3c142",
+          "protected": false
+        },
+        {
+          "name": "fix/2.4.6.2-webview2-profile",
+          "sha": "09a94f1a0b3ab3da7b04b9eae1a2d92f6476ad71",
+          "protected": false
+        },
+        {
+          "name": "fix/3.0.0.3200-post-rc2-audit",
+          "sha": "2b3a19d1e00701f62e204c910e79a130cc022a32",
+          "protected": false
+        },
+        {
+          "name": "fix/3.0.0.3600-provider-detection",
+          "sha": "74fee1550deeeac1182c886be53a084635caea52",
+          "protected": false
+        },
+        {
+          "name": "fix/3.0.0.3630-crawler-current-only",
+          "sha": "c781e8db47a51131b1c9b89425425362e1a598b0",
+          "protected": false
+        },
+        {
+          "name": "fix/3.0.1.3645-crawler-tray",
+          "sha": "e9a95ead9b0f088e4e20d019809abf9779fd1a02",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-3750-baseline",
+          "sha": "a746debb8f269860ca75633e8e30a9ccb926f581",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-about-updates-20261209",
+          "sha": "84a653fecb8c6969f9c3f663876284edd5e8087d",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-installer-transaction-policy",
+          "sha": "666130f28948793aae92bb56b5ef54f85c1ef327",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-p0-container-recovery",
+          "sha": "86990b289fe9f71f1cdf72d5c761233a6dbaafe0",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-p0-core-activity",
+          "sha": "a254a536e9522d59f95608eb7ca77beb085cb5f6",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-p0-start-controls",
+          "sha": "355fa95df3bb59e9b59cba8ad6bec8db44a6eddc",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-p0-taskbar-hover-dwell",
+          "sha": "0b0584f8aa285cd6f000ee1614ed81cc0aeac20b",
+          "protected": false
+        },
+        {
+          "name": "fix/3750-about-updates-20261209",
+          "sha": "5db398efc65315edea90eee1301598066dc4c5c6",
+          "protected": false
+        },
+        {
+          "name": "installer-app-logo",
+          "sha": "62c3de26da5ec63338cfb36fd3a6061afd4087b0",
+          "protected": false
+        },
+        {
+          "name": "installer-automatic-intro",
+          "sha": "92f161cca5353b1ed30380ba09d485424565ff8e",
+          "protected": false
+        },
+        {
+          "name": "integration/ecosystem-source-evidence-20261205",
+          "sha": "613a923aba26e22f7378ac1a21ee306bee31d94b",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-3600-unified-candidate",
+          "sha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-unified-r102",
+          "sha": "fe1e3312b83b3cf78a1c5f167e97b59de2ce539b",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-unified-source-r27",
+          "sha": "cae751ab4b21d69996bbacd11bed9a3ae715b3ec",
+          "protected": false
+        },
+        {
+          "name": "integration/p1-crawler-opsis-widgets",
+          "sha": "182a62a05b20a39cbdcf989c34963578ec9fcc92",
+          "protected": false
+        },
+        {
+          "name": "integration/r28-on-3.0-mine",
+          "sha": "cbec5b952f8e7f88124e9e66d5cc9ec7af3c3da1",
+          "protected": false
+        },
+        {
+          "name": "integration/3.0-claude-r2",
+          "sha": "bae598577d4f561352dec0974d4a99f274b1ae6d",
+          "protected": false
+        },
+        {
+          "name": "integration/3.0.0.3200-on-2.8.0.2510",
+          "sha": "2d15e7814e7a5e6e0e20eae50d9dd7bbceae501c",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "6f318ddd236e61659e25c85bdfc408225a2bab78",
+          "protected": false
+        },
+        {
+          "name": "opsis-275-wallpaper-check",
+          "sha": "fad6f90092c751b0afbd40e1f986ef06ada4cba5",
+          "protected": false
+        },
+        {
+          "name": "opsis-276-native-check",
+          "sha": "a5e98bb240b5f98acdb27cc1a2c9999b79e8d1ac",
+          "protected": false
+        },
+        {
+          "name": "opsis-277-audit-installer",
+          "sha": "5ff61aabca4264bdd19c6ca31575e070b304225c",
+          "protected": false
+        },
+        {
+          "name": "opsis-277-explorer-check",
+          "sha": "54f62d57f10d392160488a1c7b397bd089a47714",
+          "protected": false
+        },
+        {
+          "name": "opsis-277-layout-audit",
+          "sha": "b0a5e3f7ac6609d103b664645edb9a0b27872e31",
+          "protected": false
+        },
+        {
+          "name": "opsis-278-ui-check",
+          "sha": "67835df9539b36793dd430af0944939b349d7c31",
+          "protected": false
+        },
+        {
+          "name": "opsis-studio19-taskbar-audit",
+          "sha": "992ffc730e0707ce13fbe03944fc360cea5bec13",
+          "protected": false
+        },
+        {
+          "name": "opsis-studio21-inno-build",
+          "sha": "e476b0fbcf32188bc81ddc850a3c94b023ec006c",
+          "protected": false
+        },
+        {
+          "name": "opsis-studio22-gallery-check",
+          "sha": "6f02fd2df5e7f5f74b6252aab9b60c9fccbd80b7",
+          "protected": false
+        },
+        {
+          "name": "opsis-studio22-help-check",
+          "sha": "d8a87394b13d2dd6ef149194fd8403d08ab81fd1",
+          "protected": false
+        },
+        {
+          "name": "opsis-studio22-inno-build",
+          "sha": "e3783e691130c3d6016e5475d8071848eb6c5712",
+          "protected": false
+        },
+        {
+          "name": "opsis-studio22-islands-inno",
+          "sha": "6b114094626093b6bb4417b673bcbc2eb2b073cb",
+          "protected": false
+        },
+        {
+          "name": "opsis-studio23-weather-check",
+          "sha": "d0c415cf0a233acbb107651926b625f69cc8787d",
+          "protected": false
+        },
+        {
+          "name": "patch/3.0.0.3200-appearance",
+          "sha": "0173a75a766c055fed13fef684d4f1653f2450af",
+          "protected": false
+        },
+        {
+          "name": "qa/intro-r5-spectrum-ending-only",
+          "sha": "3ce5eca1161926f49f3433e7ee7375b2b0d5af3f",
+          "protected": false
+        },
+        {
+          "name": "qa/u85-physical-priority",
+          "sha": "79c16c37191aa8aee0e37c3cb1dbba2bb260053d",
+          "protected": false
+        },
+        {
+          "name": "qa/u90-intel-physical-evidence",
+          "sha": "a61d36d32a230c4796d43b82b170c61c5096b7e4",
+          "protected": false
+        },
+        {
+          "name": "qa/u91-wallpaper-addon-inventory",
+          "sha": "bc12af448c1e187dae786c6ce087c5499026aef8",
+          "protected": false
+        },
+        {
+          "name": "qa/u136-final-amd-vm-endurance",
+          "sha": "8ba6415111082265a245581e8acc04429f73e16d",
+          "protected": false
+        },
+        {
+          "name": "qa/3645-plugin-compatibility",
+          "sha": "d5d571e26d507a5ec9a51f8443064d09ff4e2c6c",
+          "protected": false
+        },
+        {
+          "name": "rc3.0-base",
+          "sha": "2a2b1317f6405eeda9aca721c52671d1e944d138",
+          "protected": false
+        },
+        {
+          "name": "recovery/wallpapers-addon-1.3.0",
+          "sha": "194be61215aa558602e3a8db88c56e8031652400",
+          "protected": false
+        },
+        {
+          "name": "release/2.8.0.2510",
+          "sha": "287ae18312616acad70304c1fea6d29ebc6bd3f1",
+          "protected": false
+        },
+        {
+          "name": "release/3.0.0.3200-rc2-r1",
+          "sha": "c958144601fd7caaf57ffab93061853f532ec01f",
+          "protected": false
+        },
+        {
+          "name": "release/3.0.0.3200-rc2-r2",
+          "sha": "bfa58869cfd501d1f224fca361361984eee08c9f",
+          "protected": false
+        },
+        {
+          "name": "release/3.0.0.3200-rc2",
+          "sha": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+          "protected": false
+        },
+        {
+          "name": "review/wallpapers-100-addon-r19-handoff-20261124",
+          "sha": "3b59a2dd7baa49aa7e5ad3a9a9f70ea1a194445e",
+          "protected": false
+        },
+        {
+          "name": "rollback/pre-2.6.0",
+          "sha": "f23aabf6ba27a8cb87fd2d0511609df1639748b7",
+          "protected": false
+        },
+        {
+          "name": "test/appearance-audit",
+          "sha": "5e0a0cbd85fdd9535692baf0175e2e7f35b65919",
+          "protected": false
+        },
+        {
+          "name": "test/crawler-pass56-current-host",
+          "sha": "8cfb2163ae5fa7d15d197d78b6c93972fc16abf0",
+          "protected": false
+        },
+        {
+          "name": "test/crawler-pass57-combined-host",
+          "sha": "5aa87c221627b32023c732b4adeeacda20fde059",
+          "protected": false
+        },
+        {
+          "name": "test/crawler-pass58-network-host",
+          "sha": "961720bcbd671d611f1023075d404abee517aeb1",
+          "protected": false
+        },
+        {
+          "name": "test/crawler-pass58-ui061-diagnostic",
+          "sha": "5b3199bf2667dffe76a1b333699f7b4389517003",
+          "protected": false
+        },
+        {
+          "name": "test/crawler-pass59-host",
+          "sha": "a87fba342d1afbeddf8136fb48702eeb15297b2d",
+          "protected": false
+        },
+        {
+          "name": "test/loaded-opsis-ui-evidence",
+          "sha": "7442a545f13f219c19ba58da0b0f02859d894b48",
+          "protected": false
+        },
+        {
+          "name": "test/3.0-r13-consolidated-build",
+          "sha": "334bb0f46c86f2bceb70481ffd8d6d11dd54289b",
+          "protected": false
+        },
+        {
+          "name": "test/3.0.0.3200-rc3-full-certification",
+          "sha": "0da0681f7721637ea624cdf8b4025ab02052ca5e",
+          "protected": false
+        },
+        {
+          "name": "test/3.0.0.3200-rc-vm-audit",
+          "sha": "ec979ce91131ec84501046878d27d685a75dde4b",
+          "protected": false
+        },
+        {
+          "name": "test/3.0.0.3600-ecosystem",
+          "sha": "dbc992393e5576dce61ee30cbca66ee94dfda68b",
+          "protected": false
+        },
+        {
+          "name": "test/3.0.0.3600-ecosystem-r2",
+          "sha": "f8b8bc2e74ae5259574a6ecef57dd43b9c125f12",
+          "protected": false
+        },
+        {
+          "name": "test/3600-container-recovery-gate",
+          "sha": "2317e06e27ae80f2cf6365a9fee65d4ffb37ee64",
+          "protected": false
+        },
+        {
+          "name": "test/3600-crawler-pass32-dev-compat",
+          "sha": "030f075702d156fc7d99c9467ef141bc2bb994fa",
+          "protected": false
+        },
+        {
+          "name": "test/3600-sdk2-worker-vm",
+          "sha": "08c25d40dfc57097815b760c43bf5f9ac4d72ddf",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 79,
+          "head": "claude/uninstall-autostart",
+          "headSha": "017f415efae77ec54a88ec7c7b62547628605911",
+          "base": "main",
+          "baseSha": "9f38bee94c7622d6812cd653336954f99f686b3c",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 77,
+          "head": "fix/3600-about-updates-20261209",
+          "headSha": "84a653fecb8c6969f9c3f663876284edd5e8087d",
+          "base": "feat/3600-claude-integration",
+          "baseSha": "8a403880d57c6197fe08cf9ce204927d1711068f",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 75,
+          "head": "codex/3750-27-physical-qa",
+          "headSha": "d69fc3872d338df5632212f63c5caef012ed279c",
+          "base": "codex/3750-spectrum-only-intro",
+          "baseSha": "1a5b394b4f201ab707943513b67af72f32e2e570",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 74,
+          "head": "codex/3750-spectrum-only-intro",
+          "headSha": "1a5b394b4f201ab707943513b67af72f32e2e570",
+          "base": "codex/3750-25-installer-acceptance",
+          "baseSha": "e21fe981dce000d991924140637a55ad41b4a40c",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 73,
+          "head": "codex/3750-25-installer-acceptance",
+          "headSha": "e21fe981dce000d991924140637a55ad41b4a40c",
+          "base": "codex/3750-24-live-media-matrix",
+          "baseSha": "9f0d89532017859540807c9c6f0be758597d96c7",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 65,
+          "head": "codex/3600-installer-integrity",
+          "headSha": "7afbb2a2a7a462d5530b6cb2bcdd1198f4aee6e1",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 64,
+          "head": "codex/3750-installer-integrity",
+          "headSha": "78fa45514651ded94206cfed00d3b4595297d8bc",
+          "base": "develop/3.6.0.3750",
+          "baseSha": "a4a4cd0723ffe85ad85aa1aa8f502e3dcc39ea22",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 63,
+          "head": "installer-automatic-intro",
+          "headSha": "92f161cca5353b1ed30380ba09d485424565ff8e",
+          "base": "develop/3.6.0.3750",
+          "baseSha": "fe186d011c1b9971cd074e7542730f7ce749d813",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 61,
+          "head": "fix/wallpaper-water-discharge-reference-20261208",
+          "headSha": "266641fe97fb98c1669ae7cc7c5b4737668857f4",
+          "base": "develop/3.6.0.3750",
+          "baseSha": "bf40551d44f9e20334cde88f454794e65f2c7cf6",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 60,
+          "head": "fix/3600-3750-baseline",
+          "headSha": "a746debb8f269860ca75633e8e30a9ccb926f581",
+          "base": "feat/3600-claude-integration",
+          "baseSha": "4a1a7f755d3e90d82466dde7967a0757ff824d44",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 59,
+          "head": "test/loaded-opsis-ui-evidence",
+          "headSha": "7442a545f13f219c19ba58da0b0f02859d894b48",
+          "base": "test/crawler-pass58-network-host",
+          "baseSha": "961720bcbd671d611f1023075d404abee517aeb1",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 58,
+          "head": "fix/command-palette-selection-identity",
+          "headSha": "cc87a1641a8f1e3f63b96870fc0c9563e771fd23",
+          "base": "qa/u91-wallpaper-addon-inventory",
+          "baseSha": "b068f042cde28d41b4630aeb4fc8576bfeea0873",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 57,
+          "head": "fix/rainmeter-hex-colors",
+          "headSha": "2b3dc47098fc5c1d312d60751c58b1e089810a8a",
+          "base": "qa/u91-wallpaper-addon-inventory",
+          "baseSha": "b068f042cde28d41b4630aeb4fc8576bfeea0873",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 56,
+          "head": "qa/u85-physical-priority",
+          "headSha": "79c16c37191aa8aee0e37c3cb1dbba2bb260053d",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 55,
+          "head": "fix/u84-wallpaper-preview",
+          "headSha": "dfbbc0aef7768317bbcbf3181dda775c5636f2fc",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 54,
+          "head": "fix/u82-family-deskflip-budget",
+          "headSha": "5a025423c24a09643dca2b2befd169f619913998",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 53,
+          "head": "fix/u80-intro-authoring-bounds",
+          "headSha": "06a8dbd7fcf8ae9593cca0b1fac1549eb858c99b",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 52,
+          "head": "fix/u67-media-suite-3-audio-profile",
+          "headSha": "869a3b08f68f0a23bf65e0fc9ca314fe39971fed",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 51,
+          "head": "fix/u66-deskflip-capture-admission",
+          "headSha": "fff27dd522902298735c8be03747f118a5ba5ba6",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 50,
+          "head": "fix/u65-automation-execution-tests",
+          "headSha": "7ed1ba3abbf614d41dcef1db6e89309358453ffa",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 49,
+          "head": "fix/u64-automation-bounded-scheduler",
+          "headSha": "c5c3c3031ee80cb3b8f910288bb65cadb66ff98b",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 48,
+          "head": "fix/u63-automation-live-theme",
+          "headSha": "fdc84f80ddf8bed578cdb5cade3c46ca3ed76b90",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 47,
+          "head": "fix/u62-verified-installer-path",
+          "headSha": "64cf64c04c8af062a560b62b8cdc6da15e752325",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 46,
+          "head": "fix/u61-rainmeter-shape-variables",
+          "headSha": "f280287a344008c7930dceb9029cc15d2ec04183",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 45,
+          "head": "fix/u60-consolidated-qa",
+          "headSha": "1269c1d0b9622004aaf38ae521ab5e87160a7862",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 44,
+          "head": "fix/u59-context-help",
+          "headSha": "28cd11bfe2456c417a30dd37aabc27e8dc5157ef",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 43,
+          "head": "fix/u58-installer-metadata",
+          "headSha": "398eb4f58e5ad1e287c337929846fe7391ec11ac",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 42,
+          "head": "fix/u57-gallery-admission",
+          "headSha": "d10b724857199f1a3c7c392c3c019ec90de71eff",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "32892aa8909511c78320e044b257a59f21d37d02",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 40,
+          "head": "fix/u51-evidence-gates-90plus",
+          "headSha": "37f636e1c30d66912e7da086f0b9110fb4221037",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "b63405686fbebc17c574acf7bd5c87a38b335c78",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 39,
+          "head": "test/crawler-pass56-current-host",
+          "headSha": "8cfb2163ae5fa7d15d197d78b6c93972fc16abf0",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "bbf87efcc434a5fc8e288ac10d7c498e7361d470",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 38,
+          "head": "test/3600-crawler-pass32-dev-compat",
+          "headSha": "030f075702d156fc7d99c9467ef141bc2bb994fa",
+          "base": "integration/opsis-3600-unified-candidate",
+          "baseSha": "875ebf2c219afb5ac96cdb808bbc604acd46746a",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 37,
+          "head": "test/3600-container-recovery-gate",
+          "headSha": "2317e06e27ae80f2cf6365a9fee65d4ffb37ee64",
+          "base": "fix/3600-p0-container-recovery",
+          "baseSha": "86990b289fe9f71f1cdf72d5c761233a6dbaafe0",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 36,
+          "head": "fix/3600-p0-container-recovery",
+          "headSha": "86990b289fe9f71f1cdf72d5c761233a6dbaafe0",
+          "base": "fix/3600-p0-core-activity",
+          "baseSha": "a254a536e9522d59f95608eb7ca77beb085cb5f6",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 35,
+          "head": "fix/3600-p0-core-activity",
+          "headSha": "a254a536e9522d59f95608eb7ca77beb085cb5f6",
+          "base": "fix/3600-p0-start-controls",
+          "baseSha": "355fa95df3bb59e9b59cba8ad6bec8db44a6eddc",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 34,
+          "head": "fix/3600-p0-start-controls",
+          "headSha": "355fa95df3bb59e9b59cba8ad6bec8db44a6eddc",
+          "base": "fix/3600-p0-taskbar-hover-dwell",
+          "baseSha": "0b0584f8aa285cd6f000ee1614ed81cc0aeac20b",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 33,
+          "head": "fix/3600-p0-taskbar-hover-dwell",
+          "headSha": "0b0584f8aa285cd6f000ee1614ed81cc0aeac20b",
+          "base": "feat/3600-tray-icon-studio",
+          "baseSha": "c06d45f8c8650fc2170da606d01caba76bdc6dc3",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 32,
+          "head": "feat/3600-tray-icon-studio",
+          "headSha": "c06d45f8c8650fc2170da606d01caba76bdc6dc3",
+          "base": "feat/3600-shell-preview-cursor-polish",
+          "baseSha": "cef65c0863ad6a369f4ce92d9217d1df9b8edf9d",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 30,
+          "head": "feat/3600-sdk2-feed-host-validation",
+          "headSha": "c1a266b71d271dc3f3de107c9c6708526598d259",
+          "base": "feat/3600-sdk2-return-events",
+          "baseSha": "f97a1529dd8b6667785d7ce719eaaab7121061a4",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 29,
+          "head": "feat/3600-sdk2-return-events",
+          "headSha": "f97a1529dd8b6667785d7ce719eaaab7121061a4",
+          "base": "feat/3600-sdk2-host-events",
+          "baseSha": "7f713f777d4b7005eb99974cb31af6429160bb0c",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 28,
+          "head": "feat/3600-sdk2-host-events",
+          "headSha": "7f713f777d4b7005eb99974cb31af6429160bb0c",
+          "base": "feat/3600-sdk2-async-ipc",
+          "baseSha": "690bc626552fa7b513b6890a64f6297306679280",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 27,
+          "head": "feat/3600-sdk2-async-ipc",
+          "headSha": "690bc626552fa7b513b6890a64f6297306679280",
+          "base": "feat/3600-sdk2-async-lifecycle",
+          "baseSha": "79f5b14aad69560922137957686358ff127f6c69",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 26,
+          "head": "feat/3600-sdk2-async-lifecycle",
+          "headSha": "79f5b14aad69560922137957686358ff127f6c69",
+          "base": "test/3600-sdk2-worker-vm",
+          "baseSha": "08c25d40dfc57097815b760c43bf5f9ac4d72ddf",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 23,
+          "head": "fix/rc3-user-acceptance",
+          "headSha": "f4b62613f167a3f46315ca9dd25689f108dfa01c",
+          "base": "release/3.0.0.3200-rc2-r2",
+          "baseSha": "bfa58869cfd501d1f224fca361361984eee08c9f",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 22,
+          "head": "chore/spectrum-r5-asset-consolidation",
+          "headSha": "2e47dbdbfa82fe1ed072d25542c643d420039c85",
+          "base": "main",
+          "baseSha": "76615c1f2661816f1645f65e87ed6223d0dcdbeb",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 21,
+          "head": "ci/crawler-pass23-exact-host-r81",
+          "headSha": "bea52a8ba9c124df6299dbbd76ffd89f4805ed81",
+          "base": "integration/opsis-unified-source-r27",
+          "baseSha": "cae751ab4b21d69996bbacd11bed9a3ae715b3ec",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 20,
+          "head": "integration/opsis-unified-source-r27",
+          "headSha": "cae751ab4b21d69996bbacd11bed9a3ae715b3ec",
+          "base": "ci/rc-validation-base",
+          "baseSha": "727d9164da360be95e0cbdc026050e6194dc1431",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 19,
+          "head": "fix/r28-winforms-radio-appearance-crawler-gate",
+          "headSha": "69defc1d500a547124e7edda2e727b605e3cbbb7",
+          "base": "integration/opsis-unified-source-r27",
+          "baseSha": "52957098e63badf7ea872bbb79d2587f45c1739e",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 18,
+          "head": "integration/opsis-unified-source-r27",
+          "headSha": "cae751ab4b21d69996bbacd11bed9a3ae715b3ec",
+          "base": "main",
+          "baseSha": "76615c1f2661816f1645f65e87ed6223d0dcdbeb",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 17,
+          "head": "feat/3.0-wallpaper-webm-output",
+          "headSha": "4aba6194c09eaeadaf90487d49847339d3b54ec4",
+          "base": "feat/3.0.0.3200-integration",
+          "baseSha": "cf906d7840a37af3f1dcaa8977ccaa7a4f3278c3",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 16,
+          "head": "feat/p0-p1-unified-capability-switcher",
+          "headSha": "96bd979a03b736c8d879add9e8af888295196e2f",
+          "base": "test/3.0.0.3200-rc-vm-audit",
+          "baseSha": "ec979ce91131ec84501046878d27d685a75dde4b",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 15,
+          "head": "test/3.0.0.3200-rc-vm-audit",
+          "headSha": "ec979ce91131ec84501046878d27d685a75dde4b",
+          "base": "feat/p2-win11-square-start-presets",
+          "baseSha": "2a1fb13a9606ad7f52387c6ddc8417f7f10a7c13",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 14,
+          "head": "feat/p2-win11-square-start-presets",
+          "headSha": "2a1fb13a9606ad7f52387c6ddc8417f7f10a7c13",
+          "base": "feat/p1-start-button-gallery",
+          "baseSha": "3f31f82376917b46a66c6e3782d6181d602df7c2",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 13,
+          "head": "feat/p1-start-button-gallery",
+          "headSha": "3f31f82376917b46a66c6e3782d6181d602df7c2",
+          "base": "feat/3.0.0.3200-integration",
+          "baseSha": "cf906d7840a37af3f1dcaa8977ccaa7a4f3278c3",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 12,
+          "head": "feat/athens-weather-europe-addon-split",
+          "headSha": "c55e405ce30b2dbed6a0f51ead42ef0f04f2813c",
+          "base": "feat/3.0.0.3200-integration",
+          "baseSha": "cf906d7840a37af3f1dcaa8977ccaa7a4f3278c3",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 11,
+          "head": "feat/p0-crawler-28-bridge-20261124",
+          "headSha": "9fa970b8a2f046fa6b8dcddc6acfa7ca62bd4f69",
+          "base": "release/2.8.0.2510",
+          "baseSha": "6f8b5da31a5951d9dd467d6ef1250c52f8e8176f",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 10,
+          "head": "feat/3.0.0.3200-integration",
+          "headSha": "25f90e7219743b80ee852a3ced9e1054b06f1c7f",
+          "base": "feat/p3-p5-unified-experience",
+          "baseSha": "98f055026d37cff4b801e33e2b0b99b9d81076e4",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 9,
+          "head": "feat/p3-p5-unified-experience",
+          "headSha": "98f055026d37cff4b801e33e2b0b99b9d81076e4",
+          "base": "feat/unified-mod-core-update-guard",
+          "baseSha": "d9dea2318e96dba231b95d4a5aefa196a502e7ef",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 8,
+          "head": "feat/weather-wallpaper-25d-3d",
+          "headSha": "e883bf6ea3f53c37bfccb76a6b152d0f25ca8c23",
+          "base": "feat/p1-shell-customization-2.8.0.2510",
+          "baseSha": "92f87bc148321d5316ffdbeec49ab8e09ce21a24",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 7,
+          "head": "feat/p1-shell-customization-2.8.0.2510",
+          "headSha": "92f87bc148321d5316ffdbeec49ab8e09ce21a24",
+          "base": "feat/p0-from-2.8.0.2510",
+          "baseSha": "a38631f50fddf25945faf781773a8a1e7adf81a1",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 6,
+          "head": "feat/p0-from-2.8.0.2510",
+          "headSha": "a38631f50fddf25945faf781773a8a1e7adf81a1",
+          "base": "release/2.8.0.2510",
+          "baseSha": "6f8b5da31a5951d9dd467d6ef1250c52f8e8176f",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 5,
+          "head": "fix/weather-overlay-white-text",
+          "headSha": "869b752efc67d4c94b0d32a0651d1ef499e3c142",
+          "base": "main",
+          "baseSha": "bc56d152f290876606e4f9c186a1f073bb255423",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 4,
+          "head": "review/wallpapers-100-addon-r19-handoff-20261124",
+          "headSha": "3b59a2dd7baa49aa7e5ad3a9a9f70ea1a194445e",
+          "base": "main",
+          "baseSha": "bc56d152f290876606e4f9c186a1f073bb255423",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        },
+        {
+          "number": 3,
+          "head": "integration/p1-crawler-opsis-widgets",
+          "headSha": "182a62a05b20a39cbdcf989c34963578ec9fcc92",
+          "base": "main",
+          "baseSha": "bc56d152f290876606e4f9c186a1f073bb255423",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/Opsis.UI-public",
+      "branches": [
+        {
+          "name": "candidate/ui-0.6.1",
+          "sha": "f4f65a03d09f7dbe7b281b54b4ca30fdb1fc1a76",
+          "protected": false
+        },
+        {
+          "name": "candidate/ui-0.7.0",
+          "sha": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+          "protected": false
+        },
+        {
+          "name": "candidate/wpf-0.6.1-net11",
+          "sha": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+          "protected": false
+        },
+        {
+          "name": "cert/ui061-public-net10",
+          "sha": "9f8920184b13b90443492e09f6186b973d0c5121",
+          "protected": false
+        },
+        {
+          "name": "chatgpt/cinematic-code-first-r135",
+          "sha": "7cf99ea27dfb9a7571eb1fd05a124973deaaf70d",
+          "protected": false
+        },
+        {
+          "name": "chatgpt/ui070-version-parity",
+          "sha": "489f33db36cee8ad1daf14a1fb28e5b53068011e",
+          "protected": false
+        },
+        {
+          "name": "delivery/ui-0.7.0",
+          "sha": "55271412f29883642949f5391263da029aaf33c5",
+          "protected": false
+        },
+        {
+          "name": "evidence/ui061-main-841bd9a",
+          "sha": "96727521eaa6a441decd561ab895bd7f11a674d4",
+          "protected": false
+        },
+        {
+          "name": "evidence/wpf061-frozen-c5f73a7",
+          "sha": "96554f2960b6b2797e54d164cde9c5f9e732dcd2",
+          "protected": false
+        },
+        {
+          "name": "feat/cinematic-claude-r134",
+          "sha": "73c7a859871ba30206e299203a71f291ab3aa3b4",
+          "protected": false
+        },
+        {
+          "name": "feat/ui-nonvisual-sync01",
+          "sha": "5f39edc40197aab3bc5395655258950c8519f4cc",
+          "protected": false
+        },
+        {
+          "name": "gate/crawler-0.31.0-host",
+          "sha": "343ed5f747815103a70a6968d88a1017115cb29e",
+          "protected": false
+        },
+        {
+          "name": "integration/ecosystem-current-3600",
+          "sha": "899589ee870e2b447c73f69caf66c74d0365045d",
+          "protected": false
+        },
+        {
+          "name": "integration/r3-glass-composition",
+          "sha": "f281e9775a1251984ccb18b79e7b8ab95a4a6a42",
+          "protected": false
+        },
+        {
+          "name": "integration/r3-one-public-ui",
+          "sha": "0d8b077a347b5f3ef2e53f4a1c97de925e229646",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "ec1377dd58874c9fd7746adc90274d555b3c5e42",
+          "protected": false
+        },
+        {
+          "name": "release/ui061-runtime-closure",
+          "sha": "7d0270353006074fc40ceff6fa4d86cb75dcfe5d",
+          "protected": false
+        },
+        {
+          "name": "release/0.6.1-net11",
+          "sha": "7b25416765c8d87bea95443eb7d9318e6c91f90c",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 2,
+          "head": "release/ui061-runtime-closure",
+          "headSha": "7d0270353006074fc40ceff6fa4d86cb75dcfe5d",
+          "base": "main",
+          "baseSha": "0d81bddd879be8eb7d584ad0bec5cd4b4ee62113",
+          "draft": false,
+          "headRepository": "gs-applabs/Opsis.UI-public"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "branches": [
+        {
+          "name": "build/opsis-2.4.2-review-installer",
+          "sha": "56e2087410aa332a2867f088141056c613be484d",
+          "protected": false
+        },
+        {
+          "name": "chatgpt/r4-collage-visual-closure",
+          "sha": "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
+          "protected": false
+        },
+        {
+          "name": "chatgpt/r4-visual-closure",
+          "sha": "e8f2e6b492360948302102b005f5ddb459a3b354",
+          "protected": false
+        },
+        {
+          "name": "claude/full-audit",
+          "sha": "b07095267ab7ffa2558d3a2667e2349fa28d02d5",
+          "protected": false
+        },
+        {
+          "name": "claude/hardening",
+          "sha": "72320d1a9ac26a6eba304a4ed57c54a3618585b5",
+          "protected": false
+        },
+        {
+          "name": "codex/flyout-test-download",
+          "sha": "9bdc7c60183e6ca3b8a536f07e99a96ebe15612b",
+          "protected": false
+        },
+        {
+          "name": "codex/media-installer-qa",
+          "sha": "22f9fb00006c96a13e1f69df8d90e6b180c61a1d",
+          "protected": false
+        },
+        {
+          "name": "codex/opsis-media-flyout",
+          "sha": "9fbf5284640c5f2da15c34c11c3fac86c63f58d5",
+          "protected": false
+        },
+        {
+          "name": "codex/3750-smtc-owner",
+          "sha": "1cf7bc35216b8be5fcdc07eaa2217e47a5965b25",
+          "protected": false
+        },
+        {
+          "name": "feat/collage-advanced",
+          "sha": "c29259e2fdd0bce3400b7a7033fe813ea99cf17c",
+          "protected": false
+        },
+        {
+          "name": "feat/collage-advanced-a2",
+          "sha": "ff662f4ac07ad516b0235bfa73aa6fbc49d65eff",
+          "protected": false
+        },
+        {
+          "name": "feat/collage-studio-1",
+          "sha": "7ce9fec19bf650e1e12a5c1bf2aacf81cc97e829",
+          "protected": false
+        },
+        {
+          "name": "feat/collage-studio-3",
+          "sha": "38c85d4e5c698c69e772bf003b3d64bcc3256a63",
+          "protected": false
+        },
+        {
+          "name": "feat/collage-studio-4",
+          "sha": "ec39a0b9e8bdfbd861f733eeebc8436ab484b08d",
+          "protected": false
+        },
+        {
+          "name": "feat/collage-studio-5",
+          "sha": "e0a3716ab2431cffd52373026452f5348c431f7f",
+          "protected": false
+        },
+        {
+          "name": "feat/free-curve-ui",
+          "sha": "cd2d31c5df8094222cad2331a3fb051d7e76afde",
+          "protected": false
+        },
+        {
+          "name": "feat/p0-electron45-candidate",
+          "sha": "a5158a6ef75507a74ffb0983fcc2e742eda4ea2c",
+          "protected": false
+        },
+        {
+          "name": "feat/pending-batch",
+          "sha": "51ef97f805da4567eb1a06d0902c0681e322fc5a",
+          "protected": false
+        },
+        {
+          "name": "feat/photo-tools-fxsound-coexistence",
+          "sha": "360ac64c3032d68934526da4e6c12f39e92459ae",
+          "protected": false
+        },
+        {
+          "name": "feat/playlist-i18n-on-r16",
+          "sha": "9309a690c4fc68b3f6408e6a2b037f14956409c1",
+          "protected": false
+        },
+        {
+          "name": "feat/r14-p1-unified-playback",
+          "sha": "35d09ffe5f9253a5021183d3af782a195c6673e9",
+          "protected": false
+        },
+        {
+          "name": "feat/r15-8-photo-document-safety",
+          "sha": "b131b535fc8db49f41231be6bd8188b7be17d939",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-2-dependency-security",
+          "sha": "bcecb884bbe0d45b508bbc9e428447284bf153e7",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-9-security-refresh",
+          "sha": "dc1332ce45af4e28a20ffae9cd6772ff87f5daf8",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-10-gallery-organization",
+          "sha": "ffcf7d6d40edfb8ea8cdfc3a68ac0ff5f76381b2",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-11-gallery-keyboard-recipe-restart",
+          "sha": "390ce08c432989a5afd8601f8ade48052b61df12",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-12-photo-batch",
+          "sha": "6a6c4fa410bc8d12e71d5d46f236a78f254a00f2",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-13-thumbnail-batch-lifecycle",
+          "sha": "1adb88c45c1644301d1da9277baf7a458c99b4bd",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-14-gallery-batch-report",
+          "sha": "166e22bf3e2af4e9d3cc46a8f969f9031bb2bbdd",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-15-photo-formats-budget",
+          "sha": "14f57c6c3c476a3b64f437ad852e9b65c2c1cc92",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-16-photo-cache-navigation",
+          "sha": "c477f91ebb41baddb2dcb66d489f53794aade89a",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-17-gallery-ratings",
+          "sha": "b7eb08396d0a4d25d40f27c666a8204c468c5628",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-18-photo-compare-final-progress",
+          "sha": "315b66d2af7289c8e827d6bf34ce59087caedc09",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-19-persistent-photo-ratings",
+          "sha": "ffea2ed2af26c1aeb8054f005e260394e27185c4",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-20-upstream-perspective",
+          "sha": "6b8d77973111740a7d2d01123f416fd9bf879959",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-21-red-eye-reuse",
+          "sha": "e4d2322c700e0d89c6ae269aaf632ab2d090968b",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-22-guarded-slideshow",
+          "sha": "480f7198aa9834d4ff6f522fe12be6dcee926e11",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-23-text-watermark",
+          "sha": "bd51de8953a192c1ffb3e824a4b806e3dde1401c",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-24-spot-retouch",
+          "sha": "6a6b429d3f6c1fc518fafb2c351899546c583564",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-25-radial-masks",
+          "sha": "2e49e589adeb2a61c4318afd50e185d7316e4484",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-26-numbered-copies",
+          "sha": "ee1f1fba78d9139aeffa0879a3007a318a90f197",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-27-photo-pdf",
+          "sha": "5af50a992ea9958f36425fed18996e4cecece4bd",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-28-pdf-gate-repair",
+          "sha": "4d11814946e94be2772f83d91c65708b9f8651b3",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-29-pdf-layout-presets",
+          "sha": "8fb6ddbe689d3de9254ba3032b0d11f63aa33153",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-30-tiff-import",
+          "sha": "6360a1bf85ebb66ad27036fc689a1a87947580e1",
+          "protected": false
+        },
+        {
+          "name": "feat/r16-31-tiff-gallery-batch",
+          "sha": "dd4b46c43acbaed0e6f4c01c137bbd4a3277f7f1",
+          "protected": false
+        },
+        {
+          "name": "feat/resume-and-i18n",
+          "sha": "69e7fccd13f00b1886251172f4cb2112f9150551",
+          "protected": false
+        },
+        {
+          "name": "feat/rolling08-playback-workflows",
+          "sha": "7f9938de53f5cacc766dfa4f8cad20900810030e",
+          "protected": false
+        },
+        {
+          "name": "feat/taskbar-coexistence",
+          "sha": "5d502b84fa72c6f5000d8340bee112742738cd06",
+          "protected": false
+        },
+        {
+          "name": "feat/ui-labels-i18n",
+          "sha": "5324fc422729fa6130f5bcacd92f205eaf3e9286",
+          "protected": false
+        },
+        {
+          "name": "feat/videoplayer-i18n",
+          "sha": "d696a70a00d3af19310ec832794c65cdc356a7e0",
+          "protected": false
+        },
+        {
+          "name": "fix/a3-minimatch-security",
+          "sha": "92c935e988a578bbaaffdb154d67305ee7a68c6b",
+          "protected": false
+        },
+        {
+          "name": "fix/collage-dependency-resolution-dec05",
+          "sha": "769ab84bfb7a23dc35f8e30e1e308a9a3f19c25f",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "dbfbe9103eb898405f7c31a20d685edd6b1ae22d",
+          "protected": false
+        },
+        {
+          "name": "fix/opsis-3600-bridge-detection",
+          "sha": "523f45c88638a0cd23a8ac260cde460b32de2360",
+          "protected": false
+        },
+        {
+          "name": "fix/r5-installer-current-logo",
+          "sha": "716649c833d109741273b732145e925d4225dc18",
+          "protected": false
+        },
+        {
+          "name": "fix/rolling07-creative-locale-gate",
+          "sha": "b02dc907d54ec61bb172a7275854ef98995101c5",
+          "protected": false
+        },
+        {
+          "name": "fix/seek-bar-width",
+          "sha": "ab9be62e06ac8361e6f5a5ccd2759ac1de83a57b",
+          "protected": false
+        },
+        {
+          "name": "fix/ui-audit",
+          "sha": "d68def33ac1bb696176f2f999367ef5f6b340bac",
+          "protected": false
+        },
+        {
+          "name": "installer-app-logo-v2",
+          "sha": "bb97d69dfbf9b8062a5862ccfe529a6383838595",
+          "protected": false
+        },
+        {
+          "name": "integration/collage-advanced-a3",
+          "sha": "0ccefcd6811504efebdb62c6c95c60ed5da246ae",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-3600-media-r12-bridge",
+          "sha": "dbc2abb84833228e3c15baa0b3513342a8f4f262",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-ui6-design-tokens",
+          "sha": "679a8f776082b0bef5be67501d445cfa031512f7",
+          "protected": false
+        },
+        {
+          "name": "maintenance/media-suite-storage",
+          "sha": "1003d26ddf62170df64979ca9ddc6c691c777200",
+          "protected": false
+        },
+        {
+          "name": "master",
+          "sha": "4d0ef3233e3dd13d379835fbe7ee3424c3bdb875",
+          "protected": false
+        },
+        {
+          "name": "release/3.0.0-frozen",
+          "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+          "protected": false
+        },
+        {
+          "name": "release/3.0.0-rc.1-original",
+          "sha": "7d5e1c18ffc4e0b9b64279b8e73c4fc8a59c21de",
+          "protected": false
+        },
+        {
+          "name": "release/3.0.0-rc.1",
+          "sha": "51b9da101ef55d95d3f2085e50c1b5eb900a7a15",
+          "protected": false
+        },
+        {
+          "name": "test/r16-9-merge",
+          "sha": "cbd42456878bded1a8c5792673532ca331a40830",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 51,
+          "head": "codex/media-installer-qa",
+          "headSha": "22f9fb00006c96a13e1f69df8d90e6b180c61a1d",
+          "base": "master",
+          "baseSha": "89b717245ac00768e2c3f6a05b9cfc10d16ca6d5",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 47,
+          "head": "feat/free-curve-ui",
+          "headSha": "cd2d31c5df8094222cad2331a3fb051d7e76afde",
+          "base": "fix/ui-audit",
+          "baseSha": "417369410a93557a25830676b867624d136c7d73",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 45,
+          "head": "integration/collage-advanced-a3",
+          "headSha": "0ccefcd6811504efebdb62c6c95c60ed5da246ae",
+          "base": "master",
+          "baseSha": "074d875e5e4c5eac7ea314c6b113e0191086513c",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 44,
+          "head": "feat/collage-advanced-a2",
+          "headSha": "ff662f4ac07ad516b0235bfa73aa6fbc49d65eff",
+          "base": "feat/collage-advanced",
+          "baseSha": "c29259e2fdd0bce3400b7a7033fe813ea99cf17c",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 43,
+          "head": "feat/collage-advanced",
+          "headSha": "c29259e2fdd0bce3400b7a7033fe813ea99cf17c",
+          "base": "feat/collage-studio-5",
+          "baseSha": "e0a3716ab2431cffd52373026452f5348c431f7f",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 42,
+          "head": "feat/collage-studio-5",
+          "headSha": "e0a3716ab2431cffd52373026452f5348c431f7f",
+          "base": "feat/pending-batch",
+          "baseSha": "51ef97f805da4567eb1a06d0902c0681e322fc5a",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 41,
+          "head": "feat/collage-studio-4",
+          "headSha": "ec39a0b9e8bdfbd861f733eeebc8436ab484b08d",
+          "base": "feat/collage-studio-3",
+          "baseSha": "38c85d4e5c698c69e772bf003b3d64bcc3256a63",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 40,
+          "head": "fix/collage-dependency-resolution-dec05",
+          "headSha": "769ab84bfb7a23dc35f8e30e1e308a9a3f19c25f",
+          "base": "feat/collage-studio-3",
+          "baseSha": "38c85d4e5c698c69e772bf003b3d64bcc3256a63",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 39,
+          "head": "feat/collage-studio-3",
+          "headSha": "38c85d4e5c698c69e772bf003b3d64bcc3256a63",
+          "base": "feat/collage-studio-1",
+          "baseSha": "7ce9fec19bf650e1e12a5c1bf2aacf81cc97e829",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 38,
+          "head": "feat/collage-studio-1",
+          "headSha": "7ce9fec19bf650e1e12a5c1bf2aacf81cc97e829",
+          "base": "feat/pending-batch",
+          "baseSha": "51ef97f805da4567eb1a06d0902c0681e322fc5a",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 37,
+          "head": "feat/pending-batch",
+          "headSha": "51ef97f805da4567eb1a06d0902c0681e322fc5a",
+          "base": "feat/videoplayer-i18n",
+          "baseSha": "d696a70a00d3af19310ec832794c65cdc356a7e0",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 36,
+          "head": "feat/videoplayer-i18n",
+          "headSha": "d696a70a00d3af19310ec832794c65cdc356a7e0",
+          "base": "feat/resume-and-i18n",
+          "baseSha": "69e7fccd13f00b1886251172f4cb2112f9150551",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 35,
+          "head": "feat/resume-and-i18n",
+          "headSha": "69e7fccd13f00b1886251172f4cb2112f9150551",
+          "base": "fix/seek-bar-width",
+          "baseSha": "ab9be62e06ac8361e6f5a5ccd2759ac1de83a57b",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 34,
+          "head": "fix/seek-bar-width",
+          "headSha": "ab9be62e06ac8361e6f5a5ccd2759ac1de83a57b",
+          "base": "feat/ui-labels-i18n",
+          "baseSha": "5324fc422729fa6130f5bcacd92f205eaf3e9286",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 33,
+          "head": "feat/ui-labels-i18n",
+          "headSha": "5324fc422729fa6130f5bcacd92f205eaf3e9286",
+          "base": "feat/playlist-i18n-on-r16",
+          "baseSha": "9309a690c4fc68b3f6408e6a2b037f14956409c1",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 32,
+          "head": "feat/playlist-i18n-on-r16",
+          "headSha": "9309a690c4fc68b3f6408e6a2b037f14956409c1",
+          "base": "feat/r16-31-tiff-gallery-batch",
+          "baseSha": "dd4b46c43acbaed0e6f4c01c137bbd4a3277f7f1",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 31,
+          "head": "feat/r16-31-tiff-gallery-batch",
+          "headSha": "dd4b46c43acbaed0e6f4c01c137bbd4a3277f7f1",
+          "base": "feat/r16-30-tiff-import",
+          "baseSha": "6360a1bf85ebb66ad27036fc689a1a87947580e1",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 30,
+          "head": "feat/r16-30-tiff-import",
+          "headSha": "6360a1bf85ebb66ad27036fc689a1a87947580e1",
+          "base": "feat/r16-29-pdf-layout-presets",
+          "baseSha": "8fb6ddbe689d3de9254ba3032b0d11f63aa33153",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 29,
+          "head": "feat/r16-29-pdf-layout-presets",
+          "headSha": "8fb6ddbe689d3de9254ba3032b0d11f63aa33153",
+          "base": "feat/r16-28-pdf-gate-repair",
+          "baseSha": "4d11814946e94be2772f83d91c65708b9f8651b3",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 28,
+          "head": "feat/r16-28-pdf-gate-repair",
+          "headSha": "4d11814946e94be2772f83d91c65708b9f8651b3",
+          "base": "feat/r16-27-photo-pdf",
+          "baseSha": "5af50a992ea9958f36425fed18996e4cecece4bd",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 27,
+          "head": "feat/r16-27-photo-pdf",
+          "headSha": "5af50a992ea9958f36425fed18996e4cecece4bd",
+          "base": "feat/r16-26-numbered-copies",
+          "baseSha": "ee1f1fba78d9139aeffa0879a3007a318a90f197",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 26,
+          "head": "feat/r16-26-numbered-copies",
+          "headSha": "ee1f1fba78d9139aeffa0879a3007a318a90f197",
+          "base": "feat/r16-25-radial-masks",
+          "baseSha": "2e49e589adeb2a61c4318afd50e185d7316e4484",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 25,
+          "head": "feat/r16-25-radial-masks",
+          "headSha": "2e49e589adeb2a61c4318afd50e185d7316e4484",
+          "base": "feat/r16-24-spot-retouch",
+          "baseSha": "6a6b429d3f6c1fc518fafb2c351899546c583564",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 24,
+          "head": "feat/r16-24-spot-retouch",
+          "headSha": "6a6b429d3f6c1fc518fafb2c351899546c583564",
+          "base": "feat/r16-23-text-watermark",
+          "baseSha": "bd51de8953a192c1ffb3e824a4b806e3dde1401c",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 23,
+          "head": "feat/r16-23-text-watermark",
+          "headSha": "bd51de8953a192c1ffb3e824a4b806e3dde1401c",
+          "base": "feat/r16-22-guarded-slideshow",
+          "baseSha": "480f7198aa9834d4ff6f522fe12be6dcee926e11",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 22,
+          "head": "feat/r16-22-guarded-slideshow",
+          "headSha": "480f7198aa9834d4ff6f522fe12be6dcee926e11",
+          "base": "feat/r16-21-red-eye-reuse",
+          "baseSha": "e4d2322c700e0d89c6ae269aaf632ab2d090968b",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 21,
+          "head": "feat/r16-21-red-eye-reuse",
+          "headSha": "e4d2322c700e0d89c6ae269aaf632ab2d090968b",
+          "base": "feat/r16-20-upstream-perspective",
+          "baseSha": "6b8d77973111740a7d2d01123f416fd9bf879959",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 20,
+          "head": "feat/r16-20-upstream-perspective",
+          "headSha": "6b8d77973111740a7d2d01123f416fd9bf879959",
+          "base": "feat/r16-19-persistent-photo-ratings",
+          "baseSha": "ffea2ed2af26c1aeb8054f005e260394e27185c4",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 19,
+          "head": "feat/r16-19-persistent-photo-ratings",
+          "headSha": "ffea2ed2af26c1aeb8054f005e260394e27185c4",
+          "base": "feat/r16-18-photo-compare-final-progress",
+          "baseSha": "315b66d2af7289c8e827d6bf34ce59087caedc09",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 18,
+          "head": "feat/r16-18-photo-compare-final-progress",
+          "headSha": "315b66d2af7289c8e827d6bf34ce59087caedc09",
+          "base": "feat/r16-17-gallery-ratings",
+          "baseSha": "b7eb08396d0a4d25d40f27c666a8204c468c5628",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 17,
+          "head": "feat/r16-17-gallery-ratings",
+          "headSha": "b7eb08396d0a4d25d40f27c666a8204c468c5628",
+          "base": "feat/r16-16-photo-cache-navigation",
+          "baseSha": "c477f91ebb41baddb2dcb66d489f53794aade89a",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 16,
+          "head": "feat/r16-16-photo-cache-navigation",
+          "headSha": "c477f91ebb41baddb2dcb66d489f53794aade89a",
+          "base": "feat/r16-15-photo-formats-budget",
+          "baseSha": "14f57c6c3c476a3b64f437ad852e9b65c2c1cc92",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 15,
+          "head": "feat/r16-15-photo-formats-budget",
+          "headSha": "14f57c6c3c476a3b64f437ad852e9b65c2c1cc92",
+          "base": "feat/r16-14-gallery-batch-report",
+          "baseSha": "166e22bf3e2af4e9d3cc46a8f969f9031bb2bbdd",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 14,
+          "head": "feat/r16-14-gallery-batch-report",
+          "headSha": "166e22bf3e2af4e9d3cc46a8f969f9031bb2bbdd",
+          "base": "feat/r16-13-thumbnail-batch-lifecycle",
+          "baseSha": "1adb88c45c1644301d1da9277baf7a458c99b4bd",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 13,
+          "head": "feat/r16-13-thumbnail-batch-lifecycle",
+          "headSha": "1adb88c45c1644301d1da9277baf7a458c99b4bd",
+          "base": "feat/r16-12-photo-batch",
+          "baseSha": "6a6c4fa410bc8d12e71d5d46f236a78f254a00f2",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 12,
+          "head": "feat/r16-12-photo-batch",
+          "headSha": "6a6c4fa410bc8d12e71d5d46f236a78f254a00f2",
+          "base": "feat/r16-11-gallery-keyboard-recipe-restart",
+          "baseSha": "390ce08c432989a5afd8601f8ade48052b61df12",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 11,
+          "head": "feat/r16-11-gallery-keyboard-recipe-restart",
+          "headSha": "390ce08c432989a5afd8601f8ade48052b61df12",
+          "base": "feat/r16-10-gallery-organization",
+          "baseSha": "ffcf7d6d40edfb8ea8cdfc3a68ac0ff5f76381b2",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 10,
+          "head": "feat/r16-10-gallery-organization",
+          "headSha": "ffcf7d6d40edfb8ea8cdfc3a68ac0ff5f76381b2",
+          "base": "feat/r16-9-security-refresh",
+          "baseSha": "dc1332ce45af4e28a20ffae9cd6772ff87f5daf8",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 9,
+          "head": "feat/r16-9-security-refresh",
+          "headSha": "dc1332ce45af4e28a20ffae9cd6772ff87f5daf8",
+          "base": "feat/r16-2-dependency-security",
+          "baseSha": "bcecb884bbe0d45b508bbc9e428447284bf153e7",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 8,
+          "head": "feat/r16-2-dependency-security",
+          "headSha": "bcecb884bbe0d45b508bbc9e428447284bf153e7",
+          "base": "feat/r15-8-photo-document-safety",
+          "baseSha": "b131b535fc8db49f41231be6bd8188b7be17d939",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 6,
+          "head": "feat/r14-p1-unified-playback",
+          "headSha": "35d09ffe5f9253a5021183d3af782a195c6673e9",
+          "base": "feat/photo-tools-fxsound-coexistence",
+          "baseSha": "98d4a10b03fcb8fc6d5ab5625b2852fd8236dc90",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 5,
+          "head": "integration/opsis-3600-media-r12-bridge",
+          "headSha": "dbc2abb84833228e3c15baa0b3513342a8f4f262",
+          "base": "feat/photo-tools-fxsound-coexistence",
+          "baseSha": "9a1cb1eb70941d7cfb521bbec2cea352da8644ca",
+          "draft": false,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 4,
+          "head": "maintenance/media-suite-storage",
+          "headSha": "1003d26ddf62170df64979ca9ddc6c691c777200",
+          "base": "feat/photo-tools-fxsound-coexistence",
+          "baseSha": "203fa1257afd38a0b4e1a90870d2ebb5aea1455a",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 3,
+          "head": "feat/photo-tools-fxsound-coexistence",
+          "headSha": "360ac64c3032d68934526da4e6c12f39e92459ae",
+          "base": "master",
+          "baseSha": "4d0ef3233e3dd13d379835fbe7ee3424c3bdb875",
+          "draft": false,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        },
+        {
+          "number": 1,
+          "head": "codex/opsis-media-flyout",
+          "headSha": "9fbf5284640c5f2da15c34c11c3fac86c63f58d5",
+          "base": "master",
+          "baseSha": "630aa368069cd2a06d33f9fea1bc9777037668e8",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisMediaSuite"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/Kombos",
+      "branches": [
+        {
+          "name": "claude/r4-kombos",
+          "sha": "05e6616daea85bf5dda17f63528f13e5f9b4c4a3",
+          "protected": false
+        },
+        {
+          "name": "claude/security-hardening",
+          "sha": "79b842381198229c1d431d33b4d3ba9be503b5ad",
+          "protected": false
+        },
+        {
+          "name": "claude/uninstall-autostart",
+          "sha": "5233c600d9d8d8aa0037dfa3cda0be416ad9ace0",
+          "protected": false
+        },
+        {
+          "name": "codex/installer-integrity-qa",
+          "sha": "9dc4392b6a17d9aee37e41d9b833ce48fcdcfe51",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "5e3fa6a92e92d9fb394e08d451f2f64b466c19ab",
+          "protected": false
+        },
+        {
+          "name": "fix/r3-wpf061-test-host",
+          "sha": "3d7050baa0546f68e3b31c1ad50c5388dec7a1b0",
+          "protected": false
+        },
+        {
+          "name": "installer-app-logo-v2",
+          "sha": "0cf5d739379854f1dc5073d3a8b258908f8dc273",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-wpf061-net11",
+          "sha": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+          "protected": false
+        },
+        {
+          "name": "master",
+          "sha": "9b0db2a2a4ad6124ee47e43a727e8484725568c0",
+          "protected": false
+        },
+        {
+          "name": "net11",
+          "sha": "c4905d8a6133b6f34a730fdc8091637713fc9144",
+          "protected": false
+        },
+        {
+          "name": "opsis-detect-exe-only",
+          "sha": "5fe166db0ff017e478f9ec633513f019d25ac502",
+          "protected": false
+        },
+        {
+          "name": "opsis-intro",
+          "sha": "149346d2315e3b347caa2a3d6ae5a1e59f1e90ef",
+          "protected": false
+        },
+        {
+          "name": "release/4.9.9",
+          "sha": "489d4433b6ebdc9025eea8638aad02cea2d8c83d",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 8,
+          "head": "claude/uninstall-autostart",
+          "headSha": "5233c600d9d8d8aa0037dfa3cda0be416ad9ace0",
+          "base": "master",
+          "baseSha": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+          "draft": false,
+          "headRepository": "gs-applabs/Kombos"
+        },
+        {
+          "number": 5,
+          "head": "codex/installer-integrity-qa",
+          "headSha": "9dc4392b6a17d9aee37e41d9b833ce48fcdcfe51",
+          "base": "master",
+          "baseSha": "4d703357ee2d1333ed7d147575bb89cc5c102257",
+          "draft": true,
+          "headRepository": "gs-applabs/Kombos"
+        },
+        {
+          "number": 3,
+          "head": "opsis-intro",
+          "headSha": "149346d2315e3b347caa2a3d6ae5a1e59f1e90ef",
+          "base": "master",
+          "baseSha": "67b5ffb64adbacdbcbe58561517a666bc041aa0e",
+          "draft": false,
+          "headRepository": "gs-applabs/Kombos"
+        },
+        {
+          "number": 2,
+          "head": "opsis-detect-exe-only",
+          "headSha": "5fe166db0ff017e478f9ec633513f019d25ac502",
+          "base": "net11",
+          "baseSha": "c4905d8a6133b6f34a730fdc8091637713fc9144",
+          "draft": false,
+          "headRepository": "gs-applabs/Kombos"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "branches": [
+        {
+          "name": "archive/certified-pass42",
+          "sha": "5f98bfdb6e9ae7e790fa49c7d5dab92a890265f8",
+          "protected": false
+        },
+        {
+          "name": "archive/consolidated-pass47",
+          "sha": "a3333c2b3b37feeed79e20697cc3ff6c85903332",
+          "protected": false
+        },
+        {
+          "name": "archive/crawler-workspace-20261129",
+          "sha": "09844b0be8eff13f126c5d545c3702b2e8c1e2fb",
+          "protected": false
+        },
+        {
+          "name": "backup/031-giga2-20261130",
+          "sha": "4f9f36fc5734cad2be99608e8c56ae42aa8a658b",
+          "protected": false
+        },
+        {
+          "name": "cert/031-giga1-410ebba",
+          "sha": "176a7e5a174c72ab4d56bcbd5b9c1613d79fefa1",
+          "protected": false
+        },
+        {
+          "name": "ci-breaking-metrics",
+          "sha": "d0b5fce30d71f0eca262402924f93fefe9967f11",
+          "protected": false
+        },
+        {
+          "name": "claude/hardening",
+          "sha": "084bf089a66b3d9f6224fef063349c525d9bb90e",
+          "protected": false
+        },
+        {
+          "name": "claude/intro-mp4",
+          "sha": "f1b61011f47b79ea515e191df215f2ebcfc438db",
+          "protected": false
+        },
+        {
+          "name": "contract/1.0.0.0-union",
+          "sha": "4ba8431868d32930449c262677e86e74304ea812",
+          "protected": false
+        },
+        {
+          "name": "develop/031-giga1-reliability",
+          "sha": "101558a1bf660328dc8c09620d63db4cd7d46dbc",
+          "protected": false
+        },
+        {
+          "name": "docs/after-0.30.1",
+          "sha": "2f8d43fb9664f0cd6973e183e9cf9817ba1e25f7",
+          "protected": false
+        },
+        {
+          "name": "docs/release-0.28.0-status",
+          "sha": "6d7455e4913df51aee7359a652e25e4114aada3e",
+          "protected": false
+        },
+        {
+          "name": "feat/net11-opsis-280-ui6-compat",
+          "sha": "c51abf6e732e398b97fb69c4a5b5f9d1d227eb62",
+          "protected": false
+        },
+        {
+          "name": "feat/p0-opsis-28-coordinated-host-20261124",
+          "sha": "4d97e291317cec28ec9fd925efd9b0d97117eade",
+          "protected": false
+        },
+        {
+          "name": "feat/p1-news-widget-studio-20261124",
+          "sha": "a05ffa34736ca93275ae4247d29e0e11a9ad6ca2",
+          "protected": false
+        },
+        {
+          "name": "feat/p1-opsis-integration-live-video-20261123",
+          "sha": "56c32d6fe8fc1045a56ef8d7252fab599dc7a55f",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-analytics-completion",
+          "sha": "c1ec0638ec560edd87318d15cca917b035c2549a",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-archive-index",
+          "sha": "db6df9f3cb4b69dca49fb56c390fc332a6d200f3",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-auto-corporate-calendar",
+          "sha": "bf1612ec992dfb16aeb510fcbbff8ad6ff72da02",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-bls-observations",
+          "sha": "8cc08ab5249ab4ed0ac8db95d2788c5e535418c9",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-calendar-data-integrity",
+          "sha": "a20704bd3f6110be2fe7b831c4b4c001a9aefeeb",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-calendar-refresh",
+          "sha": "d628f9930b750fb25137ff1ce4aa0e75fa28587a",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-classified-calendar-import",
+          "sha": "c08ee85dae5bdc47d2c40c58db4adea3c15c31d2",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-corporate-calendar",
+          "sha": "342b6cee625c42ef4d30e085047f2fad4a931e6a",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-economic-calendar-ics",
+          "sha": "2821bc7d92be03534c473c10818466e6c2c73bd1",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-economic-calendar-online",
+          "sha": "55a82b8f701674c737e1eca19bd6d3e7a9c8cd12",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-eurostat-calendar",
+          "sha": "fa0450d424c9fff5cdcb12033dcd33136db861fd",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-eurostat-observations",
+          "sha": "e1595616bfec504c4b94ce6cbbb46aa6dad95f5c",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-indicator-charts",
+          "sha": "5f98bfdb6e9ae7e790fa49c7d5dab92a890265f8",
+          "protected": false
+        },
+        {
+          "name": "feat/post-0301-personal-earnings-preview",
+          "sha": "7128eeb0c83627756dabaaf2097a873991a02eda",
+          "protected": false
+        },
+        {
+          "name": "feat/r4-sync01-nonvisual",
+          "sha": "2119170739ea392196003b1b9bbec6cf19877e4c",
+          "protected": false
+        },
+        {
+          "name": "feat/0.29.0-news-intelligence",
+          "sha": "4bf9758bdd0520518c74baafac2d700b3c0fec6b",
+          "protected": false
+        },
+        {
+          "name": "feat/0.30.0-intelligence",
+          "sha": "effb9f16c280f073440a5af6df4022a786b4c53a",
+          "protected": false
+        },
+        {
+          "name": "final-0.28.0-net11",
+          "sha": "d0ea4f416e88f91bbcc58912863287448c920980",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "4df2574d2c62e34acb7a528d98f838f994b83c62",
+          "protected": false
+        },
+        {
+          "name": "fix/installer-e2e-audit-notes",
+          "sha": "867d41a500128c81e17346472b7c04249c25e31b",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-archive-integrity",
+          "sha": "2b3489156c46ce1046aa06e5be8ecc186bf68372",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-calendar-live-formats",
+          "sha": "f08c7ec3f923216e755cdd07f4240978f8c953bc",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-calendar-retention",
+          "sha": "8b0f19f4836c069d041b30590e4b9fb191bb874c",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-calendar-usability",
+          "sha": "e2b37cb5abd2dbbd53e2a648060fda5d88446970",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-corporate-request-budget",
+          "sha": "02e9458f5f0e3cb54fbe746e03d8651f7ff3c411",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-early-shutdown-registration",
+          "sha": "7c1b11b4ac50332e65e6f3c5e5b960d450e15685",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-family-feed-ownership",
+          "sha": "558b5ae6ca648990fe8cf25eb90480b8ff945828",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-free-provider-audit",
+          "sha": "d5761447d5d9a7a41f4e4c68801982343e7ab294",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-free-sources-only",
+          "sha": "6aee3deb548c49caf29961ecdbfa2340c38625aa",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-localized-calendar-help",
+          "sha": "a3333c2b3b37feeed79e20697cc3ff6c85903332",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-provider-refusal",
+          "sha": "fd2caee5e43fdc6c305ba630287c8e32b01dc093",
+          "protected": false
+        },
+        {
+          "name": "fix/post-0301-release-staging",
+          "sha": "e19a2171cb65c1239fd1b2560fd59ab5ccc096b6",
+          "protected": false
+        },
+        {
+          "name": "fix/rolling06-readlater-validation",
+          "sha": "304fffe75ed38fe97af2dc3a5d235b1fd93f93b4",
+          "protected": false
+        },
+        {
+          "name": "fix/030-pass16-shutdown",
+          "sha": "655b8b55938d918c1a4ce6571e8a1048f33de637",
+          "protected": false
+        },
+        {
+          "name": "fix/030-quality-opsis3-r28",
+          "sha": "b1b722108ed9db10d08c1f17914f9de7b3237fad",
+          "protected": false
+        },
+        {
+          "name": "improve/ticker-ux-visuals",
+          "sha": "d14e26184fc7de35dee3cab61cbe03b59a8a68b8",
+          "protected": false
+        },
+        {
+          "name": "installer-app-logo-v2",
+          "sha": "e1ab844ee44263b0282a52d718b397b7ce624882",
+          "protected": false
+        },
+        {
+          "name": "installer-automatic-intro",
+          "sha": "f5ad0f98d1e03bd0219a87831f119cc4fb9f9de2",
+          "protected": false
+        },
+        {
+          "name": "integration/post-0301-consolidated",
+          "sha": "1c25d97e76d84e488f526b1dddec9db67d2002aa",
+          "protected": false
+        },
+        {
+          "name": "integration/post-0301-pass57-full",
+          "sha": "cf06cfa3032745f557b33d39296bd304f0db2b9e",
+          "protected": false
+        },
+        {
+          "name": "integration/post-0301-pass58-network",
+          "sha": "75a427ffea14a9dc15b7a9ebb1f27ad25c176aa6",
+          "protected": false
+        },
+        {
+          "name": "integration/post-0301-pass59",
+          "sha": "0b41f4f38ad7a68bec5f5e69cc27a38137af9a98",
+          "protected": false
+        },
+        {
+          "name": "integration/post-0301-pass60",
+          "sha": "6aa0c1659e0622bf4c85e09dfdf0369470933127",
+          "protected": false
+        },
+        {
+          "name": "integration/post-0301-pass61",
+          "sha": "45a076ddbd4c4268f7a5a8a0b399669a3be9cb9a",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "979370679c0844510e5734041237ba16dd1c7f7e",
+          "protected": false
+        },
+        {
+          "name": "p0/stability-feed-contract-ui-audit-20261123",
+          "sha": "98a8280e26490cf4d116960d632d071e4eeaec22",
+          "protected": false
+        },
+        {
+          "name": "release/p2-v0.28.0-20261123",
+          "sha": "3e7cdb1be9298af72420891e414ee101894b141f",
+          "protected": false
+        },
+        {
+          "name": "release/p3-v0.28.0-contract1-20261123",
+          "sha": "48114b6c14fdee40d7cfeb7372122f9ebaa768d9",
+          "protected": false
+        },
+        {
+          "name": "release/plugin-dll-1.0.0.0-opsis-280",
+          "sha": "ccb56d8fb55ab4df4e4f67668a06d65c0f35e757",
+          "protected": false
+        },
+        {
+          "name": "release/v0.28.0-p2-opsis-ui",
+          "sha": "4e6a0d0f9d6c3d59481c48f6b6c0a91e36ccbe29",
+          "protected": false
+        },
+        {
+          "name": "release/0.30.1",
+          "sha": "cc083644649e1ee7bada2bfa7c4e1800429599a4",
+          "protected": false
+        },
+        {
+          "name": "release/030-claude-final-gate",
+          "sha": "a967987d8c46dc3c1c0b79d523ae419cae0ca6e2",
+          "protected": false
+        },
+        {
+          "name": "staged/030-pass18-breaking-demand",
+          "sha": "2f2616ce4280be150a0605799e2670ea5b3334dc",
+          "protected": false
+        },
+        {
+          "name": "staged/031-giga1-final-gates",
+          "sha": "410ebba6b05703174be4d96e4f482cb2560ca5d4",
+          "protected": false
+        },
+        {
+          "name": "staged/031-giga1-lifecycle",
+          "sha": "eb01241d7030f8a015cebb592aca8aa9e717ad1a",
+          "protected": false
+        },
+        {
+          "name": "staged/031-giga2-next",
+          "sha": "043526bcaa0b8ecd0a3a8ff8890957e6a806891c",
+          "protected": false
+        },
+        {
+          "name": "staged/031-giga2-resource",
+          "sha": "7e4026c3144b28f509af353c35e3ab69e17d3e2c",
+          "protected": false
+        },
+        {
+          "name": "test/post-0301-calendar-acceptance",
+          "sha": "40b0f2ae599c76ca237076e6e2c2aca6bc072ee5",
+          "protected": false
+        },
+        {
+          "name": "test/post-0301-rc-security-gate",
+          "sha": "09f2565af1f5a0c83d8c1d3004a6f1239705d0b6",
+          "protected": false
+        },
+        {
+          "name": "test/r3-installed-crawler-restart",
+          "sha": "6594403bfe59c4b488fd7d4b25ecacabb27cbbe9",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 60,
+          "head": "feat/r4-sync01-nonvisual",
+          "headSha": "2119170739ea392196003b1b9bbec6cf19877e4c",
+          "base": "main",
+          "baseSha": "11e5a9e8e009209692464fec098ef68ec861cfde",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 59,
+          "head": "claude/intro-mp4",
+          "headSha": "f1b61011f47b79ea515e191df215f2ebcfc438db",
+          "base": "main",
+          "baseSha": "0cd0af2fe981254f439a691ea070eee746823c0e",
+          "draft": false,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 56,
+          "head": "installer-automatic-intro",
+          "headSha": "f5ad0f98d1e03bd0219a87831f119cc4fb9f9de2",
+          "base": "main",
+          "baseSha": "0cd0af2fe981254f439a691ea070eee746823c0e",
+          "draft": false,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 49,
+          "head": "fix/post-0301-corporate-request-budget",
+          "headSha": "02e9458f5f0e3cb54fbe746e03d8651f7ff3c411",
+          "base": "feat/post-0301-personal-earnings-preview",
+          "baseSha": "7128eeb0c83627756dabaaf2097a873991a02eda",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 48,
+          "head": "feat/post-0301-personal-earnings-preview",
+          "headSha": "7128eeb0c83627756dabaaf2097a873991a02eda",
+          "base": "integration/post-0301-consolidated",
+          "baseSha": "7c1b11b4ac50332e65e6f3c5e5b960d450e15685",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 47,
+          "head": "fix/post-0301-early-shutdown-registration",
+          "headSha": "7c1b11b4ac50332e65e6f3c5e5b960d450e15685",
+          "base": "feat/post-0301-auto-corporate-calendar",
+          "baseSha": "bf1612ec992dfb16aeb510fcbbff8ad6ff72da02",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 44,
+          "head": "fix/post-0301-localized-calendar-help",
+          "headSha": "a3333c2b3b37feeed79e20697cc3ff6c85903332",
+          "base": "feat/post-0301-classified-calendar-import",
+          "baseSha": "c08ee85dae5bdc47d2c40c58db4adea3c15c31d2",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 43,
+          "head": "feat/post-0301-classified-calendar-import",
+          "headSha": "c08ee85dae5bdc47d2c40c58db4adea3c15c31d2",
+          "base": "fix/post-0301-calendar-retention",
+          "baseSha": "8b0f19f4836c069d041b30590e4b9fb191bb874c",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 42,
+          "head": "fix/post-0301-calendar-retention",
+          "headSha": "8b0f19f4836c069d041b30590e4b9fb191bb874c",
+          "base": "fix/post-0301-provider-refusal",
+          "baseSha": "fd2caee5e43fdc6c305ba630287c8e32b01dc093",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 40,
+          "head": "test/post-0301-rc-security-gate",
+          "headSha": "09f2565af1f5a0c83d8c1d3004a6f1239705d0b6",
+          "base": "integration/post-0301-consolidated",
+          "baseSha": "5f98bfdb6e9ae7e790fa49c7d5dab92a890265f8",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 39,
+          "head": "feat/post-0301-indicator-charts",
+          "headSha": "5f98bfdb6e9ae7e790fa49c7d5dab92a890265f8",
+          "base": "fix/post-0301-free-provider-audit",
+          "baseSha": "d5761447d5d9a7a41f4e4c68801982343e7ab294",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 38,
+          "head": "fix/post-0301-free-provider-audit",
+          "headSha": "d5761447d5d9a7a41f4e4c68801982343e7ab294",
+          "base": "fix/post-0301-free-sources-only",
+          "baseSha": "6aee3deb548c49caf29961ecdbfa2340c38625aa",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 37,
+          "head": "fix/post-0301-free-sources-only",
+          "headSha": "6aee3deb548c49caf29961ecdbfa2340c38625aa",
+          "base": "fix/post-0301-calendar-usability",
+          "baseSha": "e2b37cb5abd2dbbd53e2a648060fda5d88446970",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 36,
+          "head": "fix/post-0301-calendar-usability",
+          "headSha": "e2b37cb5abd2dbbd53e2a648060fda5d88446970",
+          "base": "feat/post-0301-corporate-calendar",
+          "baseSha": "342b6cee625c42ef4d30e085047f2fad4a931e6a",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 35,
+          "head": "feat/post-0301-corporate-calendar",
+          "headSha": "342b6cee625c42ef4d30e085047f2fad4a931e6a",
+          "base": "feat/post-0301-eurostat-observations",
+          "baseSha": "e1595616bfec504c4b94ce6cbbb46aa6dad95f5c",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 34,
+          "head": "feat/post-0301-eurostat-observations",
+          "headSha": "e1595616bfec504c4b94ce6cbbb46aa6dad95f5c",
+          "base": "feat/post-0301-bls-observations",
+          "baseSha": "8cc08ab5249ab4ed0ac8db95d2788c5e535418c9",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 32,
+          "head": "feat/post-0301-calendar-data-integrity",
+          "headSha": "a20704bd3f6110be2fe7b831c4b4c001a9aefeeb",
+          "base": "feat/post-0301-analytics-completion",
+          "baseSha": "c1ec0638ec560edd87318d15cca917b035c2549a",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 29,
+          "head": "fix/post-0301-calendar-live-formats",
+          "headSha": "f08c7ec3f923216e755cdd07f4240978f8c953bc",
+          "base": "test/post-0301-calendar-acceptance",
+          "baseSha": "40b0f2ae599c76ca237076e6e2c2aca6bc072ee5",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 28,
+          "head": "test/post-0301-calendar-acceptance",
+          "headSha": "40b0f2ae599c76ca237076e6e2c2aca6bc072ee5",
+          "base": "feat/post-0301-calendar-refresh",
+          "baseSha": "d628f9930b750fb25137ff1ce4aa0e75fa28587a",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 27,
+          "head": "feat/post-0301-calendar-refresh",
+          "headSha": "d628f9930b750fb25137ff1ce4aa0e75fa28587a",
+          "base": "feat/post-0301-eurostat-calendar",
+          "baseSha": "fa0450d424c9fff5cdcb12033dcd33136db861fd",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 26,
+          "head": "feat/post-0301-eurostat-calendar",
+          "headSha": "fa0450d424c9fff5cdcb12033dcd33136db861fd",
+          "base": "feat/post-0301-economic-calendar-online",
+          "baseSha": "55a82b8f701674c737e1eca19bd6d3e7a9c8cd12",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 25,
+          "head": "feat/post-0301-economic-calendar-online",
+          "headSha": "55a82b8f701674c737e1eca19bd6d3e7a9c8cd12",
+          "base": "feat/post-0301-economic-calendar-ics",
+          "baseSha": "2821bc7d92be03534c473c10818466e6c2c73bd1",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 24,
+          "head": "feat/post-0301-economic-calendar-ics",
+          "headSha": "2821bc7d92be03534c473c10818466e6c2c73bd1",
+          "base": "feat/post-0301-archive-index",
+          "baseSha": "db6df9f3cb4b69dca49fb56c390fc332a6d200f3",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 23,
+          "head": "feat/post-0301-archive-index",
+          "headSha": "db6df9f3cb4b69dca49fb56c390fc332a6d200f3",
+          "base": "fix/post-0301-archive-integrity",
+          "baseSha": "2b3489156c46ce1046aa06e5be8ecc186bf68372",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 22,
+          "head": "fix/post-0301-archive-integrity",
+          "headSha": "2b3489156c46ce1046aa06e5be8ecc186bf68372",
+          "base": "fix/post-0301-family-feed-ownership",
+          "baseSha": "558b5ae6ca648990fe8cf25eb90480b8ff945828",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 20,
+          "head": "develop/031-giga1-reliability",
+          "headSha": "101558a1bf660328dc8c09620d63db4cd7d46dbc",
+          "base": "main",
+          "baseSha": "f35d5c02ff66e625a9071830b960f24f0384ea89",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 9,
+          "head": "feat/p1-news-widget-studio-20261124",
+          "headSha": "a05ffa34736ca93275ae4247d29e0e11a9ad6ca2",
+          "base": "feat/p0-opsis-28-coordinated-host-20261124",
+          "baseSha": "09a52dc3945037e23b61cbcf390c09102d635bd3",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 8,
+          "head": "feat/p0-opsis-28-coordinated-host-20261124",
+          "headSha": "4d97e291317cec28ec9fd925efd9b0d97117eade",
+          "base": "feat/net11-opsis-280-ui6-compat",
+          "baseSha": "c51abf6e732e398b97fb69c4a5b5f9d1d227eb62",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 7,
+          "head": "feat/net11-opsis-280-ui6-compat",
+          "headSha": "c51abf6e732e398b97fb69c4a5b5f9d1d227eb62",
+          "base": "release/p3-v0.28.0-contract1-20261123",
+          "baseSha": "48114b6c14fdee40d7cfeb7372122f9ebaa768d9",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 6,
+          "head": "release/p3-v0.28.0-contract1-20261123",
+          "headSha": "48114b6c14fdee40d7cfeb7372122f9ebaa768d9",
+          "base": "release/p2-v0.28.0-20261123",
+          "baseSha": "85823d2e7b2d8b8f50f8c968d97b985a09430c01",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 5,
+          "head": "release/p2-v0.28.0-20261123",
+          "headSha": "3e7cdb1be9298af72420891e414ee101894b141f",
+          "base": "feat/p1-opsis-integration-live-video-20261123",
+          "baseSha": "56c32d6fe8fc1045a56ef8d7252fab599dc7a55f",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 4,
+          "head": "feat/p1-opsis-integration-live-video-20261123",
+          "headSha": "56c32d6fe8fc1045a56ef8d7252fab599dc7a55f",
+          "base": "p0/stability-feed-contract-ui-audit-20261123",
+          "baseSha": "98a8280e26490cf4d116960d632d071e4eeaec22",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        },
+        {
+          "number": 2,
+          "head": "release/plugin-dll-1.0.0.0-opsis-280",
+          "headSha": "ccb56d8fb55ab4df4e4f67668a06d65c0f35e757",
+          "base": "main",
+          "baseSha": "ec64214078aca3790014905cf2a5345ba8363fd3",
+          "draft": true,
+          "headRepository": "gs-applabs/OpsisNewsCrawler"
+        }
+      ]
+    }
+  ]
+}
