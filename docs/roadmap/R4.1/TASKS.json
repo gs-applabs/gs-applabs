@@ -1846,7 +1846,22 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "historyPresentationDedup20261217": {
+          "commits": [
+            "ea0008d8f6d5766c67ca50c5a5605112f5869947",
+            "662ed847bc99923f314dcc4bb30d9667b3c5a55c",
+            "f2a3579f03e090c515ed18ce4ca0f6d27e5df090"
+          ],
+          "branch": "main",
+          "scope": "Chronikologio san-simera feed only: Greek/English snapshot-date prefix normalization, retain historical year/category, explicit presentation feed key without changing plugin feed DTO, source heading and calendar glyph once per consecutive ticker group, correct LTR/RTL widths, widget list/gallery single heading, design-time preview, reader/hover meta day instead of publication hour. Rich and plain feeds mapped; standalone bridge unchanged; no release or visual certification.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-HISTORY-DEDUP.md",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false
+        }
+      }
     },
     {
       "id": "OpsisNewsCrawler-N04",
@@ -1940,6 +1955,25 @@
           "certified": false,
           "scope": "PGK author birthplace map transferred to existing Chronikologio atlas as a separate modern literary layer; PGK retains bibliography, author birthplace text, literary movements and publication timeline. No HELLENIKA scope change."
         }
+      },
+      "evidence": {
+        "historyPresentationDedup20261217": {
+          "commits": [
+            "b4c53c746838d043e89a013f1a9da681d9221ae4",
+            "2a50fd71be3767111b45d8264aef7e8cbbea5426"
+          ],
+          "branch": "main",
+          "parallelBranch": "chatgpt/historical-reference-transfer",
+          "parallelCommits": [
+            "f9e582234505c26264550a70b0361c017e2bef3a",
+            "aa316266a3d2b872dcf5c8c2018d0aeee8b35358"
+          ],
+          "scope": "Consolidate loaded same-day/year/region historical event records by punctuation/accent folding, eleven specifically reviewed equivalent title groups from 25 monthly/general TSV files (1,246 valid rows examined), and strong title/summary overlap. Preserve original source data, the chosen record's status and ID, source/image union, alternate title index and ID redirect in HistoryCatalog. Apply checks and images before consolidation. Preserve distinct Apollo 8 orbit and Earthrise records. Not an exhaustive corpus audit; exact native acceptance, original ID compatibility and false-positive/false-negative review pending.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-HISTORY-DEDUP.md",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false
+        }
       }
     },
     {
@@ -1958,7 +1992,26 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "historyPresentationDedup20261217": {
+          "commits": [
+            "b4c53c746838d043e89a013f1a9da681d9221ae4",
+            "2a50fd71be3767111b45d8264aef7e8cbbea5426"
+          ],
+          "branch": "main",
+          "parallelBranch": "chatgpt/historical-reference-transfer",
+          "parallelCommits": [
+            "f9e582234505c26264550a70b0361c017e2bef3a",
+            "aa316266a3d2b872dcf5c8c2018d0aeee8b35358"
+          ],
+          "scope": "Consolidate loaded same-day/year/region historical event records by punctuation/accent folding, eleven specifically reviewed equivalent title groups from 25 monthly/general TSV files (1,246 valid rows examined), and strong title/summary overlap. Preserve original source data, the chosen record's status and ID, source/image union, alternate title index and ID redirect in HistoryCatalog. Apply checks and images before consolidation. Preserve distinct Apollo 8 orbit and Earthrise records. Not an exhaustive corpus audit; exact native acceptance, original ID compatibility and false-positive/false-negative review pending.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-HISTORY-DEDUP.md",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false
+        }
+      }
     },
     {
       "id": "san-shmera-ACCEPT",
@@ -3501,7 +3554,22 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "evidence": {
+        "historyPresentationDedup20261217": {
+          "commits": [
+            "ea0008d8f6d5766c67ca50c5a5605112f5869947",
+            "662ed847bc99923f314dcc4bb30d9667b3c5a55c",
+            "f2a3579f03e090c515ed18ce4ca0f6d27e5df090"
+          ],
+          "branch": "main",
+          "scope": "Chronikologio san-simera feed only: Greek/English snapshot-date prefix normalization, retain historical year/category, explicit presentation feed key without changing plugin feed DTO, source heading and calendar glyph once per consecutive ticker group, correct LTR/RTL widths, widget list/gallery single heading, design-time preview, reader/hover meta day instead of publication hour. Rich and plain feeds mapped; standalone bridge unchanged; no release or visual certification.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-HISTORY-DEDUP.md",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false
+        }
+      }
     },
     {
       "id": "OpsisMediaSuite-UI-ADOPTION",
