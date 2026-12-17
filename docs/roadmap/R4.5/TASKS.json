@@ -1,16 +1,17 @@
 {
   "revision": "4.5",
   "date": "2026-12-17",
-  "status": "DRAFT_INACTIVE",
+  "status": "FINAL_PLAN_INACTIVE",
   "executionAuthorized": false,
   "activation": {
     "requiresR41FullClosure": true,
     "requiresR41Acceptance": true,
     "requiresExplicitOwnerApproval": true,
     "requiresFinalBaselineDeltaAudit": true,
-    "requiresFeasibilityAndFreeSourceGate": true
+    "requiresFeasibilityAndFreeSourceGate": true,
+    "requiresLinuxArchitectureAdmission": true
   },
-  "count": 51,
+  "count": 65,
   "tasks": [
     {
       "id": "R45-UI-01",
@@ -24,14 +25,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Adaptive density & typography",
       "previousScope": "Ενιαία κλίμακα Compact/Comfort/Reading ανά μέγεθος οθόνης, με ανεξάρτητη προσαρμογή κειμένου.",
       "previousAcceptance": "Οι ίδιοι semantic tokens αποδίδονται σε WPF/WinForms/CSS, χωρίς αποκοπή στο 100–200% DPI.",
       "disposition": "delta",
       "evidence": "Opsis.UI design/opsis-ui6-tokens.json; src/Opsis.UI/Tokens.cs; R4.1 passes 6/24",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-UI-03",
@@ -45,14 +48,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Cinematic Director",
       "previousScope": "Production Cinematic Director: υπάρχων engine, deterministic timeline, πραγματικές 3D/2.5D σκηνές και batch render μέσω υπάρχοντος renderer ή Blender CLI/FFmpeg ως εξωτερικά εργαλεία παραγωγής, όχι δεύτερος runtime. Ελεύθερα/πρωτότυπα assets, σταθερή κάμερα/καιρός/φωτισμός, offline reproducible scene recipes.",
       "previousAcceptance": "Πραγματικό end-to-end rendered video και source pack, frame count/PTS/resolution μέσω ffprobe, visual temporal and loop review, no fake motion or upscaled native label, tested OPSIS playback, CPU/GPU/power budget, no mandatory subscription. Full UHD60/30–60s target subject to actual R4.1 contract and hardware; lower tiers explicitly labeled, not substitute for required target.",
       "disposition": "delta",
       "evidence": "Opsis.UI-public tools/cinematic-engine/batch.py (dc59b07); scenes.py (d8eb616); R4.1 passes 17–19",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-UI-04",
@@ -66,14 +71,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Accessible design playground",
       "previousScope": "Διαδραστικός κατάλογος controls με states, contrast simulator, DPI preview και export θεμάτων.",
       "previousAcceptance": "Κάθε εγκεκριμένο control εμφανίζει states και accessibility metadata, με exact version contract.",
       "disposition": "conditional_delta",
       "evidence": "Opsis.UI controls, tokens and R4.1 0.7 producer gates; existing gallery not exhaustively examined",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-OPS-01",
@@ -87,14 +94,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Contextual workspaces",
       "previousScope": "Προφίλ εργασίας/παιχνιδιών/ανάγνωσης με κανόνες οθόνης, τροφοδοσίας και εφαρμογής· συντονισμός υπαρχόντων shell/profile owners.",
       "previousAcceptance": "Προεπισκόπηση αλλαγών, ατομική εφαρμογή, undo και offline fallback, χωρίς αυθαίρετο shell switch.",
       "disposition": "delta",
       "evidence": "Opsis WorkspaceProfileService.cs (3296600), VirtualWorkspaces.cs, MonitorTopologyService.cs, ProfileMonitorMappingDialog.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-OPS-02",
@@ -108,14 +117,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Explorer research workspace",
       "previousScope": "Εικονικές συλλογές αρχείων, tags, saved queries, side-by-side previews και project boards πάνω στον υπάρχοντα Explorer Studio.",
       "previousAcceptance": "Καμία μετακίνηση αρχείου χωρίς εντολή· ακριβής αναζήτηση και ανάκτηση συλλογών μετά από restart.",
       "disposition": "delta",
       "evidence": "Opsis ExplorerSessionStore.cs (6742fef), OpsisExplorerStudioForm.cs, ExplorerViewProfiles.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-OPS-03",
@@ -130,14 +141,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-UI-03"
+        "R45-UI-03",
+        "R45-LNX-01"
       ],
       "previousTitle": "Living Worlds gallery",
       "previousScope": "Living Worlds — 24 πλήρεις πρωτότυπες τελικές σκηνές, 4 ανά 6 θεματικές συλλογές. Δημιουργία static UHD και πραγματικής animation, όχι web εικόνες/μακέτες. Original/free assets with recorded license; GPU/CPU render route and offline delivery using existing gallery.",
       "previousAcceptance": "24/24 admitted gallery entries only after native 3840×2160 static, playable 30–60s FHD60 and UHD60 when required by admitted baseline, preview, fallback, recipe/source and manifest SHA256. ffprobe verifies frames/PTS; visual inspection verifies actual distinct motion, continuity, seams, no watermarks, no duplicated assets. Real install/playback/resource evidence, no placeholder. If GPU unavailable, mark blocked; do not claim final product. Lower quality tiers are optional and labeled.",
       "disposition": "content_delta",
       "evidence": "Opsis WallpaperGalleryCatalog.cs, WeatherSceneComposer.cs; Cinematic scenes.py; R4.1 gallery/visual passes 16/19",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-OPS-04",
@@ -151,14 +164,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Personalization Studio",
       "previousScope": "Δημιουργία δικού σου theme recipe: wallpaper, accent, chrome, widgets, preview πριν από εφαρμογή, shareable pack.",
       "previousAcceptance": "Round-trip export/import χωρίς κρυφά paths ή εκτελέσιμο κώδικα· ο χρήστης εγκρίνει κάθε αλλαγή.",
       "disposition": "delta",
       "evidence": "Opsis OpsisThemeBundle.cs (911cc25), ThemeManager, existing reviewed import/export",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-OPS-06",
@@ -172,14 +187,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Ambient dashboard",
       "previousScope": "Παραμετροποιήσιμο dashboard ημερήσιου briefing και focus sessions από υπάρχοντα widget feeds, χωρίς δεύτερο data owner.",
       "previousAcceptance": "Εμφανίζει πηγή/ώρα ανανέωσης, pause ανά feed, graceful offline και opt-in.",
       "disposition": "conditional_delta",
       "evidence": "Opsis existing widgets/dashboard; R4.1 O24/O25 and cross-app shell integration",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GW-01",
@@ -193,14 +210,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "PC health history",
       "previousScope": "Χρονοσειρές θερμοκρασίας, boot, δίσκου, RAM και συμβάντων, baseline ανά μηχάνημα και τεκμηριωμένες ανωμαλίες.",
       "previousAcceptance": "Ο χρήστης ορίζει retention, εμφανίζεται confidence/unknown και δεν γίνεται αυθαίρετη διάγνωση.",
       "disposition": "delta",
       "evidence": "GearWin HealthTimelineService.cs (18f92e6), HealthScoreHistoryService, DiskHealthHistoryService",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GW-02",
@@ -214,14 +233,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Maintenance planner",
       "previousScope": "Συστάσεις με κόστος χρόνου, impact, prerequisites, dry-run, παράθυρο συντήρησης και rollback plan.",
       "previousAcceptance": "Καμία privileged αλλαγή χωρίς consent και έλεγχο owner· audit trail πριν/μετά.",
       "disposition": "delta",
       "evidence": "GearWin TaskSchedulerService.cs (a33fdec), MaintenanceCenterWindow, SystemMaintenanceService",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GW-03",
@@ -235,14 +256,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Performance laboratory",
       "previousScope": "Επαναλήψιμα benchmarks εκκίνησης, CPU/GPU/δίσκου και frame pacing με σύγκριση πριν/μετά.",
       "previousAcceptance": "Ίδιες συνθήκες και μεθοδολογία, export με metadata, θερμικά όρια και ακύρωση.",
       "disposition": "conditional_delta",
       "evidence": "GearWin integration/gearwin-7.3-visual-performance; PerformanceProfileService; R4.1 Performance scope",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GW-04",
@@ -256,14 +279,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Storage intelligence",
       "previousScope": "Treemap, εντοπισμός μεγάλων αρχείων και πιθανών διπλοτύπων με hash, ταξινόμηση ανά ηλικία/τύπο.",
       "previousAcceptance": "Read-only scan default· καμία αυτόματη διαγραφή, junction-safe, recycle/quarantine όπου υποστηρίζεται.",
       "disposition": "delta",
       "evidence": "GearWin DuplicateFileService.cs (edd1f6a) read-only SHA256 scan and separate deletion review",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GW-05",
@@ -277,14 +302,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Migration readiness",
       "previousScope": "Αναφορά συμβατότητας μεταφοράς σε νέο PC: εφαρμογές, ρυθμίσεις, drivers και recoverable manifest.",
       "previousAcceptance": "Δεν αποκαλύπτονται credentials ή license keys· επιλεκτική δοκιμή restore σε fixture.",
       "disposition": "conditional_delta",
       "evidence": "GearWin migration/GearWin.Migration.Core/ApplicationInventory.cs, PackagePlanner.cs, PackageVerification.cs, ProfileBundle.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-MED-01",
@@ -298,14 +325,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Unified media library",
       "previousScope": "Τοπική βιβλιοθήκη μουσικής/βίντεο/φωτογραφιών, έξυπνες λίστες, metadata conflicts, duplicate candidates και watch folders.",
       "previousAcceptance": "Ευρετήριο χωρίς αλλαγές originals, incremental rescan, δικαιώματα και offline λειτουργία.",
       "disposition": "delta",
       "evidence": "Media Suite music-library.js (3b4e389), renderer/photolib.js, metadata modules",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-MED-02",
@@ -319,14 +348,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Listening profiles",
       "previousScope": "Calibration ανά endpoint/ακουστικά, loudness normalization, A/B presets και σαφής ένδειξη clipping.",
       "previousAcceptance": "Μετρήσιμη σύγκριση loudness και latency, limiter ασφαλής, no hidden gain.",
       "disposition": "conditional_delta",
       "evidence": "Media Suite renderer/audiolib.js, native-player/AudioEndpointInventory.cs; R4.1 DSP",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-MED-03",
@@ -340,14 +371,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Video & subtitle studio",
       "previousScope": "Μη καταστροφική timeline για trim/chapters, waveform, subtitle alignment και batch recipes.",
       "previousAcceptance": "Originals διατηρούνται, timebase/Unicode round-trip, preview και ακυρώσιμο export.",
       "disposition": "delta",
       "evidence": "Media Suite subtitle-autosync.js (f692d4b), subtitle-batch.js, subtitle-multi.js",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-MED-04",
@@ -361,14 +394,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Photo workflow",
       "previousScope": "Μη καταστροφικό RAW/HEIC/ICC μόνο αν δεν έχει ήδη καλυφθεί από R4.1· νέα virtual copies, histogram, soft proof και contact sheets.",
       "previousAcceptance": "Μηδενική μεταβολή originals, διατήρηση metadata και color profile όπου υποστηρίζεται, σαφείς περιορισμοί codec.",
       "disposition": "delta",
       "evidence": "Media Suite renderer/photo.js, photolib.js, photo-metadata.js; R4.1 Photo/Collage pass 23",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-MED-05",
@@ -382,14 +417,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Media creation packs",
       "previousScope": "Πρωτότυπα visualizers, collage collections, title cards, photo slideshows και reusable export presets.",
       "previousAcceptance": "Πιλοτικά 20 assets με provenance και deterministic recipe export, χωρίς νέα δεύτερη DSP/renderer βάση.",
       "disposition": "content_delta",
       "evidence": "Media Suite existing renderer/collage.js and R4.1 creative visual work",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-KOM-01",
@@ -403,14 +440,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Workflow canvas",
       "previousScope": "Οπτικός συντάκτης πολυβηματικών flows με typed inputs/outputs, human approvals, retry, checkpoints και templates.",
       "previousAcceptance": "Replay dry-run, explicit consent πριν από external writes, branch/error handling και cost cap.",
       "disposition": "conditional_delta",
       "evidence": "Kombos Services/GatewayServer.cs, PendingWrites.cs, PluginTrust.cs; R4.1 gateway/tool consent",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-KOM-02",
@@ -424,14 +463,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Local project knowledge",
       "previousScope": "Επιλεκτικό local RAG από φακέλους με citations, incremental indexing, αποκλεισμούς και διαγραφή index.",
       "previousAcceptance": "Καμία αυτόματη αποστολή αρχείων σε cloud· citations επαληθεύσιμα και purge tested.",
       "disposition": "delta",
       "evidence": "Kombos ProjectMemoryStore.cs (caf1862) indexes paths/hashes, not file contents",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-KOM-03",
@@ -445,14 +486,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Model evaluation lab",
       "previousScope": "Συγκριτική αξιολόγηση providers με κοινά prompts, latency, κόστος, output quality και privacy policy.",
       "previousAcceptance": "Μετρήσεις από actual calls, όχι εικονικά scores· secrets redacted, budget respected.",
       "disposition": "conditional_delta",
       "evidence": "Kombos UsageLogStore.cs, GatewayAttemptBudget.cs, provider clients",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-KOM-04",
@@ -466,14 +509,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Agent template gallery",
       "previousScope": "Επιμελημένα workflows για ERP/reporting, coding, ανάγνωση, research και προσωπική παραγωγικότητα.",
       "previousAcceptance": "Πιλοτικά 15 templates με scopes, εκτιμώμενες ανάγκες, dry-run, ασφαλή default και version history.",
       "disposition": "content_delta",
       "evidence": "Kombos PresetsStore.cs (2006de4) already stores presets/personas",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-NEWS-01",
@@ -487,14 +532,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Story evolution",
       "previousScope": "Ομαδοποίηση συναφών άρθρων σε evolving stories με χρονογραμμή, πηγές, διαφοροποίηση γεγονότος/δημοσίευσης, corrections.",
       "previousAcceptance": "Δεν συγχωνεύονται διαφορετικά γεγονότα· επιθεώρηση clusters και manual split/merge.",
       "disposition": "delta",
       "evidence": "Crawler NewsArchive.cs (1c940ab) records title changes; EmergingTopics.cs (5521a2f), HeadlineDedup.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-NEWS-02",
@@ -508,14 +555,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Personal editorial desk",
       "previousScope": "Θεματικοί φάκελοι, watchlists οντοτήτων, read-later, briefing επιλογών και τοπικό αρχείο.",
       "previousAcceptance": "Opt-in personalization, source attribution, no invented headlines, feed timestamps.",
       "disposition": "delta",
       "evidence": "Crawler NewsArchive.cs (1c940ab), NewsDigest.cs, NewsKeywordFilter.cs, Portfolio.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-NEWS-03",
@@ -529,14 +578,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Market intelligence views",
       "previousScope": "Συγκριτικοί δείκτες, overlays, event markers και watchlist dashboard με freshness/market-status.",
       "previousAcceptance": "Σαφές delayed/real-time label, currency/timezone/source, no investment recommendation.",
       "disposition": "conditional_delta",
       "evidence": "Crawler MarketMetrics.cs, Portfolio.cs, EconomicCalendar.cs, FinanceSourcePolicy.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-CHR-01",
@@ -550,14 +601,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Historical knowledge graph",
       "previousScope": "Σχέσεις προσώπων/τόπων/γεγονότων/εποχών πάνω στον υφιστάμενο πολιτιστικό άτλαντα.",
       "previousAcceptance": "Stable IDs, citations, alias normalization, ambiguous entity review και μη καταστροφική συγχώνευση.",
       "disposition": "delta",
       "evidence": "Chronikologio GenealogyGraph.cs, AtlasCatalog.cs (1518b63), HistoryLink.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-CHR-02",
@@ -571,14 +624,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Interactive historical journeys",
       "previousScope": "Θεματικές διαδρομές όπως αρχαία Ελλάδα, Βυζάντιο, 1821, νεότερη Ευρώπη, επιστήμη και τέχνη.",
       "previousAcceptance": "Πιλοτικά 12 επιμελημένες διαδρομές με πηγές και χρονική/γεωγραφική αβεβαιότητα.",
       "disposition": "content_delta",
       "evidence": "Chronikologio AtlasCatalog.cs (1518b63), HistoryCatalog, HistoryQuizDialog.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-CHR-03",
@@ -592,14 +647,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Calendar & heritage packs",
       "previousScope": "Δεύτερο επίπεδο θεματικών πολιτιστικών ημερολογίων και τοπικής ιστορίας Ελλάδας/Κύπρου.",
       "previousAcceptance": "Πιλοτικά 6 θεματικά packs, ελεγμένα δικαιώματα και ημερομηνίες, χωρίς duplicate event IDs.",
       "disposition": "content_delta",
       "evidence": "Chronikologio CulturalPack.cs, PersonalCalendar.cs, CalendarTools.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-CHR-04",
@@ -613,14 +670,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Museum mode",
       "previousScope": "Διαδραστικές εκθέσεις ημέρας/εποχής, galleries, quizzes και offline παρουσιάσεις.",
       "previousAcceptance": "Πιλοτικά 8 εκθέσεις, license/attribution ανά asset, προσβάσιμη ανάγνωση και export.",
       "disposition": "delta",
       "evidence": "Chronikologio MuseumCatalog.cs (f617e3e), local Met object data; HistoryQuizDialog.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-HEL-02",
@@ -635,14 +694,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-LIT-03"
+        "R45-LIT-03",
+        "R45-LNX-01"
       ],
       "previousTitle": "Critical witness comparison",
       "previousScope": "Νόμιμες παράλληλες μαρτυρίες για δύσκολα χωρία και δεύτερο πέρασμα επιμέλειας, όχι νέα κριτική έκδοση χωρίς πλήρη και προσπελάσιμα δεδομένα. Προτεραιότητα στην παραγωγή μετάφρασης.",
       "previousAcceptance": "Πηγές pinned και προσπελάσιμες offline, σαφής διάκριση έκδοσης/παραλλαγής/ερμηνείας, no invented variants, no paid corpus dependency. Reader extras after translation targets.",
       "disposition": "conditional_delta",
       "evidence": "HELLENIKA editorial-reviews, herodotus-audit, thucydides-audit, reader R41-LIB-13",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-HEL-03",
@@ -657,14 +718,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-LIT-04"
+        "R45-LIT-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "New complete corpora",
       "previousScope": "Πληρότητα μεταφρασμένου corpus: πρώτα ολοκλήρωση όλων των υποχρεώσεων R4.1 μέσα στο R4.1, κατόπιν πλήρης απογραφή και κάλυψη νέου εγκεκριμένου corpus αρχαίας ελληνικής γραμματείας από Perseus/First1KGreek και επαληθευμένες ανοικτές εκδόσεις. Όχι όριο 5 έργων ή αποσπασματική επιλογή. Πλήρη έργα/βιβλία ανά συγγραφέα, αρχαίο κείμενο→νέα ελληνικά.",
       "previousAcceptance": "100% of approved and accessible canonical passage inventory per admitted work; source alignment, faithful translation, philological review, per-book complete export, covers/back covers and illustrations per approved spec. Missing/fragmentary witnesses explicitly listed, never counted complete; source limits distinguish surviving fragments from omissions.",
       "disposition": "content_delta",
       "evidence": "HELLENIKA consolidated-manifest.json (0f6bc54), data/library-audit, translation-master and R4.1 passes 33/34",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-HEL-04",
@@ -679,14 +742,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-HEL-03"
+        "R45-HEL-03",
+        "R45-LNX-01"
       ],
       "previousTitle": "Ancient Greek learning paths",
       "previousScope": "Εκπαιδευτικές διαδρομές και ασκήσεις μόνο μετά τις εγκεκριμένες προτεραιότητες μετάφρασης και επιμέλειας, με ουσιαστικό ελεύθερο corpus.",
       "previousAcceptance": "Πλήρης αυτοτελής κύκλος τουλάχιστον 10 μαθημάτων εφόσον υπάρχει επαρκής πηγή, verified answers, citations, accessible offline mode. Otherwise defer.",
       "disposition": "conditional_delta",
       "evidence": "R4.1 reader glossary/concordance/search/speech and existing texts",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-PGK-01",
@@ -701,14 +766,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-PGK-03"
+        "R45-PGK-03",
+        "R45-LNX-01"
       ],
       "previousTitle": "Comparative literature studio",
       "previousScope": "Συγκριτική λογοτεχνία μόνο μετά την παραγωγή πλήρων νέων συλλογών και εφόσον τα κείμενα/συσχετίσεις επαρκούν.",
       "previousAcceptance": "Πραγματικές παραπομπές, πλήρης θεματική κάλυψη ορισμένου κύκλου, no fabricated links; defer rather than a small demo.",
       "disposition": "conditional_delta",
       "evidence": "R41-LIB-14 literary movements, series, journal; R4.1 reader scope",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-PGK-02",
@@ -723,14 +790,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-PGK-03"
+        "R45-PGK-03",
+        "R45-LNX-01"
       ],
       "previousTitle": "Reader editions",
       "previousScope": "Σχολιασμένες εκδόσεις και ιστορικό πλαίσιο μόνο μετά την πλήρη έκδοση έργων της επιλεγμένης συλλογής.",
       "previousAcceptance": "Ξεχωριστή βαθμίδα σχολιασμού, no canonical alteration, source/rights evidence per note, spoilers opt-in.",
       "disposition": "conditional_delta",
       "evidence": "R41-LIB-08/14/16 author details, movement/journal and export",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-PGK-03",
@@ -745,14 +814,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-LIT-04"
+        "R45-LIT-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Complete famous public-domain author collections",
       "previousScope": "Νέες πλήρεις σειρές διάσημων συγγραφέων, όχι μεμονωμένα τυχαία έργα. Προτεραιότητα σε ολοκληρωμένους κύκλους Zola/Rougon-Macquart, Doyle/Holmes, Austen/6 novels, Dumas/Musketeers, Balzac/Comédie humaine, Verne/Voyages extraordinaires, Dickens/novels, Twain/Tom Sawyer-Huck Finn, με επιπλέον συγγραφείς μόνο μετά verified catalogue and delta audit. Εξαίρεση ήδη καλυμμένων τίτλων· συμπλήρωση ελλιπών σειρών όπου εφικτό. Original-language public-domain text preferred; new Greek translation, not modern copyrighted translations.",
       "previousAcceptance": "100% of independently defined collection membership, originals lawfully redistributable in intended jurisdictions, full source editions acquired offline and hashed before starting. All works translated and philologically reviewed, cover/back cover/illustrations and A5/reader integration. No cap of 8 titles; no paid API or licensed modern translation; no collection labelled complete until every approved title accepted. Source gaps block collection, not silently shrink it.",
       "disposition": "content_delta",
       "evidence": "R260 manifest (709df68) already has Verne, Holmes, Dumas opening/preface, Hugo and other works; R125 coverage (4d1f91e) historical only",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-PGK-04",
@@ -767,14 +838,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-PGK-03"
+        "R45-PGK-03",
+        "R45-LNX-01"
       ],
       "previousTitle": "Reading clubs & accessible editions",
       "previousScope": "Reading clubs and accessible editions only after complete author collections, full coherent reading packs and free source rights.",
       "previousAcceptance": "At least 10 useful complete packs or defer; valid accessible EPUB where supported; no mandatory cloud.",
       "disposition": "conditional_delta",
       "evidence": "R41-LIB-12/14/16/18 reading journal, annotations, export, accessibility",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-ENF-01",
@@ -788,14 +861,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Property portfolio analytics",
       "previousScope": "Ιστορική εξέλιξη επιβαρύνσεων ανά ακίνητο/δικαίωμα/έτος και explainable variance waterfall.",
       "previousAcceptance": "Κάθε ποσό traceable σε versioned inputs/rules· μη διαθέσιμα δεδομένα δεν γίνονται μηδέν.",
       "disposition": "conditional_delta",
       "evidence": "EnfiaPro Calculator.cs, ProjectFile.cs, E9Store.cs, ReportService.cs",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-ENF-02",
@@ -809,14 +884,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Scenario laboratory",
       "previousScope": "Σύγκριση υποθετικών αλλαγών ποσοστού, δικαιώματος, επιφάνειας, χρόνου και documented rules, χωρίς υποβολή.",
       "previousAcceptance": "Original portfolio immutable, σαφή υπόθεση και διαφορά, official cases reviewed by qualified reviewer.",
       "disposition": "conditional_delta",
       "evidence": "EnfiaPro Calculator, Usufruct, InheritanceCalculator, DonationCalculator, E9Draft",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-ENF-03",
@@ -830,14 +907,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Property evidence dossier",
       "previousScope": "Ελεγχόμενος συσχετισμός εγγράφων/παραστατικών/χαρτών και audit pack ανά ακίνητο, με local encryption.",
       "previousAcceptance": "Αρχικά αρχεία ανέπαφα, source/date/hash, export με redaction και no automatic legal conclusion.",
       "disposition": "delta",
       "evidence": "EnfiaPro DocLibrary.cs (c8692e8) already imports PDFs, stores local reviewed text and indexes",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-ENF-04",
@@ -851,14 +930,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Data quality workbench",
       "previousScope": "Έλεγχος ασυνέπειας μεταξύ ετών/πηγών, explainable suggested corrections και comparison views.",
       "previousAcceptance": "Μόνο επιβεβαιωμένες διορθώσεις από χρήστη· no fabricated values, no automatic AADE submission.",
       "disposition": "conditional_delta",
       "evidence": "EnfiaPro E9Audit.cs (2de60f4), E9Draft, E9Import, E9Tools; R4.1 E9 correctness",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-WEB-01",
@@ -872,14 +953,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Interactive product tours",
       "previousScope": "Περιηγήσεις με πραγματικά screenshots, capability map και συγκρίσεις εκδόσεων ανά προϊόν.",
       "previousAcceptance": "Διαχωρισμός διαθέσιμων/preview, captions, light/dark, no false certification claims.",
       "disposition": "delta",
       "evidence": "gs-applabs product-features.js, product.js, product.css; existing product pages",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-WEB-02",
@@ -893,14 +976,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Content discovery",
       "previousScope": "Δημόσιος κατάλογος μόνο εγκεκριμένων wallpapers, βιβλίων, θεματικών εκθέσεων και media packs με filters και release manifests.",
       "previousAcceptance": "No private corpus or unapproved assets, hashes, licenses, accessibility και mobile layout.",
       "disposition": "conditional_delta",
       "evidence": "gs-applabs catalog.js, distribution/catalogue-approvals.json, release-data.js",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-WEB-03",
@@ -914,14 +999,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "Support & feedback hub",
       "previousScope": "Ενιαία βάση γνώσεων, guided troubleshooting, opt-in issue export και δημόσιος status/changelog πίνακας.",
       "previousAcceptance": "Καμία διαβίβαση personal data χωρίς review, reproducible versioned help, no forced registration.",
       "disposition": "delta",
       "evidence": "gs-applabs support.html, release-preflight.ps1",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GOV-01",
@@ -939,7 +1026,8 @@
       "previousAcceptance": "Ρητή έγκριση owner, R4.1 πλήρως αποδεκτό, πραγματικά προσπελάσιμη πηγή/άδεια/όγκος, end-to-end μικρό δοκιμαστικό παραγωγής με εργαλεία χωρίς υποχρεωτική πληρωμή, διαθέσιμο execution hardware, κόστος/χρόνος και πλήρης κατάλογος παραδοτέων. Όσα δεν περνούν αποκλείονται ή ανασχεδιάζονται πριν από ανάπτυξη.",
       "disposition": "gate",
       "evidence": "R4.1 TASKS 9483ab2; source closure plan passes 1–46 and SYNC01",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GOV-02",
@@ -960,7 +1048,8 @@
       "previousAcceptance": "Κάθε εφαρμογή διατηρεί data ownership· encrypted/export opt-in, no implicit sharing of tax or AI data.",
       "disposition": "conditional_delta",
       "evidence": "R4.1 common gateway/interop/ownership, Opsis workspace profiles",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GOV-03",
@@ -981,7 +1070,8 @@
       "previousAcceptance": "Μηδενικά νέα critical blockers, exact reproducible evidence, product-specific targets validated after baseline.",
       "disposition": "delta",
       "evidence": "R4.1 CI/QA policy; source closure acceptance passes 41–46",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-GOV-04",
@@ -1001,7 +1091,8 @@
       "previousAcceptance": "Source manifest pinned, license terms and derivative/redistribution conditions, offline cache or lawful provider plan, quantified coverage, real end-to-end pilot plus cost/resource budget; no mock result as final.",
       "disposition": "gate",
       "evidence": "Owner amendment; R4.1 existing rights/approval gates",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-LIT-01",
@@ -1015,14 +1106,16 @@
       "certified": false,
       "dependsOn": [
         "R45-GOV-01",
-        "R45-GOV-04"
+        "R45-GOV-04",
+        "R45-LNX-01"
       ],
       "previousTitle": "GS Corpus Vault — persistent shared offline acquisition and exact-byte cache",
       "previousScope": "Acquire each approved source once; persistent configurable local SSD/HDD vault plus GitHub rights-cleared small immutable text shards and manifests for cross-session access. Reuse existing corpus/importer owners and R260 bytes. Raw immutable objects content-addressed SHA256, normalized UTF-8/TEI, SQLite FTS5 index, exact source editions/CTS IDs, offsets, checkpoints, rights allowlist, no network on cache hit. Pin public snapshots; Project Gutenberg official catalog and mirror acquisition, no main-site scraping. Incremental refresh only by explicit version diff. Backup and restore; no assumed direct access to user's PC or persistent chat sandbox.",
       "previousAcceptance": "First admission checks file-level rights, actual byte count/free space and representative whole-work retrieval in both apps; cache-hit source network requests=0, exact raw and normalized hash match, stable IDs and reader-active R260 preserved, no duplicates, recovery from missing/corrupt shard via manifest without manual source reread. GitHub only small text shards and manifests (proposed 1–8 MiB per shard, prefer smaller connector-readable chunks; test exact readback); no ZIP >100 MiB in ordinary Git, no LFS fees without approval, no private or unlicensed publication. Local path configurable, initial 20 GB budget proposal for text only, not measured size. User PC execution requires explicit available local environment; GitHub fallback persists across chats. Record actual storage and cache hit-rate; test offline restore and atomic sync. No corpus download under inactive R4.5.",
       "disposition": "delta",
       "evidence": "HELLENIKA prepare_offline.py (37b5fce), apply_translation_deltas.py (6e58229); PGK recover_corpus_local.py (e45ff5b), prepare_source_backlog.py (46bb5e1); R260 322818484 bytes",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-LIT-02",
@@ -1037,14 +1130,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-LIT-01"
+        "R45-LIT-01",
+        "R45-LNX-01"
       ],
       "previousTitle": "Translation production accelerator",
       "previousScope": "One reusable packet schema and editorial tools adopted by both libraries: context windows across chapter boundaries, character/name/term registry, accepted translation memory exact and fuzzy suggestions only, parallel non-overlapping work leases, immutable source hashes, resume/checkpoints, atomic merge to existing canonical data. Ancient Greek directly to modern Greek; PGK original language directly to Greek.",
       "previousAcceptance": "Benchmark at least 3 representative works per library on approved baseline; accepted source words/hour and cost per 1000 accepted words, not generated tokens. Proposed 2x throughput target with no quality regression; verify no skipped lines, no conflicting writes, no unauthorized reuse. No paid dependency; local tools for preprocessing/validation, existing user-authorized ChatGPT sessions for translation, optional models only if license/resources proven.",
       "disposition": "delta",
       "evidence": "PGK prepare_translation_batch.py (005fb37) already bounds by blocks and chars; translation-glossaries, HELLENIKA drafts/checkpoint; central file_scope_lease.py",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-LIT-03",
@@ -1059,14 +1154,16 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-LIT-02"
+        "R45-LIT-02",
+        "R45-LNX-01"
       ],
       "previousTitle": "Philological quality pipeline and targeted re-review",
       "previousScope": "Shared review protocol consumed by both libraries: structural validators 100% of passages, source-vs-translation semantic review 100% per accepted book, names/numbers/negation/references/omissions checks, risk-prioritized second review, versioned reviewer decisions and audit. AI assistance not independent human certification.",
       "previousAcceptance": "Blind stratified comparison with previous accepted baseline; no critical omissions/inversions, 100% required sections source-aligned, unresolved critical issues block work. Measure accepted reviewed words/hour and error rates; distinguish automated checks, ChatGPT philological review and any external/human review, no false certification. No sampling substitutes for full primary editorial review.",
       "disposition": "delta",
       "evidence": "HELLENIKA apply_translation_deltas.py (6e58229), editorial-reviews; PGK export_completed_editorial_corpus.py (abc3dae), replay_editorial_r376.py, editorial-certification",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     },
     {
       "id": "R45-LIT-04",
@@ -1081,14 +1178,303 @@
       "dependsOn": [
         "R45-GOV-01",
         "R45-GOV-04",
-        "R45-LIT-03"
+        "R45-LIT-03",
+        "R45-LNX-01"
       ],
       "previousTitle": "Complete collection publishing factory",
       "previousScope": "Reusable production pipeline with book manifest, chapter structure, approved translation, covers/back covers, recurring character visual bible, illustrations, reader ingestion, offline packages, exports and checksums; both apps reuse approved contract and existing reader tooling.",
       "previousAcceptance": "Whole collection delivery with per-book proof, no drafts exposed as complete; source and image rights verified, real reader/export/installer checks, rollback and incremental content bundles.",
       "disposition": "delta",
       "evidence": "PGK export_completed_editorial_corpus.py (abc3dae), pack_corpus.py, verify_exports.py; HELLENIKA publish_unified_data.py, render_active_author_covers.py; R4.1 art/export",
-      "sourceAbsenceProven": false
+      "sourceAbsenceProven": false,
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-01",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P0",
+      "title": "Cross-platform architecture and capability contract",
+      "products": "All active products",
+      "scope": "Extract only portable logic into net11.0 libraries, preserve Windows UI and APIs behind explicit OS providers. Inventory all native dependencies, architecture, filesystem, privileges, licenses, and existing Linux paths. Define capability matrix per product/desktop/distro; every feature must be native equivalent, portable, explicitly OS-specific, or blocked. Native Linux desktop apps, no mandatory Wine/VM or paid service.",
+      "acceptance": "Build and run shared-core tests on Windows and Linux; no Windows API reachable on Linux; existing Windows API/ABI and data preserved. Exact baseline source and capability inventory approved before ports.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-02",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "priority": "P1",
+      "title": "OPSIS.UI Linux design adapter",
+      "products": "All .NET desktop applications",
+      "scope": "Add open-source Avalonia adapter on existing shared semantic tokens/assets; preserve WPF/WinForms ABI and Electron CSS. X11 and Wayland capability gates, typography, polytonic Greek, keyboard, accessibility, DPI, reduced motion and themes. No paid XPF dependency; pin compatible stable Avalonia and verify package licenses.",
+      "acceptance": "Real Linux controls/host and shared design tests, accessible keyboard/screen-reader smoke, mixed DPI and Wayland/X11 tests. No second design owner.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-03",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P1",
+      "title": "Cross-distro packaging, updates and local integration",
+      "products": "All active products",
+      "scope": "Flatpak primary for ordinary sandboxable desktop apps, AppImage and portable tar.zst fallback where compatible; DEB/RPM where useful, Arch/Nix recipes as admitted. Self-contained .NET linux-x64 and native matching libraries; musl/Alpine native targets only if dependencies support them, otherwise verified Flatpak or documented alternative. XDG dirs, desktop entries, portals, MIME, secrets, signed manifests and rollback. Privileged shell/system agents installed separately, not privileged Flatpaks; no sandbox disabling.",
+      "acceptance": "Real packages installed, launched, updated, rolled back and uninstalled on tested target families. Secure offline/portable path, dependency and license checks, no unapproved network/privilege; truthful per-platform catalog.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-04",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P1",
+      "title": "Linux compatibility and Windows regression matrix",
+      "products": "All active products",
+      "scope": "Use existing GearWin distro test workflow as evidence and reuse compatible patterns, not desktop certification. Container tests for cores/package managers, VM or actual desktop tests for GNOME/KDE/Xfce/Cinnamon and Wayland/X11. Current supported x86_64 versions of Debian/Ubuntu, Mint/Pop!_OS, Fedora/RHEL-family, Arch/Manjaro/EndeavourOS, openSUSE, Alpine, NixOS and immutable systems. Gentoo, Void, Slackware and derivatives via capability-based tests and community tier. ARM64 optional follow-on only after dependency audit; no x86_64 package claim on ARM. Free CI limits and local VM capacity verified.",
+      "acceptance": "Versioned public compatibility table per app/distro/desktop/architecture; actual results with exact SHA and artifact. Windows full regression, Linux native install/run/core functionality, accessibility, permissions, offline, update and rollback. Untested listed separately; no blanket claim all distributions certified. No privileged tests on personal disks.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-05",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P1",
+      "title": "OPSIS Linux personalization and desktop adapters",
+      "products": "Opsis",
+      "scope": "Reuse gallery, wallpapers, widgets, layouts, themes, portable preferences and scene assets. Native adapters for GNOME/KDE and Xfce/Cinnamon; support desktop APIs, XDG portals, D-Bus and compositor-approved protocols. X11 window operations only where permitted; Wayland capability checks, no arbitrary global input interception. Windows-only Aero/DWM, Explorer shell replacement, Windhawk, Windows Start/taskbar stay Windows; equivalent Linux launcher, desktop widgets, file collections and native appearance where supported. No replacing Linux compositor or desktop shell by default.",
+      "acceptance": "Install actual Linux desktop app, apply/revert wallpapers/themes and widgets on admitted desktops; verified differences for live wallpaper/tiling/shortcuts; no breakage of compositor, session or native settings. Existing R4.1 shell work unchanged.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-06",
+      "repository": "gs-applabs/GearWin",
+      "priority": "P1",
+      "title": "GearWin Linux system care",
+      "products": "GearWin",
+      "scope": "Extend existing portable migration CLI and recovery tooling plus existing linux-distros workflow. Linux provider for health via procfs/sysfs/hwmon/SMART when available, logs via journald or distro equivalent, package updates via apt/dnf/pacman/zypper/apk and admitted others, disk usage, cleanup, process and backup management. Polkit/explicit elevation, distro-native package manager locks and rollback capability. Registry, ViVeTool, Windows Defender and Windows drivers remain Windows-only; equivalent Linux functions where feasible, no unsafe kernel or package writes.",
+      "acceptance": "Real Linux GUI and read-only diagnostics in all admitted families; privileged actions isolated, consented, tested in disposable VM/loop disks, safe failure when unsupported. No false backup/restore or performance claims; existing migration/recovery functionality reused.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-07",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "priority": "P1",
+      "title": "Media Suite native Linux packaging and audio/video providers",
+      "products": "OpsisMediaSuite",
+      "scope": "Retain Electron renderer, Node portable modules and creative tools. Add Linux build targets, Linux FFmpeg and LibVLC/portable playback provider, PipeWire/PulseAudio routing, device detection, MPRIS, native file dialogs and audio permissions. DirectShow, Equalizer APO and Windows native player remain Windows; no mandatory system-wide DSP or codec without rights/availability. Keep existing session owner.",
+      "acceptance": "Play real local audio/video, convert formats, sync subtitles, photo edits, collage and export on tested Linux systems, verify codecs and audio endpoints; package sandbox preserved. Windows native playback regression.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-08",
+      "repository": "gs-applabs/Kombos",
+      "priority": "P1",
+      "title": "Kombos Linux agent workspace",
+      "products": "Kombos",
+      "scope": "Extract portable gateway, projects, presets and usage logic; Avalonia front end. Replace DPAPI with Secret Service/KWallet when available or user-controlled encrypted store, System.Speech with admitted local speech provider, Windows shell/Office integration with capability-based equivalents. Respect plugin platform and consent; no mandatory cloud.",
+      "acceptance": "Local/remote approved model workflows, projects, secure storage, plugin failure handling and explicit permissions tested; no cross-OS secret leakage.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-09",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "priority": "P1",
+      "title": "News Crawler Linux reader and desktop integration",
+      "products": "OpsisNewsCrawler",
+      "scope": "Reuse existing net11.0 core, providers, archive, caches and feed contracts. Avalonia desktop and optional ticker/notification/tray adapters via desktop-approved APIs; portable HTTP, storage and WebView alternative only if needed. No Windows taskbar emulation claim.",
+      "acceptance": "Actual feed/weather/markets using admitted free sources, archive, refresh, notification and offline fallback across tested desktops; no invented provider data.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-10",
+      "repository": "gs-applabs/san-shmera",
+      "priority": "P1",
+      "title": "Chronikologio Linux cultural calendar",
+      "products": "san-shmera",
+      "scope": "Reuse existing portable core, ICS, cultural atlas and museum data. Avalonia desktop, portable fonts/render/export, native notification and calendar integration where supported; Linux plugin adapter shares feed contract.",
+      "acceptance": "Real offline calendar, Greek/Cyprus holidays, historical content, atlas/museum, ICS, timezone and locale on Linux, existing data integrity and rights preserved.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-11",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P1",
+      "title": "HELLENIKA / ancient Greek literature Linux reader",
+      "products": "HELLENIKA",
+      "scope": "Reuse existing canonical corpus and translation/editorial tooling. Extract portable reader/services, Avalonia and Linux-compatible WebP/PDF/font rendering, polytonic search, parallel text, annotations, A5 export and installer content packages. If Ancient Greek Literature is a distinct product/repo, locate exact owner under LNX-14; do not assume or duplicate it.",
+      "acceptance": "Actual full rights-cleared corpus offline, Greek/polytonic typography, search, translation alignment, notes, exports and installed content gauges match Windows, no missing works or placeholder data.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-12",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "priority": "P1",
+      "title": "World Literature Linux reader",
+      "products": "Pagkosmia-Logotechnia-App",
+      "scope": "Reuse canonical public reader corpus, exact R260 recovery and existing publication/translation tooling; share portable reader infrastructure with HELLENIKA where already compatible. Avalonia/Linux rendering, portable alternative to WebView2, annotations, complete collection updates and offline A5/EPUB where already approved. No second private/public corpus owner.",
+      "acceptance": "Actual rights-cleared corpus and complete collections readable/exportable offline, source and translation hashes, bookmarks round trip, fonts and pagination validated against Windows.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-13",
+      "repository": "gs-applabs/EnfiaPro",
+      "priority": "P1",
+      "title": "ENFIA Pro Linux desktop",
+      "products": "EnfiaPro",
+      "scope": "Extract existing tax/E9 rules, calculator, legal source library and project model; Avalonia UI, Linux-compatible PDF/OCR/Excel paths and secure local file handling. No separate calculator, no invented rules, no automatic AADE submission; owner publication gate preserved.",
+      "acceptance": "Identical deterministic tax results for same reviewed rule versions/input, actual E9 imports/exports and document reading with Greek text; legal and owner approval still required.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-LNX-01",
+        "R45-LNX-02",
+        "R45-LNX-03"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+    },
+    {
+      "id": "R45-LNX-14",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P0",
+      "title": "Remaining application discovery and Linux scope",
+      "products": "SoftOne Scheduled Importer, MotionDesk Studio, any distinct Ancient Greek Literature or unlocated active app",
+      "scope": "Locate exact repository, ownership and current product scope without assuming it is absent or complete. Windows-specific ERP desktop automation cannot be mirrored natively if vendor lacks Linux client/API: deliver approved portable scheduling/import preparation, supported vendor API or Windows bridge as applicable, explicitly mark remote Windows dependency; no fake native SoftOne runtime. MotionDesk reuse existing cinematic owner where appropriate. Apply same universal Linux admission to any recovered active product, no archive reactivation.",
+      "acceptance": "Exact source and vendor/platform evidence, owner-approved product-specific Linux capability and acceptance matrix; if unlocated or vendor-restricted, explicit blocked state, not silent exemption or completion. No new product without owner approval.",
+      "disposition": "new_cross_platform_requirement",
+      "evidence": "LINUX-COMPATIBILITY.md",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "sourceAbsenceProven": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04"
+      ],
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
     }
   ],
   "planningUpdate": "2026-12-17 owner direction: final artifacts, free substantial sources, translation-first and whole famous public-domain collections",
@@ -1108,6 +1494,18 @@
       "canonicalOwnerPreserved": true,
       "localDiskAccess": "not available in this chat; user or explicitly authorized local execution required",
       "durableCrossSession": "GitHub manifests and allowed text shards"
+    },
+    "crossPlatform": {
+      "mandatory": true,
+      "windows": "win-x64 existing functionality preserved",
+      "linux": "native desktop linux-x64; broad modern distro compatibility; explicit per-feature capabilities",
+      "arm64": "optional later validation, not assumed",
+      "desktopFramework": "Avalonia open-source candidate, Electron existing; platform adapters",
+      "distroCertification": "actual tested versions only; capability-based best effort for other compatible distributions",
+      "noMandatoryWineOrPaidRuntime": true,
+      "noPlatformFeatureFabrication": true,
+      "annex": "LINUX-COMPATIBILITY.md",
+      "allNewFeaturesRequirePlatformDisposition": true
     }
   },
   "retiredProposals": [
@@ -1209,5 +1607,6 @@
     "r41RegistryBlob": "9483ab2e42827e873b1ff3f3dfd0d833977b5e92",
     "evidence": "BRANCH-DELTA-REVIEW.md",
     "finalAdmissionRequired": true
-  }
+  },
+  "finalizedDate": "2026-12-17"
 }
