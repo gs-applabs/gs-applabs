@@ -14488,7 +14488,7 @@
             10,
             26
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: gateway setup labels, connection hints and route notices in 14 languages; city-scoped weather warning state committed; full branch reconciliation and remaining provider/host gates open"
         },
         {
           "number": 15,
@@ -14912,6 +14912,39 @@
           "testsRun": false,
           "release": false,
           "remaining": "npm ci and Windows .NET 11 build/runtime unverified; other branches and remaining feature/artwork scope open"
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "Crawler source reconciliation and functional corrections in existing 20-pass queue",
+          "passNumber": 14,
+          "relatedPasses": [
+            1,
+            13
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/OpsisNewsCrawler",
+          "commit": "c0889d3f45c75daf62eb1243783c19e796f86607",
+          "branch": "main",
+          "parent": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "reviewedBranches": [
+            {
+              "head": "101558a1bf660328dc8c09620d63db4cd7d46dbc",
+              "identical": 34,
+              "unique": 0,
+              "overlap": 31
+            },
+            {
+              "head": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
+              "identical": 4,
+              "unique": 8,
+              "overlap": 19
+            }
+          ],
+          "implementation": "18 files: recover five existing gateway setup strings per locale and add route notice in 14 languages; show gateway-specific setup hint/token label, invalid token feedback and hide unused credential/port wrappers; existing privacy and consent enforcement retained. Scope tray weather alert icon to current city and enabled demand; clear obsolete in-memory warning on demand reconciliation. Keep profile checkpoint and existing gateway client, no duplicate mechanism. Main verified after publish.",
+          "remaining": "Full semantic merges still pending; remaining gateway privacy localization and UI button wording, old checkpoint migration and read-later deletion policy unresolved; weather runtime and native layout not tested.",
+          "testsRun": false,
+          "release": false
         }
       ],
       "conversationRequirementRegistry": {
