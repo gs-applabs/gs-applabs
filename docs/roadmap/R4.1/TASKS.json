@@ -13944,6 +13944,19 @@
             "62d602ba556f0295e665feb21cadaff6a2017e5e"
           ],
           "scope": "Imported 25 exact UI-only blobs, retained newer Cinematic source and CompositionPaneBinding lifecycle; reconciled three workflows preserving version/design, exact rebuild, native version resource, and historical optional GearWin diagnostic. Five active refs verified. No frozen production pin changes."
+        },
+        {
+          "repository": "gs-applabs/Opsis",
+          "commit": "02f8b5ce0788c98902af52ffbd1f839f55bc2348",
+          "branches": [
+            "develop/3.6.0.3800",
+            "claude/3800-r4-nonvisual"
+          ],
+          "parents": [
+            "8e4e2c83d71a5844c4df7a150333a7df8971eae7",
+            "6f318ddd236e61659e25c85bdfc408225a2bab78"
+          ],
+          "scope": "Recover exact existing 22 presentation paths, retain all development-only changes, reconcile adaptive README and existing screenshots; shared ComboBox painter gains DPI inset, RTL alignment and single-line ellipsis while retaining high contrast, native ownership and focus. Main unchanged. Active refs verified."
         }
       ],
       "activeRefsEnumerated": 510,
@@ -13979,22 +13992,6 @@
           ],
           "heads": [
             "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c"
-          ]
-        },
-        {
-          "repository": "gs-applabs/Opsis",
-          "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
-          "branches": [
-            "develop/3.6.0.3800",
-            "claude/3800-r4-nonvisual"
-          ],
-          "parents": [
-            "9433508c981209199fa3024c066df03f531898af",
-            "24cb61922e53ad1e357c84de61f94909f81cb7bb"
-          ],
-          "heads": [
-            "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
-            "2dff6bc424d61755af7ac4a60a1494c242ffd3c2"
           ]
         },
         {
@@ -14107,6 +14104,22 @@
             "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
             "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
             "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b"
+          ]
+        },
+        {
+          "repository": "gs-applabs/Opsis",
+          "commit": "02f8b5ce0788c98902af52ffbd1f839f55bc2348",
+          "branches": [
+            "develop/3.6.0.3800",
+            "claude/3800-r4-nonvisual"
+          ],
+          "parents": [
+            "8e4e2c83d71a5844c4df7a150333a7df8971eae7",
+            "6f318ddd236e61659e25c85bdfc408225a2bab78"
+          ],
+          "heads": [
+            "02f8b5ce0788c98902af52ffbd1f839f55bc2348",
+            "02f8b5ce0788c98902af52ffbd1f839f55bc2348"
           ]
         }
       ],
@@ -14557,37 +14570,34 @@
       "pass22Closed": false,
       "latestExecution": {
         "date": "2026-12-17",
-        "scope": "UGP01/02 actual two-parent merge: OPSIS.UI 0.7.0 and Cinematic",
+        "scope": "UGP01 actual OPSIS candidate/main two-parent merge and shared UI code reconciliation",
         "relatedPasses": [
           1,
-          2
+          3,
+          4
         ],
         "passClosed": false,
         "passCredit": 0,
-        "repository": "gs-applabs/Opsis.UI-public",
-        "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+        "repository": "gs-applabs/Opsis",
+        "commit": "02f8b5ce0788c98902af52ffbd1f839f55bc2348",
         "parents": [
-          "3cfd5df34ed68fdd45b0582612f6eb4684fea0cd",
-          "62d602ba556f0295e665feb21cadaff6a2017e5e"
+          "8e4e2c83d71a5844c4df7a150333a7df8971eae7",
+          "6f318ddd236e61659e25c85bdfc408225a2bab78"
         ],
         "branches": [
-          "chatgpt/cinematic-code-first-r135",
-          "feat/cinematic-claude-r134",
-          "feat/ui-nonvisual-sync01",
-          "candidate/ui-0.7.0",
-          "chatgpt/ui070-version-parity"
+          "develop/3.6.0.3800",
+          "claude/3800-r4-nonvisual"
         ],
         "files": {
-          "cinematicOnly": 49,
-          "uiOnly": 25,
-          "identical": 37,
-          "overlap": 19
+          "developmentOnly": 626,
+          "mainOnly": 22,
+          "overlap": 2
         },
-        "implementation": "Imported 25 exact UI-only blobs, retained newer Cinematic source and CompositionPaneBinding lifecycle; reconciled three workflows preserving version/design, exact rebuild, native version resource, and historical optional GearWin diagnostic. Five active refs verified. No frozen production pin changes.",
+        "implementation": "Recover exact existing 22 presentation paths, retain all development-only changes, reconcile adaptive README and existing screenshots; shared ComboBox painter gains DPI inset, RTL alignment and single-line ellipsis while retaining high contrast, native ownership and focus. Main unchanged. Active refs verified.",
         "testsRun": false,
         "visualAssetsProduced": false,
         "release": false,
-        "remaining": "Delivery/main and other historical refs, consumer exact build/manifest and native acceptance; no complete semantic or runtime closure."
+        "remaining": "Other branch dispositions, core and native visual/functional acceptance remain open."
       },
       "executionHistory": [
         {
@@ -15113,6 +15123,37 @@
           "visualAssetsProduced": false,
           "release": false,
           "remaining": "Delivery/main and other historical refs, consumer exact build/manifest and native acceptance; no complete semantic or runtime closure."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "UGP01 actual OPSIS candidate/main two-parent merge and shared UI code reconciliation",
+          "relatedPasses": [
+            1,
+            3,
+            4
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/Opsis",
+          "commit": "02f8b5ce0788c98902af52ffbd1f839f55bc2348",
+          "parents": [
+            "8e4e2c83d71a5844c4df7a150333a7df8971eae7",
+            "6f318ddd236e61659e25c85bdfc408225a2bab78"
+          ],
+          "branches": [
+            "develop/3.6.0.3800",
+            "claude/3800-r4-nonvisual"
+          ],
+          "files": {
+            "developmentOnly": 626,
+            "mainOnly": 22,
+            "overlap": 2
+          },
+          "implementation": "Recover exact existing 22 presentation paths, retain all development-only changes, reconcile adaptive README and existing screenshots; shared ComboBox painter gains DPI inset, RTL alignment and single-line ellipsis while retaining high contrast, native ownership and focus. Main unchanged. Active refs verified.",
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "Other branch dispositions, core and native visual/functional acceptance remain open."
         }
       ],
       "conversationRequirementRegistry": {
@@ -15144,6 +15185,8 @@
   "conversationRequirementRegistry": {
     "path": "CLAUDE-CUMULATIVE/CONVERSATION-REQUIREMENTS.json",
     "entries": 35,
-    "fullCoverageVerified": false
+    "fullCoverageVerified": false,
+    "latestReconciliation": "b5c7841f8de33d92a84ea058bc3c624ef583f0b7",
+    "scope": "Owner exclusions and cross-conversation retrieval; 35 historical IDs retained including two inactive/delegated dispositions."
   }
 }
