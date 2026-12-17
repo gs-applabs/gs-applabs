@@ -9,7 +9,8 @@
     "requiresExplicitOwnerApproval": true,
     "requiresFinalBaselineDeltaAudit": true,
     "requiresFeasibilityAndFreeSourceGate": true,
-    "requiresLinuxArchitectureAdmission": true
+    "requiresLinuxArchitectureAdmission": true,
+    "requiresNativeOwnershipDesignAdmission": true
   },
   "count": 65,
   "tasks": [
@@ -34,7 +35,8 @@
       "disposition": "delta",
       "evidence": "Opsis.UI design/opsis-ui6-tokens.json; src/Opsis.UI/Tokens.cs; R4.1 passes 6/24",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-UI-03",
@@ -57,7 +59,8 @@
       "disposition": "delta",
       "evidence": "Opsis.UI-public tools/cinematic-engine/batch.py (dc59b07); scenes.py (d8eb616); R4.1 passes 17–19",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-UI-04",
@@ -80,15 +83,16 @@
       "disposition": "conditional_delta",
       "evidence": "Opsis.UI controls, tokens and R4.1 0.7 producer gates; existing gallery not exhaustively examined",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-OPS-01",
       "repository": "gs-applabs/Opsis",
       "priority": "P1",
       "title": "Context rules and workspace transition simulation",
-      "scope": "Extend existing profile transaction: explainable opt-in rules, dry-run topology map and portable monitor remapping across changed hardware if absent. Absorbs OPS-05.",
-      "acceptance": "Rules are deterministic, show differences, never switch shell without consent; 1/2/3-monitor restore and rollback using existing owner.",
+      "scope": "Extend existing profile transaction: explainable opt-in rules, dry-run topology map and portable monitor remapping across changed hardware if absent. Absorbs OPS-05.\nNative coexistence amendment: Apply exclusive native or GS ownership to workspace/shell resources; reuse ShellAuthorityManager; preserve external changes on recovery.",
+      "acceptance": "Rules are deterministic, show differences, never switch shell without consent; 1/2/3-monitor restore and rollback using existing owner.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -103,7 +107,8 @@
       "disposition": "delta",
       "evidence": "Opsis WorkspaceProfileService.cs (3296600), VirtualWorkspaces.cs, MonitorTopologyService.cs, ProfileMonitorMappingDialog.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-OPS-02",
@@ -126,15 +131,16 @@
       "disposition": "delta",
       "evidence": "Opsis ExplorerSessionStore.cs (6742fef), OpsisExplorerStudioForm.cs, ExplorerViewProfiles.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-OPS-03",
       "repository": "gs-applabs/Opsis",
       "priority": "P1",
       "title": "24 demonstrably new finished scenes",
-      "scope": "Inventory existing standard/weather/add-on/seasonal/astronomy and all source variants; 24 new distinct scenes after removing overlap, not remaking Red Canyon/Winter Pines/Firefly or other R4.1 obligations.",
-      "acceptance": "24 distinct rights-cleared original gallery entries with native static UHD, actual motion video under approved quality contract, provenance and real install/playback; no web reference as output.",
+      "scope": "Inventory existing standard/weather/add-on/seasonal/astronomy and all source variants; 24 new distinct scenes after removing overlap, not remaking Red Canyon/Winter Pines/Firefly or other R4.1 obligations.\nNative coexistence amendment: Separate cinematic content production from playback owner. Native video/day-night wallpaper is observed experimental only; native rendering/setting integration only with verified public API or explicit user Windows Settings handoff. No concurrent GS WorkerW, decoder/WebView or wallpaper timer when Windows owns same scope; static fallback if uncertain.",
+      "acceptance": "24 distinct rights-cleared original gallery entries with native static UHD, actual motion video under approved quality contract, provenance and real install/playback; no web reference as output.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -150,15 +156,16 @@
       "disposition": "content_delta",
       "evidence": "Opsis WallpaperGalleryCatalog.cs, WeatherSceneComposer.cs; Cinematic scenes.py; R4.1 gallery/visual passes 16/19",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-OPS-04",
       "repository": "gs-applabs/Opsis",
       "priority": "P2",
       "title": "Theme recipe variant editor",
-      "scope": "Existing theme packs, preview and transactional install are baseline. Add side-by-side recipe comparison, named variants and selective non-destructive component reuse only if absent.",
-      "acceptance": "Existing bundle schema/owner reused; deterministic variants, preview and conflict-safe reversible apply.",
+      "scope": "Existing theme packs, preview and transactional install are baseline. Add side-by-side recipe comparison, named variants and selective non-destructive component reuse only if absent.\nNative coexistence amendment: Native theme settings vs GS theme variants: no simultaneous writers; preserve user changes and never overwrite unmanaged settings.",
+      "acceptance": "Existing bundle schema/owner reused; deterministic variants, preview and conflict-safe reversible apply.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -173,15 +180,16 @@
       "disposition": "delta",
       "evidence": "Opsis OpsisThemeBundle.cs (911cc25), ThemeManager, existing reviewed import/export",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-OPS-06",
       "repository": "gs-applabs/Opsis",
       "priority": "P3",
       "title": "Focus-aware dashboard composition",
-      "scope": "Only user-authored focus/briefing layout policies over existing widgets, no new feed engine; defer if insufficient differentiated value.",
-      "acceptance": "Actual offline widget composition with opt-in scheduling and resource budgets.",
+      "scope": "Only user-authored focus/briefing layout policies over existing widgets, no new feed engine; defer if insufficient differentiated value.\nNative coexistence amendment: Widgets and taskbar/Start surfaces must not duplicate native host or polling; non-overlapping supplemental content only.",
+      "acceptance": "Actual offline widget composition with opt-in scheduling and resource budgets.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -196,7 +204,8 @@
       "disposition": "conditional_delta",
       "evidence": "Opsis existing widgets/dashboard; R4.1 O24/O25 and cross-app shell integration",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GW-01",
@@ -219,15 +228,16 @@
       "disposition": "delta",
       "evidence": "GearWin HealthTimelineService.cs (18f92e6), HealthScoreHistoryService, DiskHealthHistoryService",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GW-02",
       "repository": "gs-applabs/GearWin",
       "priority": "P1",
       "title": "Maintenance dependency planning",
-      "scope": "Existing schedules not new. Only risk/impact preview, dependency-aware sequencing and consented maintenance plan across existing operations, if not already wired.",
-      "acceptance": "Dry-run, prerequisite/risk details, per-operation consent and rollback feasibility; existing scheduler reused.",
+      "scope": "Existing schedules not new. Only risk/impact preview, dependency-aware sequencing and consented maintenance plan across existing operations, if not already wired.\nNative coexistence amendment: Use native Windows Update/Task Scheduler/Defender/storage settings where supported; no second scheduler, servicing engine or competing optimizer writes. ViVeTool remains one GearWin owner; flag success not functional capability.",
+      "acceptance": "Dry-run, prerequisite/risk details, per-operation consent and rollback feasibility; existing scheduler reused.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -242,7 +252,8 @@
       "disposition": "delta",
       "evidence": "GearWin TaskSchedulerService.cs (a33fdec), MaintenanceCenterWindow, SystemMaintenanceService",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GW-03",
@@ -265,7 +276,8 @@
       "disposition": "conditional_delta",
       "evidence": "GearWin integration/gearwin-7.3-visual-performance; PerformanceProfileService; R4.1 Performance scope",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GW-04",
@@ -288,7 +300,8 @@
       "disposition": "delta",
       "evidence": "GearWin DuplicateFileService.cs (edd1f6a) read-only SHA256 scan and separate deletion review",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GW-05",
@@ -311,7 +324,8 @@
       "disposition": "conditional_delta",
       "evidence": "GearWin migration/GearWin.Migration.Core/ApplicationInventory.cs, PackagePlanner.cs, PackageVerification.cs, ProfileBundle.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-MED-01",
@@ -334,15 +348,16 @@
       "disposition": "delta",
       "evidence": "Media Suite music-library.js (3b4e389), renderer/photolib.js, metadata modules",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-MED-02",
       "repository": "gs-applabs/OpsisMediaSuite",
       "priority": "P1",
       "title": "Endpoint comparison/calibration workflow",
-      "scope": "Existing equalizer, DSP and endpoint inventory baseline. Add measured A/B loudness and saved calibration differences only if absent.",
-      "acceptance": "Actual audio endpoint measurements and clipping checks; no fake calibration or hidden gain.",
+      "scope": "Existing equalizer, DSP and endpoint inventory baseline. Add measured A/B loudness and saved calibration differences only if absent.\nNative coexistence amendment: One DSP/sink per stream/device where resources conflict; respect existing Media Suite audio ownership gate and OS audio processing; no double equalization or gain.",
+      "acceptance": "Actual audio endpoint measurements and clipping checks; no fake calibration or hidden gain.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -357,7 +372,8 @@
       "disposition": "conditional_delta",
       "evidence": "Media Suite renderer/audiolib.js, native-player/AudioEndpointInventory.cs; R4.1 DSP",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-MED-03",
@@ -380,7 +396,8 @@
       "disposition": "delta",
       "evidence": "Media Suite subtitle-autosync.js (f692d4b), subtitle-batch.js, subtitle-multi.js",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-MED-04",
@@ -403,7 +420,8 @@
       "disposition": "delta",
       "evidence": "Media Suite renderer/photo.js, photolib.js, photo-metadata.js; R4.1 Photo/Collage pass 23",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-MED-05",
@@ -426,7 +444,8 @@
       "disposition": "content_delta",
       "evidence": "Media Suite existing renderer/collage.js and R4.1 creative visual work",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-KOM-01",
@@ -449,7 +468,8 @@
       "disposition": "conditional_delta",
       "evidence": "Kombos Services/GatewayServer.cs, PendingWrites.cs, PluginTrust.cs; R4.1 gateway/tool consent",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-KOM-02",
@@ -472,7 +492,8 @@
       "disposition": "delta",
       "evidence": "Kombos ProjectMemoryStore.cs (caf1862) indexes paths/hashes, not file contents",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-KOM-03",
@@ -495,7 +516,8 @@
       "disposition": "conditional_delta",
       "evidence": "Kombos UsageLogStore.cs, GatewayAttemptBudget.cs, provider clients",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-KOM-04",
@@ -518,7 +540,8 @@
       "disposition": "content_delta",
       "evidence": "Kombos PresetsStore.cs (2006de4) already stores presets/personas",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-NEWS-01",
@@ -541,7 +564,8 @@
       "disposition": "delta",
       "evidence": "Crawler NewsArchive.cs (1c940ab) records title changes; EmergingTopics.cs (5521a2f), HeadlineDedup.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-NEWS-02",
@@ -564,7 +588,8 @@
       "disposition": "delta",
       "evidence": "Crawler NewsArchive.cs (1c940ab), NewsDigest.cs, NewsKeywordFilter.cs, Portfolio.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-NEWS-03",
@@ -587,7 +612,8 @@
       "disposition": "conditional_delta",
       "evidence": "Crawler MarketMetrics.cs, Portfolio.cs, EconomicCalendar.cs, FinanceSourcePolicy.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-CHR-01",
@@ -610,7 +636,8 @@
       "disposition": "delta",
       "evidence": "Chronikologio GenealogyGraph.cs, AtlasCatalog.cs (1518b63), HistoryLink.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-CHR-02",
@@ -633,7 +660,8 @@
       "disposition": "content_delta",
       "evidence": "Chronikologio AtlasCatalog.cs (1518b63), HistoryCatalog, HistoryQuizDialog.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-CHR-03",
@@ -656,7 +684,8 @@
       "disposition": "content_delta",
       "evidence": "Chronikologio CulturalPack.cs, PersonalCalendar.cs, CalendarTools.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-CHR-04",
@@ -679,7 +708,8 @@
       "disposition": "delta",
       "evidence": "Chronikologio MuseumCatalog.cs (f617e3e), local Met object data; HistoryQuizDialog.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-HEL-02",
@@ -703,7 +733,8 @@
       "disposition": "conditional_delta",
       "evidence": "HELLENIKA editorial-reviews, herodotus-audit, thucydides-audit, reader R41-LIB-13",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-HEL-03",
@@ -727,7 +758,8 @@
       "disposition": "content_delta",
       "evidence": "HELLENIKA consolidated-manifest.json (0f6bc54), data/library-audit, translation-master and R4.1 passes 33/34",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-HEL-04",
@@ -751,7 +783,8 @@
       "disposition": "conditional_delta",
       "evidence": "R4.1 reader glossary/concordance/search/speech and existing texts",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-PGK-01",
@@ -775,7 +808,8 @@
       "disposition": "conditional_delta",
       "evidence": "R41-LIB-14 literary movements, series, journal; R4.1 reader scope",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-PGK-02",
@@ -799,7 +833,8 @@
       "disposition": "conditional_delta",
       "evidence": "R41-LIB-08/14/16 author details, movement/journal and export",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-PGK-03",
@@ -823,7 +858,8 @@
       "disposition": "content_delta",
       "evidence": "R260 manifest (709df68) already has Verne, Holmes, Dumas opening/preface, Hugo and other works; R125 coverage (4d1f91e) historical only",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-PGK-04",
@@ -847,7 +883,8 @@
       "disposition": "conditional_delta",
       "evidence": "R41-LIB-12/14/16/18 reading journal, annotations, export, accessibility",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-ENF-01",
@@ -870,7 +907,8 @@
       "disposition": "conditional_delta",
       "evidence": "EnfiaPro Calculator.cs, ProjectFile.cs, E9Store.cs, ReportService.cs",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-ENF-02",
@@ -893,7 +931,8 @@
       "disposition": "conditional_delta",
       "evidence": "EnfiaPro Calculator, Usufruct, InheritanceCalculator, DonationCalculator, E9Draft",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-ENF-03",
@@ -916,7 +955,8 @@
       "disposition": "delta",
       "evidence": "EnfiaPro DocLibrary.cs (c8692e8) already imports PDFs, stores local reviewed text and indexes",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-ENF-04",
@@ -939,7 +979,8 @@
       "disposition": "conditional_delta",
       "evidence": "EnfiaPro E9Audit.cs (2de60f4), E9Draft, E9Import, E9Tools; R4.1 E9 correctness",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-WEB-01",
@@ -962,7 +1003,8 @@
       "disposition": "delta",
       "evidence": "gs-applabs product-features.js, product.js, product.css; existing product pages",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-WEB-02",
@@ -985,7 +1027,8 @@
       "disposition": "conditional_delta",
       "evidence": "gs-applabs catalog.js, distribution/catalogue-approvals.json, release-data.js",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-WEB-03",
@@ -1008,15 +1051,16 @@
       "disposition": "delta",
       "evidence": "gs-applabs support.html, release-preflight.ps1",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GOV-01",
       "repository": "gs-applabs/gs-applabs",
       "priority": "P0",
       "title": "Activation and exact baseline delta",
-      "scope": "Keep R4.1 sole active. Reconcile all relevant divergent exact heads and open PRs, resolve inherited requirements and final acceptance before activation.",
-      "acceptance": "Owner approval, complete R4.1 closure and per-task unique residual evidence. No unreviewed assumption.",
+      "scope": "Keep R4.1 sole active. Reconcile all relevant divergent exact heads and open PRs, resolve inherited requirements and final acceptance before activation.\nNative coexistence amendment: At activation, audit all native/third-party overlaps across final R4.1 branches and current Windows stable/Insider releases. Each feature has an explicit owner and transition/failure contract; preserve ongoing R4.1 fixes.",
+      "acceptance": "Owner approval, complete R4.1 closure and per-task unique residual evidence. No unreviewed assumption.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -1027,15 +1071,16 @@
       "disposition": "gate",
       "evidence": "R4.1 TASKS 9483ab2; source closure plan passes 1–46 and SYNC01",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GOV-02",
       "repository": "gs-applabs/gs-applabs",
       "priority": "P1",
       "title": "Opt-in portable cross-app preferences",
-      "scope": "Only non-sensitive shareable profile values and deep-link contracts beyond existing interop; no new central data owner.",
-      "acceptance": "Explicit scope/consent, encryption where appropriate, actual round-trip and independent app ownership.",
+      "scope": "Only non-sensitive shareable profile values and deep-link contracts beyond existing interop; no new central data owner.\nNative coexistence amendment: Global shortcut registry/check against Windows, Office365 and installed apps; avoid foreground app shortcuts even if RegisterHotKey succeeds; release on disable, never intercept reserved OS input. Reuse existing HotkeyManager and per-app owners.",
+      "acceptance": "Explicit scope/consent, encryption where appropriate, actual round-trip and independent app ownership.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -1049,15 +1094,16 @@
       "disposition": "conditional_delta",
       "evidence": "R4.1 common gateway/interop/ownership, Opsis workspace profiles",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GOV-03",
       "repository": "gs-applabs/gs-applabs",
       "priority": "P1",
       "title": "Measured user-workflow quality trends",
-      "scope": "Do not repeat CI, release tests or certification. Add longitudinal actual performance and resource regression budgets measured after final R4.1 baseline.",
-      "acceptance": "Comparable workloads and hardware; actual results, no arbitrary target guarantee.",
+      "scope": "Do not repeat CI, release tests or certification. Add longitudinal actual performance and resource regression budgets measured after final R4.1 baseline.\nNative coexistence amendment: Include matched idle/active CPU, GPU engines, VRAM/RAM, wakeups, energy where sensor exists, frame pacing and crash/handle evidence for native-only vs GS-only; measure no duplicate active resource consumers, no fixed unsupported threshold.",
+      "acceptance": "Comparable workloads and hardware; actual results, no arbitrary target guarantee.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -1071,7 +1117,8 @@
       "disposition": "delta",
       "evidence": "R4.1 CI/QA policy; source closure acceptance passes 41–46",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-GOV-04",
@@ -1092,7 +1139,8 @@
       "disposition": "gate",
       "evidence": "Owner amendment; R4.1 existing rights/approval gates",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LIT-01",
@@ -1115,7 +1163,8 @@
       "disposition": "delta",
       "evidence": "HELLENIKA prepare_offline.py (37b5fce), apply_translation_deltas.py (6e58229); PGK recover_corpus_local.py (e45ff5b), prepare_source_backlog.py (46bb5e1); R260 322818484 bytes",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LIT-02",
@@ -1139,7 +1188,8 @@
       "disposition": "delta",
       "evidence": "PGK prepare_translation_batch.py (005fb37) already bounds by blocks and chars; translation-glossaries, HELLENIKA drafts/checkpoint; central file_scope_lease.py",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LIT-03",
@@ -1163,7 +1213,8 @@
       "disposition": "delta",
       "evidence": "HELLENIKA apply_translation_deltas.py (6e58229), editorial-reviews; PGK export_completed_editorial_corpus.py (abc3dae), replay_editorial_r376.py, editorial-certification",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LIT-04",
@@ -1187,7 +1238,8 @@
       "disposition": "delta",
       "evidence": "PGK export_completed_editorial_corpus.py (abc3dae), pack_corpus.py, verify_exports.py; HELLENIKA publish_unified_data.py, render_active_author_covers.py; R4.1 art/export",
       "sourceAbsenceProven": false,
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-01",
@@ -1195,8 +1247,8 @@
       "priority": "P0",
       "title": "Cross-platform architecture and capability contract",
       "products": "All active products",
-      "scope": "Extract only portable logic into net11.0 libraries, preserve Windows UI and APIs behind explicit OS providers. Inventory all native dependencies, architecture, filesystem, privileges, licenses, and existing Linux paths. Define capability matrix per product/desktop/distro; every feature must be native equivalent, portable, explicitly OS-specific, or blocked. Native Linux desktop apps, no mandatory Wine/VM or paid service.",
-      "acceptance": "Build and run shared-core tests on Windows and Linux; no Windows API reachable on Linux; existing Windows API/ABI and data preserved. Exact baseline source and capability inventory approved before ports.",
+      "scope": "Extract only portable logic into net11.0 libraries, preserve Windows UI and APIs behind explicit OS providers. Inventory all native dependencies, architecture, filesystem, privileges, licenses, and existing Linux paths. Define capability matrix per product/desktop/distro; every feature must be native equivalent, portable, explicitly OS-specific, or blocked. Native Linux desktop apps, no mandatory Wine/VM or paid service.\nNative coexistence amendment: Extend existing ShellAuthorityManager and platform owner adapters, do not introduce a competing coordinator or duplicate GearWin ViVeTool owner. Capability evidence and exclusive per-resource leases, journaled handoff, external-change yield, conservative default.",
+      "acceptance": "Build and run shared-core tests on Windows and Linux; no Windows API reachable on Linux; existing Windows API/ABI and data preserved. Exact baseline source and capability inventory approved before ports.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "disposition": "new_cross_platform_requirement",
       "evidence": "LINUX-COMPATIBILITY.md",
       "state": "draft_blocked_by_R4_1",
@@ -1207,7 +1259,8 @@
         "R45-GOV-01",
         "R45-GOV-04"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-02",
@@ -1226,7 +1279,8 @@
       "dependsOn": [
         "R45-LNX-01"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-03",
@@ -1245,7 +1299,8 @@
       "dependsOn": [
         "R45-LNX-01"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-04",
@@ -1253,8 +1308,8 @@
       "priority": "P1",
       "title": "Linux compatibility and Windows regression matrix",
       "products": "All active products",
-      "scope": "Use existing GearWin distro test workflow as evidence and reuse compatible patterns, not desktop certification. Container tests for cores/package managers, VM or actual desktop tests for GNOME/KDE/Xfce/Cinnamon and Wayland/X11. Current supported x86_64 versions of Debian/Ubuntu, Mint/Pop!_OS, Fedora/RHEL-family, Arch/Manjaro/EndeavourOS, openSUSE, Alpine, NixOS and immutable systems. Gentoo, Void, Slackware and derivatives via capability-based tests and community tier. ARM64 optional follow-on only after dependency audit; no x86_64 package claim on ARM. Free CI limits and local VM capacity verified.",
-      "acceptance": "Versioned public compatibility table per app/distro/desktop/architecture; actual results with exact SHA and artifact. Windows full regression, Linux native install/run/core functionality, accessibility, permissions, offline, update and rollback. Untested listed separately; no blanket claim all distributions certified. No privileged tests on personal disks.",
+      "scope": "Use existing GearWin distro test workflow as evidence and reuse compatible patterns, not desktop certification. Container tests for cores/package managers, VM or actual desktop tests for GNOME/KDE/Xfce/Cinnamon and Wayland/X11. Current supported x86_64 versions of Debian/Ubuntu, Mint/Pop!_OS, Fedora/RHEL-family, Arch/Manjaro/EndeavourOS, openSUSE, Alpine, NixOS and immutable systems. Gentoo, Void, Slackware and derivatives via capability-based tests and community tier. ARM64 optional follow-on only after dependency audit; no x86_64 package claim on ARM. Free CI limits and local VM capacity verified.\nNative coexistence amendment: Test OS cumulative update/build/UBR, feature rollout reversal, driver/shell restart, lock/sleep/resume, multi-display, battery/fullscreen, native Settings changes, simultaneous competing requests and third-party presence. Separate supported stable and experimental test lanes; no preview certification.",
+      "acceptance": "Versioned public compatibility table per app/distro/desktop/architecture; actual results with exact SHA and artifact. Windows full regression, Linux native install/run/core functionality, accessibility, permissions, offline, update and rollback. Untested listed separately; no blanket claim all distributions certified. No privileged tests on personal disks.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
       "disposition": "new_cross_platform_requirement",
       "evidence": "LINUX-COMPATIBILITY.md",
       "state": "draft_blocked_by_R4_1",
@@ -1265,7 +1320,8 @@
         "R45-LNX-01",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-05",
@@ -1286,7 +1342,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-06",
@@ -1307,7 +1364,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-07",
@@ -1328,7 +1386,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-08",
@@ -1349,7 +1408,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-09",
@@ -1370,7 +1430,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-10",
@@ -1391,7 +1452,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-11",
@@ -1412,7 +1474,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-12",
@@ -1433,7 +1496,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-13",
@@ -1454,7 +1518,8 @@
         "R45-LNX-02",
         "R45-LNX-03"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     },
     {
       "id": "R45-LNX-14",
@@ -1474,10 +1539,17 @@
         "R45-GOV-01",
         "R45-GOV-04"
       ],
-      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release."
+      "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+      "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
     }
   ],
-  "planningUpdate": "2026-12-17 owner direction: final artifacts, free substantial sources, translation-first and whole famous public-domain collections",
+  "planningUpdate": {
+    "date": "2026-12-17",
+    "scope": "Owner amendment: native OS coexistence, capability monitoring, no double engines",
+    "annex": "NATIVE-OS-COEXISTENCE.md",
+    "previousStatus": "FINAL_PLAN_INACTIVE",
+    "newTaskCount": 0
+  },
   "policy": {
     "noMandatoryPaidDependencies": true,
     "noThinContent": true,
@@ -1506,6 +1578,25 @@
       "noPlatformFeatureFabrication": true,
       "annex": "LINUX-COMPATIBILITY.md",
       "allNewFeaturesRequirePlatformDisposition": true
+    },
+    "nativeOwnership": {
+      "id": "R45-NATIVE-OWNER-CONTRACT",
+      "mandatory": true,
+      "annex": "NATIVE-OS-COEXISTENCE.md",
+      "default": "Respect current owner and user preference; native-first for new configuration only after supported functional admission; never silently migrate.",
+      "modes": [
+        "auto",
+        "native",
+        "gs",
+        "off"
+      ],
+      "experimental": "Explicit isolated lab opt-in only; no automatic ViVeTool changes or undocumented native writes.",
+      "oneOwnerPerResource": true,
+      "resourceScope": "user/session/desktop/display or system-wide as appropriate; global owner if native capability cannot be separated",
+      "failClosed": true,
+      "requireReviewedRevalidationAfterOsChange": true,
+      "requireRealPerformanceComparison": true,
+      "existingR41ObligationsRemainR41": true
     }
   },
   "retiredProposals": [
