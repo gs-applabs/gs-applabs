@@ -14380,7 +14380,7 @@
             4,
             13
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: Shell Picker dependency review layout, blocking markers and keyboard dismissal improved; native lifecycle and era parity remain"
         },
         {
           "number": 4,
@@ -14391,7 +14391,7 @@
             14,
             15
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: Windhawk reviewed setting read/write/restore activity feedback and animation preference added; other personalization residuals open"
         },
         {
           "number": 5,
@@ -14400,7 +14400,7 @@
           "legacyPasses": [
             16
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: real poster priority, validated preview atlas, reduced motion and high contrast gallery UI committed; actual asset/pack and renderer scope open"
         },
         {
           "number": 6,
@@ -14984,6 +14984,34 @@
           "visualAssetsProduced": false,
           "release": false,
           "remaining": "Actual WPF rendering and build not run; further code, branch reconciliation and new visual media assets still open; no corpus/translation writes."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "OPSIS source/UI changes in existing 20-pass registry",
+          "relatedPasses": [
+            3,
+            4,
+            5
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/Opsis",
+          "commit": "8e4e2c83d71a5844c4df7a150333a7df8971eae7",
+          "parent": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "branches": [
+            "develop/3.6.0.3800",
+            "claude/3800-r4-nonvisual"
+          ],
+          "files": [
+            "src/UI/MainWindow.WallpaperGallery.cs",
+            "src/UI/ShellPickerForm.cs",
+            "src/UI/WindhawkReviewedSettingsForm.cs"
+          ],
+          "implementation": "Actual installed poster shown at rest; validate exact sprite atlas geometry before draw, select sprite or procedural hover and stop on hidden or reduced-motion state, reset preview state, high contrast and focus rectangle, accessible selected state. Windhawk reviewed editor uses stage labels and indeterminate activity only when system animation is allowed, retains guarded write/restore. Shell dependency review uses wrap and auto row height, blocking marker and Escape. Prior wallpaper preview/gallery admission and shell preview branches verified ancestors; current main compared for overlapping files. Both active refs advanced/read back.",
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "No new wallpaper imagery/video or physical Windows visual/build validation. Main remains separate; full source and asset closure open."
         }
       ],
       "conversationRequirementRegistry": {
