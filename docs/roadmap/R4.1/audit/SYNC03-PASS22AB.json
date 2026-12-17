@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-17",
+  "scope": "SYNC03 partial / PASS22A-B",
+  "repositoriesEnumerated": 16,
+  "branchAndOpenPRMetadataEnumerated": true,
+  "allChangedHeadsSemanticallyReviewed": false,
+  "allReconciled": false,
+  "media": {
+    "head": "3fe3f851761d40f5b147d073633c3a98f2c48248",
+    "branches": [
+      "chatgpt/r4-visual-closure",
+      "chatgpt/r4-collage-visual-closure"
+    ],
+    "commits": [
+      "8bcb40f7c7eb75706c1d73f74c1b7730066441c0",
+      "64709fa97ea8e4097166ea7902400d8609052b06",
+      "3fe3f851761d40f5b147d073633c3a98f2c48248"
+    ],
+    "scope": "Embedded subtitle audit uses existing five-container ffprobe allowlist; Windows media-key teardown skips global shortcut query/unregister; regression source updated, unexecuted.",
+    "collageA3Ancestor": true
+  },
+  "cinematic": {
+    "canonical": "607b04eda1be4b400e5422bf899eb473429d8399",
+    "r134": "73c7a859871ba30206e299203a71f291ab3aa3b4",
+    "mergeBase": "841bd9ac6ba26fd40cd3568a45066c66815f6a91",
+    "identicalChangedPaths": 362,
+    "unilateralR134Paths": 0,
+    "overlappingPaths": 26,
+    "overlapPaths": [
+      ".gitattributes",
+      ".github/workflows/cinematic-r134.yml",
+      "docs/cinematic-engine/PROGRESS.json",
+      "tools/cinematic-engine/batch.py",
+      "tools/cinematic-engine/bore2d.py",
+      "tools/cinematic-engine/engine.py",
+      "tools/cinematic-engine/fluid_video.py",
+      "tools/cinematic-engine/gltf_motion.py",
+      "tools/cinematic-engine/gltf_pbr.py",
+      "tools/cinematic-engine/hydro.py",
+      "tools/cinematic-engine/mantaflow_backend.py",
+      "tools/cinematic-engine/mantaflow_worker.py",
+      "tools/cinematic-engine/ncnn_sequence.py",
+      "tools/cinematic-engine/offline_ai.py",
+      "tools/cinematic-engine/pbr_scene.py",
+      "tools/cinematic-engine/plate.py",
+      "tools/cinematic-engine/qa-r133/ai_worker.py",
+      "tools/cinematic-engine/quality.py",
+      "tools/cinematic-engine/reactive_fire.py",
+      "tools/cinematic-engine/renderer_dispatch.py",
+      "tools/cinematic-engine/vulkan_composite.py",
+      "tools/cinematic-engine/vulkan_immutable_cache.py",
+      "tools/cinematic-engine/vulkan_raster.py",
+      "tools/cinematic-engine/vulkan_resource_plan.py",
+      "tools/cinematic-engine/vulkan_reuse.py",
+      "tools/cinematic-engine/waves.py"
+    ],
+    "merged": false
+  },
+  "opsis": {
+    "development": "9433508c981209199fa3024c066df03f531898af",
+    "parallel": "24cb61922e53ad1e357c84de61f94909f81cb7bb",
+    "parallelAhead": 48,
+    "parallelBehind": 121,
+    "merged": false
+  },
+  "scheduledPassesRecorded": 21,
+  "pass22Closed": false,
+  "fullSourcePercent": null,
+  "testsExecuted": false,
+  "release": false
+}
