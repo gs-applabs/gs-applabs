@@ -22,3 +22,9 @@ Rights, source provenance, physical host, calendar/DST/accessibility, installer.
 - san-shmera-UI-ADOPTION: Canonical shared UI/host integration — reconcile-current-source; source=unmeasured, acceptance=unmeasured
 
 No new certification; no release approval.
+
+## R41-CROSSAPP-SOURCE-18
+
+[Chronikologio 97ad8d2](https://github.com/gs-applabs/san-shmera/commit/97ad8d2d531494fb335d0ed94565c29505aa5f35), chatgpt/historical-reference-transfer, parent 12c7815: exact AtlasCatalog.cs from divergent main a9b86519 reused (folded title cache, bounded query, empty file guard); new WPF AtlasWorkspace keeps separate ancient/literary query and ancient year on layer switching, adds author layer exact ID/source URL lookup, context tooltip and invariant coordinate display. Two files +32/-8. Existing 16 PGK author records and their pending independent source review unchanged. No new historical data, no duplicate atlas.
+
+No new certification; tests deferred. Source review and host/calendar residuals remain.

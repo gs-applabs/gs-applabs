@@ -70,7 +70,7 @@
       "number": 11,
       "owner": "Chronikologio and EnfiaPro",
       "scope": "Remaining data adapters and rule/form software; authoritative inputs separated",
-      "state": "open"
+      "state": "two commits: atlas cache reconciliation and per-layer filters, E9 draft and clipboard export safety; authority, data, host and remaining form/rule scope open"
     },
     {
       "number": 12,

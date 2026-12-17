@@ -25,3 +25,9 @@ Legal acceptance, actual assessments, current WPF and installer; pre-1979 source
 - EnfiaPro-E07: E9/calculation/accessibility — reconcile-current-source; source=unmeasured, acceptance=unmeasured
 
 No new certification; no release approval.
+
+## R41-CROSSAPP-SOURCE-18
+
+[EnfiaPro 65a8c62](https://github.com/gs-applabs/EnfiaPro/commit/65a8c628805f065a68fc02cc71b0082b9f277d6f), main, parent fc5f0b5: reconciles parallel E9Draft CSV quoting and Greek numeric formatting from integration/opsis-wpf061-net11 d92bce1; extends shared spreadsheet text neutralization to control/fullwidth formula prefixes, stages explicit CSV export in unique sibling temporary file with flush and final overwrite move, applies existing neutralization and flattens embedded tab/CR/LF to spaces only in clipboard TSV projection. Two files +55/-3. No modification of stored properties, rates, E9 columns or law. CSV remains a draft, not an official submission file.
+
+No new certification; tests deferred. Official inputs, data and rules remain separate.
