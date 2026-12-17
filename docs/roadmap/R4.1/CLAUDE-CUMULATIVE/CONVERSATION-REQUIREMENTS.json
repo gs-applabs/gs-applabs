@@ -466,13 +466,25 @@
         "OpsisNewsCrawler-N07"
       ],
       "state": "partial-source",
-      "remaining": "Quote retry recovered in main 29f3244; two competing gateway and price-alert implementations still require reconciliation.",
+      "remaining": "Quote retry recovered in main 29f3244; two competing gateway and price-alert implementations still require reconciliation. Weather persistence and portable settings privacy integrated; legacy migration, other branch deltas and tests remain.",
       "evidence": [
         {
           "repo": "gs-applabs/OpsisNewsCrawler",
           "commit": "f2a3579f03e090c515ed18ce4ca0f6d27e5df090",
           "head": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "572eecc8196fb58f552969d2b2c10d7a0d1cfb36",
+          "head": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "kind": "verified-source-commit"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "head": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "kind": "verified-source-commit"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -491,13 +503,25 @@
         "Kombos-K05"
       ],
       "state": "partial-source",
-      "remaining": "Two active branches merged 6b290f3; other historical branches and actual UI/security acceptance open.",
+      "remaining": "Two active branches merged 6b290f3; other historical branches and actual UI/security acceptance open. Crawler consumer portable credentials/consent protected; exact gateway contract interoperability remains.",
       "evidence": [
         {
           "repo": "gs-applabs/Kombos",
           "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
           "head": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
           "kind": "previously-verified-merge"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "572eecc8196fb58f552969d2b2c10d7a0d1cfb36",
+          "head": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "kind": "verified-source-commit"
+        },
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "head": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "kind": "verified-source-commit"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",

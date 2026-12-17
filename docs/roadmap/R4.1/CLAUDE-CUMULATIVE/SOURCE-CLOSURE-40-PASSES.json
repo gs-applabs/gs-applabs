@@ -427,15 +427,15 @@
       },
       {
         "repository": "gs-applabs/OpsisNewsCrawler",
-        "commit": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+        "commit": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
         "branches": [
           "main"
         ],
         "parents": [
-          "05b46606f418a437b0eaba62316c662476ea34d7"
+          "572eecc8196fb58f552969d2b2c10d7a0d1cfb36"
         ],
         "heads": [
-          "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950"
+          "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c"
         ]
       }
     ],
@@ -706,38 +706,29 @@
     "pass22Closed": false,
     "latestExecution": {
       "date": "2026-12-17",
-      "scope": "Single development lane ULTRA GIGA 01 — source increment A",
+      "scope": "Single development lane ULTRA GIGA 01B",
       "passNumber": 1,
       "passClosed": false,
       "passCredit": 0,
-      "sourceMerge": {
-        "repository": "gs-applabs/Kombos",
-        "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
-        "branches": [
-          "master",
-          "claude/r4-kombos"
-        ],
-        "parents": [
-          "3850a7816205762d25877e224b5a84809e8b4d7b",
-          "bc7b1c7c9369a094558f3296aecff28c00ea6315"
-        ],
-        "sameChangedPaths": 2,
-        "parallelOnlyIntegrated": 5,
-        "overlapsReconciled": 3,
-        "scope": "Session ending, pending conversation saves, host admission, docs and test source. Preserve existing explicit local AI route, attempt budget and disabled global shortcuts. Other legacy branches still pending."
-      },
       "crawler": {
         "repository": "gs-applabs/OpsisNewsCrawler",
-        "commit": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
         "branch": "main",
-        "parent": "05b46606f418a437b0eaba62316c662476ea34d7",
-        "source": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
-        "files": [
-          "src/OpsisNewsCrawler.Core/Quotes.cs",
-          "src/OpsisNewsCrawler.Windows/TickerHost.cs",
-          "tests/OpsisNewsCrawler.Core.Tests/QuoteBackoffTests.cs"
+        "parent": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+        "commits": [
+          "572eecc8196fb58f552969d2b2c10d7a0d1cfb36",
+          "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c"
         ],
-        "scope": "Recover exact quote retry implementation and test source, reset on user refresh. Partial integration only. 17 overlapping paths in pre-integration comparison; 3 same, 11 parallel-only. Distinct AI gateway and price-alert persistence implementations require semantic reconciliation. Another development branch has different Quotes.cs blob; not merged."
+        "head": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+        "changedPaths": 7,
+        "fullMerge": false,
+        "source": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
+        "remaining": [
+          "legacy alert file profile migration",
+          "gateway contract and legacy config migration",
+          "price latch clone semantics",
+          "remaining localizations",
+          "other development branches"
+        ]
       },
       "testsRun": false,
       "visualAssetsProduced": false,
@@ -786,6 +777,45 @@
         },
         "passCredit": 0,
         "testsRun": false,
+        "release": false
+      },
+      {
+        "date": "2026-12-17",
+        "scope": "Single development lane ULTRA GIGA 01 — source increment A",
+        "passNumber": 1,
+        "passClosed": false,
+        "passCredit": 0,
+        "sourceMerge": {
+          "repository": "gs-applabs/Kombos",
+          "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+          "branches": [
+            "master",
+            "claude/r4-kombos"
+          ],
+          "parents": [
+            "3850a7816205762d25877e224b5a84809e8b4d7b",
+            "bc7b1c7c9369a094558f3296aecff28c00ea6315"
+          ],
+          "sameChangedPaths": 2,
+          "parallelOnlyIntegrated": 5,
+          "overlapsReconciled": 3,
+          "scope": "Session ending, pending conversation saves, host admission, docs and test source. Preserve existing explicit local AI route, attempt budget and disabled global shortcuts. Other legacy branches still pending."
+        },
+        "crawler": {
+          "repository": "gs-applabs/OpsisNewsCrawler",
+          "commit": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+          "branch": "main",
+          "parent": "05b46606f418a437b0eaba62316c662476ea34d7",
+          "source": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
+          "files": [
+            "src/OpsisNewsCrawler.Core/Quotes.cs",
+            "src/OpsisNewsCrawler.Windows/TickerHost.cs",
+            "tests/OpsisNewsCrawler.Core.Tests/QuoteBackoffTests.cs"
+          ],
+          "scope": "Recover exact quote retry implementation and test source, reset on user refresh. Partial integration only. 17 overlapping paths in pre-integration comparison; 3 same, 11 parallel-only. Distinct AI gateway and price-alert persistence implementations require semantic reconciliation. Another development branch has different Quotes.cs blob; not merged."
+        },
+        "testsRun": false,
+        "visualAssetsProduced": false,
         "release": false
       }
     ],
