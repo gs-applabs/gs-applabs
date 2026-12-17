@@ -53,13 +53,19 @@
         "GOV-DISTRIBUTION"
       ],
       "state": "partial-source",
-      "remaining": "Verify per consumer, actual assets and updater manifests; signature deferred.",
+      "remaining": "Verify per consumer, actual assets and updater manifests; signature deferred. Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical. Media native player remains net10.0-windows; .NET 11 migration outstanding.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
           "head": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
           "kind": "exact-candidate-commit"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+          "head": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -286,13 +292,19 @@
         "UI-PRODUCER"
       ],
       "state": "partial-source-candidate",
-      "remaining": "Exact candidate exists; production DLL/hash/adoption and consumer certification pending.",
+      "remaining": "Exact candidate exists; production DLL/hash/adoption and consumer certification pending. FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
           "head": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
           "kind": "exact-candidate-commit"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "head": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -309,13 +321,19 @@
         "GearWin-UI-ADOPTION"
       ],
       "state": "partial-source-candidate",
-      "remaining": "Slider/progress candidate source observed; specialized controls and all consumer adoption unverified.",
+      "remaining": "Slider/progress candidate source observed; specialized controls and all consumer adoption unverified. FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
           "head": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
           "kind": "exact-candidate-commit"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "head": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -422,8 +440,15 @@
         "GOV-QA"
       ],
       "state": "partial-source-reported",
-      "remaining": "Exact R7 original unavailable in recovered context; no runtime claim.",
-      "evidence": [],
+      "remaining": "Exact R7 original unavailable in recovered context; no runtime claim. Codex installer QA history merged; retain stronger current provenance, extend PR triggers. Codex ref retained historical. Master remains separate.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/GearWin",
+          "commit": "e5d1bc609adea081708f111d4727682b33fe8651",
+          "head": "e5d1bc609adea081708f111d4727682b33fe8651",
+          "kind": "verified-two-parent-source-merge"
+        }
+      ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
       "visualComplete": null,
@@ -439,13 +464,19 @@
         "OpsisMediaSuite-M08"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Season batch ancestor verified; native transport/DSP/renderer and installed host remain open.",
+      "remaining": "Season batch ancestor verified; native transport/DSP/renderer and installed host remain open. Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical. Media native player remains net10.0-windows; .NET 11 migration outstanding.",
       "evidence": [
         {
           "repo": "gs-applabs/OpsisMediaSuite",
           "commit": "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
           "head": "3fe3f851761d40f5b147d073633c3a98f2c48248",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+          "head": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",

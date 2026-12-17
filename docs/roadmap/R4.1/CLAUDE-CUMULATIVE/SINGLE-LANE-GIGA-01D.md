@@ -1,0 +1,7 @@
+# ULTRA GIGA 01D — UI producer, GearWin and Media Suite
+
+- [gs-applabs/Opsis.UI-public: 62d602b](https://github.com/gs-applabs/Opsis.UI-public/commit/62d602ba556f0295e665feb21cadaff6a2017e5e): FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion.
+- [gs-applabs/GearWin: e5d1bc6](https://github.com/gs-applabs/GearWin/commit/e5d1bc609adea081708f111d4727682b33fe8651): Codex installer QA history merged; retain stronger current provenance, extend PR triggers. Codex ref retained historical. Master remains separate.
+- [gs-applabs/OpsisMediaSuite: 8fde5c0](https://github.com/gs-applabs/OpsisMediaSuite/commit/8fde5c0711e246620f390e6a7481a38d79da50ab): Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical.
+
+All three two-parent commits and six active refs read back. Two older Codex QA refs retained unchanged for provenance, integrated as merge parents. UI delivery candidate binaries remain frozen; no new compiled DLLs. GearWin master release branch unchanged. Media SMTC owner branch already ancestor. Media native player target net10.0-windows and installer lifecycle SDK 10 are concrete .NET 11 requirement residuals. Remaining branch comparisons are not completed mergers. No explicit tests, new artwork, builds or release; push-triggered CI not inspected. No translation writes. GIGA 01 remains open, estimated 24 including current.

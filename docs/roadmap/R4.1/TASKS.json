@@ -13868,6 +13868,45 @@
           "parallelOnlyIntegrated": 0,
           "overlapsReviewed": 26,
           "scope": "Retain all current executable sources and R134 ledger entries; true history merge; only reconciliation doc added."
+        },
+        {
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "branches": [
+            "candidate/ui-0.7.0",
+            "chatgpt/ui070-version-parity"
+          ],
+          "parents": [
+            "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+            "489f33db36cee8ad1daf14a1fb28e5b53068011e"
+          ],
+          "scope": "FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion."
+        },
+        {
+          "repository": "gs-applabs/GearWin",
+          "commit": "e5d1bc609adea081708f111d4727682b33fe8651",
+          "branches": [
+            "feature/gearwin-7.3-ux-quick-wins",
+            "claude/gearwin-7.5-sync01"
+          ],
+          "parents": [
+            "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
+            "6e2a10f8b09822a5b692ebd13ceadc775c0bed69"
+          ],
+          "scope": "Codex installer QA history merged; retain stronger current provenance, extend PR triggers. Codex ref retained historical. Master remains separate."
+        },
+        {
+          "repository": "gs-applabs/OpsisMediaSuite",
+          "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+          "branches": [
+            "chatgpt/r4-visual-closure",
+            "chatgpt/r4-collage-visual-closure"
+          ],
+          "parents": [
+            "3fe3f851761d40f5b147d073633c3a98f2c48248",
+            "22f9fb00006c96a13e1f69df8d90e6b180c61a1d"
+          ],
+          "scope": "Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical."
         }
       ],
       "activeRefsEnumerated": 510,
@@ -13876,36 +13915,6 @@
       "archivedOpenPRs": 12,
       "allReconciled": false,
       "latestHeads": [
-        {
-          "repository": "gs-applabs/OpsisMediaSuite",
-          "commit": "3fe3f851761d40f5b147d073633c3a98f2c48248",
-          "branches": [
-            "chatgpt/r4-collage-visual-closure",
-            "chatgpt/r4-visual-closure"
-          ],
-          "parents": [
-            "64709fa97ea8e4097166ea7902400d8609052b06"
-          ],
-          "heads": [
-            "3fe3f851761d40f5b147d073633c3a98f2c48248",
-            "3fe3f851761d40f5b147d073633c3a98f2c48248"
-          ]
-        },
-        {
-          "repository": "gs-applabs/GearWin",
-          "commit": "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
-          "branches": [
-            "feature/gearwin-7.3-ux-quick-wins",
-            "claude/gearwin-7.5-sync01"
-          ],
-          "parents": [
-            "c202a0d58af2ef8000e0354f307c0923a30445f4"
-          ],
-          "heads": [
-            "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
-            "998ab9c0d77f864d15d935cbef4f1b2183691ef9"
-          ]
-        },
         {
           "repository": "gs-applabs/Kombos",
           "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
@@ -13967,6 +13976,54 @@
             "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
             "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
             "7cf5deabffe8a6f3735750eb9b3334c6acc757ec"
+          ]
+        },
+        {
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "branches": [
+            "candidate/ui-0.7.0",
+            "chatgpt/ui070-version-parity"
+          ],
+          "parents": [
+            "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+            "489f33db36cee8ad1daf14a1fb28e5b53068011e"
+          ],
+          "heads": [
+            "62d602ba556f0295e665feb21cadaff6a2017e5e",
+            "62d602ba556f0295e665feb21cadaff6a2017e5e"
+          ]
+        },
+        {
+          "repository": "gs-applabs/GearWin",
+          "commit": "e5d1bc609adea081708f111d4727682b33fe8651",
+          "branches": [
+            "feature/gearwin-7.3-ux-quick-wins",
+            "claude/gearwin-7.5-sync01"
+          ],
+          "parents": [
+            "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
+            "6e2a10f8b09822a5b692ebd13ceadc775c0bed69"
+          ],
+          "heads": [
+            "e5d1bc609adea081708f111d4727682b33fe8651",
+            "e5d1bc609adea081708f111d4727682b33fe8651"
+          ]
+        },
+        {
+          "repository": "gs-applabs/OpsisMediaSuite",
+          "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+          "branches": [
+            "chatgpt/r4-visual-closure",
+            "chatgpt/r4-collage-visual-closure"
+          ],
+          "parents": [
+            "3fe3f851761d40f5b147d073633c3a98f2c48248",
+            "22f9fb00006c96a13e1f69df8d90e6b180c61a1d"
+          ],
+          "heads": [
+            "8fde5c0711e246620f390e6a7481a38d79da50ab",
+            "8fde5c0711e246620f390e6a7481a38d79da50ab"
           ]
         }
       ],
@@ -14237,55 +14294,61 @@
       "pass22Closed": false,
       "latestExecution": {
         "date": "2026-12-17",
-        "scope": "Single development lane ULTRA GIGA 01C",
+        "scope": "Single development lane ULTRA GIGA 01D",
         "passNumber": 1,
         "passClosed": false,
         "passCredit": 0,
         "merges": [
           {
-            "repository": "gs-applabs/Opsis",
-            "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+            "repository": "gs-applabs/Opsis.UI-public",
+            "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
             "branches": [
-              "develop/3.6.0.3800",
-              "claude/3800-r4-nonvisual"
+              "candidate/ui-0.7.0",
+              "chatgpt/ui070-version-parity"
             ],
             "parents": [
-              "9433508c981209199fa3024c066df03f531898af",
-              "24cb61922e53ad1e357c84de61f94909f81cb7bb"
+              "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+              "489f33db36cee8ad1daf14a1fb28e5b53068011e"
             ],
-            "sameChangedPaths": 45,
-            "parallelOnlyIntegrated": 1,
-            "overlapsReviewed": 13,
-            "scope": "Current ShellAuthority, EPIFANEIA, Spectrum and wallpaper lifecycle retained; historical parity doc recovered; reset TaskbarEngineButton on second failure."
+            "scope": "FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion."
           },
           {
-            "repository": "gs-applabs/Opsis.UI-public",
-            "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+            "repository": "gs-applabs/GearWin",
+            "commit": "e5d1bc609adea081708f111d4727682b33fe8651",
             "branches": [
-              "chatgpt/cinematic-code-first-r135",
-              "feat/ui-nonvisual-sync01",
-              "feat/cinematic-claude-r134"
+              "feature/gearwin-7.3-ux-quick-wins",
+              "claude/gearwin-7.5-sync01"
             ],
             "parents": [
-              "a8fe55d2835690a2c21997a67aa80c900b0f4083",
-              "73c7a859871ba30206e299203a71f291ab3aa3b4"
+              "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
+              "6e2a10f8b09822a5b692ebd13ceadc775c0bed69"
             ],
-            "sameChangedPaths": 362,
-            "parallelOnlyIntegrated": 0,
-            "overlapsReviewed": 26,
-            "scope": "Retain all current executable sources and R134 ledger entries; true history merge; only reconciliation doc added."
+            "scope": "Codex installer QA history merged; retain stronger current provenance, extend PR triggers. Codex ref retained historical. Master remains separate."
+          },
+          {
+            "repository": "gs-applabs/OpsisMediaSuite",
+            "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+            "branches": [
+              "chatgpt/r4-visual-closure",
+              "chatgpt/r4-collage-visual-closure"
+            ],
+            "parents": [
+              "3fe3f851761d40f5b147d073633c3a98f2c48248",
+              "22f9fb00006c96a13e1f69df8d90e6b180c61a1d"
+            ],
+            "scope": "Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical."
           }
         ],
         "testsRun": false,
         "visualAssetsProduced": false,
         "release": false,
         "remaining": [
-          "Other OPSIS branches",
-          "UI producer candidate parity and distribution",
-          "Crawler full merge",
-          "Cinematic production source/asset and actual rendering gates"
-        ],
-        "reviewQualification": "Complete recursive tree comparisons, line-level and targeted semantic review; not exhaustive behavioral proof."
+          "UI candidate vs Cinematic/Composition integration; exact DLL/manifest delivery",
+          "GearWin master: 13 changed paths, 1 identical and 12 overlapping; four overlapping source files reviewed; other branches remain",
+          "Media Suite photo/FxSound branch 68 changed paths in compare; master and other branches",
+          "Media Suite native-player/Opsis.NativePlayer.csproj currently net10.0-windows, installer CI native build SDK 10; coordinate .NET 11 migration",
+          "Crawler full merge, other apps, original content and asset gates"
+        ]
       },
       "executionHistory": [
         {
@@ -14400,6 +14463,58 @@
           "testsRun": false,
           "visualAssetsProduced": false,
           "release": false
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "Single development lane ULTRA GIGA 01C",
+          "passNumber": 1,
+          "passClosed": false,
+          "passCredit": 0,
+          "merges": [
+            {
+              "repository": "gs-applabs/Opsis",
+              "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+              "branches": [
+                "develop/3.6.0.3800",
+                "claude/3800-r4-nonvisual"
+              ],
+              "parents": [
+                "9433508c981209199fa3024c066df03f531898af",
+                "24cb61922e53ad1e357c84de61f94909f81cb7bb"
+              ],
+              "sameChangedPaths": 45,
+              "parallelOnlyIntegrated": 1,
+              "overlapsReviewed": 13,
+              "scope": "Current ShellAuthority, EPIFANEIA, Spectrum and wallpaper lifecycle retained; historical parity doc recovered; reset TaskbarEngineButton on second failure."
+            },
+            {
+              "repository": "gs-applabs/Opsis.UI-public",
+              "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+              "branches": [
+                "chatgpt/cinematic-code-first-r135",
+                "feat/ui-nonvisual-sync01",
+                "feat/cinematic-claude-r134"
+              ],
+              "parents": [
+                "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+                "73c7a859871ba30206e299203a71f291ab3aa3b4"
+              ],
+              "sameChangedPaths": 362,
+              "parallelOnlyIntegrated": 0,
+              "overlapsReviewed": 26,
+              "scope": "Retain all current executable sources and R134 ledger entries; true history merge; only reconciliation doc added."
+            }
+          ],
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": [
+            "Other OPSIS branches",
+            "UI producer candidate parity and distribution",
+            "Crawler full merge",
+            "Cinematic production source/asset and actual rendering gates"
+          ],
+          "reviewQualification": "Complete recursive tree comparisons, line-level and targeted semantic review; not exhaustive behavioral proof."
         }
       ],
       "conversationRequirementRegistry": {
