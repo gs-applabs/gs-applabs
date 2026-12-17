@@ -14449,7 +14449,7 @@
           "legacyPasses": [
             21
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: existing combo/password parity confirmed; diagnostic and extra-cleanup activity indicators, accessible status and cancellation guards committed; runtime/other visual residuals open"
         },
         {
           "number": 11,
@@ -14532,7 +14532,7 @@
             33,
             34
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: existing offline gauges retained; stable canvas geometry, unknown-state dashed track, bounded footer and readable counts committed; other reader/art scope open"
         },
         {
           "number": 19,
@@ -14544,7 +14544,7 @@
             37,
             38
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: existing offline gauges retained; duplicate-safe subset metrics, stable canvas geometry, unknown-state dashed track and readable counts committed; other reader/art/corpus scope open"
         },
         {
           "number": 20,
@@ -14945,6 +14945,45 @@
           "remaining": "Full semantic merges still pending; remaining gateway privacy localization and UI button wording, old checkpoint migration and read-later deletion policy unresolved; weather runtime and native layout not tested.",
           "testsRun": false,
           "release": false
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "Existing 20-package queue — reader and GearWin visual/function source improvements",
+          "relatedPasses": [
+            9,
+            10,
+            18,
+            19
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "entries": [
+            {
+              "repository": "gs-applabs/HELLENIKA",
+              "commit": "71cb1ee7425de5c6a20119f8821475dba42552fd",
+              "branch": "chatgpt/app-1.5-uiux",
+              "implementation": "Fixed-size Canvas ring layer, larger visual gauge, dashed unknown track, wrapping count and bounded scrollable footer; main advanced only via translation data and overlapping UI blob was rechecked before publish."
+            },
+            {
+              "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+              "commit": "9ac4b37dc9b63711a05ad8f96f9f0eed8d42c431",
+              "branch": "chatgpt/app-1.5-uiux",
+              "implementation": "Reuse local installed-coverage class, reject duplicate IDs in subset metrics, explicit ring canvas, dashed unknown track, readable count and larger ring. Main UI blob rechecked."
+            },
+            {
+              "repository": "gs-applabs/GearWin",
+              "commit": "3702c8ea5fb383967f9af47237fcf95e584739f3",
+              "branches": [
+                "feature/gearwin-7.3-ux-quick-wins",
+                "claude/gearwin-7.5-sync01"
+              ],
+              "implementation": "Diagnostic scan/cleanup and extra cleanup activity indicators, localized stage text and accessible live status, respect system animation preference, cancellation check before using scan results. Preserve destructive preview/confirmation gates and existing shared controls. Both active refs advanced; master untouched."
+            }
+          ],
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "Actual WPF rendering and build not run; further code, branch reconciliation and new visual media assets still open; no corpus/translation writes."
         }
       ],
       "conversationRequirementRegistry": {
