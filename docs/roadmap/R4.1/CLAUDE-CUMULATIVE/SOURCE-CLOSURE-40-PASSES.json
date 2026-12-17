@@ -76,7 +76,7 @@
       "number": 12,
       "owner": "Website and governance",
       "scope": "Manifest/catalog integration, installers/updaters, shared ownership and final source inventory",
-      "state": "open"
+      "state": "exact catalogue binding and 64 pinned static links committed; approval, manifest/consumer, fallback sync and visual/media residuals remain"
     },
     {
       "number": 13,
