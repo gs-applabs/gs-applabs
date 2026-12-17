@@ -14027,32 +14027,6 @@
           ]
         },
         {
-          "repository": "gs-applabs/HELLENIKA",
-          "commit": "f22c998f449e24632ca6afe159f1b0045d225cf9",
-          "branches": [
-            "chatgpt/app-1.5-uiux"
-          ],
-          "parents": [
-            "97682064d3f3f4232a02f6f6a0691c386e169ace"
-          ],
-          "heads": [
-            "f22c998f449e24632ca6afe159f1b0045d225cf9"
-          ]
-        },
-        {
-          "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-          "commit": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
-          "branches": [
-            "chatgpt/app-1.5-uiux"
-          ],
-          "parents": [
-            "3d276d97ae6d255e43d42b391c2d66080bb05d09"
-          ],
-          "heads": [
-            "29768c3c0ae40f96920c4be10c28f7acb9bdb21d"
-          ]
-        },
-        {
           "repository": "gs-applabs/Opsis.UI-public",
           "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
           "branches": [
@@ -14126,6 +14100,26 @@
           "heads": [
             "629149d5d82c9a0a567cdde1e69563bb6433fffa",
             "629149d5d82c9a0a567cdde1e69563bb6433fffa"
+          ]
+        },
+        {
+          "repository": "gs-applabs/HELLENIKA",
+          "commit": "8027048044f2899c27770e24a25ae2d058682145",
+          "branches": [
+            "chatgpt/app-1.5-uiux"
+          ],
+          "heads": [
+            "8027048044f2899c27770e24a25ae2d058682145"
+          ]
+        },
+        {
+          "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "8c0181f875debce376592a601e8c71998c6f0ebe",
+          "branches": [
+            "chatgpt/app-1.5-uiux"
+          ],
+          "heads": [
+            "8c0181f875debce376592a601e8c71998c6f0ebe"
           ]
         }
       ],
@@ -14547,7 +14541,7 @@
             33,
             34
           ],
-          "state": "in progress: existing offline gauges retained; stable canvas geometry, unknown-state dashed track, bounded footer and readable counts committed; other reader/art scope open"
+          "state": "in progress: shared reader/export typography added; font and language dictionary/runtime acceptance and main reconciliation pending"
         },
         {
           "number": 19,
@@ -14559,7 +14553,7 @@
             37,
             38
           ],
-          "state": "in progress: existing offline gauges retained; duplicate-safe subset metrics, stable canvas geometry, unknown-state dashed track and readable counts committed; other reader/art/corpus scope open"
+          "state": "in progress: shared reader/export typography added; font and language dictionary/runtime acceptance and main reconciliation pending"
         },
         {
           "number": 20,
@@ -14576,38 +14570,37 @@
       "pass22Closed": false,
       "latestExecution": {
         "date": "2026-12-17",
-        "scope": "UGP01/14/15 Crawler legacy gateway and Chronikologio historical identity",
+        "scope": "UGP18/19 owner-requested unified reader and EPUB/PDF/DOCX typography, HELLENIKA polytonic font discovery",
         "relatedPasses": [
-          1,
-          14,
-          15
+          18,
+          19
         ],
         "passClosed": false,
         "passCredit": 0,
         "entries": [
           {
-            "repository": "gs-applabs/OpsisNewsCrawler",
-            "commit": "7def4b14e28d8f061528980e732196d6e0d681c5",
-            "parent": "c0889d3f45c75daf62eb1243783c19e796f86607",
-            "branch": "main",
-            "parallel": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
-            "implementation": "Decode one bounded local document; enabled legacy gateway migrates to existing auto/local path, canonical credentials/port win, sharing reset. Portable import excludes legacy AI names; no competing gateway or stale deletion resurrection. Legacy price latches lack exact identity, no blind import. Tests source only."
+            "repository": "gs-applabs/HELLENIKA",
+            "commits": [
+              "2999738b2d79d81d542b961bf58177942eefb43c",
+              "8027048044f2899c27770e24a25ae2d058682145"
+            ],
+            "branch": "chatgpt/app-1.5-uiux",
+            "implementation": "Persist font name, alignment and hyphenation, size slider, native rich typeset view with validated selection mapping, reader/PDF/Word/EPUB body settings, actual regular-face Greek Extended/combining glyph discovery, preview and four verified official font source links. Unicode-aware custom page splits."
           },
           {
-            "repository": "gs-applabs/san-shmera",
-            "commit": "629149d5d82c9a0a567cdde1e69563bb6433fffa",
-            "parent": "6b6c89253a4c11dce749fef51fb444cc15966968",
-            "branches": [
-              "feat/r4-calendar-nonvisual",
-              "chatgpt/historical-reference-transfer"
+            "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "commits": [
+              "71e8795302d3f4684b4452fc817a9a72f6390e47",
+              "8c0181f875debce376592a601e8c71998c6f0ebe"
             ],
-            "implementation": "Keep numbered historical events distinct in fuzzy comparisons; exclude canonical selected event from same-source links through retired aliases. Existing reviewed spelling aliases unchanged. Candidate contains main ancestry, main remains unchanged."
+            "branch": "chatgpt/app-1.5-uiux",
+            "implementation": "Persist reader alignment and hyphenation; snapshot existing font and size into edition, EPUB CSS, A5 FlowDocument/PDF/print, Word styles/settings and per-language bilingual runs."
           }
         ],
         "testsRun": false,
         "visualAssetsProduced": false,
         "release": false,
-        "remaining": "Crawler legacy locale/UI/permission and branch disposition, Chronikologio source approval and residual modules, all other app reconciliation and source closure."
+        "remaining": "Actual WPF render and selection/scroll tests, native dictionaries (especially ancient Greek grc), DOCX OOXML and Word pagination, EPUB compatibility/font override, portable font licensing/embedding not implemented, full reader branch/main reconciliation pending. No literary content changed."
       },
       "executionHistory": [
         {
@@ -15231,6 +15224,40 @@
           "visualAssetsProduced": false,
           "release": false,
           "remaining": "Crawler legacy locale/UI/permission and branch disposition, Chronikologio source approval and residual modules, all other app reconciliation and source closure."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "UGP18/19 owner-requested unified reader and EPUB/PDF/DOCX typography, HELLENIKA polytonic font discovery",
+          "relatedPasses": [
+            18,
+            19
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "entries": [
+            {
+              "repository": "gs-applabs/HELLENIKA",
+              "commits": [
+                "2999738b2d79d81d542b961bf58177942eefb43c",
+                "8027048044f2899c27770e24a25ae2d058682145"
+              ],
+              "branch": "chatgpt/app-1.5-uiux",
+              "implementation": "Persist font name, alignment and hyphenation, size slider, native rich typeset view with validated selection mapping, reader/PDF/Word/EPUB body settings, actual regular-face Greek Extended/combining glyph discovery, preview and four verified official font source links. Unicode-aware custom page splits."
+            },
+            {
+              "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+              "commits": [
+                "71e8795302d3f4684b4452fc817a9a72f6390e47",
+                "8c0181f875debce376592a601e8c71998c6f0ebe"
+              ],
+              "branch": "chatgpt/app-1.5-uiux",
+              "implementation": "Persist reader alignment and hyphenation; snapshot existing font and size into edition, EPUB CSS, A5 FlowDocument/PDF/print, Word styles/settings and per-language bilingual runs."
+            }
+          ],
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "Actual WPF render and selection/scroll tests, native dictionaries (especially ancient Greek grc), DOCX OOXML and Word pagination, EPUB compatibility/font override, portable font licensing/embedding not implemented, full reader branch/main reconciliation pending. No literary content changed."
         }
       ],
       "conversationRequirementRegistry": {
