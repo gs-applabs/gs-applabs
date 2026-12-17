@@ -14420,7 +14420,7 @@
             8,
             18
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: continuous actor spline extrema/tangent admission, shared water/wheel/wake phase, periodic weather grain and particle overlap corrections committed; further renderer/physics residuals open"
         },
         {
           "number": 8,
@@ -15038,6 +15038,35 @@
           "visualAssetsProduced": false,
           "release": false,
           "remaining": "Renderer and simulation residuals not closed; real host execution, test suite and certification deferred. No rendering, image or video output."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "Code-first simulation source corrections; no image/video production",
+          "relatedPasses": [
+            7
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "690fb6514a4ca6796c062253336a3852b823cc7c",
+          "parent": "f5cb72a2bd9434c5342cfe45f98c4c7b61052134",
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/cinematic-claude-r134",
+            "feat/ui-nonvisual-sync01"
+          ],
+          "files": [
+            "tools/cinematic-engine/actor_path.py",
+            "tools/cinematic-engine/natural_phenomena.py",
+            "tools/cinematic-engine/water_flow.py",
+            "tools/cinematic-engine/water_obstacles.py",
+            "tools/cinematic-engine/water_spray.py"
+          ],
+          "implementation": "Check analytic cubic coordinate extrema and squared tangent minima between arc-length samples. Shared water flow phase for wheel-driven flow and obstacle wakes. Independent periodic noise coordinates to avoid fractional wrapped-coordinate seam; finite luminous phase; stable weak-to-strong particle overlap in natural phenomena and spray. Compared parallel candidate file identities, retained richer weather implementation. All three active refs read back.",
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "No runtime or visual validation, no full CFD claims. Renderer parity and remaining simulation and cross-app code scope open."
         }
       ],
       "conversationRequirementRegistry": {
