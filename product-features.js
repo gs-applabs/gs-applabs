@@ -495,8 +495,8 @@ window.GS_PRODUCT_FEATURES = {
         "library",
         "Historical library",
         "Ιστορική βιβλιοθήκη",
-        "Development documentation describes a searchable timeline with year, region and verification filters, and date quizzes from eligible verified entries.",
-        "Η τεκμηρίωση ανάπτυξης περιγράφει αναζητήσιμη χρονογραμμή με φίλτρα έτους, περιοχής και επαλήθευσης, καθώς και κουίζ από επιλέξιμες επαληθευμένες εγγραφές.",
+        "Development documentation describes a searchable timeline with year, region and verification filters, and date quizzes from eligible verified entries. The R4.1 source candidate also adds an optional pinned LSJ lexicon download/import with offline lookup, and a local manuscript PDF index. The earlier screenshot does not show these new dialogs.",
+        "Η τεκμηρίωση ανάπτυξης περιγράφει αναζητήσιμη χρονογραμμή με φίλτρα έτους, περιοχής και επαλήθευσης, καθώς και κουίζ από επιλέξιμες επαληθευμένες εγγραφές. Ο υποψήφιος κώδικας R4.1 προσθέτει προαιρετική λήψη/εισαγωγή συγκεκριμένης έκδοσης LSJ με offline αναζήτηση και τοπικό ευρετήριο χειρογράφων PDF. Το παλαιότερο στιγμιότυπο δεν απεικονίζει τους νέους διαλόγους.",
         "Choose filters and search",
         "Επίλεξε φίλτρα και αναζήτηση",
         "Inspect source and review state",
@@ -556,14 +556,14 @@ window.GS_PRODUCT_FEATURES = {
         "atlas",
         "Cultural atlas & museum",
         "Πολιτιστικός άτλαντας και μουσείο",
-        "R4 includes offline maps, cultural collections and source-backed illustrations, subject to provenance and rights review.",
-        "Το R4 περιλαμβάνει offline χάρτες, πολιτιστικές συλλογές και τεκμηριωμένες εικόνες, με έλεγχο προέλευσης και δικαιωμάτων.",
+        "The R4.1 development candidate adds a separate literary birthplace layer with 16 candidate author locations alongside the ancient atlas. Coordinates are approximate and source/rights review remains open; no new verified screenshot.",
+        "Ο υποψήφιος κλάδος R4.1 προσθέτει χωριστό λογοτεχνικό επίπεδο με 16 υποψήφιες τοποθεσίες γέννησης συγγραφέων, δίπλα στον αρχαίο άτλαντα. Οι συντεταγμένες είναι κατά προσέγγιση και εκκρεμεί έλεγχος πηγών και δικαιωμάτων· δεν υπάρχει νέο επαληθευμένο στιγμιότυπο.",
         "Choose a cultural region",
         "Επίλεξε πολιτιστική περιοχή",
         "Review approved source and map",
         "Έλεγξε εγκεκριμένη πηγή και χάρτη",
         [],
-        "planned-r4"
+        true
       ],
       [
         "genealogy",
@@ -596,6 +596,16 @@ window.GS_PRODUCT_FEATURES = {
       "wpf": {
         "ref": "b1c8fe2a92694e5328b6bf022312e9e2f817441e",
         "directory": "docs/website-previews/wpf-80eae07/"
+      }
+    },
+    "featureSources": {
+      "atlas": {
+        "ref": "6b6c89253a4c11dce749fef51fb444cc15966968",
+        "path": "src/Chronikologio.Wpf/AtlasWorkspace.cs"
+      },
+      "library": {
+        "ref": "6b6c89253a4c11dce749fef51fb444cc15966968",
+        "path": "docs/R41-HISTORICAL-REFERENCE-MERGE-01E.md"
       }
     }
   },

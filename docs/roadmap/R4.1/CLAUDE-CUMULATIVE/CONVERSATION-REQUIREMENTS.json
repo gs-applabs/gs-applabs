@@ -611,13 +611,19 @@
         "san-shmera-C02"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Reviewed 11 title groups and 1246 rows documented; full 366-day corpus precision/recall open.",
+      "remaining": "Reviewed 11 title groups and 1246 rows documented; full 366-day corpus precision/recall open. Literary atlas, LSJ and manuscript reader plus existing calendar security; PdfPig pinned 0.1.16; retain WPF candidate and production gates. Main unchanged.",
       "evidence": [
         {
           "repo": "gs-applabs/san-shmera",
           "commit": "2a50fd71be3767111b45d8264aef7e8cbbea5426",
           "head": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/san-shmera",
+          "commit": "6b6c89253a4c11dce749fef51fb444cc15966968",
+          "head": "6b6c89253a4c11dce749fef51fb444cc15966968",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -635,7 +641,7 @@
         "HELLENIKA-ATLAS-READER"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "16 author records transferred per handoff; original PDF payload and source/rights completeness open.",
+      "remaining": "16 author records transferred per handoff; original PDF payload and source/rights completeness open. Literary atlas, LSJ and manuscript reader plus existing calendar security; PdfPig pinned 0.1.16; retain WPF candidate and production gates. Main unchanged.",
       "evidence": [
         {
           "repo": "gs-applabs/san-shmera",
@@ -648,6 +654,12 @@
           "commit": "bc624add0946e31695293a2640d271e3ceb40d5a",
           "head": "3d276d97ae6d255e43d42b391c2d66080bb05d09",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/san-shmera",
+          "commit": "6b6c89253a4c11dce749fef51fb444cc15966968",
+          "head": "6b6c89253a4c11dce749fef51fb444cc15966968",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -668,8 +680,15 @@
         "EnfiaPro-E07"
       ],
       "state": "partial-source",
-      "remaining": "Latest main 65a8c628805f065a68fc02cc71b0082b9f277d6f observed; authoritative forms/law/data and review gates remain; no invented rules.",
-      "evidence": [],
+      "remaining": "Latest main 65a8c628805f065a68fc02cc71b0082b9f277d6f observed; authoritative forms/law/data and review gates remain; no invented rules. Security history, three overlapping paths reviewed; keep current strong rules admission; normalize update destination.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "46fb737b3349bb426acd2720c2edf1491bfbd233",
+          "head": "46fb737b3349bb426acd2720c2edf1491bfbd233",
+          "kind": "verified-two-parent-source-merge"
+        }
+      ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
       "visualComplete": null,
@@ -684,7 +703,7 @@
         "Pagkosmia-Logotechnia-App-LIBRARY"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Both main gauge commits ancestors; 1.5 candidate heads equal recorded gauge commits. Native acceptance, actual corpus counts and integration remain.",
+      "remaining": "Both main gauge commits ancestors; 1.5 candidate heads equal recorded gauge commits. Native acceptance, actual corpus counts and integration remain. Restore selected-work installed coverage expander in preview 1.5, reuse existing view-model and template, no translation writes. Recursive inventory truncated; 59 compare paths, full merge pending. Restore persistent local coverage dialog in preview with normalized author grouping; provenance note for Barnett. Complete comparison at old main: 59 preview-changed paths (1 same, 55 preview-only, 3 overlaps), 1224 main-only. Main advanced to 2aaa50c1a8d101ef6301cc5c141133bf0aab5874 with 3 data-only paths during work, confirmed non-overlapping before publication. No corpus writes, full merge pending.",
       "evidence": [
         {
           "repo": "gs-applabs/HELLENIKA",
@@ -709,6 +728,18 @@
           "commit": "3d276d97ae6d255e43d42b391c2d66080bb05d09",
           "head": "3d276d97ae6d255e43d42b391c2d66080bb05d09",
           "kind": "observed-candidate-head"
+        },
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "f22c998f449e24632ca6afe159f1b0045d225cf9",
+          "head": "f22c998f449e24632ca6afe159f1b0045d225cf9",
+          "kind": "verified-partial-source-commit"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
+          "head": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
+          "kind": "verified-partial-source-commit"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -727,8 +758,21 @@
         "Pagkosmia-Logotechnia-App-UI-ADOPTION"
       ],
       "state": "partial-source",
-      "remaining": "20 existing reader requirements all partial; preserve exact 0.6.1 production pin until approved candidate.",
-      "evidence": [],
+      "remaining": "20 existing reader requirements all partial; preserve exact 0.6.1 production pin until approved candidate. Restore selected-work installed coverage expander in preview 1.5, reuse existing view-model and template, no translation writes. Recursive inventory truncated; 59 compare paths, full merge pending. Restore persistent local coverage dialog in preview with normalized author grouping; provenance note for Barnett. Complete comparison at old main: 59 preview-changed paths (1 same, 55 preview-only, 3 overlaps), 1224 main-only. Main advanced to 2aaa50c1a8d101ef6301cc5c141133bf0aab5874 with 3 data-only paths during work, confirmed non-overlapping before publication. No corpus writes, full merge pending.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "f22c998f449e24632ca6afe159f1b0045d225cf9",
+          "head": "f22c998f449e24632ca6afe159f1b0045d225cf9",
+          "kind": "verified-partial-source-commit"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
+          "head": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
+          "kind": "verified-partial-source-commit"
+        }
+      ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
       "visualComplete": null,
@@ -789,7 +833,7 @@
         "gs-applabs-D01"
       ],
       "state": "partial-source-reported",
-      "remaining": "109 groups, 51 real screenshot-backed per handoff; 58 screenshot and real video gaps; no deployment or release approval.",
+      "remaining": "109 groups, 51 real screenshot-backed per handoff; 58 screenshot and real video gaps; no deployment or release approval. Chronikologio atlas and historical library documentation updated with exact feature-specific source links in 01E; no new screenshots or deployment.",
       "evidence": [],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,

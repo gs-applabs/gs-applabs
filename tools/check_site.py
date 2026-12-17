@@ -55,6 +55,10 @@ for slug,(expected,repo) in products.items():
     for key,override in app.get("captureOverrides",{}).items():
         assert key=="wpf" and repo=="san-shmera" and re.fullmatch(r"[a-f0-9]{40}",override["ref"])
         assert override["directory"]=="docs/website-previews/wpf-80eae07/"
+    for feature_id,source in app.get("featureSources",{}).items():
+        assert feature_id in {f[0] for f in app["features"]}
+        assert set(source)=={"ref","path"} and re.fullmatch(r"[a-f0-9]{40}",source["ref"])
+        assert all(re.fullmatch(r"[A-Za-z0-9_.-]+",p) and p not in {".",".."} for p in source["path"].split("/"))
     ids=set()
     for f in app["features"]:
         if len(f)==11 and isinstance(f[10],str):

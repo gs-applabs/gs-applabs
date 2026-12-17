@@ -13907,6 +13907,35 @@
             "22f9fb00006c96a13e1f69df8d90e6b180c61a1d"
           ],
           "scope": "Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical."
+        },
+        {
+          "repository": "gs-applabs/EnfiaPro",
+          "commit": "46fb737b3349bb426acd2720c2edf1491bfbd233",
+          "branches": [
+            "main",
+            "claude/security-hardening"
+          ],
+          "parents": [
+            "65a8c628805f065a68fc02cc71b0082b9f277d6f",
+            "6b4bd73e25b57f75f5861b63b7b10530b5fdae9b"
+          ],
+          "scope": "Security history, three overlapping paths reviewed; keep current strong rules admission; normalize update destination."
+        },
+        {
+          "repository": "gs-applabs/san-shmera",
+          "commit": "6b6c89253a4c11dce749fef51fb444cc15966968",
+          "branches": [
+            "feat/r4-calendar-nonvisual",
+            "chatgpt/historical-reference-transfer"
+          ],
+          "parents": [
+            "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
+            "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb"
+          ],
+          "sameChangedPaths": 4,
+          "parallelOnlyIntegrated": 5,
+          "overlapsReviewed": 1,
+          "scope": "Literary atlas, LSJ and manuscript reader plus existing calendar security; PdfPig pinned 0.1.16; retain WPF candidate and production gates. Main unchanged."
         }
       ],
       "activeRefsEnumerated": 510,
@@ -14024,6 +14053,64 @@
           "heads": [
             "8fde5c0711e246620f390e6a7481a38d79da50ab",
             "8fde5c0711e246620f390e6a7481a38d79da50ab"
+          ]
+        },
+        {
+          "repository": "gs-applabs/EnfiaPro",
+          "commit": "46fb737b3349bb426acd2720c2edf1491bfbd233",
+          "branches": [
+            "main",
+            "claude/security-hardening"
+          ],
+          "parents": [
+            "65a8c628805f065a68fc02cc71b0082b9f277d6f",
+            "6b4bd73e25b57f75f5861b63b7b10530b5fdae9b"
+          ],
+          "heads": [
+            "46fb737b3349bb426acd2720c2edf1491bfbd233",
+            "46fb737b3349bb426acd2720c2edf1491bfbd233"
+          ]
+        },
+        {
+          "repository": "gs-applabs/san-shmera",
+          "commit": "6b6c89253a4c11dce749fef51fb444cc15966968",
+          "branches": [
+            "feat/r4-calendar-nonvisual",
+            "chatgpt/historical-reference-transfer"
+          ],
+          "parents": [
+            "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
+            "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb"
+          ],
+          "heads": [
+            "6b6c89253a4c11dce749fef51fb444cc15966968",
+            "6b6c89253a4c11dce749fef51fb444cc15966968"
+          ]
+        },
+        {
+          "repository": "gs-applabs/HELLENIKA",
+          "commit": "f22c998f449e24632ca6afe159f1b0045d225cf9",
+          "branches": [
+            "chatgpt/app-1.5-uiux"
+          ],
+          "parents": [
+            "97682064d3f3f4232a02f6f6a0691c386e169ace"
+          ],
+          "heads": [
+            "f22c998f449e24632ca6afe159f1b0045d225cf9"
+          ]
+        },
+        {
+          "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
+          "branches": [
+            "chatgpt/app-1.5-uiux"
+          ],
+          "parents": [
+            "3d276d97ae6d255e43d42b391c2d66080bb05d09"
+          ],
+          "heads": [
+            "29768c3c0ae40f96920c4be10c28f7acb9bdb21d"
           ]
         }
       ],
@@ -14294,60 +14381,78 @@
       "pass22Closed": false,
       "latestExecution": {
         "date": "2026-12-17",
-        "scope": "Single development lane ULTRA GIGA 01D",
+        "scope": "Single development lane ULTRA GIGA 01E",
         "passNumber": 1,
         "passClosed": false,
         "passCredit": 0,
         "merges": [
           {
-            "repository": "gs-applabs/Opsis.UI-public",
-            "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+            "repository": "gs-applabs/EnfiaPro",
+            "commit": "46fb737b3349bb426acd2720c2edf1491bfbd233",
             "branches": [
-              "candidate/ui-0.7.0",
-              "chatgpt/ui070-version-parity"
+              "main",
+              "claude/security-hardening"
             ],
             "parents": [
-              "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
-              "489f33db36cee8ad1daf14a1fb28e5b53068011e"
+              "65a8c628805f065a68fc02cc71b0082b9f277d6f",
+              "6b4bd73e25b57f75f5861b63b7b10530b5fdae9b"
             ],
-            "scope": "FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion."
+            "scope": "Security history, three overlapping paths reviewed; keep current strong rules admission; normalize update destination."
           },
           {
-            "repository": "gs-applabs/GearWin",
-            "commit": "e5d1bc609adea081708f111d4727682b33fe8651",
+            "repository": "gs-applabs/san-shmera",
+            "commit": "6b6c89253a4c11dce749fef51fb444cc15966968",
             "branches": [
-              "feature/gearwin-7.3-ux-quick-wins",
-              "claude/gearwin-7.5-sync01"
+              "feat/r4-calendar-nonvisual",
+              "chatgpt/historical-reference-transfer"
             ],
             "parents": [
-              "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
-              "6e2a10f8b09822a5b692ebd13ceadc775c0bed69"
+              "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
+              "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb"
             ],
-            "scope": "Codex installer QA history merged; retain stronger current provenance, extend PR triggers. Codex ref retained historical. Master remains separate."
-          },
-          {
-            "repository": "gs-applabs/OpsisMediaSuite",
-            "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
-            "branches": [
-              "chatgpt/r4-visual-closure",
-              "chatgpt/r4-collage-visual-closure"
-            ],
-            "parents": [
-              "3fe3f851761d40f5b147d073633c3a98f2c48248",
-              "22f9fb00006c96a13e1f69df8d90e6b180c61a1d"
-            ],
-            "scope": "Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical."
+            "sameChangedPaths": 4,
+            "parallelOnlyIntegrated": 5,
+            "overlapsReviewed": 1,
+            "scope": "Literary atlas, LSJ and manuscript reader plus existing calendar security; PdfPig pinned 0.1.16; retain WPF candidate and production gates. Main unchanged."
           }
         ],
+        "partialIntegrations": [
+          {
+            "repository": "gs-applabs/HELLENIKA",
+            "commit": "f22c998f449e24632ca6afe159f1b0045d225cf9",
+            "branches": [
+              "chatgpt/app-1.5-uiux"
+            ],
+            "parents": [
+              "97682064d3f3f4232a02f6f6a0691c386e169ace"
+            ],
+            "scope": "Restore selected-work installed coverage expander in preview 1.5, reuse existing view-model and template, no translation writes. Recursive inventory truncated; 59 compare paths, full merge pending."
+          },
+          {
+            "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+            "commit": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
+            "branches": [
+              "chatgpt/app-1.5-uiux"
+            ],
+            "parents": [
+              "3d276d97ae6d255e43d42b391c2d66080bb05d09"
+            ],
+            "scope": "Restore persistent local coverage dialog in preview with normalized author grouping; provenance note for Barnett. Complete comparison at old main: 59 preview-changed paths (1 same, 55 preview-only, 3 overlaps), 1224 main-only. Main advanced to 2aaa50c1a8d101ef6301cc5c141133bf0aab5874 with 3 data-only paths during work, confirmed non-overlapping before publication. No corpus writes, full merge pending."
+          }
+        ],
+        "website": {
+          "source": "product-features.js",
+          "scope": "109 groups unchanged, Chronikologio atlas and historical library source-specific development documentation, immutable feature links, no fabricated screenshots."
+        },
         "testsRun": false,
         "visualAssetsProduced": false,
         "release": false,
         "remaining": [
-          "UI candidate vs Cinematic/Composition integration; exact DLL/manifest delivery",
-          "GearWin master: 13 changed paths, 1 identical and 12 overlapping; four overlapping source files reviewed; other branches remain",
-          "Media Suite photo/FxSound branch 68 changed paths in compare; master and other branches",
-          "Media Suite native-player/Opsis.NativePlayer.csproj currently net10.0-windows, installer CI native build SDK 10; coordinate .NET 11 migration",
-          "Crawler full merge, other apps, original content and asset gates"
+          "Chronikologio candidate approval and other branches; LSJ rights/source and PDF parser bounds and dependency review",
+          "ENFIA WPF integration 24 paths",
+          "HELLENIKA complete reader subtree comparison excluding delegated translation writes",
+          "PGK preview vs main build/corpus/version reconciliation and other branches",
+          "Website real screenshots/videos and remaining apps, Crawler and shared producer branches"
         ]
       },
       "executionHistory": [
@@ -14515,6 +14620,64 @@
             "Cinematic production source/asset and actual rendering gates"
           ],
           "reviewQualification": "Complete recursive tree comparisons, line-level and targeted semantic review; not exhaustive behavioral proof."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "Single development lane ULTRA GIGA 01D",
+          "passNumber": 1,
+          "passClosed": false,
+          "passCredit": 0,
+          "merges": [
+            {
+              "repository": "gs-applabs/Opsis.UI-public",
+              "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+              "branches": [
+                "candidate/ui-0.7.0",
+                "chatgpt/ui070-version-parity"
+              ],
+              "parents": [
+                "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+                "489f33db36cee8ad1daf14a1fb28e5b53068011e"
+              ],
+              "scope": "FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion."
+            },
+            {
+              "repository": "gs-applabs/GearWin",
+              "commit": "e5d1bc609adea081708f111d4727682b33fe8651",
+              "branches": [
+                "feature/gearwin-7.3-ux-quick-wins",
+                "claude/gearwin-7.5-sync01"
+              ],
+              "parents": [
+                "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
+                "6e2a10f8b09822a5b692ebd13ceadc775c0bed69"
+              ],
+              "scope": "Codex installer QA history merged; retain stronger current provenance, extend PR triggers. Codex ref retained historical. Master remains separate."
+            },
+            {
+              "repository": "gs-applabs/OpsisMediaSuite",
+              "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
+              "branches": [
+                "chatgpt/r4-visual-closure",
+                "chatgpt/r4-collage-visual-closure"
+              ],
+              "parents": [
+                "3fe3f851761d40f5b147d073633c3a98f2c48248",
+                "22f9fb00006c96a13e1f69df8d90e6b180c61a1d"
+              ],
+              "scope": "Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical."
+            }
+          ],
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": [
+            "UI candidate vs Cinematic/Composition integration; exact DLL/manifest delivery",
+            "GearWin master: 13 changed paths, 1 identical and 12 overlapping; four overlapping source files reviewed; other branches remain",
+            "Media Suite photo/FxSound branch 68 changed paths in compare; master and other branches",
+            "Media Suite native-player/Opsis.NativePlayer.csproj currently net10.0-windows, installer CI native build SDK 10; coordinate .NET 11 migration",
+            "Crawler full merge, other apps, original content and asset gates"
+          ]
         }
       ],
       "conversationRequirementRegistry": {
