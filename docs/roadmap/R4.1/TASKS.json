@@ -14429,7 +14429,7 @@
           "legacyPasses": [
             19
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: OPSIS 3.8 host contract pinned, regular file admission hardened, temporal receipt validated; remaining production code open; image/video generation deferred to end by owner"
         },
         {
           "number": 9,
@@ -14554,7 +14554,7 @@
             29,
             40
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "open: final integration and visual media production after code closure per owner instruction"
         }
       ],
       "separateAcceptancePassesUpTo": 6,
@@ -15012,6 +15012,32 @@
           "visualAssetsProduced": false,
           "release": false,
           "remaining": "No new wallpaper imagery/video or physical Windows visual/build validation. Main remains separate; full source and asset closure open."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "Code-first sequencing explicitly requested by owner: all image/video generation deferred until end; existing 20 passes retained",
+          "relatedPasses": [
+            8,
+            20
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commits": [
+            "6a9417c89a0f25a0513a3ffd11f35b1d81ae6546",
+            "f5cb72a2bd9434c5342cfe45f98c4c7b61052134"
+          ],
+          "hostRevision": "8e4e2c83d71a5844c4df7a150333a7df8971eae7",
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/cinematic-claude-r134",
+            "feat/ui-nonvisual-sync01"
+          ],
+          "implementation": "Pinned four exact host blobs and verified existing bridge/source markers in current OPSIS candidate. Preserve legacy contract default, explicit current candidate CLI, strict contract identity and inventory, bounded contract JSON and duplicate rejection, source reparse/size guards, regular nonempty media admission. Validate temporal profile/frame count, finite duration, media length/digest, typed provenance. All three active refs read back at same tip.",
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "Renderer and simulation residuals not closed; real host execution, test suite and certification deferred. No rendering, image or video output."
         }
       ],
       "conversationRequirementRegistry": {
