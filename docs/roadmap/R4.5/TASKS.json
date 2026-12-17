@@ -786,9 +786,9 @@
       "id": "R45-LIT-01",
       "repository": "gs-applabs/HELLENIKA",
       "priority": "P1",
-      "title": "Shared corpus acquisition and exact-byte cache",
-      "scope": "Common contract reused by both reader apps, adapt existing importer/overlays rather than fork: catalog, TEI/CTS or edition/paragraph identifiers, original raw and normalized hash, acquisition checkpoint, dedup and source mirrors. Gutenberg bulk via official mirror/catalog; no repeated R260 recovery; no private data publication.",
-      "acceptance": "Complete source manifest for a representative whole work in each app, repeatable offline acquisition/replay, no missing/duplicate IDs, source licensing per edition, exact R260 preservation where applicable; consumers proven, no new independent corpus owner.",
+      "title": "GS Corpus Vault — persistent shared offline acquisition and exact-byte cache",
+      "scope": "Acquire each approved source once; persistent configurable local SSD/HDD vault plus GitHub rights-cleared small immutable text shards and manifests for cross-session access. Reuse existing corpus/importer owners and R260 bytes. Raw immutable objects content-addressed SHA256, normalized UTF-8/TEI, SQLite FTS5 index, exact source editions/CTS IDs, offsets, checkpoints, rights allowlist, no network on cache hit. Pin public snapshots; Project Gutenberg official catalog and mirror acquisition, no main-site scraping. Incremental refresh only by explicit version diff. Backup and restore; no assumed direct access to user's PC or persistent chat sandbox.",
+      "acceptance": "First admission checks file-level rights, actual byte count/free space and representative whole-work retrieval in both apps; cache-hit source network requests=0, exact raw and normalized hash match, stable IDs and reader-active R260 preserved, no duplicates, recovery from missing/corrupt shard via manifest without manual source reread. GitHub only small text shards and manifests (proposed 1–8 MiB per shard, prefer smaller connector-readable chunks; test exact readback); no ZIP >100 MiB in ordinary Git, no LFS fees without approval, no private or unlicensed publication. Local path configurable, initial 20 GB budget proposal for text only, not measured size. User PC execution requires explicit available local environment; GitHub fallback persists across chats. Record actual storage and cache hit-rate; test offline restore and atomic sync. No corpus download under inactive R4.5.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -853,6 +853,16 @@
     "completeWorkNotSample": true,
     "existingR41ObligationsRemainR41": true,
     "editorialPriority": "translation and full philological review before ancillary reader features",
-    "sourcePlan": "PRODUCTION-AND-SOURCES.md"
+    "sourcePlan": "PRODUCTION-AND-SOURCES.md",
+    "corpusVault": {
+      "mode": "local-first hybrid GitHub",
+      "initialTextBudgetGB": 20,
+      "mandatoryPaidStorage": false,
+      "networkOnCacheHit": false,
+      "rightsAllowlist": true,
+      "canonicalOwnerPreserved": true,
+      "localDiskAccess": "not available in this chat; user or explicitly authorized local execution required",
+      "durableCrossSession": "GitHub manifests and allowed text shards"
+    }
   }
 }
