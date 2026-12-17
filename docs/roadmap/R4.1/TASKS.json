@@ -860,6 +860,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
+        },
+        "opsisGiga37_39": {
+          "commits": [
+            "74fa233813385933e2660c3f150d980d78b52d84",
+            "52c2778e9b640bbc2ac91598979fde3b4292d3f6",
+            "1a8b2db3a820e6d10761259e1d43811392cf6e54"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "d48546fd1af890d168f0c1447c6d031e0ef9cd2f",
+          "scope": "PASS37: six reviewed Windhawk scalar settings based on upstream taskbar-volume-control and confirm-closing-multiple-explorer-tabs annotations, conservative typed bounds, installed type/readback/receipt checks, explicit apply/restore UI and first-original typed backups included in Recovery Hub. Not a generic dependency/metadata editor. PASS38: multiple Explorer selections and clipboard copy of 1–32 local items, preflight names and overlap, no overwrite or cut semantics, stop on failure with completed count and retain previously published copies. PASS39: reuse existing Recovery Hub durable owned-settings batch for native shell owner preference files settings.json and start-studio.json, strict current schema and duplicate field validation, preserve unknown fields, recheck external blockers, invalidate cache and publish settings notification; native runtime suspension, visual profile commit and companion authority remain distinct stages, not one crash-atomic transaction. Parallel commit d48546f preserved without force or overwriting its three files. No build, test, actual CLI/filesystem execution or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-37-39.md"
         }
       }
     },
@@ -1011,6 +1025,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
+        },
+        "opsisGiga37_39": {
+          "commits": [
+            "74fa233813385933e2660c3f150d980d78b52d84",
+            "52c2778e9b640bbc2ac91598979fde3b4292d3f6",
+            "1a8b2db3a820e6d10761259e1d43811392cf6e54"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "d48546fd1af890d168f0c1447c6d031e0ef9cd2f",
+          "scope": "PASS37: six reviewed Windhawk scalar settings based on upstream taskbar-volume-control and confirm-closing-multiple-explorer-tabs annotations, conservative typed bounds, installed type/readback/receipt checks, explicit apply/restore UI and first-original typed backups included in Recovery Hub. Not a generic dependency/metadata editor. PASS38: multiple Explorer selections and clipboard copy of 1–32 local items, preflight names and overlap, no overwrite or cut semantics, stop on failure with completed count and retain previously published copies. PASS39: reuse existing Recovery Hub durable owned-settings batch for native shell owner preference files settings.json and start-studio.json, strict current schema and duplicate field validation, preserve unknown fields, recheck external blockers, invalidate cache and publish settings notification; native runtime suspension, visual profile commit and companion authority remain distinct stages, not one crash-atomic transaction. Parallel commit d48546f preserved without force or overwriting its three files. No build, test, actual CLI/filesystem execution or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-37-39.md"
         }
       }
     },
@@ -1118,6 +1146,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
+        },
+        "opsisGiga37_39": {
+          "commits": [
+            "74fa233813385933e2660c3f150d980d78b52d84",
+            "52c2778e9b640bbc2ac91598979fde3b4292d3f6",
+            "1a8b2db3a820e6d10761259e1d43811392cf6e54"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "d48546fd1af890d168f0c1447c6d031e0ef9cd2f",
+          "scope": "PASS37: six reviewed Windhawk scalar settings based on upstream taskbar-volume-control and confirm-closing-multiple-explorer-tabs annotations, conservative typed bounds, installed type/readback/receipt checks, explicit apply/restore UI and first-original typed backups included in Recovery Hub. Not a generic dependency/metadata editor. PASS38: multiple Explorer selections and clipboard copy of 1–32 local items, preflight names and overlap, no overwrite or cut semantics, stop on failure with completed count and retain previously published copies. PASS39: reuse existing Recovery Hub durable owned-settings batch for native shell owner preference files settings.json and start-studio.json, strict current schema and duplicate field validation, preserve unknown fields, recheck external blockers, invalidate cache and publish settings notification; native runtime suspension, visual profile commit and companion authority remain distinct stages, not one crash-atomic transaction. Parallel commit d48546f preserved without force or overwriting its three files. No build, test, actual CLI/filesystem execution or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-37-39.md"
         }
       }
     },
@@ -3268,6 +3310,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
+        },
+        "opsisGiga37_39": {
+          "commits": [
+            "74fa233813385933e2660c3f150d980d78b52d84",
+            "52c2778e9b640bbc2ac91598979fde3b4292d3f6",
+            "1a8b2db3a820e6d10761259e1d43811392cf6e54"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "d48546fd1af890d168f0c1447c6d031e0ef9cd2f",
+          "scope": "PASS37: six reviewed Windhawk scalar settings based on upstream taskbar-volume-control and confirm-closing-multiple-explorer-tabs annotations, conservative typed bounds, installed type/readback/receipt checks, explicit apply/restore UI and first-original typed backups included in Recovery Hub. Not a generic dependency/metadata editor. PASS38: multiple Explorer selections and clipboard copy of 1–32 local items, preflight names and overlap, no overwrite or cut semantics, stop on failure with completed count and retain previously published copies. PASS39: reuse existing Recovery Hub durable owned-settings batch for native shell owner preference files settings.json and start-studio.json, strict current schema and duplicate field validation, preserve unknown fields, recheck external blockers, invalidate cache and publish settings notification; native runtime suspension, visual profile commit and companion authority remain distinct stages, not one crash-atomic transaction. Parallel commit d48546f preserved without force or overwriting its three files. No build, test, actual CLI/filesystem execution or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-37-39.md"
         }
       }
     },
