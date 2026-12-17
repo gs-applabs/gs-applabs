@@ -44,7 +44,7 @@
       "number": 6,
       "owner": "OPSIS.UI",
       "scope": "Missing shared WinForms/WPF controls, animations and consumer adoption; preserve frozen producer",
-      "state": "open"
+      "state": "one new source increment committed; WinForms slider states, WPF determinate progress and shared motion; broader control parity and consumer adoption open"
     },
     {
       "number": 7,
