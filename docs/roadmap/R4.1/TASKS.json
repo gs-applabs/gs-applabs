@@ -12947,19 +12947,36 @@
       "sourceClosure": false,
       "newCertificationCredit": 0,
       "testsExecuted": 0
+    },
+    {
+      "id": "R41-CROSSAPP-SOURCE-21",
+      "closurePass": 14,
+      "date": "2026-12-17",
+      "entries": [
+        {
+          "repo": "Opsis",
+          "branch": "develop/3.6.0.3800",
+          "commit": "fc7ae2f736f9cfa9f591018a204a9fa8146177b7",
+          "workstream": "Opsis",
+          "scope": "[OPSIS PASS 14 fc7ae2f](https://github.com/gs-applabs/Opsis/commit/fc7ae2f736f9cfa9f591018a204a9fa8146177b7), develop/3.6.0.3800, parent 2743c2a: three files +65/-19. Shared era caption renderer uses system high-contrast face, outline and glyph colors instead of XP/Vista/7 era gradients in high contrast; caption button container follows active/inactive palette. Existing two-window EPIFANEIA schematic gains explicit input-key handling (left/right/Space), focus feedback, accessible state description and high-contrast desktop surface; no screenshot or compositor claim. On-demand native Acrylic sample uses DPI autoscaling and current padding height, reapplies on DPI change and uses system foreground/background in high contrast. No separate shell, compositor or material owner; existing independent Aero setting, Snap, Shake, Peek, Flip 3D, thumbnails and reviewed native material lifecycle retained."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
     }
   ],
   "crossAppSourceLatest": {
-    "id": "R41-CROSSAPP-SOURCE-21",
-    "closurePass": 14,
+    "id": "R41-CROSSAPP-SOURCE-22",
+    "closurePass": 15,
     "date": "2026-12-17",
     "entries": [
       {
         "repo": "Opsis",
         "branch": "develop/3.6.0.3800",
-        "commit": "fc7ae2f736f9cfa9f591018a204a9fa8146177b7",
+        "commit": "d48546fd1af890d168f0c1447c6d031e0ef9cd2f",
         "workstream": "Opsis",
-        "scope": "[OPSIS PASS 14 fc7ae2f](https://github.com/gs-applabs/Opsis/commit/fc7ae2f736f9cfa9f591018a204a9fa8146177b7), develop/3.6.0.3800, parent 2743c2a: three files +65/-19. Shared era caption renderer uses system high-contrast face, outline and glyph colors instead of XP/Vista/7 era gradients in high contrast; caption button container follows active/inactive palette. Existing two-window EPIFANEIA schematic gains explicit input-key handling (left/right/Space), focus feedback, accessible state description and high-contrast desktop surface; no screenshot or compositor claim. On-demand native Acrylic sample uses DPI autoscaling and current padding height, reapplies on DPI change and uses system foreground/background in high contrast. No separate shell, compositor or material owner; existing independent Aero setting, Snap, Shake, Peek, Flip 3D, thumbnails and reviewed native material lifecycle retained."
+        "scope": "[OPSIS PASS 15 d48546f](https://github.com/gs-applabs/Opsis/commit/d48546fd1af890d168f0c1447c6d031e0ef9cd2f), develop/3.6.0.3800, parent 52c2778: three files +53/-10. Theme bundles strictly decode UTF-8 (optional UTF-8 BOM), reject malformed sequences, retain a recovery snapshot for reviewed imports, and compare the created preset/scene digest before compensating a failed import; changed objects are preserved if detected, not silently deleted. This check is not a filesystem atomic compare-and-delete or crash journal. Rainmeter INI importer strictly decodes UTF-8 and BOM-marked UTF-16/32 without silent replacement and reports malformed encoding per existing batch diagnostics. Windhawk dynamic options count empty arrays toward a 512-path quota and reviewed current/default string diagnostics compare decoded strings rather than JSON escape spelling. No added executable provider or registry write path."
       }
     ],
     "sourceClosure": false,
@@ -13062,7 +13079,7 @@
         "number": 15,
         "owner": "OPSIS",
         "scope": "Windhawk stable/beta, Rainmeter native conversion, theme marketplace lifecycle",
-        "state": "open"
+        "state": "theme compensation digest guard, strict Rainmeter decoding and Windhawk diagnostic bounds; GIGA 37–38 reconciled, crash/runtime/provider residuals remain"
       },
       {
         "number": 16,
