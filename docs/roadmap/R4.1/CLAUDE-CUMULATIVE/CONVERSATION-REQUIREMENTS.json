@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "date": "2026-12-17",
-  "authority": "Owner clarified branch merger includes every additional requirement from all conversations and validation of implementation/progress",
+  "authority": "Owner clarified branch merger includes every additional requirement from all conversations and validation of implementation/progress; 2026-12-17 owner clarification: MotionDesk Studio is former OPSIS name; ERP Importer is separately developed through conversations and excluded. Exactly 20 implementation packages; images/videos produced only after code closure, recover approved originals first; R4.5 follows R4.1.",
   "coverage": "Initial recovered conversation inventory; not exhaustive access to all chats, historical files or deleted content. Existing 104 legacy packages, 103 workstreams and 20 reader requirements remain authoritative and overlapping. These supplemental entries are traceability aliases, not separate execution units.",
   "evidencePolicy": "Ancestry means a recorded source commit is in the observed candidate history, not proof feature still works or was not modified/reverted. Check actual current source and artifact hashes before closure; report exact status per requirement. Historical assistant assertions are leads only. No invented percentages.",
   "requirements": [
@@ -14,7 +14,7 @@
         "GOV-OWNERSHIP"
       ],
       "state": "registry-seeded",
-      "remaining": "Complete remaining conversation/file retrieval and per-criterion source audit; no exhaustive claim.",
+      "remaining": "Maintain complete branch disposition and recovered conversation requirements; owner scope clarification applied; 20 packages. Full conversation/file access and per-criterion closure remain unverified.",
       "evidence": [],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
@@ -53,7 +53,7 @@
         "GOV-DISTRIBUTION"
       ],
       "state": "partial-source",
-      "remaining": "Verify per consumer, actual assets and updater manifests; signature deferred. Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical. Media native player remains net10.0-windows; .NET 11 migration outstanding.",
+      "remaining": "Verify per consumer, actual assets and updater manifests; signature deferred. Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical. Media native player target net11.0-windows migrated in source at 5c1d0b1; exact Windows build and distribution remain pending.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
@@ -66,6 +66,11 @@
           "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
           "head": "8fde5c0711e246620f390e6a7481a38d79da50ab",
           "kind": "verified-two-parent-source-merge"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "5c1d0b1fd99a93ee420a3b8be153e8b9d3fd2ab1",
+          "kind": "roadmap-recorded-source"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -83,7 +88,7 @@
         "Pagkosmia-Logotechnia-App-INSTALLER"
       ],
       "state": "reported-artifact-not-recovered",
-      "remaining": "Prior 10/10 video claim not evidence of installed assets; locate exact bytes, hashes and integration per app; preserve latest approved Media/Hellenika intro.",
+      "remaining": "Previous conversation reported GS-App-Labs-R7.zip reconstruction (10 FHD30 intros, 15 seconds), including separately reconstructed GearWin R7, and HELLENIKA V2 already produced. Treat as retrieval leads only: locate exact approved bytes/identity, verify repository integration; no reconstruction until existing approved media is checked. No new image/video production before code closure.",
       "evidence": [],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
@@ -99,7 +104,7 @@
         "GOV-SECURITY"
       ],
       "state": "requirement-captured",
-      "remaining": "Review source rights and actual sizes before ingestion; no new paid dependency or scope promotion.",
+      "remaining": "Review source rights and actual sizes before ingestion; no new paid dependency or scope promotion. R4.5 Linux-distribution compatibility for apps not inherently Windows-x64 is a future roadmap requirement, not R4.1 expansion. Preserve free lawful source availability and feasible implementation.",
       "evidence": [],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
@@ -147,7 +152,7 @@
         "Opsis-O26"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Authored DPI caption glyphs exist per handoff; exact historical artwork, Explorer operations and visual parity open. Active 3800 branches reconciled; other branches and feature residuals remain.",
+      "remaining": "Authored DPI caption glyphs exist per handoff; exact historical artwork, Explorer operations and visual parity open. Active 3800 branches reconciled; other branches and feature residuals remain. Main presentation and DPI/RTL combo changes reconciled into active OPSIS source at 02f8b5c; main remains unchanged.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis",
@@ -160,6 +165,11 @@
           "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
           "head": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
           "kind": "verified-two-parent-source-merge"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "02f8b5ce0788c98902af52ffbd1f839f55bc2348",
+          "kind": "source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -270,13 +280,18 @@
         "Opsis-O28"
       ],
       "state": "partial-source",
-      "remaining": "Inspect current module/installer paths and outstanding integration; no all-core percentage. Active 3800 branches reconciled; other branches and feature residuals remain.",
+      "remaining": "Inspect current module/installer paths and outstanding integration; no all-core percentage. Active 3800 branches reconciled; other branches and feature residuals remain. Main presentation and DPI/RTL combo changes reconciled into active OPSIS source at 02f8b5c; main remains unchanged.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis",
           "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
           "head": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
           "kind": "verified-two-parent-source-merge"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "02f8b5ce0788c98902af52ffbd1f839f55bc2348",
+          "kind": "source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -292,7 +307,7 @@
         "UI-PRODUCER"
       ],
       "state": "partial-source-candidate",
-      "remaining": "Exact candidate exists; production DLL/hash/adoption and consumer certification pending. FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion.",
+      "remaining": "Exact candidate exists; production DLL/hash/adoption and consumer certification pending. FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion. Five active UI070/Cinematic branches share actual merge 6d4dab2; no frozen binary promotion or runtime acceptance.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
@@ -304,6 +319,11 @@
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
           "head": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "kind": "verified-two-parent-source-merge"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
           "kind": "verified-two-parent-source-merge"
         }
       ],
@@ -321,7 +341,7 @@
         "GearWin-UI-ADOPTION"
       ],
       "state": "partial-source-candidate",
-      "remaining": "Slider/progress candidate source observed; specialized controls and all consumer adoption unverified. FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion.",
+      "remaining": "Slider/progress candidate source observed; specialized controls and all consumer adoption unverified. FlatSlider candidate retained and improved local input/geometry; version parity branch history merged. No binary promotion. Five active UI070/Cinematic branches share actual merge 6d4dab2; no frozen binary promotion or runtime acceptance.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
@@ -333,6 +353,11 @@
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
           "head": "62d602ba556f0295e665feb21cadaff6a2017e5e",
+          "kind": "verified-two-parent-source-merge"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
           "kind": "verified-two-parent-source-merge"
         }
       ],
@@ -349,7 +374,7 @@
         "CINEMATIC"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "R183–186 source ancestor verified; physical render, full shader/extensions parity, approved models/assets and actual production outputs open. R134 and current active source history unified; no new renderer or approved asset in this merge.",
+      "remaining": "R183–186 source ancestor verified; physical render, full shader/extensions parity, approved models/assets and actual production outputs open. R134 and current active source history unified; no new renderer or approved asset in this merge. Five active UI070/Cinematic branches share actual merge 6d4dab2; no frozen binary promotion or runtime acceptance.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
@@ -362,6 +387,11 @@
           "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
           "head": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
           "kind": "verified-two-parent-history-merge"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -377,7 +407,7 @@
         "CINEMATIC"
       ],
       "state": "partial-source",
-      "remaining": "Existing staged publication on active refs verified prior turn; approved output inventory and actual render review pending. R134 and current active source history unified; no new renderer or approved asset in this merge.",
+      "remaining": "Existing staged publication on active refs verified prior turn; approved output inventory and actual render review pending. R134 and current active source history unified; no new renderer or approved asset in this merge. Five active UI070/Cinematic branches share actual merge 6d4dab2; no frozen binary promotion or runtime acceptance.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
@@ -390,6 +420,11 @@
           "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
           "head": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
           "kind": "verified-two-parent-history-merge"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -464,7 +499,7 @@
         "OpsisMediaSuite-M08"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Season batch ancestor verified; native transport/DSP/renderer and installed host remain open. Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical. Media native player remains net10.0-windows; .NET 11 migration outstanding.",
+      "remaining": "Season batch ancestor verified; native transport/DSP/renderer and installed host remain open. Codex installer QA history merged; existing lifecycle extended unsigned fixture and byte/length identity, no duplicate workflow. SMTC branch already ancestor. Codex ref retained historical. Media native player target net11.0-windows migrated in source at 5c1d0b1; exact Windows build and distribution remain pending.",
       "evidence": [
         {
           "repo": "gs-applabs/OpsisMediaSuite",
@@ -477,6 +512,11 @@
           "commit": "8fde5c0711e246620f390e6a7481a38d79da50ab",
           "head": "8fde5c0711e246620f390e6a7481a38d79da50ab",
           "kind": "verified-two-parent-source-merge"
+        },
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "5c1d0b1fd99a93ee420a3b8be153e8b9d3fd2ab1",
+          "kind": "roadmap-recorded-source"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -848,8 +888,8 @@
         "GOV-AUDIT",
         "GOV-DISTRIBUTION"
       ],
-      "state": "repository-unlocated",
-      "remaining": "Locate exact repository and original intro bytes. Website listing remains excluded, not development scope.",
+      "state": "delegated-out-of-scope",
+      "remaining": "No repository recovery, code or artwork work in this lane. ERP Importer / EnterSoftOne developed independently. Excluded from completion denominator and site listing until authorized.",
       "evidence": [],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
@@ -858,13 +898,13 @@
     },
     {
       "id": "CONV-MD-01",
-      "app": "MotionDesk Studio",
-      "requirement": "Recover original source/project and approved requirements before implementation; do not invent repository or completion.",
+      "app": "Opsis",
+      "requirement": "MotionDesk Studio is a historical name of OPSIS, not a distinct application; preserve existing namespace compatibility.",
       "workstreams": [
         "GOV-AUDIT"
       ],
-      "state": "repository-unlocated",
-      "remaining": "Repository not located in central inventory.",
+      "state": "historical-alias-not-independent",
+      "remaining": "No separate repository search or development blocker. All relevant requirements belong to OPSIS.",
       "evidence": [],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
@@ -872,8 +912,8 @@
       "certified": false
     }
   ],
-  "remainingEstimate": 24,
-  "estimateStatus": "unchanged provisional; revise only after expanded residual inventory",
+  "remainingEstimate": 20,
+  "estimateStatus": "Owner-set active implementation packages, not guaranteed workload; substeps do not count as separate passes",
   "fullCoverageVerified": false,
   "sourceComplete": false
 }
