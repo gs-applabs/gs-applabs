@@ -12616,19 +12616,43 @@
       "sourceClosure": false,
       "newCertificationCredit": 0,
       "testsExecuted": 0
+    },
+    {
+      "id": "R41-CROSSAPP-SOURCE-16",
+      "closurePass": 9,
+      "date": "2026-12-17",
+      "entries": [
+        {
+          "repo": "OpsisMediaSuite",
+          "branch": "chatgpt/r4-collage-visual-closure",
+          "commit": "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
+          "workstream": "OpsisMediaSuite-M03",
+          "scope": "[Media PASS 09 56bdb32](https://github.com/gs-applabs/OpsisMediaSuite/commit/56bdb3267784f3e084f59f3ea404c4e398c5a6fb) on chatgpt/r4-collage-visual-closure, parent 20f9faa. Four source files (+29/-8). Existing season subtitle batch now catches individual audit/save exceptions and provider exceptions, preserves bounded progress/stop logic; rejects known multi-episode subtitle candidates in single-episode ranking. Existing installer intro has locale/RTL semantics, explicit skip accessible name, dynamic reduced motion still mode and forced-colors/logical positioning styles. Existing intro media bytes unchanged. No builds/tests or certification; native subtitle, packaging, photo, host and actual intro/visual asset residuals open. Master and other parallel candidates diverge; no blind merge."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
     }
   ],
   "crossAppSourceLatest": {
-    "id": "R41-CROSSAPP-SOURCE-16",
-    "closurePass": 9,
+    "id": "R41-CROSSAPP-SOURCE-17",
+    "closurePass": 10,
     "date": "2026-12-17",
     "entries": [
       {
-        "repo": "OpsisMediaSuite",
-        "branch": "chatgpt/r4-collage-visual-closure",
-        "commit": "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
-        "workstream": "OpsisMediaSuite-M03",
-        "scope": "[Media PASS 09 56bdb32](https://github.com/gs-applabs/OpsisMediaSuite/commit/56bdb3267784f3e084f59f3ea404c4e398c5a6fb) on chatgpt/r4-collage-visual-closure, parent 20f9faa. Four source files (+29/-8). Existing season subtitle batch now catches individual audit/save exceptions and provider exceptions, preserves bounded progress/stop logic; rejects known multi-episode subtitle candidates in single-episode ranking. Existing installer intro has locale/RTL semantics, explicit skip accessible name, dynamic reduced motion still mode and forced-colors/logical positioning styles. Existing intro media bytes unchanged. No builds/tests or certification; native subtitle, packaging, photo, host and actual intro/visual asset residuals open. Master and other parallel candidates diverge; no blind merge."
+        "repo": "Kombos",
+        "branch": "master",
+        "commit": "9b0db2a2a4ad6124ee47e43a727e8484725568c0",
+        "workstream": "Kombos",
+        "scope": "[Kombos 9b0db2a](https://github.com/gs-applabs/Kombos/commit/9b0db2a2a4ad6124ee47e43a727e8484725568c0), master, parent a5402b2: exact existing IsLoopbackHost and request admission from divergent claude/r4-kombos 05e6616d reconciled into newer master (not counted as newly invented functionality); reject whitespace-only local completions; document existing kombos-local discovery, no paid fallback and rolling attempt quota. Two source files +18/-1, one contract document +4."
+      },
+      {
+        "repo": "OpsisNewsCrawler",
+        "branch": "main",
+        "commit": "0a4a5b315e70df623c4ef77dd1d6b7987d06413b",
+        "workstream": "OpsisNewsCrawler",
+        "scope": "[Crawler 0a4a5b3](https://github.com/gs-applabs/OpsisNewsCrawler/commit/0a4a5b315e70df623c4ef77dd1d6b7987d06413b), main, parent f5b9a86: existing authenticated KombosAssistant validates nullable token, system/history and presence of user turn; local-only response requires returned model kombos-local, all completion responses require assistant role. One source file +15/-4. This is response-contract validation, not proof of actual model execution."
       }
     ],
     "sourceClosure": false,
@@ -12701,7 +12725,7 @@
         "number": 10,
         "owner": "Kombos and News Crawler",
         "scope": "Remaining permission/tool consent, provider and cross-app capability source",
-        "state": "open"
+        "state": "two commits: reconcile existing Kombos loopback Host admission, blank local completion refusal and Crawler local route/role validation; permission/tool/UI/widget/provider residuals remain"
       },
       {
         "number": 11,

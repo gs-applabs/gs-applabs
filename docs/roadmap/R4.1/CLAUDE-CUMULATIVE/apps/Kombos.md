@@ -23,3 +23,9 @@ Cross-app privacy and fallback, physical usability and installer.
 - Kombos-K05: Provider resilience/local AI/tool permissions — reconcile-current-source; source=unmeasured, acceptance=unmeasured
 
 No new certification; no release approval.
+
+## R41-CROSSAPP-SOURCE-17
+
+[Kombos 9b0db2a](https://github.com/gs-applabs/Kombos/commit/9b0db2a2a4ad6124ee47e43a727e8484725568c0), master, parent a5402b2: exact existing IsLoopbackHost and request admission from divergent claude/r4-kombos 05e6616d reconciled into newer master (not counted as newly invented functionality); reject whitespace-only local completions; document existing kombos-local discovery, no paid fallback and rolling attempt quota. Two source files +18/-1, one contract document +4.
+
+No new certification; tests deferred. Remaining consent and UI adoption open.

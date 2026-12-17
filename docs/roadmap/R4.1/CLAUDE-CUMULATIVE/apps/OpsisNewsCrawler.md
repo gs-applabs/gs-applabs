@@ -24,3 +24,9 @@ Live provider cadence/coverage and cross-app feed/host, installer.
 - OpsisNewsCrawler-N07: Feed quality/economy/alerts — reconcile-current-source; source=unmeasured, acceptance=unmeasured
 
 No new certification; no release approval.
+
+## R41-CROSSAPP-SOURCE-17
+
+[Crawler 0a4a5b3](https://github.com/gs-applabs/OpsisNewsCrawler/commit/0a4a5b315e70df623c4ef77dd1d6b7987d06413b), main, parent f5b9a86: existing authenticated KombosAssistant validates nullable token, system/history and presence of user turn; local-only response requires returned model kombos-local, all completion responses require assistant role. One source file +15/-4. This is response-contract validation, not proof of actual model execution.
+
+No new certification; tests deferred. Remaining widget and provider/calendar reconciliation open.

@@ -64,7 +64,7 @@
       "number": 10,
       "owner": "Kombos and News Crawler",
       "scope": "Remaining permission/tool consent, provider and cross-app capability source",
-      "state": "open"
+      "state": "two commits: reconcile existing Kombos loopback Host admission, blank local completion refusal and Crawler local route/role validation; permission/tool/UI/widget/provider residuals remain"
     },
     {
       "number": 11,
