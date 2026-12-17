@@ -118,7 +118,7 @@
       "number": 19,
       "owner": "Cinematic Engine",
       "scope": "Actual production recipes, models, scene assets, animated wallpaper and 2K/4K production",
-      "state": "open"
+      "state": "three source commits: existing Red Canyon, Winter Pines and Firefly Hollow WebGL shaders rebuilt, finite perspective bound, R194 original Lounge artwork/mask/recipe generator; no actual new raster/video rendered, production, 2K/4K visual acceptance, assets and installer remain open"
     },
     {
       "number": 20,
