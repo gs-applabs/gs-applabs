@@ -13,7 +13,8 @@
     "oneExecutionUnitPerRequirement": true,
     "approvalRequired": true,
     "releaseAuthorized": false,
-    "metrics": "Historical criterion counts, source implementation and exact revision acceptance are different measures. No blended percentage until criterion-level source/evidence reconciliation; null means not yet measured. Never infer implementation from branch names, commit counts or passing unrelated tests."
+    "metrics": "Historical criterion counts, source implementation and exact revision acceptance are different measures. No blended percentage until criterion-level source/evidence reconciliation; null means not yet measured. Never infer implementation from branch names, commit counts or passing unrelated tests.",
+    "branchSynchronization": "Mandatory SYNC01 before every source/visual/editorial pass and immediately before publishing: paginate every visible repository branch and open PR; review all changed heads since last receipt, exact merge-base/path/blob diffs for active lanes and intended file scope; reconcile already implemented work, claim non-overlapping ownership and block on unresolved overlap. Refresh branch and file SHA leases immediately before non-force commit/ref update; verify actual parents/tree/heads after. No production release, destructive merge, branch deletion or archived/private-source mutation without authorization. Local file_scope_lease is cooperative/local only; cross-session GitHub ownership must be recorded and checked, not assumed. Reconcile all branches by disposition and integration, including historical source recovery; no blind merge of old releases. Final certification remains separate."
   },
   "sources": {
     "R4": {
@@ -13327,7 +13328,7 @@
     "baseline": "0ea6ac863ff1bfc8118ae6eebd359f057ef8e103",
     "target": "40 source, visual and permitted editorial implementation passes plus up to six separate automated acceptance passes, provisional capacity plan; no guarantee by pass count",
     "excluded": [],
-    "policy": "Every pass must refresh repository branches, PRs and relevant source/diffs, claim file scope against parallel sessions, re-read head before commit, use expected SHA/no force, preserve work; implement only unmet criteria. No release without approval. Tests/builds/automated correction permitted in separate acceptance phase; physical/rights/owner acceptance remains separate.",
+    "policy": "Mandatory SYNC01 before every source/visual/editorial pass and immediately before publishing: paginate every visible repository branch and open PR; review all changed heads since last receipt, exact merge-base/path/blob diffs for active lanes and intended file scope; reconcile already implemented work, claim non-overlapping ownership and block on unresolved overlap. Refresh branch and file SHA leases immediately before non-force commit/ref update; verify actual parents/tree/heads after. No production release, destructive merge, branch deletion or archived/private-source mutation without authorization. Local file_scope_lease is cooperative/local only; cross-session GitHub ownership must be recorded and checked, not assumed. Reconcile all branches by disposition and integration, including historical source recovery; no blind merge of old releases. Final certification remains separate.",
     "passes": [
       {
         "number": 1,
@@ -13423,31 +13424,31 @@
         "number": 16,
         "owner": "OPSIS",
         "scope": "Wallpaper gallery and 2K/4K visual assets, remaining 48-module owners, intro/installer",
-        "state": "open"
+        "state": "two source increments committed: unified Standard/Weather/add-on catalog and native activation, local posters, bilingual search and aspect-ratio preview; 2K/4K visual assets, seasonal/astronomical rendering, add-on recovery, remaining module owners and intro/installer still open"
       },
       {
         "number": 17,
         "owner": "Cinematic Engine",
         "scope": "glTF and Vulkan renderer residuals; reconcile canonical source and divergent branch deltas",
-        "state": "open"
+        "state": "R187–R189 source increments committed: 9 material property pointers, 30 texture-transform pointers, frame-boundary Vulkan LRU under headroom pressure; full glTF extension, GPU pipeline parity and divergent-branch reconciliation remain open"
       },
       {
         "number": 18,
         "owner": "Cinematic Engine",
         "scope": "Water, weather, combustion, motion and coupling; bounded physical models, no false physical validation",
-        "state": "open"
+        "state": "R190–R193 source increments committed: Gerstner crest foam with label UV, masked loopable rain/snow, two-axis anchored wind and explicit artistic fire phase; full 3D fluid/rigid coupling, volumetric atmosphere, astronomical effects and physical validation remain open"
       },
       {
         "number": 19,
         "owner": "Cinematic Engine",
         "scope": "Actual production recipes, models, scene assets, animated wallpaper and 2K/4K production",
-        "state": "open"
+        "state": "three source commits: existing Red Canyon, Winter Pines and Firefly Hollow WebGL shaders rebuilt, finite perspective bound, R194 original Lounge artwork/mask/recipe generator; no actual new raster/video rendered, production, 2K/4K visual acceptance, assets and installer remain open"
       },
       {
         "number": 20,
         "owner": "GearWin",
         "scope": "StatusService, Recovery, ViVeTool, Smart Update, Performance, Gaming and System/Tools functional closure",
-        "state": "open"
+        "state": "one exact source reconciliation and one new source increment on claude/gearwin-7.5-sync01: persisted driver identity, duplicate and malformed offer admission; parallel StatusService, ViVeTool and nightly update work preserved; complete cross-branch reconciliation and remaining core functionality open"
       },
       {
         "number": 21,
@@ -13621,6 +13622,37 @@
         "state": "planned-after-source-closure"
       }
     ],
-    "auditRule": "Inventory is not full code read. Every owner pass performs file-level source review of relevant active heads and unresolved divergent diffs. Record remaining unreviewed areas. No 100% claims until criterion-level evidence."
+    "auditRule": "Branch/PR inventory is not full code review. Each divergent branch requires an exact source disposition (already included, source merge, superseded with evidence, historical read-only, rights/access block, or unresolved conflict). All remaining unreviewed refs/path overlaps are explicit blockers; no 100% claims or arbitrary criterion credit.",
+    "synchronization": {
+      "protocol": "docs/roadmap/R4.1/BRANCH-SYNC-PROTOCOL.md",
+      "snapshotFiles": [
+        "audit/SYNC01-BRANCH-SNAPSHOT-A.json",
+        "audit/SYNC01-BRANCH-SNAPSHOT-B.json",
+        "audit/SYNC01-BRANCH-SNAPSHOT-ARCHIVED.json"
+      ],
+      "sourceMerges": [
+        {
+          "repository": "gs-applabs/GearWin",
+          "commit": "c202a0d58af2ef8000e0354f307c0923a30445f4",
+          "branches": [
+            "feature/gearwin-7.3-ux-quick-wins",
+            "claude/gearwin-7.5-sync01"
+          ]
+        },
+        {
+          "repository": "gs-applabs/san-shmera",
+          "commit": "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
+          "branches": [
+            "feat/r4-calendar-nonvisual"
+          ],
+          "defaultBranchUnchanged": true
+        }
+      ],
+      "activeRefsEnumerated": 510,
+      "activeOpenPRs": 188,
+      "archivedRefsEnumerated": 31,
+      "archivedOpenPRs": 12,
+      "allReconciled": false
+    }
   }
 }
