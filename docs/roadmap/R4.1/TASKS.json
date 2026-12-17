@@ -15406,5 +15406,54 @@
     "testsExecuted": 0,
     "passClosed": false,
     "plannedMergePasses": 6
+  },
+  "mergeUltraPass01Followup": {
+    "id": "R41-MERGE-ULTRA-01-FOLLOWUP",
+    "date": "2026-12-17",
+    "status": "HELLENIKA branch ancestry complete; PGK full-public-corpus editorial divergence outstanding; production promotion not authorized",
+    "hellenika": {
+      "head": "ba6eaf14439a4bde3a0b3d96abbed8deb0ceff1d",
+      "branchesChecked": 13,
+      "otherBranchesAncestors": 12,
+      "remainingDivergent": 0,
+      "wpfMerge": "0b923c31c714263e99bca6984e021f6247262afb",
+      "qaMerge": "ba6eaf14439a4bde3a0b3d96abbed8deb0ceff1d",
+      "existingBoundedCalls": 16
+    },
+    "pgk": {
+      "head": "5f58a2d4b3e95d309f1bc7235d0204e3742bcdb7",
+      "wpfMerge": "f20b461a5325f190e88f0073211ede97c6512831",
+      "introMerge": "52aff04cd9c280e5a2f1f2791379f8c4a6460ff5",
+      "mainSync": "5f58a2d4b3e95d309f1bc7235d0204e3742bcdb7",
+      "legacyIntro": "20 fps MP4 preserved for review only; active WebM retained; startup gate added",
+      "remainingFullPublicCorpus": {
+        "head": "d0cf82caef66f7384bbe0b7aa48803c9005bcdee",
+        "uniqueCommits": 64,
+        "editorialVariants": 4,
+        "merged": false
+      },
+      "readback": [
+        {
+          "branch": "main",
+          "ahead": 0
+        },
+        {
+          "branch": "chatgpt/app-1.5-uiux",
+          "ahead": 0
+        },
+        {
+          "branch": "claude/intro-mp4",
+          "ahead": 0
+        },
+        {
+          "branch": "integration/opsis-wpf061-net11",
+          "ahead": 0
+        }
+      ]
+    },
+    "testsExecuted": 0,
+    "newCertificationCredit": 0,
+    "mainPromoted": false,
+    "passClosed": false
   }
 }
