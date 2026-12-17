@@ -2993,7 +2993,26 @@
           ],
           "scope": "Corpus phrase/whole-word search now supports pre-scan language, author and genre scopes; scoped progress and existing exact matching/ranking."
         }
-      ]
+      ],
+      "evidence": {
+        "installedCorpusGauges20261217": {
+          "commits": {
+            "main": [
+              "0df1fc10e89c525b3cdd3363bb43fea1860b8865",
+              "5fa1c1338382f54d77ea8d99fca32e68f90a8620"
+            ],
+            "chatgpt/app-1.5-uiux": [
+              "91774c99f0454eb8e9e1a8b5e01a5caf40a69520",
+              "97682064d3f3f4232a02f6f6a0691c386e169ace"
+            ]
+          },
+          "scope": "User requested offline completion gauges for HELLENIKA / Greek Literature (same product; WPF window title confirms). Reuse existing footer ring, make collapsible local-library overview, remove hard-coded 4067 catalogue target, unique catalogue ID plus non-empty physically embedded edition ZIP entry defines installed membership. Installation count / catalogue rows; complete Greek, English and both / installed works using exact local catalogue and admitted embedded overlay counts, not a full text audit or philological certification. Catalogue synopsis coverage separate. Selected work gauges use actual loaded unique sections, ancient and modern/English text presence. 1.5 author and work details share the same template; main has expandable selected-work coverage. Unknown/invalid denominators show dash; non-complete percent truncates, not rounds to 100. No network, remote API, release check or reading-state coupling.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/INSTALLED-LITERARY-CORPUS-GAUGES.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
+        }
+      }
     },
     {
       "id": "HELLENIKA-ACCEPT",
@@ -3830,7 +3849,26 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "evidence": {
+        "installedCorpusGauges20261217": {
+          "commits": {
+            "main": [
+              "76b5458f7d7fc54d07debfee02bba8c23ddbe134",
+              "084249ed5bb153681414b2e8c47db7a8f7cfc8f2"
+            ],
+            "chatgpt/app-1.5-uiux": [
+              "4af39f1380228cc663c5889b5e04d69eba10ccea",
+              "3d276d97ae6d255e43d42b391c2d66080bb05d09"
+            ]
+          },
+          "scope": "Companion PGK application included for consistent library UX because HELLENIKA and ancient Greek literature are the same product. Local catalogue plus accepted overlay and safe file presence checked once per window; installation coverage over catalogue rows, Greek/full aligned/synopsis coverage over installed files only. 1.5 home overview and work/author detail cards; main welcome overview plus library coverage dialog for selected work and author. Work section percentages use actually loaded unique block IDs and known original denominator; Greek-only works no longer display an artificial 100% bar. Missing original/invalid counts show unknown. No source download or remote repository query. Catalogue aggregate is not an exhaustive content validation or editorial approval.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/INSTALLED-LITERARY-CORPUS-GAUGES.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
+        }
+      }
     },
     {
       "id": "HELLENIKA-UI-ADOPTION",
@@ -3967,7 +4005,26 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "evidence": {
+        "installedCorpusGauges20261217": {
+          "commits": {
+            "main": [
+              "0df1fc10e89c525b3cdd3363bb43fea1860b8865",
+              "5fa1c1338382f54d77ea8d99fca32e68f90a8620"
+            ],
+            "chatgpt/app-1.5-uiux": [
+              "91774c99f0454eb8e9e1a8b5e01a5caf40a69520",
+              "97682064d3f3f4232a02f6f6a0691c386e169ace"
+            ]
+          },
+          "scope": "User requested offline completion gauges for HELLENIKA / Greek Literature (same product; WPF window title confirms). Reuse existing footer ring, make collapsible local-library overview, remove hard-coded 4067 catalogue target, unique catalogue ID plus non-empty physically embedded edition ZIP entry defines installed membership. Installation count / catalogue rows; complete Greek, English and both / installed works using exact local catalogue and admitted embedded overlay counts, not a full text audit or philological certification. Catalogue synopsis coverage separate. Selected work gauges use actual loaded unique sections, ancient and modern/English text presence. 1.5 author and work details share the same template; main has expandable selected-work coverage. Unknown/invalid denominators show dash; non-complete percent truncates, not rounds to 100. No network, remote API, release check or reading-state coupling.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/INSTALLED-LITERARY-CORPUS-GAUGES.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
+        }
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia-App-CONTROLS",
@@ -3985,7 +4042,26 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "evidence": {
+        "installedCorpusGauges20261217": {
+          "commits": {
+            "main": [
+              "76b5458f7d7fc54d07debfee02bba8c23ddbe134",
+              "084249ed5bb153681414b2e8c47db7a8f7cfc8f2"
+            ],
+            "chatgpt/app-1.5-uiux": [
+              "4af39f1380228cc663c5889b5e04d69eba10ccea",
+              "3d276d97ae6d255e43d42b391c2d66080bb05d09"
+            ]
+          },
+          "scope": "Companion PGK application included for consistent library UX because HELLENIKA and ancient Greek literature are the same product. Local catalogue plus accepted overlay and safe file presence checked once per window; installation coverage over catalogue rows, Greek/full aligned/synopsis coverage over installed files only. 1.5 home overview and work/author detail cards; main welcome overview plus library coverage dialog for selected work and author. Work section percentages use actually loaded unique block IDs and known original denominator; Greek-only works no longer display an artificial 100% bar. Missing original/invalid counts show unknown. No source download or remote repository query. Catalogue aggregate is not an exhaustive content validation or editorial approval.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/INSTALLED-LITERARY-CORPUS-GAUGES.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
+        }
+      }
     },
     {
       "id": "HELLENIKA-THEMES",
@@ -4140,7 +4216,26 @@
           ],
           "scope": "New standalone author page with actual catalogue counts, translation coverage, searchable works, genre and coverage filters, direct book opening and library navigation, linked from author and work details."
         }
-      ]
+      ],
+      "evidence": {
+        "installedCorpusGauges20261217": {
+          "commits": {
+            "main": [
+              "0df1fc10e89c525b3cdd3363bb43fea1860b8865",
+              "5fa1c1338382f54d77ea8d99fca32e68f90a8620"
+            ],
+            "chatgpt/app-1.5-uiux": [
+              "91774c99f0454eb8e9e1a8b5e01a5caf40a69520",
+              "97682064d3f3f4232a02f6f6a0691c386e169ace"
+            ]
+          },
+          "scope": "User requested offline completion gauges for HELLENIKA / Greek Literature (same product; WPF window title confirms). Reuse existing footer ring, make collapsible local-library overview, remove hard-coded 4067 catalogue target, unique catalogue ID plus non-empty physically embedded edition ZIP entry defines installed membership. Installation count / catalogue rows; complete Greek, English and both / installed works using exact local catalogue and admitted embedded overlay counts, not a full text audit or philological certification. Catalogue synopsis coverage separate. Selected work gauges use actual loaded unique sections, ancient and modern/English text presence. 1.5 author and work details share the same template; main has expandable selected-work coverage. Unknown/invalid denominators show dash; non-complete percent truncates, not rounds to 100. No network, remote API, release check or reading-state coupling.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/INSTALLED-LITERARY-CORPUS-GAUGES.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
+        }
+      }
     },
     {
       "id": "Pagkosmia-Logotechnia-App-LIBRARY",
@@ -4162,7 +4257,26 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "evidence": {
+        "installedCorpusGauges20261217": {
+          "commits": {
+            "main": [
+              "76b5458f7d7fc54d07debfee02bba8c23ddbe134",
+              "084249ed5bb153681414b2e8c47db7a8f7cfc8f2"
+            ],
+            "chatgpt/app-1.5-uiux": [
+              "4af39f1380228cc663c5889b5e04d69eba10ccea",
+              "3d276d97ae6d255e43d42b391c2d66080bb05d09"
+            ]
+          },
+          "scope": "Companion PGK application included for consistent library UX because HELLENIKA and ancient Greek literature are the same product. Local catalogue plus accepted overlay and safe file presence checked once per window; installation coverage over catalogue rows, Greek/full aligned/synopsis coverage over installed files only. 1.5 home overview and work/author detail cards; main welcome overview plus library coverage dialog for selected work and author. Work section percentages use actually loaded unique block IDs and known original denominator; Greek-only works no longer display an artificial 100% bar. Missing original/invalid counts show unknown. No source download or remote repository query. Catalogue aggregate is not an exhaustive content validation or editorial approval.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/INSTALLED-LITERARY-CORPUS-GAUGES.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
+        }
+      }
     },
     {
       "id": "HELLENIKA-ATLAS-READER",
