@@ -1,0 +1,880 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "scope": "complete paginated visible refs and open PR inventory; not per-file reconciliation or live lease",
+  "repositories": [
+    {
+      "repository": "gs-applabs/EnfiaPro",
+      "branches": [
+        {
+          "name": "claude/security-hardening",
+          "sha": "6b4bd73e25b57f75f5861b63b7b10530b5fdae9b",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "c902c66d80627bec9af3de1cc9991e28d9022ac8",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-ui6-wpf-tokens",
+          "sha": "092638699bff5e55763b3a29b922830e8ec44fd6",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-wpf061-net11",
+          "sha": "d92bce1aa81a3a060d2010fac7d61ecbda8c0f6d",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "65a8c628805f065a68fc02cc71b0082b9f277d6f",
+          "protected": false
+        }
+      ],
+      "openPullRequests": []
+    },
+    {
+      "repository": "gs-applabs/san-shmera",
+      "branches": [
+        {
+          "name": "assets/flag-webp-candidate",
+          "sha": "64ec429ef11956df50b595f7ce7fd5ef34e20661",
+          "protected": false
+        },
+        {
+          "name": "assets/webp-flags-verified",
+          "sha": "9b62376b49c574936ea89011e414ee8d35446048",
+          "protected": false
+        },
+        {
+          "name": "assets/webp-screenshots-giga2",
+          "sha": "7ef3dd9bd76af261b75dee855635308d4720f18d",
+          "protected": false
+        },
+        {
+          "name": "chatgpt/historical-reference-transfer",
+          "sha": "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb",
+          "protected": false
+        },
+        {
+          "name": "evidence/atlas-46846462659",
+          "sha": "153da195fdfc5e33acd5276656245b77e076223c",
+          "protected": false
+        },
+        {
+          "name": "evidence/final-rights-candidate",
+          "sha": "429f16772249f870ef0ae4043d8048fa9b20b60a",
+          "protected": false
+        },
+        {
+          "name": "evidence/giga2-46505903627",
+          "sha": "41d3081954811232bca71a4c7a2e01623ad7c86c",
+          "protected": false
+        },
+        {
+          "name": "evidence/giga2-46571820545",
+          "sha": "f7d1af7b6a30fbaf100f57c56365fb1f715fac96",
+          "protected": false
+        },
+        {
+          "name": "evidence/giga2-46574317994",
+          "sha": "a786adbae2dccfd007039ab7d87533bcab2adafc",
+          "protected": false
+        },
+        {
+          "name": "evidence/giga2-46578493114",
+          "sha": "5b36c22de4a87eb5ad292cc8e84f0e5e1d464c17",
+          "protected": false
+        },
+        {
+          "name": "evidence/giga2-46579465038",
+          "sha": "0b62a4ca1ad1174962b85c084ba46c215f97fa9c",
+          "protected": false
+        },
+        {
+          "name": "feat/cultural-data-integration",
+          "sha": "fbe8b7c745c88a60f31860daf9892b572c4cfb0e",
+          "protected": false
+        },
+        {
+          "name": "feat/history-evidence-links",
+          "sha": "ea86b4a4b474d709821e43ffcae7d1003a299969",
+          "protected": false
+        },
+        {
+          "name": "feat/history-topics-and-learning",
+          "sha": "930f03c7b88783370181a52cc042f3397b994bc2",
+          "protected": false
+        },
+        {
+          "name": "feat/independent-crawler-link",
+          "sha": "7f4de5cecb85b0abd3345d4fbc65685a9ed78d07",
+          "protected": false
+        },
+        {
+          "name": "feat/lives-matching",
+          "sha": "28110ef970f07f13cf4d10c69a45168abb2b1f3c",
+          "protected": false
+        },
+        {
+          "name": "feat/msoe-source-links",
+          "sha": "4b3bf7752ca3dbef470f1730e259a2da3770d790",
+          "protected": false
+        },
+        {
+          "name": "feat/portable-history-launch",
+          "sha": "9a79290a07a37ce1e9339e38b7d418c4233018d4",
+          "protected": false
+        },
+        {
+          "name": "feat/private-calendar-backup-history",
+          "sha": "66dc83d2b35238a0966f1d3407096e2d7631fd47",
+          "protected": false
+        },
+        {
+          "name": "feat/private-calendar-offline",
+          "sha": "b18b9e22648c054b45f3d16141f82645358029eb",
+          "protected": false
+        },
+        {
+          "name": "feat/r4-calendar-nonvisual",
+          "sha": "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
+          "protected": false
+        },
+        {
+          "name": "feat/retain-cultural-data",
+          "sha": "641de30a7f46fe1dc0178511e7c3eea88f81df2e",
+          "protected": false
+        },
+        {
+          "name": "feat/source-access-policy",
+          "sha": "3b05de23a1ac32e32572f3aff86620c2a359e58e",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-atlas-genealogy",
+          "sha": "9a9b300277be56d1b0241131f411556276d4fe9f",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-calendar-region-media",
+          "sha": "394cc47cf0e43867996e75a818dc0be3e5d4516d",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-calendar-tools",
+          "sha": "a8495efb8ee87d3e34f7e006b45b0b5e0d9e0e81",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-desktop-preview",
+          "sha": "6687f9a2b7f21338c24122a64dcc482f76fa8293",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-genealogy-search",
+          "sha": "74986e4b04e583fc0b8e1c6a6077b9b341033059",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-heritage-shell",
+          "sha": "658f404cf3399793d857ef7182414e7ff80d601f",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-history-astronomy-personal",
+          "sha": "c952a12bb679a718937c6898a7315abae6667aa5",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-map-museum",
+          "sha": "921461e7585ec22b86122acf9574673dcc2c0a1f",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-parity-and-source-register",
+          "sha": "1ac54206ccc529043874b589cbe75002c34d4bb6",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "49d0ad1a4f01cc1d161ccf58a7b1e91917e568a0",
+          "protected": false
+        },
+        {
+          "name": "fix/historical-date-input-and-rights-review",
+          "sha": "ad1ba7e129b6666db891d0f7665daf5ca7522691",
+          "protected": false
+        },
+        {
+          "name": "fix/history-tests-and-ics-import",
+          "sha": "4d35d4e46d69d4e090e4a3cffcb6d05c000c6bf8",
+          "protected": false
+        },
+        {
+          "name": "fix/library-safety-followup",
+          "sha": "cf4fedecb2fd519ecb0eb3a66bcb422f0026cfcc",
+          "protected": false
+        },
+        {
+          "name": "fix/local-eclipse-and-calendar",
+          "sha": "b1fcc1f9a3422d0cb4944fb3e59d5efe4b6bb6e4",
+          "protected": false
+        },
+        {
+          "name": "fix/lunar-visibility-and-date-boundaries",
+          "sha": "cf3ec4067efc9cabf572b66c0450dfac31b8f494",
+          "protected": false
+        },
+        {
+          "name": "fix/opsis-3600-plugin-package-abi",
+          "sha": "da439bed3751024483e945ecd129c845f123c194",
+          "protected": false
+        },
+        {
+          "name": "fix/performance-security-audit",
+          "sha": "9a9b300277be56d1b0241131f411556276d4fe9f",
+          "protected": false
+        },
+        {
+          "name": "fix/r3-published-1.2.1-plugin-abi",
+          "sha": "28178d68df192816c40032fb33c86cf10c7ecd42",
+          "protected": false
+        },
+        {
+          "name": "fix/resource-lifecycle-next",
+          "sha": "1a2ef201e7fc2748e56379aa62973f3743c3bf96",
+          "protected": false
+        },
+        {
+          "name": "fix/search-update-hardening",
+          "sha": "2d3140236f79e00fd9475b41acc88c7cdfbda7b2",
+          "protected": false
+        },
+        {
+          "name": "fix/ui061-header-and-theme-regression",
+          "sha": "ae42073fbcec0a76afea2eea706b0031fbc92f66",
+          "protected": false
+        },
+        {
+          "name": "fix/update-owner",
+          "sha": "fa660e24468b1c127d9b746bed5a5b5c0ba7a306",
+          "protected": false
+        },
+        {
+          "name": "fix/viewport-and-updater",
+          "sha": "bac52f7a6c9c46cf841a3e4464a0da6a257fc13f",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-claude-nameday-card",
+          "sha": "c102382a66faf79b918bfbe2624c132374256783",
+          "protected": false
+        },
+        {
+          "name": "fix/3600-family-feed-invariant-dates",
+          "sha": "76d45f3079c02dbdba07288ccb14a904cf039065",
+          "protected": false
+        },
+        {
+          "name": "giga2/holiday-webp-checkpoint-343ccab",
+          "sha": "343ccabcfbd54f623aaf61e8facec80880e531ec",
+          "protected": false
+        },
+        {
+          "name": "giga3/genealogy-graph",
+          "sha": "c1b0814b16ec66357533e8322e42361aa9a8cb2b",
+          "protected": false
+        },
+        {
+          "name": "installer-app-logo",
+          "sha": "c850e022a83163fcc2790ec3312bfc88401b95e6",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-ui6-gallery-timeline",
+          "sha": "3ebd417efd03b6d4bb96843aff14cd2425d63f9e",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-wpf061-net11",
+          "sha": "ff64aedc0dfa96bbd699f9b0b3c6c32ea42d71e5",
+          "protected": false
+        },
+        {
+          "name": "integration/p1-rich-chronikologio-suite-eventbus",
+          "sha": "cb497c148e2c02714b05fe72b4c1510f5e2dda89",
+          "protected": false
+        },
+        {
+          "name": "integration/2.0.0-r3-next15",
+          "sha": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+          "protected": false
+        },
+        {
+          "name": "plan/chronikologio-2-wpf-and-data",
+          "sha": "e01f6004f54f57bee9c96599faf3e60596fb5880",
+          "protected": false
+        },
+        {
+          "name": "qa/opsis-3600-exact-chronikologio-package",
+          "sha": "3d9345392a9c6a10d44177d48ace0e3e192e27a4",
+          "protected": false
+        },
+        {
+          "name": "release/plugin-dll-1.0.0.0-opsis-280",
+          "sha": "3dbbdd19d6f25c2d2eb3d61210f9d247355aa01a",
+          "protected": false
+        },
+        {
+          "name": "release/1.2.2-rc",
+          "sha": "c2e89d260a7e19e0ab989202666290fb69d8feb3",
+          "protected": false
+        },
+        {
+          "name": "release/2.0.0-opsis-3620",
+          "sha": "eeaf1ed128f6fffdab01b767c3db8bc4c4af4901",
+          "protected": false
+        },
+        {
+          "name": "release/2.0.0",
+          "sha": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 42,
+          "head": "feat/r4-calendar-nonvisual",
+          "headSha": "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
+          "base": "main",
+          "baseSha": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 39,
+          "head": "release/1.2.2-rc",
+          "headSha": "c2e89d260a7e19e0ab989202666290fb69d8feb3",
+          "base": "main",
+          "baseSha": "8c585f6d3a8be5279f32d5426850736ede27ae61",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 38,
+          "head": "fix/gearwin-release-updater",
+          "headSha": "49d0ad1a4f01cc1d161ccf58a7b1e91917e568a0",
+          "base": "main",
+          "baseSha": "8c585f6d3a8be5279f32d5426850736ede27ae61",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 36,
+          "head": "giga3/genealogy-graph",
+          "headSha": "c1b0814b16ec66357533e8322e42361aa9a8cb2b",
+          "base": "feat/wpf-heritage-shell",
+          "baseSha": "fe7497aaabcbc391cc86760b347029712d563e3c",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 35,
+          "head": "fix/3600-family-feed-invariant-dates",
+          "headSha": "76d45f3079c02dbdba07288ccb14a904cf039065",
+          "base": "fix/opsis-3600-plugin-package-abi",
+          "baseSha": "da439bed3751024483e945ecd129c845f123c194",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 34,
+          "head": "assets/flag-webp-candidate",
+          "headSha": "64ec429ef11956df50b595f7ce7fd5ef34e20661",
+          "base": "feat/wpf-heritage-shell",
+          "baseSha": "847813399c1880abd833afa799e715215af87c79",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 33,
+          "head": "fix/opsis-3600-plugin-package-abi",
+          "headSha": "da439bed3751024483e945ecd129c845f123c194",
+          "base": "feat/wpf-heritage-shell",
+          "baseSha": "9805d83aa2beb8036d1ca583be5f997a7f312f48",
+          "draft": false,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 32,
+          "head": "feat/wpf-heritage-shell",
+          "headSha": "658f404cf3399793d857ef7182414e7ff80d601f",
+          "base": "feat/retain-cultural-data",
+          "baseSha": "641de30a7f46fe1dc0178511e7c3eea88f81df2e",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 31,
+          "head": "feat/retain-cultural-data",
+          "headSha": "641de30a7f46fe1dc0178511e7c3eea88f81df2e",
+          "base": "feat/cultural-data-integration",
+          "baseSha": "fbe8b7c745c88a60f31860daf9892b572c4cfb0e",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 30,
+          "head": "feat/cultural-data-integration",
+          "headSha": "fbe8b7c745c88a60f31860daf9892b572c4cfb0e",
+          "base": "feat/wpf-map-museum",
+          "baseSha": "921461e7585ec22b86122acf9574673dcc2c0a1f",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 29,
+          "head": "feat/wpf-map-museum",
+          "headSha": "921461e7585ec22b86122acf9574673dcc2c0a1f",
+          "base": "fix/performance-security-audit",
+          "baseSha": "9a9b300277be56d1b0241131f411556276d4fe9f",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 28,
+          "head": "feat/wpf-atlas-genealogy",
+          "headSha": "9a9b300277be56d1b0241131f411556276d4fe9f",
+          "base": "feat/wpf-genealogy-search",
+          "baseSha": "74986e4b04e583fc0b8e1c6a6077b9b341033059",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 27,
+          "head": "feat/wpf-genealogy-search",
+          "headSha": "74986e4b04e583fc0b8e1c6a6077b9b341033059",
+          "base": "feat/wpf-calendar-region-media",
+          "baseSha": "394cc47cf0e43867996e75a818dc0be3e5d4516d",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 26,
+          "head": "feat/wpf-calendar-region-media",
+          "headSha": "394cc47cf0e43867996e75a818dc0be3e5d4516d",
+          "base": "feat/wpf-history-astronomy-personal",
+          "baseSha": "c952a12bb679a718937c6898a7315abae6667aa5",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 25,
+          "head": "feat/wpf-history-astronomy-personal",
+          "headSha": "c952a12bb679a718937c6898a7315abae6667aa5",
+          "base": "feat/wpf-calendar-tools",
+          "baseSha": "a8495efb8ee87d3e34f7e006b45b0b5e0d9e0e81",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 24,
+          "head": "feat/wpf-calendar-tools",
+          "headSha": "a8495efb8ee87d3e34f7e006b45b0b5e0d9e0e81",
+          "base": "feat/wpf-desktop-preview",
+          "baseSha": "6687f9a2b7f21338c24122a64dcc482f76fa8293",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 23,
+          "head": "feat/wpf-desktop-preview",
+          "headSha": "6687f9a2b7f21338c24122a64dcc482f76fa8293",
+          "base": "feat/source-access-policy",
+          "baseSha": "3b05de23a1ac32e32572f3aff86620c2a359e58e",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 22,
+          "head": "feat/source-access-policy",
+          "headSha": "3b05de23a1ac32e32572f3aff86620c2a359e58e",
+          "base": "feat/wpf-parity-and-source-register",
+          "baseSha": "1ac54206ccc529043874b589cbe75002c34d4bb6",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 20,
+          "head": "plan/chronikologio-2-wpf-and-data",
+          "headSha": "e01f6004f54f57bee9c96599faf3e60596fb5880",
+          "base": "feat/portable-history-launch",
+          "baseSha": "9a79290a07a37ce1e9339e38b7d418c4233018d4",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 17,
+          "head": "fix/history-tests-and-ics-import",
+          "headSha": "4d35d4e46d69d4e090e4a3cffcb6d05c000c6bf8",
+          "base": "feat/history-topics-and-learning",
+          "baseSha": "930f03c7b88783370181a52cc042f3397b994bc2",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 16,
+          "head": "feat/history-topics-and-learning",
+          "headSha": "930f03c7b88783370181a52cc042f3397b994bc2",
+          "base": "feat/private-calendar-backup-history",
+          "baseSha": "66dc83d2b35238a0966f1d3407096e2d7631fd47",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 15,
+          "head": "feat/private-calendar-backup-history",
+          "headSha": "66dc83d2b35238a0966f1d3407096e2d7631fd47",
+          "base": "feat/private-calendar-offline",
+          "baseSha": "b18b9e22648c054b45f3d16141f82645358029eb",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 13,
+          "head": "fix/historical-date-input-and-rights-review",
+          "headSha": "ad1ba7e129b6666db891d0f7665daf5ca7522691",
+          "base": "fix/lunar-visibility-and-date-boundaries",
+          "baseSha": "cf3ec4067efc9cabf572b66c0450dfac31b8f494",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 10,
+          "head": "fix/viewport-and-updater",
+          "headSha": "bac52f7a6c9c46cf841a3e4464a0da6a257fc13f",
+          "base": "fix/library-safety-followup",
+          "baseSha": "cf4fedecb2fd519ecb0eb3a66bcb422f0026cfcc",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 3,
+          "head": "integration/p1-rich-chronikologio-suite-eventbus",
+          "headSha": "cb497c148e2c02714b05fe72b4c1510f5e2dda89",
+          "base": "main",
+          "baseSha": "2f17678bf397b33a8be8609b39a48c8be2deed3c",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        },
+        {
+          "number": 1,
+          "head": "release/plugin-dll-1.0.0.0-opsis-280",
+          "headSha": "3dbbdd19d6f25c2d2eb3d61210f9d247355aa01a",
+          "base": "main",
+          "baseSha": "c802084ffd88618ea387d3a535fdbe4735d22341",
+          "draft": true,
+          "headRepository": "gs-applabs/san-shmera"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/-",
+      "branches": [
+        {
+          "name": "main",
+          "sha": "12629fa30cbba70fb7825a5d8bcc51865673a8fb",
+          "protected": false
+        }
+      ],
+      "openPullRequests": []
+    },
+    {
+      "repository": "gs-applabs/gs-applabs",
+      "branches": [
+        {
+          "name": "docs/gearwin-updater-standard",
+          "sha": "d95e27f723ddfc798dd43ab4312f13233b614ebe",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "79ffa7b6f7dffd05885e4471542feb82000db6da",
+          "protected": false
+        },
+        {
+          "name": "roadmap/r4.5-draft",
+          "sha": "9161b66a9c855abe48d7b7c70c78c8454ddd9f44",
+          "protected": false
+        }
+      ],
+      "openPullRequests": []
+    },
+    {
+      "repository": "gs-applabs/HELLENIKA",
+      "branches": [
+        {
+          "name": "artwork/active-authors-a5-20261215",
+          "sha": "d9788eae01fd0d4e4f2f7ed433a33d5e90b55275",
+          "protected": false
+        },
+        {
+          "name": "chatgpt/app-1.5-uiux",
+          "sha": "f6e1b13d86fbdf60326ce3c08d9f7596033f117c",
+          "protected": false
+        },
+        {
+          "name": "ci/editorial-audit-timeout",
+          "sha": "b1032efd85081f8df2b7db7e47c92df906aff15a",
+          "protected": false
+        },
+        {
+          "name": "codex/installer-integrity-qa",
+          "sha": "e49d061bade434ae2cded00c754c9d86619bed88",
+          "protected": false
+        },
+        {
+          "name": "fix/data-pins-and-action-shas",
+          "sha": "1125030ecc7f855b4f4a13a001b0a06a937938bb",
+          "protected": false
+        },
+        {
+          "name": "fix/data-safety-reader-layout",
+          "sha": "c522f83c0a8c2ed829eee80ffe7953a71c24ac8f",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "4a2c3559056fa343099075f0a2d16085cbcba2f1",
+          "protected": false
+        },
+        {
+          "name": "fix/smoke-time-limit",
+          "sha": "90cd683b7d7df85575e2bae33bb4d3071d400c3d",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-wpf061-net11",
+          "sha": "fc5089db214f671a7e27c1d836e28e974120bca5",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "31d481800dfa72110a8911077e392146fac9c4d0",
+          "protected": false
+        },
+        {
+          "name": "translation/antiphon-stepmother",
+          "sha": "498e802506f789aeb5662df2583248555ec2b6b7",
+          "protected": false
+        },
+        {
+          "name": "translation/thucydides-open-seven",
+          "sha": "27094f5e9a76c6af56ab0e792b6cf7fe4fc19413",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 9,
+          "head": "ci/editorial-audit-timeout",
+          "headSha": "b1032efd85081f8df2b7db7e47c92df906aff15a",
+          "base": "main",
+          "baseSha": "0bc1c27808bd259bd5754b14214eface43a4f94a",
+          "draft": false,
+          "headRepository": "gs-applabs/HELLENIKA"
+        },
+        {
+          "number": 5,
+          "head": "codex/installer-integrity-qa",
+          "headSha": "e49d061bade434ae2cded00c754c9d86619bed88",
+          "base": "main",
+          "baseSha": "cf6c6e04370fcef90d56f9b5905240780f452981",
+          "draft": true,
+          "headRepository": "gs-applabs/HELLENIKA"
+        },
+        {
+          "number": 4,
+          "head": "fix/smoke-time-limit",
+          "headSha": "90cd683b7d7df85575e2bae33bb4d3071d400c3d",
+          "base": "main",
+          "baseSha": "19912c72c7f51998f31a2b42c57b0ea1613ee242",
+          "draft": false,
+          "headRepository": "gs-applabs/HELLENIKA"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/Pagkosmia-Logotechnia",
+      "branches": [
+        {
+          "name": "backup/2026-11-30-pre-P001-I",
+          "sha": "1269b33aa37bee796dea6fce0ade5c221f523b91",
+          "protected": false
+        },
+        {
+          "name": "corpus/r376-813-recovered-9c7778a",
+          "sha": "10ec1daa0b06fc3b08f506763b4a720937b7fa04",
+          "protected": false
+        },
+        {
+          "name": "fix/corpus-materialization-diagnostic",
+          "sha": "82c2a34d22b666dbd510443d9d2d289d7656d5d8",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "90295e7fc032b3d4750cf8023023daaf5cbe8ea6",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-wpf061-net11",
+          "sha": "bdf83899827dc6f177fa320ca41f3e7ebd47b5d2",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "b60e40500cc3e5ed6bed8c72f4a096b294b7b2f3",
+          "protected": false
+        },
+        {
+          "name": "migration/r260-reader-index-recovery",
+          "sha": "2983748d87c4e89ac35731a0d91d39834d647bbd",
+          "protected": false
+        },
+        {
+          "name": "pgk-cover-review-aiguille",
+          "sha": "f95ae60068c931221e61ff663651baaf7002062a",
+          "protected": false
+        },
+        {
+          "name": "pgk-illustration-pass35",
+          "sha": "f69e42dc92e0b13de0382bf2d6d4e7af2403c504",
+          "protected": false
+        },
+        {
+          "name": "transfer/r376-replay-inputs-5a1c350",
+          "sha": "487eab0acefae20788cf148a573fe32b7ac471dc",
+          "protected": false
+        },
+        {
+          "name": "translations/staging-r169-r170",
+          "sha": "05eca4bd8f3902b3ce5182d84efe3defad78de30",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 3,
+          "head": "fix/gearwin-release-updater",
+          "headSha": "90295e7fc032b3d4750cf8023023daaf5cbe8ea6",
+          "base": "main",
+          "baseSha": "5487d6362cb479a0433c1fa87f53fea8703cac22",
+          "draft": true,
+          "headRepository": "gs-applabs/Pagkosmia-Logotechnia"
+        },
+        {
+          "number": 1,
+          "head": "fix/corpus-materialization-diagnostic",
+          "headSha": "82c2a34d22b666dbd510443d9d2d289d7656d5d8",
+          "base": "main",
+          "baseSha": "603d599af3ae2ba92777dd885ee1f7e60be646e3",
+          "draft": false,
+          "headRepository": "gs-applabs/Pagkosmia-Logotechnia"
+        }
+      ]
+    },
+    {
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "branches": [
+        {
+          "name": "archive/reconstructed-r260",
+          "sha": "cb419b55ead3e5d2e55a34f02811f80feb2a337b",
+          "protected": false
+        },
+        {
+          "name": "chatgpt/app-1.5-uiux",
+          "sha": "e5bb2d34815e9d23726356016fb6f0b58bb5c677",
+          "protected": false
+        },
+        {
+          "name": "claude/intro-mp4",
+          "sha": "efd9cbd3e8eb32126a7c4c2e035f99e6c77867cf",
+          "protected": false
+        },
+        {
+          "name": "fix/gearwin-release-updater",
+          "sha": "e3afd6ae05e9ee4be848f9b045fe7ce4b60f3a79",
+          "protected": false
+        },
+        {
+          "name": "integration/full-public-corpus",
+          "sha": "d0cf82caef66f7384bbe0b7aa48803c9005bcdee",
+          "protected": false
+        },
+        {
+          "name": "integration/opsis-wpf061-net11",
+          "sha": "f1f029fed68a1a2abf082f53c20b613f801e4409",
+          "protected": false
+        },
+        {
+          "name": "integration/public-unification-r3-next14",
+          "sha": "f1147165c899636ece063bf8a9d2ad032b9f1f12",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "dbcc71f3a64efb7ec93e632c370c6be6bc9f6c85",
+          "protected": false
+        },
+        {
+          "name": "migration/legacy-branch-tip-history-20261215",
+          "sha": "c32400dd19c8d6dfc04d10753034af92ecd0c55d",
+          "protected": false
+        },
+        {
+          "name": "migration/original-product-snapshots-20261215",
+          "sha": "d12f24ecf947500dda0316f297334b04f9bca127",
+          "protected": false
+        },
+        {
+          "name": "migration/reassemble-original-history-20261215",
+          "sha": "72e12457bc83d1f6cc89ad2e30aa301a2e294d13",
+          "protected": false
+        },
+        {
+          "name": "migration/remaining-original-artifacts-20261215",
+          "sha": "fdaa0f111e4746b56c6f9126e29c8c59c3803532",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 5,
+          "head": "claude/intro-mp4",
+          "headSha": "efd9cbd3e8eb32126a7c4c2e035f99e6c77867cf",
+          "base": "main",
+          "baseSha": "c9c1633f95271c305cf38df43fa6659d274f56c2",
+          "draft": false,
+          "headRepository": "gs-applabs/Pagkosmia-Logotechnia-App"
+        },
+        {
+          "number": 4,
+          "head": "integration/full-public-corpus",
+          "headSha": "d0cf82caef66f7384bbe0b7aa48803c9005bcdee",
+          "base": "main",
+          "baseSha": "cf03f54bc0ae40eb75d1aad85e0660cb2261601f",
+          "draft": true,
+          "headRepository": "gs-applabs/Pagkosmia-Logotechnia-App"
+        }
+      ]
+    }
+  ]
+}
