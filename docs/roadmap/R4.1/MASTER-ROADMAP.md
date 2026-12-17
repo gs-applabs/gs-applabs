@@ -574,3 +574,9 @@ PASS37: six reviewed Windhawk scalar settings based on upstream taskbar-volume-c
 - Source: [9e82478](https://github.com/gs-applabs/HELLENIKA/commit/9e8247864709d5b81814da56dec54aa31cbe01a4) on existing 1.5 preview branch. Exact source readback completed.
 - Existing approved-original importer checks 1920×1080 H.264/AAC, nominal/average 30 fps, 450 decoded frames and 15 s container duration (one-frame tolerance) using local ffprobe. No conversion or new player.
 - LIB19 remains partial: original MP4/ZIP and reviewed digest unavailable. No native build, test, visual approval, publication or certification credit. Final validation and branch reconciliation remain with Claude. LIB01 unchanged; no revised code completion percentage.
+
+
+### HELLENIKA — edition-bound search cache (2026-12-17)
+
+- Source: [f6e1b13](https://github.com/gs-applabs/HELLENIKA/commit/f6e1b13d86fbdf60326ce3c08d9f7596033f117c) on existing preview branch. Cache v2 binds checksum to the exact edition key; no new search engine or corpus migration. Exact source readback completed.
+- LIB11/LIB17 implementation evidence only; no tests/build/certification. Existing 0.7.0 candidate producer checked, deployment pin unchanged pending approved distribution. Intro untouched (owner reports creation in parallel session). No updated overall completion estimate.

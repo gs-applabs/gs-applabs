@@ -10413,7 +10413,7 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache; Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions; Both apps rank entire eligible corpus with bounded top 300 and total matches, whole-word/title/author/heading signals; PGK persistent per-work trigram postings with exact verification and fallback for short, supplementary-Unicode and oversized cases; independent repository fork, progress and skipped-work count; HELLENIKA Greek CompareInfo retained; regression assertions added; HELLENIKA explicit whole-token mode with persistent Greek CompareInfo sort-key inverted postings, collation revision key, exact token verification and bounded fallback; ordinary substring mode preserved; Explicit alias for HELLENIKA Services.TextSearch resolves four observed CS0104 compile diagnostics; PGK groups exact path and source-language for reuse of decoding, ranks every catalogue identity and reports per-work counts, added shared-path/language regression assertion; HELLENIKA validates unique work and section refs against current book before changing reader selection; PGK deduplicates trigram query planning, bounded to 64 distinct grams and first 4096 positions, with full exact verification; regression for long pasted text.; PGK full-corpus ranking and catalogue search reuse unique-ID metadata cache with per-row fallback.; PGK: Disk cache integrity binds both key and payload; old entries fall back to authoritative corpus; linked paths rejected.",
+        "implementation": "HELLENIKA result language and normalized text filters; PGK multiword catalogue search and bounded folded-text cache; HELLENIKA cancellable full-corpus scan, progress, 300-hit bound and error count; PGK existing fingerprint cache; Both apps bounded persistent per-work corpus-text index, versioned keys, SHA-256 integrity, atomic writes, fallback and eviction; HELLENIKA stable section references; PGK normalized disk cache; corruption/revision regression assertions; Both apps rank entire eligible corpus with bounded top 300 and total matches, whole-word/title/author/heading signals; PGK persistent per-work trigram postings with exact verification and fallback for short, supplementary-Unicode and oversized cases; independent repository fork, progress and skipped-work count; HELLENIKA Greek CompareInfo retained; regression assertions added; HELLENIKA explicit whole-token mode with persistent Greek CompareInfo sort-key inverted postings, collation revision key, exact token verification and bounded fallback; ordinary substring mode preserved; Explicit alias for HELLENIKA Services.TextSearch resolves four observed CS0104 compile diagnostics; PGK groups exact path and source-language for reuse of decoding, ranks every catalogue identity and reports per-work counts, added shared-path/language regression assertion; HELLENIKA validates unique work and section refs against current book before changing reader selection; PGK deduplicates trigram query planning, bounded to 64 distinct grams and first 4096 positions, with full exact verification; regression for long pasted text.; PGK full-corpus ranking and catalogue search reuse unique-ID metadata cache with per-row fallback.; PGK: Disk cache integrity binds both key and payload; old entries fall back to authoritative corpus; linked paths rejected.; HELLENIKA cache v2 (f6e1b13d86fbdf60326ce3c08d9f7596033f117c): binds payload integrity to exact projection identity, rechecks reparse status before eviction. Source only, no QA credit.",
         "remaining": "Native CI, real-corpus latency/relevance and completeness; HELLENIKA ordinary substring scan; Native CI and real corpus relevance/latency.",
         "sourceCheck": "PGK source readback on fa7f38b26cd278e74c8f79a7d4d196fb510ed0da, c44e315685aa2a85af0d68fd5f9376c7118483ac, 9aa5253dd44634761720d2aa583d5759200a0b9c; uncompiled, no new acceptance credit."
       }
@@ -10497,7 +10497,7 @@
       "verified": false,
       "scope": "both",
       "closureEvidence": {
-        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12; PGK shares source decoding only for exact path and language, retaining each work's ranking; Both apps close cache read stream before touching eviction timestamp; regression tests set old timestamp then check recency. PGK bounded trigram query planning.; Both persistent cache eviction restricts removal to owned SHA-256 digest-named non-reparse-point files; no new runtime benchmarks.; PGK: Versioned key-bound index checksum and reparse-path rejection.",
+        "implementation": "PGK bounded full-text search prioritizes works matching metadata; PGK bounded normalized-text cache with SHA-256 content fingerprint, cancellation and LRU eviction; Reconciled persistent search caches, word/trigram indexes from 06–12; PGK shares source decoding only for exact path and language, retaining each work's ranking; Both apps close cache read stream before touching eviction timestamp; regression tests set old timestamp then check recency. PGK bounded trigram query planning.; Both persistent cache eviction restricts removal to owned SHA-256 digest-named non-reparse-point files; no new runtime benchmarks.; PGK: Versioned key-bound index checksum and reparse-path rejection.; HELLENIKA cache v2 (f6e1b13d86fbdf60326ce3c08d9f7596033f117c): binds payload integrity to exact projection identity, rechecks reparse status before eviction. Source only, no QA credit.",
         "remaining": "Real-corpus performance and incremental update measurements; Native CI and real corpus performance measurement.",
         "sourceCheck": "PGK source readback on fa7f38b26cd278e74c8f79a7d4d196fb510ed0da, c44e315685aa2a85af0d68fd5f9376c7118483ac, 9aa5253dd44634761720d2aa583d5759200a0b9c; uncompiled, no new acceptance credit."
       }
@@ -12705,6 +12705,23 @@
       "certified": false,
       "certificationCreditAdded": 0,
       "remaining": "Original ZIP or original V2 MP4 plus independent hash and approval; actual media inspection, native playback and branch reconciliation by Claude. ffprobe required locally. No proof of individual frame timing or visual identity."
+    },
+    {
+      "date": "2026-12-17",
+      "workstream": "HELLENIKA R4.1 LIB11/LIB17 edition-bound search cache",
+      "repository": "gs-applabs/HELLENIKA",
+      "branch": "chatgpt/app-1.5-uiux",
+      "commits": [
+        "f6e1b13d86fbdf60326ce3c08d9f7596033f117c"
+      ],
+      "scope": "Existing cache v2 key-bound integrity; cross-edition file relocation rejected, old cache entries naturally miss, reparse checks before eviction. Three-way source inventory of WPF/tools/installer: parallel main translation overlay and library credit source changes already integrated; two test files remain for Claude. OPSIS.UI candidate 2f97efb exists, approved 0.7.0 binary unavailable.",
+      "remoteReadback": true,
+      "compiled": false,
+      "testsRun": false,
+      "certified": false,
+      "certificationCreditAdded": 0,
+      "introChanged": false,
+      "remaining": "Approved exact OPSIS.UI binary and branch reconciliation; Claude compilation/native QA/cache validation. No new overall completion measurement."
     }
   ],
   "cinematicLatestExecution": {
