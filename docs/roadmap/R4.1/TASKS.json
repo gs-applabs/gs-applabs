@@ -802,6 +802,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-AERO-GIGA-18-20.md"
+        },
+        "epifaneiaGiga21_24": {
+          "commits": [
+            "3b9bf4ebaf4537ce05cd41e51c8aa09aa9f05214",
+            "2b0ffe80993584f581733b5bf1a6f101ad78866d",
+            "6548f96370bc72995fbbcf907e1c81039f8e7649",
+            "d3d157d66d69dc00375127dbabe60ac422ba165e"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS21: previously proposed EPIFANEIA identity recovered from prior conversation (original proposal for desktop customization), now module branding at user request; retains descriptive Restore Windows Aero features / Επαναφορά δυνατοτήτων Windows Aero and all serialized setting keys. Not a shell, provider executable or third-party integration. PASS22: reuse existing RecoveryHub owned-settings durable journal and flushed snapshots for three Shell Picker visual files, before/after digest checks, no duplicate recovery engine, taskbar cache invalidation; owner activation remains separate through ShellAuthorityManager and a committed visual profile is retained if activation fails. PASS23: up to 16 local read-only Explorer tabs, per-tab navigation history, filter, sort, view, hidden files, named session save/open-all via existing ExplorerSessionStore, shared era caption button art in Shell Picker preview. PASS24: existing optional Windhawk signed CLI bridge with on-demand version, target configuration, conflict/owner admission diagnostics; fail closed on missing, disabled or contradictory discovered mod configuration and isolated sessions. No generic typed metadata editor or stable CLI runtime parity claim; no external execution performed. Existing source baseline and other sessions preserved.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
         }
       }
     },
@@ -895,6 +909,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-AERO-GIGA-18-20.md"
+        },
+        "epifaneiaGiga21_24": {
+          "commits": [
+            "3b9bf4ebaf4537ce05cd41e51c8aa09aa9f05214",
+            "2b0ffe80993584f581733b5bf1a6f101ad78866d",
+            "6548f96370bc72995fbbcf907e1c81039f8e7649",
+            "d3d157d66d69dc00375127dbabe60ac422ba165e"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS21: previously proposed EPIFANEIA identity recovered from prior conversation (original proposal for desktop customization), now module branding at user request; retains descriptive Restore Windows Aero features / Επαναφορά δυνατοτήτων Windows Aero and all serialized setting keys. Not a shell, provider executable or third-party integration. PASS22: reuse existing RecoveryHub owned-settings durable journal and flushed snapshots for three Shell Picker visual files, before/after digest checks, no duplicate recovery engine, taskbar cache invalidation; owner activation remains separate through ShellAuthorityManager and a committed visual profile is retained if activation fails. PASS23: up to 16 local read-only Explorer tabs, per-tab navigation history, filter, sort, view, hidden files, named session save/open-all via existing ExplorerSessionStore, shared era caption button art in Shell Picker preview. PASS24: existing optional Windhawk signed CLI bridge with on-demand version, target configuration, conflict/owner admission diagnostics; fail closed on missing, disabled or contradictory discovered mod configuration and isolated sessions. No generic typed metadata editor or stable CLI runtime parity claim; no external execution performed. Existing source baseline and other sessions preserved.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
         }
       }
     },
@@ -944,6 +972,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-AERO-GIGA-18-20.md"
+        },
+        "epifaneiaGiga21_24": {
+          "commits": [
+            "3b9bf4ebaf4537ce05cd41e51c8aa09aa9f05214",
+            "2b0ffe80993584f581733b5bf1a6f101ad78866d",
+            "6548f96370bc72995fbbcf907e1c81039f8e7649",
+            "d3d157d66d69dc00375127dbabe60ac422ba165e"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS21: previously proposed EPIFANEIA identity recovered from prior conversation (original proposal for desktop customization), now module branding at user request; retains descriptive Restore Windows Aero features / Επαναφορά δυνατοτήτων Windows Aero and all serialized setting keys. Not a shell, provider executable or third-party integration. PASS22: reuse existing RecoveryHub owned-settings durable journal and flushed snapshots for three Shell Picker visual files, before/after digest checks, no duplicate recovery engine, taskbar cache invalidation; owner activation remains separate through ShellAuthorityManager and a committed visual profile is retained if activation fails. PASS23: up to 16 local read-only Explorer tabs, per-tab navigation history, filter, sort, view, hidden files, named session save/open-all via existing ExplorerSessionStore, shared era caption button art in Shell Picker preview. PASS24: existing optional Windhawk signed CLI bridge with on-demand version, target configuration, conflict/owner admission diagnostics; fail closed on missing, disabled or contradictory discovered mod configuration and isolated sessions. No generic typed metadata editor or stable CLI runtime parity claim; no external execution performed. Existing source baseline and other sessions preserved.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
         }
       }
     },
@@ -3036,6 +3078,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-AERO-GIGA-18-20.md"
+        },
+        "epifaneiaGiga21_24": {
+          "commits": [
+            "3b9bf4ebaf4537ce05cd41e51c8aa09aa9f05214",
+            "2b0ffe80993584f581733b5bf1a6f101ad78866d",
+            "6548f96370bc72995fbbcf907e1c81039f8e7649",
+            "d3d157d66d69dc00375127dbabe60ac422ba165e"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS21: previously proposed EPIFANEIA identity recovered from prior conversation (original proposal for desktop customization), now module branding at user request; retains descriptive Restore Windows Aero features / Επαναφορά δυνατοτήτων Windows Aero and all serialized setting keys. Not a shell, provider executable or third-party integration. PASS22: reuse existing RecoveryHub owned-settings durable journal and flushed snapshots for three Shell Picker visual files, before/after digest checks, no duplicate recovery engine, taskbar cache invalidation; owner activation remains separate through ShellAuthorityManager and a committed visual profile is retained if activation fails. PASS23: up to 16 local read-only Explorer tabs, per-tab navigation history, filter, sort, view, hidden files, named session save/open-all via existing ExplorerSessionStore, shared era caption button art in Shell Picker preview. PASS24: existing optional Windhawk signed CLI bridge with on-demand version, target configuration, conflict/owner admission diagnostics; fail closed on missing, disabled or contradictory discovered mod configuration and isolated sessions. No generic typed metadata editor or stable CLI runtime parity claim; no external execution performed. Existing source baseline and other sessions preserved.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
         }
       }
     },
