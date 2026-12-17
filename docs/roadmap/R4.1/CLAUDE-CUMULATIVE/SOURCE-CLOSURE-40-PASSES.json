@@ -356,6 +356,39 @@
         "parallelOnlyIntegrated": 5,
         "overlapsReconciled": 3,
         "scope": "Session ending, pending conversation saves, host admission, docs and test source. Preserve existing explicit local AI route, attempt budget and disabled global shortcuts. Other legacy branches still pending."
+      },
+      {
+        "repository": "gs-applabs/Opsis",
+        "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+        "branches": [
+          "develop/3.6.0.3800",
+          "claude/3800-r4-nonvisual"
+        ],
+        "parents": [
+          "9433508c981209199fa3024c066df03f531898af",
+          "24cb61922e53ad1e357c84de61f94909f81cb7bb"
+        ],
+        "sameChangedPaths": 45,
+        "parallelOnlyIntegrated": 1,
+        "overlapsReviewed": 13,
+        "scope": "Current ShellAuthority, EPIFANEIA, Spectrum and wallpaper lifecycle retained; historical parity doc recovered; reset TaskbarEngineButton on second failure."
+      },
+      {
+        "repository": "gs-applabs/Opsis.UI-public",
+        "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+        "branches": [
+          "chatgpt/cinematic-code-first-r135",
+          "feat/ui-nonvisual-sync01",
+          "feat/cinematic-claude-r134"
+        ],
+        "parents": [
+          "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+          "73c7a859871ba30206e299203a71f291ab3aa3b4"
+        ],
+        "sameChangedPaths": 362,
+        "parallelOnlyIntegrated": 0,
+        "overlapsReviewed": 26,
+        "scope": "Retain all current executable sources and R134 ledger entries; true history merge; only reconciliation doc added."
       }
     ],
     "activeRefsEnumerated": 510,
@@ -377,21 +410,6 @@
         "heads": [
           "3fe3f851761d40f5b147d073633c3a98f2c48248",
           "3fe3f851761d40f5b147d073633c3a98f2c48248"
-        ]
-      },
-      {
-        "repository": "gs-applabs/Opsis.UI-public",
-        "commit": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
-        "branches": [
-          "chatgpt/cinematic-code-first-r135",
-          "feat/ui-nonvisual-sync01"
-        ],
-        "parents": [
-          "607b04eda1be4b400e5422bf899eb473429d8399"
-        ],
-        "heads": [
-          "a8fe55d2835690a2c21997a67aa80c900b0f4083",
-          "a8fe55d2835690a2c21997a67aa80c900b0f4083"
         ]
       },
       {
@@ -436,6 +454,40 @@
         ],
         "heads": [
           "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c"
+        ]
+      },
+      {
+        "repository": "gs-applabs/Opsis",
+        "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+        "branches": [
+          "develop/3.6.0.3800",
+          "claude/3800-r4-nonvisual"
+        ],
+        "parents": [
+          "9433508c981209199fa3024c066df03f531898af",
+          "24cb61922e53ad1e357c84de61f94909f81cb7bb"
+        ],
+        "heads": [
+          "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "2dff6bc424d61755af7ac4a60a1494c242ffd3c2"
+        ]
+      },
+      {
+        "repository": "gs-applabs/Opsis.UI-public",
+        "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+        "branches": [
+          "chatgpt/cinematic-code-first-r135",
+          "feat/ui-nonvisual-sync01",
+          "feat/cinematic-claude-r134"
+        ],
+        "parents": [
+          "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+          "73c7a859871ba30206e299203a71f291ab3aa3b4"
+        ],
+        "heads": [
+          "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+          "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+          "7cf5deabffe8a6f3735750eb9b3334c6acc757ec"
         ]
       }
     ],
@@ -706,33 +758,55 @@
     "pass22Closed": false,
     "latestExecution": {
       "date": "2026-12-17",
-      "scope": "Single development lane ULTRA GIGA 01B",
+      "scope": "Single development lane ULTRA GIGA 01C",
       "passNumber": 1,
       "passClosed": false,
       "passCredit": 0,
-      "crawler": {
-        "repository": "gs-applabs/OpsisNewsCrawler",
-        "branch": "main",
-        "parent": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
-        "commits": [
-          "572eecc8196fb58f552969d2b2c10d7a0d1cfb36",
-          "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c"
-        ],
-        "head": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
-        "changedPaths": 7,
-        "fullMerge": false,
-        "source": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
-        "remaining": [
-          "legacy alert file profile migration",
-          "gateway contract and legacy config migration",
-          "price latch clone semantics",
-          "remaining localizations",
-          "other development branches"
-        ]
-      },
+      "merges": [
+        {
+          "repository": "gs-applabs/Opsis",
+          "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "branches": [
+            "develop/3.6.0.3800",
+            "claude/3800-r4-nonvisual"
+          ],
+          "parents": [
+            "9433508c981209199fa3024c066df03f531898af",
+            "24cb61922e53ad1e357c84de61f94909f81cb7bb"
+          ],
+          "sameChangedPaths": 45,
+          "parallelOnlyIntegrated": 1,
+          "overlapsReviewed": 13,
+          "scope": "Current ShellAuthority, EPIFANEIA, Spectrum and wallpaper lifecycle retained; historical parity doc recovered; reset TaskbarEngineButton on second failure."
+        },
+        {
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/ui-nonvisual-sync01",
+            "feat/cinematic-claude-r134"
+          ],
+          "parents": [
+            "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+            "73c7a859871ba30206e299203a71f291ab3aa3b4"
+          ],
+          "sameChangedPaths": 362,
+          "parallelOnlyIntegrated": 0,
+          "overlapsReviewed": 26,
+          "scope": "Retain all current executable sources and R134 ledger entries; true history merge; only reconciliation doc added."
+        }
+      ],
       "testsRun": false,
       "visualAssetsProduced": false,
-      "release": false
+      "release": false,
+      "remaining": [
+        "Other OPSIS branches",
+        "UI producer candidate parity and distribution",
+        "Crawler full merge",
+        "Cinematic production source/asset and actual rendering gates"
+      ],
+      "reviewQualification": "Complete recursive tree comparisons, line-level and targeted semantic review; not exhaustive behavioral proof."
     },
     "executionHistory": [
       {
@@ -813,6 +887,36 @@
             "tests/OpsisNewsCrawler.Core.Tests/QuoteBackoffTests.cs"
           ],
           "scope": "Recover exact quote retry implementation and test source, reset on user refresh. Partial integration only. 17 overlapping paths in pre-integration comparison; 3 same, 11 parallel-only. Distinct AI gateway and price-alert persistence implementations require semantic reconciliation. Another development branch has different Quotes.cs blob; not merged."
+        },
+        "testsRun": false,
+        "visualAssetsProduced": false,
+        "release": false
+      },
+      {
+        "date": "2026-12-17",
+        "scope": "Single development lane ULTRA GIGA 01B",
+        "passNumber": 1,
+        "passClosed": false,
+        "passCredit": 0,
+        "crawler": {
+          "repository": "gs-applabs/OpsisNewsCrawler",
+          "branch": "main",
+          "parent": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+          "commits": [
+            "572eecc8196fb58f552969d2b2c10d7a0d1cfb36",
+            "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c"
+          ],
+          "head": "7bdfbe8d0c3c5bb8a5e0dcbed32f9c1c37a62f7c",
+          "changedPaths": 7,
+          "fullMerge": false,
+          "source": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
+          "remaining": [
+            "legacy alert file profile migration",
+            "gateway contract and legacy config migration",
+            "price latch clone semantics",
+            "remaining localizations",
+            "other development branches"
+          ]
         },
         "testsRun": false,
         "visualAssetsProduced": false,

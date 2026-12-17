@@ -109,13 +109,19 @@
         "Opsis-O26"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Runtime journal exists per GIGA43–45 handoff; crash atomicity and real native acceptance pending.",
+      "remaining": "Runtime journal exists per GIGA43–45 handoff; crash atomicity and real native acceptance pending. Active 3800 branches reconciled; other branches and feature residuals remain.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis",
           "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
           "head": "9433508c981209199fa3024c066df03f531898af",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "head": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -135,13 +141,19 @@
         "Opsis-O26"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Authored DPI caption glyphs exist per handoff; exact historical artwork, Explorer operations and visual parity open.",
+      "remaining": "Authored DPI caption glyphs exist per handoff; exact historical artwork, Explorer operations and visual parity open. Active 3800 branches reconciled; other branches and feature residuals remain.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis",
           "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
           "head": "9433508c981209199fa3024c066df03f531898af",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "head": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -158,13 +170,19 @@
         "Opsis-O26"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Own-window Peek/DWM gating source recorded; original refraction and global desktop hover Peek explicitly unimplemented.",
+      "remaining": "Own-window Peek/DWM gating source recorded; original refraction and global desktop hover Peek explicitly unimplemented. Active 3800 branches reconciled; other branches and feature residuals remain.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis",
           "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
           "head": "9433508c981209199fa3024c066df03f531898af",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "head": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -182,13 +200,19 @@
         "Opsis-O26"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "Reviewed editor recorded; arbitrary conditional settings/full provider compatibility and exact four-item reconciliation remain.",
+      "remaining": "Reviewed editor recorded; arbitrary conditional settings/full provider compatibility and exact four-item reconciliation remain. Active 3800 branches reconciled; other branches and feature residuals remain.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis",
           "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
           "head": "9433508c981209199fa3024c066df03f531898af",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "head": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "kind": "verified-two-parent-source-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -240,8 +264,15 @@
         "Opsis-O28"
       ],
       "state": "partial-source",
-      "remaining": "Inspect current module/installer paths and outstanding integration; no all-core percentage.",
-      "evidence": [],
+      "remaining": "Inspect current module/installer paths and outstanding integration; no all-core percentage. Active 3800 branches reconciled; other branches and feature residuals remain.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "head": "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
+          "kind": "verified-two-parent-source-merge"
+        }
+      ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
       "codeComplete": null,
       "visualComplete": null,
@@ -300,13 +331,19 @@
         "CINEMATIC"
       ],
       "state": "partial-source-ancestry",
-      "remaining": "R183–186 source ancestor verified; physical render, full shader/extensions parity, approved models/assets and actual production outputs open.",
+      "remaining": "R183–186 source ancestor verified; physical render, full shader/extensions parity, approved models/assets and actual production outputs open. R134 and current active source history unified; no new renderer or approved asset in this merge.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "01cf5cb69431f6b25334f2d111694c88d176aff9",
           "head": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
           "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+          "head": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+          "kind": "verified-two-parent-history-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
@@ -322,13 +359,19 @@
         "CINEMATIC"
       ],
       "state": "partial-source",
-      "remaining": "Existing staged publication on active refs verified prior turn; approved output inventory and actual render review pending.",
+      "remaining": "Existing staged publication on active refs verified prior turn; approved output inventory and actual render review pending. R134 and current active source history unified; no new renderer or approved asset in this merge.",
       "evidence": [
         {
           "repo": "gs-applabs/Opsis.UI-public",
           "commit": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
           "head": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
           "kind": "previously-verified-commit"
+        },
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+          "head": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
+          "kind": "verified-two-parent-history-merge"
         }
       ],
       "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",

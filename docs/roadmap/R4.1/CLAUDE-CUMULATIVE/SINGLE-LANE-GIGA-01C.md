@@ -1,0 +1,6 @@
+# ULTRA GIGA 01C — OPSIS and Cinematic active branch reconciliation
+
+- OPSIS [2dff6bc](https://github.com/gs-applabs/Opsis/commit/2dff6bc424d61755af7ac4a60a1494c242ffd3c2): genuine two-parent merge, both heads verified. 45 matching paths, 13 overlaps reviewed, one historical parity document retained. Current shell admission, keyboard policy and newer visual source retained. One executable change: clear taskbar button override when second failed native load switches engine off. Historical 3.3 DONE claims not adopted as current certification.
+- Cinematic [7cf5dea](https://github.com/gs-applabs/Opsis.UI-public/commit/7cf5deabffe8a6f3735750eb9b3334c6acc757ec): genuine two-parent merge, all three active refs verified. 362 identical paths, 26 reviewed overlaps, no parallel-only paths. All R134 ledger keys/values already retained; keep newer source, only reconciliation doc added. Historical milestone count 55/75 unchanged. No new scene or inference, no full behavioral equivalence claim.
+
+Five refs synchronized, two merges. Other branches (including UI producer parity) and functional/visual residuals remain. No explicitly executed tests or releases. Push-triggered workflows not evaluated here. No translation writes. ULTRA GIGA 01 remains open; 24 provisional estimate unchanged including current pass.
