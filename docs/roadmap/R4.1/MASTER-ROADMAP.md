@@ -689,3 +689,11 @@ Provisional capacity estimate: 24 remaining source/visual GIGA passes, including
 Both active UI/Cinematic refs verified at [a8fe55d](https://github.com/gs-applabs/Opsis.UI-public/commit/a8fe55d2835690a2c21997a67aa80c900b0f4083). Built-in scenes use existing staged_recipe publication, including error handling for preview writes and completed technical evidence before outputs are linked into final destinations. No new renderer or duplicate publication mechanism. No runtime tests, new artwork or production release.
 
 R134: nine of the 26 baseline divergent paths received preliminary source comparison; no whole-branch semantic closure or merge. Kombos exact three-tree comparison: 2 matching changed paths, 5 parallel-only, 3 overlapping (MainWindow.xaml.cs, GatewayServer.cs, gateway contract). No isolated partial merge of interdependent gateway code. See execution record in TASKS.json. Estimate remains 24 source/visual GIGA passes, with no full-pass credit from this increment.
+
+## Single lane — ULTRA GIGA 01A (2026-12-17)
+
+Kombos: [6b290f3](https://github.com/gs-applabs/Kombos/commit/6b290f33d196d59de04ed39fa3ab02ae9eae11f1) is a real two-parent merge, verified on master and claude/r4-kombos. Two matching paths retained, five exact parallel-only paths integrated, three overlaps reconciled. The current gateway route/budget and keyboard compatibility remain. No Windows build or actual sign-out verification; pending writes wait is bounded, not a guarantee of persistence. Legacy branches still require disposition.
+
+News Crawler: [29f3244](https://github.com/gs-applabs/OpsisNewsCrawler/commit/29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950) recovers the exact parallel quote backoff and its regression source plus manual-refresh reset in current main. This is not a full merge. The separate gateway implementations and price alert state require semantic consolidation rather than duplicate mechanisms. The additional 031 development branch has a distinct Quotes.cs blob. Keep source branches and preserve current local route and existing checkpoint pending reconciliation.
+
+No translation work, artwork generation, tests, installers or releases in this increment. Pass 01 remains open; remaining estimate 24 including this pass; prior 21/40 historical counter unchanged. No full-source completion percentage.

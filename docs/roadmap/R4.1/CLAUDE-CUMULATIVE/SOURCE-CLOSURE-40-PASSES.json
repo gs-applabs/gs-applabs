@@ -340,6 +340,22 @@
           "chatgpt/cinematic-code-first-r135",
           "feat/ui-nonvisual-sync01"
         ]
+      },
+      {
+        "repository": "gs-applabs/Kombos",
+        "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+        "branches": [
+          "master",
+          "claude/r4-kombos"
+        ],
+        "parents": [
+          "3850a7816205762d25877e224b5a84809e8b4d7b",
+          "bc7b1c7c9369a094558f3296aecff28c00ea6315"
+        ],
+        "sameChangedPaths": 2,
+        "parallelOnlyIntegrated": 5,
+        "overlapsReconciled": 3,
+        "scope": "Session ending, pending conversation saves, host admission, docs and test source. Preserve existing explicit local AI route, attempt budget and disabled global shortcuts. Other legacy branches still pending."
       }
     ],
     "activeRefsEnumerated": 510,
@@ -391,6 +407,35 @@
         "heads": [
           "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
           "998ab9c0d77f864d15d935cbef4f1b2183691ef9"
+        ]
+      },
+      {
+        "repository": "gs-applabs/Kombos",
+        "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+        "branches": [
+          "master",
+          "claude/r4-kombos"
+        ],
+        "parents": [
+          "3850a7816205762d25877e224b5a84809e8b4d7b",
+          "bc7b1c7c9369a094558f3296aecff28c00ea6315"
+        ],
+        "heads": [
+          "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+          "6b290f33d196d59de04ed39fa3ab02ae9eae11f1"
+        ]
+      },
+      {
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "commit": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+        "branches": [
+          "main"
+        ],
+        "parents": [
+          "05b46606f418a437b0eaba62316c662476ea34d7"
+        ],
+        "heads": [
+          "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950"
         ]
       }
     ],
@@ -661,47 +706,88 @@
     "pass22Closed": false,
     "latestExecution": {
       "date": "2026-12-17",
-      "scope": "Single lane / Cinematic source increment",
-      "repository": "gs-applabs/Opsis.UI-public",
-      "commit": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
-      "branches": [
-        "chatgpt/cinematic-code-first-r135",
-        "feat/ui-nonvisual-sync01"
-      ],
-      "parent": "607b04eda1be4b400e5422bf899eb473429d8399",
-      "files": [
-        "tools/cinematic-engine/batch.py"
-      ],
-      "implementation": "Reuse existing staged_recipe for built-in scenes; publish preview or video+WebP+JSON only after quality report and output checks. Failed preview write raises. Existing files not overwritten. No renderer execution, visual assets or tests produced.",
-      "r134": {
-        "reviewedPreliminaryPaths": [
-          ".gitattributes",
-          ".github/workflows/cinematic-r134.yml",
-          "tools/cinematic-engine/bore2d.py",
-          "tools/cinematic-engine/plate.py",
-          "tools/cinematic-engine/batch.py",
-          "tools/cinematic-engine/engine.py",
-          "tools/cinematic-engine/fluid_video.py",
-          "tools/cinematic-engine/gltf_motion.py",
-          "tools/cinematic-engine/gltf_pbr.py"
-        ],
-        "fullSemanticReconciliation": false,
-        "overlapCountBaseline": 26
-      },
-      "kombos": {
-        "same": 2,
-        "parallelOnly": 5,
-        "overlap": 3,
-        "overlapPaths": [
-          "MainWindow.xaml.cs",
-          "Services/GatewayServer.cs",
-          "docs/GATEWAY-CLIENT-CONTRACT.md"
-        ],
-        "merged": false
-      },
+      "scope": "Single development lane ULTRA GIGA 01 — source increment A",
+      "passNumber": 1,
+      "passClosed": false,
       "passCredit": 0,
+      "sourceMerge": {
+        "repository": "gs-applabs/Kombos",
+        "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+        "branches": [
+          "master",
+          "claude/r4-kombos"
+        ],
+        "parents": [
+          "3850a7816205762d25877e224b5a84809e8b4d7b",
+          "bc7b1c7c9369a094558f3296aecff28c00ea6315"
+        ],
+        "sameChangedPaths": 2,
+        "parallelOnlyIntegrated": 5,
+        "overlapsReconciled": 3,
+        "scope": "Session ending, pending conversation saves, host admission, docs and test source. Preserve existing explicit local AI route, attempt budget and disabled global shortcuts. Other legacy branches still pending."
+      },
+      "crawler": {
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "commit": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+        "branch": "main",
+        "parent": "05b46606f418a437b0eaba62316c662476ea34d7",
+        "source": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
+        "files": [
+          "src/OpsisNewsCrawler.Core/Quotes.cs",
+          "src/OpsisNewsCrawler.Windows/TickerHost.cs",
+          "tests/OpsisNewsCrawler.Core.Tests/QuoteBackoffTests.cs"
+        ],
+        "scope": "Recover exact quote retry implementation and test source, reset on user refresh. Partial integration only. 17 overlapping paths in pre-integration comparison; 3 same, 11 parallel-only. Distinct AI gateway and price-alert persistence implementations require semantic reconciliation. Another development branch has different Quotes.cs blob; not merged."
+      },
       "testsRun": false,
+      "visualAssetsProduced": false,
       "release": false
-    }
+    },
+    "executionHistory": [
+      {
+        "date": "2026-12-17",
+        "scope": "Single lane / Cinematic source increment",
+        "repository": "gs-applabs/Opsis.UI-public",
+        "commit": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+        "branches": [
+          "chatgpt/cinematic-code-first-r135",
+          "feat/ui-nonvisual-sync01"
+        ],
+        "parent": "607b04eda1be4b400e5422bf899eb473429d8399",
+        "files": [
+          "tools/cinematic-engine/batch.py"
+        ],
+        "implementation": "Reuse existing staged_recipe for built-in scenes; publish preview or video+WebP+JSON only after quality report and output checks. Failed preview write raises. Existing files not overwritten. No renderer execution, visual assets or tests produced.",
+        "r134": {
+          "reviewedPreliminaryPaths": [
+            ".gitattributes",
+            ".github/workflows/cinematic-r134.yml",
+            "tools/cinematic-engine/bore2d.py",
+            "tools/cinematic-engine/plate.py",
+            "tools/cinematic-engine/batch.py",
+            "tools/cinematic-engine/engine.py",
+            "tools/cinematic-engine/fluid_video.py",
+            "tools/cinematic-engine/gltf_motion.py",
+            "tools/cinematic-engine/gltf_pbr.py"
+          ],
+          "fullSemanticReconciliation": false,
+          "overlapCountBaseline": 26
+        },
+        "kombos": {
+          "same": 2,
+          "parallelOnly": 5,
+          "overlap": 3,
+          "overlapPaths": [
+            "MainWindow.xaml.cs",
+            "Services/GatewayServer.cs",
+            "docs/GATEWAY-CLIENT-CONTRACT.md"
+          ],
+          "merged": false
+        },
+        "passCredit": 0,
+        "testsRun": false,
+        "release": false
+      }
+    ]
   }
 }
