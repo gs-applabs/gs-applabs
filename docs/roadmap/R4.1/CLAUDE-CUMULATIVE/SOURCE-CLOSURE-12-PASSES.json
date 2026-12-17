@@ -50,7 +50,7 @@
       "number": 7,
       "owner": "Cinematic Engine",
       "scope": "Remaining glTF extensions, Vulkan resource/renderer source",
-      "state": "open"
+      "state": "one new source increment committed; bounded animation pointer and Vulkan cache turnover; full extension/native resource and renderer parity remain open"
     },
     {
       "number": 8,
