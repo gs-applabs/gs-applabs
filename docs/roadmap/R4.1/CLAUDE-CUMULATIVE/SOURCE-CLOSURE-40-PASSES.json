@@ -1,0 +1,302 @@
+{
+  "schema": 2,
+  "date": "2026-12-17",
+  "baseline": "0ea6ac863ff1bfc8118ae6eebd359f057ef8e103",
+  "target": "40 source, visual and permitted editorial implementation passes plus up to six separate automated acceptance passes, provisional capacity plan; no guarantee by pass count",
+  "excluded": [],
+  "policy": "Every pass must refresh repository branches, PRs and relevant source/diffs, claim file scope against parallel sessions, re-read head before commit, use expected SHA/no force, preserve work; implement only unmet criteria. No release without approval. Tests/builds/automated correction permitted in separate acceptance phase; physical/rights/owner acceptance remains separate.",
+  "passes": [
+    {
+      "number": 1,
+      "owner": "EnfiaPro and Chronikologio",
+      "scope": "Rules publication staging; calendar host pause/resume",
+      "state": "two source increments committed; remaining scope open"
+    },
+    {
+      "number": 2,
+      "owner": "GearWin",
+      "scope": "Smart Update provider and OEM/device identity paths, exact missing operations",
+      "state": "two source increments committed; automatic OEM package discovery and exact eligibility/ranking scope remain open"
+    },
+    {
+      "number": 3,
+      "owner": "GearWin",
+      "scope": "Core StatusService, Recovery, ViVeTool, Gaming functional residuals",
+      "state": "two new source increments committed; remaining StatusService owner audit, native ViVeTool compatibility/transaction integration and Gaming provider/operation scope not closed"
+    },
+    {
+      "number": 4,
+      "owner": "OPSIS",
+      "scope": "Native owner handoff, Shell Picker, Start/Explorer and era source gaps",
+      "state": "two new source increments committed; native owner handoff and full Explorer/era graphical fidelity source scope remain open"
+    },
+    {
+      "number": 5,
+      "owner": "OPSIS",
+      "scope": "Theme marketplace, Rainmeter conversion, Windhawk integrations and remaining owner modules",
+      "state": "one new source increment committed; native relative mixed Rainmeter positioning, theme receipt admission, Windhawk per-entry inventory; broader provider/marketplace and owner-module residuals open"
+    },
+    {
+      "number": 6,
+      "owner": "OPSIS.UI",
+      "scope": "Missing shared WinForms/WPF controls, animations and consumer adoption; preserve frozen producer",
+      "state": "one new source increment committed; WinForms slider states, WPF determinate progress and shared motion; broader control parity and consumer adoption open"
+    },
+    {
+      "number": 7,
+      "owner": "Cinematic Engine",
+      "scope": "Remaining glTF extensions, Vulkan resource/renderer source",
+      "state": "one new source increment committed; bounded animation pointer and Vulkan cache turnover; full extension/native resource and renderer parity remain open"
+    },
+    {
+      "number": 8,
+      "owner": "Cinematic Engine",
+      "scope": "3D water, atmosphere, combustion, actor/prop motion and production recipe machinery",
+      "state": "two source increments committed; Gerstner mesh, reactive fire forcing, fog/cloud profiles and wheel-distance spin; full physics, assets and recipe residuals open"
+    },
+    {
+      "number": 9,
+      "owner": "Media Suite",
+      "scope": "Missing approved media tools, host adapter and packaging/configuration",
+      "state": "source increment committed: subtitle batch failure isolation, episode ranking and accessible intro; remaining source/media/host work open"
+    },
+    {
+      "number": 10,
+      "owner": "Kombos and News Crawler",
+      "scope": "Remaining permission/tool consent, provider and cross-app capability source",
+      "state": "open"
+    },
+    {
+      "number": 11,
+      "owner": "Chronikologio and EnfiaPro",
+      "scope": "Remaining data adapters and rule/form software; authoritative inputs separated",
+      "state": "open"
+    },
+    {
+      "number": 12,
+      "owner": "Website and governance",
+      "scope": "Manifest/catalog integration, installers/updaters, shared ownership and final source inventory",
+      "state": "open"
+    },
+    {
+      "number": 13,
+      "owner": "OPSIS",
+      "scope": "Native shell owner, Start, Explorer and Windows era integration; reuse shared owner",
+      "state": "open"
+    },
+    {
+      "number": 14,
+      "owner": "OPSIS",
+      "scope": "Aero and personalization, glass/chrome, graphical fidelity and accessibility; Aero is a setting, not a shell",
+      "state": "open"
+    },
+    {
+      "number": 15,
+      "owner": "OPSIS",
+      "scope": "Windhawk stable/beta, Rainmeter native conversion, theme marketplace lifecycle",
+      "state": "open"
+    },
+    {
+      "number": 16,
+      "owner": "OPSIS",
+      "scope": "Wallpaper gallery and 2K/4K visual assets, remaining 48-module owners, intro/installer",
+      "state": "open"
+    },
+    {
+      "number": 17,
+      "owner": "Cinematic Engine",
+      "scope": "glTF and Vulkan renderer residuals; reconcile canonical source and divergent branch deltas",
+      "state": "open"
+    },
+    {
+      "number": 18,
+      "owner": "Cinematic Engine",
+      "scope": "Water, weather, combustion, motion and coupling; bounded physical models, no false physical validation",
+      "state": "open"
+    },
+    {
+      "number": 19,
+      "owner": "Cinematic Engine",
+      "scope": "Actual production recipes, models, scene assets, animated wallpaper and 2K/4K production",
+      "state": "open"
+    },
+    {
+      "number": 20,
+      "owner": "GearWin",
+      "scope": "StatusService, Recovery, ViVeTool, Smart Update, Performance, Gaming and System/Tools functional closure",
+      "state": "open"
+    },
+    {
+      "number": 21,
+      "owner": "GearWin",
+      "scope": "Skins, adaptive dashboards, controls, visualizations, motion and installer/branding",
+      "state": "open"
+    },
+    {
+      "number": 22,
+      "owner": "Media Suite",
+      "scope": "Native transport, subtitle rendering, converters, DSP, codec contracts and host adapter",
+      "state": "open"
+    },
+    {
+      "number": 23,
+      "owner": "Media Suite",
+      "scope": "Photo/Collage, approved formats, creative and player visuals, intro and distribution",
+      "state": "open"
+    },
+    {
+      "number": 24,
+      "owner": "OPSIS.UI",
+      "scope": "One 0.7.0 producer, shared WinForms/WPF/Electron design contract, controls and motion; frozen ABI and exact candidate admission",
+      "state": "open"
+    },
+    {
+      "number": 25,
+      "owner": "Kombos",
+      "scope": "Gateway providers, typed tool consent, privacy, memory/import/export and visual closure",
+      "state": "open"
+    },
+    {
+      "number": 26,
+      "owner": "News Crawler",
+      "scope": "Provider, alert/calendar, ticker/widget, KOMBO bridge and visual closure",
+      "state": "open"
+    },
+    {
+      "number": 27,
+      "owner": "Chronikologio and EnfiaPro",
+      "scope": "Atlas and calendar adapters, historical reference ownership, tax/form/rule tools, official-source gates, visuals",
+      "state": "open"
+    },
+    {
+      "number": 28,
+      "owner": "Website and governance",
+      "scope": "Manifest/catalog, shared host, installers/updaters, metadata and source owner closure",
+      "state": "open"
+    },
+    {
+      "number": 29,
+      "owner": "Cross-app visual production",
+      "scope": "Actual logos, icons, UI assets, intro/splash and product imagery; approved originals and rights; no synthetic screenshots as evidence",
+      "state": "open"
+    },
+    {
+      "number": 30,
+      "owner": "Existing apps consolidation",
+      "scope": "Reconcile all application branches, exact source handoffs; no duplicate implementation or final certification",
+      "state": "open"
+    },
+    {
+      "number": 31,
+      "owner": "HELLENIKA",
+      "scope": "Reader 1.5 functional residuals, search/index/navigation, annotations/export, responsive WPF, reconcile current parallel changes",
+      "state": "open"
+    },
+    {
+      "number": 32,
+      "owner": "HELLENIKA",
+      "scope": "OPSIS.UI admission, accessibility, actual intro/splash, cover/artwork pipeline and installer source",
+      "state": "open"
+    },
+    {
+      "number": 33,
+      "owner": "HELLENIKA",
+      "scope": "Corpus and translation gaps, original/translation alignment, philological editorial review; counted actual sections",
+      "state": "open"
+    },
+    {
+      "number": 34,
+      "owner": "HELLENIKA",
+      "scope": "Remaining author/book covers, backcovers, two-paragraph synopses, consistent recurring-character illustrations and actual corpus projection",
+      "state": "open"
+    },
+    {
+      "number": 35,
+      "owner": "Pagkosmia-Logotechnia-App",
+      "scope": "Reader 1.5 functional gaps, search, author/work details, reading journal, export and layout, reuse existing atlas ownership",
+      "state": "open"
+    },
+    {
+      "number": 36,
+      "owner": "Pagkosmia-Logotechnia-App",
+      "scope": "Shared UI, intro/splash, updater/installer source, canonical public app and exact private source recovery",
+      "state": "open"
+    },
+    {
+      "number": 37,
+      "owner": "Pagkosmia-Logotechnia-App",
+      "scope": "Permitted originals, translation gaps, editorial alignment, R260/R376 exact recovery and corpus projection; rights gate",
+      "state": "open"
+    },
+    {
+      "number": 38,
+      "owner": "Pagkosmia-Logotechnia-App",
+      "scope": "Consistent covers, backcovers, two-paragraph synopses, illustrations, stable character design and book export artwork",
+      "state": "open"
+    },
+    {
+      "number": 39,
+      "owner": "All repositories / recovery",
+      "scope": "Exhaustive per-file/branch residual reconciliation including archived predecessors and missing repositories; read-only legacy inventory, no deletion",
+      "state": "open"
+    },
+    {
+      "number": 40,
+      "owner": "All applications",
+      "scope": "Close remaining actionable code/visual/corpus gaps, source/asset manifest per criterion, exact cumulative Claude handoff; extend plan if residuals remain",
+      "state": "open"
+    }
+  ],
+  "currentSourceCompletionPercent": null,
+  "externalGates": [
+    "law and authoritative tax/geographic data",
+    "reviewed rights and models",
+    "hosting decision",
+    "actual hardware/native acceptance (Claude)",
+    "unlocated SoftOne Scheduled Importer and MotionDesk Studio",
+    "Original intro media and reviewed assets",
+    "PGK exact private recovery/redistribution rights",
+    "authentic source corpus and independent editorial acceptance"
+  ],
+  "historical": false,
+  "scopeHistory": "User expanded scope 2026-12-17: earlier exclusions HELLENIKA and both PGK repositories retired; private PGK is recovery-only, archived repositories read-only unless explicitly reauthorized.",
+  "acceptancePasses": [
+    {
+      "number": 41,
+      "owner": "Producer and dependency build/CI",
+      "scope": "Canonical OPSIS.UI WinForms/WPF, exact manifests, consumer candidate builds and hashes",
+      "state": "planned-after-source-closure"
+    },
+    {
+      "number": 42,
+      "owner": "OPSIS and Cinematic",
+      "scope": "Windows CI, native/CPU/Vulkan candidate workflows, deterministic recipe and asset checks; physical GPU remains separate",
+      "state": "planned-after-source-closure"
+    },
+    {
+      "number": 43,
+      "owner": "GearWin and Media Suite",
+      "scope": "Unit/integration/build/installer QA, fix real failures; physical audio/display remains separate",
+      "state": "planned-after-source-closure"
+    },
+    {
+      "number": 44,
+      "owner": "Kombos, Crawler, EnfiaPro, Chronikologio, website",
+      "scope": "Automated functional, security, integration and packaging checks, authoritative inputs still required",
+      "state": "planned-after-source-closure"
+    },
+    {
+      "number": 45,
+      "owner": "HELLENIKA and PGK",
+      "scope": "Windows reader, export, corpus/rights admission, installer and automated visual/accessibility checks; independent editorial review remains",
+      "state": "planned-after-source-closure"
+    },
+    {
+      "number": 46,
+      "owner": "All apps final regression",
+      "scope": "Exact SHA/CI receipts, regression fixes, cumulative Claude and physical handoff; no automatic release",
+      "state": "planned-after-source-closure"
+    }
+  ],
+  "auditRule": "Inventory is not full code read. Every owner pass performs file-level source review of relevant active heads and unresolved divergent diffs. Record remaining unreviewed areas. No 100% claims until criterion-level evidence."
+}

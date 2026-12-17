@@ -1,0 +1,5 @@
+# R41-CROSSAPP-SOURCE-16 — PASS 09
+
+[Media PASS 09 56bdb32](https://github.com/gs-applabs/OpsisMediaSuite/commit/56bdb3267784f3e084f59f3ea404c4e398c5a6fb) on chatgpt/r4-collage-visual-closure, parent 20f9faa. Four source files (+29/-8). Existing season subtitle batch now catches individual audit/save exceptions and provider exceptions, preserves bounded progress/stop logic; rejects known multi-episode subtitle candidates in single-episode ranking. Existing installer intro has locale/RTL semantics, explicit skip accessible name, dynamic reduced motion still mode and forced-colors/logical positioning styles. Existing intro media bytes unchanged. No builds/tests or certification; native subtitle, packaging, photo, host and actual intro/visual asset residuals open. Master and other parallel candidates diverge; no blind merge.
+
+Scope expanded to all applications. See SOURCE-CLOSURE-40-PASSES.json and REPO-INVENTORY-2026-12-17.json. Claude final acceptance remains physical/rights/owner scope; user authorizes up to six automated QA passes after source closure. No test execution in PASS 09.

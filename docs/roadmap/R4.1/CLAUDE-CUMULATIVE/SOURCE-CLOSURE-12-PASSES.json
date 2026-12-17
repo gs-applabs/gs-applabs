@@ -62,7 +62,7 @@
       "number": 9,
       "owner": "Media Suite",
       "scope": "Missing approved media tools, host adapter and packaging/configuration",
-      "state": "open"
+      "state": "source increment committed: subtitle batch failure isolation, episode ranking and accessible intro; remaining source/media/host work open"
     },
     {
       "number": 10,
@@ -90,5 +90,7 @@
     "hosting decision",
     "actual hardware/native acceptance (Claude)",
     "unlocated SoftOne Scheduled Importer and MotionDesk Studio"
-  ]
+  ],
+  "supersededBy": "SOURCE-CLOSURE-40-PASSES.json",
+  "historical": true
 }

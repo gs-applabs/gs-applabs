@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-17",
+  "scope": "16 visible gs-applabs repositories; one inspected recursive source tree per repository, selected active heads; branch list first page only (OPSIS >=100); not exhaustive source-file reading",
+  "repositories": [
+    {
+      "name": "GearWin",
+      "ref": "09a8366c0b982d70726f47b249850c9f21d9ef74",
+      "treeEntries": 715,
+      "role": "active/registry"
+    },
+    {
+      "name": "Kombos",
+      "ref": "a5402b2b4492da5843a59f4b0b066e8d44e80eb4",
+      "treeEntries": 258,
+      "role": "active/registry"
+    },
+    {
+      "name": "OpsisMediaSuite",
+      "ref": "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
+      "treeEntries": 392,
+      "role": "active/registry"
+    },
+    {
+      "name": "Opsis",
+      "ref": "754b14010d180dd21e7d51767346deab8f7b57e0",
+      "treeEntries": 1141,
+      "role": "active/registry"
+    },
+    {
+      "name": "OpsisNewsCrawler",
+      "ref": "f5b9a86eb5e057c56b682e778b3dac4253c6b259",
+      "treeEntries": 599,
+      "role": "active/registry"
+    },
+    {
+      "name": "OpsisAppearance",
+      "ref": "a32ecc281192007f83d60bb2b1fd27ccc5f8becf",
+      "treeEntries": 103,
+      "role": "archived/read-only"
+    },
+    {
+      "name": "OpsisMediaPlayerPro",
+      "ref": "874221fb2ee8233f4e3469858e412669cdc4d219",
+      "treeEntries": 106,
+      "role": "archived/read-only"
+    },
+    {
+      "name": "Opsis.UI",
+      "ref": "563151d41b96ed77256617da9e4927fb402fc636",
+      "treeEntries": 381,
+      "role": "archived/read-only"
+    },
+    {
+      "name": "EnfiaPro",
+      "ref": "fc5f0b594d2c37ef99b29ca3b703c6142309ba16",
+      "treeEntries": 371,
+      "role": "active/registry"
+    },
+    {
+      "name": "san-shmera",
+      "ref": "a9b86519a1af1b93d591eefe2d21112ebfda55d8",
+      "treeEntries": 5502,
+      "role": "active/registry"
+    },
+    {
+      "name": "-",
+      "ref": "12629fa30cbba70fb7825a5d8bcc51865673a8fb",
+      "treeEntries": 1,
+      "role": "no source files observed"
+    },
+    {
+      "name": "gs-applabs",
+      "ref": "39dc81550ff8f292f48f40a633e7eb800c3bb7aa",
+      "treeEntries": 310,
+      "role": "active/registry"
+    },
+    {
+      "name": "HELLENIKA",
+      "ref": "07b20a0c4e113c8b02016d5ab869cfd749d7ed32",
+      "treeEntries": 50058,
+      "role": "active/registry"
+    },
+    {
+      "name": "Pagkosmia-Logotechnia",
+      "ref": "b60e40500cc3e5ed6bed8c72f4a096b294b7b2f3",
+      "treeEntries": 935,
+      "role": "private recovery only per README"
+    },
+    {
+      "name": "Pagkosmia-Logotechnia-App",
+      "ref": "e5bb2d34815e9d23726356016fb6f0b58bb5c677",
+      "treeEntries": 1100,
+      "role": "active/registry"
+    },
+    {
+      "name": "Opsis.UI-public",
+      "ref": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+      "treeEntries": 567,
+      "role": "active/registry"
+    }
+  ],
+  "additionalHeads": {
+    "cinematic": "5c633eb595c6fa857b1427c0c6a8a046209ce425",
+    "historicalReference": "12c7815faa7216a213cd84395ae4d68559088dec"
+  },
+  "unlocated": [
+    {
+      "app": "SoftOne Scheduled Importer",
+      "state": "repository not located; do not assume completion"
+    },
+    {
+      "app": "MotionDesk Studio",
+      "state": "repository not located; do not assume completion"
+    }
+  ],
+  "limits": "No all-branch source audit or current completion measurement. Readers' exact handoffs and selected roadmaps inspected, file tree metadata is not content review. No archive reactivation, public corpus disclosure or source promotion."
+}
