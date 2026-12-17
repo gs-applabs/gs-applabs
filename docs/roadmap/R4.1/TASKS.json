@@ -15505,5 +15505,57 @@
     },
     "testsExecuted": 0,
     "newCertificationCredit": 0
+  },
+  "mergeUltraPass02Followup": {
+    "id": "R41-MERGE-ULTRA-02-FOLLOWUP",
+    "date": "2026-12-17",
+    "status": "partial",
+    "crawler": {
+      "head": "3e64651720bd95358d455707cb29832b33c414c8",
+      "branch": "integration/r41-unified",
+      "pr": 61,
+      "branchesTotal": 77,
+      "otherBranches": 76,
+      "ancestors": 61,
+      "divergent": 15,
+      "ancestryPercent": 80.26315789473685,
+      "transactionalRouteSettings": "d1dc989a0dec5d4b875b1ad7a66c5edc0bc62754",
+      "legacyP0AndHardening": "662fef06e7db7d97ecd02871485e78a3d49c33db",
+      "corporateHistory": "704ef6b93599e08501dbd46dbae35f7c8f9c5a5d",
+      "nonvisualMerge": "3e64651720bd95358d455707cb29832b33c414c8",
+      "locales": 14,
+      "corporateCycle": {
+        "branches": 32,
+        "ancestors": 32
+      },
+      "heldResearch": "XOOMAR remains in original history, excluded from active application pending distribution permission",
+      "remaining": [
+        "archive/crawler-workspace-20261129",
+        "backup/031-giga2-20261130",
+        "cert/031-giga1-410ebba",
+        "claude/intro-mp4",
+        "contract/1.0.0.0-union",
+        "develop/031-giga1-reliability",
+        "installer-automatic-intro",
+        "release/p2-v0.28.0-20261123",
+        "release/plugin-dll-1.0.0.0-opsis-280",
+        "release/v0.28.0-p2-opsis-ui",
+        "staged/031-giga1-final-gates",
+        "staged/031-giga1-lifecycle",
+        "staged/031-giga2-next",
+        "staged/031-giga2-resource",
+        "test/post-0301-rc-security-gate"
+      ]
+    },
+    "chrono": {
+      "pr": 42,
+      "head": "629149d5d82c9a0a567cdde1e69563bb6433fffa",
+      "draft": true,
+      "reviewCount": 0,
+      "mainPromoted": false
+    },
+    "testsExecuted": 0,
+    "newCertificationCredit": 0,
+    "mainPromoted": false
   }
 }
