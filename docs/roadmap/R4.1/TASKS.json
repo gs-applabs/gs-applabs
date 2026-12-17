@@ -13928,6 +13928,22 @@
           "parallelOnlyIntegrated": 5,
           "overlapsReviewed": 1,
           "scope": "Literary atlas, LSJ and manuscript reader plus existing calendar security; PdfPig pinned 0.1.16; retain WPF candidate and production gates. Main unchanged."
+        },
+        {
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/cinematic-claude-r134",
+            "feat/ui-nonvisual-sync01",
+            "candidate/ui-0.7.0",
+            "chatgpt/ui070-version-parity"
+          ],
+          "parents": [
+            "3cfd5df34ed68fdd45b0582612f6eb4684fea0cd",
+            "62d602ba556f0295e665feb21cadaff6a2017e5e"
+          ],
+          "scope": "Imported 25 exact UI-only blobs, retained newer Cinematic source and CompositionPaneBinding lifecycle; reconciled three workflows preserving version/design, exact rebuild, native version resource, and historical optional GearWin diagnostic. Five active refs verified. No frozen production pin changes."
         }
       ],
       "activeRefsEnumerated": 510,
@@ -13979,40 +13995,6 @@
           "heads": [
             "2dff6bc424d61755af7ac4a60a1494c242ffd3c2",
             "2dff6bc424d61755af7ac4a60a1494c242ffd3c2"
-          ]
-        },
-        {
-          "repository": "gs-applabs/Opsis.UI-public",
-          "commit": "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
-          "branches": [
-            "chatgpt/cinematic-code-first-r135",
-            "feat/ui-nonvisual-sync01",
-            "feat/cinematic-claude-r134"
-          ],
-          "parents": [
-            "a8fe55d2835690a2c21997a67aa80c900b0f4083",
-            "73c7a859871ba30206e299203a71f291ab3aa3b4"
-          ],
-          "heads": [
-            "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
-            "7cf5deabffe8a6f3735750eb9b3334c6acc757ec",
-            "7cf5deabffe8a6f3735750eb9b3334c6acc757ec"
-          ]
-        },
-        {
-          "repository": "gs-applabs/Opsis.UI-public",
-          "commit": "62d602ba556f0295e665feb21cadaff6a2017e5e",
-          "branches": [
-            "candidate/ui-0.7.0",
-            "chatgpt/ui070-version-parity"
-          ],
-          "parents": [
-            "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
-            "489f33db36cee8ad1daf14a1fb28e5b53068011e"
-          ],
-          "heads": [
-            "62d602ba556f0295e665feb21cadaff6a2017e5e",
-            "62d602ba556f0295e665feb21cadaff6a2017e5e"
           ]
         },
         {
@@ -14103,6 +14085,28 @@
           ],
           "heads": [
             "29768c3c0ae40f96920c4be10c28f7acb9bdb21d"
+          ]
+        },
+        {
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/cinematic-claude-r134",
+            "feat/ui-nonvisual-sync01",
+            "candidate/ui-0.7.0",
+            "chatgpt/ui070-version-parity"
+          ],
+          "parents": [
+            "3cfd5df34ed68fdd45b0582612f6eb4684fea0cd",
+            "62d602ba556f0295e665feb21cadaff6a2017e5e"
+          ],
+          "heads": [
+            "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+            "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+            "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+            "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+            "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b"
           ]
         }
       ],
@@ -14362,7 +14366,7 @@
             6,
             24
           ],
-          "state": "open; reuse all prior evidence"
+          "state": "in progress: five active UI070/Cinematic refs share actual two-parent merge; binary and delivery/main reconciliation pending"
         },
         {
           "number": 3,
@@ -14553,79 +14557,37 @@
       "pass22Closed": false,
       "latestExecution": {
         "date": "2026-12-17",
-        "scope": "Single development lane ULTRA GIGA 01E",
-        "passNumber": 1,
+        "scope": "UGP01/02 actual two-parent merge: OPSIS.UI 0.7.0 and Cinematic",
+        "relatedPasses": [
+          1,
+          2
+        ],
         "passClosed": false,
         "passCredit": 0,
-        "merges": [
-          {
-            "repository": "gs-applabs/EnfiaPro",
-            "commit": "46fb737b3349bb426acd2720c2edf1491bfbd233",
-            "branches": [
-              "main",
-              "claude/security-hardening"
-            ],
-            "parents": [
-              "65a8c628805f065a68fc02cc71b0082b9f277d6f",
-              "6b4bd73e25b57f75f5861b63b7b10530b5fdae9b"
-            ],
-            "scope": "Security history, three overlapping paths reviewed; keep current strong rules admission; normalize update destination."
-          },
-          {
-            "repository": "gs-applabs/san-shmera",
-            "commit": "6b6c89253a4c11dce749fef51fb444cc15966968",
-            "branches": [
-              "feat/r4-calendar-nonvisual",
-              "chatgpt/historical-reference-transfer"
-            ],
-            "parents": [
-              "b2bad60173baada2065bcb06a6e8c84c42fc8a7b",
-              "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb"
-            ],
-            "sameChangedPaths": 4,
-            "parallelOnlyIntegrated": 5,
-            "overlapsReviewed": 1,
-            "scope": "Literary atlas, LSJ and manuscript reader plus existing calendar security; PdfPig pinned 0.1.16; retain WPF candidate and production gates. Main unchanged."
-          }
+        "repository": "gs-applabs/Opsis.UI-public",
+        "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+        "parents": [
+          "3cfd5df34ed68fdd45b0582612f6eb4684fea0cd",
+          "62d602ba556f0295e665feb21cadaff6a2017e5e"
         ],
-        "partialIntegrations": [
-          {
-            "repository": "gs-applabs/HELLENIKA",
-            "commit": "f22c998f449e24632ca6afe159f1b0045d225cf9",
-            "branches": [
-              "chatgpt/app-1.5-uiux"
-            ],
-            "parents": [
-              "97682064d3f3f4232a02f6f6a0691c386e169ace"
-            ],
-            "scope": "Restore selected-work installed coverage expander in preview 1.5, reuse existing view-model and template, no translation writes. Recursive inventory truncated; 59 compare paths, full merge pending."
-          },
-          {
-            "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-            "commit": "29768c3c0ae40f96920c4be10c28f7acb9bdb21d",
-            "branches": [
-              "chatgpt/app-1.5-uiux"
-            ],
-            "parents": [
-              "3d276d97ae6d255e43d42b391c2d66080bb05d09"
-            ],
-            "scope": "Restore persistent local coverage dialog in preview with normalized author grouping; provenance note for Barnett. Complete comparison at old main: 59 preview-changed paths (1 same, 55 preview-only, 3 overlaps), 1224 main-only. Main advanced to 2aaa50c1a8d101ef6301cc5c141133bf0aab5874 with 3 data-only paths during work, confirmed non-overlapping before publication. No corpus writes, full merge pending."
-          }
+        "branches": [
+          "chatgpt/cinematic-code-first-r135",
+          "feat/cinematic-claude-r134",
+          "feat/ui-nonvisual-sync01",
+          "candidate/ui-0.7.0",
+          "chatgpt/ui070-version-parity"
         ],
-        "website": {
-          "source": "product-features.js",
-          "scope": "109 groups unchanged, Chronikologio atlas and historical library source-specific development documentation, immutable feature links, no fabricated screenshots."
+        "files": {
+          "cinematicOnly": 49,
+          "uiOnly": 25,
+          "identical": 37,
+          "overlap": 19
         },
+        "implementation": "Imported 25 exact UI-only blobs, retained newer Cinematic source and CompositionPaneBinding lifecycle; reconciled three workflows preserving version/design, exact rebuild, native version resource, and historical optional GearWin diagnostic. Five active refs verified. No frozen production pin changes.",
         "testsRun": false,
         "visualAssetsProduced": false,
         "release": false,
-        "remaining": [
-          "Chronikologio candidate approval and other branches; LSJ rights/source and PDF parser bounds and dependency review",
-          "ENFIA WPF integration 24 paths",
-          "HELLENIKA complete reader subtree comparison excluding delegated translation writes",
-          "PGK preview vs main build/corpus/version reconciliation and other branches",
-          "Website real screenshots/videos and remaining apps, Crawler and shared producer branches"
-        ]
+        "remaining": "Delivery/main and other historical refs, consumer exact build/manifest and native acceptance; no complete semantic or runtime closure."
       },
       "executionHistory": [
         {
@@ -15117,6 +15079,40 @@
           "visualAssetsProduced": false,
           "release": false,
           "remaining": "Native shader compile, additional material/lighting features, physical resource instrumentation and runtime comparison pending. No source closure or certification."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "UGP01/02 actual two-parent merge: OPSIS.UI 0.7.0 and Cinematic",
+          "relatedPasses": [
+            1,
+            2
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+          "parents": [
+            "3cfd5df34ed68fdd45b0582612f6eb4684fea0cd",
+            "62d602ba556f0295e665feb21cadaff6a2017e5e"
+          ],
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/cinematic-claude-r134",
+            "feat/ui-nonvisual-sync01",
+            "candidate/ui-0.7.0",
+            "chatgpt/ui070-version-parity"
+          ],
+          "files": {
+            "cinematicOnly": 49,
+            "uiOnly": 25,
+            "identical": 37,
+            "overlap": 19
+          },
+          "implementation": "Imported 25 exact UI-only blobs, retained newer Cinematic source and CompositionPaneBinding lifecycle; reconciled three workflows preserving version/design, exact rebuild, native version resource, and historical optional GearWin diagnostic. Five active refs verified. No frozen production pin changes.",
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "Delivery/main and other historical refs, consumer exact build/manifest and native acceptance; no complete semantic or runtime closure."
         }
       ],
       "conversationRequirementRegistry": {
