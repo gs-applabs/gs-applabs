@@ -130,7 +130,7 @@
       "number": 21,
       "owner": "GearWin",
       "scope": "Skins, adaptive dashboards, controls, visualizations, motion and installer/branding",
-      "state": "open"
+      "state": "PASS21A source committed: eight Home hardware usage/thermal charts, gap-aware segmented area, same advisory thresholds, UIA readings, high contrast; broader skins, installer/branding and native visual acceptance remain open"
     },
     {
       "number": 22,
@@ -322,12 +322,78 @@
           "feat/r4-calendar-nonvisual"
         ],
         "defaultBranchUnchanged": true
+      },
+      {
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "commit": "04053b4685f27fdbbec587513080a2ca58559506",
+        "branches": [
+          "chatgpt/r4-collage-visual-closure",
+          "chatgpt/r4-visual-closure"
+        ]
+      },
+      {
+        "repository": "gs-applabs/Opsis.UI-public",
+        "commit": "06507df645fd2eaabb196c9421a6b39317afd042",
+        "branches": [
+          "chatgpt/cinematic-code-first-r135",
+          "feat/ui-nonvisual-sync01"
+        ]
       }
     ],
     "activeRefsEnumerated": 510,
     "activeOpenPRs": 188,
     "archivedRefsEnumerated": 31,
     "archivedOpenPRs": 12,
-    "allReconciled": false
+    "allReconciled": false,
+    "latestHeads": [
+      {
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "commit": "04053b4685f27fdbbec587513080a2ca58559506",
+        "branches": [
+          "chatgpt/r4-collage-visual-closure",
+          "chatgpt/r4-visual-closure"
+        ],
+        "parents": [
+          "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
+          "e8f2e6b492360948302102b005f5ddb459a3b354"
+        ],
+        "heads": [
+          "04053b4685f27fdbbec587513080a2ca58559506",
+          "04053b4685f27fdbbec587513080a2ca58559506"
+        ]
+      },
+      {
+        "repository": "gs-applabs/Opsis.UI-public",
+        "commit": "06507df645fd2eaabb196c9421a6b39317afd042",
+        "branches": [
+          "chatgpt/cinematic-code-first-r135",
+          "feat/ui-nonvisual-sync01"
+        ],
+        "parents": [
+          "7cf99ea27dfb9a7571eb1fd05a124973deaaf70d",
+          "5f39edc40197aab3bc5395655258950c8519f4cc"
+        ],
+        "heads": [
+          "06507df645fd2eaabb196c9421a6b39317afd042",
+          "06507df645fd2eaabb196c9421a6b39317afd042"
+        ]
+      },
+      {
+        "repository": "gs-applabs/GearWin",
+        "commit": "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
+        "branches": [
+          "feature/gearwin-7.3-ux-quick-wins",
+          "claude/gearwin-7.5-sync01"
+        ],
+        "parents": [
+          "c202a0d58af2ef8000e0354f307c0923a30445f4"
+        ],
+        "heads": [
+          "998ab9c0d77f864d15d935cbef4f1b2183691ef9",
+          "998ab9c0d77f864d15d935cbef4f1b2183691ef9"
+        ]
+      }
+    ],
+    "lastSync": "SYNC02"
   }
 }

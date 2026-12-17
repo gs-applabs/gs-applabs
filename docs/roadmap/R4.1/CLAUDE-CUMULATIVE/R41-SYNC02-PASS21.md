@@ -1,0 +1,10 @@
+# SYNC02 / PASS21A
+
+## R41-SYNC02 / PASS 21/40 (2026-12-17)
+
+Media Suite [04053b4](https://github.com/gs-applabs/OpsisMediaSuite/commit/04053b4685f27fdbbec587513080a2ca58559506), two-parent source merge, both visual refs equal. All three second-parent paths already equivalent or superseded by stronger current keyboard/RTL, 0.7.0 tokens and video queue behavior. No product file rewrite. OPSIS.UI [06507df](https://github.com/gs-applabs/Opsis.UI-public/commit/06507df645fd2eaabb196c9421a6b39317afd042), two-parent merge, both Composition/nonvisual and Cinematic code-first refs equal. Seven second-parent paths reconciled: GPU device-loss/disposal notifications, existing DPI/epoch and live-policy guards, existing two-form smoke source and two-clean-build evidence workflows; no tests/builds dispatched. Separate informational GearWin source diagnostic row pinned to c202a0d, existing strict consumer matrix untouched. R134 cinematic source and other producer branches remain unresolved.
+
+GearWin [998ab9c](https://github.com/gs-applabs/GearWin/commit/998ab9c0d77f864d15d935cbef4f1b2183691ef9), both active 7.5 refs advanced together. Eight Home charts (CPU/RAM/GPU/disk load and thermal) segmented area, current endpoint only when known, advisory thermal guides from existing severity thresholds, high-contrast ink, UIA current reading bindings. No new sensors/timers, no changed default skin. Source only; actual appearance, build and UIA not certified. Remaining skins/installer/branding scope open. Rechecked focused refs/PR inventory across OPSIS, OPSIS.UI, Media Suite, GearWin and central. OPSIS 12 overlapping source paths and R134 cinematic full diff still open; other repositories not rescanned in this increment. Full mandatory branch disposition remains open, no force/deletion/release. R4.5 draft remains separate. [SYNC02 handoff](CLAUDE-CUMULATIVE/R41-SYNC02-PASS21.md).
+
+
+Next: resolve OPSIS 12 source overlaps and R134 complete tree delta; Media Suite native transport/DSP/subtitle and remaining branch lanes. GearWin chart source requires native visual/UIA/compile checks, broader skin and branding closure. No final certification claim.
