@@ -365,18 +365,17 @@
       },
       {
         "repository": "gs-applabs/Opsis.UI-public",
-        "commit": "06507df645fd2eaabb196c9421a6b39317afd042",
+        "commit": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
         "branches": [
           "chatgpt/cinematic-code-first-r135",
           "feat/ui-nonvisual-sync01"
         ],
         "parents": [
-          "7cf99ea27dfb9a7571eb1fd05a124973deaaf70d",
-          "5f39edc40197aab3bc5395655258950c8519f4cc"
+          "607b04eda1be4b400e5422bf899eb473429d8399"
         ],
         "heads": [
-          "06507df645fd2eaabb196c9421a6b39317afd042",
-          "06507df645fd2eaabb196c9421a6b39317afd042"
+          "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+          "a8fe55d2835690a2c21997a67aa80c900b0f4083"
         ]
       },
       {
@@ -659,6 +658,50 @@
       }
     ],
     "separateAcceptancePassesUpTo": 6,
-    "pass22Closed": false
+    "pass22Closed": false,
+    "latestExecution": {
+      "date": "2026-12-17",
+      "scope": "Single lane / Cinematic source increment",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "commit": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+      "branches": [
+        "chatgpt/cinematic-code-first-r135",
+        "feat/ui-nonvisual-sync01"
+      ],
+      "parent": "607b04eda1be4b400e5422bf899eb473429d8399",
+      "files": [
+        "tools/cinematic-engine/batch.py"
+      ],
+      "implementation": "Reuse existing staged_recipe for built-in scenes; publish preview or video+WebP+JSON only after quality report and output checks. Failed preview write raises. Existing files not overwritten. No renderer execution, visual assets or tests produced.",
+      "r134": {
+        "reviewedPreliminaryPaths": [
+          ".gitattributes",
+          ".github/workflows/cinematic-r134.yml",
+          "tools/cinematic-engine/bore2d.py",
+          "tools/cinematic-engine/plate.py",
+          "tools/cinematic-engine/batch.py",
+          "tools/cinematic-engine/engine.py",
+          "tools/cinematic-engine/fluid_video.py",
+          "tools/cinematic-engine/gltf_motion.py",
+          "tools/cinematic-engine/gltf_pbr.py"
+        ],
+        "fullSemanticReconciliation": false,
+        "overlapCountBaseline": 26
+      },
+      "kombos": {
+        "same": 2,
+        "parallelOnly": 5,
+        "overlap": 3,
+        "overlapPaths": [
+          "MainWindow.xaml.cs",
+          "Services/GatewayServer.cs",
+          "docs/GATEWAY-CLIENT-CONTRACT.md"
+        ],
+        "merged": false
+      },
+      "passCredit": 0,
+      "testsRun": false,
+      "release": false
+    }
   }
 }
