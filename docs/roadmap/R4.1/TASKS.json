@@ -15455,5 +15455,55 @@
     "newCertificationCredit": 0,
     "mainPromoted": false,
     "passClosed": false
+  },
+  "mergeUltraPass01Closure": {
+    "id": "R41-MERGE-ULTRA-01-CLOSURE",
+    "date": "2026-12-17",
+    "scope": "branch ancestry/source reconciliation only",
+    "hellenika": {
+      "head": "ba6eaf14439a4bde3a0b3d96abbed8deb0ceff1d",
+      "otherBranches": 12,
+      "ancestors": 12
+    },
+    "pgk": {
+      "head": "16a946e8424da68f8c173e6e300e3c59c34c5340",
+      "otherBranches": 12,
+      "ancestors": 12,
+      "fullPublicCorpusMerged": true,
+      "translationRows": 437,
+      "wordingVariants": 65,
+      "oldOnlySourceLines": 0,
+      "additionalCurrentSourceLines": 1,
+      "editorialApproval": false
+    },
+    "sourcePassClosed": true,
+    "mainPromoted": false,
+    "newCertificationCredit": 0
+  },
+  "mergeUltraPass02": {
+    "id": "R41-MERGE-ULTRA-02",
+    "date": "2026-12-17",
+    "status": "started",
+    "crawler": {
+      "head": "9bc103ec7f4065055b410ab4680db6261a9b6a9a",
+      "base": "7def4b14e28d8f061528980e732196d6e0d681c5",
+      "branch": "integration/r41-unified",
+      "pr": 61,
+      "paths": 17,
+      "locales": 14,
+      "source": "canonical KombosAssistant metadata discovery; explicit user action; no provider completion or financial data",
+      "legacyR4AncestryMerged": false
+    },
+    "chrono": {
+      "pr": 42,
+      "head": "629149d5d82c9a0a567cdde1e69563bb6433fffa",
+      "main": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+      "draft": true,
+      "reviewCount": 0,
+      "approval": false,
+      "mainPromoted": false
+    },
+    "testsExecuted": 0,
+    "newCertificationCredit": 0
   }
 }
