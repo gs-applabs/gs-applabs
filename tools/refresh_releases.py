@@ -37,7 +37,7 @@ def get(url):
         payload = response.read(4 * 1024 * 1024 + 1)
         if len(payload) > 4 * 1024 * 1024:
             raise ValueError("Release metadata too large")
-        return json.loads(payload)
+        return json.loads(payload, object_pairs_hook=unique_object)
 
 
 def unique_object(pairs):
@@ -100,7 +100,13 @@ def approved_entry(repo, spec):
     portable = None if spec["portable"] is None else asset(release, repo, tag, spec["portable"])
     if portable is not None and not portable["name"].lower().endswith("-portable.zip"):
         raise ValueError("Invalid portable asset")
-    return {"tag":tag, "date":release["published_at"][:10],
+    published = release.get("published_at")
+    if not isinstance(published, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}Z", published):
+        raise ValueError("Invalid publication timestamp")
+    datetime.strptime(published, "%Y-%m-%dT%H:%M:%SZ")
+    if type(exe.get("download_count")) is not int or exe["download_count"] < 0:
+        raise ValueError("Invalid download count")
+    return {"tag":tag, "date":published[:10],
             "installer":{"name":exe["name"],"url":exe["browser_download_url"],"size":exe["size"],
                          "downloads":exe["download_count"],"sha256":spec["installer"]["sha256"]},
             "checksum":checksum["browser_download_url"],
@@ -110,7 +116,8 @@ def approved_entry(repo, spec):
 
 def refresh():
     file = ROOT / "release-data.js"
-    old = json.loads(file.read_text(encoding="utf-8").split("=", 1)[1].strip().rstrip(";"))
+    old = json.loads(file.read_text(encoding="utf-8").split("=", 1)[1].strip().rstrip(";"),
+                     object_pairs_hook=unique_object)
     approvals = json.loads((ROOT / "distribution/catalogue-approvals.json").read_text(encoding="utf-8"),
                            object_pairs_hook=unique_object)
     if set(approvals) != {"schema", "approved"} or approvals["schema"] != 1 or not isinstance(approvals["approved"], dict):
