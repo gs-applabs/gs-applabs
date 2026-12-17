@@ -15557,5 +15557,57 @@
     "testsExecuted": 0,
     "newCertificationCredit": 0,
     "mainPromoted": false
+  },
+  "mergeUltraPass02Crawler031": {
+    "id": "R41-MERGE-ULTRA-02-031",
+    "date": "2026-12-17",
+    "status": "partial; one remaining divergent Crawler branch",
+    "crawler": {
+      "head": "ac2b24603c43583d69c9abe425f72a773bb037b3",
+      "branch": "integration/r41-unified",
+      "pr": 61,
+      "branchesTotal": 77,
+      "otherBranches": 76,
+      "ancestors": 75,
+      "divergent": 1,
+      "ancestryPercent": 98.68421052631578,
+      "merges": [
+        {
+          "sha": "240992cfc0dc41014084e3fde361637cf0ea7f64",
+          "branches": 7,
+          "pathsReviewed": 66,
+          "identical": 38,
+          "reviewedCurrent": 28
+        },
+        {
+          "sha": "56b48d67678707f2b04a7488bd5a92cf61ffd366",
+          "branches": 4
+        },
+        {
+          "sha": "b0d503b70857e41bef70baf265b72b6919f596e4",
+          "branches": 2,
+          "legacyMedia": "MP4 preserved outside runtime; active WebM retained; default startup mutex gate; automatic playback held for visual review"
+        },
+        {
+          "sha": "2b34cbf7852108ca3a0bc3df60d2d16a9e637f78",
+          "branches": 1
+        }
+      ],
+      "sourceReconciliation": {
+        "sha": "ac2b24603c43583d69c9abe425f72a773bb037b3",
+        "paths": 3,
+        "scope": "legacy P2 article preview evidence and existing assertion"
+      },
+      "remaining": {
+        "branch": "release/v0.28.0-p2-opsis-ui",
+        "sha": "4e6a0d0f9d6c3d59481c48f6b6c0a91e36ccbe29",
+        "uniqueCommits": 12,
+        "changedPaths": 48,
+        "residual": "activity persistence, progressive settings, appearance presets, slot reordering, shared-event ownership and localization review"
+      },
+      "mainPromoted": false
+    },
+    "testsExecuted": 0,
+    "newCertificationCredit": 0
   }
 }
