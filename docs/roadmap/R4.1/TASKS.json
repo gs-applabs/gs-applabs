@@ -15097,6 +15097,34 @@
           "visualAssetsProduced": false,
           "release": false,
           "remaining": "Further native shader/material/lighting parity, GPU and resource instrumentation, and runtime verification remain open; no physical VRAM measurement or source closure."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "UGP06B: shared directional shadows, NPOT HDR mips and actual GPU texture reuse",
+          "relatedPasses": [
+            6
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "3cfd5df34ed68fdd45b0582612f6eb4684fea0cd",
+          "parent": "e78488674ddd8e2d9e664f98b475083703de8b9c",
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/cinematic-claude-r134",
+            "feat/ui-nonvisual-sync01"
+          ],
+          "files": [
+            "docs/cinematic-engine/ULTRA-GIGA-PASS-06-B.md",
+            "tools/cinematic-engine/environment.py",
+            "tools/cinematic-engine/pbr_scene.py",
+            "tools/cinematic-engine/vulkan_composite.py"
+          ],
+          "implementation": "Shared CPU/Vulkan directional shadow projection and bias preserving CPU footprint; per-mesh bounds; native-compatible odd-size HDR mip generation; immutable HDR texture reuse in actual Vulkan session path with independent animated yaw/strength uniform. All three active refs read back.",
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "Native shader compile, additional material/lighting features, physical resource instrumentation and runtime comparison pending. No source closure or certification."
         }
       ],
       "conversationRequirementRegistry": {
