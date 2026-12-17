@@ -12797,19 +12797,36 @@
       "sourceClosure": false,
       "newCertificationCredit": 0,
       "testsExecuted": 0
+    },
+    {
+      "id": "R41-CROSSAPP-SOURCE-19",
+      "closurePass": 12,
+      "date": "2026-12-17",
+      "entries": [
+        {
+          "repo": "gs-applabs",
+          "branch": "main",
+          "commit": "110f10f5b126d8a66081b8e6d5f73b2096316a40",
+          "workstream": "gs-applabs-D01",
+          "scope": "[Website PASS 12 110f10f](https://github.com/gs-applabs/gs-applabs/commit/110f10f5b126d8a66081b8e6d5f73b2096316a40), main, parent 452c840: 17 files +54/-19 (13 HTML pages, site.js, tools/refresh_releases.py and two docs). Pinned 64 existing catalogue link fallbacks, including all 60 releases/latest anchors in the six download-enabled product page pairs and four stale homepage links. Client binding now checks exact repository/tag/installer/checksum/portable URL identity and bounded size/count and optional digest format; malformed/missing records disable dynamic links. Refresh rejects duplicate JSON fields and invalid publication timestamps/download counts. Existing approvals file remains empty, retained releases are not newly approved, and static fallbacks require synchronization on subsequent approved catalogue updates. The four development-only product pages and all existing media remain unchanged. No new installer/updater, release promotion, binary verification or deployment."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
     }
   ],
   "crossAppSourceLatest": {
-    "id": "R41-CROSSAPP-SOURCE-19",
-    "closurePass": 12,
+    "id": "R41-CROSSAPP-SOURCE-20",
+    "closurePass": 13,
     "date": "2026-12-17",
     "entries": [
       {
-        "repo": "gs-applabs",
-        "branch": "main",
-        "commit": "110f10f5b126d8a66081b8e6d5f73b2096316a40",
-        "workstream": "gs-applabs-D01",
-        "scope": "[Website PASS 12 110f10f](https://github.com/gs-applabs/gs-applabs/commit/110f10f5b126d8a66081b8e6d5f73b2096316a40), main, parent 452c840: 17 files +54/-19 (13 HTML pages, site.js, tools/refresh_releases.py and two docs). Pinned 64 existing catalogue link fallbacks, including all 60 releases/latest anchors in the six download-enabled product page pairs and four stale homepage links. Client binding now checks exact repository/tag/installer/checksum/portable URL identity and bounded size/count and optional digest format; malformed/missing records disable dynamic links. Refresh rejects duplicate JSON fields and invalid publication timestamps/download counts. Existing approvals file remains empty, retained releases are not newly approved, and static fallbacks require synchronization on subsequent approved catalogue updates. The four development-only product pages and all existing media remain unchanged. No new installer/updater, release promotion, binary verification or deployment."
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "commit": "55383ac59e2cd7193bf0b1049e8037bc085f274f",
+        "workstream": "Opsis",
+        "scope": "[OPSIS PASS 13 55383ac](https://github.com/gs-applabs/Opsis/commit/55383ac59e2cd7193bf0b1049e8037bc085f274f), develop/3.6.0.3800, parent 4c004fc: four files +40/-10. Explicit owner transitions refresh the shared Windhawk/compatibility inventory rather than trusting stale cached findings; runtime polling retains the existing cached path. Shell Picker refreshes persisted visual caches for status/readback and checks admission before refreshing Start artwork. Picker shows saved profile separately from service scheduling and registered shortcut, refreshes the status after failed activation, and exposes the selected schematic to accessibility tools. No independent hook, taskbar owner, registry engine or Windows resource copying."
       }
     ],
     "sourceClosure": false,
@@ -12900,7 +12917,7 @@
         "number": 13,
         "owner": "OPSIS",
         "scope": "Native shell owner, Start, Explorer and Windows era integration; reuse shared owner",
-        "state": "open"
+        "state": "fresh explicit shell owner admission and picker saved/service status; reconciled GIGA 30–32 without duplication; native/visual residuals remain"
       },
       {
         "number": 14,
