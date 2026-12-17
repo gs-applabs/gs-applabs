@@ -10,12 +10,13 @@
     "san-shmera",
     "EnfiaPro",
     "gs-applabs",
-    "governance"
+    "governance",
+    "HELLENIKA",
+    "Pagkosmia-Logotechnia-App",
+    "Pagkosmia-Logotechnia (recovery-only)"
   ],
   "excluded": [
-    "HELLENIKA",
-    "Pagkosmia-Logotechnia",
-    "Pagkosmia-Logotechnia-App"
+    "HELLENIKA / ancient Greek literature translation and translation-specific editorial writes"
   ],
   "refs": {
     "Opsis": [
@@ -2388,5 +2389,8 @@
     ],
     "separateAcceptancePassesUpTo": 6,
     "pass22Closed": false
-  }
+  },
+  "refsHistoricalSnapshot": true,
+  "workstreamsHistoricalSnapshot": true,
+  "authoritativeCurrentTasks": "../TASKS.json"
 }
