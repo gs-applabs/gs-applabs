@@ -779,6 +779,16 @@
           "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
           "tests": "not run",
           "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga16_17": {
+          "commits": [
+            "3362295b73bfcdfe1baf4e53e81c76ef86654dcb",
+            "85de88f2b99f7b21faa27c2ae22422c1338c4502"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 16: independent Aero Shake current-user DisallowShaking preference, explicit default/enable/disable, stale-state/readback/rollback transaction, policy and compatibility guard; registry mapping is build-dependent, behavior requires confirmation in native UI and may require sign-out. Desktop Peek: documented native Win+comma guidance and taskbar settings entry only, no synthetic held keys or foreign-window hiding, dedicated OPSIS hover Peek remains open. GIGA 17: real software frosted/displaced synthetic-scene preview with active/inactive overlap switching; isolated live DWM Acrylic sample with frame extension, readback and solid fallback, no capture; extra runtime/remote/lock/update/isolated gates and preference-change refresh. Optical slider is illustration-only, native DWM acceptance is not visual certification; production refraction, foreign-window Aero parity, direct hover Peek, Windhawk coordination and shell dependency closure remain open. No build/test/certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -847,6 +857,16 @@
           ],
           "branch": "develop/3.6.0.3800",
           "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga16_17": {
+          "commits": [
+            "3362295b73bfcdfe1baf4e53e81c76ef86654dcb",
+            "85de88f2b99f7b21faa27c2ae22422c1338c4502"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 16: independent Aero Shake current-user DisallowShaking preference, explicit default/enable/disable, stale-state/readback/rollback transaction, policy and compatibility guard; registry mapping is build-dependent, behavior requires confirmation in native UI and may require sign-out. Desktop Peek: documented native Win+comma guidance and taskbar settings entry only, no synthetic held keys or foreign-window hiding, dedicated OPSIS hover Peek remains open. GIGA 17: real software frosted/displaced synthetic-scene preview with active/inactive overlap switching; isolated live DWM Acrylic sample with frame extension, readback and solid fallback, no capture; extra runtime/remote/lock/update/isolated gates and preference-change refresh. Optical slider is illustration-only, native DWM acceptance is not visual certification; production refraction, foreign-window Aero parity, direct hover Peek, Windhawk coordination and shell dependency closure remain open. No build/test/certification.",
           "tests": "not run",
           "certificationCreditAdded": 0
         }
@@ -2952,6 +2972,16 @@
           ],
           "branch": "develop/3.6.0.3800",
           "scope": "GIGA 14: actual source implementation of larger overlapping-window interactive Aero appearance illustration, SPI_GET/SETWINARRANGING and SPI_GET/SETANIMATION readback, guarded explicit user consent, existing shell transaction for rollback, DWM secondary backdrop previous-value ownership. GIGA 15: independent Follow/Off/Compact/Large OPSIS taskbar live thumbnail override reuses existing DWM preview owner, per-monitor resolved profiles without mutating saved shell settings; correct preview shadow rectangle construction. No duplicate capture engine or shell activation. Desktop Peek, native Shake direct integration, original Aero glass/refraction and native parity remain open. No compilation, tests or certification by ChatGPT.",
+          "tests": "not run",
+          "certificationCreditAdded": 0
+        },
+        "windowsAeroGiga16_17": {
+          "commits": [
+            "3362295b73bfcdfe1baf4e53e81c76ef86654dcb",
+            "85de88f2b99f7b21faa27c2ae22422c1338c4502"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 16: independent Aero Shake current-user DisallowShaking preference, explicit default/enable/disable, stale-state/readback/rollback transaction, policy and compatibility guard; registry mapping is build-dependent, behavior requires confirmation in native UI and may require sign-out. Desktop Peek: documented native Win+comma guidance and taskbar settings entry only, no synthetic held keys or foreign-window hiding, dedicated OPSIS hover Peek remains open. GIGA 17: real software frosted/displaced synthetic-scene preview with active/inactive overlap switching; isolated live DWM Acrylic sample with frame extension, readback and solid fallback, no capture; extra runtime/remote/lock/update/isolated gates and preference-change refresh. Optical slider is illustration-only, native DWM acceptance is not visual certification; production refraction, foreign-window Aero parity, direct hover Peek, Windhawk coordination and shell dependency closure remain open. No build/test/certification.",
           "tests": "not run",
           "certificationCreditAdded": 0
         }
