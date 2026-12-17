@@ -1,0 +1,713 @@
+{
+  "revision": "4.5",
+  "date": "2026-12-17",
+  "status": "DRAFT_INACTIVE",
+  "executionAuthorized": false,
+  "activation": {
+    "requiresR41FullClosure": true,
+    "requiresR41Acceptance": true,
+    "requiresExplicitOwnerApproval": true,
+    "requiresFinalBaselineDeltaAudit": true
+  },
+  "count": 50,
+  "tasks": [
+    {
+      "id": "R45-UI-01",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "priority": "P1",
+      "title": "Adaptive density & typography",
+      "scope": "Ενιαία κλίμακα Compact/Comfort/Reading ανά μέγεθος οθόνης, με ανεξάρτητη προσαρμογή κειμένου.",
+      "acceptance": "Οι ίδιοι semantic tokens αποδίδονται σε WPF/WinForms/CSS, χωρίς αποκοπή στο 100–200% DPI.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-UI-02",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "priority": "P1",
+      "title": "Motion language",
+      "scope": "Βιβλιοθήκη διακριτικών μεταβάσεων με interruption, reduced motion και προσαρμογή ισχύος.",
+      "acceptance": "Τα animation ακυρώνονται ομαλά, reduced motion παρακάμπτει μη ουσιώδη κίνηση, χωρίς δεύτερο renderer.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-UI-03",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "priority": "P2",
+      "title": "Cinematic Director",
+      "scope": "Πάνω στον πιστοποιημένο R4.1 engine: scene timeline, camera paths, keyframes, seed, weather/time tracks και export recipe.",
+      "acceptance": "Αναπαραγωγή ίδιου seed/recipe, ελεγχόμενη χρονική συνέχεια και export χωρίς απώλεια ρυθμίσεων.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-UI-04",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "priority": "P2",
+      "title": "Accessible design playground",
+      "scope": "Διαδραστικός κατάλογος controls με states, contrast simulator, DPI preview και export θεμάτων.",
+      "acceptance": "Κάθε εγκεκριμένο control εμφανίζει states και accessibility metadata, με exact version contract.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-OPS-01",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P1",
+      "title": "Contextual workspaces",
+      "scope": "Προφίλ εργασίας/παιχνιδιών/ανάγνωσης με κανόνες οθόνης, τροφοδοσίας και εφαρμογής· συντονισμός υπαρχόντων shell/profile owners.",
+      "acceptance": "Προεπισκόπηση αλλαγών, ατομική εφαρμογή, undo και offline fallback, χωρίς αυθαίρετο shell switch.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-OPS-02",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P1",
+      "title": "Explorer research workspace",
+      "scope": "Εικονικές συλλογές αρχείων, tags, saved queries, side-by-side previews και project boards πάνω στον υπάρχοντα Explorer Studio.",
+      "acceptance": "Καμία μετακίνηση αρχείου χωρίς εντολή· ακριβής αναζήτηση και ανάκτηση συλλογών μετά από restart.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-OPS-03",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P2",
+      "title": "Living Worlds gallery",
+      "scope": "Νέα πλήρως πρωτότυπα θεματικά worlds: ελληνικά τοπία, διεθνείς πόλεις, ωκεανοί, αστρονομία, fantasy και retro-futurism, με προαιρετικά scene packs.",
+      "acceptance": "Πιλοτικά 24 σκηνές με provenance, μοναδικότητα, 2K/4K όπου επαληθευτεί, budget και fallback.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-OPS-04",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P2",
+      "title": "Personalization Studio",
+      "scope": "Δημιουργία δικού σου theme recipe: wallpaper, accent, chrome, widgets, preview πριν από εφαρμογή, shareable pack.",
+      "acceptance": "Round-trip export/import χωρίς κρυφά paths ή εκτελέσιμο κώδικα· ο χρήστης εγκρίνει κάθε αλλαγή.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-OPS-05",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P2",
+      "title": "Spatial desktop",
+      "scope": "Οπτικός χάρτης πολλαπλών monitors, ζώνες ανά virtual desktop, μεταφορά layout μεταξύ διαφορετικών αναλύσεων.",
+      "acceptance": "Πιλοτικά 1/2/3 monitors και αλλαγή DPI/αποσύνδεση χωρίς offscreen παράθυρα.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-OPS-06",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P3",
+      "title": "Ambient dashboard",
+      "scope": "Παραμετροποιήσιμο dashboard ημερήσιου briefing και focus sessions από υπάρχοντα widget feeds, χωρίς δεύτερο data owner.",
+      "acceptance": "Εμφανίζει πηγή/ώρα ανανέωσης, pause ανά feed, graceful offline και opt-in.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-GW-01",
+      "repository": "gs-applabs/GearWin",
+      "priority": "P1",
+      "title": "PC health history",
+      "scope": "Χρονοσειρές θερμοκρασίας, boot, δίσκου, RAM και συμβάντων, baseline ανά μηχάνημα και τεκμηριωμένες ανωμαλίες.",
+      "acceptance": "Ο χρήστης ορίζει retention, εμφανίζεται confidence/unknown και δεν γίνεται αυθαίρετη διάγνωση.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-GW-02",
+      "repository": "gs-applabs/GearWin",
+      "priority": "P1",
+      "title": "Maintenance planner",
+      "scope": "Συστάσεις με κόστος χρόνου, impact, prerequisites, dry-run, παράθυρο συντήρησης και rollback plan.",
+      "acceptance": "Καμία privileged αλλαγή χωρίς consent και έλεγχο owner· audit trail πριν/μετά.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-GW-03",
+      "repository": "gs-applabs/GearWin",
+      "priority": "P2",
+      "title": "Performance laboratory",
+      "scope": "Επαναλήψιμα benchmarks εκκίνησης, CPU/GPU/δίσκου και frame pacing με σύγκριση πριν/μετά.",
+      "acceptance": "Ίδιες συνθήκες και μεθοδολογία, export με metadata, θερμικά όρια και ακύρωση.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-GW-04",
+      "repository": "gs-applabs/GearWin",
+      "priority": "P2",
+      "title": "Storage intelligence",
+      "scope": "Treemap, εντοπισμός μεγάλων αρχείων και πιθανών διπλοτύπων με hash, ταξινόμηση ανά ηλικία/τύπο.",
+      "acceptance": "Read-only scan default· καμία αυτόματη διαγραφή, junction-safe, recycle/quarantine όπου υποστηρίζεται.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-GW-05",
+      "repository": "gs-applabs/GearWin",
+      "priority": "P2",
+      "title": "Migration readiness",
+      "scope": "Αναφορά συμβατότητας μεταφοράς σε νέο PC: εφαρμογές, ρυθμίσεις, drivers και recoverable manifest.",
+      "acceptance": "Δεν αποκαλύπτονται credentials ή license keys· επιλεκτική δοκιμή restore σε fixture.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-MED-01",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "priority": "P1",
+      "title": "Unified media library",
+      "scope": "Τοπική βιβλιοθήκη μουσικής/βίντεο/φωτογραφιών, έξυπνες λίστες, metadata conflicts, duplicate candidates και watch folders.",
+      "acceptance": "Ευρετήριο χωρίς αλλαγές originals, incremental rescan, δικαιώματα και offline λειτουργία.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-MED-02",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "priority": "P1",
+      "title": "Listening profiles",
+      "scope": "Calibration ανά endpoint/ακουστικά, loudness normalization, A/B presets και σαφής ένδειξη clipping.",
+      "acceptance": "Μετρήσιμη σύγκριση loudness και latency, limiter ασφαλής, no hidden gain.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-MED-03",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "priority": "P2",
+      "title": "Video & subtitle studio",
+      "scope": "Μη καταστροφική timeline για trim/chapters, waveform, subtitle alignment και batch recipes.",
+      "acceptance": "Originals διατηρούνται, timebase/Unicode round-trip, preview και ακυρώσιμο export.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-MED-04",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "priority": "P2",
+      "title": "Photo workflow",
+      "scope": "Μη καταστροφικό RAW/HEIC/ICC μόνο αν δεν έχει ήδη καλυφθεί από R4.1· νέα virtual copies, histogram, soft proof και contact sheets.",
+      "acceptance": "Μηδενική μεταβολή originals, διατήρηση metadata και color profile όπου υποστηρίζεται, σαφείς περιορισμοί codec.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-MED-05",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "priority": "P3",
+      "title": "Media creation packs",
+      "scope": "Πρωτότυπα visualizers, collage collections, title cards, photo slideshows και reusable export presets.",
+      "acceptance": "Πιλοτικά 20 assets με provenance και deterministic recipe export, χωρίς νέα δεύτερη DSP/renderer βάση.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-KOM-01",
+      "repository": "gs-applabs/Kombos",
+      "priority": "P1",
+      "title": "Workflow canvas",
+      "scope": "Οπτικός συντάκτης πολυβηματικών flows με typed inputs/outputs, human approvals, retry, checkpoints και templates.",
+      "acceptance": "Replay dry-run, explicit consent πριν από external writes, branch/error handling και cost cap.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-KOM-02",
+      "repository": "gs-applabs/Kombos",
+      "priority": "P1",
+      "title": "Local project knowledge",
+      "scope": "Επιλεκτικό local RAG από φακέλους με citations, incremental indexing, αποκλεισμούς και διαγραφή index.",
+      "acceptance": "Καμία αυτόματη αποστολή αρχείων σε cloud· citations επαληθεύσιμα και purge tested.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-KOM-03",
+      "repository": "gs-applabs/Kombos",
+      "priority": "P2",
+      "title": "Model evaluation lab",
+      "scope": "Συγκριτική αξιολόγηση providers με κοινά prompts, latency, κόστος, output quality και privacy policy.",
+      "acceptance": "Μετρήσεις από actual calls, όχι εικονικά scores· secrets redacted, budget respected.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-KOM-04",
+      "repository": "gs-applabs/Kombos",
+      "priority": "P2",
+      "title": "Agent template gallery",
+      "scope": "Επιμελημένα workflows για ERP/reporting, coding, ανάγνωση, research και προσωπική παραγωγικότητα.",
+      "acceptance": "Πιλοτικά 15 templates με scopes, εκτιμώμενες ανάγκες, dry-run, ασφαλή default και version history.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-NEWS-01",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "priority": "P1",
+      "title": "Story evolution",
+      "scope": "Ομαδοποίηση συναφών άρθρων σε evolving stories με χρονογραμμή, πηγές, διαφοροποίηση γεγονότος/δημοσίευσης, corrections.",
+      "acceptance": "Δεν συγχωνεύονται διαφορετικά γεγονότα· επιθεώρηση clusters και manual split/merge.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-NEWS-02",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "priority": "P1",
+      "title": "Personal editorial desk",
+      "scope": "Θεματικοί φάκελοι, watchlists οντοτήτων, read-later, briefing επιλογών και τοπικό αρχείο.",
+      "acceptance": "Opt-in personalization, source attribution, no invented headlines, feed timestamps.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-NEWS-03",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "priority": "P2",
+      "title": "Market intelligence views",
+      "scope": "Συγκριτικοί δείκτες, overlays, event markers και watchlist dashboard με freshness/market-status.",
+      "acceptance": "Σαφές delayed/real-time label, currency/timezone/source, no investment recommendation.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-NEWS-04",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "priority": "P2",
+      "title": "Weather & civic briefing",
+      "scope": "Πολυήμερη σύγκριση τοποθεσιών, confidence alerts και ενιαία ημερήσια παρουσίαση πολιτισμού από Χρονικολόγιο.",
+      "acceptance": "Alerts με πραγματική πηγή, stale/offline label, καμία επανάληψη τίτλου Σαν Σήμερα ανά κάρτα.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-CHR-01",
+      "repository": "gs-applabs/san-shmera",
+      "priority": "P1",
+      "title": "Historical knowledge graph",
+      "scope": "Σχέσεις προσώπων/τόπων/γεγονότων/εποχών πάνω στον υφιστάμενο πολιτιστικό άτλαντα.",
+      "acceptance": "Stable IDs, citations, alias normalization, ambiguous entity review και μη καταστροφική συγχώνευση.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-CHR-02",
+      "repository": "gs-applabs/san-shmera",
+      "priority": "P1",
+      "title": "Interactive historical journeys",
+      "scope": "Θεματικές διαδρομές όπως αρχαία Ελλάδα, Βυζάντιο, 1821, νεότερη Ευρώπη, επιστήμη και τέχνη.",
+      "acceptance": "Πιλοτικά 12 επιμελημένες διαδρομές με πηγές και χρονική/γεωγραφική αβεβαιότητα.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-CHR-03",
+      "repository": "gs-applabs/san-shmera",
+      "priority": "P2",
+      "title": "Calendar & heritage packs",
+      "scope": "Δεύτερο επίπεδο θεματικών πολιτιστικών ημερολογίων και τοπικής ιστορίας Ελλάδας/Κύπρου.",
+      "acceptance": "Πιλοτικά 6 θεματικά packs, ελεγμένα δικαιώματα και ημερομηνίες, χωρίς duplicate event IDs.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-CHR-04",
+      "repository": "gs-applabs/san-shmera",
+      "priority": "P2",
+      "title": "Museum mode",
+      "scope": "Διαδραστικές εκθέσεις ημέρας/εποχής, galleries, quizzes και offline παρουσιάσεις.",
+      "acceptance": "Πιλοτικά 8 εκθέσεις, license/attribution ανά asset, προσβάσιμη ανάγνωση και export.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-HEL-01",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P1",
+      "title": "Philology laboratory",
+      "scope": "Διακριτή επιστημονική βαθμίδα: token-level alignment, μορφολογική ανάλυση, συντακτικά σχόλια και εναλλακτικές ερμηνείες σε επιλεγμένα χωρία.",
+      "acceptance": "Κάθε σχόλιο συνδέεται με stable passage και έκδοση· αβεβαιότητα δηλώνεται, χωρίς αλλαγή πιστοποιημένου κειμένου.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-HEL-02",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P1",
+      "title": "Critical witness comparison",
+      "scope": "Προαιρετική προβολή νόμιμων παραλλαγών/μαρτύρων, provenance, apparatus και editor notes.",
+      "acceptance": "Διαχωρισμός manuscript/edition/interpretation· καμία επινοημένη παραλλαγή, review required.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-HEL-03",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P2",
+      "title": "New complete corpora",
+      "scope": "Μετά τη σύγκριση καταλόγου R4.1, νέοι πλήρεις κύκλοι: λυρικοί, ρήτορες, επιστήμη/ιατρική, γεωγραφία, ύστερη γραμματεία όπου λείπουν.",
+      "acceptance": "Πιλοτικά 5 έργα ή πλήρεις αυτοτελείς ενότητες εγκεκριμένου scope, πρωτότυπο/μετάφραση/επιμέλεια/τέχνη/δικαιώματα.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-HEL-04",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P2",
+      "title": "Ancient Greek learning paths",
+      "scope": "Διαβαθμισμένες αναγνωστικές διαδρομές, γραμματικές ασκήσεις, flashcards και εκφωνήσεις με δηλωμένη προφορά.",
+      "acceptance": "Πιλοτικά 10 lessons, επαληθευμένες απαντήσεις, σύνδεση πραγματικών χωρίων και offline mode.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-PGK-01",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "priority": "P1",
+      "title": "Comparative literature studio",
+      "scope": "Σύγκριση μοτίβων, χαρακτήρων, θεμάτων και διακειμενικών αναφορών ανά έργο/κίνημα.",
+      "acceptance": "Κάθε σύνδεση έχει πραγματικό απόσπασμα, stable citation και editorial rationale.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-PGK-02",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "priority": "P1",
+      "title": "Reader editions",
+      "scope": "Επιπλέον annotated/student editions, character maps, chapter guides και ιστορικό πλαίσιο χωριστά από τη μετάφραση.",
+      "acceptance": "Δεν μεταβάλλεται το canonical text· spoilers opt-in, attribution και evidence ανά note.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-PGK-03",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "priority": "P2",
+      "title": "New world collections",
+      "scope": "Νέοι κύκλοι μη καλυμμένων έργων: λογοτεχνία Ανατολικής Ασίας, Λατινικής Αμερικής, Κεντρικής/Ανατολικής Ευρώπης και πρώιμη επιστημονική φαντασία.",
+      "acceptance": "Πιλοτικά 8 ολοκληρωμένα έργα, μόνο αφού επιβεβαιωθούν original/translation/art rights ανά δικαιοδοσία· όχι αποσπάσματα ως πλήρη έργα.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-PGK-04",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "priority": "P2",
+      "title": "Reading clubs & accessible editions",
+      "scope": "Τοπικά reading plans, discussion packs, export σημειώσεων και accessible EPUB όπου δεν υπάρχει ήδη· no mandatory cloud.",
+      "acceptance": "Πιλοτικά 10 packs, bookmarks/notes round-trip, valid EPUB accessibility checks, licensed content only.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-ENF-01",
+      "repository": "gs-applabs/EnfiaPro",
+      "priority": "P1",
+      "title": "Property portfolio analytics",
+      "scope": "Ιστορική εξέλιξη επιβαρύνσεων ανά ακίνητο/δικαίωμα/έτος και explainable variance waterfall.",
+      "acceptance": "Κάθε ποσό traceable σε versioned inputs/rules· μη διαθέσιμα δεδομένα δεν γίνονται μηδέν.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-ENF-02",
+      "repository": "gs-applabs/EnfiaPro",
+      "priority": "P1",
+      "title": "Scenario laboratory",
+      "scope": "Σύγκριση υποθετικών αλλαγών ποσοστού, δικαιώματος, επιφάνειας, χρόνου και documented rules, χωρίς υποβολή.",
+      "acceptance": "Original portfolio immutable, σαφή υπόθεση και διαφορά, official cases reviewed by qualified reviewer.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-ENF-03",
+      "repository": "gs-applabs/EnfiaPro",
+      "priority": "P2",
+      "title": "Property evidence dossier",
+      "scope": "Ελεγχόμενος συσχετισμός εγγράφων/παραστατικών/χαρτών και audit pack ανά ακίνητο, με local encryption.",
+      "acceptance": "Αρχικά αρχεία ανέπαφα, source/date/hash, export με redaction και no automatic legal conclusion.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-ENF-04",
+      "repository": "gs-applabs/EnfiaPro",
+      "priority": "P2",
+      "title": "Data quality workbench",
+      "scope": "Έλεγχος ασυνέπειας μεταξύ ετών/πηγών, explainable suggested corrections και comparison views.",
+      "acceptance": "Μόνο επιβεβαιωμένες διορθώσεις από χρήστη· no fabricated values, no automatic AADE submission.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-WEB-01",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P1",
+      "title": "Interactive product tours",
+      "scope": "Περιηγήσεις με πραγματικά screenshots, capability map και συγκρίσεις εκδόσεων ανά προϊόν.",
+      "acceptance": "Διαχωρισμός διαθέσιμων/preview, captions, light/dark, no false certification claims.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-WEB-02",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P2",
+      "title": "Content discovery",
+      "scope": "Δημόσιος κατάλογος μόνο εγκεκριμένων wallpapers, βιβλίων, θεματικών εκθέσεων και media packs με filters και release manifests.",
+      "acceptance": "No private corpus or unapproved assets, hashes, licenses, accessibility και mobile layout.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-WEB-03",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P2",
+      "title": "Support & feedback hub",
+      "scope": "Ενιαία βάση γνώσεων, guided troubleshooting, opt-in issue export και δημόσιος status/changelog πίνακας.",
+      "acceptance": "Καμία διαβίβαση personal data χωρίς review, reproducible versioned help, no forced registration.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-GOV-01",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P0",
+      "title": "R4.5 activation & delta audit",
+      "scope": "Μετά το R4.1 closure, απογραφή exact trees, semantic diff ανά task, μέτρηση baselines, απόρριψη επικαλύψεων.",
+      "acceptance": "Υπογεγραμμένη απόφαση owner, R4.1 certified/approved gate, unique IDs και source evidence πριν από οποιαδήποτε υλοποίηση.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": []
+    },
+    {
+      "id": "R45-GOV-02",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P1",
+      "title": "Cross-app personal workspace",
+      "scope": "Προαιρετικό φορητό profile manifest για theme, favorites, approved links και επιλεκτικά backups· deep links μεταξύ εφαρμογών.",
+      "acceptance": "Κάθε εφαρμογή διατηρεί data ownership· encrypted/export opt-in, no implicit sharing of tax or AI data.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    },
+    {
+      "id": "R45-GOV-03",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P1",
+      "title": "Quality and sustainability budgets",
+      "scope": "Ανεξάρτητα baseline/target measurements για launch, memory, UI responsiveness, resource usage, accessibility και regressions.",
+      "acceptance": "Μηδενικά νέα critical blockers, exact reproducible evidence, product-specific targets validated after baseline.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01"
+      ]
+    }
+  ]
+}
