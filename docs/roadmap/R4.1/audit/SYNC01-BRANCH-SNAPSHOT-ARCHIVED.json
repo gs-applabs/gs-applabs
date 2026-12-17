@@ -1,0 +1,292 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "scope": "archived predecessor refs only; read-only, no merge, deletion or reactivation",
+  "repositories": [
+    {
+      "repository": "gs-applabs/OpsisAppearance",
+      "archived": true,
+      "branches": [
+        {
+          "name": "claude/hardening",
+          "sha": "430a0caeb04b69bafa3a9075d0c5e0354950ed83",
+          "protected": false
+        },
+        {
+          "name": "main",
+          "sha": "a32ecc281192007f83d60bb2b1fd27ccc5f8becf",
+          "protected": false
+        }
+      ],
+      "openPullRequests": []
+    },
+    {
+      "repository": "gs-applabs/OpsisMediaPlayerPro",
+      "archived": true,
+      "branches": [
+        {
+          "name": "main",
+          "sha": "874221fb2ee8233f4e3469858e412669cdc4d219",
+          "protected": false
+        }
+      ],
+      "openPullRequests": []
+    },
+    {
+      "repository": "gs-applabs/Opsis.UI",
+      "archived": true,
+      "branches": [
+        {
+          "name": "cinematic/r48-resource-limit-hardening",
+          "sha": "52fb6b425681cbd192e785198c1dd4823cf7c337",
+          "protected": false
+        },
+        {
+          "name": "claude/hardening",
+          "sha": "3753d0616951dbec04c7b335d1cd1df5b22e3c46",
+          "protected": false
+        },
+        {
+          "name": "compat/ui061-net10-candidate",
+          "sha": "f20eb4061fe18e7038a5d20c8665ee026522668b",
+          "protected": false
+        },
+        {
+          "name": "feat/cinematic-claude-r134",
+          "sha": "837de4cb6c64b55a5220cfe5b44e7ff4a40701ff",
+          "protected": false
+        },
+        {
+          "name": "feat/shared-visualization-settings-045",
+          "sha": "31dced7fa5e7e2c7c1180039eb4c3ad81abe5942",
+          "protected": false
+        },
+        {
+          "name": "feat/signature-glass-ui6",
+          "sha": "aba15495a4c9f5caf2278d033103243a1b047676",
+          "protected": false
+        },
+        {
+          "name": "feat/wpf-shared-controls",
+          "sha": "c6967f6f9a499eda410432c6850f9866e7ee8a02",
+          "protected": false
+        },
+        {
+          "name": "fix/ui061-3600-host-verification",
+          "sha": "d40d66d9b3b41b6447f101bae77d900eb62d9358",
+          "protected": false
+        },
+        {
+          "name": "fix/ui061-live-load-evidence",
+          "sha": "1766a00d63e887a96fb4fbe2ebb63d2df2f3601d",
+          "protected": false
+        },
+        {
+          "name": "fix/ui-061-refresh-safe-combo",
+          "sha": "7b200870614f2d061277f4e2fede712eb1c1629d",
+          "protected": false
+        },
+        {
+          "name": "fix/wpf-theme-scope-resource-replacement",
+          "sha": "6e7046e78109645307b122206ef98e95544182ce",
+          "protected": false
+        },
+        {
+          "name": "fix/wpf-toggle-content-alignment",
+          "sha": "5acb62db99bb1a9d756fee62abefea2fcfd309d4",
+          "protected": false
+        },
+        {
+          "name": "integration/ui061-pass57-current",
+          "sha": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+          "protected": false
+        },
+        {
+          "name": "integration/ui061-r37-compatible",
+          "sha": "aeb29cfa4fa38055cce4df194adfaf0438faab33",
+          "protected": false
+        },
+        {
+          "name": "master",
+          "sha": "563151d41b96ed77256617da9e4927fb402fc636",
+          "protected": false
+        },
+        {
+          "name": "opsis-2.6.0-beta",
+          "sha": "94d3381e4045d11184887f95f9bcfe72725f9884",
+          "protected": false
+        },
+        {
+          "name": "opsis-ci-2.6.0-app",
+          "sha": "88b181b34b20e4f18776be19265ef42c7964db24",
+          "protected": false
+        },
+        {
+          "name": "opsis-ci-2.6.0-app-2",
+          "sha": "baa482a2d2f617f99dcdddfb3318c5c9dadc0618",
+          "protected": false
+        },
+        {
+          "name": "opsis-ci-e2e-fix",
+          "sha": "92b5825acfa061381c9bcabbfd6279b8ec2f1068",
+          "protected": false
+        },
+        {
+          "name": "opsis-ci-plugin-e2e",
+          "sha": "03f39ef88bc20d8b5fe9a11577b0ca3b02d907ab",
+          "protected": false
+        },
+        {
+          "name": "opsis-ci-ui-audit",
+          "sha": "ec1779f834ee46c8603403c50f6918448e7974a1",
+          "protected": false
+        },
+        {
+          "name": "opsis-claude-2-6-0-app-418714",
+          "sha": "baa482a2d2f617f99dcdddfb3318c5c9dadc0618",
+          "protected": false
+        },
+        {
+          "name": "opsis-claude-pensive-carson",
+          "sha": "df18a05ae2ab9abf7bfd822e763a14cdffcf8711",
+          "protected": false
+        },
+        {
+          "name": "opsis-claude-security-hardening",
+          "sha": "a4ed8967bb1318bdd10bed33dc6bc83f1c88cb55",
+          "protected": false
+        },
+        {
+          "name": "opsis-main",
+          "sha": "9b1494384001a01bf502b36ab508b1b103c9b708",
+          "protected": false
+        },
+        {
+          "name": "opsisu-280-ci-matrix-2026-11-23",
+          "sha": "a0d0132c0a1c924a9c0d76e35566a6dfec9c2ce6",
+          "protected": false
+        },
+        {
+          "name": "release/ui061-net11-independent",
+          "sha": "63380b211012fed01fca8664db02a3d6f5091dc3",
+          "protected": false
+        },
+        {
+          "name": "release/wpf-0.6.1-net11",
+          "sha": "bd916ce17004bd6599db4b8b07d8cf59cdb3847d",
+          "protected": false
+        }
+      ],
+      "openPullRequests": [
+        {
+          "number": 13,
+          "head": "fix/ui061-live-load-evidence",
+          "headSha": "1766a00d63e887a96fb4fbe2ebb63d2df2f3601d",
+          "base": "fix/ui061-3600-host-verification",
+          "baseSha": "d40d66d9b3b41b6447f101bae77d900eb62d9358",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 12,
+          "head": "compat/ui061-net10-candidate",
+          "headSha": "f20eb4061fe18e7038a5d20c8665ee026522668b",
+          "base": "integration/ui061-pass57-current",
+          "baseSha": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 11,
+          "head": "fix/wpf-toggle-content-alignment",
+          "headSha": "5acb62db99bb1a9d756fee62abefea2fcfd309d4",
+          "base": "fix/wpf-theme-scope-resource-replacement",
+          "baseSha": "6e7046e78109645307b122206ef98e95544182ce",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 10,
+          "head": "fix/ui061-3600-host-verification",
+          "headSha": "d40d66d9b3b41b6447f101bae77d900eb62d9358",
+          "base": "integration/ui061-pass57-current",
+          "baseSha": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 9,
+          "head": "fix/wpf-theme-scope-resource-replacement",
+          "headSha": "6e7046e78109645307b122206ef98e95544182ce",
+          "base": "feat/wpf-shared-controls",
+          "baseSha": "c6967f6f9a499eda410432c6850f9866e7ee8a02",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 8,
+          "head": "cinematic/r48-resource-limit-hardening",
+          "headSha": "52fb6b425681cbd192e785198c1dd4823cf7c337",
+          "base": "master",
+          "baseSha": "a55e59053e18c5f633bbb7f7ca1602f83a412f17",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 7,
+          "head": "integration/ui061-pass57-current",
+          "headSha": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+          "base": "master",
+          "baseSha": "c572b1e098cec0393bfaf2c125d4b79bfa4b2b32",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 6,
+          "head": "integration/ui061-r37-compatible",
+          "headSha": "aeb29cfa4fa38055cce4df194adfaf0438faab33",
+          "base": "master",
+          "baseSha": "6f1d326a309d69b518939abf8c56c8b802719178",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 5,
+          "head": "fix/ui-061-refresh-safe-combo",
+          "headSha": "7b200870614f2d061277f4e2fede712eb1c1629d",
+          "base": "master",
+          "baseSha": "b2a4f8cd1e7f4237acef514d49fe29ca676e024c",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 4,
+          "head": "feat/wpf-shared-controls",
+          "headSha": "c6967f6f9a499eda410432c6850f9866e7ee8a02",
+          "base": "master",
+          "baseSha": "b2a4f8cd1e7f4237acef514d49fe29ca676e024c",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 3,
+          "head": "feat/signature-glass-ui6",
+          "headSha": "aba15495a4c9f5caf2278d033103243a1b047676",
+          "base": "master",
+          "baseSha": "0adf43e0298e674b0896eea230fb9b076dc1490b",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        },
+        {
+          "number": 1,
+          "head": "opsisu-280-ci-matrix-2026-11-23",
+          "headSha": "a0d0132c0a1c924a9c0d76e35566a6dfec9c2ce6",
+          "base": "master",
+          "baseSha": "abed0f1002d3e2a59169bd4df36022bd5e2178df",
+          "draft": true,
+          "headRepository": "gs-applabs/Opsis.UI"
+        }
+      ]
+    }
+  ]
+}
