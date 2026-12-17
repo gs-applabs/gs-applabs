@@ -106,7 +106,7 @@
       "number": 17,
       "owner": "Cinematic Engine",
       "scope": "glTF and Vulkan renderer residuals; reconcile canonical source and divergent branch deltas",
-      "state": "open"
+      "state": "R187–R189 source increments committed: 9 material property pointers, 30 texture-transform pointers, frame-boundary Vulkan LRU under headroom pressure; full glTF extension, GPU pipeline parity and divergent-branch reconciliation remain open"
     },
     {
       "number": 18,
