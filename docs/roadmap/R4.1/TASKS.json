@@ -15069,6 +15069,34 @@
           "remaining": "No runtime or visual validation, no full CFD claims. Renderer parity and remaining simulation and cross-app code scope open.",
           "followupCommit": "1ab0778701100eb51cf7346ad97d26af508ec6ba",
           "compatibility": "Static legacy coordinate-only drives retain ordinary phase; wheel-coupled drives require shared clock. Existing wake test fixture inspected, not executed."
+        },
+        {
+          "date": "2026-12-17",
+          "scope": "UGP06A: code-first glTF pointer output and Vulkan preflight",
+          "relatedPasses": [
+            6
+          ],
+          "passClosed": false,
+          "passCredit": 0,
+          "repository": "gs-applabs/Opsis.UI-public",
+          "commit": "e78488674ddd8e2d9e664f98b475083703de8b9c",
+          "parent": "1ab0778701100eb51cf7346ad97d26af508ec6ba",
+          "branches": [
+            "chatgpt/cinematic-code-first-r135",
+            "feat/cinematic-claude-r134",
+            "feat/ui-nonvisual-sync01"
+          ],
+          "files": [
+            "docs/cinematic-engine/ULTRA-GIGA-PASS-06-A.md",
+            "tools/cinematic-engine/gltf_graph.py",
+            "tools/cinematic-engine/gltf_motion.py",
+            "tools/cinematic-engine/vulkan_composite.py"
+          ],
+          "implementation": "Admit normalized/raw signed and unsigned BYTE/SHORT output for existing floating-point KHR_animation_pointer targets; float conversion before node and morph interpolation. Preserve strict core channels. Preflight source vertex count and expanded vertex/UV/uniform payload before texture and holdout workspace; preserve final logical accounting. All three active refs read back.",
+          "testsRun": false,
+          "visualAssetsProduced": false,
+          "release": false,
+          "remaining": "Further native shader/material/lighting parity, GPU and resource instrumentation, and runtime verification remain open; no physical VRAM measurement or source closure."
         }
       ],
       "conversationRequirementRegistry": {
