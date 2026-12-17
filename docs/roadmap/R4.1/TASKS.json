@@ -900,6 +900,15 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "20d7d6a3fdcbb8eccb49db5da1727437a2ef33d1",
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 46: serialize ShellPicker runtime journal state under process-local lock, validate sequential phases, recheck observed intent just before atomic publish using existing recovery write path, recheck cached admission within one second and admit only active owner thread during transition. Existing .bak retained; no cross-process lease, crash-atomic multi-owner transaction, automatic restore or corrupt-journal repair claim. Existing parallel head 2b0af0c and gallery work preserved.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -1091,6 +1100,15 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "20d7d6a3fdcbb8eccb49db5da1727437a2ef33d1",
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 46: serialize ShellPicker runtime journal state under process-local lock, validate sequential phases, recheck observed intent just before atomic publish using existing recovery write path, recheck cached admission within one second and admit only active owner thread during transition. Existing .bak retained; no cross-process lease, crash-atomic multi-owner transaction, automatic restore or corrupt-journal repair claim. Existing parallel head 2b0af0c and gallery work preserved.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -1238,6 +1256,15 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "20d7d6a3fdcbb8eccb49db5da1727437a2ef33d1",
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 46: serialize ShellPicker runtime journal state under process-local lock, validate sequential phases, recheck observed intent just before atomic publish using existing recovery write path, recheck cached admission within one second and admit only active owner thread during transition. Existing .bak retained; no cross-process lease, crash-atomic multi-owner transaction, automatic restore or corrupt-journal repair claim. Existing parallel head 2b0af0c and gallery work preserved.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -1860,6 +1887,15 @@
           "tests": "not run",
           "certificationCreditAdded": 0,
           "sourceClosure": false
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "979370679c0844510e5734041237ba16dd1c7f7e",
+          "branch": "main",
+          "scope": "Plain san-simera feed parses a known same-day producer prefix into historical year metadata and Calendar kind, respects oldest/newest year ordering with undated entries last; rich feed uses its structured year when absent from title and preserves distinct years. Other feeds unchanged; no ABI constructor change. Actual integrated ticker/reader and legacy bridge acceptance pending.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -1973,6 +2009,17 @@
           "tests": "not run",
           "certificationCreditAdded": 0,
           "sourceClosure": false
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+          "branch": "main",
+          "parallelCommit": "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb",
+          "parallelBranch": "chatgpt/historical-reference-transfer",
+          "scope": "22 additional event TSV files, 625 valid records inspected in two batches (not a complete cross-batch or JSON/packed corpus comparison); three added explicit date/year/region title groups, total 14 known groups. Explicit alias graph permits transitive reviewed aliases only; complete-link fuzzy admission prevents similarity chaining. English fallback uses existing alternate translation when retained title has none; historical analysis stays with retained record. Catalogue ID lookup indexed. Exact native compilation/semantic validation and broader corpus comparison pending.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -2010,6 +2057,17 @@
           "tests": "not run",
           "certificationCreditAdded": 0,
           "sourceClosure": false
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+          "branch": "main",
+          "parallelCommit": "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb",
+          "parallelBranch": "chatgpt/historical-reference-transfer",
+          "scope": "22 additional event TSV files, 625 valid records inspected in two batches (not a complete cross-batch or JSON/packed corpus comparison); three added explicit date/year/region title groups, total 14 known groups. Explicit alias graph permits transitive reviewed aliases only; complete-link fuzzy admission prevents similarity chaining. English fallback uses existing alternate translation when retained title has none; historical analysis stays with retained record. Catalogue ID lookup indexed. Exact native compilation/semantic validation and broader corpus comparison pending.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -3481,6 +3539,15 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "20d7d6a3fdcbb8eccb49db5da1727437a2ef33d1",
+          "branch": "develop/3.6.0.3800",
+          "scope": "GIGA 46: serialize ShellPicker runtime journal state under process-local lock, validate sequential phases, recheck observed intent just before atomic publish using existing recovery write path, recheck cached admission within one second and admit only active owner thread during transition. Existing .bak retained; no cross-process lease, crash-atomic multi-owner transaction, automatic restore or corrupt-journal repair claim. Existing parallel head 2b0af0c and gallery work preserved.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
@@ -3568,6 +3635,15 @@
           "tests": "not run",
           "certificationCreditAdded": 0,
           "sourceClosure": false
+        },
+        "historyAndShellFollowup20261217": {
+          "commit": "979370679c0844510e5734041237ba16dd1c7f7e",
+          "branch": "main",
+          "scope": "Plain san-simera feed parses a known same-day producer prefix into historical year metadata and Calendar kind, respects oldest/newest year ordering with undated entries last; rich feed uses its structured year when absent from title and preserves distinct years. Other feeds unchanged; no ABI constructor change. Actual integrated ticker/reader and legacy bridge acceptance pending.",
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CHRONIKOLOGIO-CRAWLER-OPSIS-SOURCE-FOLLOWUP.md",
+          "tests": "not run",
+          "sourceClosure": false,
+          "certificationCreditAdded": 0
         }
       }
     },
