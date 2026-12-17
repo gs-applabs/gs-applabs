@@ -788,6 +788,11 @@
         "testsRun": false,
         "release": false
       }
-    ]
+    ],
+    "conversationRequirementRegistry": {
+      "path": "CLAUDE-CUMULATIVE/CONVERSATION-REQUIREMENTS.json",
+      "entries": 35,
+      "fullCoverageVerified": false
+    }
   }
 }

@@ -697,3 +697,9 @@ Kombos: [6b290f3](https://github.com/gs-applabs/Kombos/commit/6b290f33d196d59de0
 News Crawler: [29f3244](https://github.com/gs-applabs/OpsisNewsCrawler/commit/29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950) recovers the exact parallel quote backoff and its regression source plus manual-refresh reset in current main. This is not a full merge. The separate gateway implementations and price alert state require semantic consolidation rather than duplicate mechanisms. The additional 031 development branch has a distinct Quotes.cs blob. Keep source branches and preserve current local route and existing checkpoint pending reconciliation.
 
 No translation work, artwork generation, tests, installers or releases in this increment. Pass 01 remains open; remaining estimate 24 including this pass; prior 21/40 historical counter unchanged. No full-source completion percentage.
+
+## Cross-conversation requirement reconciliation — owner clarification 2026-12-17
+
+Requirement reconciliation is mandatory before closure: merge all recovered conversation decisions and additions into the existing workstream ledger, record requirement ID, owner, current exact source/artifact evidence, residual, and separate acceptance. Use CONVERSATION-REQUIREMENTS.json as supplemental traceability aliases; do not duplicate existing workstreams. Unknown/unrecovered conversations and sources are blockers to exhaustive claims. Latest owner decision wins; only HELLENIKA/ancient Greek translation-specific writes delegated; no automatic release.
+
+Initial registry contains 35 supplemental traceability entries mapped to the 103 existing workstreams. Historical 104 legacy packages and 20 reader requirements retained. See [CONVERSATION-REQUIREMENTS.json](CLAUDE-CUMULATIVE/CONVERSATION-REQUIREMENTS.json). Verified selected commit ancestry, not exhaustive current source or visual acceptance. No extra pass credit. Estimate remains 24 provisionally.

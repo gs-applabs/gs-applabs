@@ -54,7 +54,8 @@
       ],
       "separateAcceptancePassesUpTo": 6,
       "pass22Closed": false
-    }
+    },
+    "conversationRequirementReconciliation": "Requirement reconciliation is mandatory before closure: merge all recovered conversation decisions and additions into the existing workstream ledger, record requirement ID, owner, current exact source/artifact evidence, residual, and separate acceptance. Use CONVERSATION-REQUIREMENTS.json as supplemental traceability aliases; do not duplicate existing workstreams. Unknown/unrecovered conversations and sources are blockers to exhaustive claims. Latest owner decision wins; only HELLENIKA/ancient Greek translation-specific writes delegated; no automatic release."
   },
   "sources": {
     "R4": {
@@ -14266,7 +14267,17 @@
           "testsRun": false,
           "release": false
         }
-      ]
+      ],
+      "conversationRequirementRegistry": {
+        "path": "CLAUDE-CUMULATIVE/CONVERSATION-REQUIREMENTS.json",
+        "entries": 35,
+        "fullCoverageVerified": false
+      }
     }
+  },
+  "conversationRequirementRegistry": {
+    "path": "CLAUDE-CUMULATIVE/CONVERSATION-REQUIREMENTS.json",
+    "entries": 35,
+    "fullCoverageVerified": false
   }
 }

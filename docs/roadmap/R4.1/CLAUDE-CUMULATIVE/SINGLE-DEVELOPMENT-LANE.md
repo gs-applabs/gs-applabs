@@ -14,3 +14,5 @@ Provisional capacity estimate: 24 remaining source/visual GIGA passes, including
 - 4: Media Suite and GearWin functional and visual residuals
 - 3: Kombos, Crawler, Chronikologio, EnfiaPro, website, remaining located apps
 - 4: HELLENIKA and world literature reader code/visuals and approved nondelegated content, cross-app final source/asset closure and handoff
+
+Requirement reconciliation is mandatory before closure: merge all recovered conversation decisions and additions into the existing workstream ledger, record requirement ID, owner, current exact source/artifact evidence, residual, and separate acceptance. Use CONVERSATION-REQUIREMENTS.json as supplemental traceability aliases; do not duplicate existing workstreams. Unknown/unrecovered conversations and sources are blockers to exhaustive claims. Latest owner decision wins; only HELLENIKA/ancient Greek translation-specific writes delegated; no automatic release.

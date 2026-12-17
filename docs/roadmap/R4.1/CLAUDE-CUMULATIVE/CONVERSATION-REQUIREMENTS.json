@@ -1,0 +1,737 @@
+{
+  "schema": 1,
+  "date": "2026-12-17",
+  "authority": "Owner clarified branch merger includes every additional requirement from all conversations and validation of implementation/progress",
+  "coverage": "Initial recovered conversation inventory; not exhaustive access to all chats, historical files or deleted content. Existing 104 legacy packages, 103 workstreams and 20 reader requirements remain authoritative and overlapping. These supplemental entries are traceability aliases, not separate execution units.",
+  "evidencePolicy": "Ancestry means a recorded source commit is in the observed candidate history, not proof feature still works or was not modified/reverted. Check actual current source and artifact hashes before closure; report exact status per requirement. Historical assistant assertions are leads only. No invented percentages.",
+  "requirements": [
+    {
+      "id": "CONV-GOV-01",
+      "app": "governance",
+      "requirement": "All conversation requirements, branches, missing files and visual assets; no duplicated work; latest user decisions supersede older exclusions.",
+      "workstreams": [
+        "GOV-AUDIT",
+        "GOV-OWNERSHIP"
+      ],
+      "state": "registry-seeded",
+      "remaining": "Complete remaining conversation/file retrieval and per-criterion source audit; no exhaustive claim.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-GOV-02",
+      "app": "all apps",
+      "requirement": "No Windows/Office365 shortcut interference even in tray; no global hotkey capture/remap/probe; retain local controls and native media owner.",
+      "workstreams": [
+        "GOV-SECURITY",
+        "GOV-QA"
+      ],
+      "state": "partial-source",
+      "remaining": "Keyboard handoff exists; audit native/third-party hooks, remaining apps and stale help; native tests later.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Kombos",
+          "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+          "head": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+          "kind": "previously-verified-merge"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-GOV-03",
+      "app": "all apps",
+      "requirement": "One .NET 11/shared UI producer where applicable, actual assets not mock screenshots, source-first, no release/signing before decision; no separate Software Center, use OPSIS Family.",
+      "workstreams": [
+        "UI-PRODUCER",
+        "GOV-DISTRIBUTION"
+      ],
+      "state": "partial-source",
+      "remaining": "Verify per consumer, actual assets and updater manifests; signature deferred.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+          "head": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+          "kind": "exact-candidate-commit"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-GOV-04",
+      "app": "all apps",
+      "requirement": "Intros 30 FPS, current approved logos, animated transitions, actual intro/splash integration; recover existing originals, do not remake approved intros; HELLENIKA V2 preserve.",
+      "workstreams": [
+        "GOV-DISTRIBUTION",
+        "HELLENIKA-INSTALLER",
+        "Pagkosmia-Logotechnia-App-INSTALLER"
+      ],
+      "state": "reported-artifact-not-recovered",
+      "remaining": "Prior 10/10 video claim not evidence of installed assets; locate exact bytes, hashes and integration per app; preserve latest approved Media/Hellenika intro.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-GOV-05",
+      "app": "all apps",
+      "requirement": "Accessible free lawful sources; cache or vendor permitted source datasets/assets when manageable, with provenance/license/hash; no paywall or false free claim; R4.5 suggestions separate from approved R4.1.",
+      "workstreams": [
+        "GOV-AUDIT",
+        "GOV-SECURITY"
+      ],
+      "state": "requirement-captured",
+      "remaining": "Review source rights and actual sizes before ingestion; no new paid dependency or scope promotion.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-OP-01",
+      "app": "Opsis",
+      "requirement": "Shell Picker auto-configures supported shell dependencies, native fallback and recovery; EPIFANEIA is personalization tile, not separate shell or OPSIS Aero.",
+      "workstreams": [
+        "Opsis-O03",
+        "Opsis-O26"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Runtime journal exists per GIGA43–45 handoff; crash atomicity and real native acceptance pending.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
+          "head": "9433508c981209199fa3024c066df03f531898af",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-OP-02",
+      "app": "Opsis",
+      "requirement": "Spectrum Start button/menu, custom Explorer, historical Windows-era taskbar, caption buttons/window chrome/icons; visual consistency per Windows version.",
+      "workstreams": [
+        "Opsis-O05",
+        "Opsis-O06",
+        "Opsis-O07",
+        "Opsis-O24",
+        "Opsis-O26"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Authored DPI caption glyphs exist per handoff; exact historical artwork, Explorer operations and visual parity open.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
+          "head": "9433508c981209199fa3024c066df03f531898af",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-OP-03",
+      "app": "Opsis",
+      "requirement": "EPIFANEIA restores Aero capabilities; preview; actual glass/refraction and Peek, not only modern material flags.",
+      "workstreams": [
+        "Opsis-O24",
+        "Opsis-O26"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Own-window Peek/DWM gating source recorded; original refraction and global desktop hover Peek explicitly unimplemented.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
+          "head": "9433508c981209199fa3024c066df03f531898af",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-OP-04",
+      "app": "Opsis",
+      "requirement": "Windhawk 1.7.3 and 2.0 beta integration, typed settings, safe changes, six reviewed scalar fields and four previously identified core residuals.",
+      "workstreams": [
+        "Opsis-O17",
+        "Opsis-O20",
+        "Opsis-O26"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Reviewed editor recorded; arbitrary conditional settings/full provider compatibility and exact four-item reconciliation remain.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis",
+          "commit": "efab3b5902f8813331c47074f4e0a10c84b40d30",
+          "head": "9433508c981209199fa3024c066df03f531898af",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-OP-05",
+      "app": "Opsis",
+      "requirement": "Gallery 3.6/3.8 integrated seasonal/game wallpapers, Christmas seasonal; exclude Cyberpunk Heywood and rejected category 4; remove owner-specified add-on range Event Horizon through Christmas Spectrum, retain approved assets.",
+      "workstreams": [
+        "CINEMATIC",
+        "Opsis-O26"
+      ],
+      "state": "asset-audit-pending",
+      "remaining": "Locate approved gallery manifests, asset IDs, exclusions and distribution; do not delete Git history.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-OP-06",
+      "app": "Opsis",
+      "requirement": "European capitals weather wallpapers integrated rather than add-on; standard scenery seasons, weather, astronomy, trees, wind, birds and clouds; upgrades 01–030 to 2K/4K; rebuild Red Canyon, Cinder Pines, Firefly from scratch as approved.",
+      "workstreams": [
+        "CINEMATIC",
+        "Opsis-O26"
+      ],
+      "state": "asset-audit-pending",
+      "remaining": "Earlier 50-capitals source recorded; exact images/video and installer inclusion need byte verification.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-OP-07",
+      "app": "Opsis",
+      "requirement": "Native shell/desktop modules, Rainmeter native conversion, widgets/DeskStrip/FLOAT, safe installer/core closure and family integration; no duplicate owners.",
+      "workstreams": [
+        "Opsis-O04",
+        "Opsis-O18",
+        "Opsis-O21",
+        "Opsis-O25",
+        "Opsis-O28"
+      ],
+      "state": "partial-source",
+      "remaining": "Inspect current module/installer paths and outstanding integration; no all-core percentage.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-UI-01",
+      "app": "Opsis.UI-public",
+      "requirement": "One Unified 0.7.0 producer with .NET 11 WPF/WinForms, exact product version vs frozen ABI, verified SHA256 consumer admission; no substitute WinForms DLL.",
+      "workstreams": [
+        "UI-PRODUCER"
+      ],
+      "state": "partial-source-candidate",
+      "remaining": "Exact candidate exists; production DLL/hash/adoption and consumer certification pending.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+          "head": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+          "kind": "exact-candidate-commit"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-UI-02",
+      "app": "Opsis.UI-public",
+      "requirement": "Shared drop-downs/buttons/controls/animations, temperature color signals, gauges, progress, accessible focus and reduced motion; visually functional layout, not stacked information.",
+      "workstreams": [
+        "UI-PRODUCER",
+        "GearWin-UI-ADOPTION"
+      ],
+      "state": "partial-source-candidate",
+      "remaining": "Slider/progress candidate source observed; specialized controls and all consumer adoption unverified.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+          "head": "2f97efb8800a459d5b9b1dc0ac6d40a18eeff178",
+          "kind": "exact-candidate-commit"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-CIN-01",
+      "app": "Cinematic",
+      "requirement": "Actual reproducible 2K/4K cinematic final scenes and weather wallpapers, CPU/Vulkan, glTF/PBR, wind, wildlife, water, foam, fire/explosions, natural phenomena, motion and host integration.",
+      "workstreams": [
+        "CINEMATIC"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "R183–186 source ancestor verified; physical render, full shader/extensions parity, approved models/assets and actual production outputs open.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "01cf5cb69431f6b25334f2d111694c88d176aff9",
+          "head": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-CIN-02",
+      "app": "Cinematic",
+      "requirement": "Production manifests, licensed local source inputs, consistent frame cadence and seamless loops; real renders rather than conceptual image claims.",
+      "workstreams": [
+        "CINEMATIC"
+      ],
+      "state": "partial-source",
+      "remaining": "Existing staged publication on active refs verified prior turn; approved output inventory and actual render review pending.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+          "head": "a8fe55d2835690a2c21997a67aa80c900b0f4083",
+          "kind": "previously-verified-commit"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-GW-01",
+      "app": "GearWin",
+      "requirement": "7.5 master R2 all 98 UX/56 core criteria; StatusService, Recovery (Startup/Power/Gaming/Services/Network), universal update engine, installer, Smart Update, performance and ViVeTool dependency/transaction integrity.",
+      "workstreams": [
+        "GearWin-W01",
+        "GearWin-W02",
+        "GearWin-W05"
+      ],
+      "state": "partial-source-reported",
+      "remaining": "Current development HEAD 998ab9c0d77f864d15d935cbef4f1b2183691ef9 observed; remeasure against R2 exact criteria, not historical percentages.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-GW-02",
+      "app": "GearWin",
+      "requirement": "Health/Cleanup/System & Tools/Games visuals, temperature indicators, progress bars, hardware graphs and meaningful layouts; all requested extra tool data; verify fresh-install default skin (Windows 11 Settings earlier).",
+      "workstreams": [
+        "GearWin-UI-ADOPTION",
+        "GearWin-W05"
+      ],
+      "state": "partial-source-reported",
+      "remaining": "Existing 8 visual packages in handoff; exact skin default and remaining game/diagnostic commands unverified.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-GW-03",
+      "app": "GearWin",
+      "requirement": "Safe upgrade, exact installer identity/size/hash, data retention and rollback; Windows Sandbox automated certification later; recover R7 source ZIP if available.",
+      "workstreams": [
+        "GearWin-W03",
+        "GearWin-ACCEPT",
+        "GOV-QA"
+      ],
+      "state": "partial-source-reported",
+      "remaining": "Exact R7 original unavailable in recovered context; no runtime claim.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-MS-01",
+      "app": "OpsisMediaSuite",
+      "requirement": "Resolve subtitle failures (Greek encoding, adjacent SRT cues, embedded multi-container, season batch), native playback transport/session, DSP/EQ APO, converters and codec/host contracts.",
+      "workstreams": [
+        "OpsisMediaSuite-M02",
+        "OpsisMediaSuite-M03",
+        "OpsisMediaSuite-M08"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Season batch ancestor verified; native transport/DSP/renderer and installed host remain open.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
+          "head": "3fe3f851761d40f5b147d073633c3a98f2c48248",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-MS-02",
+      "app": "OpsisMediaSuite",
+      "requirement": "Photo/Collage A3, approved format support and creative tools, player UI and animated assets, 20 skins/localizations; preserve corrected Media intro.",
+      "workstreams": [
+        "OpsisMediaSuite-M04",
+        "OpsisMediaSuite-UI-ADOPTION"
+      ],
+      "state": "partial-source-reported",
+      "remaining": "A3 and 20 themes documented; RAW/HEIC/high bit depth/ICC and drag/drop scope only if approved; actual visual/installer acceptance pending.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "56bdb3267784f3e084f59f3ea404c4e398c5a6fb",
+          "head": "3fe3f851761d40f5b147d073633c3a98f2c48248",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-NC-01",
+      "app": "OpsisNewsCrawler",
+      "requirement": "Sane historical feed presentation: no repeated 'Σαν Σήμερα' per post; date/year preserved; ticker/widget/gallery/hover and LTR/RTL.",
+      "workstreams": [
+        "OpsisNewsCrawler-N03"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Historical feed presentation commits in current main ancestry; inspect exact current behavior; no native visual validation.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "f2a3579f03e090c515ed18ce4ca0f6d27e5df090",
+          "head": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-NC-02",
+      "app": "OpsisNewsCrawler",
+      "requirement": "Canonical provider economy/calendar, live channel controls, alert persistence/retry, optional Kombos auto/local routes without silent paid fallback.",
+      "workstreams": [
+        "OpsisNewsCrawler-N02",
+        "OpsisNewsCrawler-N03",
+        "OpsisNewsCrawler-N04",
+        "OpsisNewsCrawler-N07"
+      ],
+      "state": "partial-source",
+      "remaining": "Quote retry recovered in main 29f3244; two competing gateway and price-alert implementations still require reconciliation.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/OpsisNewsCrawler",
+          "commit": "f2a3579f03e090c515ed18ce4ca0f6d27e5df090",
+          "head": "29f3244e0fe38fd31ba6834bf7b23cd5bc4e7950",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-KO-01",
+      "app": "Kombos",
+      "requirement": "Provider gateway, explicitly configured local model, privacy and consent, memory/import/export, AnywhereBar, plugin trust and normal session shutdown with pending saves.",
+      "workstreams": [
+        "Kombos-K01",
+        "Kombos-K02",
+        "Kombos-K03",
+        "Kombos-K05"
+      ],
+      "state": "partial-source",
+      "remaining": "Two active branches merged 6b290f3; other historical branches and actual UI/security acceptance open.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/Kombos",
+          "commit": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+          "head": "6b290f33d196d59de04ed39fa3ab02ae9eae11f1",
+          "kind": "previously-verified-merge"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-CH-01",
+      "app": "san-shmera",
+      "requirement": "Deduplicate historical news variants e.g. Σίμπσονς/Σίμψονς, preserve distinct events, sources, images, aliases and IDs.",
+      "workstreams": [
+        "san-shmera-C02"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Reviewed 11 title groups and 1246 rows documented; full 366-day corpus precision/recall open.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/san-shmera",
+          "commit": "2a50fd71be3767111b45d8264aef7e8cbbea5426",
+          "head": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-CH-02",
+      "app": "san-shmera",
+      "requirement": "Canonical historical/cultural atlas including PGK birthplace layer, reuse Pleiades, transfer historical reference ownership; reader retains textual biography and chronology.",
+      "workstreams": [
+        "san-shmera-CULTURAL",
+        "Pagkosmia-Logotechnia-App-ATLAS-READER",
+        "HELLENIKA-ATLAS-READER"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "16 author records transferred per handoff; original PDF payload and source/rights completeness open.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/san-shmera",
+          "commit": "12c7815faa7216a213cd84395ae4d68559088dec",
+          "head": "3d00fd2ec389b8e4cb79df1602d17bfb60c709eb",
+          "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "bc624add0946e31695293a2640d271e3ceb40d5a",
+          "head": "3d276d97ae6d255e43d42b391c2d66080bb05d09",
+          "kind": "ancestry-verified"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-EN-01",
+      "app": "EnfiaPro",
+      "requirement": "Full E9 historical columns, law evidence, valuation/zone mappings and rule versions, official-source gates, reviewed drafts, export/accessibility.",
+      "workstreams": [
+        "EnfiaPro-E02",
+        "EnfiaPro-E03",
+        "EnfiaPro-E04",
+        "EnfiaPro-E05",
+        "EnfiaPro-E06",
+        "EnfiaPro-E07"
+      ],
+      "state": "partial-source",
+      "remaining": "Latest main 65a8c628805f065a68fc02cc71b0082b9f277d6f observed; authoritative forms/law/data and review gates remain; no invented rules.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-LIB-01",
+      "app": "HELLENIKA + PGK",
+      "requirement": "Offline installed-work completion gauges, not live repository counts; author/work and aggregate coverage, genuine denominator and no false 100%.",
+      "workstreams": [
+        "HELLENIKA-LIBRARY",
+        "Pagkosmia-Logotechnia-App-LIBRARY"
+      ],
+      "state": "partial-source-ancestry",
+      "remaining": "Both main gauge commits ancestors; 1.5 candidate heads equal recorded gauge commits. Native acceptance, actual corpus counts and integration remain.",
+      "evidence": [
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "5fa1c1338382f54d77ea8d99fca32e68f90a8620",
+          "head": "52bcc777c06c4b4715cc9d7bdb07b675fd9a11cc",
+          "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "084249ed5bb153681414b2e8c47db7a8f7cfc8f2",
+          "head": "955719ffd3a1b43b91ea7904dc0492a6b18fc27b",
+          "kind": "ancestry-verified"
+        },
+        {
+          "repo": "gs-applabs/HELLENIKA",
+          "commit": "97682064d3f3f4232a02f6f6a0691c386e169ace",
+          "head": "97682064d3f3f4232a02f6f6a0691c386e169ace",
+          "kind": "observed-candidate-head"
+        },
+        {
+          "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+          "commit": "3d276d97ae6d255e43d42b391c2d66080bb05d09",
+          "head": "3d276d97ae6d255e43d42b391c2d66080bb05d09",
+          "kind": "observed-candidate-head"
+        }
+      ],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-LIB-02",
+      "app": "HELLENIKA + PGK",
+      "requirement": "All reader R4.1 LIB01–20: search/index, aligned reading, notes/highlights, journal, author/work, A5/export, accessibility/speech, installer, UI 0.7.0 and cache.",
+      "workstreams": [
+        "HELLENIKA-READER",
+        "Pagkosmia-Logotechnia-App-READER",
+        "HELLENIKA-UI-ADOPTION",
+        "Pagkosmia-Logotechnia-App-UI-ADOPTION"
+      ],
+      "state": "partial-source",
+      "remaining": "20 existing reader requirements all partial; preserve exact 0.6.1 production pin until approved candidate.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-LIB-03",
+      "app": "HELLENIKA + PGK",
+      "requirement": "Book-series consistent covers/backcovers, recurring character consistency, same author bust where required, two-paragraph synopses, five illustrations per book after covers; Herodotus and active authors, actual assets in repos.",
+      "workstreams": [
+        "HELLENIKA-BRANDING",
+        "Pagkosmia-Logotechnia-App-EDITORIAL"
+      ],
+      "state": "asset-audit-pending",
+      "remaining": "Inventory actual cover/backcover/illustration bytes against every active work; do not duplicate already approved assets.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-LIB-04",
+      "app": "HELLENIKA",
+      "requirement": "Translation and translation-specific philological review remain in separate lane; reader-side integration of pinned outputs only.",
+      "workstreams": [
+        "HELLENIKA-CORPUS"
+      ],
+      "state": "delegated",
+      "remaining": "No translation writes from this lane; maintain corpus admission and coverage separately.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-LIB-05",
+      "app": "Pagkosmia-Logotechnia-App",
+      "requirement": "Recover authentic R260/R376 private corpus, permitted text only; editorial review and large batches per actual distinct sections; no artificial coverage or silent copyright substitution.",
+      "workstreams": [
+        "Pagkosmia-Logotechnia-App-CORPUS",
+        "Pagkosmia-Logotechnia-App-EDITORIAL"
+      ],
+      "state": "recovery-blocked",
+      "remaining": "R260 original 322.82MB and wpf-index extraction not verified; private PGK read-only recovery; verify originals and rights before promotion.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-WEB-01",
+      "app": "gs-applabs",
+      "requirement": "Pecofence-style per-feature pages, explanations/videos/images, light/dark, under-development labels; /crawler and /chronikologio; extend to approved apps except EnterSoftOne site listing until authorized.",
+      "workstreams": [
+        "gs-applabs-D01"
+      ],
+      "state": "partial-source-reported",
+      "remaining": "109 groups, 51 real screenshot-backed per handoff; 58 screenshot and real video gaps; no deployment or release approval.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-SO-01",
+      "app": "EnterSoftOne",
+      "requirement": "Scheduled importer .NET 11 WPF OPSIS.UI, SoftOne price update with insert-new always off, scheduling, mapping, logs, bilingual GUI, OCR where needed, installer and 15s FHD30 animated v60 intro with approved name/logo/slogan.",
+      "workstreams": [
+        "GOV-AUDIT",
+        "GOV-DISTRIBUTION"
+      ],
+      "state": "repository-unlocated",
+      "remaining": "Locate exact repository and original intro bytes. Website listing remains excluded, not development scope.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    },
+    {
+      "id": "CONV-MD-01",
+      "app": "MotionDesk Studio",
+      "requirement": "Recover original source/project and approved requirements before implementation; do not invent repository or completion.",
+      "workstreams": [
+        "GOV-AUDIT"
+      ],
+      "state": "repository-unlocated",
+      "remaining": "Repository not located in central inventory.",
+      "evidence": [],
+      "source": "Recovered user conversation instructions and existing R4.1 handoffs; no verbatim transcript completeness claimed",
+      "codeComplete": null,
+      "visualComplete": null,
+      "certified": false
+    }
+  ],
+  "remainingEstimate": 24,
+  "estimateStatus": "unchanged provisional; revise only after expanded residual inventory",
+  "fullCoverageVerified": false,
+  "sourceComplete": false
+}
