@@ -846,6 +846,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-30-33.md"
+        },
+        "opsisGiga34_36": {
+          "commits": [
+            "2743c2a580840910a91604c7373bfc8b38c542cf",
+            "115e6a2efa25122221e3e664484c53b365d41b38",
+            "bd9d3e2f2aeba4723a3a9d13ddbb8d015828a1f6"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "fc7ae2f736f9cfa9f591018a204a9fa8146177b7",
+          "scope": "PASS34: explicit native Windows IFileOperation single-file Recycle Bin requests on fixed volumes and cross-volume single-file moves, STA/owner dialog, undo and recycling flags, cancellation/result readback, no automatic permanent delete fallback; native Windows may offer permanent deletion or collision choices, user is told to cancel these. Folder recycling and cross-volume folder moves remain delegated to Explorer. PASS35: common own-window DWM composition/backdrop readback/frame-extension helper, real Acrylic/Mica/Solid comparison with adjustable DPI-scaled extent, fallback; retains parallel commit fc7ae2f accessibility and DPI/contrast changes, merged overlapping EraChromeWindow and sample rather than overwriting whole files. The actual glass reserve may still be opaque, and no original compositor/refraction or desktop hover Peek is implemented. PASS36: explicit Ctrl+V/local single-item clipboard copy including bounded folder copy, no cut semantics or overwrite, era paste icon; multi-item and unsupported paths delegated to native Explorer. No builds, tests, real filesystem operations, provider calls, or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
         }
       }
     },
@@ -983,6 +997,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-30-33.md"
+        },
+        "opsisGiga34_36": {
+          "commits": [
+            "2743c2a580840910a91604c7373bfc8b38c542cf",
+            "115e6a2efa25122221e3e664484c53b365d41b38",
+            "bd9d3e2f2aeba4723a3a9d13ddbb8d015828a1f6"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "fc7ae2f736f9cfa9f591018a204a9fa8146177b7",
+          "scope": "PASS34: explicit native Windows IFileOperation single-file Recycle Bin requests on fixed volumes and cross-volume single-file moves, STA/owner dialog, undo and recycling flags, cancellation/result readback, no automatic permanent delete fallback; native Windows may offer permanent deletion or collision choices, user is told to cancel these. Folder recycling and cross-volume folder moves remain delegated to Explorer. PASS35: common own-window DWM composition/backdrop readback/frame-extension helper, real Acrylic/Mica/Solid comparison with adjustable DPI-scaled extent, fallback; retains parallel commit fc7ae2f accessibility and DPI/contrast changes, merged overlapping EraChromeWindow and sample rather than overwriting whole files. The actual glass reserve may still be opaque, and no original compositor/refraction or desktop hover Peek is implemented. PASS36: explicit Ctrl+V/local single-item clipboard copy including bounded folder copy, no cut semantics or overwrite, era paste icon; multi-item and unsupported paths delegated to native Explorer. No builds, tests, real filesystem operations, provider calls, or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
         }
       }
     },
@@ -1076,6 +1104,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-30-33.md"
+        },
+        "opsisGiga34_36": {
+          "commits": [
+            "2743c2a580840910a91604c7373bfc8b38c542cf",
+            "115e6a2efa25122221e3e664484c53b365d41b38",
+            "bd9d3e2f2aeba4723a3a9d13ddbb8d015828a1f6"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "fc7ae2f736f9cfa9f591018a204a9fa8146177b7",
+          "scope": "PASS34: explicit native Windows IFileOperation single-file Recycle Bin requests on fixed volumes and cross-volume single-file moves, STA/owner dialog, undo and recycling flags, cancellation/result readback, no automatic permanent delete fallback; native Windows may offer permanent deletion or collision choices, user is told to cancel these. Folder recycling and cross-volume folder moves remain delegated to Explorer. PASS35: common own-window DWM composition/backdrop readback/frame-extension helper, real Acrylic/Mica/Solid comparison with adjustable DPI-scaled extent, fallback; retains parallel commit fc7ae2f accessibility and DPI/contrast changes, merged overlapping EraChromeWindow and sample rather than overwriting whole files. The actual glass reserve may still be opaque, and no original compositor/refraction or desktop hover Peek is implemented. PASS36: explicit Ctrl+V/local single-item clipboard copy including bounded folder copy, no cut semantics or overwrite, era paste icon; multi-item and unsupported paths delegated to native Explorer. No builds, tests, real filesystem operations, provider calls, or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
         }
       }
     },
@@ -3212,6 +3254,20 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-30-33.md"
+        },
+        "opsisGiga34_36": {
+          "commits": [
+            "2743c2a580840910a91604c7373bfc8b38c542cf",
+            "115e6a2efa25122221e3e664484c53b365d41b38",
+            "bd9d3e2f2aeba4723a3a9d13ddbb8d015828a1f6"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "parallelCommit": "fc7ae2f736f9cfa9f591018a204a9fa8146177b7",
+          "scope": "PASS34: explicit native Windows IFileOperation single-file Recycle Bin requests on fixed volumes and cross-volume single-file moves, STA/owner dialog, undo and recycling flags, cancellation/result readback, no automatic permanent delete fallback; native Windows may offer permanent deletion or collision choices, user is told to cancel these. Folder recycling and cross-volume folder moves remain delegated to Explorer. PASS35: common own-window DWM composition/backdrop readback/frame-extension helper, real Acrylic/Mica/Solid comparison with adjustable DPI-scaled extent, fallback; retains parallel commit fc7ae2f accessibility and DPI/contrast changes, merged overlapping EraChromeWindow and sample rather than overwriting whole files. The actual glass reserve may still be opaque, and no original compositor/refraction or desktop hover Peek is implemented. PASS36: explicit Ctrl+V/local single-item clipboard copy including bounded folder copy, no cut semantics or overwrite, era paste icon; multi-item and unsupported paths delegated to native Explorer. No builds, tests, real filesystem operations, provider calls, or certification.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-34-36.md"
         }
       }
     },
