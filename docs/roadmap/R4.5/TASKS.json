@@ -7,9 +7,10 @@
     "requiresR41FullClosure": true,
     "requiresR41Acceptance": true,
     "requiresExplicitOwnerApproval": true,
-    "requiresFinalBaselineDeltaAudit": true
+    "requiresFinalBaselineDeltaAudit": true,
+    "requiresFeasibilityAndFreeSourceGate": true
   },
-  "count": 50,
+  "count": 55,
   "tasks": [
     {
       "id": "R45-UI-01",
@@ -22,7 +23,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -36,21 +38,23 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
       "id": "R45-UI-03",
       "repository": "gs-applabs/Opsis.UI-public",
-      "priority": "P2",
+      "priority": "P1",
       "title": "Cinematic Director",
-      "scope": "Πάνω στον πιστοποιημένο R4.1 engine: scene timeline, camera paths, keyframes, seed, weather/time tracks και export recipe.",
-      "acceptance": "Αναπαραγωγή ίδιου seed/recipe, ελεγχόμενη χρονική συνέχεια και export χωρίς απώλεια ρυθμίσεων.",
+      "scope": "Production Cinematic Director: υπάρχων engine, deterministic timeline, πραγματικές 3D/2.5D σκηνές και batch render μέσω υπάρχοντος renderer ή Blender CLI/FFmpeg ως εξωτερικά εργαλεία παραγωγής, όχι δεύτερος runtime. Ελεύθερα/πρωτότυπα assets, σταθερή κάμερα/καιρός/φωτισμός, offline reproducible scene recipes.",
+      "acceptance": "Πραγματικό end-to-end rendered video και source pack, frame count/PTS/resolution μέσω ffprobe, visual temporal and loop review, no fake motion or upscaled native label, tested OPSIS playback, CPU/GPU/power budget, no mandatory subscription. Full UHD60/30–60s target subject to actual R4.1 contract and hardware; lower tiers explicitly labeled, not substitute for required target.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -64,7 +68,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -78,7 +83,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -92,21 +98,24 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
       "id": "R45-OPS-03",
       "repository": "gs-applabs/Opsis",
-      "priority": "P2",
+      "priority": "P1",
       "title": "Living Worlds gallery",
-      "scope": "Νέα πλήρως πρωτότυπα θεματικά worlds: ελληνικά τοπία, διεθνείς πόλεις, ωκεανοί, αστρονομία, fantasy και retro-futurism, με προαιρετικά scene packs.",
-      "acceptance": "Πιλοτικά 24 σκηνές με provenance, μοναδικότητα, 2K/4K όπου επαληθευτεί, budget και fallback.",
+      "scope": "Living Worlds — 24 πλήρεις πρωτότυπες τελικές σκηνές, 4 ανά 6 θεματικές συλλογές. Δημιουργία static UHD και πραγματικής animation, όχι web εικόνες/μακέτες. Original/free assets with recorded license; GPU/CPU render route and offline delivery using existing gallery.",
+      "acceptance": "24/24 admitted gallery entries only after native 3840×2160 static, playable 30–60s FHD60 and UHD60 when required by admitted baseline, preview, fallback, recipe/source and manifest SHA256. ffprobe verifies frames/PTS; visual inspection verifies actual distinct motion, continuity, seams, no watermarks, no duplicated assets. Real install/playback/resource evidence, no placeholder. If GPU unavailable, mark blocked; do not claim final product. Lower quality tiers are optional and labeled.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-UI-03"
       ]
     },
     {
@@ -120,7 +129,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -134,7 +144,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -148,7 +159,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -162,7 +174,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -176,7 +189,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -190,7 +204,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -204,7 +219,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -218,7 +234,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -232,7 +249,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -246,7 +264,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -260,7 +279,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -274,7 +294,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -288,7 +309,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -302,7 +324,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -316,7 +339,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -330,7 +354,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -344,7 +369,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -358,7 +384,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -372,7 +399,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -386,7 +414,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -400,7 +429,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -414,7 +444,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -428,7 +459,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -442,7 +474,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -456,7 +489,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -464,111 +498,127 @@
       "repository": "gs-applabs/HELLENIKA",
       "priority": "P1",
       "title": "Philology laboratory",
-      "scope": "Διακριτή επιστημονική βαθμίδα: token-level alignment, μορφολογική ανάλυση, συντακτικά σχόλια και εναλλακτικές ερμηνείες σε επιλεγμένα χωρία.",
-      "acceptance": "Κάθε σχόλιο συνδέεται με stable passage και έκδοση· αβεβαιότητα δηλώνεται, χωρίς αλλαγή πιστοποιημένου κειμένου.",
+      "scope": "Φιλολογικό εργαστήριο ως εργαλείο παραγωγής, όχι μόνο reader: alignment, ονοματολογία, μορφολογία και συντακτικά βοηθήματα με evidence, terminology memory, context packs, compare-and-edit πάνω στον πρωτότυπο αρχαίο λόγο.",
+      "acceptance": "Δείγμα διαφορετικών ειδών (πεζός, ποίηση, τεχνικός λόγος), 100% passage IDs, source hashes and review ledger; no fabricated morphology or skipped lines; reviewer decisions traceable.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-02"
       ]
     },
     {
       "id": "R45-HEL-02",
       "repository": "gs-applabs/HELLENIKA",
-      "priority": "P1",
+      "priority": "P2",
       "title": "Critical witness comparison",
-      "scope": "Προαιρετική προβολή νόμιμων παραλλαγών/μαρτύρων, provenance, apparatus και editor notes.",
-      "acceptance": "Διαχωρισμός manuscript/edition/interpretation· καμία επινοημένη παραλλαγή, review required.",
+      "scope": "Νόμιμες παράλληλες μαρτυρίες για δύσκολα χωρία και δεύτερο πέρασμα επιμέλειας, όχι νέα κριτική έκδοση χωρίς πλήρη και προσπελάσιμα δεδομένα. Προτεραιότητα στην παραγωγή μετάφρασης.",
+      "acceptance": "Πηγές pinned και προσπελάσιμες offline, σαφής διάκριση έκδοσης/παραλλαγής/ερμηνείας, no invented variants, no paid corpus dependency. Reader extras after translation targets.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-03"
       ]
     },
     {
       "id": "R45-HEL-03",
       "repository": "gs-applabs/HELLENIKA",
-      "priority": "P2",
+      "priority": "P1",
       "title": "New complete corpora",
-      "scope": "Μετά τη σύγκριση καταλόγου R4.1, νέοι πλήρεις κύκλοι: λυρικοί, ρήτορες, επιστήμη/ιατρική, γεωγραφία, ύστερη γραμματεία όπου λείπουν.",
-      "acceptance": "Πιλοτικά 5 έργα ή πλήρεις αυτοτελείς ενότητες εγκεκριμένου scope, πρωτότυπο/μετάφραση/επιμέλεια/τέχνη/δικαιώματα.",
+      "scope": "Πληρότητα μεταφρασμένου corpus: πρώτα ολοκλήρωση όλων των υποχρεώσεων R4.1 μέσα στο R4.1, κατόπιν πλήρης απογραφή και κάλυψη νέου εγκεκριμένου corpus αρχαίας ελληνικής γραμματείας από Perseus/First1KGreek και επαληθευμένες ανοικτές εκδόσεις. Όχι όριο 5 έργων ή αποσπασματική επιλογή. Πλήρη έργα/βιβλία ανά συγγραφέα, αρχαίο κείμενο→νέα ελληνικά.",
+      "acceptance": "100% of approved and accessible canonical passage inventory per admitted work; source alignment, faithful translation, philological review, per-book complete export, covers/back covers and illustrations per approved spec. Missing/fragmentary witnesses explicitly listed, never counted complete; source limits distinguish surviving fragments from omissions.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-04"
       ]
     },
     {
       "id": "R45-HEL-04",
       "repository": "gs-applabs/HELLENIKA",
-      "priority": "P2",
+      "priority": "P3",
       "title": "Ancient Greek learning paths",
-      "scope": "Διαβαθμισμένες αναγνωστικές διαδρομές, γραμματικές ασκήσεις, flashcards και εκφωνήσεις με δηλωμένη προφορά.",
-      "acceptance": "Πιλοτικά 10 lessons, επαληθευμένες απαντήσεις, σύνδεση πραγματικών χωρίων και offline mode.",
+      "scope": "Εκπαιδευτικές διαδρομές και ασκήσεις μόνο μετά τις εγκεκριμένες προτεραιότητες μετάφρασης και επιμέλειας, με ουσιαστικό ελεύθερο corpus.",
+      "acceptance": "Πλήρης αυτοτελής κύκλος τουλάχιστον 10 μαθημάτων εφόσον υπάρχει επαρκής πηγή, verified answers, citations, accessible offline mode. Otherwise defer.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-HEL-03"
       ]
     },
     {
       "id": "R45-PGK-01",
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-      "priority": "P1",
+      "priority": "P3",
       "title": "Comparative literature studio",
-      "scope": "Σύγκριση μοτίβων, χαρακτήρων, θεμάτων και διακειμενικών αναφορών ανά έργο/κίνημα.",
-      "acceptance": "Κάθε σύνδεση έχει πραγματικό απόσπασμα, stable citation και editorial rationale.",
+      "scope": "Συγκριτική λογοτεχνία μόνο μετά την παραγωγή πλήρων νέων συλλογών και εφόσον τα κείμενα/συσχετίσεις επαρκούν.",
+      "acceptance": "Πραγματικές παραπομπές, πλήρης θεματική κάλυψη ορισμένου κύκλου, no fabricated links; defer rather than a small demo.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-PGK-03"
       ]
     },
     {
       "id": "R45-PGK-02",
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-      "priority": "P1",
+      "priority": "P2",
       "title": "Reader editions",
-      "scope": "Επιπλέον annotated/student editions, character maps, chapter guides και ιστορικό πλαίσιο χωριστά από τη μετάφραση.",
-      "acceptance": "Δεν μεταβάλλεται το canonical text· spoilers opt-in, attribution και evidence ανά note.",
+      "scope": "Σχολιασμένες εκδόσεις και ιστορικό πλαίσιο μόνο μετά την πλήρη έκδοση έργων της επιλεγμένης συλλογής.",
+      "acceptance": "Ξεχωριστή βαθμίδα σχολιασμού, no canonical alteration, source/rights evidence per note, spoilers opt-in.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-PGK-03"
       ]
     },
     {
       "id": "R45-PGK-03",
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-      "priority": "P2",
-      "title": "New world collections",
-      "scope": "Νέοι κύκλοι μη καλυμμένων έργων: λογοτεχνία Ανατολικής Ασίας, Λατινικής Αμερικής, Κεντρικής/Ανατολικής Ευρώπης και πρώιμη επιστημονική φαντασία.",
-      "acceptance": "Πιλοτικά 8 ολοκληρωμένα έργα, μόνο αφού επιβεβαιωθούν original/translation/art rights ανά δικαιοδοσία· όχι αποσπάσματα ως πλήρη έργα.",
+      "priority": "P1",
+      "title": "Complete famous public-domain author collections",
+      "scope": "Νέες πλήρεις σειρές διάσημων συγγραφέων, όχι μεμονωμένα τυχαία έργα. Προτεραιότητα σε ολοκληρωμένους κύκλους Zola/Rougon-Macquart, Doyle/Holmes, Austen/6 novels, Dumas/Musketeers, Balzac/Comédie humaine, Verne/Voyages extraordinaires, Dickens/novels, Twain/Tom Sawyer-Huck Finn, με επιπλέον συγγραφείς μόνο μετά verified catalogue and delta audit. Εξαίρεση ήδη καλυμμένων τίτλων· συμπλήρωση ελλιπών σειρών όπου εφικτό. Original-language public-domain text preferred; new Greek translation, not modern copyrighted translations.",
+      "acceptance": "100% of independently defined collection membership, originals lawfully redistributable in intended jurisdictions, full source editions acquired offline and hashed before starting. All works translated and philologically reviewed, cover/back cover/illustrations and A5/reader integration. No cap of 8 titles; no paid API or licensed modern translation; no collection labelled complete until every approved title accepted. Source gaps block collection, not silently shrink it.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-04"
       ]
     },
     {
       "id": "R45-PGK-04",
       "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
-      "priority": "P2",
+      "priority": "P3",
       "title": "Reading clubs & accessible editions",
-      "scope": "Τοπικά reading plans, discussion packs, export σημειώσεων και accessible EPUB όπου δεν υπάρχει ήδη· no mandatory cloud.",
-      "acceptance": "Πιλοτικά 10 packs, bookmarks/notes round-trip, valid EPUB accessibility checks, licensed content only.",
+      "scope": "Reading clubs and accessible editions only after complete author collections, full coherent reading packs and free source rights.",
+      "acceptance": "At least 10 useful complete packs or defer; valid accessible EPUB where supported; no mandatory cloud.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-PGK-03"
       ]
     },
     {
@@ -582,7 +632,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -596,7 +647,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -610,7 +662,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -624,7 +677,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -638,7 +692,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -652,7 +707,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -666,7 +722,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -674,8 +731,8 @@
       "repository": "gs-applabs/gs-applabs",
       "priority": "P0",
       "title": "R4.5 activation & delta audit",
-      "scope": "Μετά το R4.1 closure, απογραφή exact trees, semantic diff ανά task, μέτρηση baselines, απόρριψη επικαλύψεων.",
-      "acceptance": "Υπογεγραμμένη απόφαση owner, R4.1 certified/approved gate, unique IDs και source evidence πριν από οποιαδήποτε υλοποίηση.",
+      "scope": "Μετά το πλήρες R4.1 closure, exact-tree delta audit, baseline, feasibility/free-source gate για κάθε πακέτο. Καμία μετάθεση εκκρεμότητας R4.1 στο R4.5.",
+      "acceptance": "Ρητή έγκριση owner, R4.1 πλήρως αποδεκτό, πραγματικά προσπελάσιμη πηγή/άδεια/όγκος, end-to-end μικρό δοκιμαστικό παραγωγής με εργαλεία χωρίς υποχρεωτική πληρωμή, διαθέσιμο execution hardware, κόστος/χρόνος και πλήρης κατάλογος παραδοτέων. Όσα δεν περνούν αποκλείονται ή ανασχεδιάζονται πριν από ανάπτυξη.",
       "state": "draft_blocked_by_R4_1",
       "implemented": false,
       "certified": false,
@@ -692,7 +749,8 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
-        "R45-GOV-01"
+        "R45-GOV-01",
+        "R45-GOV-04"
       ]
     },
     {
@@ -706,8 +764,95 @@
       "implemented": false,
       "certified": false,
       "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04"
+      ]
+    },
+    {
+      "id": "R45-GOV-04",
+      "repository": "gs-applabs/gs-applabs",
+      "priority": "P0",
+      "title": "Free-source & feasibility admission",
+      "scope": "Mandatory gate for every task: source availability/rights, full coverage, actual toolchain/hardware, realistic execution and delivery path, no mandatory paid API/subscription. If free alternative is insufficient, defer rather than deliver a thin sample.",
+      "acceptance": "Source manifest pinned, license terms and derivative/redistribution conditions, offline cache or lawful provider plan, quantified coverage, real end-to-end pilot plus cost/resource budget; no mock result as final.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
         "R45-GOV-01"
       ]
+    },
+    {
+      "id": "R45-LIT-01",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P1",
+      "title": "Shared corpus acquisition and exact-byte cache",
+      "scope": "Common contract reused by both reader apps, adapt existing importer/overlays rather than fork: catalog, TEI/CTS or edition/paragraph identifiers, original raw and normalized hash, acquisition checkpoint, dedup and source mirrors. Gutenberg bulk via official mirror/catalog; no repeated R260 recovery; no private data publication.",
+      "acceptance": "Complete source manifest for a representative whole work in each app, repeatable offline acquisition/replay, no missing/duplicate IDs, source licensing per edition, exact R260 preservation where applicable; consumers proven, no new independent corpus owner.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04"
+      ]
+    },
+    {
+      "id": "R45-LIT-02",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P1",
+      "title": "Translation production accelerator",
+      "scope": "One reusable packet schema and editorial tools adopted by both libraries: context windows across chapter boundaries, character/name/term registry, accepted translation memory exact and fuzzy suggestions only, parallel non-overlapping work leases, immutable source hashes, resume/checkpoints, atomic merge to existing canonical data. Ancient Greek directly to modern Greek; PGK original language directly to Greek.",
+      "acceptance": "Benchmark at least 3 representative works per library on approved baseline; accepted source words/hour and cost per 1000 accepted words, not generated tokens. Proposed 2x throughput target with no quality regression; verify no skipped lines, no conflicting writes, no unauthorized reuse. No paid dependency; local tools for preprocessing/validation, existing user-authorized ChatGPT sessions for translation, optional models only if license/resources proven.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-01"
+      ]
+    },
+    {
+      "id": "R45-LIT-03",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "priority": "P1",
+      "title": "Philological quality pipeline and targeted re-review",
+      "scope": "Shared review protocol consumed by both libraries: structural validators 100% of passages, source-vs-translation semantic review 100% per accepted book, names/numbers/negation/references/omissions checks, risk-prioritized second review, versioned reviewer decisions and audit. AI assistance not independent human certification.",
+      "acceptance": "Blind stratified comparison with previous accepted baseline; no critical omissions/inversions, 100% required sections source-aligned, unresolved critical issues block work. Measure accepted reviewed words/hour and error rates; distinguish automated checks, ChatGPT philological review and any external/human review, no false certification. No sampling substitutes for full primary editorial review.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-02"
+      ]
+    },
+    {
+      "id": "R45-LIT-04",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "priority": "P1",
+      "title": "Complete collection publishing factory",
+      "scope": "Reusable production pipeline with book manifest, chapter structure, approved translation, covers/back covers, recurring character visual bible, illustrations, reader ingestion, offline packages, exports and checksums; both apps reuse approved contract and existing reader tooling.",
+      "acceptance": "Whole collection delivery with per-book proof, no drafts exposed as complete; source and image rights verified, real reader/export/installer checks, rollback and incremental content bundles.",
+      "state": "draft_blocked_by_R4_1",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-03"
+      ]
     }
-  ]
+  ],
+  "planningUpdate": "2026-12-17 owner direction: final artifacts, free substantial sources, translation-first and whole famous public-domain collections",
+  "policy": {
+    "noMandatoryPaidDependencies": true,
+    "noThinContent": true,
+    "completeWorkNotSample": true,
+    "existingR41ObligationsRemainR41": true,
+    "editorialPriority": "translation and full philological review before ancillary reader features",
+    "sourcePlan": "PRODUCTION-AND-SOURCES.md"
+  }
 }
