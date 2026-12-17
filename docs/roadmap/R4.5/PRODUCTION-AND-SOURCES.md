@@ -19,7 +19,7 @@ Per scene: native 3840×2160 static PNG/WebP, real 30–60s 60fps FHD video and 
 | https://www.gutenberg.org/policy/robot_access.html | Offline catalogue, lawful mirror acquisition | Bulk via official mirrors/catalogue, not automated main-site scraping |
 | https://www.gutenberg.org/policy/license.html | Gutenberg text and trademark terms | Check item-level license; no assumption of global public domain |
 | https://standardebooks.org/ | Clean English source editions and witnesses | US public domain scope; use individual free downloads/repositories; no reliance on restricted bulk services |
-| https://standardebooks.org/collections-policy | Collection definitions | US status not global rights |
+| https://standardebooks.org/contribute/collections-policy | Collection definitions | US status not global rights |
 | https://fr.wikisource.org/wiki/Auteur:%C3%89mile_Zola | French original editions | Check proofread/validated state and edition rights; validate chapter completeness |
 | https://fr.wikisource.org/wiki/Les_Rougon-Macquart/Liseuse | Zola cycle indexed by 20 novels | Candidate source list; acquire all bytes and review completeness before admission |
 | https://en.wikisource.org/wiki/Sherlock_Holmes | Canon bibliography and source candidates | 4 novels/56 stories; verify individual full texts and rights |
