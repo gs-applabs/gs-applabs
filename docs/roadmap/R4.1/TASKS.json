@@ -816,6 +816,21 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
+        },
+        "epifaneiaGiga25_29": {
+          "commits": [
+            "91531da980742d5fd9347181f7ab4f464643c07c",
+            "abd239a6222a63626cbf26d2745b5006c789c505",
+            "e2a002853ee036738bb116edcf2ca9ff7d5dedff",
+            "a6f1918e6f0ae6e3d32ac34e6a9e7f71076b7121",
+            "cd6fb0246461b9c337c75e8eef3d8eaa692fca93"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS25: EPIFANEIA own-window DWM top frame extension requests, composition/DPI refresh and opaque fallback; opt-in Show Desktop button across OPSIS taskbars and explicit Shell.Application.ToggleDesktop action, not hover Peek. PASS26: bounded local Explorer single-item create folder, rename, copy, same-volume move commands with no overwrite, stale metadata checks and reparse-path rejection; native Explorer remains owner for deletion, recursive copies, cross-volume moves and execution. PASS27: existing signed Windhawk CLI adapter reads actual/default scalar maps through bounded official get/defaults, read-only comparison and re-read for consistency; no arbitrary typed write or conditional setting editor. Copy staging uses OS File.Copy instead of byte-only copy; filesystem-dependent metadata and error cleanup require physical validation. PASS28: explicit dependency review, preflight blockers, and live Explorer Follow profile respecting explicit window selections, Windows 11 art. PASS29: material lease cleanup retry, retain watcher when cleanup outstanding, diagnostics, secondary backdrop ownership/readback guard and minor UI guards. No compilation, test execution, external provider execution or criterion promotion.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-25-29.md"
         }
       }
     },
@@ -923,6 +938,21 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
+        },
+        "epifaneiaGiga25_29": {
+          "commits": [
+            "91531da980742d5fd9347181f7ab4f464643c07c",
+            "abd239a6222a63626cbf26d2745b5006c789c505",
+            "e2a002853ee036738bb116edcf2ca9ff7d5dedff",
+            "a6f1918e6f0ae6e3d32ac34e6a9e7f71076b7121",
+            "cd6fb0246461b9c337c75e8eef3d8eaa692fca93"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS25: EPIFANEIA own-window DWM top frame extension requests, composition/DPI refresh and opaque fallback; opt-in Show Desktop button across OPSIS taskbars and explicit Shell.Application.ToggleDesktop action, not hover Peek. PASS26: bounded local Explorer single-item create folder, rename, copy, same-volume move commands with no overwrite, stale metadata checks and reparse-path rejection; native Explorer remains owner for deletion, recursive copies, cross-volume moves and execution. PASS27: existing signed Windhawk CLI adapter reads actual/default scalar maps through bounded official get/defaults, read-only comparison and re-read for consistency; no arbitrary typed write or conditional setting editor. Copy staging uses OS File.Copy instead of byte-only copy; filesystem-dependent metadata and error cleanup require physical validation. PASS28: explicit dependency review, preflight blockers, and live Explorer Follow profile respecting explicit window selections, Windows 11 art. PASS29: material lease cleanup retry, retain watcher when cleanup outstanding, diagnostics, secondary backdrop ownership/readback guard and minor UI guards. No compilation, test execution, external provider execution or criterion promotion.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-25-29.md"
         }
       }
     },
@@ -986,6 +1016,21 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
+        },
+        "epifaneiaGiga25_29": {
+          "commits": [
+            "91531da980742d5fd9347181f7ab4f464643c07c",
+            "abd239a6222a63626cbf26d2745b5006c789c505",
+            "e2a002853ee036738bb116edcf2ca9ff7d5dedff",
+            "a6f1918e6f0ae6e3d32ac34e6a9e7f71076b7121",
+            "cd6fb0246461b9c337c75e8eef3d8eaa692fca93"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS25: EPIFANEIA own-window DWM top frame extension requests, composition/DPI refresh and opaque fallback; opt-in Show Desktop button across OPSIS taskbars and explicit Shell.Application.ToggleDesktop action, not hover Peek. PASS26: bounded local Explorer single-item create folder, rename, copy, same-volume move commands with no overwrite, stale metadata checks and reparse-path rejection; native Explorer remains owner for deletion, recursive copies, cross-volume moves and execution. PASS27: existing signed Windhawk CLI adapter reads actual/default scalar maps through bounded official get/defaults, read-only comparison and re-read for consistency; no arbitrary typed write or conditional setting editor. Copy staging uses OS File.Copy instead of byte-only copy; filesystem-dependent metadata and error cleanup require physical validation. PASS28: explicit dependency review, preflight blockers, and live Explorer Follow profile respecting explicit window selections, Windows 11 art. PASS29: material lease cleanup retry, retain watcher when cleanup outstanding, diagnostics, secondary backdrop ownership/readback guard and minor UI guards. No compilation, test execution, external provider execution or criterion promotion.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-25-29.md"
         }
       }
     },
@@ -3092,6 +3137,21 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-21-24.md"
+        },
+        "epifaneiaGiga25_29": {
+          "commits": [
+            "91531da980742d5fd9347181f7ab4f464643c07c",
+            "abd239a6222a63626cbf26d2745b5006c789c505",
+            "e2a002853ee036738bb116edcf2ca9ff7d5dedff",
+            "a6f1918e6f0ae6e3d32ac34e6a9e7f71076b7121",
+            "cd6fb0246461b9c337c75e8eef3d8eaa692fca93"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS25: EPIFANEIA own-window DWM top frame extension requests, composition/DPI refresh and opaque fallback; opt-in Show Desktop button across OPSIS taskbars and explicit Shell.Application.ToggleDesktop action, not hover Peek. PASS26: bounded local Explorer single-item create folder, rename, copy, same-volume move commands with no overwrite, stale metadata checks and reparse-path rejection; native Explorer remains owner for deletion, recursive copies, cross-volume moves and execution. PASS27: existing signed Windhawk CLI adapter reads actual/default scalar maps through bounded official get/defaults, read-only comparison and re-read for consistency; no arbitrary typed write or conditional setting editor. Copy staging uses OS File.Copy instead of byte-only copy; filesystem-dependent metadata and error cleanup require physical validation. PASS28: explicit dependency review, preflight blockers, and live Explorer Follow profile respecting explicit window selections, Windows 11 art. PASS29: material lease cleanup retry, retain watcher when cleanup outstanding, diagnostics, secondary backdrop ownership/readback guard and minor UI guards. No compilation, test execution, external provider execution or criterion promotion.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-25-29.md"
         }
       }
     },
