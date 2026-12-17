@@ -150,3 +150,6 @@ After R4.1 acceptance: GOV-01/GOV-04 and LNX-01/LNX-14 baseline & feasibility; L
 - https://docs.flathub.org/docs/for-app-authors/runtimes
 
 No claim that any framework by itself covers all Linux systems; verify exact versions, licenses and dependencies at activation. Unlocated SoftOne/MotionDesk and any distinct Ancient Greek Literature repository remain explicit discovery blockers.
+
+## Native capability coexistence amendment (2026-12-17)
+The [common native OS owner contract](NATIVE-OS-COEXISTENCE.md) applies equally to Linux. Prefer verified desktop/compositor-native capability or explicit GS alternative, never simultaneous conflicting owners. Native package manager, audio stack, portals and desktop session remain authoritative where applicable. Disjoint ownership must be proven, not assumed; Wayland fallback is documented and safe. Respect current user preference and third-party components; no forced takeover. Actual distro/desktop tests, crash recovery and matched resource budgets mandatory. No change to 65-package count or inactive status.
