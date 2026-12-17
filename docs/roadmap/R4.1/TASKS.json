@@ -15348,5 +15348,63 @@
     },
     "newCertificationCredit": 0,
     "testsExecuted": 0
+  },
+  "mergeUltraPass01": {
+    "id": "R41-MERGE-ULTRA-01",
+    "date": "2026-12-17",
+    "status": "partial; reader preview ancestry integrated, remaining editorial and certification branches",
+    "branch": "integration/r41-reader-main-reconciled",
+    "readers": [
+      {
+        "repo": "HELLENIKA",
+        "head": "359152df2fa34cb97f6e6fb3dfeb15c89bc27dc5",
+        "preview": "8027048044f2899c27770e24a25ae2d058682145",
+        "main": "ef1c400869706e813996603e6ef50515378cb7a9",
+        "mainMerge": "a3dd7621a0a069fb86dcf94c39b494ecebf2041b",
+        "previewMerge": "359152df2fa34cb97f6e6fb3dfeb15c89bc27dc5",
+        "artworkIdenticalPaths": 39,
+        "pr": 10,
+        "previewAhead": 0,
+        "remaining": [
+          "old WPF delivery gate",
+          "installer integrity QA, editorial and smoke timeout branches"
+        ]
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "head": "188cbad5744f66f6388da1cad2b9b07e93b04d46",
+        "main": "8541ee4cecb938439c35b988db708dacfb8fb24a",
+        "preview": "8c0181f875debce376592a601e8c71998c6f0ebe",
+        "previewMerge": "4a50d2ea56395c8bdc08915883371d8726ffbb4d",
+        "mainMerges": [
+          "7a6d4483103d838948160d81f4ab907286cde75d",
+          "188cbad5744f66f6388da1cad2b9b07e93b04d46"
+        ],
+        "sourceReconciliation": [
+          "a685bd9a7d46accaab093a1ceced9afb3f94032a",
+          "83a8c489174ca030445c787ac31176b5e2b20eca"
+        ],
+        "fullPublicCorpus": {
+          "head": "d0cf82caef66f7384bbe0b7aa48803c9005bcdee",
+          "changedDataPaths": 504,
+          "identicalDataPaths": 498,
+          "remainingEditorialVariants": 4,
+          "canonicalPlanAndTargetRetained": true,
+          "ancestryMerged": false
+        },
+        "remaining": [
+          "old WPF delivery gate",
+          "MP4 intro candidate pending exact approved visual choice",
+          "four Comtesse translation variants"
+        ],
+        "pr": 10,
+        "previewAhead": 0
+      }
+    ],
+    "mainPromoted": false,
+    "newCertificationCredit": 0,
+    "testsExecuted": 0,
+    "passClosed": false,
+    "plannedMergePasses": 6
   }
 }

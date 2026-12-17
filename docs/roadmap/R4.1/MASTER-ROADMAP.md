@@ -747,3 +747,9 @@ The owner supersedes all earlier remaining-pass estimates (including 24) with ex
 - Crawler: R4 nonvisual branch has 4 exact-identical, 7 clean and 20 overlapping paths against main. Existing main gateway, price/weather checkpoints, quote backoff and hotkeys are canonical; do not add a competing implementation. ReadLater missing-file guard retained. Remaining semantic and other branch reconciliation open.
 - Media Suite [draft PR #55](https://github.com/gs-applabs/OpsisMediaSuite/pull/55) remains unstable at readback; residual Flyout and exact acceptance open. Chronikologio [draft PR #42](https://github.com/gs-applabs/san-shmera/pull/42) has zero review approvals; main unchanged by this pass.
 - Current full-scope source/certification percentages remain unmeasured; historical active criterion baseline 125/303 evidenced, 112/303 verified unchanged.
+
+## ULTRA GIGA MERGE PASS 01 — reader integration
+
+- HELLENIKA [359152d](https://github.com/gs-applabs/HELLENIKA/commit/359152df2fa34cb97f6e6fb3dfeb15c89bc27dc5): current main, preview source ancestry and 39 byte-identical artwork paths joined; no preview commits ahead. Remaining older WPF and QA lanes held for exact acceptance.
+- PGK [188cbad](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/188cbad5744f66f6388da1cad2b9b07e93b04d46): main and preview ancestry joined; profile fail-closed and exact archive recovery from full-public-corpus reconciled, 498/504 changed data paths byte-identical. Four Comtesse row variants held; canonical current plan/target retained; historical branch not falsely marked merged. MP4 and old WPF candidates held for approval and validation. Latest Hugo staging copied verbatim from main.
+- Both PR #10s draft; no production promotion, no new certification credit. PASS 01 partial, not 100%. Historical metrics unchanged.
