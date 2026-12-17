@@ -2,7 +2,7 @@
 
 Owner decision 2026-12-17: all branches must be reconciled, all parallel work scanned to avoid conflicts and repeated implementation. Applies to every ChatGPT/Claude/Codex lane, every application, source, visual and permitted editorial work. Source-first policy and no release without approval remain.
 
-## Preflight, before every pass
+## Preflight, before every pass (baseline procedure; superseded scan cadence below)
 
 1. Read latest MASTER-ROADMAP, TASKS, owner handoff and this protocol. Enumerate **all pages** of visible repository branches and open PRs, including forks' head SHA and target. Compare with preceding snapshot; inspect changed heads and relevant source. Missing access, truncated inventory, unrelated history or unpinned sources are blockers, not success.
 2. Select one agreed integration candidate per application/version, never assume default branch is the newest development source. Pin exact target and every contributing head. Compare common ancestors, complete tree/path changes and intended scope, including content already equivalent despite different commits. For GitHub compare caps use complete trees or local Git exact diff. A branch name or commit count is not evidence.
@@ -23,3 +23,7 @@ OPSIS.UI/Cinematic: UI nonvisual delta 7 paths including 5 overlaps, R134 diverg
 
 Run `python tools/roadmap/branch_preflight.py --repo gs-applabs/GearWin --clone PATH --target feature/gearwin-7.3-ux-quick-wins --path wpf/OptimizerWpf/Services/UpdateSelection.cs --output NEW-RECEIPT.json`.
 Requires Git and authenticated GitHub CLI, a full clone, and explicit intended paths. Fetches local tracking refs only; never pushes, checks out, merges, edits user files or creates remote branches. Reports per distinct head exact ancestor relation and changed paths intersecting intended scope, open PRs and snapshot drift. Exit 2 means review/blocker; no automatic conflict resolution or cross-session lock. Re-run before commit; use existing lease around local edits. New script not executed in this session.
+
+## Owner-directed single-lane cadence (2026-12-17)
+
+Use existing SYNC03 inventory as baseline; full paginated refresh at handover, after external writes/drift or scope changes and before final consolidation; otherwise targeted ref/PR/file lease checks on current candidate, contributing branches, shared dependencies and delegated translation output before edits and publication. If another writer appears, stop overlapping work and reconcile. No blind merge. Keyboard safety preflight remains mandatory; no distributed lock or claim other conversations stopped. One writable integration candidate per application/version, only this lane writes development. All branches receive explicit disposition; merge actual compatible unique changes with genuine ancestry, retain historical/release/CI-only branches as provenance and archived repositories read-only; private PGK recovery-only. No force or deletion. Final certification separate.

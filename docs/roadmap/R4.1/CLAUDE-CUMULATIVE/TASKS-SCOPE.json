@@ -2349,5 +2349,44 @@
       "state": "repository not located; do not assume completion"
     }
   ],
-  "fullCompletion": null
+  "fullCompletion": null,
+  "singleLaneOwnership": {
+    "date": "2026-12-17",
+    "authority": "Owner instruction: single ChatGPT development conversation",
+    "exclusiveDevelopmentLane": "All application code, UI/UX, visual production, cross-app integration, OPSIS.UI and Cinematic Engine, including HELLENIKA reader application and world-literature application; approved content/artwork work except delegated translations.",
+    "delegated": "HELLENIKA / ancient Greek literature translation and associated translation-specific editorial changes remain in the separate translation lane. Do not edit overlapping corpus/translation files; integrate pinned translation output read-only via existing admission contract. Other chats are instructed by owner to stop overlapping development; this record cannot terminate them.",
+    "certification": "Claude final technical tests and certification after source closure, unless separately authorized; no automatic release.",
+    "repositoryPolicy": "One writable integration candidate per application/version, only this lane writes development. All branches receive explicit disposition; merge actual compatible unique changes with genuine ancestry, retain historical/release/CI-only branches as provenance and archived repositories read-only; private PGK recovery-only. No force or deletion.",
+    "scanPolicy": "Use existing SYNC03 inventory as baseline; full paginated refresh at handover, after external writes/drift or scope changes and before final consolidation; otherwise targeted ref/PR/file lease checks on current candidate, contributing branches, shared dependencies and delegated translation output before edits and publication. If another writer appears, stop overlapping work and reconcile. No blind merge. Keyboard safety preflight remains mandatory; no distributed lock or claim other conversations stopped.",
+    "estimatedRemainingGigaPasses": 24,
+    "estimateNotGuarantee": true,
+    "groups": [
+      {
+        "scope": "Branch reconciliation and recovery across active apps, archived provenance and OPSIS.UI",
+        "passes": 5
+      },
+      {
+        "scope": "OPSIS shell, desktop, Windhawk, wallpapers, native modules and visual integration",
+        "passes": 4
+      },
+      {
+        "scope": "Cinematic Engine renderer, simulation, actual production assets and host integration",
+        "passes": 4
+      },
+      {
+        "scope": "Media Suite and GearWin functional and visual residuals",
+        "passes": 4
+      },
+      {
+        "scope": "Kombos, Crawler, Chronikologio, EnfiaPro, website, remaining located apps",
+        "passes": 3
+      },
+      {
+        "scope": "HELLENIKA and world literature reader code/visuals and approved nondelegated content, cross-app final source/asset closure and handoff",
+        "passes": 4
+      }
+    ],
+    "separateAcceptancePassesUpTo": 6,
+    "pass22Closed": false
+  }
 }
