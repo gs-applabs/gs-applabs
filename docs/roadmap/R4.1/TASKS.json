@@ -12353,28 +12353,32 @@
   "cinematicLatestExecution": {
     "date": "2026-12-17",
     "passes": [
-      "R181",
-      "R182"
+      "R183",
+      "R184",
+      "R185",
+      "R186"
     ],
     "branch": "chatgpt/cinematic-code-first-r135",
-    "source": "5c47427678eebe531ad6f2a6b19301358af86bb9",
-    "ledger": "e98a13fe32ce51fa6549dac08f1a2b980504e76c",
-    "files": 3,
-    "additions": 137,
-    "deletions": 17,
+    "source": "01cf5cb69431f6b25334f2d111694c88d176aff9",
+    "ledger": "5c633eb595c6fa857b1427c0c6a8a046209ce425",
+    "files": 5,
+    "additions": 172,
+    "deletions": 16,
     "implementation": [
-      "Bounded whole-node and material-factor animation pointers using shared GLB/PBR evaluation",
-      "Vulkan immutable cache frame-boundary pressure-triggered LRU turnover"
+      "Bounded Gerstner waves on shared PBR mesh",
+      "Periodic wind gusts and pulsed vents",
+      "Masked periodic ground fog and low clouds",
+      "Optional per-wheel travelled-distance spin"
     ],
     "testsExecuted": 0,
     "newMilestoneCredit": 0,
     "sourceClosure": false,
     "stagedHandoff": {
-      "commit": "e98a13fe32ce51fa6549dac08f1a2b980504e76c",
+      "commit": "5c633eb595c6fa857b1427c0c6a8a046209ce425",
       "path": "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
       "claudeInvoked": false
     },
-    "remaining": "[R181–R182 5c47427](https://github.com/gs-applabs/Opsis.UI-public/commit/5c47427678eebe531ad6f2a6b19301358af86bb9) on chatgpt/cinematic-code-first-r135, parent R180 432303d; 3 source files (+137/-17). Existing glTF channels accept the bounded KHR_animation_pointer whole-node TRS/weights and material base color/alpha, metallic, roughness, emissive and alpha cutoff subset, float accessors, existing interpolation; immutable per-frame PBR replacements, no arbitrary JSON mutation. Unsupported pointers fail closed. Existing Vulkan immutable resource cache gains pressure-triggered LRU eviction only at synchronous frame boundaries, exact byte matching and logical eviction counters. [Staged handoff](https://github.com/gs-applabs/Opsis.UI-public/blob/e98a13fe32ce51fa6549dac08f1a2b980504e76c/docs/cinematic-engine/CLAUDE-HANDOFF-R152.md). Main/candidate/R134 branch comparisons performed, no blind merge. No tests/builds/renders/CI dispatch performed; Claude owns verification and final correction. No full extension conformance, physical VRAM measurement, native parity or certification credit; source closure false. Remaining scalar array elements, integer output, additional material/camera/light/texture properties, other glTF extensions, native parity, production models/assets and installer acceptance."
+    "remaining": "[R183–R185 725f2aa](https://github.com/gs-applabs/Opsis.UI-public/commit/725f2aac72f699dd1767576fe47b71a8b500906b) and [R186 01cf5cb](https://github.com/gs-applabs/Opsis.UI-public/commit/01cf5cb69431f6b25334f2d111694c88d176aff9) on chatgpt/cinematic-code-first-r135; five source files (+172/-16). Shared PBR wave_mesh gains bounded finite-depth parametric Gerstner surface, analytic normals and velocity; no Eulerian hull/wake binding or foam. Authored reactive fire supports periodic wind gusts and pulsed ventilation with peak admission and species-mass audit. Masked natural phenomena support ground fog and low clouds with periodic advected fields. Vehicle rigs optionally integrate each wheel-centre path distance with independent periodic rotation and 5% loop-admission policy; no tire/terrain dynamics. Defaults preserved. [Staged handoff](https://github.com/gs-applabs/Opsis.UI-public/blob/5c633eb595c6fa857b1427c0c6a8a046209ce425/docs/cinematic-engine/CLAUDE-HANDOFF-R152.md). No tests, builds, renders, deliberate CI dispatch, certification or release. Full 3D fluid/rigid coupling, physically simulated breaking waves, atmosphere, character assets, reviewed model inference, shader parity, production recipe/installer and GPU/visual acceptance remain open. Historical 55/75 unchanged; source closure false."
   },
   "crossAppSourceHistory": [
     {
@@ -12526,19 +12530,36 @@
       "sourceClosure": false,
       "newCertificationCredit": 0,
       "testsExecuted": 0
+    },
+    {
+      "id": "R41-CROSSAPP-SOURCE-14",
+      "closurePass": 7,
+      "date": "2026-12-17",
+      "entries": [
+        {
+          "repo": "Opsis.UI-public",
+          "branch": "chatgpt/cinematic-code-first-r135",
+          "commit": "5c47427678eebe531ad6f2a6b19301358af86bb9",
+          "workstream": "CINEMATIC",
+          "scope": "[R181–R182 5c47427](https://github.com/gs-applabs/Opsis.UI-public/commit/5c47427678eebe531ad6f2a6b19301358af86bb9) on chatgpt/cinematic-code-first-r135, parent R180 432303d; 3 source files (+137/-17). Existing glTF channels accept the bounded KHR_animation_pointer whole-node TRS/weights and material base color/alpha, metallic, roughness, emissive and alpha cutoff subset, float accessors, existing interpolation; immutable per-frame PBR replacements, no arbitrary JSON mutation. Unsupported pointers fail closed. Existing Vulkan immutable resource cache gains pressure-triggered LRU eviction only at synchronous frame boundaries, exact byte matching and logical eviction counters. [Staged handoff](https://github.com/gs-applabs/Opsis.UI-public/blob/e98a13fe32ce51fa6549dac08f1a2b980504e76c/docs/cinematic-engine/CLAUDE-HANDOFF-R152.md). Main/candidate/R134 branch comparisons performed, no blind merge. No tests/builds/renders/CI dispatch performed; Claude owns verification and final correction. No full extension conformance, physical VRAM measurement, native parity or certification credit; source closure false. Remaining scalar array elements, integer output, additional material/camera/light/texture properties, other glTF extensions, native parity, production models/assets and installer acceptance."
+        }
+      ],
+      "sourceClosure": false,
+      "newCertificationCredit": 0,
+      "testsExecuted": 0
     }
   ],
   "crossAppSourceLatest": {
-    "id": "R41-CROSSAPP-SOURCE-14",
-    "closurePass": 7,
+    "id": "R41-CROSSAPP-SOURCE-15",
+    "closurePass": 8,
     "date": "2026-12-17",
     "entries": [
       {
         "repo": "Opsis.UI-public",
         "branch": "chatgpt/cinematic-code-first-r135",
-        "commit": "5c47427678eebe531ad6f2a6b19301358af86bb9",
+        "commit": "01cf5cb69431f6b25334f2d111694c88d176aff9",
         "workstream": "CINEMATIC",
-        "scope": "[R181–R182 5c47427](https://github.com/gs-applabs/Opsis.UI-public/commit/5c47427678eebe531ad6f2a6b19301358af86bb9) on chatgpt/cinematic-code-first-r135, parent R180 432303d; 3 source files (+137/-17). Existing glTF channels accept the bounded KHR_animation_pointer whole-node TRS/weights and material base color/alpha, metallic, roughness, emissive and alpha cutoff subset, float accessors, existing interpolation; immutable per-frame PBR replacements, no arbitrary JSON mutation. Unsupported pointers fail closed. Existing Vulkan immutable resource cache gains pressure-triggered LRU eviction only at synchronous frame boundaries, exact byte matching and logical eviction counters. [Staged handoff](https://github.com/gs-applabs/Opsis.UI-public/blob/e98a13fe32ce51fa6549dac08f1a2b980504e76c/docs/cinematic-engine/CLAUDE-HANDOFF-R152.md). Main/candidate/R134 branch comparisons performed, no blind merge. No tests/builds/renders/CI dispatch performed; Claude owns verification and final correction. No full extension conformance, physical VRAM measurement, native parity or certification credit; source closure false. Remaining scalar array elements, integer output, additional material/camera/light/texture properties, other glTF extensions, native parity, production models/assets and installer acceptance."
+        "scope": "[R183–R185 725f2aa](https://github.com/gs-applabs/Opsis.UI-public/commit/725f2aac72f699dd1767576fe47b71a8b500906b) and [R186 01cf5cb](https://github.com/gs-applabs/Opsis.UI-public/commit/01cf5cb69431f6b25334f2d111694c88d176aff9) on chatgpt/cinematic-code-first-r135; five source files (+172/-16). Shared PBR wave_mesh gains bounded finite-depth parametric Gerstner surface, analytic normals and velocity; no Eulerian hull/wake binding or foam. Authored reactive fire supports periodic wind gusts and pulsed ventilation with peak admission and species-mass audit. Masked natural phenomena support ground fog and low clouds with periodic advected fields. Vehicle rigs optionally integrate each wheel-centre path distance with independent periodic rotation and 5% loop-admission policy; no tire/terrain dynamics. Defaults preserved. [Staged handoff](https://github.com/gs-applabs/Opsis.UI-public/blob/5c633eb595c6fa857b1427c0c6a8a046209ce425/docs/cinematic-engine/CLAUDE-HANDOFF-R152.md). No tests, builds, renders, deliberate CI dispatch, certification or release. Full 3D fluid/rigid coupling, physically simulated breaking waves, atmosphere, character assets, reviewed model inference, shader parity, production recipe/installer and GPU/visual acceptance remain open. Historical 55/75 unchanged; source closure false."
       }
     ],
     "sourceClosure": false,
@@ -12603,7 +12624,7 @@
         "number": 8,
         "owner": "Cinematic Engine",
         "scope": "3D water, atmosphere, combustion, actor/prop motion and production recipe machinery",
-        "state": "open"
+        "state": "two source increments committed; Gerstner mesh, reactive fire forcing, fog/cloud profiles and wheel-distance spin; full physics, assets and recipe residuals open"
       },
       {
         "number": 9,

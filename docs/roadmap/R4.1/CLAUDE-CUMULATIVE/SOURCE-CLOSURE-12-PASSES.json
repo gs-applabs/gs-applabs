@@ -56,7 +56,7 @@
       "number": 8,
       "owner": "Cinematic Engine",
       "scope": "3D water, atmosphere, combustion, actor/prop motion and production recipe machinery",
-      "state": "open"
+      "state": "two source increments committed; Gerstner mesh, reactive fire forcing, fog/cloud profiles and wheel-distance spin; full physics, assets and recipe residuals open"
     },
     {
       "number": 9,
