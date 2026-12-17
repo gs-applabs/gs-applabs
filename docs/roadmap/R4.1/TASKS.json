@@ -887,6 +887,19 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-40-42.md"
+        },
+        "opsisGiga43_45": {
+          "commits": [
+            "ac88fd9c11cd03d45fe42729a2f6c7b72b160c25",
+            "3d205644c9d4cfd0cdc0685977c5285783d9b951",
+            "efab3b5902f8813331c47074f4e0a10c84b40d30"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS43: separate durable cross-stage Shell Picker runtime intent before companion preparation, four-file snapshot, stage readback, companion admission held after interruption, explicit native fallback acknowledgement without replay or automatic restore. PASS44: reviewed Windhawk editor shares writer validation, displays actual out-of-range value, requires explicit opt-in replacement, disables no-op/invalid writes, preserves original restore path; scopes in-flight picker admission to the owning thread. PASS45: handle-generation reset and multi-error Peek status, re-evaluate on activation, remote-session material gate, DPI-aware historical caption icon sizing and restore glyph outlines. Original Aero refraction and global desktop hover Peek remain unimplemented; exact historical artwork, full file operation parity and arbitrary conditional Windhawk editor remain open. Cross-stage journal is not a single crash-atomic transaction or automatic snapshot restoration. No builds, tests, provider calls, physical acceptance, release authorization or criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
         }
       }
     },
@@ -1065,6 +1078,19 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-40-42.md"
+        },
+        "opsisGiga43_45": {
+          "commits": [
+            "ac88fd9c11cd03d45fe42729a2f6c7b72b160c25",
+            "3d205644c9d4cfd0cdc0685977c5285783d9b951",
+            "efab3b5902f8813331c47074f4e0a10c84b40d30"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS43: separate durable cross-stage Shell Picker runtime intent before companion preparation, four-file snapshot, stage readback, companion admission held after interruption, explicit native fallback acknowledgement without replay or automatic restore. PASS44: reviewed Windhawk editor shares writer validation, displays actual out-of-range value, requires explicit opt-in replacement, disables no-op/invalid writes, preserves original restore path; scopes in-flight picker admission to the owning thread. PASS45: handle-generation reset and multi-error Peek status, re-evaluate on activation, remote-session material gate, DPI-aware historical caption icon sizing and restore glyph outlines. Original Aero refraction and global desktop hover Peek remain unimplemented; exact historical artwork, full file operation parity and arbitrary conditional Windhawk editor remain open. Cross-stage journal is not a single crash-atomic transaction or automatic snapshot restoration. No builds, tests, provider calls, physical acceptance, release authorization or criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
         }
       }
     },
@@ -1199,6 +1225,19 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-40-42.md"
+        },
+        "opsisGiga43_45": {
+          "commits": [
+            "ac88fd9c11cd03d45fe42729a2f6c7b72b160c25",
+            "3d205644c9d4cfd0cdc0685977c5285783d9b951",
+            "efab3b5902f8813331c47074f4e0a10c84b40d30"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS43: separate durable cross-stage Shell Picker runtime intent before companion preparation, four-file snapshot, stage readback, companion admission held after interruption, explicit native fallback acknowledgement without replay or automatic restore. PASS44: reviewed Windhawk editor shares writer validation, displays actual out-of-range value, requires explicit opt-in replacement, disables no-op/invalid writes, preserves original restore path; scopes in-flight picker admission to the owning thread. PASS45: handle-generation reset and multi-error Peek status, re-evaluate on activation, remote-session material gate, DPI-aware historical caption icon sizing and restore glyph outlines. Original Aero refraction and global desktop hover Peek remain unimplemented; exact historical artwork, full file operation parity and arbitrary conditional Windhawk editor remain open. Cross-stage journal is not a single crash-atomic transaction or automatic snapshot restoration. No builds, tests, provider calls, physical acceptance, release authorization or criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
         }
       }
     },
@@ -3376,6 +3415,19 @@
           "certificationCreditAdded": 0,
           "sourceClosure": false,
           "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-40-42.md"
+        },
+        "opsisGiga43_45": {
+          "commits": [
+            "ac88fd9c11cd03d45fe42729a2f6c7b72b160c25",
+            "3d205644c9d4cfd0cdc0685977c5285783d9b951",
+            "efab3b5902f8813331c47074f4e0a10c84b40d30"
+          ],
+          "branch": "develop/3.6.0.3800",
+          "scope": "PASS43: separate durable cross-stage Shell Picker runtime intent before companion preparation, four-file snapshot, stage readback, companion admission held after interruption, explicit native fallback acknowledgement without replay or automatic restore. PASS44: reviewed Windhawk editor shares writer validation, displays actual out-of-range value, requires explicit opt-in replacement, disables no-op/invalid writes, preserves original restore path; scopes in-flight picker admission to the owning thread. PASS45: handle-generation reset and multi-error Peek status, re-evaluate on activation, remote-session material gate, DPI-aware historical caption icon sizing and restore glyph outlines. Original Aero refraction and global desktop hover Peek remain unimplemented; exact historical artwork, full file operation parity and arbitrary conditional Windhawk editor remain open. Cross-stage journal is not a single crash-atomic transaction or automatic snapshot restoration. No builds, tests, provider calls, physical acceptance, release authorization or criterion credit.",
+          "tests": "not run",
+          "certificationCreditAdded": 0,
+          "sourceClosure": false,
+          "handoff": "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/OPSIS-EPIFANEIA-GIGA-43-45.md"
         }
       }
     },
