@@ -2,6 +2,7 @@
 from pathlib import Path
 import hashlib,json,shutil,subprocess,sys,os
 from build_site_seo import build as build_seo
+from sync_site_downloads import sync as sync_downloads
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(sys.argv[1]).resolve()
 assert not OUT.exists(), "Use a new empty staging directory"
@@ -36,6 +37,7 @@ for name in sorted(files):
         worker=target.read_text(encoding='utf-8')
         assert "prefix+'r41-1'" in worker
         target.write_text(worker.replace("prefix+'r41-1'","prefix+'"+guide_digest+"'"),encoding='utf-8')
+sync_downloads(OUT,pages)
 files |= build_seo(OUT,os.environ.get('GS_SITE_BASE_URL') or None)
 for name in sorted(files):
     payload=(OUT/name).read_bytes()
