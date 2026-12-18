@@ -85,3 +85,7 @@ The home feature catalogue and cinematic spotlight now cover all nine applicatio
 ### Ultra 05 — dual-format instructional media
 
 Each of the 109 existing educational video records now builds an additional silent H.264/MP4 fallback, derived from the same WebM sequence and validated by ffprobe for codec, duration and size. The homepage and product players choose a supported format and retain the existing visual fallback. No native screen recording or R7 approval is implied. Packaging admits only exact manifest paths and sizes. The static link checker now runs after generated media exists, so home workflow poster paths are checked rather than exempted. New encoding and browser behavior require the next CI result.
+
+### Ultra 06 — verified development icon materialization
+
+The staged site converts three authoritative ICO files to lossless WebP with the Git blob SHA-1 checked before decoding and pixel equality checked after encoding. HELLENIKA and World Literature use their separately verified App15-preview.ico artwork, not historical release icons; ENFIA Pro uses verified development Assets/app.ico. Home tiles, catalogue headings and both product routes use these icons in the packaged site. Source archive artwork is retained. OPSIS Spectrum remains a text mark until its current canonical icon is independently established. R7 videos remain excluded. No claim that these preview marks are installed in older releases. Materialization and route checks await CI.
