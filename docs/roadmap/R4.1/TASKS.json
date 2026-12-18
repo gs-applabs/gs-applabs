@@ -3932,7 +3932,19 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "a01e4057989653fcd1ee657c992b0f1e34e45a24",
+          "scope": "Replace mouse-only dashboard surfaces with native WPF Buttons, theme-aware template, keyboard focus/hover/pressed/disabled states, UI Automation labels and wrapped titles and values. No tax calculation changes.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-READER",
@@ -4233,6 +4245,16 @@
             "R41-LIB-04"
           ],
           "scope": "Windows high contrast effective shell/reader theme with preference preserved; live OS change handling and bounded/flushed preference IO."
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "68a12e27b766c1111627a3ba2eb48343114cb877",
+          "scope": "Scrollable typography popup, current font-size sample and numeric value, accessible DIP help. No translation or export model edits.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -4252,7 +4274,19 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "b6b22860b8c4bb5d995ea303e1132c823496076f",
+          "scope": "Bound reading settings height to system work area, scrolling controls and sample, persistent action bar and accessible slider units. Mixed-monitor DPI and visual acceptance pending.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "HELLENIKA-READER-LAYOUT",
@@ -15800,6 +15834,36 @@
             "branch": "integration/r41-reader-main-reconciled",
             "commit": "03c83393fdb01c2c6e6fb3c395afbde473ed74fb",
             "scope": "Require recognized reading-profile JSON shape, preserve unrelated primary bytes and recover valid backup where available; smoke assertions for backup/no-backup cases. No corpus edits."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-ULTRA-GIGA-04",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-E07",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "a01e4057989653fcd1ee657c992b0f1e34e45a24",
+            "scope": "Replace mouse-only dashboard surfaces with native WPF Buttons, theme-aware template, keyboard focus/hover/pressed/disabled states, UI Automation labels and wrapped titles and values. No tax calculation changes."
+          },
+          {
+            "workstream": "HELLENIKA-THEMES",
+            "repo": "HELLENIKA",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "68a12e27b766c1111627a3ba2eb48343114cb877",
+            "scope": "Scrollable typography popup, current font-size sample and numeric value, accessible DIP help. No translation or export model edits."
+          },
+          {
+            "workstream": "Pagkosmia-Logotechnia-App-THEMES",
+            "repo": "Pagkosmia-Logotechnia-App",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "b6b22860b8c4bb5d995ea303e1132c823496076f",
+            "scope": "Bound reading settings height to system work area, scrolling controls and sample, persistent action bar and accessible slider units. Mixed-monitor DPI and visual acceptance pending."
           }
         ],
         "certificationCreditAdded": 0,
