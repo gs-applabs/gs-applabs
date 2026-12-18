@@ -37,7 +37,7 @@ with sync_playwright() as p:
         assert page.locator("#gs-universal-search").is_visible()
         assert page.locator(".universal-result").count()>0
         page.keyboard.press("Escape")
-        assert page.locator("#gs-universal-search").is_hidden()
+        page.locator("#gs-universal-search").wait_for(state="hidden")
         page.locator('[data-filter="finance"]').click()
         assert page.locator(".appcard:visible").count()==1
         page.locator('[data-filter="media"]').click()
@@ -151,6 +151,9 @@ with sync_playwright() as p:
                 assert poster.endswith(".webp"),poster
                 assert page.request.get(base+poster).ok,poster
         page.goto(base+"support.html",wait_until="domcontentloaded")
+        assert page.request.get(base+"site.webmanifest").ok
+        assert page.request.get(base+"offline-guide.html").ok
+        assert "Offline manual" in page.request.get(base+"offline-guide.html").text()
         page.locator("#gs-faq-search").fill("warning")
         assert page.locator("#faq details:visible").count()==1
         page.locator("#faq summary:visible").first.click()
