@@ -18,6 +18,26 @@ with sync_playwright() as p:
         assert page.locator(".development-notice").is_visible()
         assert page.locator(".appcard .product-stage").count()==9
         assert page.locator("#downloads tbody tr").count()==6
+        assert page.locator("#gs-download-grid .download-product").count()==9
+        assert page.locator("#gs-download-grid .linux-roadmap button:disabled").count()==9
+        assert page.locator("#gs-download-grid [data-platform-download]").count()==8
+        page.locator('[data-download-filter="windows"]').click()
+        assert page.locator("#gs-download-grid .download-product").count()==6
+        page.locator('[data-download-filter="pending"]').click()
+        assert page.locator("#gs-download-grid .download-product").count()==3
+        assert page.locator("#gs-download-grid [data-platform-download]").count()==0
+        page.locator('[data-download-filter="linux"]').click()
+        assert page.locator("#gs-download-grid .linux-roadmap:visible").count()==9
+        assert page.locator("#gs-download-grid [data-platform-download]:visible").count()==0
+        page.locator('[data-download-filter="all"]').click()
+        if name=="mobile":
+            page.locator("#gs-mobile-nav").click()
+        page.locator("header [data-global-search]").click()
+        page.locator("#gs-search-query").fill("GearWin")
+        assert page.locator("#gs-universal-search").is_visible()
+        assert page.locator(".universal-result").count()>0
+        page.keyboard.press("Escape")
+        assert page.locator("#gs-universal-search").is_hidden()
         page.locator('[data-filter="finance"]').click()
         assert page.locator(".appcard:visible").count()==1
         page.locator('[data-filter="media"]').click()
@@ -58,9 +78,9 @@ with sync_playwright() as p:
             page.goto(base+slug+".html",wait_until="domcontentloaded")
             assert page.locator("[data-download]").first.get_attribute("href").startswith("https://github.com/gs-applabs/")
             page.locator("[data-image]").first.click()
-            assert page.locator("dialog").is_visible()
+            assert page.locator("#lightbox").is_visible()
             page.keyboard.press("Escape")
-            assert not page.locator("dialog").is_visible()
+            assert not page.locator("#lightbox").is_visible()
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1"),slug
         for slug,count in [("crawler",16),("chronikologio",13),("opsis",14),("gearwin",12),("media",10),("kombos",9),("hellenika",11),("world-literature",10),("enfia",9),("opsis-ui",5)]:
             page.goto(base+slug+"/",wait_until="domcontentloaded")
@@ -105,9 +125,9 @@ with sync_playwright() as p:
             poster.wait_for(state="visible",timeout=30000)
             assert poster.locator("img").evaluate("(img) => img.complete && img.naturalWidth===960")
             poster.locator("[data-tour-image]").click()
-            assert page.locator("dialog").is_visible()
+            assert page.locator("#lightbox").is_visible()
             page.keyboard.press("Escape")
-            assert not page.locator("dialog").is_visible()
+            assert not page.locator("#lightbox").is_visible()
             page.emulate_media(color_scheme="dark")
             page.wait_for_function("document.documentElement.dataset.theme==='dark'")
             if page.locator(".product-banner").count():
