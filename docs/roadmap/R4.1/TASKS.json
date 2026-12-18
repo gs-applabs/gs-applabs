@@ -1939,7 +1939,19 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-01",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-unified",
+          "head": "e41564c4fb21f001e6c3c8c090ae01a797f5e5bc",
+          "scope": "Preserve unknown/invalid existing price-alert checkpoints using bounded JSON reader; retain live evaluation and add regression source.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "OpsisNewsCrawler-N04",
@@ -2063,7 +2075,19 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-01",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "a1b288dc65cb77e8792eb3743a9bd478d7069328",
+          "scope": "Bound WPF atlas query input and externally supplied terms; reject empty-normalized/non-alphanumeric literary queries; clear stale results/evidence and add smoke assertions.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "san-shmera-C02",
@@ -15609,5 +15633,43 @@
     },
     "testsExecuted": 0,
     "newCertificationCredit": 0
+  },
+  "focusedFiveApplicationClosure": {
+    "date": "2026-12-18",
+    "pass": "R41-FOCUSED-ULTRA-GIGA-01",
+    "scope": [
+      "san-shmera",
+      "OpsisNewsCrawler",
+      "HELLENIKA",
+      "Pagkosmia-Logotechnia-App",
+      "Opsis"
+    ],
+    "order": [
+      "san-shmera",
+      "OpsisNewsCrawler",
+      "HELLENIKA",
+      "Pagkosmia-Logotechnia-App",
+      "Opsis"
+    ],
+    "sourceChanges": [
+      {
+        "workstream": "san-shmera-CULTURAL",
+        "repo": "san-shmera",
+        "branch": "feat/r4-calendar-nonvisual",
+        "commit": "a1b288dc65cb77e8792eb3743a9bd478d7069328",
+        "scope": "Bound WPF atlas query input and externally supplied terms; reject empty-normalized/non-alphanumeric literary queries; clear stale results/evidence and add smoke assertions."
+      },
+      {
+        "workstream": "OpsisNewsCrawler-N03",
+        "repo": "OpsisNewsCrawler",
+        "branch": "integration/r41-unified",
+        "commit": "e41564c4fb21f001e6c3c8c090ae01a797f5e5bc",
+        "scope": "Preserve unknown/invalid existing price-alert checkpoints using bounded JSON reader; retain live evaluation and add regression source."
+      }
+    ],
+    "certificationCreditAdded": 0,
+    "fullSourceCompletionPercent": null,
+    "release": false,
+    "exclusions": "Other apps, shared producer changes, R4.5 and delegated translations; source-only work on existing candidate branches."
   }
 }
