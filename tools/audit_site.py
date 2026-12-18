@@ -1,0 +1,26 @@
+"""Report-only baseline: accessibility findings and local lab timings."""
+import json,os
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+base="http://127.0.0.1:8765/"
+out=Path("/tmp/gs-website-previews")
+out.mkdir(exist_ok=True)
+axe=Path(os.environ["GS_AXE_PATH"])
+assert axe.is_file()
+routes=["","features/","support.html","showcase.html","opsis/","gearwin/","media/","crawler/","kombos/","chronikologio/","hellenika/","world-literature/","enfia/","opsis-ui/"]
+report=[]
+with sync_playwright() as p:
+    browser=p.chromium.launch(headless=True)
+    for route,width in [(r,1440) for r in routes]+[("",390),("gearwin/",390)]:
+        context=browser.new_context(viewport={"width":width,"height":900},locale="el-GR",color_scheme="dark",reduced_motion="reduce")
+        page=context.new_page()
+        page.goto(base+route,wait_until="domcontentloaded")
+        page.add_script_tag(path=str(axe))
+        result=page.evaluate("async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}})")
+        timing=page.evaluate("()=>{const n=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:n.domContentLoadedEventEnd,resources:performance.getEntriesByType('resource').length,localTransferredBytes:performance.getEntriesByType('resource').filter(r=>r.name.startsWith(location.origin+'/')).reduce((n,r)=>n+r.transferSize,0)}}")
+        report.append({"route":route or "/","width":width,"violations":result["violations"],"incomplete":result["incomplete"],"passed_rules":len(result["passes"]),"timing":timing})
+        print(route or "/",width,"axe violations:",len(result["violations"]),flush=True)
+        context.close()
+    browser.close()
+(out/"accessibility-performance-baseline.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print("REPORT:",len(report),"cases; automated findings require manual review; local lab timings are not Lighthouse or field Core Web Vitals.")
