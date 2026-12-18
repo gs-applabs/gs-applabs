@@ -26,9 +26,12 @@
   "status": {
     "archive_verified": true,
     "member_hashes": "20/20",
-    "remote_binary_transfer": false,
+    "remote_binary_transfer": true,
     "production_approval": false,
-    "shared_lineup": "PGK older icon; EnterSoftOne reconstructed icon unverified; review all videos"
+    "shared_lineup": "PGK older icon; EnterSoftOne reconstructed icon unverified; review all videos",
+    "remote_source_commit": "df6ce0d2744a4029f0b09a68c515217c1aa2a6f1",
+    "remote_asset_count": 22,
+    "application_activation": false
   },
   "apps": [
     {
