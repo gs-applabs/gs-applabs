@@ -16568,6 +16568,13 @@
             "branch": "main",
             "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
             "scope": "Tax-year input audit; fail-closed unsupported ENFIA year, future projection warning, skip E9 penalty total when calculation unavailable. No rates changed. Three scoped historical criteria assessed; legal, physical and release gates remain open."
+          },
+          {
+            "workstream": "EnfiaPro-E01",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+            "scope": "Exemption sweep now asserts rejection for unsupported years, preserves all supported-year scenarios. No test disabled."
           }
         ],
         "certificationCreditAdded": 3,
@@ -16597,9 +16604,20 @@
           "visualCaptures": 55
         },
         "currentCi": [
-          50292812263,
-          50292812262
-        ]
+          50293199169,
+          50293199147
+        ],
+        "intermediateFailure": {
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "runs": [
+            50292812263,
+            50292812262
+          ],
+          "passed": 974,
+          "failed": 1,
+          "total": 975,
+          "cause": "Old exemption sweep expected calculation for 2012–2013 despite unsupported tax-year guard."
+        }
       }
     ],
     "scopeChanges": [
