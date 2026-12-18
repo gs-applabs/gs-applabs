@@ -16442,7 +16442,61 @@
         "currentCi": [
           50281247381,
           50281247348
-        ]
+        ],
+        "finalCi": {
+          "commit": "3b336508e7910e4ebf7a33299d5b1eda462e0198",
+          "runs": [
+            {
+              "id": 50281247381,
+              "result": "success",
+              "testsPassed": 950,
+              "testsFailed": 0,
+              "testsSkipped": 0,
+              "scope": "pinned production WPF, test and installer artifact"
+            },
+            {
+              "id": 50281247348,
+              "result": "success",
+              "testsPassed": 950,
+              "testsFailed": 0,
+              "testsSkipped": 0,
+              "scope": "exact development WPF 0.7.0 producer artifact"
+            }
+          ],
+          "fullLegalOrPhysicalAcceptance": false
+        },
+        "sourceAudit": {
+          "rulesVersion": "2026.64",
+          "enfiaStartYear": 2014,
+          "explicitHistoricEnfiaEras": [
+            [
+              2014,
+              2015
+            ],
+            [
+              2016,
+              2017
+            ],
+            [
+              2018,
+              2018
+            ],
+            [
+              2019,
+              2021
+            ]
+          ],
+          "e9LayoutImplementedFrom": 2023,
+          "legacyE9LayoutImplemented": false,
+          "lawIntakeTests": [
+            "LawWatchRepoTests",
+            "FekDownloadTests",
+            "SourceCoverageTests",
+            "LawAnalyzerTests",
+            "RuleDraftPersistenceTests"
+          ],
+          "scope": "existing source inventory and exact CI evidence; no live official source or human legal review"
+        }
       }
     ],
     "scopeChanges": [

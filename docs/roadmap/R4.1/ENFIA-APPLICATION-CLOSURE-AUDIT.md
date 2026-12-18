@@ -29,3 +29,10 @@ Intermediate CI 948/949 (50281123093); only failure reported was rollback test e
 
 ## Blocker/resumption policy
 If latest software checks pass, prioritize source evidence reconciliation over repeated unrelated enhancements. Remaining legal coverage needs authoritative historical forms/law and real assessment evidence; deployment/signature decisions and actual physical/installer acceptance remain explicit gates. Switch to next application if no actionable unblocked implementation remains. No R4.5 or production release.
+
+## Final exact CI follow-up
+- 50281247381: PASS, 950/950 tests, verified publish payload and installer artifact on canonical production pin.
+- 50281247348: PASS, 950/950 tests on admitted WPF 0.7.0 producer artifact. Not a production pin promotion.
+- Existing source audit: Data/rules.json 2026.64, ENFIA starts 2014, historical era ranges 2014–15, 2016–17, 2018, 2019–21; 2022+ uses current regime logic; E9 layout implemented 2023+ and older layout explicitly unsupported. No external legal validation inferred.
+- LawWatchRepoTests covers sparse numbering, tree API fallback, official ET full text and missing FEK PDF recovery. FekDownloadTests checks official URL, import dedup and rejection of missing/non-PDF response. SourceCoverageTests checks indexed local sources and justified exceptions; LawAnalyzerTests and RuleDraftPersistenceTests cover review proposals and draft isolation. These files are present in exact successful test-suite head; independent live official provenance and complete editorial/legal acceptance remain distinct.
+- Next resumption: exact source requirement reconciliation and official source evidence where available, installer upgrade/rollback and physical acceptance. No new historical requirement credit; no release.
