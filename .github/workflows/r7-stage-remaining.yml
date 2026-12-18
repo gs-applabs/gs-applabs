@@ -1,0 +1,80 @@
+name: R4.1 R7 remaining application staging
+on:
+  push:
+    paths:
+      - '.github/workflows/r7-stage-remaining.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stage:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        include:
+          - {app: OPSIS, repo: Opsis, base: 864e8b7bd9d7e072c91dafafe1f221c17c5335fc}
+          - {app: Crawler, repo: OpsisNewsCrawler, base: 77ab354de7de5386816b90d797bd4672f8c5dde6}
+          - {app: HELLENIKA, repo: HELLENIKA, base: 48f3e5a15cef104e992446989f2fa8bdc3befa33}
+          - {app: Literature, repo: Pagkosmia-Logotechnia-App, base: b04161a8f7a888ae236902f08ca05af0706064e1}
+          - {app: Kombos, repo: Kombos, base: 9152a436fd97b6e1d53eae6b9a86a578a240fdaf}
+          - {app: Chronikologio, repo: san-shmera, base: 8fd5fed107e28dde9ddb30da520e926cbb94d06b}
+          - {app: ENFIA-Pro, repo: EnfiaPro, base: fa8e76d0b00aee6c50873d44fc699153dd38f743}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Produce exact non-activating archival patch
+        shell: bash
+        env:
+          APP: ${{ matrix.app }}
+          REPO: ${{ matrix.repo }}
+          BASE: ${{ matrix.base }}
+        run: |
+          set -euo pipefail
+          export GIT_AUTHOR_NAME='R7 verification' GIT_AUTHOR_EMAIL='r7-verification@users.noreply.github.com'
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          out="$GITHUB_WORKSPACE/staged-r7"
+          mkdir -p "$out"
+          importer="$GITHUB_WORKSPACE/tools/import-r7.py"
+          dir="$(mktemp -d)"
+          trap 'rm -rf "$dir"' EXIT
+          git -C "$dir" init -q
+          cd "$dir"
+          git remote add origin "https://github.com/gs-applabs/$REPO.git"
+          git config remote.origin.promisor true
+          git config remote.origin.partialclonefilter blob:none
+          git fetch --no-tags --depth=1 --filter=blob:none origin "$BASE"
+          # No full source checkout: especially large wallpaper and literature repos.
+          git update-ref --no-deref HEAD "$BASE"
+          before="$(git for-each-ref --format='%(refname) %(objectname)')"
+          output="$(python3 "$importer" --central --mode stage --app "$APP" --create-commit)"
+          printf '%s\n' "$output"
+          candidate="$(printf '%s\n' "$output" | sed -n 's/^Detached commit: //p')"
+          [[ "$candidate" =~ ^[0-9a-f]{40}$ ]]
+          test "$(git rev-parse "$candidate^")" = "$BASE"
+          test "$(git rev-parse HEAD)" = "$BASE"
+          test "$(git for-each-ref --format='%(refname) %(objectname)')" = "$before"
+          expected="$(printf '%s\n' "docs/recovery/r7/$APP.mp4" docs/recovery/r7/poster.png docs/recovery/r7/SHA256SUMS.txt | sort)"
+          test "$(git diff --name-only "$BASE" "$candidate" | sort)" = "$expected"
+          git diff --binary --full-index "$BASE" "$candidate" > "$out/$APP.patch"
+          # Verify the replay in a private index without materializing the rest of the repository.
+          export GIT_INDEX_FILE="$dir/replay.index"
+          git read-tree "$BASE"
+          git apply --cached "$out/$APP.patch"
+          test "$(git write-tree)" = "$(git rev-parse "$candidate^{tree}")"
+          unset GIT_INDEX_FILE
+          mkdir -p "$dir/assets"
+          for name in "$APP.mp4" poster.png SHA256SUMS.txt; do
+            git show "$candidate:docs/recovery/r7/$name" > "$dir/assets/$name"
+          done
+          (cd "$dir/assets" && sha256sum --strict -c SHA256SUMS.txt)
+          printf 'repository=%s\nbase=%s\ncandidate=%s\ntree=%s\nmode=archive-only\n' "$REPO" "$BASE" "$candidate" "$(git rev-parse "$candidate^{tree}")" > "$out/$APP.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r7-stage-${{ matrix.app }}
+          path: staged-r7/
+          if-no-files-found: error
+          retention-days: 30
