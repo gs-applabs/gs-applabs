@@ -4074,7 +4074,20 @@
             "scope": "Host Pause/Resume now stops scheduled snapshot work, retains snapshot, queues deferred refreshes, suppresses new feed publication during pause and resumes background rebuild/midnight schedule. In-flight build may finish; no new calendar database owner. Claude owns lifecycle concurrency and native host acceptance."
           }
         ]
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-13",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "5cb108c606544c0f594ae73011d9a51459e27e09",
+          "commit": "5cb108c606544c0f594ae73011d9a51459e27e09",
+          "scope": "Restore original atlas cross-navigation fixture after unknown-position smoke, assert history search still available; expand existing render-only WPF UIA/language/layout/selection checks to 36 country/language/theme combinations. No physical accessibility claim.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "GearWin-W05",
@@ -16763,7 +16776,15 @@
         ],
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "finalCi": {
+          "pass": "10",
+          "runs": [
+            50303161927,
+            50303161846
+          ],
+          "result": "success"
+        }
       },
       {
         "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11",
@@ -16811,7 +16832,15 @@
           50304375223
         ],
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "finalCi": {
+          "pass": "11",
+          "runs": [
+            50304376099,
+            50304375223
+          ],
+          "result": "success"
+        }
       },
       {
         "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-12",
@@ -16855,7 +16884,74 @@
         ],
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "finalCi": {
+          "pass": "12",
+          "runs": [
+            50305515004,
+            50305514928
+          ],
+          "result": "partial",
+          "core": 526,
+          "plugin": 98,
+          "failed": 0,
+          "skipped": 0,
+          "wpfFailure": "Atlas to history text search failed; synthetic fixture changed by new smoke check",
+          "embeddedResources": "success"
+        }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-13",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "san-shmera-UI-ADOPTION",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "5cb108c606544c0f594ae73011d9a51459e27e09",
+            "scope": "Restore original atlas cross-navigation fixture after unknown-position smoke, assert history search still available; expand existing render-only WPF UIA/language/layout/selection checks to 36 country/language/theme combinations. No physical accessibility claim."
+          }
+        ],
+        "previousPassCi": [
+          {
+            "pass": "10",
+            "runs": [
+              50303161927,
+              50303161846
+            ],
+            "result": "success"
+          },
+          {
+            "pass": "11",
+            "runs": [
+              50304376099,
+              50304375223
+            ],
+            "result": "success"
+          },
+          {
+            "pass": "12",
+            "runs": [
+              50305515004,
+              50305514928
+            ],
+            "result": "partial",
+            "core": 526,
+            "plugin": 98,
+            "failed": 0,
+            "skipped": 0,
+            "wpfFailure": "Atlas to history text search failed; synthetic fixture changed by new smoke check",
+            "embeddedResources": "success"
+          }
+        ],
+        "currentCi": [
+          50321108422,
+          50321108410
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "mergeGate": "PR42 mergeable but do not promote before exact full acceptance; physical and rights remain separate."
       }
     ],
     "scopeChanges": [
