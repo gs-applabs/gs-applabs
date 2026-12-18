@@ -81,3 +81,7 @@ The staged package now synchronizes existing static data-download, checksum, rel
 ### Ultra 04 — nine-app homepage experience
 
 The home feature catalogue and cinematic spotlight now cover all nine applications with nine selected records from the existing feature registry: six development capture cards, one capture with synthetic test content (HELLENIKA), and two explicitly labelled illustrative workflows (World Literature and ENFIA Pro). The latter use existing build-generated educational posters, not fabricated application screenshots. The same nine selected records can play their existing instructional clips on demand. No additional feature claims, installer, R7 activation or new artwork. Browser tests assert coverage and evidence labels. The previous cross-engine CI 50340851561 passed; Pages publication was skipped.
+
+### Ultra 05 — dual-format instructional media
+
+Each of the 109 existing educational video records now builds an additional silent H.264/MP4 fallback, derived from the same WebM sequence and validated by ffprobe for codec, duration and size. The homepage and product players choose a supported format and retain the existing visual fallback. No native screen recording or R7 approval is implied. Packaging admits only exact manifest paths and sizes. The static link checker now runs after generated media exists, so home workflow poster paths are checked rather than exempted. New encoding and browser behavior require the next CI result.
