@@ -185,4 +185,22 @@ const entries=platformApps.map(a=>[a,releaseRecord(a.repo)]).filter(([,r])=>r).s
 for(const [a,r] of entries){const row=make('div',undefined,'release-timeline-row'),date=make('time',r.date||'—');if(/^\d{4}-\d{2}-\d{2}$/.test(r.date||''))date.dateTime=r.date;const label=make('strong',a.name+' · '+r.tag),link=bi(make('a'),'Release notes','Σημειώσεις έκδοσης');link.href=r.release;const history=bi(make('a'),'All releases','Όλες οι εκδόσεις');history.href='https://github.com/gs-applabs/'+a.repo+'/releases';row.append(date,label,link,history);timeline.append(row);}parent.after(timeline);
 }
 
+
+/* User-initiated cinematic spotlight, reusing the existing generated clip registry. */
+if(heroSpot){const film=q('#gs-spot-film'),video=film?.querySelector('video'),play=q('#gs-spot-play'),close=q('#gs-spot-close'),status=q('#gs-spot-status'),link=heroSpot.querySelector('.spot-link');let token=0;
+if(film&&video&&play&&close&&status&&link){
+function stopFilm(){token++;video.pause();video.removeAttribute('src');video.load();film.hidden=true;link.hidden=false;close.hidden=true;play.hidden=false;status.textContent='';}
+async function startFilm(){const n=++token;const target=new URL(link.href),route=target.pathname.startsWith(siteBase.pathname)?target.pathname.slice(siteBase.pathname.length):'',slug=route.replace(/\/$/,''),id=target.hash.slice(1);
+if(!/^[a-z0-9-]+$/.test(slug)||! /^[a-z0-9-]+$/.test(id))return;
+status.textContent=lang==='el'?'Φόρτωση παρουσίασης…':'Loading preview…';
+try{await loadFeatures();if(n!==token)return;const f=window.GS_PRODUCT_FEATURES?.[slug]?.features.find(f=>f[0]===id);if(!f)throw Error('unknown feature');const url=localURL('assets/feature-demos/'+slug+'/'+id+'.webm');const response=await fetch(url,{method:'HEAD'});if(n!==token)return;if(!response.ok||!response.headers.get('content-type')?.includes('video'))throw Error('clip unavailable');video.src=url;video.setAttribute('aria-label',lang==='el'?f[2]:f[1]);film.hidden=false;link.hidden=true;close.hidden=false;play.hidden=true;status.textContent='';await video.play();if(n!==token)return;close.focus({preventScroll:true});}catch{if(n!==token)return;stopFilm();status.textContent=lang==='el'?'Το βίντεο δεν είναι διαθέσιμο· χρησιμοποίησε τον οπτικό οδηγό.':'Preview unavailable; use the visual guide.';}}
+play.addEventListener('click',startFilm);close.addEventListener('click',()=>{stopFilm();play.focus({preventScroll:true})});video.addEventListener('error',()=>{if(!film.hidden){stopFilm();status.textContent=lang==='el'?'Το βίντεο δεν υποστηρίζεται.':'Video unavailable in this browser.';}});
+heroSpot.querySelector('.spot-bar').addEventListener('click',ev=>{if(ev.target.closest('button'))stopFilm()});document.addEventListener('visibilitychange',()=>{if(document.hidden)stopFilm()});if('IntersectionObserver' in window)new IntersectionObserver(entries=>{if(entries.every(e=>!e.isIntersecting)&&!film.hidden)stopFilm()}).observe(heroSpot);
+}}
+
+
+/* Shared accessible names for legacy icon-only controls. */
+function syncAccessibleNames(){const el=lang==='el';const labels=[['#close-lightbox','Close image','Κλείσιμο εικόνας'],['[data-spot-prev]','Previous preview','Προηγούμενη προεπισκόπηση'],['[data-spot-next]','Next preview','Επόμενη προεπισκόπηση'],['#search','Search applications','Αναζήτηση εφαρμογών']];for(const [selector,en,gr] of labels){const node=q(selector);if(node)node.setAttribute('aria-label',el?gr:en)}const lightbox=q('#lightbox');if(lightbox)lightbox.setAttribute('aria-label',el?'Μεγέθυνση εικόνας':'Image viewer');const nav=q('header nav');if(nav)nav.setAttribute('aria-label',el?'Κύρια πλοήγηση':'Main navigation');const crumb=q('.site-breadcrumb');if(crumb)crumb.setAttribute('aria-label',el?'Διαδρομή πλοήγησης':'Breadcrumb');const filterGroup=q('#gs-download-filters');if(filterGroup)filterGroup.setAttribute('aria-label',el?'Φίλτρα λήψεων':'Download filters');}
+new MutationObserver(syncAccessibleNames).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});syncAccessibleNames();
+
 apply();filter()})();
