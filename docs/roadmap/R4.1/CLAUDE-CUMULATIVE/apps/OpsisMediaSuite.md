@@ -36,3 +36,8 @@ No new certification; no release approval.
 ## R4.1 — 18/12/2026 exact CI handoff
 
 Media Suite exact 8d51ee7f5c473e4319ed2435e80cdeeb242c66aa: 12/13 CI workflows PASS, general 50122143873 job 154546829884 606/606 tests with no skips, packaged 50122143893 PASS, installer 50122144070 lifecycle + rc-security PASS, including actual TIFF byte decode and legacy registry migration refusal with unchanged installed ASAR/profile. Native 50122143849 job 154546828099 BLOCKED: no active Windows render endpoint; strict gate retained. New 048a1be46374bfa3db28c755ba697243a3ada039 adds actual renderer synthetic File/DataTransfer drop acceptance including invalid input preservation, no pathname grant; new exact CI pending. No physical drag input or audio certification. Collage visual/A3 ancestry already contained, no duplicate merge. Draft PR 55 retained; master untouched.
+
+
+### Owner decision — 18/12/2026 — physical audio scope
+
+Media Suite [374a558](https://github.com/gs-applabs/OpsisMediaSuite/commit/374a5585bb5659642f8ee96436340a19b4ab56cb): owner explicitly waives mandatory physical audio output acceptance. Absent active render endpoint is recorded as NOT_TESTED with audioVerified=false and physicalOutputVerified=false, non-blocking for software CI; real output-control errors on available endpoints still fail. No dependency, decoding, transport, installer or security test relaxed. This supersedes earlier mandatory physical audio wording only, not other acceptance requirements. No retroactive certification or production release. K-Lite 50211209903 failed at .NET download, not codec execution; new exact CI pending.
