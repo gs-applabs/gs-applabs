@@ -1,0 +1,58 @@
+name: R4.1 R7 candidate verification
+on:
+  push:
+    paths:
+      - 'tools/import-r7.py'
+      - '.github/workflows/r7-candidate-verification.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify central asset hashes
+        run: python3 tools/import-r7.py --central --mode verify
+      - name: Generate and verify detached candidates
+        shell: bash
+        run: |
+          set -euo pipefail
+          importer="$GITHUB_WORKSPACE/tools/import-r7.py"
+          export GIT_AUTHOR_NAME='R7 verification'
+          export GIT_AUTHOR_EMAIL='r7-verification@users.noreply.github.com'
+          export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
+          export GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+          verify_candidate() (
+            set -euo pipefail
+            repo="$1"; app="$2"; base="$3"
+            dir="$(mktemp -d)"
+            trap 'rm -rf "$dir"' EXIT
+            git -C "$dir" init -q
+            cd "$dir"
+            git remote add origin "https://github.com/gs-applabs/$repo.git"
+            git fetch --no-tags --depth=1 origin "$base"
+            git checkout --detach "$base"
+            before="$(git for-each-ref --format='%(refname) %(objectname)')"
+            output="$(python3 "$importer" --central --mode candidate --app "$app" --create-commit)"
+            printf '%s\n' "$output"
+            candidate="$(printf '%s\n' "$output" | sed -n 's/^Detached commit: //p')"
+            [[ "$candidate" =~ ^[0-9a-f]{40}$ ]]
+            test "$(git rev-parse "$candidate^")" = "$base"
+            test "$(git rev-parse HEAD)" = "$base"
+            test "$(git for-each-ref --format='%(refname) %(objectname)')" = "$before"
+            test -z "$(git status --porcelain)"
+            git diff --stat "$base" "$candidate"
+            git diff --check "$base" "$candidate"
+            git checkout --detach "$candidate"
+            if [[ "$app" == Media-Suite ]]; then
+              node --test test/intro.test.js
+            else
+              sha256sum wpf/OptimizerWpf/Assets/intro/intro.mp4 wpf/OptimizerWpf/Assets/intro/poster-clean.png
+            fi
+          )
+          verify_candidate GearWin GearWin 42400d1547a8f48112468d6b5b0350836d5fa015
+          verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
