@@ -3,7 +3,7 @@ window.GS_APPS = [
     "repo": "Opsis",
     "branch": "main",
     "id": "opsis",
-    "name": "OPSIS Desktop Customization",
+    "name": "OPSIS Spectrum",
     "logo": "opsis",
     "color": "#67e8f9",
     "category": "desktop",
