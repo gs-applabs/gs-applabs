@@ -44,7 +44,8 @@ function run(site, catalogueText) {
   check('wrong mirror digest rejected',!mirrorFactory(mirrorCopy)('GearWin'));
   entry.mirror.sha256=entry.installer.sha256;entry.mirror.url='https://example.com/setup.exe';
   check('wrong mirror origin rejected',!mirrorFactory(mirrorCopy)('GearWin'));
-  check('unconfigured catalogue has no active mirror',!mirrorFactory(snapshot)('GearWin'));
+  const unconfigured=JSON.parse(JSON.stringify(snapshot));for(const r of Object.values(unconfigured.releases))delete r.mirror;
+  check('unconfigured catalogue has no active mirror',!mirrorFactory(unconfigured)('GearWin'));
   return passed;
 }
 if(typeof module!=='undefined')module.exports=run;
