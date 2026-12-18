@@ -1,0 +1,125 @@
+{
+  "schema": "gs-app-labs-spectrum-r7-recovery-v1",
+  "date": "2026-12-18",
+  "archive": {
+    "name": "Spectrum-R7-Recovered.zip",
+    "sha256": "31c3439cf6040eadb147818cd1600f61294ccc3db6f9ec366f18e3919b5fbd99",
+    "size": 76961007
+  },
+  "bundle": {
+    "name": "Spectrum-R7-assets.git.bundle",
+    "sha256": "adc146778e8a2de4c5af2e4538eb8c330f5e82def68ec143c550855f4841a809",
+    "bytes": 34882022,
+    "ref": "refs/heads/r7-assets",
+    "commit": "f532d8ebbee3c92b2769f577909c9e0b2dfc9959",
+    "remote": false
+  },
+  "profile": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 450,
+    "seconds": 15,
+    "video": "h264",
+    "audio": "aac"
+  },
+  "status": {
+    "archive_verified": true,
+    "member_hashes": "20/20",
+    "remote_binary_transfer": false,
+    "production_approval": false,
+    "shared_lineup": "PGK older icon; EnterSoftOne reconstructed icon unverified; review all videos"
+  },
+  "apps": [
+    {
+      "app": "GearWin",
+      "repository": "GearWin",
+      "video_sha256": "69d2fc00fa5794bf4ad0d57a01174bae9d96848b14b22786f2062fcfa62b5838",
+      "poster_sha256": "b4f9880a3c41ef1cda579285cc759ae88f01239c4e6fe8ba43b82904b8e92d1b",
+      "inspected_commit": "758d055c788c9e470bd346cd261d40be89b9f82e",
+      "source_icon_blob": "ef2148e2e4e1210d0e6edaf7ca17429a389a98e6",
+      "status": "final icon exact; GearWin candidate adapter"
+    },
+    {
+      "app": "OPSIS",
+      "repository": "Opsis",
+      "video_sha256": "48ad9fc604d5ce1486cd54d70357157d39c07b80219fef786b4cd88281daeb68",
+      "poster_sha256": "69ad0f69608c5ac27ead06bab11cbf6505489fb4bcf45f593338e6ef96c83457",
+      "inspected_commit": "c071970aeab6a32bc97fb9eb78c29dd02c6a7ccc",
+      "source_icon_blob": null,
+      "status": "Spectrum sphere; visual comparison and build adapter pending"
+    },
+    {
+      "app": "Media-Suite",
+      "repository": "OpsisMediaSuite",
+      "video_sha256": "cb0377c56cab8c0bf358e11e8b6994d701203d6ad0deefc3b80ebeaf2e0465a2",
+      "poster_sha256": "4de731a43ab9df8779f7d43809ef2e41e3ce1462315ecfebfed62ce8eedcf7af",
+      "inspected_commit": "8859d630d27880ab7e3fd1f60528741092dda634",
+      "source_icon_blob": "fc93d91e2a35d9290019461106875e1c95c50215",
+      "status": "final icon exact; existing Media Suite importer"
+    },
+    {
+      "app": "Crawler",
+      "repository": "OpsisNewsCrawler",
+      "video_sha256": "c005b024a5dd52fbc89a6676790e9f5fb910a6dfde9fe838cf709634a57b458e",
+      "poster_sha256": "d1cafcca5f33d03c860a753933e1221e4dabf6c44b1e6ecf8a02e06a33f175b3",
+      "inspected_commit": "c221be7653fdf5b3d55d2be2c802767102005038",
+      "source_icon_blob": "5f837188189f4690009458b054f62859ae88528a",
+      "status": "final icon exact; WebView adapter pending"
+    },
+    {
+      "app": "HELLENIKA",
+      "repository": "HELLENIKA",
+      "video_sha256": "194e390e7e9bd7ac60cc2015e5a60738789eb4bb61aa7d2d008b496e77c7e49b",
+      "poster_sha256": "dcb8416a4ca6dc221c91ff85d74e25728d097cd01bb798bf9689a45d704a9e1a",
+      "inspected_commit": "48f3e5a15cef104e992446989f2fa8bdc3befa33",
+      "source_icon_blob": "6e9ae62e25909e871f9d79b9e5f57210f46878c2",
+      "status": "preview 1.5 icon exact; separate candidate, do not replace original V2"
+    },
+    {
+      "app": "Literature",
+      "repository": "Pagkosmia-Logotechnia-App",
+      "video_sha256": "30261d3d88076f42dcb64f5696db35eeab306af1e4fb2e64a806a2d2c9b37ab3",
+      "poster_sha256": "fecd1bcb42b1970651f38086856e59a30faaf3e68e54337fcd9389ae40e4ae5c",
+      "inspected_commit": "b04161a8f7a888ae236902f08ca05af0706064e1",
+      "source_icon_blob": "0477968467b1e19a1a0cefe1a297661e21f7cf24",
+      "status": "historical icon differs from current App15-preview.ico a8c0f6b61d61b8f941490fa7c00db294a429e8c8; block activation"
+    },
+    {
+      "app": "Kombos",
+      "repository": "Kombos",
+      "video_sha256": "b3d2f94a1b55b5abb8368f569e470a150dc93c571fa971c6d468e315904f24d4",
+      "poster_sha256": "36843cd7bd5f52a2965865195b4f3875674cd4912cda80d42c98d10723747bfc",
+      "inspected_commit": "9152a436fd97b6e1d53eae6b9a86a578a240fdaf",
+      "source_icon_blob": "90dba28e63b621620ce99d4e086a8b1b8669627b",
+      "status": "final icon exact; active player absent on inspected master"
+    },
+    {
+      "app": "Chronikologio",
+      "repository": "san-shmera",
+      "video_sha256": "f19e9c226e124e3ec4167e2a481e0c53b6856311a15c53f26cf53e1ac4d8b28b",
+      "poster_sha256": "46dff187a65c68b74b51716b87a5c03008e2315ab3d26ad3b974c55c8cab6bdc",
+      "inspected_commit": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+      "source_icon_blob": "d7733fa6c922d7b03bb3497bfccf80857c797535",
+      "status": "final icon exact; WPF existing paths; candidate adapter pending"
+    },
+    {
+      "app": "ENFIA-Pro",
+      "repository": "EnfiaPro",
+      "video_sha256": "0da9f12b9ceca4c7ca5287c5b5062cf0baa8f20d83d3ed457ad4c1143919ce09",
+      "poster_sha256": "2ae094ce1506508b136d6313558b226a047c8e3c794cad42ac839dc8d77d4e3a",
+      "inspected_commit": "2e849b6e4e1beee5581c0ab3a902931c6d12532f",
+      "source_icon_blob": "a7b395feca416913646f34779cfb278a92c37add",
+      "status": "final icon exact; player/installer adapter pending"
+    },
+    {
+      "app": "EnterSoftOne",
+      "repository": null,
+      "video_sha256": "b14718bd60ee027f3ee8b349b3aa1d82a3f9bdfd2c9f97ec49d976111378cfa1",
+      "poster_sha256": "d21b774ab19533d8aed3ce41a37c177d8c0f1961ce710f5fb1da5e61499c7506",
+      "inspected_commit": null,
+      "source_icon_blob": null,
+      "status": "preserve only; repository not identified and no integration authorization assumed"
+    }
+  ]
+}
