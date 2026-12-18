@@ -2,7 +2,7 @@ name: GS App Labs site - validate and publish
 on:
   push:
     branches: [main]
-    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/check_site.py', 'tools/package_public_site.py', 'tools/browser_test.py', 'tools/test_download_catalogue.cjs', 'tools/refresh_releases.py', 'distribution/catalogue-approvals.json', '.github/workflows/refresh-catalogue.yml']
+    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/check_site.py', 'tools/package_public_site.py', 'tools/browser_test.py', 'tools/test_download_catalogue.cjs', 'tools/build_offline_guide.py', 'site.webmanifest', 'tools/refresh_releases.py', 'distribution/catalogue-approvals.json', '.github/workflows/refresh-catalogue.yml']
   workflow_dispatch:
   schedule:
     - cron: '21 5 * * 1,4'
@@ -35,6 +35,8 @@ jobs:
           node --check product.js
           node --check feature-explorer.js
           node tools/test_download_catalogue.cjs
+          node --check site-worker.js
+          python tools/build_offline_guide.py
           python tools/check_site.py
       - name: Build educational feature videos and images
         run: |
