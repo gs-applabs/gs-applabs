@@ -4105,6 +4105,16 @@
           "scope": "Reuse accessible chart helper in working-list comparison for actual proposed E9 row changes, codes 1/2/3; existing comparison/confirmation logic unchanged.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-01",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "458b318aee1927f622c2024179032110a804e856",
+          "scope": "HTML report: explicit same-input historical scenario, retain failed-year rows and per-year warnings, regression test; no tax rule changes.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -16253,6 +16263,22 @@
             "result": "success"
           }
         }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-ENFIA-01",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-E07",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "458b318aee1927f622c2024179032110a804e856",
+            "scope": "HTML report: explicit same-input historical scenario, retain failed-year rows and per-year warnings, regression test; no tax rule changes."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
       }
     ],
     "scopeChanges": [
@@ -16273,6 +16299,24 @@
       }
     ],
     "activeApplicationCount": 6,
-    "currentScopeAuthority": "Owner explicit request to include ENFIA Pro"
+    "currentScopeAuthority": "Owner explicit request to include ENFIA Pro",
+    "executionPolicy": {
+      "date": "2026-12-18",
+      "mode": "one application at a time; close all actionable code and visual requirements before switching; switch only when remaining work is blocked or application is closed; record exact blockers, next resumption criterion, and separate source/acceptance evidence; never wait on CI when other actionable work exists; do not duplicate concurrent work",
+      "current": "EnfiaPro",
+      "scope": [
+        "EnfiaPro",
+        "san-shmera",
+        "OpsisNewsCrawler",
+        "Pagkosmia-Logotechnia-App",
+        "HELLENIKA",
+        "Opsis"
+      ],
+      "excluded": [
+        "R4.5",
+        "separate translation production"
+      ],
+      "productionRelease": false
+    }
   }
 }
