@@ -1,0 +1,8 @@
+# CLAUDE — OPSIS.UI FINAL / ROADMAP 4.1
+Start here. Read CLAUDE.md, LOCK.json, CI-FAILURES.md and ACCEPTANCE.md. Use the existing GitHub source; these are coordination files, not a second source producer.
+
+Canonical public repo: https://github.com/gs-applabs/Opsis.UI-public, branch candidate/ui-0.7.0, exact observed head c041d4f382d0786d51b06767e4277485ec0c4703. Main ec1377dd58874c9fd7746adc90274d555b3c5e42 is older (221 commits behind). All 18 live branch tips are ancestors of candidate; cinematic 6d4dab2e029b2b4a53cfceae44b73a1c4145df0b is 24 commits behind candidate. Historical private Opsis.UI archived=true, do not modify. Check remote heads, open PR #2 and live CI before editing; do not replay ancestor branches. Only merge/promote after exact gates and explicit owner approval for production. Do not restart the engine or create separate libraries.
+
+Run `python fetch-handoff.py --out NEW_DIRECTORY` from this folder to fetch the two exact full Git checkouts (provider and central roadmap) into a new directory. Add `--consumers` to fetch all exact pinned consumer checkouts too (may be large; private repo access via already-configured Git credentials required). The script never runs project code, installs or pushes. The provider checkout includes all source, tests, workflows, design exports and historical delivery ZIPs. See LOCK.json for precise references; old ZIPs must not be used as current binary certification. Compare current refs separately after reproducing the failures. If any fetch fails, report it and do not silently substitute a different head.
+
+Start with the three WinForms failures, then Cinematic, GearWin owner coordination, exact packaging and actual host/consumer tests. Physical QA and approval are separate. See ACCEPTANCE.md.

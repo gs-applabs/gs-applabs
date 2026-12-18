@@ -16951,7 +16951,36 @@
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
         "release": false,
-        "mergeGate": "PR42 mergeable but do not promote before exact full acceptance; physical and rights remain separate."
+        "mergeGate": "PR42 mergeable but do not promote before exact full acceptance; physical and rights remain separate.",
+        "finalCi": {
+          "windows": 50321108422,
+          "wpf": 50321108410,
+          "result": "Windows success; embedded resources success; WPF preview failed at unsealed FrameworkElementFactory LoadContent"
+        }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-14",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "1f37500b700a8834da33f65b40a756ecfa21d89f",
+            "scope": "Seal timeline template before existing smoke instantiation; no test removed"
+          }
+        ],
+        "currentCi": [
+          50336775114,
+          50336774992
+        ],
+        "certificationCreditAdded": 0,
+        "release": false,
+        "parallelHandoff": {
+          "repo": "gs-applabs/Opsis.UI-public",
+          "candidate": "c041d4f382d0786d51b06767e4277485ec0c4703",
+          "path": "docs/roadmap/R4.1/CLAUDE-OPSIS-UI-FINAL",
+          "scope": "Exact final Claude handoff, no provider changes or publication"
+        }
       }
     ],
     "scopeChanges": [

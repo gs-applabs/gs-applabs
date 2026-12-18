@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "date": "2026-12-18",
+  "policy": "R4.1 only; exact observed source, recheck heads before modifying; no publication/repin without owner approval; preserve archived private provider",
+  "candidate": "c041d4f382d0786d51b06767e4277485ec0c4703",
+  "main": "ec1377dd58874c9fd7746adc90274d555b3c5e42",
+  "cinematicAncestor": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+  "branchesContained": 18,
+  "branchesTotal": 18,
+  "oldAcceptedSource": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+  "history": {
+    "verified": 16,
+    "implemented": 1,
+    "unassessed": 1,
+    "total": 18,
+    "cinematicObserved": 55,
+    "cinematicTotal": 75
+  },
+  "sources": [
+    {
+      "id": "provider",
+      "repo": "gs-applabs/Opsis.UI-public",
+      "sha": "c041d4f382d0786d51b06767e4277485ec0c4703"
+    },
+    {
+      "id": "roadmap",
+      "repo": "gs-applabs/gs-applabs",
+      "sha": "c12ead9ef21622c68c9b13ba68541a7fd5b4bc92"
+    },
+    {
+      "id": "Opsis",
+      "repo": "gs-applabs/Opsis",
+      "sha": "c0bd25e0b6cf7e4474b76fab7b86e961d87db363"
+    },
+    {
+      "id": "Opsis-cinematic-host",
+      "repo": "gs-applabs/Opsis",
+      "sha": "bc12af448c1e187dae786c6ce087c5499026aef8"
+    },
+    {
+      "id": "Crawler",
+      "repo": "gs-applabs/OpsisNewsCrawler",
+      "sha": "d15a2aaebf49a1edf519e3939d1fb7d1d4264b43"
+    },
+    {
+      "id": "Chronikologio",
+      "repo": "gs-applabs/san-shmera",
+      "sha": "3aab31e246e6c1c08b81f796753551b5a0b8785c"
+    },
+    {
+      "id": "GearWin-source",
+      "repo": "gs-applabs/GearWin",
+      "sha": "0c0f14575f27520bbb7d07803a3ac8fffd9af565"
+    },
+    {
+      "id": "GearWin-visual",
+      "repo": "gs-applabs/GearWin",
+      "sha": "4a4a6302a32ef72aeed643f10f1509afd65c0926"
+    },
+    {
+      "id": "Kombos",
+      "repo": "gs-applabs/Kombos",
+      "sha": "7ccfbaab6e952c2216466ad7e062c871080bda93"
+    },
+    {
+      "id": "HELLENIKA",
+      "repo": "gs-applabs/HELLENIKA",
+      "sha": "24593355a9cbd224ba2a7ffff375a295e813f3bc"
+    },
+    {
+      "id": "PGK",
+      "repo": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "sha": "aaab63f0d3a8b447ecbdd4597b916f090237d677"
+    },
+    {
+      "id": "ENFIA",
+      "repo": "gs-applabs/EnfiaPro",
+      "sha": "f6a93f0a917b07767f836f8d2e4fd1f2c548c4ed"
+    }
+  ],
+  "centralFiles": [
+    "docs/roadmap/R4.1/MASTER-ROADMAP.md",
+    "docs/roadmap/R4.1/TASKS.json",
+    "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/apps/Opsis.UI-public.md",
+    "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/CONVERSATION-REQUIREMENTS.json",
+    "docs/roadmap/R4.1/CLAUDE-CUMULATIVE/R41-KEYBOARD-COMPATIBILITY-01.md",
+    "docs/roadmap/OPSIS-UI-FINAL-RELEASE-HANDOFF.md",
+    "docs/roadmap/OPSIS-UI-CANONICAL-PROVIDER-LOCK.json",
+    "docs/roadmap/OPSIS-UI-ADOPTION-PLAN.json",
+    "docs/roadmap/OPSIS-UI-CLOSURE24-IMPLEMENTATION-FIRST.json",
+    "docs/roadmap/FINAL-PHYSICAL-QA-CLAUDE-DESKTOP.md",
+    "tools/roadmap/verify-unified-adoption.py",
+    "tools/roadmap/stage-ui-adoption.py",
+    "tools/roadmap/test-unified-ui-packager.py"
+  ],
+  "providerFiles": [
+    "docs/R41-ALL-BRANCH-CONVERGENCE.md",
+    "docs/cinematic-engine/CLAUDE-HANDOFF-R152.md",
+    "docs/cinematic-engine/R118-VULKAN-PHYSICAL-EVIDENCE.md",
+    ".github/workflows/ci.yml",
+    ".github/workflows/wpf-public-candidate.yml",
+    ".github/workflows/composition-smoke.yml",
+    ".github/workflows/cinematic-r134.yml",
+    "delivery/unified-0.7.0-exact/manifest.json",
+    "delivery/unified-0.7.0-exact/WPF-manifest.json",
+    "delivery/unified-0.7.0-exact/Opsis.UI-unified-0.7.0-development.zip",
+    "delivery/unified-0.7.0-exact/Opsis.UI.Wpf-0.6.1-net11.zip",
+    "design/opsis-ui6-manifest.json"
+  ],
+  "jobs": [
+    {
+      "run": 50261123494,
+      "job": 155019760161,
+      "owner": "WinForms",
+      "result": "FAIL",
+      "passed": 236,
+      "total": 239,
+      "tests": [
+        "SharedTests.RegistrarReportsTakenAndOk",
+        "SharedTests.OpsisOwnShortcutsAreNotReserved",
+        "FlatSliderTests.ThumbScalesWithDpi"
+      ]
+    },
+    {
+      "run": 50261123693,
+      "job": 155019760411,
+      "owner": "Cinematic quick Linux",
+      "result": "FAIL"
+    },
+    {
+      "run": 50261123693,
+      "job": 155019760716,
+      "owner": "Cinematic quick Windows",
+      "result": "FAIL"
+    },
+    {
+      "run": 50261123693,
+      "job": 155019760691,
+      "owner": "Cinematic focused Linux",
+      "result": "FAIL"
+    },
+    {
+      "run": 50261123693,
+      "job": 155019760714,
+      "owner": "Cinematic focused Windows",
+      "result": "FAIL"
+    },
+    {
+      "run": 50261123693,
+      "job": 155019760709,
+      "owner": "Current host contract",
+      "result": "PASS"
+    },
+    {
+      "run": 50261123538,
+      "job": 155019761488,
+      "owner": "Native Composition",
+      "result": "PASS"
+    },
+    {
+      "run": 50261123538,
+      "job": 155020229371,
+      "owner": "OPSIS 3800 Composition",
+      "result": "PASS"
+    },
+    {
+      "run": 50261123538,
+      "job": 155021448571,
+      "owner": "Unified package",
+      "result": "FAIL",
+      "cause": "exact successful artifacts unavailable"
+    },
+    {
+      "run": 50261123487,
+      "job": 155019761104,
+      "owner": "WPF producer",
+      "result": "PASS"
+    },
+    {
+      "run": 50261123487,
+      "job": 155020734442,
+      "owner": "GearWin visual",
+      "result": "FAIL",
+      "passed": 2862,
+      "total": 2873
+    },
+    {
+      "run": 50261123487,
+      "job": 155020734610,
+      "owner": "GearWin source diagnostic",
+      "result": "FAIL",
+      "passed": 2861,
+      "total": 2873
+    },
+    {
+      "run": 50261123487,
+      "job": 155020734379,
+      "owner": "HELLENIKA",
+      "result": "PASS"
+    },
+    {
+      "run": 50261123487,
+      "job": 155020734464,
+      "owner": "ENFIA",
+      "result": "PASS"
+    },
+    {
+      "run": 50261123487,
+      "job": 155020734515,
+      "owner": "Kombos",
+      "result": "PASS"
+    },
+    {
+      "run": 50261123487,
+      "job": 155020734523,
+      "owner": "PGK synthetic",
+      "result": "PASS"
+    }
+  ],
+  "remaining": [
+    "GS3-U09.3",
+    "GS3-U10.3"
+  ],
+  "physical": "NOT_TESTED",
+  "artifact": {
+    "source": "86e34e326175d818b8e9de756c2bc2a84fe741b6",
+    "permanentCommit": "55271412f29883642949f5391263da029aaf33c5",
+    "innerSha256": "c695a8737d1aaa94bfb968112718848b8f9b5566b803d2eb10de133529381abe",
+    "wpfInnerSha256": "0f8445a9d2038a1624bea73cf06ec4ed3649fb0537621efb5acb58d5de8fb271",
+    "outerArtifact": 16721696544,
+    "wpfArtifact": 16716909385,
+    "status": "historical exact development artifact, NOT current candidate output"
+  }
+}
