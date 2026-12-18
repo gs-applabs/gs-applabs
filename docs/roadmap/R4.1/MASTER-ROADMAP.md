@@ -949,3 +949,7 @@ Close one application's actionable source and visual scope before switching. Whe
 ### R41-FOCUSED-APP-ENFIA-01
 - [ENFIA Pro 458b318](https://github.com/gs-applabs/EnfiaPro/commit/458b318aee1927f622c2024179032110a804e856) — HTML report: explicit same-input historical scenario, retain failed-year rows and per-year warnings, regression test; no tax rule changes.
 - Known external constraints: primary historical law/forms and official data coverage, independent comparison with real official assessments, reviewed rule publication and hosting, signing and production approval. These do not excuse remaining actionable code. Exact WPF candidate and basic CI passed on c7624e1; new revision pending verification. No new requirement credit.
+
+### 2026-12-18 — R41-FOCUSED-APP-ENFIA-02
+- [ENFIA Pro da82cd7](https://github.com/gs-applabs/EnfiaPro/commit/da82cd7cf3f1b0987c6e8c9e39f5f12ee9aa66a8) — Exact local shortcut admission; protect editor gestures and AltGr/Windows modifiers; suppress repeat actions; improve command palette keyboard and item-only double click; 15 parameterized cases. Previous report revision passed both CI.
+- Exact prior report CI 50276261820 and 50276262063 passed. New revision CI pending; no new requirement completion credit. Continue ENFIA application-first closure; legal evidence and production decisions remain distinct blockers.

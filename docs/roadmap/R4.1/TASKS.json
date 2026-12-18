@@ -4115,6 +4115,16 @@
           "scope": "HTML report: explicit same-input historical scenario, retain failed-year rows and per-year warnings, regression test; no tax rule changes.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-02",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "da82cd7cf3f1b0987c6e8c9e39f5f12ee9aa66a8",
+          "scope": "Exact local shortcut admission; protect editor gestures and AltGr/Windows modifiers; suppress repeat actions; improve command palette keyboard and item-only double click; 15 parameterized cases. Previous report revision passed both CI.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -16279,6 +16289,29 @@
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
         "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-APP-ENFIA-02",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-E07",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "da82cd7cf3f1b0987c6e8c9e39f5f12ee9aa66a8",
+            "scope": "Exact local shortcut admission; protect editor gestures and AltGr/Windows modifiers; suppress repeat actions; improve command palette keyboard and item-only double click; 15 parameterized cases. Previous report revision passed both CI."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "previousPassCi": {
+          "commit": "458b318aee1927f622c2024179032110a804e856",
+          "successfulRuns": [
+            50276261820,
+            50276262063
+          ]
+        }
       }
     ],
     "scopeChanges": [
