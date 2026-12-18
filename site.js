@@ -43,4 +43,49 @@ if(header&&mainNav&&controls){
  header.classList.add('mobile-nav-ready');setMenu(false);
 }
 for(const wrap of all('.table-wrap')){wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.dataset.scrollRegion='true';}
+
+/* R4.1: local universal search, using the existing feature catalogue only on demand. */
+const siteScript=document.querySelector('script[src$="site.js"]');
+const siteBase=new URL('./',siteScript.src);
+const localURL=path=>new URL(path,siteBase).href;
+const langIndex=()=>document.documentElement.lang==='el'?1:0;
+const make=(tag,txt,cls)=>{const n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
+const normSearch=v=>String(v||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/ς/g,'σ');
+const searchNav=make('a','Search','site-search-link');searchNav.href=localURL('features/');searchNav.dataset.en='Search';searchNav.dataset.el='Αναζήτηση';searchNav.dataset.globalSearch='true';
+if(mainNav)mainNav.prepend(searchNav);
+const searchDialog=make('dialog',undefined,'universal-search');searchDialog.id='gs-universal-search';searchDialog.setAttribute('aria-labelledby','gs-search-title');
+const searchHead=make('div',undefined,'universal-search-head'),searchTitle=make('h2','Search GS App Labs'),searchClose=make('button','×');
+searchTitle.id='gs-search-title';searchTitle.dataset.en='Search GS App Labs';searchTitle.dataset.el='Αναζήτηση στο GS App Labs';searchClose.type='button';searchClose.className='search-close';searchHead.append(searchTitle,searchClose);
+const searchInput=make('input');searchInput.type='search';searchInput.id='gs-search-query';searchInput.autocomplete='off';searchInput.maxLength=200;
+const searchLabel=make('label','Applications, features, help and releases');searchLabel.htmlFor=searchInput.id;searchLabel.dataset.en='Applications, features, help and releases';searchLabel.dataset.el='Εφαρμογές, λειτουργίες, βοήθεια και εκδόσεις';
+const searchStatus=make('p',undefined,'fine');searchStatus.setAttribute('role','status');
+const searchResults=make('div',undefined,'universal-results');searchDialog.append(searchHead,searchLabel,searchInput,searchStatus,searchResults);document.body.append(searchDialog);
+let featureLoad=null,searchOrigin=null,featureFailed=false;
+function loadFeatures(){if(window.GS_PRODUCT_FEATURES)return Promise.resolve();if(featureLoad)return featureLoad;featureLoad=new Promise((resolve,reject)=>{const existing=all('script[src]').find(s=>s.src===localURL('product-features.js'));if(existing&&window.GS_PRODUCT_FEATURES){resolve();return}const script=make('script');script.src=localURL('product-features.js');script.onload=()=>window.GS_PRODUCT_FEATURES?resolve():reject(Error('catalogue missing'));script.onerror=()=>{script.remove();reject(Error('catalogue unavailable'))};document.head.append(script)}).catch(e=>{featureLoad=null;featureFailed=true;throw e});return featureLoad}
+function searchRecords(){
+ const apps=window.GS_APPS||[], features=window.GS_PRODUCT_FEATURES||{};
+ const rows=apps.map(a=>({type:['Application','Εφαρμογή'],title:[a.name,a.name],desc:[a.en?.[1]||'',a.el?.[1]||''],path:a.id+'/',hay:[a.name,a.id,...(a.en||[]),...(a.el||[])].join(' ')}));
+ if(features['opsis-ui'])rows.push({type:['Developer library','Βιβλιοθήκη ανάπτυξης'],title:['OPSIS.UI','OPSIS.UI'],desc:['Shared design library','Κοινή βιβλιοθήκη σχεδιασμού'],path:'opsis-ui/',hay:'OPSIS UI shared design library κοινή βιβλιοθήκη σχεδιασμού'});
+ for(const [slug,a] of Object.entries(features))for(const f of a.features){const stage=f[10]==='preview-r41'?['R4.1 development preview','Προεπισκόπηση R4.1']:f[10]==='planned-r4'?['Roadmap objective','Στόχος Roadmap']:f[10]?['Development documentation','Τεκμηρίωση ανάπτυξης']:['Documented overview','Τεκμηριωμένη επισκόπηση'];rows.push({type:stage,title:[f[1],f[2]],desc:[a.name+' · '+f[3],a.name+' · '+f[4]],path:slug+'/#'+f[0],hay:[a.name,slug,...f.slice(0,9)].join(' ')})}
+ for(const a of apps){const r=releaseRecord(a.repo);if(r)rows.push({type:['Published release','Δημοσιευμένη έκδοση'],title:[a.name+' '+r.tag,a.name+' '+r.tag],desc:['Official release and checksum','Επίσημη έκδοση και SHA-256'],path:a.id+'/',hay:a.name+' '+r.tag+' release download installer λήψη έκδοση εγκατάσταση'})}
+ for(const [anchor,en,el] of [['faq','FAQ and support','Συχνές ερωτήσεις και υποστήριξη'],['security','Download verification and security','Επαλήθευση λήψεων και ασφάλεια'],['privacy','Privacy','Απόρρητο'],['roadmap','Development roadmap','Πορεία ανάπτυξης']])rows.push({type:['Help','Βοήθεια'],title:[en,el],desc:['Support centre','Κέντρο υποστήριξης'],path:'support.html#'+anchor,hay:en+' '+el});
+ return rows;
+}
+function renderUniversal(){const i=langIndex(),terms=normSearch(searchInput.value).trim().split(/\s+/).filter(Boolean);const rows=searchRecords();const hits=terms.length?rows.filter(r=>terms.every(t=>normSearch(r.hay).includes(t))):rows.filter(r=>r.type[0]==='Application'||r.type[0]==='Help');searchStatus.textContent=(i?hits.length+' αποτελέσματα':hits.length+' results')+(featureFailed?(i?' · Δεν φορτώθηκαν οι λειτουργίες':' · Feature catalogue unavailable'):'');searchResults.replaceChildren(...hits.slice(0,40).map(r=>{const a=make('a',undefined,'universal-result');a.href=localURL(r.path);a.append(make('small',r.type[i]),make('strong',r.title[i]),make('span',r.desc[i]));return a}));if(hits.length>40){const more=make('a',i?'Περισσότερες λειτουργίες →':'More features →','secondary');const u=new URL('features/',siteBase);u.searchParams.set('q',searchInput.value);more.href=u.href;searchResults.append(more)}}
+function syncSearch(){const i=langIndex();searchClose.setAttribute('aria-label',i?'Κλείσιμο αναζήτησης':'Close search');searchInput.placeholder=i?'π.χ. φόντα, υπότιτλοι, Ε9':'e.g. wallpapers, subtitles, E9';renderUniversal()}
+function openSearch(ev){if(typeof searchDialog.showModal!=='function')return;ev.preventDefault();if(searchDialog.open)return;searchOrigin=ev.currentTarget;featureFailed=false;syncSearch();searchDialog.showModal();searchInput.focus();loadFeatures().then(()=>{if(searchDialog.open)renderUniversal()}).catch(()=>{if(searchDialog.open)renderUniversal()})}
+all('[data-global-search]').forEach(a=>a.addEventListener('click',openSearch));searchInput.addEventListener('input',renderUniversal);searchClose.addEventListener('click',()=>searchDialog.close());searchDialog.addEventListener('click',ev=>{if(ev.target===searchDialog)searchDialog.close()});searchDialog.addEventListener('close',()=>{if(searchOrigin?.isConnected&&!searchOrigin.closest('[hidden]'))searchOrigin.focus({preventScroll:true});else q('#gs-mobile-nav')?.focus({preventScroll:true})});new MutationObserver(()=>{if(searchDialog.open)syncSearch()}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+/* Current location breadcrumb, generated from existing product routes. */
+const rel=location.pathname.startsWith(siteBase.pathname)?location.pathname.slice(siteBase.pathname.length):'';
+const slug=rel.split('/')[0].replace(/\.html$/,'');
+const currentApp=(window.GS_APPS||[]).find(a=>a.id===slug);
+const special={features:['Features','Λειτουργίες'],support:['Support','Υποστήριξη'],'opsis-ui':['OPSIS.UI','OPSIS.UI']};
+const currentName=currentApp?[currentApp.name,currentApp.name]:special[slug];
+if(currentName&&q('main')){const crumb=make('nav',undefined,'shell site-breadcrumb');crumb.setAttribute('aria-label','Breadcrumb');const home=make('a','Home');home.href=localURL('index.html');home.dataset.en='Home';home.dataset.el='Αρχική';const separator=make('span','/');separator.setAttribute('aria-hidden','true');const cur=make('span',currentName[0]);cur.dataset.en=currentName[0];cur.dataset.el=currentName[1];cur.setAttribute('aria-current','page');crumb.append(home,separator,cur);q('main').before(crumb)}
+/* Feature-first hero: real captured screens, no automatic video or fabricated logo. */
+const heroSpot=q('#gs-hero-spotlight'),homeFeatures=all('.home-feature');
+if(heroSpot&&homeFeatures.length){let active=0;const image=heroSpot.querySelector('img'),title=heroSpot.querySelector('.spot-title'),link=heroSpot.querySelector('.spot-link'),count=heroSpot.querySelector('.spot-count');
+function showSpot(index){active=(index+homeFeatures.length)%homeFeatures.length;const source=homeFeatures[active],img=source.querySelector('img'),heading=source.querySelector('h3'),target=source.querySelector('.home-feature-media');if(!img||!heading||!target)return;image.src=img.src;image.alt=img.alt;title.textContent=heading.dataset[lang]||heading.textContent;link.href=target.href;count.textContent=(active+1)+' / '+homeFeatures.length;heroSpot.querySelectorAll('[data-spot-index]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===active)))}
+const dots=heroSpot.querySelector('.spot-dots');homeFeatures.forEach((card,i)=>{const b=make('button',String(i+1));b.type='button';b.dataset.spotIndex=String(i);b.setAttribute('aria-label',card.querySelector('.eyebrow').textContent);b.addEventListener('click',()=>showSpot(i));dots.append(b)});heroSpot.querySelector('[data-spot-prev]').addEventListener('click',()=>showSpot(active-1));heroSpot.querySelector('[data-spot-next]').addEventListener('click',()=>showSpot(active+1));new MutationObserver(()=>showSpot(active)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});showSpot(0);heroSpot.hidden=false;}
+
 apply();filter()})();
