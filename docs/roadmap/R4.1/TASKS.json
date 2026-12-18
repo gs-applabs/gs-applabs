@@ -2145,6 +2145,28 @@
           "scope": "Explicit affirmative GEDCOM import consent, no read on refusal, sanitized failure retains prior preview, IDisposable cleanup integrated into existing ClearWorkspace, synthetic smoke and source/privacy audit. No export/network path or rights approval.",
           "certificationCreditAdded": 2,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-12",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "949152926a3ef6b4b4af4598c1237e81f30d27b6",
+          "commit": "949152926a3ef6b4b4af4598c1237e81f30d27b6",
+          "scope": "Existing atlas page fit, map coverage counts, invariant WGS84 clipboard, keyboard and accessibility actions, unknown-location disablement and dateline fallback smoke. No new dataset, rights clearance or inferred borders.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-12",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "47b7f908b314327ddfdd58f7cb5a73457741342f",
+          "commit": "47b7f908b314327ddfdd58f7cb5a73457741342f",
+          "scope": "Existing chronology view gets structured date/title/region theme-aware row template, keeps stable selection and ordering, extends smoke for layout and mode switching.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -16788,6 +16810,50 @@
           50304376099,
           50304375223
         ],
+        "fullSourceCompletionPercent": null,
+        "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-12",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "san-shmera-CULTURAL",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "949152926a3ef6b4b4af4598c1237e81f30d27b6",
+            "scope": "Existing atlas page fit, map coverage counts, invariant WGS84 clipboard, keyboard and accessibility actions, unknown-location disablement and dateline fallback smoke. No new dataset, rights clearance or inferred borders."
+          },
+          {
+            "workstream": "san-shmera-CULTURAL",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "47b7f908b314327ddfdd58f7cb5a73457741342f",
+            "scope": "Existing chronology view gets structured date/title/region theme-aware row template, keeps stable selection and ordering, extends smoke for layout and mode switching."
+          }
+        ],
+        "existingImplementationAudit": {
+          "baseline": "0d0589c2de8fae7e5bf92f84a348b07adef297c7",
+          "scope": "Atlas, existing 16 literary candidate locations, chronology, plugin adapter, feed and existing host tests. R3-ACCELERATION-CRITERIA and R3-EVIDENCE-STATUS both lack exact original GS3-C05 requirement; no ABI changes or duplicate adapter."
+        },
+        "previousPassCi": {
+          "runs": [
+            50303161927,
+            50303161846,
+            50304376099,
+            50304375223
+          ],
+          "scope": "10 Core test step passed (job advanced to Plugin tests; detailed log unavailable at observation), WPF embedded-resource steps completed successfully in 10 and 11. Installed preview/full CI outstanding."
+        },
+        "intermediateCi": [
+          50305223463,
+          50305223480
+        ],
+        "currentCi": [
+          50305514928,
+          50305515004
+        ],
+        "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
         "release": false
       }
