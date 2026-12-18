@@ -1,3 +1,7 @@
 # GS App Labs static website
 
 No build dependencies; serve this repository root as static files. GitHub Pages: Settings → Pages → Source: GitHub Actions, then run the workflow GS App Labs site - validate and publish. The website presents nine applications and the shared developer library; only the six existing catalogue repositories have download controls. The other four product pages are development-only, without installers. Static download links point to exact catalogue snapshot releases, and the live catalogue uses explicit repository/tag/asset identity. The workflow refreshes release data in the deployed artifact, validates local links and tests the actual browser experience before publication. The committed release-data.js remains the initial fallback catalogue. No paid services, account forms or tracking scripts are required. The screenshot gallery depicts real Windows CI renders, not proof of comprehensive testing.
+
+## R4.1 identity reconciliation
+
+The product name is OPSIS Spectrum (the existing Opsis repository and release identity remain unchanged). Spectrum and HELLENIKA pages use text-only identity pending verification of current development artwork. The Media Suite development icon uses the provenance documented in docs/BRANDING.md; its appearance is not a claim about released installer artwork. Existing capture evidence and exact release links are unchanged. Studio-style treatments apply only to verified icon assets, not to the underlying logo geometry. Browser and deployment validation remain separate from this source change.
