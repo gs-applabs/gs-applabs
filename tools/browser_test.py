@@ -15,6 +15,9 @@ with sync_playwright() as p:
         errors=[];page.on("pageerror",lambda e: errors.append(str(e)))
         page.goto(base,wait_until="domcontentloaded")
         assert page.locator(".appcard:visible").count()==9
+        assert page.locator('meta[name="referrer"]').get_attribute("content")=="strict-origin-when-cross-origin"
+        assert page.locator('script[type="application/ld+json"]').count()==1
+        assert page.request.get(base+"robots.txt").ok
         assert page.locator(".development-notice").is_visible()
         assert page.locator(".appcard .product-stage").count()==9
         assert page.locator("#downloads tbody tr").count()==6
