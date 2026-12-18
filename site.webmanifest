@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "GS App Labs — Software Experience Portal",
+  "short_name": "GS App Labs",
+  "description": "Independent software studio · development website",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "lang": "en"
+}
