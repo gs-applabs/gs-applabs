@@ -23,7 +23,9 @@ files.add(manifest)
 for item in media:
     stem='assets/feature-demos/'+item['product']+'/'+item['feature']
     assert item['video']==stem+'.webm' and item['poster']==stem+'.webp'
-    for k in ('video','poster'):files.add(item[k])
+    assert item['mp4']==stem+'.mp4'
+    for k in ('video','poster','mp4'):files.add(item[k])
+    assert (ROOT/item['mp4']).stat().st_size==item['mp4_bytes']
     assert (ROOT/item['video']).stat().st_size==item['bytes']
 OUT.mkdir(parents=True)
 inventory=[]
