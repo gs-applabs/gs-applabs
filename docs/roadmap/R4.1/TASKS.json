@@ -2391,7 +2391,20 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-03",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "1a973988996bcae5a12c6e22bf8b6127171ddbe4",
+          "commit": "8d10fb2f8ced39fb13f2ca89c96703509deaeaf7",
+          "scope": "Respect cancellation of declaration replacement, unify existing import year input bounds across snapshot and import, guard work-list consent, accessible prompt input. Ten boundary regression cases added at exact head. No tax-rule change.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "EnfiaPro-E05",
@@ -3079,6 +3092,17 @@
             "e741c082d6243f82e2a337084b9d73ea32f63ba7"
           ],
           "scope": "Corpus phrase/whole-word search now supports pre-scan language, author and genre scopes; scoped progress and existing exact matching/ranking."
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-03",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "9b1795b8bf29e1d42611632d2d870322a224d92e",
+          "commit": "9b1795b8bf29e1d42611632d2d870322a224d92e",
+          "scope": "Stage additive profile merge on private state before applying, enforce the existing 16 MiB serialized size limit and preserve live notes on rejected merge; regression source. No translation edits.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ],
       "evidence": {
@@ -3967,7 +3991,20 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-03",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "03c83393fdb01c2c6e6fb3c395afbde473ed74fb",
+          "commit": "03c83393fdb01c2c6e6fb3c395afbde473ed74fb",
+          "scope": "Require recognized reading-profile JSON shape, preserve unrelated primary bytes and recover valid backup where available; smoke assertions for backup/no-backup cases. No corpus edits.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "HELLENIKA-UI-ADOPTION",
@@ -15732,6 +15769,37 @@
             "branch": "integration/r41-unified",
             "commit": "63f0a04400cc9b06ae3f0d86b125d3c4dbe2591e",
             "scope": "Conservative fuzzy headline dedup retains differing numeric facts, short numbers, signed quantities and percentages; six regression cases added. Exact title dedup unchanged; broader semantic identity remains open."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-ULTRA-GIGA-03",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-E04",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "8d10fb2f8ced39fb13f2ca89c96703509deaeaf7",
+            "head": "1a973988996bcae5a12c6e22bf8b6127171ddbe4",
+            "scope": "Respect cancellation of declaration replacement, unify existing import year input bounds across snapshot and import, guard work-list consent, accessible prompt input. Ten boundary regression cases added at exact head. No tax-rule change."
+          },
+          {
+            "workstream": "HELLENIKA-READER",
+            "repo": "HELLENIKA",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "9b1795b8bf29e1d42611632d2d870322a224d92e",
+            "scope": "Stage additive profile merge on private state before applying, enforce the existing 16 MiB serialized size limit and preserve live notes on rejected merge; regression source. No translation edits."
+          },
+          {
+            "workstream": "Pagkosmia-Logotechnia-App-READER",
+            "repo": "Pagkosmia-Logotechnia-App",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "03c83393fdb01c2c6e6fb3c395afbde473ed74fb",
+            "scope": "Require recognized reading-profile JSON shape, preserve unrelated primary bytes and recover valid backup where available; smoke assertions for backup/no-backup cases. No corpus edits."
           }
         ],
         "certificationCreditAdded": 0,
