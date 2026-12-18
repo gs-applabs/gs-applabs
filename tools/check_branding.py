@@ -3,6 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import json
+import hashlib
 import re
 import xml.etree.ElementTree as ET
 
@@ -69,7 +70,20 @@ def main():
             require(head[:4]==b'RIFF' and head[8:12]==b'WEBP',f'{path}: invalid WebP signature')
         except OSError as error:
             errors.append(str(error))
-    require(not list((ROOT/'assets').rglob('*.png')), 'Legacy PNG present in public branding assets')
+    # Recovered intro posters are exact archival application masters, not public
+    # branding replacements. Admit only the ten pinned paths and bytes.
+    registry = json.loads((ROOT/'docs/roadmap/R4.1/INTRO-R7-RECOVERY.json').read_text(encoding='utf-8'))
+    allowed_names = {'Chronikologio','Crawler','ENFIA-Pro','EnterSoftOne','GearWin','HELLENIKA','Kombos','Literature','Media-Suite','OPSIS'}
+    pins = {a['app']: a['poster_sha256'] for a in registry['apps']}
+    require(set(pins) == allowed_names and len(registry['apps']) == 10, 'Unexpected R7 poster registry')
+    archive = ROOT/'assets/intro-r7/posters'
+    expected = {archive/(name+'.png') for name in allowed_names}
+    actual = set((ROOT/'assets').rglob('*.png'))
+    require(actual == expected, 'Unexpected PNG present or missing pinned archive poster: '+str(sorted(str(p.relative_to(ROOT)) for p in actual ^ expected)))
+    for name in sorted(allowed_names):
+        p = archive/(name+'.png')
+        require(p.is_file() and not p.is_symlink() and hashlib.sha256(p.read_bytes()).hexdigest() == pins.get(name), 'R7 poster integrity mismatch: '+name)
+    # check_ref and the WebP catalogue checks above still reject PNG in public pages.
     if errors:
         raise SystemExit('\n'.join(errors))
     print('Branding checks passed: 25 website pages, 12 adaptive pairs, 9 application listings, 7 social assets.')
