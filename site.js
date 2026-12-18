@@ -88,4 +88,39 @@ if(heroSpot&&homeFeatures.length){let active=0;const image=heroSpot.querySelecto
 function showSpot(index){active=(index+homeFeatures.length)%homeFeatures.length;const source=homeFeatures[active],img=source.querySelector('img'),heading=source.querySelector('h3'),target=source.querySelector('.home-feature-media');if(!img||!heading||!target)return;image.src=img.src;image.alt=img.alt;title.textContent=heading.dataset[lang]||heading.textContent;link.href=target.href;count.textContent=(active+1)+' / '+homeFeatures.length;heroSpot.querySelectorAll('[data-spot-index]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===active)))}
 const dots=heroSpot.querySelector('.spot-dots');homeFeatures.forEach((card,i)=>{const b=make('button',String(i+1));b.type='button';b.dataset.spotIndex=String(i);b.setAttribute('aria-label',card.querySelector('.eyebrow').textContent);b.addEventListener('click',()=>showSpot(i));dots.append(b)});heroSpot.querySelector('[data-spot-prev]').addEventListener('click',()=>showSpot(active-1));heroSpot.querySelector('[data-spot-next]').addEventListener('click',()=>showSpot(active+1));new MutationObserver(()=>showSpot(active)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});showSpot(0);heroSpot.hidden=false;}
 
+
+/* Platform-aware download panels. Existing releaseRecord is the sole gate for Windows installers. */
+const platformRules={
+ Opsis:{windows:['Windows x64'],note:['Check the published release requirements for supported Windows versions.','Έλεγξε τις απαιτήσεις της δημοσιευμένης έκδοσης για τις υποστηριζόμενες εκδόσεις Windows.']},
+ GearWin:{windows:['Windows 11 x64']},
+ OpsisMediaSuite:{windows:['Windows 10','Windows 11']},
+ OpsisNewsCrawler:{windows:['Windows 11']},
+ Kombos:{windows:['Windows'],note:['Check the published release requirements.','Έλεγξε τις απαιτήσεις της δημοσιευμένης έκδοσης.']},
+ 'san-shmera':{windows:['Windows 11']}
+};
+const platformApps=[...(window.GS_APPS||[]),{id:'opsis-ui',repo:'Opsis.UI-public',name:'OPSIS.UI'}];
+function bi(node,en,el){node.dataset.en=en;node.dataset.el=el;node.textContent=lang==='el'?el:en;return node;}
+function platformRow(parent,name,record,repo){const row=make('div',undefined,'platform-download-row');row.append(make('strong',name));
+ if(record){const btn=make('a',undefined,'primary');btn.href=record.installer.url;btn.dataset.platformDownload=repo;btn.textContent='GitHub · '+record.tag;row.append(btn);}
+ else {const btn=make('button',undefined,'secondary');btn.type='button';btn.disabled=true;bi(btn,'Not available','Μη διαθέσιμο');row.append(btn);}
+ parent.append(row);
+}
+function downloadPanel(app){const section=make('section',undefined,'gs-platform-downloads');section.dataset.platformRepo=app.repo;
+ section.append(bi(make('h4'),'Download by operating system','Λήψεις ανά λειτουργικό'));
+ const record=releaseRecord(app.repo),rule=platformRules[app.repo];
+ const platforms=rule?.windows||['Windows'];
+ for(const platform of platforms)platformRow(section,platform,record,app.repo);
+ if(rule?.note)section.append(bi(make('p',undefined,'fine'),...rule.note));
+ if(rule?.windows.length===2)section.append(bi(make('p',undefined,'fine'),'Both Windows versions use the same published installer.','Οι δύο εκδόσεις Windows χρησιμοποιούν τον ίδιο δημοσιευμένο εγκαταστάτη.'));
+ for(const os of ['Linux','macOS','Android','iOS'])platformRow(section,os,null,app.repo);
+ if(record){const actions=make('div',undefined,'platform-download-actions');const checksum=make('a','SHA-256');checksum.href=record.checksum;const notes=make('a');notes.href=record.release;bi(notes,'Release notes','Σημειώσεις έκδοσης');actions.append(checksum,notes);if(record.portable){const portable=make('a');portable.href=record.portable;bi(portable,'Windows portable','Windows portable');actions.append(portable)}section.append(actions);}
+ else section.append(bi(make('p',undefined,'fine'),'No approved public installer in the current catalogue.','Δεν υπάρχει εγκεκριμένος δημόσιος εγκαταστάτης στον τρέχοντα κατάλογο.'));
+ const mirror=make('button',undefined,'secondary platform-mirror');mirror.type='button';mirror.disabled=true;bi(mirror,'SourceForge · not configured','SourceForge · δεν έχει συνδεθεί');section.append(mirror);
+ return section;
+}
+for(const card of all('.appcard')){const app=platformApps.find(a=>a.id===card.dataset.app);const body=card.querySelector('.card-body');if(app&&body)body.append(downloadPanel(app));}
+const productSlug=q('[data-product-tour]')?.dataset.productTour;
+const productApp=platformApps.find(a=>a.id===productSlug);
+const installPanel=q('.install-panel');if(productApp&&installPanel)installPanel.append(downloadPanel(productApp));
+
 apply();filter()})();
