@@ -26,7 +26,7 @@ def build(root,base=None):
         file=root/page
         html=file.read_text(encoding='utf-8')
         assert '</head>' in html,page
-        metadata=['<meta name="referrer" content="strict-origin-when-cross-origin">']
+        metadata=['<meta name="referrer" content="strict-origin-when-cross-origin">','<meta http-equiv="Content-Security-Policy" content="object-src \'none\'; base-uri \'self\'; form-action \'none\'">']
         if page in aliases:metadata.append('<meta name="robots" content="noindex,follow">')
         if base:
             url=base+route
