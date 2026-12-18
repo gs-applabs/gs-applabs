@@ -89,14 +89,18 @@ function showSpot(index){active=(index+homeFeatures.length)%homeFeatures.length;
 const dots=heroSpot.querySelector('.spot-dots');homeFeatures.forEach((card,i)=>{const b=make('button',String(i+1));b.type='button';b.dataset.spotIndex=String(i);b.setAttribute('aria-label',card.querySelector('.eyebrow').textContent);b.addEventListener('click',()=>showSpot(i));dots.append(b)});heroSpot.querySelector('[data-spot-prev]').addEventListener('click',()=>showSpot(active-1));heroSpot.querySelector('[data-spot-next]').addEventListener('click',()=>showSpot(active+1));new MutationObserver(()=>showSpot(active)).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});showSpot(0);heroSpot.hidden=false;}
 
 
-/* Platform-aware download panels. Existing releaseRecord is the sole gate for Windows installers. */
+/* Platform data derived from repository release documentation; never infer support from OS of visitor. */
 const platformRules={
- Opsis:{windows:['Windows x64'],note:['Check the published release requirements for supported Windows versions.','Έλεγξε τις απαιτήσεις της δημοσιευμένης έκδοσης για τις υποστηριζόμενες εκδόσεις Windows.']},
- GearWin:{windows:['Windows 11 x64']},
- OpsisMediaSuite:{windows:['Windows 10','Windows 11']},
- OpsisNewsCrawler:{windows:['Windows 11']},
- Kombos:{windows:['Windows'],note:['Check the published release requirements.','Έλεγξε τις απαιτήσεις της δημοσιευμένης έκδοσης.']},
- 'san-shmera':{windows:['Windows 11']}
+ Opsis:{tag:'v2.8.0.2511',windows:['Windows x64'],source:'https://github.com/gs-applabs/Opsis/blob/main/README.md',note:['The README links this exact installer; individual Windows versions are not certified here.','Το README παραπέμπει στον συγκεκριμένο εγκαταστάτη· δεν πιστοποιούνται εδώ επιμέρους εκδόσεις Windows.']},
+ GearWin:{tag:'v7.0.0',windows:['Windows 11 x64'],source:'https://github.com/gs-applabs/GearWin/blob/v7.0.0/README.md'},
+ OpsisMediaSuite:{tag:'v2.4.2',windows:['Windows 10 x64','Windows 11 x64'],source:'https://github.com/gs-applabs/OpsisMediaSuite/blob/v2.4.2/README.md'},
+ OpsisNewsCrawler:{tag:'v0.30.0',windows:['Windows 11 (64-bit)'],source:'https://github.com/gs-applabs/OpsisNewsCrawler/blob/v0.30.0/README.md',note:['Windows 10 is untested according to the release README.','Τα Windows 10 δεν έχουν δοκιμαστεί σύμφωνα με το README της έκδοσης.']},
+ Kombos:{tag:'v4.9.9',windows:['Windows 10 x64','Windows 11 x64'],source:'https://github.com/gs-applabs/Kombos/blob/v4.9.9/README.md'},
+ 'san-shmera':{tag:'v2.0.0',windows:['Windows 11'],source:'https://github.com/gs-applabs/san-shmera/blob/v2.0.0/README.md'},
+ HELLENIKA:{windows:['Windows x64'],source:'https://github.com/gs-applabs/HELLENIKA/blob/main/README.md'},
+ 'Pagkosmia-Logotechnia-App':{windows:['Windows x64'],source:'https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/blob/main/README.md'},
+ EnfiaPro:{windows:['Windows 10 (19041+) x64','Windows 11 x64'],source:'https://github.com/gs-applabs/EnfiaPro/blob/main/README.md'},
+ 'Opsis.UI-public':{windows:[],source:'https://github.com/gs-applabs/Opsis.UI-public/blob/main/README.md',note:['Developer library; Windows .NET 11 SDK required for build. Not a standalone app installer.','Βιβλιοθήκη ανάπτυξης· απαιτεί .NET 11 SDK σε Windows για build. Δεν αποτελεί αυτόνομο εγκαταστάτη εφαρμογής.']}
 };
 const platformApps=[...(window.GS_APPS||[]),{id:'opsis-ui',repo:'Opsis.UI-public',name:'OPSIS.UI'}];
 function bi(node,en,el){node.dataset.en=en;node.dataset.el=el;node.textContent=lang==='el'?el:en;return node;}
@@ -108,11 +112,13 @@ function platformRow(parent,name,record,repo){const row=make('div',undefined,'pl
 function downloadPanel(app){const section=make('section',undefined,'gs-platform-downloads');section.dataset.platformRepo=app.repo;
  section.append(bi(make('h4'),'Download by operating system','Λήψεις ανά λειτουργικό'));
  const record=releaseRecord(app.repo),rule=platformRules[app.repo];
- const platforms=rule?.windows||['Windows'];
- for(const platform of platforms)platformRow(section,platform,record,app.repo);
- if(rule?.note)section.append(bi(make('p',undefined,'fine'),...rule.note));
- if(rule?.windows.length===2)section.append(bi(make('p',undefined,'fine'),'Both Windows versions use the same published installer.','Οι δύο εκδόσεις Windows χρησιμοποιούν τον ίδιο δημοσιευμένο εγκαταστάτη.'));
- for(const os of ['Linux','macOS','Android','iOS'])platformRow(section,os,null,app.repo);
+ const matched=record&&rule?.tag===record.tag?record:null;
+ if(!record||matched)for(const platform of rule?.windows||[])platformRow(section,platform,matched,app.repo);
+ if(record&&!matched)section.append(bi(make('p',undefined,'fine'),'A newer release is in the catalogue. Review its release notes for exact OS and architecture before downloading; platform labels are pending verification.','Νεότερη έκδοση στον κατάλογο. Έλεγξε τις σημειώσεις της για λειτουργικό και αρχιτεκτονική πριν από τη λήψη· εκκρεμεί επαλήθευση των απαιτήσεων.'));
+ if(rule?.note&&(!record||matched))section.append(bi(make('p',undefined,'fine'),...rule.note));
+ if(matched&&rule.windows.length===2)section.append(bi(make('p',undefined,'fine'),'Both listed Windows versions use the same published installer.','Οι δύο αναφερόμενες εκδόσεις Windows χρησιμοποιούν τον ίδιο δημοσιευμένο εγκαταστάτη.'));
+ if(rule?.source&&(!record||matched)){const evidence=make('a',undefined,'fine');evidence.href=rule.source;bi(evidence,'Platform requirements · repository documentation','Απαιτήσεις πλατφόρμας · τεκμηρίωση αποθετηρίου');section.append(evidence);}
+
  if(record){const actions=make('div',undefined,'platform-download-actions');const checksum=make('a','SHA-256');checksum.href=record.checksum;const notes=make('a');notes.href=record.release;bi(notes,'Release notes','Σημειώσεις έκδοσης');actions.append(checksum,notes);if(record.portable){const portable=make('a');portable.href=record.portable;bi(portable,'Windows portable','Windows portable');actions.append(portable)}section.append(actions);}
  else section.append(bi(make('p',undefined,'fine'),'No approved public installer in the current catalogue.','Δεν υπάρχει εγκεκριμένος δημόσιος εγκαταστάτης στον τρέχοντα κατάλογο.'));
  const mirror=make('button',undefined,'secondary platform-mirror');mirror.type='button';mirror.disabled=true;bi(mirror,'SourceForge · not configured','SourceForge · δεν έχει συνδεθεί');section.append(mirror);
