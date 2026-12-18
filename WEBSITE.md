@@ -9,3 +9,7 @@ The product name is OPSIS Spectrum (the existing Opsis repository and release id
 ### Ecosystem showcase
 
 The home hero links to all nine existing product pages, with six available app marks and three text-only identities (Spectrum, HELLENIKA, ENFIA Pro) until the desired artwork is verified. GearWin, News Crawler and Kombos use their documented repository icon paths. The hero changes no release URLs, product slugs or feature data. The six catalogue products retain their exact-release download controls. The intro recovery package is not published as website media until its shared lineup and artwork are approved. No paid services added.
+
+### Feature-first presentation
+
+Inspired by the product-tour structure of https://pecofence.jiang.jp/ (original GS App Labs design and content, not copied media or code). The homepage showcases six documented functions linked to their existing product-tour anchors. Shared product tours use compact topic links and larger screenshots/visual sequences with a highlighted active topic. The existing per-feature WebM controls, image zoom, bilingual content, source links, development labels, and reduced-motion behavior are retained. The catalogue currently contains 109 feature entries across nine apps and the shared library; 51 have screenshot references. This is a source inventory, not proof of video availability or current build acceptance. Native recordings and actual video coverage require a separate asset audit.
