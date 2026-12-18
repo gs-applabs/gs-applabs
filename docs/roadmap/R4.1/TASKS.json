@@ -16980,7 +16980,73 @@
           "candidate": "c041d4f382d0786d51b06767e4277485ec0c4703",
           "path": "docs/roadmap/R4.1/CLAUDE-OPSIS-UI-FINAL",
           "scope": "Exact final Claude handoff, no provider changes or publication"
+        },
+        "finalCi": {
+          "runs": [
+            50336775114,
+            50336774992
+          ],
+          "result": "success"
         }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-15",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "ae7177bb397324d82991894ba0b9bc63ead484a7",
+            "scope": "GEDCOM picker recent-file opt-out; private search undo/spell-check and length protection; zero owned raw read buffer; synthetic consent, rejection, cleanup and invalid UTF-8 regression. No GEDCOM export or guaranteed erasure."
+          }
+        ],
+        "currentCi": [
+          50340396897,
+          50340396877
+        ],
+        "observedCi": [
+          {
+            "id": 50340396897,
+            "name": "windows-tests",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50340396877,
+            "name": "WPF desktop preview",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-16",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "28ed493968e94f2f6a3582421bcca77dc2a9d5b0",
+            "scope": "Offline source register rejects malformed URL syntax, IP literals/local names, invalid types, IDs, empty blockers and duplicate JSON keys; synthetic tests; unchanged 17 pending/restricted records; no rights clearance."
+          }
+        ],
+        "currentCi": [
+          50340628943
+        ],
+        "observedCi": [
+          {
+            "id": 50340628943,
+            "name": "windows-tests",
+            "status": "queued",
+            "conclusion": null
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
       }
     ],
     "scopeChanges": [

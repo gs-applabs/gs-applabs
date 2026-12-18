@@ -1035,3 +1035,11 @@ Both 50281247381 and 50281247348 PASS, each 950/950, zero failed/skipped. Source
 ### 2026-12-18 — R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-14 and OPSIS.UI Claude handoff
 - Chronikologio 13 Windows PASS; WPF embedded resources PASS, preview failed because timeline FrameworkElementFactory template was not sealed before LoadContent. Fixed [1f37500](https://github.com/gs-applabs/san-shmera/commit/1f37500b700a8834da33f65b40a756ecfa21d89f); exact push Windows 50336775114 and WPF 50336774992 in progress. No criterion credit.
 - OPSIS.UI exact candidate c041d4f382d0786d51b06767e4277485ec0c4703: all 18 branch tips reachable; main older; four workflows failed. New handoff at docs/roadmap/R4.1/CLAUDE-OPSIS-UI-FINAL/START-HERE.md, with exact source lock, CI failures, acceptance gates, and read-only checkout bootstrap. Existing historic package and evidence preserved. Claude owns correction/certification; no production promotion.
+
+
+### 2026-12-18 — R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-15/16
+
+- Exact 14 candidate 1f37500: Windows 50336775114 and WPF 50336774992 both completed SUCCESS. No physical accessibility/rights approval.
+- [ae7177b](https://github.com/gs-applabs/san-shmera/commit/ae7177bb397324d82991894ba0b9bc63ead484a7): GEDCOM picker recent-file opt-out; private search undo/spell-check and length protection; zero owned raw read buffer; synthetic consent, rejection, cleanup and invalid UTF-8 regression. No GEDCOM export or guaranteed erasure. Exact CI: windows-tests 50340396897: in_progress; WPF desktop preview 50340396877: in_progress.
+- [28ed493](https://github.com/gs-applabs/san-shmera/commit/28ed493968e94f2f6a3582421bcca77dc2a9d5b0): Offline source register rejects malformed URL syntax, IP literals/local names, invalid types, IDs, empty blockers and duplicate JSON keys; synthetic tests; unchanged 17 pending/restricted records; no rights clearance. Exact CI: windows-tests 50340628943: queued. No WPF workflow observed for Python/docs-only push; do not transfer prior exact evidence.
+- PR #42 remains open. Historical metrics remain 9/18 verified and 1 additional implemented; 117/303 verified and 130/303 implemented or verified across active historical criteria. No main promotion, production release, R4.5 or criterion credit. Physical acceptance, original host-extension scope and independent rights review remain open.
