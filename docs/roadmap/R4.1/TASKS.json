@@ -2214,6 +2214,16 @@
           "scope": "Independent civil and interval calculations; polite result metadata; smoke assertion for isolation.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-08",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "3acaf0371246dabd3e454e35879ea0652800a9bc",
+          "scope": "Daily text overview category counts, empty-state text, accessible copy status. No push CI observed.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -3889,6 +3899,16 @@
           "scope": "Preserve list selection and top visible story during updates; skip identical rows; item-only double click; selected accessibility description.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-08",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-unified",
+          "head": "98eb7b2dbe18b7e1e2eccde56fc197cb7b43ee8b",
+          "scope": "Scrollable focus reader, adaptive wrapped title and summary, keyboard vertical scrolling, story list snapshot, high contrast and scroll reset; CI pending.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -4284,7 +4304,19 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-08",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "239c6f59fc49bb76cf5fa857185cd6d67902c94c",
+          "scope": "App15 source gate checks handler definitions in actual MainWindow partial class files; previous failure PersonalLibrary15_OnClick. New CI pending.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-CONTROLS",
@@ -16079,6 +16111,51 @@
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
         "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-ULTRA-GIGA-08",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "san-shmera-C02",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "3acaf0371246dabd3e454e35879ea0652800a9bc",
+            "scope": "Daily text overview category counts, empty-state text, accessible copy status. No push CI observed."
+          },
+          {
+            "workstream": "OpsisNewsCrawler-N07",
+            "repo": "OpsisNewsCrawler",
+            "branch": "integration/r41-unified",
+            "commit": "98eb7b2dbe18b7e1e2eccde56fc197cb7b43ee8b",
+            "scope": "Scrollable focus reader, adaptive wrapped title and summary, keyboard vertical scrolling, story list snapshot, high contrast and scroll reset; CI pending."
+          },
+          {
+            "workstream": "HELLENIKA-CONTROLS",
+            "repo": "HELLENIKA",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "239c6f59fc49bb76cf5fa857185cd6d67902c94c",
+            "scope": "App15 source gate checks handler definitions in actual MainWindow partial class files; previous failure PersonalLibrary15_OnClick. New CI pending."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "previousPassCi": {
+          "Opsis": {
+            "commit": "c071970aeab6a32bc97fb9eb78c29dd02c6a7ccc",
+            "successfulRuns": [
+              50271465910,
+              50271465946,
+              50271465931
+            ]
+          },
+          "HELLENIKA": {
+            "run": 50271544846,
+            "result": "failure",
+            "cause": "App15 static partial handler lookup"
+          }
+        }
       }
     ],
     "scopeChanges": [
