@@ -34,6 +34,17 @@ function run(site, catalogueText) {
   check('OS-specific labels require matching tag',site.includes('rule?.tag===record.tag?record:null'));
   check('Linux remains disabled pending verified package',site.includes('Roadmap · no verified installer')&&site.includes("status.disabled=true"));
   check('SourceForge remains disabled pending configuration',site.includes('mirror.disabled=true'));
+  const mirrorFactory=new Function('data',site.slice(start,end)+'\nreturn mirrorRecord;');
+  const mirrorCopy=JSON.parse(JSON.stringify(snapshot)),entry=mirrorCopy.releases.GearWin;
+  entry.installer.sha256='a'.repeat(64);
+  const path=entry.tag+'/'+entry.installer.name;
+  entry.mirror={project:'fixture-only',path,tag:entry.tag,sha256:entry.installer.sha256,bytes:entry.installer.size,url:'https://sourceforge.net/projects/fixture-only/files/'+path+'/download'};
+  check('exact mirror identity accepted in synthetic fixture',!!mirrorFactory(mirrorCopy)('GearWin'));
+  entry.mirror.sha256='b'.repeat(64);
+  check('wrong mirror digest rejected',!mirrorFactory(mirrorCopy)('GearWin'));
+  entry.mirror.sha256=entry.installer.sha256;entry.mirror.url='https://example.com/setup.exe';
+  check('wrong mirror origin rejected',!mirrorFactory(mirrorCopy)('GearWin'));
+  check('unconfigured catalogue has no active mirror',!mirrorFactory(snapshot)('GearWin'));
   return passed;
 }
 if(typeof module!=='undefined')module.exports=run;
