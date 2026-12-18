@@ -130,4 +130,13 @@ const productSlug=q('[data-product-tour]')?.dataset.productTour;
 const productApp=platformApps.find(a=>a.id===productSlug);
 const installPanel=q('.install-panel');if(productApp&&installPanel)installPanel.append(downloadPanel(productApp));
 
+
+/* Unified download centre: only the current catalogue and documented platform rules. */
+const centre=q('#gs-download-grid');
+if(centre){const filters=q('#gs-download-filters'),summary=q('#gs-download-summary');let mode='all';
+const choices=[['all','All applications','Όλες οι εφαρμογές'],['windows','Windows downloads','Λήψεις Windows'],['linux','Linux roadmap','Linux · Roadmap'],['pending','Awaiting installer','Αναμονή installer']];
+for(const [id,en,el] of choices){const btn=bi(make('button'),en,el);btn.type='button';btn.dataset.downloadFilter=id;btn.setAttribute('aria-pressed',String(id===mode));filters.append(btn);}
+function renderCentre(){const cards=platformApps.filter(a=>a.id!=='opsis-ui').filter(a=>mode==='all'||mode==='linux'||(mode==='windows'&&!!releaseRecord(a.repo))||(mode==='pending'&&!releaseRecord(a.repo)));centre.replaceChildren(...cards.map(app=>{const card=make('article',undefined,'download-product');card.dataset.downloadProduct=app.id;const r=releaseRecord(app.repo);const head=make('h3',app.name);const status=r?make('p',r.tag+' · '+(r.installer.size/1e6).toFixed(1)+' MB','fine'):bi(make('p',undefined,'fine'),'Development · no approved installer','Ανάπτυξη · χωρίς εγκεκριμένο installer');const detail=downloadPanel(app);if(mode==='linux'){for(const row of detail.querySelectorAll('.platform-download-row:not(.linux-roadmap),.platform-download-actions,.platform-mirror'))row.hidden=true;}const link=bi(make('a',undefined,'secondary'),'Product details','Σελίδα εφαρμογής');link.href=localURL(app.id+'/');card.append(head,status,detail,link);return card;}));summary.textContent=lang==='el'?cards.length+' εφαρμογές':cards.length+' applications';}
+filters.addEventListener('click',ev=>{const btn=ev.target.closest('[data-download-filter]');if(!btn)return;mode=btn.dataset.downloadFilter;filters.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));renderCentre()});new MutationObserver(renderCentre).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});renderCentre();}
+
 apply();filter()})();
