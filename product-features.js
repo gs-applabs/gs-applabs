@@ -612,7 +612,7 @@ window.GS_PRODUCT_FEATURES = {
   "opsis": {
     "repo": "Opsis",
     "ref": "6f318ddd236e61659e25c85bdfc408225a2bab78",
-    "name": "OPSIS Desktop Customization",
+    "name": "OPSIS Spectrum",
     "headline": [
       "Your Windows. Reimagined.",
       "Τα Windows στα μέτρα σου."
