@@ -953,3 +953,8 @@ Close one application's actionable source and visual scope before switching. Whe
 ### 2026-12-18 — R41-FOCUSED-APP-ENFIA-02
 - [ENFIA Pro da82cd7](https://github.com/gs-applabs/EnfiaPro/commit/da82cd7cf3f1b0987c6e8c9e39f5f12ee9aa66a8) — Exact local shortcut admission; protect editor gestures and AltGr/Windows modifiers; suppress repeat actions; improve command palette keyboard and item-only double click; 15 parameterized cases. Previous report revision passed both CI.
 - Exact prior report CI 50276261820 and 50276262063 passed. New revision CI pending; no new requirement completion credit. Continue ENFIA application-first closure; legal evidence and production decisions remain distinct blockers.
+
+### 2026-12-18 — R41-FOCUSED-APP-ENFIA-03
+- [ENFIA Pro 3407f52](https://github.com/gs-applabs/EnfiaPro/commit/3407f525aee751b901c6b8089a73c63fd01aded7) — Customer metadata/output isolation on new/open; validate malformed project before applying; unique temporary flushed atomic project/settings/autosave; metadata-only recovery; 10 test cases.
+- [ENFIA Pro 80b3f03](https://github.com/gs-applabs/EnfiaPro/commit/80b3f03ef19f255cea8cb3c9304bcb2ae8195eeb) — Atomic ZIP export preserves prior backup on error, disallows backup inside data directory; preflight paths, duplicate names, traversal, reparse points, file/dir conflicts; per-file atomic restore; 3 new tests. No whole-archive rollback claim.
+Previous shortcut revision both CI passed (50279533747 and 50279533751). New revisions CI pending (latest 50280212292 and 50280212199). No new requirement credit or production release; continue application-first closure. No new rule coefficients.

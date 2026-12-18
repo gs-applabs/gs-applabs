@@ -4125,6 +4125,26 @@
           "scope": "Exact local shortcut admission; protect editor gestures and AltGr/Windows modifiers; suppress repeat actions; improve command palette keyboard and item-only double click; 15 parameterized cases. Previous report revision passed both CI.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-03",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "3407f525aee751b901c6b8089a73c63fd01aded7",
+          "scope": "Customer metadata/output isolation on new/open; validate malformed project before applying; unique temporary flushed atomic project/settings/autosave; metadata-only recovery; 10 test cases.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-03",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "80b3f03ef19f255cea8cb3c9304bcb2ae8195eeb",
+          "scope": "Atomic ZIP export preserves prior backup on error, disallows backup inside data directory; preflight paths, duplicate names, traversal, reparse points, file/dir conflicts; per-file atomic restore; 3 new tests. No whole-archive rollback claim.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -16310,6 +16330,36 @@
           "successfulRuns": [
             50276261820,
             50276262063
+          ]
+        }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-ENFIA-03",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-E07",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "3407f525aee751b901c6b8089a73c63fd01aded7",
+            "scope": "Customer metadata/output isolation on new/open; validate malformed project before applying; unique temporary flushed atomic project/settings/autosave; metadata-only recovery; 10 test cases."
+          },
+          {
+            "workstream": "EnfiaPro-E07",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "80b3f03ef19f255cea8cb3c9304bcb2ae8195eeb",
+            "scope": "Atomic ZIP export preserves prior backup on error, disallows backup inside data directory; preflight paths, duplicate names, traversal, reparse points, file/dir conflicts; per-file atomic restore; 3 new tests. No whole-archive rollback claim."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "previousPassCi": {
+          "commit": "da82cd7cf3f1b0987c6e8c9e39f5f12ee9aa66a8",
+          "successfulRuns": [
+            50279533747,
+            50279533751
           ]
         }
       }
