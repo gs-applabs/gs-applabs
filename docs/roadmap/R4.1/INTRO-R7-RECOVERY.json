@@ -31,7 +31,13 @@
     "shared_lineup": "PGK older icon; EnterSoftOne reconstructed icon unverified; review all videos",
     "remote_source_commit": "df6ce0d2744a4029f0b09a68c515217c1aa2a6f1",
     "remote_asset_count": 22,
-    "application_activation": false
+    "application_activation": false,
+    "verifiedCandidateOrArchivePatches": 9,
+    "verifiedActivePlayerAdapters": 2,
+    "verifiedArchiveOnlyPatches": 7,
+    "stagingRun": 50298253144,
+    "stagingResult": "success",
+    "applicationActivation": false
   },
   "apps": [
     {
@@ -41,7 +47,16 @@
       "poster_sha256": "b4f9880a3c41ef1cda579285cc759ae88f01239c4e6fe8ba43b82904b8e92d1b",
       "inspected_commit": "758d055c788c9e470bd346cd261d40be89b9f82e",
       "source_icon_blob": "ef2148e2e4e1210d0e6edaf7ca17429a389a98e6",
-      "status": "final icon exact; GearWin candidate adapter"
+      "status": "final icon exact; GearWin candidate adapter",
+      "stagingEvidence": {
+        "mode": "active-player-candidate",
+        "run": 50296010643,
+        "artifact": 17225668521,
+        "base": "663418f92d30bd79d00575ca1b9c141fba25b3b1",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "OPSIS",
@@ -50,7 +65,16 @@
       "poster_sha256": "69ad0f69608c5ac27ead06bab11cbf6505489fb4bcf45f593338e6ef96c83457",
       "inspected_commit": "c071970aeab6a32bc97fb9eb78c29dd02c6a7ccc",
       "source_icon_blob": null,
-      "status": "Spectrum sphere; visual comparison and build adapter pending"
+      "status": "Spectrum sphere; visual comparison and build adapter pending",
+      "stagingEvidence": {
+        "mode": "archive-only",
+        "run": 50298253144,
+        "artifact": 17227641211,
+        "base": "864e8b7bd9d7e072c91dafafe1f221c17c5335fc",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "Media-Suite",
@@ -59,7 +83,16 @@
       "poster_sha256": "4de731a43ab9df8779f7d43809ef2e41e3ce1462315ecfebfed62ce8eedcf7af",
       "inspected_commit": "8859d630d27880ab7e3fd1f60528741092dda634",
       "source_icon_blob": "fc93d91e2a35d9290019461106875e1c95c50215",
-      "status": "final icon exact; existing Media Suite importer"
+      "status": "final icon exact; existing Media Suite importer",
+      "stagingEvidence": {
+        "mode": "active-player-candidate",
+        "run": 50296010643,
+        "artifact": 17225668521,
+        "base": "097d4d4587e08ebccc84197e3464d9a0c266075a",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "Crawler",
@@ -68,7 +101,16 @@
       "poster_sha256": "d1cafcca5f33d03c860a753933e1221e4dabf6c44b1e6ecf8a02e06a33f175b3",
       "inspected_commit": "c221be7653fdf5b3d55d2be2c802767102005038",
       "source_icon_blob": "5f837188189f4690009458b054f62859ae88528a",
-      "status": "final icon exact; WebView adapter pending"
+      "status": "final icon exact; WebView adapter pending",
+      "stagingEvidence": {
+        "mode": "archive-only",
+        "run": 50298253144,
+        "artifact": 17226929298,
+        "base": "77ab354de7de5386816b90d797bd4672f8c5dde6",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "HELLENIKA",
@@ -77,7 +119,16 @@
       "poster_sha256": "dcb8416a4ca6dc221c91ff85d74e25728d097cd01bb798bf9689a45d704a9e1a",
       "inspected_commit": "48f3e5a15cef104e992446989f2fa8bdc3befa33",
       "source_icon_blob": "6e9ae62e25909e871f9d79b9e5f57210f46878c2",
-      "status": "preview 1.5 icon exact; separate candidate, do not replace original V2"
+      "status": "preview 1.5 icon exact; separate candidate, do not replace original V2",
+      "stagingEvidence": {
+        "mode": "archive-only",
+        "run": 50298253144,
+        "artifact": 17227611222,
+        "base": "48f3e5a15cef104e992446989f2fa8bdc3befa33",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "Literature",
@@ -86,7 +137,16 @@
       "poster_sha256": "fecd1bcb42b1970651f38086856e59a30faaf3e68e54337fcd9389ae40e4ae5c",
       "inspected_commit": "b04161a8f7a888ae236902f08ca05af0706064e1",
       "source_icon_blob": "0477968467b1e19a1a0cefe1a297661e21f7cf24",
-      "status": "historical icon differs from current App15-preview.ico a8c0f6b61d61b8f941490fa7c00db294a429e8c8; block activation"
+      "status": "historical icon differs from current App15-preview.ico a8c0f6b61d61b8f941490fa7c00db294a429e8c8; block activation",
+      "stagingEvidence": {
+        "mode": "archive-only",
+        "run": 50298253144,
+        "artifact": 17226478256,
+        "base": "b04161a8f7a888ae236902f08ca05af0706064e1",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "Kombos",
@@ -95,7 +155,16 @@
       "poster_sha256": "36843cd7bd5f52a2965865195b4f3875674cd4912cda80d42c98d10723747bfc",
       "inspected_commit": "9152a436fd97b6e1d53eae6b9a86a578a240fdaf",
       "source_icon_blob": "90dba28e63b621620ce99d4e086a8b1b8669627b",
-      "status": "final icon exact; active player absent on inspected master"
+      "status": "final icon exact; active player absent on inspected master",
+      "stagingEvidence": {
+        "mode": "archive-only",
+        "run": 50298253144,
+        "artifact": 17227372879,
+        "base": "9152a436fd97b6e1d53eae6b9a86a578a240fdaf",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "Chronikologio",
@@ -104,7 +173,16 @@
       "poster_sha256": "46dff187a65c68b74b51716b87a5c03008e2315ab3d26ad3b974c55c8cab6bdc",
       "inspected_commit": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
       "source_icon_blob": "d7733fa6c922d7b03bb3497bfccf80857c797535",
-      "status": "final icon exact; WPF existing paths; candidate adapter pending"
+      "status": "final icon exact; WPF existing paths; candidate adapter pending",
+      "stagingEvidence": {
+        "mode": "archive-only",
+        "run": 50298253144,
+        "artifact": 17227372971,
+        "base": "8fd5fed107e28dde9ddb30da520e926cbb94d06b",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "ENFIA-Pro",
@@ -113,7 +191,16 @@
       "poster_sha256": "2ae094ce1506508b136d6313558b226a047c8e3c794cad42ac839dc8d77d4e3a",
       "inspected_commit": "2e849b6e4e1beee5581c0ab3a902931c6d12532f",
       "source_icon_blob": "a7b395feca416913646f34779cfb278a92c37add",
-      "status": "final icon exact; player/installer adapter pending"
+      "status": "final icon exact; player/installer adapter pending",
+      "stagingEvidence": {
+        "mode": "archive-only",
+        "run": 50298253144,
+        "artifact": 17227314355,
+        "base": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+        "result": "success",
+        "targetRefChanged": false,
+        "retentionDays": 30
+      }
     },
     {
       "app": "EnterSoftOne",
