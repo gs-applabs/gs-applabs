@@ -22,6 +22,7 @@ jobs:
         run: |
           set -euo pipefail
           importer="$GITHUB_WORKSPACE/tools/import-r7.py"
+          mkdir -p "$GITHUB_WORKSPACE/r7-candidates"
           export GIT_AUTHOR_NAME='R7 verification'
           export GIT_AUTHOR_EMAIL='r7-verification@users.noreply.github.com'
           export GIT_COMMITTER_NAME="$GIT_AUTHOR_NAME"
@@ -47,12 +48,25 @@ jobs:
             test -z "$(git status --porcelain)"
             git diff --stat "$base" "$candidate"
             git diff --check "$base" "$candidate"
+            patch="$GITHUB_WORKSPACE/r7-candidates/$app.patch"
+            git diff --binary --full-index "$base" "$candidate" > "$patch"
+            git apply --index "$patch"
+            test "$(git write-tree)" = "$(git rev-parse "$candidate^{tree}")"
+            git reset --hard "$base"
             git checkout --detach "$candidate"
+            printf 'repository=%s\nbase=%s\ncandidate=%s\ntree=%s\n' "$repo" "$base" "$candidate" "$(git rev-parse "$candidate^{tree}")" > "$GITHUB_WORKSPACE/r7-candidates/$app.txt"
             if [[ "$app" == Media-Suite ]]; then
               node --test test/intro.test.js
             else
               sha256sum wpf/OptimizerWpf/Assets/intro/intro.mp4 wpf/OptimizerWpf/Assets/intro/poster-clean.png
             fi
           )
-          verify_candidate GearWin GearWin 42400d1547a8f48112468d6b5b0350836d5fa015
+          verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
+      - name: Retain verified candidate patches
+        uses: actions/upload-artifact@v4
+        with:
+          name: r7-verified-candidates
+          path: r7-candidates/
+          if-no-files-found: error
+          retention-days: 30
