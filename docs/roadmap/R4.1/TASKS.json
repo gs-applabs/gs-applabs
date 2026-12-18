@@ -15676,13 +15676,15 @@
       "OpsisNewsCrawler",
       "HELLENIKA",
       "Pagkosmia-Logotechnia-App",
-      "Opsis"
+      "Opsis",
+      "EnfiaPro"
     ],
     "order": [
       "san-shmera",
       "OpsisNewsCrawler",
       "HELLENIKA",
       "Pagkosmia-Logotechnia-App",
+      "EnfiaPro",
       "Opsis"
     ],
     "sourceChanges": [
@@ -15704,7 +15706,7 @@
     "certificationCreditAdded": 0,
     "fullSourceCompletionPercent": null,
     "release": false,
-    "exclusions": "Other apps, shared producer changes, R4.5 and delegated translations; source-only work on existing candidate branches.",
+    "exclusions": "All applications outside the six listed in scope, shared producer changes, R4.5 and delegated translations; source-only work on existing candidate branches.",
     "history": [
       {
         "pass": "R41-FOCUSED-ULTRA-GIGA-02",
@@ -15736,6 +15738,25 @@
         "fullSourceCompletionPercent": null,
         "release": false
       }
-    ]
+    ],
+    "scopeChanges": [
+      {
+        "date": "2026-12-18",
+        "authority": "Owner explicit request to include ENFIA Pro",
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "head": "f6a93f0a917b07767f836f8d2e4fd1f2c548c4ed",
+        "ancestry": {
+          "parallelBranches": 4,
+          "contained": 4,
+          "includingTarget": 5,
+          "includingTargetContained": 5,
+          "remaining": 0
+        },
+        "scope": "Add existing ENFIA Pro R4.1 source and visual workstreams, no duplicate workstreams or changes to tax law without primary-source evidence; no release or certification credit."
+      }
+    ],
+    "activeApplicationCount": 6,
+    "currentScopeAuthority": "Owner explicit request to include ENFIA Pro"
   }
 }
