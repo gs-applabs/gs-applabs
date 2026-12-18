@@ -2234,6 +2234,28 @@
           "scope": "Keyboard navigation among dated timeline records, selected marker ring, prevent negative dot positions and clear recycled image tooltip/accessibility name.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-10",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "96428122c1e25ad8fead25ef79cb5bbb8b7cc9f8",
+          "commit": "96428122c1e25ad8fead25ef79cb5bbb8b7cc9f8",
+          "scope": "Four Cyprus reviewed source-title aliases preserve original stable IDs, consolidate display duplicates without removing original records, four registry/single-display tests.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-10",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "99874392c7b1af8b629160b418c9e7387d145127",
+          "commit": "99874392c7b1af8b629160b418c9e7387d145127",
+          "scope": "Full-day WPF reader groups all records into category cards, count buttons jump to sections, per-entry copy and evidence access, readable theme resources, all-record clipboard output preserved; exact WPF smoke asserts group completeness and navigation. Add active branch push triggers to Windows and WPF gates.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -16617,7 +16639,82 @@
           "failed": 1,
           "total": 975,
           "cause": "Old exemption sweep expected calculation for 2012–2013 despite unsupported tax-year guard."
+        },
+        "finalCi": {
+          "commit": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+          "runs": [
+            50293199169,
+            50293199147
+          ],
+          "testsPassed": 975,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "result": "success",
+          "installer": "version-changing synthetic baseline upgrade and explicit prior-package reinstall passed",
+          "fullLegalOrPhysicalAcceptance": false
         }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-10",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "san-shmera-C02",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "96428122c1e25ad8fead25ef79cb5bbb8b7cc9f8",
+            "scope": "Four Cyprus reviewed source-title aliases preserve original stable IDs, consolidate display duplicates without removing original records, four registry/single-display tests."
+          },
+          {
+            "workstream": "san-shmera-C02",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "99874392c7b1af8b629160b418c9e7387d145127",
+            "scope": "Full-day WPF reader groups all records into category cards, count buttons jump to sections, per-entry copy and evidence access, readable theme resources, all-record clipboard output preserved; exact WPF smoke asserts group completeness and navigation. Add active branch push triggers to Windows and WPF gates."
+          }
+        ],
+        "previousPassCi": {
+          "commit": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+          "runs": [
+            50293199169,
+            50293199147
+          ],
+          "testsPassed": 975,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "result": "success",
+          "installer": "version-changing synthetic baseline upgrade and explicit prior-package reinstall passed",
+          "fullLegalOrPhysicalAcceptance": false
+        },
+        "concurrentChangeAdopted": {
+          "commit": "8fd5fed107e28dde9ddb30da520e926cbb94d06b",
+          "scope": "nine existing historical title registry aliases and corresponding identity regression source already present; not duplicated"
+        },
+        "branchReconciliation": {
+          "target": "99874392c7b1af8b629160b418c9e7387d145127",
+          "branch": "feat/r4-calendar-nonvisual",
+          "refs": 62,
+          "contained": 62,
+          "reachableCommits": 786,
+          "scanPages": 8,
+          "main": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+          "openCandidatePr": 42,
+          "mainPromoted": false
+        },
+        "priorFailure": {
+          "run": 50275021858,
+          "passed": 520,
+          "total": 522,
+          "failed": 2,
+          "cause": "Cyprus stable registry and duplicate event display"
+        },
+        "currentCi": [
+          50303161927,
+          50303161846
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
       }
     ],
     "scopeChanges": [
@@ -16642,7 +16739,7 @@
     "executionPolicy": {
       "date": "2026-12-18",
       "mode": "one application at a time; close all actionable code and visual requirements before switching; switch only when remaining work is blocked or application is closed; record exact blockers, next resumption criterion, and separate source/acceptance evidence; never wait on CI when other actionable work exists; do not duplicate concurrent work",
-      "current": "EnfiaPro",
+      "current": "san-shmera",
       "scope": [
         "EnfiaPro",
         "san-shmera",
@@ -16655,7 +16752,13 @@
         "R4.5",
         "separate translation production"
       ],
-      "productionRelease": false
+      "productionRelease": false,
+      "previousApplicationCheckpoint": {
+        "repo": "EnfiaPro",
+        "head": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+        "softwareTestsPassed": 975,
+        "reason": "Exact current software and installer tests passed; remaining independent legal/original forms/official geographic and physical/release acceptance gates and automatic failed-installer rollback not closed. Pause ENFIA while addressing actionable Chronikologio residuals; not a completed application."
+      }
     }
   }
 }
