@@ -8,7 +8,7 @@ data=json.loads((ROOT/'product-features.js').read_text(encoding='utf-8').split('
 slugs={'crawler','chronikologio','opsis','gearwin','media','kombos','hellenika','world-literature','enfia','opsis-ui'}
 assert set(data)==slugs
 pages={'index.html','support.html','showcase.html','features.html','features/index.html'}|{p for s in slugs for p in (s+'.html',s+'/index.html')}
-files=pages|{'site.css','product.css','site.js','product.js','product-features.js','feature-explorer.js','catalog.js','release-data.js','.nojekyll'}
+files=pages|{'site.css','product.css','site.js','product.js','product-features.js','feature-explorer.js','catalog.js','release-data.js','site.webmanifest','site-worker.js','offline-guide.html','.nojekyll'}
 tracked=subprocess.check_output(['git','ls-files','-z','--','assets'],cwd=ROOT).decode().split('\0')
 for name in filter(None,tracked):
     p=Path(name)
