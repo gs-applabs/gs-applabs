@@ -19,6 +19,13 @@ with sync_playwright() as p:
         assert page.locator('script[type="application/ld+json"]').count()==1
         assert page.request.get(base+"robots.txt").ok
         assert page.locator('meta[http-equiv="Content-Security-Policy"]').count()==1
+        assert page.locator(".home-feature").count()==9
+        assert page.locator(".home-feature[data-home-kind=diagram]").count()==2
+        assert page.locator(".home-feature[data-home-kind=synthetic]").count()==1
+        assert page.locator(".spot-dots button").count()==9
+        page.locator(".spot-dots button").last.click()
+        assert "Illustrative workflow" in page.locator(".spot-evidence").inner_text()
+        page.locator(".spot-dots button").first.click()
         assert page.locator("#gs-spot-film video").get_attribute("src") is None
         page.locator("#gs-spot-play").click()
         page.wait_for_function("() => {const v=document.querySelector(\'#gs-spot-film video\');return v && !v.closest(\'[hidden]\') && v.readyState>=1}",timeout=30000)
