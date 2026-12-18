@@ -89,3 +89,7 @@ Each of the 109 existing educational video records now builds an additional sile
 ### Ultra 06 — verified development icon materialization
 
 The staged site converts three authoritative ICO files to lossless WebP with the Git blob SHA-1 checked before decoding and pixel equality checked after encoding. HELLENIKA and World Literature use their separately verified App15-preview.ico artwork, not historical release icons; ENFIA Pro uses verified development Assets/app.ico. Home tiles, catalogue headings and both product routes use these icons in the packaged site. Source archive artwork is retained. OPSIS Spectrum remains a text mark until its current canonical icon is independently established. R7 videos remain excluded. No claim that these preview marks are installed in older releases. Materialization and route checks await CI.
+
+### Ultra 07 — measurable accessibility and performance baseline
+
+The existing functional gates remain. CI now runs axe-core 4.10.3 against the 14 canonical public pages plus two compact viewport cases. It emits exact rule violations and incomplete/manual-review findings together with local navigation and resource timing. This is report-only for findings while a baseline is established; audit execution errors still fail CI. It is not a WCAG 2.2 AA certificate, Lighthouse score, or field Core Web Vitals measurement. The test dependency is installed only in CI and excluded from public artifacts. H.264 fallback uses baseline profile/level 3.1; no new native release.
