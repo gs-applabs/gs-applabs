@@ -2224,6 +2224,16 @@
           "scope": "Daily text overview category counts, empty-state text, accessible copy status. No push CI observed.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "ac078811f549c1f7af9191d14cd4eb1d1b76ac7c",
+          "scope": "Keyboard navigation among dated timeline records, selected marker ring, prevent negative dot positions and clear recycled image tooltip/accessibility name.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -3909,6 +3919,16 @@
           "scope": "Scrollable focus reader, adaptive wrapped title and summary, keyboard vertical scrolling, story list snapshot, high contrast and scroll reset; CI pending.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-unified",
+          "head": "c221be7653fdf5b3d55d2be2c802767102005038",
+          "scope": "Replace obsolete direct-child-count assertion with named scroll/title/summary semantic checks, navigation and truncation assertions; keyboard help.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -4073,6 +4093,16 @@
           "branch": "main",
           "head": "54900b8fd3f410a38e15f9b6fc2b8d56700aef56",
           "scope": "Single-source annual E9 comparison counts, collapsible accessible four-category chart, separate ambiguous row count, two structured-count test assertions; no tax rule changes.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "c7624e1d14aa55da8ad00b51c6720add90d61442",
+          "scope": "Reuse accessible chart helper in working-list comparison for actual proposed E9 row changes, codes 1/2/3; existing comparison/confirmation logic unchanged.",
           "certificationCreditAdded": 0,
           "productionRelease": false
         }
@@ -4859,6 +4889,16 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "scope": "Exact original MP4 or explicit member of pinned owner ZIP import, reviewed external video hash, no transcoding/overwrite, existing resources/approval contract. Prior conversation records HELLENIKA v2 in GS-App-Labs-Intros-30fps.zip; 1920x1080 30fps 15s H264/AAC; actual bytes/hash not recovered. Existing recovery workflow 49515720332 verified legacy installer SHA256 but innoextract failed; no media inventory proven. Full-tree comparison of main truncated; five known production source differences already reconciled; no repeat edits. Exact UI 0.7.0 producer approval remains absent."
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "da250559162c8f506390683f6ecaaa7a94ff118d",
+          "scope": "Exclude pinned WPF DLL from single-file bundling so existing publish hash and installer pin remain separately verifiable; Windows publish pending.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -16154,6 +16194,63 @@
             "run": 50271544846,
             "result": "failure",
             "cause": "App15 static partial handler lookup"
+          }
+        }
+      },
+      {
+        "pass": "R41-FOCUSED-ULTRA-GIGA-09",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "san-shmera-C02",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "ac078811f549c1f7af9191d14cd4eb1d1b76ac7c",
+            "scope": "Keyboard navigation among dated timeline records, selected marker ring, prevent negative dot positions and clear recycled image tooltip/accessibility name."
+          },
+          {
+            "workstream": "OpsisNewsCrawler-N07",
+            "repo": "OpsisNewsCrawler",
+            "branch": "integration/r41-unified",
+            "commit": "c221be7653fdf5b3d55d2be2c802767102005038",
+            "scope": "Replace obsolete direct-child-count assertion with named scroll/title/summary semantic checks, navigation and truncation assertions; keyboard help."
+          },
+          {
+            "workstream": "HELLENIKA-INSTALLER",
+            "repo": "HELLENIKA",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "da250559162c8f506390683f6ecaaa7a94ff118d",
+            "scope": "Exclude pinned WPF DLL from single-file bundling so existing publish hash and installer pin remain separately verifiable; Windows publish pending."
+          },
+          {
+            "workstream": "EnfiaPro-E07",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "c7624e1d14aa55da8ad00b51c6720add90d61442",
+            "scope": "Reuse accessible chart helper in working-list comparison for actual proposed E9 row changes, codes 1/2/3; existing comparison/confirmation logic unchanged."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "previousPassCi": {
+          "HELLENIKA": {
+            "run": 50273375778,
+            "testsPassed": 62,
+            "result": "failure",
+            "cause": "single-file publish omitted separate pinned WPF DLL"
+          },
+          "OpsisNewsCrawler": {
+            "run": 50272450876,
+            "pluginTestsPassed": 115,
+            "pluginTestsTotal": 116,
+            "result": "failure",
+            "cause": "obsolete root control count assertion"
+          },
+          "PGK": {
+            "run": 50273383920,
+            "commit": "865db5028780832ff021314f1697154cabf46509",
+            "result": "success"
           }
         }
       }
