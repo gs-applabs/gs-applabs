@@ -61,3 +61,7 @@ The reviewed project configuration is intentionally empty. After owner-controlle
 ### Paired capture comparison
 
 The existing feature registry contains 20 feature entries with a recorded dark/light image pair. A comparison slider is offered only for those entries; the actual paired capture URLs are loaded when the user expands the comparison. Unavailable captures are reported rather than replaced by fabricated images. This is a theme comparison, not a before/after demonstration of an unverified feature. Reading mode hides the additional media. Tests check the pair markup and deferred source assignment.
+
+### Deployment-specific SEO and verification
+
+Previous CI runs 50336803699 and 50337563086 passed; in the latter run the actual Pages publish step was skipped, so no public deployment is claimed. The staged package now adds Organization structured data, referrer policy, duplicate-route noindex metadata and robots.txt. A sitemap and absolute canonical/Open Graph URLs are generated only when the repository variable GS_SITE_BASE_URL is explicitly configured with the real HTTPS deployment base. No guessed hostname, app ratings, release certification or fake SEO metrics. Metadata is added before the staged files are hashed. Unit tests cover unset/valid/invalid deployment bases. Existing per-app titles/social artwork and release data are retained.
