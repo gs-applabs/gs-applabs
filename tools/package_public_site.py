@@ -30,6 +30,11 @@ for name in sorted(files):
     assert source.is_file() and source.resolve().is_relative_to(ROOT) and not source.is_symlink(),name
     target=OUT/name;target.parent.mkdir(parents=True,exist_ok=True)
     shutil.copyfile(source,target)
+    if name=='site-worker.js':
+        guide_digest=hashlib.sha256((ROOT/'offline-guide.html').read_bytes()).hexdigest()[:20]
+        worker=target.read_text(encoding='utf-8')
+        assert "prefix+'r41-1'" in worker
+        target.write_text(worker.replace("prefix+'r41-1'","prefix+'"+guide_digest+"'"),encoding='utf-8')
     payload=target.read_bytes()
     inventory.append({'path':name,'bytes':len(payload),'sha256':hashlib.sha256(payload).hexdigest()})
 report={'schema':1,'source_commit':subprocess.check_output(['git','rev-parse','HEAD'],cwd=ROOT,text=True).strip(),'products':len(slugs),'features':len(expected),'files':inventory}
