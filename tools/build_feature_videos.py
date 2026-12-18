@@ -108,7 +108,16 @@ def main():
             assert 7.9<=float(meta['format']['duration'])<=8.2
             assert meta['streams'][0]['codec_type']=='video' and len(meta['streams'])==1
             assert video.stat().st_size>1000
-            report.append({'product':slug,'feature':ident,'source_commit':app['ref'],'capture_sources':app.get('captureOverrides',{}),'stage':f[10] if len(f)>10 else False,'kind':'screenshot_sequence' if f[9] else 'illustrative_diagram','video':str(video.relative_to(ROOT)),'poster':str(poster.relative_to(ROOT)),'bytes':video.stat().st_size,'duration':float(meta['format']['duration'])})
+            # H.264 fallback for browsers without VP8/WebM decoding; same instructional frames.
+            mp4=dest/(ident+'.mp4')
+            subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',str(video),
+                '-an','-c:v','libx264','-preset','fast','-crf','21','-pix_fmt','yuv420p',
+                '-movflags','+faststart','-threads','2',str(mp4)],check=True)
+            alternative=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(mp4)],text=True))
+            assert 7.9<=float(alternative['format']['duration'])<=8.2
+            assert len(alternative['streams'])==1 and alternative['streams'][0]['codec_name']=='h264'
+            assert 1000<mp4.stat().st_size<=5*1024*1024
+            report.append({'product':slug,'feature':ident,'source_commit':app['ref'],'capture_sources':app.get('captureOverrides',{}),'stage':f[10] if len(f)>10 else False,'kind':'screenshot_sequence' if f[9] else 'illustrative_diagram','video':str(video.relative_to(ROOT)),'poster':str(poster.relative_to(ROOT)),'bytes':video.stat().st_size,'mp4':str(mp4.relative_to(ROOT)),'mp4_bytes':mp4.stat().st_size,'duration':float(meta['format']['duration'])})
             print('Built',slug,ident,video.stat().st_size,flush=True)
     assert len(report)==sum(len(a['features']) for a in DATA.values())
     (OUT/'manifest.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
