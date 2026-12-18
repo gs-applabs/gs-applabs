@@ -85,6 +85,13 @@ with sync_playwright() as p:
         for slug,count in [("crawler",16),("chronikologio",13),("opsis",14),("gearwin",12),("media",10),("kombos",9),("hellenika",11),("world-literature",10),("enfia",9),("opsis-ui",5)]:
             page.goto(base+slug+"/",wait_until="domcontentloaded")
             assert page.locator(".feature-row").count()==count
+            page.locator("#gs-tour-search").fill("zzzz-no-such-feature")
+            assert page.locator(".feature-row:visible").count()==0
+            page.locator("#gs-tour-search").fill("")
+            page.locator("#gs-tour-tools button").click()
+            assert page.locator("[data-product-tour]").evaluate("(el) => el.classList.contains(\'reading-mode\')")
+            page.locator("#gs-tour-tools button").click()
+            assert page.locator(".feature-share").count()==count
             assert page.locator("[data-demo]").count()==count
             assert page.locator(".generated-illustration").count()==count
             for clip in page.locator("[data-clip]").evaluate_all("(nodes) => nodes.map(n=>n.dataset.clip)"):
@@ -144,8 +151,11 @@ with sync_playwright() as p:
                 assert poster.endswith(".webp"),poster
                 assert page.request.get(base+poster).ok,poster
         page.goto(base+"support.html",wait_until="domcontentloaded")
-        page.locator("summary").first.click()
-        assert page.locator("details").first.get_attribute("open") is not None
+        page.locator("#gs-faq-search").fill("warning")
+        assert page.locator("#faq details:visible").count()==1
+        page.locator("#faq summary:visible").first.click()
+        assert page.locator("#faq details:visible").first.get_attribute("open") is not None
+        page.locator("#gs-faq-search").fill("")
         assert not errors,errors
         page.close()
     browser.close()
