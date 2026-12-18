@@ -1,0 +1,31 @@
+# ENFIA Pro — application-first residual criteria audit, 2026-12-18
+
+Current source head at audit: 3b336508e7910e4ebf7a33299d5b1eda462e0198. Final CI pending. This maps the existing recovered criteria, not a new task list. Historical 9/24 verified; 15 unassessed. Do not equate lack of assessment with missing code.
+
+| Criterion | Existing evidence / remaining gate |
+|---|---|
+| GS2-U05.3 | Exact WPF candidate 0.7.0 basic + consumer CI passed on 80b3f03. Actual upgrade and rollback acceptance remains. |
+| GS2-E01.2 | Existing year-aware rules and calculation fixtures; audit supported years, documented source gaps and inputs. |
+| GS2-E01.3 | Legal vs software acceptance documented separately; independently review criteria and evidence. |
+| GS2-E02.1 | Existing official FEK intake; review actual official provenance, metadata and hash. |
+| GS2-E02.2 | Existing missing PDF and gap recovery fixtures; verify exact current pipeline. |
+| GS2-E02.3 | Existing editorial queue; exact automated workflow and evidence review. |
+| GS2-E03.2 | Cross-check official primary legal sources; no inferred rates. |
+| GS2-E03.3 | Human-reviewed tax-year acceptance, official assessment comparison. |
+| GS2-E05.1 | All rule and E9 prerequisites; B3 historical forms, B6/B8 authoritative data gaps. |
+| GS2-E05.2 | Exact final candidate build and installer; no production promotion without authorization. |
+| GS2-E05.3 | Legal and release acceptance remain separate; explicit approval. |
+| GS3-E06.3 | Review/install/backup implemented; latest stale review guard, independent editorial/legal signoff and hosting pending. |
+| GS3-E07.1 | Recover exact original approved calculation extension scope, reconcile current requirements. |
+| GS3-E07.2 | Implement legally verified rules/UI only; historical specimens and primary sources required for missing coverage. |
+| GS3-E07.3 | Reviewed tax-year acceptance and actual accessibility/visual checks. |
+
+## Recent source changes
+- 5801343ce0a087987a039c65e6b1907d92f384ae — Reject ambiguous updater manifest fields, URI credentials, malformed versions and direct hashes; isolate each download; validate length and flush; numeric year.sequence.uN rule ordering; staged ZIP restore with rollback and preserved staging on rollback failure.
+- ba392f24ac6b82182c96255a2ad48a3ead839ca8 — Shared E9 historical-form warning for both current and archived exports; strict year admission, snapshot-only declaration header; three tests; no invented historical layout.
+- 3b336508e7910e4ebf7a33299d5b1eda462e0198 — AI active install uses shared update lease, rejects stale reviewed rules, atomic backup and install; rollback test accepts IOException/UnauthorizedAccessException while asserting preserved original files.
+
+Intermediate CI 948/949 (50281123093); only failure reported was rollback test exception type. Corrected in 3b33650; current runs 50281247381 and 50281247348 pending. No new requirement credit.
+
+## Blocker/resumption policy
+If latest software checks pass, prioritize source evidence reconciliation over repeated unrelated enhancements. Remaining legal coverage needs authoritative historical forms/law and real assessment evidence; deployment/signature decisions and actual physical/installer acceptance remain explicit gates. Switch to next application if no actionable unblocked implementation remains. No R4.5 or production release.

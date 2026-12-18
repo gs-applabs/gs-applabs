@@ -4056,7 +4056,29 @@
             "scope": "D5 offline rules publication staging: bind reviewer record to exact version and SHA256, reject drafts, generate compatible manifest plus immutable named rules payload and ready marker. No deployment, no legal validation, no new tax coefficients; reviewer evidence and hosting decision external."
           }
         ]
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "5801343ce0a087987a039c65e6b1907d92f384ae",
+          "scope": "Reject ambiguous updater manifest fields, URI credentials, malformed versions and direct hashes; isolate each download; validate length and flush; numeric year.sequence.uN rule ordering; staged ZIP restore with rollback and preserved staging on rollback failure.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "3b336508e7910e4ebf7a33299d5b1eda462e0198",
+          "scope": "AI active install uses shared update lease, rejects stale reviewed rules, atomic backup and install; rollback test accepts IOException/UnauthorizedAccessException while asserting preserved original files.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "EnfiaPro-E07",
@@ -4143,6 +4165,16 @@
           "branch": "main",
           "head": "80b3f03ef19f255cea8cb3c9304bcb2ae8195eeb",
           "scope": "Atomic ZIP export preserves prior backup on error, disallows backup inside data directory; preflight paths, duplicate names, traversal, reparse points, file/dir conflicts; per-file atomic restore; 3 new tests. No whole-archive rollback claim.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "ba392f24ac6b82182c96255a2ad48a3ead839ca8",
+          "scope": "Shared E9 historical-form warning for both current and archived exports; strict year admission, snapshot-only declaration header; three tests; no invented historical layout.",
           "certificationCreditAdded": 0,
           "productionRelease": false
         }
@@ -16362,6 +16394,55 @@
             50279533751
           ]
         }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-04",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-E06",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "5801343ce0a087987a039c65e6b1907d92f384ae",
+            "scope": "Reject ambiguous updater manifest fields, URI credentials, malformed versions and direct hashes; isolate each download; validate length and flush; numeric year.sequence.uN rule ordering; staged ZIP restore with rollback and preserved staging on rollback failure."
+          },
+          {
+            "workstream": "EnfiaPro-E07",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "ba392f24ac6b82182c96255a2ad48a3ead839ca8",
+            "scope": "Shared E9 historical-form warning for both current and archived exports; strict year admission, snapshot-only declaration header; three tests; no invented historical layout."
+          },
+          {
+            "workstream": "EnfiaPro-E06",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "3b336508e7910e4ebf7a33299d5b1eda462e0198",
+            "scope": "AI active install uses shared update lease, rejects stale reviewed rules, atomic backup and install; rollback test accepts IOException/UnauthorizedAccessException while asserting preserved original files."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "previousPassCi": {
+          "commit": "80b3f03ef19f255cea8cb3c9304bcb2ae8195eeb",
+          "successfulRuns": [
+            50280212199,
+            50280212292
+          ]
+        },
+        "intermediateCi": {
+          "commit": "ba392f24ac6b82182c96255a2ad48a3ead839ca8",
+          "run": 50281123093,
+          "passed": 948,
+          "total": 949,
+          "failure": "rollback test expected IOException; Windows returned UnauthorizedAccessException",
+          "fix": "3b336508e7910e4ebf7a33299d5b1eda462e0198"
+        },
+        "currentCi": [
+          50281247381,
+          50281247348
+        ]
       }
     ],
     "scopeChanges": [
