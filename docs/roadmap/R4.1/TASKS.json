@@ -702,7 +702,20 @@
         "commits": [
           "df065ae1f682870b42527085eb2e83feb35fbd30"
         ]
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-07",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "df4c4d5adf53378df3623b3e58799bde90665932",
+          "commit": "df4c4d5adf53378df3623b3e58799bde90665932",
+          "scope": "Concurrent work adopted without duplication: pin genuine WPF 0.7.0 producer artifact and verify exact candidate; basic CI 50270831909 and WPF candidate 50270831721 passed. Production pin unchanged.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "Pagkosmia-Logotechnia-App-UI-ADOPTION",
@@ -964,7 +977,20 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-07",
+          "state": "partial-source-closure",
+          "branch": "develop/3.6.0.3800",
+          "head": "c071970aeab6a32bc97fb9eb78c29dd02c6a7ccc",
+          "commit": "c071970aeab6a32bc97fb9eb78c29dd02c6a7ccc",
+          "scope": "Shell Picker uses DPI-adjusted available client width for labels; action panel wraps; no shell admission or recovery changes.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "Opsis-O04",
@@ -2997,7 +3023,20 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-07",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "155e9a69277104aadcbb6afe3b8cf1c9a078b73e",
+          "commit": "2f11a89d3f37cd686859b98c8d5a0e6cd47f68ab",
+          "scope": "Skip incomplete optional artwork index records and preserve cover fallback on invalid optional path; verified retained in descendant 155e9a6.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "HELLENIKA-READER",
@@ -3133,6 +3172,17 @@
           "head": "9b1795b8bf29e1d42611632d2d870322a224d92e",
           "commit": "9b1795b8bf29e1d42611632d2d870322a224d92e",
           "scope": "Stage additive profile merge on private state before applying, enforce the existing 16 MiB serialized size limit and preserve live notes on rejected merge; regression source. No translation edits.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-07",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "e8027c5c81e7d61f27f068164febe44fc45cfacf",
+          "commit": "e8027c5c81e7d61f27f068164febe44fc45cfacf",
+          "scope": "Accept UTF-8 BOM profiles and imported snapshots with exact original-byte save lease preserved; regression test for polytonic notes.",
           "certificationCreditAdded": 0,
           "productionRelease": false
         }
@@ -15986,6 +16036,44 @@
             "branch": "main",
             "commit": "54900b8fd3f410a38e15f9b6fc2b8d56700aef56",
             "scope": "Single-source annual E9 comparison counts, collapsible accessible four-category chart, separate ambiguous row count, two structured-count test assertions; no tax rule changes."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-ULTRA-GIGA-07",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-UI-ADOPTION",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "df4c4d5adf53378df3623b3e58799bde90665932",
+            "scope": "Concurrent work adopted without duplication: pin genuine WPF 0.7.0 producer artifact and verify exact candidate; basic CI 50270831909 and WPF candidate 50270831721 passed. Production pin unchanged."
+          },
+          {
+            "workstream": "Opsis-O03",
+            "repo": "Opsis",
+            "branch": "develop/3.6.0.3800",
+            "commit": "c071970aeab6a32bc97fb9eb78c29dd02c6a7ccc",
+            "scope": "Shell Picker uses DPI-adjusted available client width for labels; action panel wraps; no shell admission or recovery changes."
+          },
+          {
+            "workstream": "HELLENIKA-READER",
+            "repo": "HELLENIKA",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "e8027c5c81e7d61f27f068164febe44fc45cfacf",
+            "scope": "Accept UTF-8 BOM profiles and imported snapshots with exact original-byte save lease preserved; regression test for polytonic notes."
+          },
+          {
+            "workstream": "Pagkosmia-Logotechnia-App-EDITORIAL",
+            "repo": "Pagkosmia-Logotechnia-App",
+            "branch": "integration/r41-reader-main-reconciled",
+            "commit": "2f11a89d3f37cd686859b98c8d5a0e6cd47f68ab",
+            "head": "155e9a69277104aadcbb6afe3b8cf1c9a078b73e",
+            "scope": "Skip incomplete optional artwork index records and preserve cover fallback on invalid optional path; verified retained in descendant 155e9a6."
           }
         ],
         "certificationCreditAdded": 0,
