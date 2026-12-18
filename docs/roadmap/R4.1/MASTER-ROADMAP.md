@@ -18,7 +18,7 @@ Owner explicitly authorized R4 + R4.1 consolidation into R4.1. The historical R4
 
 ## Quantitative baseline — separate implementation and certification
 
-R4 historical counts: 112/312 verified (35.90%), 125/312 verified+implemented (40.06%); active historical denominator excluding nine retired/educational criteria: 112/303 verified (36.96%), 125/303 verified+implemented (41.25%). These are preserved historical criterion evidence, NOT pure code completion, nor current final release certification. Current full-scope source completion and current full-scope certification are **not yet measured**. Never average historical R4, qualitative reader readiness and Cinematic milestones. Reader comparable non-intro source-readiness estimate 81% overall (HELLENIKA 80%, PGK 83%) from the last reader-only ledger; no certified weighted points. This remains an estimate, not a counted source percentage.
+R4 historical counts: 115/312 verified (36.86%), 128/312 verified+implemented (41.03%); active historical denominator excluding nine retired/educational criteria: 115/303 verified (37.95%), 128/303 verified+implemented (42.24%). These are preserved historical criterion evidence, NOT pure code completion, nor current final release certification. Current full-scope source completion and current full-scope certification are **not yet measured**. Never average historical R4, qualitative reader readiness and Cinematic milestones. Reader comparable non-intro source-readiness estimate 81% overall (HELLENIKA 80%, PGK 83%) from the last reader-only ledger; no certified weighted points. This remains an estimate, not a counted source percentage.
 
 | Application | Historical evidenced criteria | Historical verified criteria | Unassessed |
 |---|---:|---:|---:|
@@ -29,7 +29,7 @@ R4 historical counts: 112/312 verified (35.90%), 125/312 verified+implemented (4
 | KOMBO | 11/18 (61.11%) | 10/18 (55.56%) | 7 |
 | NewsCrawler | 9/21 (42.86%) | 8/21 (38.10%) | 12 |
 | Χρονικολόγιο | 8/18 (44.44%) | 7/18 (38.89%) | 10 |
-| ENFIA Pro | 9/24 (37.50%) | 9/24 (37.50%) | 15 |
+| ENFIA Pro | 12/24 (50.00%) | 12/24 (50.00%) | 12 |
 | HELLENIKA | 5/18 (27.78%) | 5/18 (27.78%) | 13 |
 | Παγκόσμια Λογοτεχνία | 3/21 (14.29%) | 3/21 (14.29%) | 18 |
 | Website / Distribution | 0/9 (0.00%) | 0/9 (0.00%) | 9 |
@@ -996,3 +996,10 @@ Both 50281247381 and 50281247348 PASS, each 950/950, zero failed/skipped. Source
 - [bebb80f](https://github.com/gs-applabs/OpsisMediaSuite/commit/bebb80fa2c138965b2b4001851c826ec1c5d352b) routes appearance and desktop settings writes through existing backup validation/reload barrier; adds validated enums for 20 skins/languages and current visual modes, accent/hue bounds, guarded removal, main language and section persistence, preference tests. [31e3157](https://github.com/gs-applabs/OpsisMediaSuite/commit/31e315712275c6cbd9e7c48da61bcd19f3645559) reuses the same validation for startup appearance reads with bounded defaults, no write on read; adds regression. JS syntax checked with V8; exact new runtime CI pending. Full configuration path and all other writers remain under review, no full M01.2 credit.
 - Intro audit: current candidate still bundles exact R6 asset identity (video blob 1d42a82217d9010ab83b8dfde3a731cbd40ea6f1, 4,078,453 bytes, approved SHA256 248b4d5c282f57f25a47b768d4fe4edf62be6f22d2fc99f20a5dfbf690089e20, 20fps per existing measured handoff). R7 30fps Media Suite source not located in inspected three OPSIS intro branches or targeted Project/Library title search. No binary swap or false R7 approval; current setup-only skip/mute/reduced-motion protection retained.
 - No branch ancestry-only merge or production promotion; 66/69 branch ancestry, historical implementation 17/24, certification 15/24 unchanged. External sessions/global lock notification and remaining three historical branches still open. No R4.5 or other app change.
+
+
+### 2026-12-18 — R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09
+
+- ENFIA [808fb69](https://github.com/gs-applabs/EnfiaPro/commit/808fb6930146173725b44f625f73c7995343188f): version-changing test upgrade from synthetic older 3.0.99 to exact 3.1.0, complete expected payload hashes and registered version, explicit previous-package reinstall. Both CI 50292250948/50292250949 passed 971 tests. Visual workflow 50292250929 passed five themes and 55 screenshot captures, not human or physical approval.
+- [aa94da0](https://github.com/gs-applabs/EnfiaPro/commit/aa94da0d090040f3eb5ddcbe9d0e5105f417319a): unsupported ENFIA year fails closed; future projections flagged; E9 penalty total suppressed on calculation failure; stale transfer-tax coverage message corrected. [Tax-year input audit](https://github.com/gs-applabs/EnfiaPro/blob/aa94da0d090040f3eb5ddcbe9d0e5105f417319a/docs/R41-TAX-YEAR-INPUT-AUDIT.md). Latest CI 50292812263 and 50292812262 pending at checkpoint. No rates changed.
+- Three scoped historical criteria verified: GS2-E01.2, GS2-E01.3, GS2-E02.2. The last is exact mocked recovery evidence at 86c17c0; official provenance and human review still open. ENFIA 12/24 verified, historical all 115/312, active 115/303. No production or legal acceptance, no R4.5. See closure audit for remaining gates.

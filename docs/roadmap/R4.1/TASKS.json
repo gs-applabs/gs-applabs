@@ -283,15 +283,15 @@
   },
   "metrics": {
     "historicalAll": {
-      "unassessed": 187,
-      "verified": 112,
+      "unassessed": 184,
+      "verified": 115,
       "implemented": 13
     },
     "activeHistorical": {
       "total": 303,
-      "verified": 112,
+      "verified": 115,
       "implemented": 13,
-      "unassessed": 178
+      "unassessed": 175
     },
     "perAppHistorical": {
       "governance": {
@@ -320,9 +320,9 @@
       },
       "EnfiaPro": {
         "total": 24,
-        "verified": 9,
+        "verified": 12,
         "implemented": 0,
-        "unassessed": 15
+        "unassessed": 12
       },
       "Pagkosmia-Logotechnia-App": {
         "total": 21,
@@ -2415,7 +2415,20 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "scope": "Rule input coverage audit and separate software/legal acceptance.",
+          "certificationCreditAdded": 2,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "EnfiaPro-E02",
@@ -2433,7 +2446,20 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "scope": "Mocked PDF and gap recovery exercised in exact passing CI.",
+          "certificationCreditAdded": 1,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "EnfiaPro-E03",
@@ -8186,14 +8212,32 @@
         {
           "id": "GS2-E01.2",
           "title": "Audit supported tax-year rule inputs",
-          "state": "unassessed",
-          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "runs": [
+            50288705274,
+            50288705299
+          ],
+          "note": "Audited actual rule inputs, eras, supported/missing dates, verify flags and limits at rules blob f2be3478278862c1dc81c61234e95fbac24edea5; documented in docs/R41-TAX-YEAR-INPUT-AUDIT.md at aa94da0. Scope audit only, not legal validation.",
+          "assessed_in": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "evidence_kind": "documented_scoped_audit"
         },
         {
           "id": "GS2-E01.3",
           "title": "Separate legal review from software certification",
-          "state": "unassessed",
-          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "runs": [
+            50288705274,
+            50288705299
+          ],
+          "note": "Explicit separate software acceptance (971/971 exact 08C), legal NOT GRANTED, release NOT GRANTED, physical NOT GRANTED, documented in docs/R41-TAX-YEAR-INPUT-AUDIT.md. No legal/release credit.",
+          "assessed_in": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "evidence_kind": "documented_scoped_audit"
         }
       ],
       "priorPackageStatus": "partial",
@@ -8233,8 +8277,17 @@
         {
           "id": "GS2-E02.2",
           "title": "Exercise missing PDF and gap recovery",
-          "state": "unassessed",
-          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "86c17c0180c101924315b5d5d09847408fe53b17",
+          "runs": [
+            50288705274,
+            50288705299
+          ],
+          "note": "Exact 971/971 suites exercise sparse numbering, tree API failure, ET full-text gaps, mocked missing PDF recovery and dedup, and missing/non-PDF failure. Mocked service evidence only, not live official provenance.",
+          "assessed_in": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-E02.3",
@@ -16497,6 +16550,56 @@
           ],
           "scope": "existing source inventory and exact CI evidence; no live official source or human legal review"
         }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "EnfiaPro-UI-ADOPTION",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "808fb6930146173725b44f625f73c7995343188f",
+            "scope": "Version-changing synthetic baseline upgrade and prior-package reinstall; five-theme visual evidence (55 captures). All 09A CI passed; no production promotion."
+          },
+          {
+            "workstream": "EnfiaPro-E01",
+            "repo": "EnfiaPro",
+            "branch": "main",
+            "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+            "scope": "Tax-year input audit; fail-closed unsupported ENFIA year, future projection warning, skip E9 penalty total when calculation unavailable. No rates changed. Three scoped historical criteria assessed; legal, physical and release gates remain open."
+          }
+        ],
+        "certificationCreditAdded": 3,
+        "assessedCriteria": [
+          "GS2-E01.2",
+          "GS2-E01.3",
+          "GS2-E02.2"
+        ],
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "previousPassCi": {
+          "commit": "86c17c0180c101924315b5d5d09847408fe53b17",
+          "successfulRuns": [
+            50288705274,
+            50288705299
+          ],
+          "tests": 971
+        },
+        "intermediateCi": {
+          "commit": "808fb6930146173725b44f625f73c7995343188f",
+          "successfulRuns": [
+            50292250948,
+            50292250949,
+            50292250929
+          ],
+          "tests": 971,
+          "visualCaptures": 55
+        },
+        "currentCi": [
+          50292812263,
+          50292812262
+        ]
       }
     ],
     "scopeChanges": [
