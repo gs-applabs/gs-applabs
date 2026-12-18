@@ -20,6 +20,10 @@ with sync_playwright() as p:
         assert page.request.get(base+"robots.txt").ok
         assert page.locator('meta[http-equiv="Content-Security-Policy"]').count()==1
         assert page.locator(".home-feature").count()==9
+        for slug in ("hellenika","world-literature","enfia"):
+            icon=page.locator(f'a.orbit-tile[href="{slug}/"] img')
+            assert icon.get_attribute("src")==f"assets/projects/{slug}-verified-r41.webp"
+            assert page.request.get(base+icon.get_attribute("src")).ok
         assert page.locator(".home-feature[data-home-kind=diagram]").count()==2
         assert page.locator(".home-feature[data-home-kind=synthetic]").count()==1
         assert page.locator(".spot-dots button").count()==9
