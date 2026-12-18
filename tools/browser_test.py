@@ -102,6 +102,11 @@ with sync_playwright() as p:
             assert page.locator("[data-product-tour]").evaluate("(el) => el.classList.contains(\'reading-mode\')")
             page.locator("#gs-tour-tools button").click()
             assert page.locator(".feature-share").count()==count
+            if page.locator(".theme-comparison").count():
+                paired=page.locator(".theme-comparison").first
+                assert paired.locator("summary").is_visible()
+                assert paired.locator(".theme-compare-frame img").count()==2
+                assert paired.locator(".compare-dark").get_attribute("src") is None
             assert page.locator("[data-demo]").count()==count
             assert page.locator(".generated-illustration").count()==count
             for clip in page.locator("[data-clip]").evaluate_all("(nodes) => nodes.map(n=>n.dataset.clip)"):
