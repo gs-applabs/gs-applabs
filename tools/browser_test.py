@@ -21,6 +21,12 @@ with sync_playwright() as p:
         assert page.locator("#gs-download-grid .download-product").count()==9
         assert page.locator("#gs-download-grid .linux-roadmap button:disabled").count()==9
         assert page.locator("#gs-download-grid [data-platform-download]").count()==8
+        assert page.locator(".release-timeline-row").count()==6
+        page.locator("#gs-compat-app").select_option("gearwin")
+        page.locator("#gs-compat-os").select_option("Linux")
+        assert page.locator(".compatibility-result a.primary").count()==0
+        page.locator("#gs-compat-os").select_option("Windows 11 x64")
+        assert page.locator(".compatibility-result a.primary").count()==1
         page.locator('[data-download-filter="windows"]').click()
         assert page.locator("#gs-download-grid .download-product").count()==6
         page.locator('[data-download-filter="pending"]').click()
@@ -57,6 +63,10 @@ with sync_playwright() as p:
         page.screenshot(path=str(out/f"home-{name}.png"),full_page=True)
         page.goto(base+"features/",wait_until="domcontentloaded")
         assert page.locator(".explorer-result").count()==109
+        page.locator("#gs-compare-left").select_option("media")
+        page.locator("#gs-compare-right").select_option("gearwin")
+        assert page.locator(".comparison-product").count()==2
+        assert page.locator(".comparison-product").first.locator("li").count()==10
         page.locator("#feature-stage").select_option("r41")
         assert page.locator(".explorer-result").count()==10
         page.locator("#feature-product").select_option("hellenika")
