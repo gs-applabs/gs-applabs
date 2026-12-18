@@ -18,6 +18,10 @@ function releaseRecord(repo){
  }
  return r;
 }
+/* Mirror links must bind to the exact approved GitHub digest and asset identity. */
+function mirrorRecord(repo){const r=releaseRecord(repo),m=r?.mirror;if(!m||typeof m.project!=='string'||!/^[a-z0-9][a-z0-9-]{1,39}$/.test(m.project)||typeof m.path!=='string'||!m.path.split('/').every(p=>/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(p)&&p!=='.'&&p!=='..')||!m.path.endsWith('/'+r.tag+'/'+r.installer.name)&&m.path!==r.tag+'/'+r.installer.name||m.tag!==r.tag||m.sha256!==r.installer.sha256||!/^[a-f0-9]{64}$/.test(m.sha256||'')||m.bytes!==r.installer.size)return null;
+const url='https://sourceforge.net/projects/'+m.project+'/files/'+m.path+'/download';return m.url===url?m:null;}
+
 function bind(attr,fn){all('[data-'+attr+']').forEach(x=>{const r=releaseRecord(x.dataset[attr]);if(r){fn(x,r);return;}
  if(x.tagName==='A'){x.removeAttribute('href');x.hidden=true;}else{x.textContent='—';}})}
 bind('version',(x,r)=>x.textContent=r.tag);bind('size',(x,r)=>x.textContent=(r.installer.size/1e6).toFixed(1)+' MB');bind('count',(x,r)=>x.textContent=r.installer.downloads);
@@ -122,7 +126,7 @@ function downloadPanel(app){const section=make('section',undefined,'gs-platform-
 
  if(record){const actions=make('div',undefined,'platform-download-actions');const checksum=make('a','SHA-256');checksum.href=record.checksum;const notes=make('a');notes.href=record.release;bi(notes,'Release notes','Σημειώσεις έκδοσης');actions.append(checksum,notes);if(record.portable){const portable=make('a');portable.href=record.portable;bi(portable,'Windows portable','Windows portable');actions.append(portable)}section.append(actions);}
  else section.append(bi(make('p',undefined,'fine'),'No approved public installer in the current catalogue.','Δεν υπάρχει εγκεκριμένος δημόσιος εγκαταστάτης στον τρέχοντα κατάλογο.'));
- const mirror=make('button',undefined,'secondary platform-mirror');mirror.type='button';mirror.disabled=true;bi(mirror,'SourceForge · not configured','SourceForge · δεν έχει συνδεθεί');section.append(mirror);
+ const admittedMirror=mirrorRecord(app.repo);if(admittedMirror){const mirror=make('a',undefined,'secondary platform-mirror');mirror.href=admittedMirror.url;bi(mirror,'Download · SourceForge','Λήψη · SourceForge');section.append(mirror);}else{const mirror=make('button',undefined,'secondary platform-mirror');mirror.type='button';mirror.disabled=true;bi(mirror,'SourceForge · not configured','SourceForge · δεν έχει συνδεθεί');section.append(mirror);}
  return section;
 }
 for(const card of all('.appcard')){const app=platformApps.find(a=>a.id===card.dataset.app);const body=card.querySelector('.card-body');if(app&&body)body.append(downloadPanel(app));}
