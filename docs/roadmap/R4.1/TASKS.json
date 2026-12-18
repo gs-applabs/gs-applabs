@@ -2086,6 +2086,16 @@
           "scope": "Bound WPF atlas query input and externally supplied terms; reject empty-normalized/non-alphanumeric literary queries; clear stale results/evidence and add smoke assertions.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-02",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "66be1d868dcc71deefc03adfde3a79e61aaeaba3",
+          "scope": "Atlas overlapping-marker selection prioritizes currently selected location at equal distance; smoke source.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -2135,7 +2145,19 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-02",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "66be1d868dcc71deefc03adfde3a79e61aaeaba3",
+          "scope": "Responsive wrapped conversion rows, visible reverse date field labels, initialize reverse conversion and clear stale outputs when editing; regression source.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "san-shmera-ACCEPT",
@@ -3730,7 +3752,19 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-02",
+          "state": "partial-source-closure",
+          "branch": "integration/r41-unified",
+          "head": "63f0a04400cc9b06ae3f0d86b125d3c4dbe2591e",
+          "scope": "Conservative fuzzy headline dedup retains differing numeric facts, short numbers, signed quantities and percentages; six regression cases added. Exact title dedup unchanged; broader semantic identity remains open.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
     },
     {
       "id": "OpsisMediaSuite-UI-ADOPTION",
@@ -15670,6 +15704,38 @@
     "certificationCreditAdded": 0,
     "fullSourceCompletionPercent": null,
     "release": false,
-    "exclusions": "Other apps, shared producer changes, R4.5 and delegated translations; source-only work on existing candidate branches."
+    "exclusions": "Other apps, shared producer changes, R4.5 and delegated translations; source-only work on existing candidate branches.",
+    "history": [
+      {
+        "pass": "R41-FOCUSED-ULTRA-GIGA-02",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "san-shmera-C02",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "66be1d868dcc71deefc03adfde3a79e61aaeaba3",
+            "scope": "Responsive wrapped conversion rows, visible reverse date field labels, initialize reverse conversion and clear stale outputs when editing; regression source."
+          },
+          {
+            "workstream": "san-shmera-CULTURAL",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "66be1d868dcc71deefc03adfde3a79e61aaeaba3",
+            "scope": "Atlas overlapping-marker selection prioritizes currently selected location at equal distance; smoke source."
+          },
+          {
+            "workstream": "OpsisNewsCrawler-N07",
+            "repo": "OpsisNewsCrawler",
+            "branch": "integration/r41-unified",
+            "commit": "63f0a04400cc9b06ae3f0d86b125d3c4dbe2591e",
+            "scope": "Conservative fuzzy headline dedup retains differing numeric facts, short numbers, signed quantities and percentages; six regression cases added. Exact title dedup unchanged; broader semantic identity remains open."
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
+      }
+    ]
   }
 }
