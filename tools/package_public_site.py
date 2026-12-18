@@ -13,7 +13,7 @@ files=pages|{'site.css','product.css','site.js','product.js','product-features.j
 tracked=subprocess.check_output(['git','ls-files','-z','--','assets'],cwd=ROOT).decode().split('\0')
 for name in filter(None,tracked):
     p=Path(name)
-    if p.suffix.lower() in {'.svg','.webp','.gif','.mp4'} and p.parts[1]!='feature-demos':files.add(name)
+    if p.suffix.lower() in {'.svg','.webp','.gif','.mp4'} and p.parts[1] not in {'feature-demos','intro-r7'}:files.add(name)
 manifest='assets/feature-demos/manifest.json'
 media=json.loads((ROOT/manifest).read_text(encoding='utf-8'))
 expected={(s,f[0]) for s,a in data.items() for f in a['features']}
