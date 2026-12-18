@@ -43,13 +43,13 @@ jobs:
           python tools/build_offline_guide.py
           python tools/test_site_seo.py
           python tools/test_sync_site_downloads.py
-          python tools/check_site.py
       - name: Build educational feature videos and images
         run: |
           python -m pip install Pillow==11.3.0
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
           python tools/build_feature_videos.py
+          python tools/check_site.py
       - uses: actions/upload-artifact@v4
         with:
           name: feature-media-validated
