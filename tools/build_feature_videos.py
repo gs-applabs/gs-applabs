@@ -111,7 +111,7 @@ def main():
             # H.264 fallback for browsers without VP8/WebM decoding; same instructional frames.
             mp4=dest/(ident+'.mp4')
             subprocess.run(['ffmpeg','-hide_banner','-loglevel','error','-y','-i',str(video),
-                '-an','-c:v','libx264','-preset','fast','-crf','21','-pix_fmt','yuv420p',
+                '-an','-c:v','libx264','-profile:v','baseline','-level','3.1','-preset','fast','-crf','21','-pix_fmt','yuv420p',
                 '-movflags','+faststart','-threads','2',str(mp4)],check=True)
             alternative=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_format','-show_streams','-of','json',str(mp4)],text=True))
             assert 7.9<=float(alternative['format']['duration'])<=8.2
