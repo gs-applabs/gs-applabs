@@ -283,15 +283,15 @@
   },
   "metrics": {
     "historicalAll": {
-      "unassessed": 184,
-      "verified": 115,
+      "unassessed": 182,
+      "verified": 117,
       "implemented": 13
     },
     "activeHistorical": {
       "total": 303,
-      "verified": 115,
+      "verified": 117,
       "implemented": 13,
-      "unassessed": 175
+      "unassessed": 173
     },
     "perAppHistorical": {
       "governance": {
@@ -350,9 +350,9 @@
       },
       "san-shmera": {
         "total": 18,
-        "verified": 7,
+        "verified": 9,
         "implemented": 1,
-        "unassessed": 10
+        "unassessed": 8
       },
       "HELLENIKA": {
         "total": 18,
@@ -2133,6 +2133,17 @@
           "head": "66be1d868dcc71deefc03adfde3a79e61aaeaba3",
           "scope": "Atlas overlapping-marker selection prioritizes currently selected location at equal distance; smoke source.",
           "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11",
+          "state": "partial-source-closure",
+          "branch": "feat/r4-calendar-nonvisual",
+          "head": "0d0589c2de8fae7e5bf92f84a348b07adef297c7",
+          "commit": "0d0589c2de8fae7e5bf92f84a348b07adef297c7",
+          "scope": "Explicit affirmative GEDCOM import consent, no read on refusal, sanitized failure retains prior preview, IDisposable cleanup integrated into existing ClearWorkspace, synthetic smoke and source/privacy audit. No export/network path or rights approval.",
+          "certificationCreditAdded": 2,
           "productionRelease": false
         }
       ]
@@ -7502,8 +7513,16 @@
         {
           "id": "GS2-C01.1",
           "title": "Inventory calendar sources and rights",
-          "state": "unassessed",
-          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "8fd5fed107e28dde9ddb30da520e926cbb94d06b",
+          "runs": [
+            50275021858
+          ],
+          "note": "Exact prior Windows job 155066626336 completed rights inventory, footprint and source register steps successfully; 3267 declared image paths, 546 review tasks, 18 high priority, 736 unknown creator flags; 17 candidate sources, 16 pending and 1 restricted. Later Core failure separate; no full run PASS or rights clearance.",
+          "assessed_in": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-C01.2",
@@ -7617,8 +7636,16 @@
         {
           "id": "GS2-C03.1",
           "title": "Verify WPF navigation and genealogy integration",
-          "state": "unassessed",
-          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "8fd5fed107e28dde9ddb30da520e926cbb94d06b",
+          "runs": [
+            50275021954
+          ],
+          "note": "Exact prior WPF job 155066626984 completed real-library and packed smoke, navigation and synthetic genealogy graph/search/relationships/back/pagination/clear; WPF workflow PASS. Not physical or latest candidate acceptance.",
+          "assessed_in": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11",
+          "evidence_kind": "exact_scoped_ci"
         },
         {
           "id": "GS2-C03.2",
@@ -16713,6 +16740,54 @@
           50303161846
         ],
         "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11",
+        "date": "2026-12-18",
+        "sourceChanges": [
+          {
+            "workstream": "san-shmera-CULTURAL",
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "0d0589c2de8fae7e5bf92f84a348b07adef297c7",
+            "scope": "Explicit affirmative GEDCOM import consent, no read on refusal, sanitized failure retains prior preview, IDisposable cleanup integrated into existing ClearWorkspace, synthetic smoke and source/privacy audit. No export/network path or rights approval."
+          }
+        ],
+        "previousPassCi": {
+          "runs": [
+            50303161927,
+            50303161846
+          ],
+          "scope": "Windows queued; WPF real-library and packed steps completed, installed E2E in progress at checkpoint"
+        },
+        "assessedCriteria": [
+          "GS2-C01.1",
+          "GS2-C03.1"
+        ],
+        "certificationCreditAdded": 2,
+        "priorScopedEvidence": {
+          "commit": "8fd5fed107e28dde9ddb30da520e926cbb94d06b",
+          "runs": [
+            50275021858,
+            50275021954
+          ],
+          "scope": "inventory and WPF navigation only"
+        },
+        "currentCi": [
+          50304384193,
+          50304384222,
+          50304384054,
+          50304384528,
+          50304384179,
+          50304384271,
+          50304384177,
+          50304384165,
+          50304384094,
+          50304376099,
+          50304375223
+        ],
         "fullSourceCompletionPercent": null,
         "release": false
       }

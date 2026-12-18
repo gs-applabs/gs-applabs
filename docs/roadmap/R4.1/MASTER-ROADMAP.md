@@ -18,7 +18,7 @@ Owner explicitly authorized R4 + R4.1 consolidation into R4.1. The historical R4
 
 ## Quantitative baseline — separate implementation and certification
 
-R4 historical counts: 115/312 verified (36.86%), 128/312 verified+implemented (41.03%); active historical denominator excluding nine retired/educational criteria: 115/303 verified (37.95%), 128/303 verified+implemented (42.24%). These are preserved historical criterion evidence, NOT pure code completion, nor current final release certification. Current full-scope source completion and current full-scope certification are **not yet measured**. Never average historical R4, qualitative reader readiness and Cinematic milestones. Reader comparable non-intro source-readiness estimate 81% overall (HELLENIKA 80%, PGK 83%) from the last reader-only ledger; no certified weighted points. This remains an estimate, not a counted source percentage.
+R4 historical counts: 117/312 verified (37.50%), 130/312 verified+implemented (41.67%); active historical denominator excluding nine retired/educational criteria: 117/303 verified (38.61%), 130/303 verified+implemented (42.90%). These are preserved historical criterion evidence, NOT pure code completion, nor current final release certification. Current full-scope source completion and current full-scope certification are **not yet measured**. Never average historical R4, qualitative reader readiness and Cinematic milestones. Reader comparable non-intro source-readiness estimate 81% overall (HELLENIKA 80%, PGK 83%) from the last reader-only ledger; no certified weighted points. This remains an estimate, not a counted source percentage.
 
 | Application | Historical evidenced criteria | Historical verified criteria | Unassessed |
 |---|---:|---:|---:|
@@ -28,7 +28,7 @@ R4 historical counts: 115/312 verified (36.86%), 128/312 verified+implemented (4
 | Media Suite | 17/24 (70.83%) | 15/24 (62.50%) | 7 |
 | KOMBO | 11/18 (61.11%) | 10/18 (55.56%) | 7 |
 | NewsCrawler | 9/21 (42.86%) | 8/21 (38.10%) | 12 |
-| Χρονικολόγιο | 8/18 (44.44%) | 7/18 (38.89%) | 10 |
+| Χρονικολόγιο | 10/18 (55.56%) | 9/18 (50.00%) | 8 |
 | ENFIA Pro | 12/24 (50.00%) | 12/24 (50.00%) | 12 |
 | HELLENIKA | 5/18 (27.78%) | 5/18 (27.78%) | 13 |
 | Παγκόσμια Λογοτεχνία | 3/21 (14.29%) | 3/21 (14.29%) | 18 |
@@ -1011,3 +1011,9 @@ Both 50281247381 and 50281247348 PASS, each 950/950, zero failed/skipped. Source
 
 - ENFIA [fa8e76d](https://github.com/gs-applabs/EnfiaPro/commit/fa8e76d0b00aee6c50873d44fc699153dd38f743) final 09C: exact Windows and WPF candidate 975/975 each, zero failed/skipped; installed version-changing synthetic baseline upgrade and explicit prior-package reinstall PASS. Legal/physical/production gates and automatic failed-install rollback remain open. No new historical credit.
 - Chronikologio active branch `feat/r4-calendar-nonvisual`: adopted concurrent 8fd5fed107e28dde9ddb30da520e926cbb94d06b without duplicate work. Prior Windows CI 50275021858 had 520/522: Cyprus missing stable IDs and duplicate display. [9642812](https://github.com/gs-applabs/san-shmera/commit/96428122c1e25ad8fead25ef79cb5bbb8b7cc9f8) adds four scoped alias rows and four assertions preserving legacy IDs, no source deletion. [9987439](https://github.com/gs-applabs/san-shmera/commit/99874392c7b1af8b629160b418c9e7387d145127) groups full daily WPF text by category, navigation, per-record copy/evidence, retains full copy; adds exact smoke assertions and active branch CI triggers. Windows 50303161927 and WPF 50303161846 queued at observation. All 62 branch tips contained in 786 reachable commits (8 pages), main is ancestor; PR #42 remains open, no main promotion. Historical counts unchanged, no rights or production approval. Next: exact current CI and criterion-level Chronikologio closure.
+
+
+### 2026-12-18 — R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11
+
+- Re-audited existing genealogy/ICS/atlas and source tooling; no duplicated features. Previous candidate 9987439 unchanged before work. Exact prior Windows job 155066626336 inventory/register steps PASS despite unrelated Core test failure; 3267 images, 546 review tasks (18 high priority), 736 unknown-creator declarations; 17 external candidates (16 pending, 1 restricted). WPF job 155066626984 exact prior navigation and genealogy smoke PASS including packed preview and virtual DPI evidence. Scoped historical criteria GS2-C01.1 and GS2-C03.1 now verified; no rights clearance or final current candidate certification.
+- [0d0589c](https://github.com/gs-applabs/san-shmera/commit/0d0589c2de8fae7e5bf92f84a348b07adef297c7): explicit consent before GEDCOM read, sanitized errors, previous preview retained on failure, cleanup via existing workspace disposal and synthetic privacy smoke. [Audit](https://github.com/gs-applabs/san-shmera/blob/0d0589c2de8fae7e5bf92f84a348b07adef297c7/docs/R41-CALENDAR-SOURCE-AND-PRIVACY-AUDIT.md). No GEDCOM export or network introduced. CI 50304384193, 50304384222, 50304384054, 50304384528, 50304384179, 50304384271, 50304384177, 50304384165, 50304384094, 50304376099, 50304375223 triggered; not yet accepted. Chronikologio 9/18 verified plus 1 implemented (10/18), active total 117/303 verified, 130/303 verified+implemented. Rights, physical accessibility, host-extension scope, privacy matrix and main promotion remain open. No R4.5 or production release.
