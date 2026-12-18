@@ -77,3 +77,7 @@ The existing Chromium end-to-end suite is retained. An additional responsive smo
 ### Ultra closure — release fallback synchronization
 
 The staged package now synchronizes existing static data-download, checksum, release and portable links and version/size/count text to the exact approved catalogue after its existing refresh step, before SEO and hashing. Missing portable files remove the link. Unlisted products or invalid identities fail packaging rather than exposing mismatched installers. Source HTML and the committed six-release snapshot remain unchanged. Unit fixtures simulate a newer coherent version without publishing or approving it. This closes the no-JavaScript version/link divergence in the packaged site; native OS requirements continue to require matching release evidence.
+
+### Ultra 04 — nine-app homepage experience
+
+The home feature catalogue and cinematic spotlight now cover all nine applications with nine selected records from the existing feature registry: six development capture cards, one capture with synthetic test content (HELLENIKA), and two explicitly labelled illustrative workflows (World Literature and ENFIA Pro). The latter use existing build-generated educational posters, not fabricated application screenshots. The same nine selected records can play their existing instructional clips on demand. No additional feature claims, installer, R7 activation or new artwork. Browser tests assert coverage and evidence labels. The previous cross-engine CI 50340851561 passed; Pages publication was skipped.
