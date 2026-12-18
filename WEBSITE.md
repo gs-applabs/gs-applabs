@@ -57,3 +57,7 @@ The download centre provides an explicit, repository-backed OS selection guide a
 ### Optional SourceForge verification pipeline
 
 The reviewed project configuration is intentionally empty. After owner-controlled SourceForge project import/authorization, record each exact project slug and observed directory prefix before the tag/file path. No guessing, credentials, uploads or project creation in the website pipeline. Only a current catalogue entry with matching explicit release approval and SHA-256 can admit a mirror; a bounded streamed replica download must match the canonical approved digest and size. Redirects are restricted to the HTTPS SourceForge download network. Failure, lag, missing approval or an unconfigured mirror leaves GitHub as the only active provider. The staged catalogue clears stale mirror records and the browser independently validates the exact provider URL and asset identity. Synthetic tests do not establish availability of any actual mirror. Configuration path: distribution/sourceforge-projects.json.
+
+### Paired capture comparison
+
+The existing feature registry contains 20 feature entries with a recorded dark/light image pair. A comparison slider is offered only for those entries; the actual paired capture URLs are loaded when the user expands the comparison. Unavailable captures are reported rather than replaced by fabricated images. This is a theme comparison, not a before/after demonstration of an unverified feature. Reading mode hides the additional media. Tests check the pair markup and deferred source assignment.
