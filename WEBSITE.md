@@ -5,3 +5,7 @@ No build dependencies; serve this repository root as static files. GitHub Pages:
 ## R4.1 identity reconciliation
 
 The product name is OPSIS Spectrum (the existing Opsis repository and release identity remain unchanged). Spectrum and HELLENIKA pages use text-only identity pending verification of current development artwork. The Media Suite development icon uses the provenance documented in docs/BRANDING.md; its appearance is not a claim about released installer artwork. Existing capture evidence and exact release links are unchanged. Studio-style treatments apply only to verified icon assets, not to the underlying logo geometry. Browser and deployment validation remain separate from this source change.
+
+### Ecosystem showcase
+
+The home hero links to all nine existing product pages, with six available app marks and three text-only identities (Spectrum, HELLENIKA, ENFIA Pro) until the desired artwork is verified. GearWin, News Crawler and Kombos use their documented repository icon paths. The hero changes no release URLs, product slugs or feature data. The six catalogue products retain their exact-release download controls. The intro recovery package is not published as website media until its shared lineup and artwork are approved. No paid services added.
