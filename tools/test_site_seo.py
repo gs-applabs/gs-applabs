@@ -12,6 +12,7 @@ class SeoTests(unittest.TestCase):
             root=Path(tmp);self.fixture(root)
             self.assertEqual(build(root),{'robots.txt'})
             self.assertNotIn('rel="canonical"',(root/'index.html').read_text())
+            self.assertIn('Content-Security-Policy',(root/'index.html').read_text())
             self.assertIn('noindex,follow',(root/'gearwin.html').read_text())
     def test_project_site(self):
         with tempfile.TemporaryDirectory() as tmp:
