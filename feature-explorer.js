@@ -20,4 +20,16 @@ function locale(){const i=root.lang==='el'?1:0;const p=product.value||'all',s=st
 const params=new URLSearchParams(location.search);locale();if(params.has('q'))query.value=params.get('q').slice(0,200);if(apps.some(([slug])=>slug===params.get('product')))product.value=params.get('product');if(Object.hasOwn(labels,params.get('stage')))stage.value=params.get('stage');render();
 query.addEventListener('input',render);product.addEventListener('change',render);stage.addEventListener('change',render);q('#feature-reset').addEventListener('click',()=>{query.value='';product.value=stage.value='all';render();query.focus()});
 new MutationObserver(locale).observe(root,{attributes:true,attributeFilter:['lang']});
+
+/* Compare documented scope; no invented performance scores or compatibility claims. */
+const compare=el('section',undefined,'app-comparison');compare.id='gs-app-comparison';
+const compareTitle=el('h2'),compareIntro=el('p',undefined,'fine'),left=el('select'),right=el('select'),output=el('div',undefined,'comparison-grid');
+left.id='gs-compare-left';right.id='gs-compare-right';
+const leftLabel=el('label'),rightLabel=el('label');leftLabel.htmlFor=left.id;rightLabel.htmlFor=right.id;
+const selectors=el('div',undefined,'comparison-selectors');selectors.append(leftLabel,left,rightLabel,right);
+compare.append(compareTitle,compareIntro,selectors,output);results.before(compare);
+const pairs=apps.filter(([slug])=>slug!=='opsis-ui').map(([slug,a])=>[slug,a.name]);options(left,pairs,pairs[0][0]);options(right,pairs,pairs[1][0]);
+function renderCompare(){const i=root.lang==='el'?1:0;compareTitle.textContent=i?'Σύγκριση εφαρμογών':'Compare applications';compareIntro.textContent=i?'Σύγκρινε το τεκμηριωμένο αντικείμενο και τις λειτουργίες. Δεν πρόκειται για αξιολόγηση απόδοσης.':'Compare documented scope and features, not performance or quality rankings.';leftLabel.textContent=i?'Πρώτη εφαρμογή':'First application';rightLabel.textContent=i?'Δεύτερη εφαρμογή':'Second application';output.replaceChildren(...[left.value,right.value].map(slug=>{const a=window.GS_PRODUCT_FEATURES[slug],card=el('article',undefined,'comparison-product');if(!a)return card;card.append(el('h3',a.name),el('p',a.intro[i],'fine'));const list=el('ul');for(const f of a.features){const li=el('li'),link=el('a',f[1+i]);link.href=new URL(slug+'/#'+f[0],base).href;li.append(link);if(f[10])li.append(el('small',' · '+(i?'Ανάπτυξη':'Development')));list.append(li)}card.append(list);return card}));}
+left.addEventListener('change',renderCompare);right.addEventListener('change',renderCompare);new MutationObserver(renderCompare).observe(root,{attributes:true,attributeFilter:['lang']});renderCompare();
+
 })();
