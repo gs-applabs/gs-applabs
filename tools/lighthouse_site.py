@@ -15,3 +15,6 @@ for route,label in [("","home"),("features/","features")]:
         data=json.loads(file.read_text(encoding="utf-8"))
         if data.get("runtimeError"):raise RuntimeError(data["runtimeError"])
         print(label,mode,{k:round(v["score"]*100) if v.get("score") is not None else None for k,v in data["categories"].items()},flush=True)
+        audits=data["audits"]
+        print("METRICS",label,mode,{k:audits.get(k,{}).get("numericValue") for k in ("first-contentful-paint","largest-contentful-paint","total-blocking-time","cumulative-layout-shift","speed-index")},flush=True)
+        print("OPPORTUNITIES",label,mode,[(k,v.get("details",{}).get("overallSavingsMs")) for k,v in audits.items() if v.get("details",{}).get("type")=="opportunity" and v.get("details",{}).get("overallSavingsMs",0)>0],flush=True)
