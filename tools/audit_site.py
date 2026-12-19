@@ -19,6 +19,8 @@ with sync_playwright() as p:
         assert page.locator("html").get_attribute("data-theme")==theme
         lab=page.locator("#gs-interactive-lab")
         if lab.count():lab.locator("summary").click()
+        # Explicitly render deferred cards for a full-page audit, not only the viewport.
+        page.add_style_tag(content=".explorer-result,.home-feature,.appcard{content-visibility:visible!important;contain-intrinsic-size:none!important}")
         page.add_script_tag(path=str(axe))
         result=page.evaluate("async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}})")
         timing=page.evaluate("()=>{const n=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:n.domContentLoadedEventEnd,resources:performance.getEntriesByType('resource').length,localTransferredBytes:performance.getEntriesByType('resource').filter(r=>r.name.startsWith(location.origin+'/')).reduce((n,r)=>n+r.transferSize,0)}}")
