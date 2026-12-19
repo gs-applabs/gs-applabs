@@ -114,6 +114,45 @@ def chronikologio_changes(head,assets,pins):
     found=git('grep','-i','-l',old,head,'--','src','installer','tools','.github').decode().splitlines()
     req(all(s.split(':',1)[1] in changes for s in found),'additional active Chronikologio pins must be reviewed')
     return changes
+def kombos_changes(head,assets,pins):
+    check_repo('Kombos')
+    req(git('rev-parse',head+':kombos.ico').decode().strip()=='90dba28e63b621620ce99d4e086a8b1b8669627b','Kombos icon changed')
+    req(absent(head,'IntroWindow.cs'),'Kombos player exists; reconcile first')
+    video='Assets/intro/intro.mp4';poster='Assets/intro/poster-clean.png'
+    req(absent(head,video) and absent(head,poster),'Kombos active assets exist; reconcile first')
+    player=(Path(__file__).resolve().parent/'r7-adapters'/'KombosIntroWindow.cs').read_bytes()
+    req(all(pins[n].encode() in player for n in ('Kombos.mp4','posters/Kombos.png')),'Kombos template hash mismatch')
+    app=current(head,'App.xaml.cs')
+    req(b'StartupUri="MainWindow.xaml"' in current(head,'App.xaml') and b'OnStartup(' not in app,'Kombos startup contract changed')
+    app=replace_once(app,b'        protected override void OnSessionEnding',b'''        protected override void OnStartup(StartupEventArgs e)
+        {
+            if (e.Args.Length > 0 && e.Args[0] == "--installer-intro")
+            {
+                StartupUri = null;
+                ShutdownMode = ShutdownMode.OnMainWindowClose;
+                base.OnStartup(e);
+                try { MainWindow = new IntroWindow(e.Args.Length > 1 ? e.Args[1] : null); MainWindow.Show(); }
+                catch { Shutdown(); }
+                return;
+            }
+            base.OnStartup(e);
+        }
+
+        protected override void OnSessionEnding''','App.xaml.cs')
+    proj=replace_once(current(head,'Kombos.csproj'),b'<Resource Include="kombos.ico" />',b'<Resource Include="kombos.ico" />\n    <None Update="Assets/intro/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />','Kombos.csproj')
+    setup=current(head,'installer/Kombos.iss')
+    req(b'--installer-intro' not in setup,'Kombos installer already wires an intro')
+    messages='''[CustomMessages]
+greek.PlayIntro=Προβολή εισαγωγής Κόμβου (15 δευτ.)
+english.PlayIntro=Watch the Kombos introduction (15 s)
+french.PlayIntro=Voir l’introduction Kombos (15 s)
+german.PlayIntro=Kombos-Einführung ansehen (15 s)'''.encode()
+    setup=replace_once(setup,b'[CustomMessages]',messages,'installer/Kombos.iss')
+    run=r'''[Run]
+Filename: "{app}\{#MyAppExeName}"; Parameters: "--installer-intro {language}"; Description: "{cm:PlayIntro}"; Flags: unchecked waituntilterminated postinstall skipifsilent runasoriginaluser'''.encode()
+    setup=replace_once(setup,b'[Run]',run,'installer/Kombos.iss')
+    return {video:assets['Kombos.mp4'],poster:assets['posters/Kombos.png'],'IntroWindow.cs':player,
+            'App.xaml.cs':app,'Kombos.csproj':proj,'installer/Kombos.iss':setup}
 def changes_for(head,mode,app,raw,assets,pins):
     if mode=='archive':
         check_repo('gs-applabs'); root='assets/intro-r7/'
@@ -124,7 +163,8 @@ def changes_for(head,mode,app,raw,assets,pins):
     else:
         if app=='Media-Suite': return media_changes(head,assets,pins)
         if app=='Chronikologio': return chronikologio_changes(head,assets,pins)
-        req(app=='GearWin','only GearWin, Media Suite and Chronikologio have active-candidate adapters; use stage for other apps');check_repo('GearWin')
+        if app=='Kombos': return kombos_changes(head,assets,pins)
+        req(app=='GearWin','only GearWin, Media Suite, Chronikologio and Kombos have active-candidate adapters; use stage for other apps');check_repo('GearWin')
         root='wpf/OptimizerWpf/';video=root+'Assets/intro/intro.mp4';poster=root+'Assets/intro/poster-clean.png'
         req(git('rev-parse',head+':'+root+'AppIcon.ico').decode().strip()==GEAR_ICON,'GearWin icon changed')
         req(sha(current(head,video))==GEAR_OLD,'GearWin old video mismatch')

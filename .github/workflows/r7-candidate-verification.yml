@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'tools/import-r7.py'
+      - 'tools/r7-adapters/**'
       - '.github/workflows/r7-candidate-verification.yml'
   workflow_dispatch:
 permissions:
@@ -77,6 +78,12 @@ jobs:
               test "$(git diff --name-only "$base" "$candidate" | sort)" = "$expected"
               printf '%s  %s\n' 'f19e9c226e124e3ec4167e2a481e0c53b6856311a15c53f26cf53e1ac4d8b28b' src/Chronikologio.Wpf/Assets/intro/intro.mp4 '46dff187a65c68b74b51716b87a5c03008e2315ab3d26ad3b974c55c8cab6bdc' src/Chronikologio.Wpf/Assets/intro/poster-clean.png | sha256sum --strict -c -
               grep -F 'VideoSha256="f19e9c226e124e3ec4167e2a481e0c53b6856311a15c53f26cf53e1ac4d8b28b"' src/Chronikologio.Wpf/IntroWindow.cs
+            elif [[ "$app" == Kombos ]]; then
+              expected="$(printf '%s\n' App.xaml.cs Assets/intro/intro.mp4 Assets/intro/poster-clean.png IntroWindow.cs Kombos.csproj installer/Kombos.iss | sort)"
+              test "$(git diff --name-only "$base" "$candidate" | sort)" = "$expected"
+              printf '%s  %s\n' 'b3d2f94a1b55b5abb8368f569e470a150dc93c571fa971c6d468e315904f24d4' Assets/intro/intro.mp4 '36843cd7bd5f52a2965865195b4f3875674cd4912cda80d42c98d10723747bfc' Assets/intro/poster-clean.png | sha256sum --strict -c -
+              grep -F 'StartupUri = null;' App.xaml.cs
+              grep -F 'skipifsilent runasoriginaluser' installer/Kombos.iss
             else
               sha256sum wpf/OptimizerWpf/Assets/intro/intro.mp4 wpf/OptimizerWpf/Assets/intro/poster-clean.png
             fi
@@ -84,6 +91,7 @@ jobs:
           verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
           verify_candidate san-shmera Chronikologio 4824d0efce6eef04708654e190dc6d2b3d7361b2
+          verify_candidate Kombos Kombos 0d618813f7d503ac78a9973e4bcf23dec89320f7
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
         with:
