@@ -4364,6 +4364,22 @@
             "GS3-O23.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-41",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac",
+          "commits": [
+            "87c0aa23b166b6179c9581bd0ebe92cb5f0a86b6",
+            "2cfa29e4ef34b2628196004ab84523d82391db46",
+            "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
+          "scope": "Reviewed public candidate 521428b native and earlier host steps passed; unified package and WPF failed. Exact current preview workflow uses that source, normal dependency unchanged."
         }
       ]
     },
@@ -4522,6 +4538,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Independent 16-unit 36-role geometry, canonical mark retained; 296 planned logical/DPI samples and 16 sheets."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-41",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac",
+          "commits": [
+            "87c0aa23b166b6179c9581bd0ebe92cb5f0a86b6",
+            "2cfa29e4ef34b2628196004ab84523d82391db46",
+            "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
+          "scope": "PASS40 518/518 PNG verified independently, 12+16 icon sheets and six surface sheets declared; selected dark 16 logical sheet inspected; one compact border diagnostic, not visual acceptance."
         }
       ]
     },
@@ -4567,6 +4599,22 @@
             "GS3-O25.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-41",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac",
+          "commits": [
+            "87c0aa23b166b6179c9581bd0ebe92cb5f0a86b6",
+            "2cfa29e4ef34b2628196004ab84523d82391db46",
+            "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
+          "scope": "Shared widget/DeskStrip pane lifecycle in preview only; concurrent cache miss no longer invalidates in-flight capture."
         }
       ]
     },
@@ -4891,6 +4939,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Logical size selection independent of physical DPI, premium and historical art unchanged."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-41",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac",
+          "commits": [
+            "87c0aa23b166b6179c9581bd0ebe92cb5f0a86b6",
+            "2cfa29e4ef34b2628196004ab84523d82391db46",
+            "3e3730c7ab6168a72d04e1b970dd0f5b36f227ac"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
+          "scope": "Opt-in host capture frame epoch, stale WebView/handle identity and expiry guards; shared existing binder; current preview CI pending."
         }
       ]
     },
