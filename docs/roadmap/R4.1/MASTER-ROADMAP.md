@@ -1108,3 +1108,7 @@ Owner confirmed the Glass Spectrum from the OPSIS intro is the canonical website
 - Owner approved; `main` fast-forwarded fa8e76d → 7145bce. No release.
 - On main: [CI 50455685627](https://github.com/gs-applabs/EnfiaPro/actions/runs/50455685627) and [WPF 0.7.0 acceptance 50455685587](https://github.com/gs-applabs/EnfiaPro/actions/runs/50455685587) passed.
 - Handoff gates now **3/7 closed** (E-01, E-02, E-03 in CI). Certification unchanged **12/24**.
+
+### 2026-12-19 — ENFIA Pro installer intro R7 on main
+
+- `main` 7145bce → [7d247f6](https://github.com/gs-applabs/EnfiaPro/commit/7d247f6f225c5fd84110cdd3d00e1769d62d96ff): optional Spectrum R7 intro after setup, unchanged media. [CI 50456789083](https://github.com/gs-applabs/EnfiaPro/actions/runs/50456789083) and WPF 0.7.0 acceptance 50456789063 passed. No release; gates and certification unchanged.
