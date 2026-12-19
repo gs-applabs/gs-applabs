@@ -218,5 +218,24 @@ with sync_playwright() as p:
         page.locator("#gs-faq-search").fill("")
         assert not errors,errors
         page.close()
+    # Validate the no-JavaScript homepage against the same staged release snapshot.
+    fallback=browser.new_context(java_script_enabled=False,viewport={"width":1440,"height":1000},locale="en-US")
+    page=fallback.new_page()
+    page.goto(base,wait_until="domcontentloaded")
+    assert page.locator("#gs-hero-spotlight").is_visible()
+    assert page.locator(".spot-link").get_attribute("href")=="opsis/#wallpapers"
+    assert page.locator(".spot-dots button:disabled").count()==9
+    assert page.locator("#gs-spot-play").is_disabled()
+    assert page.locator(".spot-count").inner_text()=="1 / 9"
+    assert page.locator(".spot-evidence").inner_text()=="Development capture"
+    import json
+    releases=json.loads(page.request.get(base+"release-data.js").text().split("=",1)[1].strip().rstrip(";"))["releases"]
+    for repo,release in releases.items():
+        anchors=page.locator(f'a[data-download="{repo}"]')
+        assert anchors.count()>0,repo
+        for anchor in anchors.all():
+            assert anchor.get_attribute("href")==release["installer"]["url"],repo
+    fallback.close()
+    print("PASS: no-JavaScript homepage, initial feature preview and exact release fallbacks.")
     browser.close()
 print("PASS: desktop/mobile filters, translations, themes, download links, lightbox, FAQ, ten product routes, development labels, preview-only download policy and video playback.")
