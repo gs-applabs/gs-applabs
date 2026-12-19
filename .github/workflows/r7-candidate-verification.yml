@@ -91,7 +91,7 @@ jobs:
           verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
           verify_candidate san-shmera Chronikologio 81756785874e304e197ade8fc320a47d22bce0eb
-          verify_candidate Kombos Kombos 4da4d77fb68c64c72386c9ea4b18d71a01cd7a31
+          verify_candidate Kombos Kombos fc72613cb1f8558700909b09be72aec0138dfe55
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
         with:
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: '4da4d77fb68c64c72386c9ea4b18d71a01cd7a31'
+          ref: 'fc72613cb1f8558700909b09be72aec0138dfe55'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -120,7 +120,7 @@ jobs:
           $ErrorActionPreference = 'Stop'
           git apply --index "$env:RUNNER_TEMP/r7-patches/Kombos.patch"
           if ($LASTEXITCODE -ne 0) { throw 'Candidate patch rejected' }
-          $record = Get-Content "$env:RUNNER_TEMP/r7-patches/Kombos.txt" | ConvertFrom-StringData
+          $record = Get-Content "$env:RUNNER_TEMP/r7-patches/Kombos.txt" -Raw | ConvertFrom-StringData
           $actual = git write-tree
           if ($LASTEXITCODE -ne 0 -or $actual -ne $record.tree) { throw 'Candidate tree mismatch' }
       - uses: actions/setup-dotnet@v4
@@ -154,4 +154,99 @@ jobs:
           name: kombos-r7-render-review
           path: ${{ runner.temp }}/kombos-r7-render/*.png
           if-no-files-found: error
+          retention-days: 30
+
+  chronikologio-native-build:
+    needs: verify
+    runs-on: windows-2025
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: gs-applabs/san-shmera
+          ref: '81756785874e304e197ade8fc320a47d22bce0eb'
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: r7-verified-candidates
+          path: ${{ runner.temp }}/r7-patches
+      - name: Replay exact Chronikologio candidate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $record = Get-Content "$env:RUNNER_TEMP/r7-patches/Chronikologio.txt" -Raw | ConvertFrom-StringData
+          if ((git rev-parse HEAD) -ne $record.base) { throw 'Wrong candidate base' }
+          git apply --index "$env:RUNNER_TEMP/r7-patches/Chronikologio.patch"
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate patch rejected' }
+          $actual = git write-tree
+          if ($LASTEXITCODE -ne 0 -or $actual -ne $record.tree) { throw 'Candidate tree mismatch' }
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - name: Exact candidate WPF build and real-library smoke
+        shell: pwsh
+        run: |
+          dotnet build src/Chronikologio.Wpf -c Release
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate build failed' }
+          dotnet run --no-build --project src/Chronikologio.Wpf -c Release -- --smoke (Resolve-Path data).Path
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate WPF smoke failed' }
+          $assetDir = 'src/Chronikologio.Wpf/bin/Release/net11.0-windows/Assets/intro'
+          if ((Get-FileHash "$assetDir/intro.mp4" -Algorithm SHA256).Hash -ne 'f19e9c226e124e3ec4167e2a481e0c53b6856311a15c53f26cf53e1ac4d8b28b') { throw 'Built MP4 hash mismatch' }
+          if ((Get-FileHash "$assetDir/poster-clean.png" -Algorithm SHA256).Hash -ne '46dff187a65c68b74b51716b87a5c03008e2315ab3d26ad3b974c55c8cab6bdc') { throw 'Built poster hash mismatch' }
+
+  kombos-fresh-installer:
+    needs: [verify, kombos-native-build]
+    runs-on: windows-2025
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: gs-applabs/Kombos
+          ref: 'fc72613cb1f8558700909b09be72aec0138dfe55'
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: r7-verified-candidates
+          path: ${{ runner.temp }}/r7-patches
+      - name: Replay exact candidate and validate lifecycle script
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $record = Get-Content "$env:RUNNER_TEMP/r7-patches/Kombos.txt" -Raw | ConvertFrom-StringData
+          if ((git rev-parse HEAD) -ne $record.base) { throw 'Wrong candidate base' }
+          git apply --index "$env:RUNNER_TEMP/r7-patches/Kombos.patch"
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate patch rejected' }
+          $actual = git write-tree
+          if ($LASTEXITCODE -ne 0 -or $actual -ne $record.tree) { throw 'Candidate tree mismatch' }
+          $tokens=$null; $errors=$null
+          [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path 'tools/e2e-installer.ps1').Path,[ref]$tokens,[ref]$errors)
+          if ($errors.Count -gt 0) { $errors | Out-String | Write-Host; throw 'Lifecycle script syntax error' }
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - name: Build exact installer using existing release script
+        shell: powershell
+        run: |
+          ./tools/ci-install-inno.ps1
+          ./tools/release.ps1
+          if ($LASTEXITCODE -ne 0) { throw 'Setup build failed' }
+      - name: Fresh install, exact installed intro bytes, launch and uninstall
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $setups = @(Get-ChildItem 'installer/output' -Filter 'KombosSetup-*.exe')
+          if ($setups.Count -ne 1) { throw 'Expected one candidate setup' }
+          $setup=$setups[0].FullName
+          $manifest=(Get-Content "$setup.sha256" -Raw).Trim()
+          if ($manifest -notmatch '^(?<hash>[a-fA-F0-9]{64})(?:[ \t]+[^\r\n]+)?$') { throw 'Invalid installer manifest' }
+          if ((Get-FileHash $setup -Algorithm SHA256).Hash -ne $Matches.hash) { throw 'Installer hash mismatch' }
+          $exeHash=(Get-FileHash 'publish/Kombos.exe' -Algorithm SHA256).Hash
+          ./tools/e2e-installer.ps1 -Scenario fresh -NewSetup $setup -Repository 'gs-applabs/Kombos' -Out "$env:RUNNER_TEMP/r7-installer-e2e" -ExpectedExeSha256 $exeHash -ExpectedIntroVideoSha256 'b3d2f94a1b55b5abb8368f569e470a150dc93c571fa971c6d468e315904f24d4' -ExpectedIntroPosterSha256 '36843cd7bd5f52a2965865195b4f3875674cd4912cda80d42c98d10723747bfc'
+          if ($LASTEXITCODE -ne 0) { throw 'Fresh lifecycle failed' }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kombos-r7-fresh-installer-evidence
+          path: ${{ runner.temp }}/r7-installer-e2e/
+          if-no-files-found: warn
           retention-days: 30
