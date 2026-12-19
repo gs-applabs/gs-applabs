@@ -27,6 +27,8 @@ with sync_playwright() as p:
         assert page.locator(".home-feature[data-home-kind=diagram]").count()==2
         assert page.locator(".home-feature[data-home-kind=synthetic]").count()==1
         assert page.locator(".spot-dots button").count()==9
+        assert page.locator(".spot-dots button:enabled").count()==9
+        assert page.locator("#gs-spot-play").is_enabled()
         page.locator(".spot-dots button").last.click()
         assert "Illustrative workflow" in page.locator(".spot-evidence").inner_text()
         page.locator(".spot-dots button").first.click()
