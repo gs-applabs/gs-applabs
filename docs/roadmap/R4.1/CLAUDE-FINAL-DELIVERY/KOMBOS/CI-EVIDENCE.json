@@ -1,10 +1,9 @@
 {
-  "candidate": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+  "candidate": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
   "applicationCi": [
     {
-      "id": 50497720717,
-      "status": "completed",
-      "conclusion": "success"
+      "id": 50500148867,
+      "status": "in_progress"
     }
   ],
   "additionalEvidence": [
@@ -21,27 +20,32 @@
     }
   ],
   "previousVerifiedR7": {
-    "base": "5080ead216a6d257a8e8d927677a27b745bff20f",
-    "run": 50495705715,
-    "installerEvidence": 17313016555,
-    "installerResult": "checks observed PASS; workflow failed at exit status"
+    "base": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+    "run": 50497876100,
+    "artifact": 17313692876,
+    "tests": 230,
+    "visualArtifact": 17313577296,
+    "installerEvidence": 17313408046,
+    "installerChecks": 43,
+    "installerResult": "success: first repair lifecycle"
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
   "productionRelease": false,
   "pendingVisualReview": {
-    "run": 50497876100,
-    "source": "d95bd674cbfa56a6abc4b4dadbb357e14eec2407",
+    "run": 50500217580,
+    "source": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
     "status": "in_progress",
-    "scope": "exact fresh install and same-version repair",
+    "scope": "repeat and negative repair cases on exact current base",
     "physicalAcceptance": false
   },
   "previousCandidate": {
-    "candidate": "5080ead216a6d257a8e8d927677a27b745bff20f",
+    "candidate": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
     "applicationCi": [
       {
-        "id": 50495679740,
-        "status": "in_progress"
+        "id": 50497720717,
+        "status": "completed",
+        "conclusion": "success"
       }
     ]
   }

@@ -72,3 +72,11 @@ Run 50482045115 overall FAILURE: verify, Kombos native (230/230) and Chronikolog
 
 ## 2026-12-19 PASS 24 — owner all-app installation repair requirement
 50495705715 overall failed on installer exit status after observed setup/asset SHA256/launch/uninstall checks passed (evidence 17313016555). Existing E2E script had no explicit successful exit; add exit 0 only after failure-count gate. Kombos d5acb8d93338a8b7eb6c284b6eda5df0559990b0 adds localized same-version repair mode, exact registry/scope check, no migration/autostart/intro; disposable fixture damages exe and removes UI DLL/R7 poster, compares exact restoration and private data/setting hashes. Normal Windows CI 50497720717 PASS. Central d95bd674cbfa56a6abc4b4dadbb357e14eec2407 extends exact R7 lifecycle with -VerifyRepair and skips R7 intro on repair. Run 50497876100 in progress. All-app contract INSTALLATION-REPAIR.md/json, no release, no full repair credit.
+
+## R7 PASS 25 — repair pilot passes; two further implementations
+
+## 2026-12-19 — ULTRA GIGA 27
+- Kombos exact R7 candidate on d5acb8d93338a8b7eb6c284b6eda5df0559990b0: run 50497876100 all four jobs PASS, 230/230 native tests and 43/43 lifecycle checks, artifact 17313408046. Source 46963a831ffd04c1f75cd1e162a65179d3bbac63 adds repeat repair and mismatched-version/absent-install refusal; new CI pending.
+- Chronikologio 912408ea22ae3b3267a0c5100b9d3525e430911c: existing Heritage Preview installer now has EL/EN same-version repair with exact restored published payload, repeat, installed smoke, private calendar/setting retention and absent-install refusal. PR42 WPF run 50499739836 pending. Production/review installer identities unchanged.
+- GearWin 92e737d18598204ad776e24c9a534b946f122283: explicit and interactive matching-version repair with 14 locale titles/details; existing in-app silent update/relaunch path retained; fresh lifecycle reuses the established installer gate on two Windows runners, run 50499940495 pending. No new setup engine.
+- Central 771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa: re-pins exact current sources for R7 candidate replay, run 50500217580 pending. All three are still candidates for commercial maintenance acceptance; no ARP/in-app verified maintenance link, locked-file/cancellation or interrupted transaction rollback certified. No release or historical criterion credit.

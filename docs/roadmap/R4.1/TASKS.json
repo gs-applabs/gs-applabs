@@ -18708,6 +18708,37 @@
           }
         ],
         "fullSourceClosure": false
+      },
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+        "scope": "Repeat, registered-version mismatch and absent-install repair fixtures; prior exact 43-check repair lifecycle passed",
+        "ci": [
+          {
+            "id": 50500148867,
+            "status": "in_progress"
+          }
+        ],
+        "fullSourceClosure": false
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "feat/r4-calendar-nonvisual",
+        "head": "912408ea22ae3b3267a0c5100b9d3525e430911c",
+        "scope": "Existing Heritage Preview repair wizard and complete published-payload/retention/repeat/absence fixtures",
+        "ci": [
+          {
+            "id": 50499736489,
+            "status": "in_progress"
+          },
+          {
+            "id": 50499739836,
+            "status": "in_progress",
+            "event": "pull_request"
+          }
+        ],
+        "fullSourceClosure": false
       }
     ],
     "handoffs": [
@@ -18733,7 +18764,7 @@
     "preparationPacks": [
       {
         "repo": "Kombos",
-        "candidate": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+        "candidate": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
         "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/KOMBOS",
         "status": "preparation-only",
         "fullSourceClosure": false,
@@ -18741,7 +18772,7 @@
       },
       {
         "repo": "san-shmera",
-        "candidate": "81756785874e304e197ade8fc320a47d22bce0eb",
+        "candidate": "912408ea22ae3b3267a0c5100b9d3525e430911c",
         "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/CHRONIKOLOGIO",
         "status": "preparation-only",
         "fullSourceClosure": false,
@@ -18817,11 +18848,11 @@
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
-      "run": 50482045115,
-      "artifact": 17307014782,
-      "result": "native candidate job success",
+      "run": 50497876100,
+      "artifact": 17313692876,
+      "result": "native success",
       "base": "81756785874e304e197ade8fc320a47d22bce0eb",
-      "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
+      "nextBase": "912408ea22ae3b3267a0c5100b9d3525e430911c",
       "nextVerification": "in_progress",
       "previousAppCi": [
         50466906809,
@@ -18835,11 +18866,11 @@
       "visualSmoke": "success",
       "visualImagesExpectedAndValidated": 16,
       "visualArtifact": 17307861526,
-      "nextRun": 50495705715,
+      "nextRun": 50500217580,
       "installerArtifact": 17308050588
     },
     "kombos": {
-      "base": "5080ead216a6d257a8e8d927677a27b745bff20f",
+      "base": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
       "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "runs": [
         {
@@ -18849,14 +18880,14 @@
         }
       ],
       "status": "success; native build/test, not physical playback",
-      "run": 50495705715,
-      "artifact": 17307014782,
+      "run": 50497876100,
+      "artifact": 17313692876,
       "tests": 230,
-      "nextSource": "d95bd674cbfa56a6abc4b4dadbb357e14eec2407",
-      "nextRun": 50497876100,
+      "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
+      "nextRun": 50500217580,
       "nextStatus": "in_progress",
       "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-      "nextBase": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+      "nextBase": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
       "sourceCi": [
         {
           "id": 50479616824,
@@ -18865,11 +18896,13 @@
           "name": "Windows build and tests"
         }
       ],
-      "result": "verify/native PASS; installer job failed on exit status",
-      "visualArtifact": 17307661572,
+      "result": "success",
+      "visualArtifact": 17313577296,
       "visualImages": 16,
-      "installerEvidence": 17313016555,
-      "repairMode": "source implemented"
+      "installerEvidence": 17313408046,
+      "repairMode": "source implemented",
+      "installerChecks": 43,
+      "installerResult": "first repair PASS"
     },
     "release": false,
     "criterionCreditAdded": 0,
@@ -18887,6 +18920,12 @@
       "nativePlaybackVerified": false,
       "sharedLineupApproved": false,
       "owner": "parallel Claude lane; no duplicate edits"
+    },
+    "gearwin": {
+      "nextBase": "92e737d18598204ad776e24c9a534b946f122283",
+      "nextRun": 50500217580,
+      "nextVerification": "in_progress",
+      "repairCi": 50499940495
     }
   },
   "enfiaRelease320": {
@@ -18910,7 +18949,7 @@
     "date": "2026-12-19",
     "authority": "Owner explicit all-application repair installation requirement",
     "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-    "state": "pilot source implemented; cross-application rollout and exact acceptance pending",
+    "state": "three application source implementations; Kombos first exact repair lifecycle passed; remaining product rollout and full commercial maintenance gates pending",
     "requirements": [
       {
         "id": "REPAIR-01",
@@ -18946,19 +18985,38 @@
         "app": "Kombos",
         "repo": "Kombos",
         "branch": "master",
-        "head": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+        "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
         "installer": "installer/Kombos.iss",
-        "status": "source-implemented; real repair CI pending",
-        "existing": "same-version lifecycle repair fixture existed; now explicit repair mode, no migration/autostart/intro on repair"
+        "status": "repair E2E PASS on prior exact pilot; repeat and negative cases added, current CI pending",
+        "existing": "same-version lifecycle repair fixture existed; now explicit repair mode, no migration/autostart/intro on repair",
+        "evidence": {
+          "source": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+          "run": 50497876100,
+          "artifact": 17313408046,
+          "checksPassed": 43,
+          "checksFailed": 0,
+          "tests": 230,
+          "scope": "detached exact R7 candidate: fresh install, repair corrupted executable/missing shared DLL and R7 poster, launch/uninstall, preserve private fixture, settings and startup"
+        },
+        "pending": {
+          "appCi": 50500148867,
+          "centralCi": 50500217580,
+          "scope": "repeat repair; mismatched registered version and absent-install refusal"
+        }
       },
       {
         "app": "GearWin",
         "repo": "GearWin",
         "branch": "master",
-        "head": "88cb708d3028cbff00a788e84defdbb83677d6b1",
+        "head": "92e737d18598204ad776e24c9a534b946f122283",
         "installer": "installer/OptimizerWpf.iss",
-        "status": "existing in-place reinstall; reconcile",
-        "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine"
+        "status": "explicit repair mode implementation and reusable installer lifecycle CI pending",
+        "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
+        "pending": {
+          "installerCi": 50499940495,
+          "centralCi": 50500217580
+        },
+        "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests"
       },
       {
         "app": "OPSIS Spectrum",
@@ -19000,15 +19058,21 @@
         "app": "Χρονικολόγιο",
         "repo": "san-shmera",
         "branch": "feat/r4-calendar-nonvisual",
-        "head": "81756785874e304e197ade8fc320a47d22bce0eb",
+        "head": "912408ea22ae3b3267a0c5100b9d3525e430911c",
         "installer": "installer/ChronikologioHeritagePreview.iss",
         "relatedInstallers": [
           "installer/Chronikologio.iss",
           "installer/ChronikologioHistoricalReview.iss",
           "installer/ChronikologioLimitedReview.iss"
         ],
-        "status": "reconcile production versus review installer identities",
-        "existing": "existing InitializeSetup; preserve restricted content scope and private calendar/GEDCOM data; never interchange preview and release"
+        "status": "Heritage Preview repair implementation and tests; PR42 CI pending",
+        "existing": "existing InitializeSetup; preserve restricted content scope and private calendar/GEDCOM data; never interchange preview and release",
+        "pending": {
+          "windows": 50499736489,
+          "wpf": 50499739836,
+          "centralCi": 50500217580
+        },
+        "scope": "preview identity only; production and other review identities not changed"
       },
       {
         "app": "HELLENIKA",
@@ -19044,9 +19108,64 @@
       "ciResult": "success (normal build/tests and syntax; not installer repair)",
       "centralSource": "d95bd674cbfa56a6abc4b4dadbb357e14eec2407",
       "repairRun": 50497876100,
-      "repairResult": "in_progress"
+      "repairResult": "success",
+      "artifact": 17313408046,
+      "checksPassed": 43,
+      "checksFailed": 0,
+      "nativeTests": 230,
+      "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
+      "nextRun": 50500217580,
+      "nextStatus": "in_progress"
     },
     "productionRelease": false,
-    "certificationCreditAdded": 0
+    "certificationCreditAdded": 0,
+    "latestPass": {
+      "pass": "ULTRA GIGA 27",
+      "date": "2026-12-19",
+      "apps": [
+        {
+          "repo": "Kombos",
+          "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+          "status": "repair E2E PASS on prior exact pilot; repeat and negative cases added, current CI pending",
+          "evidence": {
+            "source": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+            "run": 50497876100,
+            "artifact": 17313408046,
+            "checksPassed": 43,
+            "checksFailed": 0,
+            "tests": 230,
+            "scope": "detached exact R7 candidate: fresh install, repair corrupted executable/missing shared DLL and R7 poster, launch/uninstall, preserve private fixture, settings and startup"
+          },
+          "pending": {
+            "appCi": 50500148867,
+            "centralCi": 50500217580,
+            "scope": "repeat repair; mismatched registered version and absent-install refusal"
+          }
+        },
+        {
+          "repo": "san-shmera",
+          "head": "912408ea22ae3b3267a0c5100b9d3525e430911c",
+          "status": "Heritage Preview repair implementation and tests; PR42 CI pending",
+          "pending": {
+            "windows": 50499736489,
+            "wpf": 50499739836,
+            "centralCi": 50500217580
+          },
+          "scope": "preview identity only; production and other review identities not changed"
+        },
+        {
+          "repo": "GearWin",
+          "head": "92e737d18598204ad776e24c9a534b946f122283",
+          "status": "explicit repair mode implementation and reusable installer lifecycle CI pending",
+          "pending": {
+            "installerCi": 50499940495,
+            "centralCi": 50500217580
+          },
+          "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests"
+        }
+      ],
+      "physicalAcceptance": false,
+      "productionRelease": false
+    }
   }
 }

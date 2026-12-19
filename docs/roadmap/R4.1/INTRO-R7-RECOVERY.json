@@ -56,6 +56,12 @@
         "result": "success",
         "targetRefChanged": false,
         "retentionDays": 30
+      },
+      "candidateAdapter": {
+        "nextRun": 50500217580,
+        "nextBase": "92e737d18598204ad776e24c9a534b946f122283",
+        "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
+        "nextVerification": "in_progress"
       }
     },
     {
@@ -166,8 +172,8 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "verify/native PASS; installer workflow failure on exit status after checks",
-        "base": "5080ead216a6d257a8e8d927677a27b745bff20f",
+        "status": "workflow-pass",
+        "base": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
         "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "mode": "detached-active-player-candidate",
         "targetRefChanged": false,
@@ -178,15 +184,15 @@
             "conclusion": null
           }
         ],
-        "run": 50495705715,
-        "artifact": 17307014782,
+        "run": 50497876100,
+        "artifact": 17313692876,
         "tests": 230,
         "failures": 0,
-        "nextSource": "d95bd674cbfa56a6abc4b4dadbb357e14eec2407",
+        "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
         "nextVerification": "in_progress",
-        "nextRun": 50497876100,
+        "nextRun": 50500217580,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-        "nextBase": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+        "nextBase": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
         "appCi": [
           {
             "id": 50497720717,
@@ -195,11 +201,12 @@
         ],
         "appCiResult": "success",
         "visualReview": "virtual render metadata/layout checks PASS; physical/branding/playback not established",
-        "visualArtifact": 17307661572,
+        "visualArtifact": 17313577296,
         "visualImages": 16,
-        "installerResult": "all observed checks PASS; job failed on stale/nonzero exit; no full PASS claimed",
-        "installerEvidence": 17313016555,
-        "repairMode": "source implemented; exact repair test pending"
+        "installerResult": "success: first actual same-version repair",
+        "installerEvidence": 17313408046,
+        "repairMode": "source implemented; exact repair test pending",
+        "installerChecks": 43
       }
     },
     {
@@ -220,12 +227,12 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "exact candidate native build and real-library smoke pass (job 155766225923); overall workflow failed in Kombos installer",
+        "status": "native candidate job success",
         "base": "81756785874e304e197ade8fc320a47d22bce0eb",
-        "run": 50482045115,
-        "artifact": 17307014782,
+        "run": 50497876100,
+        "artifact": 17313692876,
         "targetRefChanged": false,
-        "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
+        "nextBase": "912408ea22ae3b3267a0c5100b9d3525e430911c",
         "nextVerification": "in_progress",
         "previousAppCi": [
           50466906809,
@@ -244,8 +251,9 @@
         ],
         "appCiResult": "success",
         "visualReview": "16 startup captures validated, full source WPF workflow success",
-        "nextRun": 50495705715,
-        "visualArtifact": 17307861526
+        "nextRun": 50500217580,
+        "visualArtifact": 17307861526,
+        "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa"
       }
     },
     {

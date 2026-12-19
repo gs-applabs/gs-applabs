@@ -1,15 +1,14 @@
 {
-  "candidate": "81756785874e304e197ade8fc320a47d22bce0eb",
+  "candidate": "912408ea22ae3b3267a0c5100b9d3525e430911c",
   "applicationCi": [
     {
-      "id": 50481341443,
-      "status": "completed",
-      "conclusion": "success"
+      "id": 50499736489,
+      "status": "in_progress"
     },
     {
-      "id": 50481341462,
-      "status": "completed",
-      "conclusion": "success"
+      "id": 50499739836,
+      "status": "in_progress",
+      "event": "pull_request"
     }
   ],
   "additionalEvidence": [
@@ -42,30 +41,29 @@
     }
   ],
   "previousVerifiedR7": {
-    "run": 50482045115,
-    "artifact": 17307014782,
     "base": "81756785874e304e197ade8fc320a47d22bce0eb",
-    "job": 155766225923,
-    "scope": "exact candidate native build and real-library smoke"
+    "run": 50497876100,
+    "artifact": 17313692876,
+    "scope": "native candidate success"
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
   "productionRelease": false,
   "previousCandidate": {
-    "candidate": "d7c221117744547f4b395b9f3843f16c37890b8f",
+    "candidate": "81756785874e304e197ade8fc320a47d22bce0eb",
     "applicationCi": [
       {
-        "id": 50468734564,
+        "id": 50481341443,
         "status": "completed",
         "conclusion": "success"
       },
       {
-        "id": 50468734613,
+        "id": 50481341462,
         "status": "completed",
         "conclusion": "success"
       }
     ],
-    "scope": "previous verified base; do not transfer exact results"
+    "scope": "prior source-only evidence"
   },
   "pendingVisualReview": {
     "expectedImages": 16,
@@ -74,13 +72,18 @@
     "physicalAcceptance": false
   },
   "pendingExactR7Native": {
-    "source": "11103647f468524b59b439cee7f2cfa0d8f4e89e",
-    "run": 50495705715,
+    "source": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
+    "run": 50500217580,
     "status": "in_progress"
   },
   "currentPreviewInstaller": {
     "run": 50481341462,
     "artifact": 17308050588,
     "scope": "source preview installer, not active R7"
+  },
+  "pendingRepair": {
+    "scope": "Heritage Preview only",
+    "run": 50499739836,
+    "status": "in_progress"
   }
 }

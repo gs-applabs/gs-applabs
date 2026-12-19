@@ -3,7 +3,7 @@
   "date": "2026-12-19",
   "repo": "gs-applabs/san-shmera",
   "branch": "feat/r4-calendar-nonvisual",
-  "candidate": "81756785874e304e197ade8fc320a47d22bce0eb",
+  "candidate": "912408ea22ae3b3267a0c5100b9d3525e430911c",
   "baseBranch": "main",
   "baseSha": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
   "pr": 42,
@@ -13,9 +13,9 @@
     "path": "docs/roadmap/R4.1/TASKS.json"
   },
   "previousVerifiedR7": {
-    "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
-    "run": 50479826414,
-    "artifact": 17306886078
+    "base": "81756785874e304e197ade8fc320a47d22bce0eb",
+    "run": 50497876100,
+    "artifact": 17313692876
   },
   "status": "preparation-only; no ownership switch or production approval",
   "productionRelease": false
