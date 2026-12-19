@@ -2,6 +2,7 @@
 import hashlib,io,re,urllib.request
 from PIL import Image
 SOURCES={
+ 'opsis':('Opsis','a4a4cd0723ffe85ad85aa1aa8f502e3dcc39ea22','tools/intro/icons/spectrum-glass-transparent.png','ff6275e2ebe9e30f9b575ef1d34d304c03a558cc','Glass Spectrum development artwork'),
  'hellenika':('HELLENIKA','48f3e5a15cef104e992446989f2fa8bdc3befa33','Hellenika.Desktop.Wpf/Resources/App15-preview.ico','6e9ae62e25909e871f9d79b9e5f57210f46878c2','Development 1.5 icon'),
  'world-literature':('Pagkosmia-Logotechnia-App','b04161a8f7a888ae236902f08ca05af0706064e1','PGK.Desktop.Wpf/Resources/App15-preview.ico','a8c0f6b61d61b8f941490fa7c00db294a429e8c8','Development 1.5 icon'),
  'enfia':('EnfiaPro','2e849b6e4e1beee5581c0ab3a902931c6d12532f','Assets/app.ico','a7b395feca416913646f34779cfb278a92c37add','Development application icon')
@@ -18,8 +19,13 @@ def build(root):
         name=f'assets/projects/{slug}-verified-r41.webp'
         path=root/name;path.parent.mkdir(parents=True,exist_ok=True)
         with Image.open(io.BytesIO(payload)) as ico:
-            assert ico.format=='ICO'
-            original=ico.ico.getimage(max(ico.ico.sizes(),key=lambda s:s[0]*s[1])).convert('RGBA')
+            if src.endswith('.png'):
+                assert slug=='opsis' and ico.format=='PNG'
+                original=ico.convert('RGBA')
+                assert original.getchannel('A').getextrema()[0]==0
+            else:
+                assert ico.format=='ICO'
+                original=ico.ico.getimage(max(ico.ico.sizes(),key=lambda s:s[0]*s[1])).convert('RGBA')
             original.save(path,format='WEBP',lossless=True,method=6,exact=True)
             with Image.open(path) as check:assert check.size==original.size and check.convert('RGBA').tobytes()==original.tobytes()
         output.add(name)
