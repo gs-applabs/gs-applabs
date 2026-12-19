@@ -2399,6 +2399,22 @@
             "GS2-O13.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-WEATHER-WIDGET-GIGA-46",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "9340f314f8c86d4bd756c85286369db24d3f167a",
+          "commits": [
+            "68fb59babf75664843fec793b31bb615d293f812",
+            "28c27d1d4c616700bdd16b5e1b71e2693d3d0115",
+            "9340f314f8c86d4bd756c85286369db24d3f167a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/9340f314f8c86d4bd756c85286369db24d3f167a/docs/R41-WEATHER-WIDGET-GIGA46.md",
+          "scope": "Existing OPSIS host only: 30 existing Studio scene resource lifecycle (release on pause/mode/pagehide, bounded texture upload), honest preview labels; not shared-provider cinematic acceptance. Existing WeatherHub single-flight rounded point and fallback timestamp semantics. No new 4K assets."
         }
       ]
     },
@@ -4326,6 +4342,22 @@
             "GS3-O19.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-WEATHER-WIDGET-GIGA-46",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "9340f314f8c86d4bd756c85286369db24d3f167a",
+          "commits": [
+            "68fb59babf75664843fec793b31bb615d293f812",
+            "28c27d1d4c616700bdd16b5e1b71e2693d3d0115",
+            "9340f314f8c86d4bd756c85286369db24d3f167a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/9340f314f8c86d4bd756c85286369db24d3f167a/docs/R41-WEATHER-WIDGET-GIGA46.md",
+          "scope": "Single Lazy weather provider owner, 4 concurrent refreshes and 8 retry keys, 60s failure cooldown, finite range admission; existing cache and timers reused."
         }
       ]
     },
@@ -4393,6 +4425,15 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/4c4ce14978f3a2ec772bb7f7e9cd22c90b328ef8/docs/R41-WINDHAWK-PROVIDER-REVIEW.md",
           "scope": "Ambiguous installation, unknown/per-user/portable scope fail closed for backup-linked reads and writes; typed original backup equality for every write, receipt/readback retained. No elevation/install/external mods."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-WINDHAWK-45-CI-RESULT",
+          "state": "exact-standard-ci-pass",
+          "head": "4c4ce14978f3a2ec772bb7f7e9cd22c90b328ef8",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "scope": "PASS45D four standard workflows successful (50500356751/738/760/766); 45A–C 3/4 each, historical design coverage failures retained. Live installed Windhawk/provider scope migration remains open."
         }
       ]
     },
@@ -4764,6 +4805,22 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "scope": "PASS44C 4/4 standard CI success (50498686041/066/076/052). 44A SDK2 startup failure and 44B rail bound failure retained as historical failures. Physical artwork review remains open."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-WEATHER-WIDGET-GIGA-46",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "9340f314f8c86d4bd756c85286369db24d3f167a",
+          "commits": [
+            "68fb59babf75664843fec793b31bb615d293f812",
+            "28c27d1d4c616700bdd16b5e1b71e2693d3d0115",
+            "9340f314f8c86d4bd756c85286369db24d3f167a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/9340f314f8c86d4bd756c85286369db24d3f167a/docs/R41-WEATHER-WIDGET-GIGA46.md",
+          "scope": "Existing gallery reduced effects and explicit illustrative/missing previews; actual artwork inventory remains unchanged; no new visual credit."
         }
       ]
     },
@@ -4825,6 +4882,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
           "scope": "Shared widget/DeskStrip pane lifecycle in preview only; concurrent cache miss no longer invalidates in-flight capture."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-WEATHER-WIDGET-GIGA-46",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "9340f314f8c86d4bd756c85286369db24d3f167a",
+          "commits": [
+            "68fb59babf75664843fec793b31bb615d293f812",
+            "28c27d1d4c616700bdd16b5e1b71e2693d3d0115",
+            "9340f314f8c86d4bd756c85286369db24d3f167a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/9340f314f8c86d4bd756c85286369db24d3f167a/docs/R41-WEATHER-WIDGET-GIGA46.md",
+          "scope": "Native weather widget and WebView share one bounded refresh task per rounded coordinate; clears previous location, rejects old-coordinate results, retains stale indication and existing retry timer."
         }
       ]
     },
