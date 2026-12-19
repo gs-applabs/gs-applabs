@@ -1184,3 +1184,7 @@ CI 50466383919 passed: 455 hashed files, seven pinned home previews totaling 318
 
 ### 2026-12-19 — R7 PASS 19 / Kombos functional closure
 - Chronikologio splash exact source Windows/WPF both PASS and central R7 replay 50468801959 success (artifact 17301164672). Kombos [b8a9c60](https://github.com/gs-applabs/Kombos/commit/b8a9c60b3d8d293dc5bb83da47f1123d786aeac8) adds bounded quick-ask, palette input and single execution guards with tests; exact CI 50472543427 PASS. Refresh detached candidate base. No new historical criterion credit or production release.
+
+## OPSIS-SIGNATURE-ULTRA-GIGA-40 (2026-12-19)
+
+- [a48f052](https://github.com/gs-applabs/Opsis/commit/a48f052307ae0f05742e942c522b83285ddd2c77): PASS39 exact 4/4 CI success. New independent compact Spectrum art for 36 semantic roles at logical <=24 plus unchanged canonical mark; existing 32+ premium and historical art retained. Source case inventory 36/36, no missing/extra. Adds 296 planned PNG samples at 16/24 logical units and 96/120/144/192 DPI, 16 planned sheets, deterministic uniqueness and alpha diagnostics. Exact new CI and actual visual review pending. No new criterion credit. Historical baseline 35/87 evidenced, 29/87 verified, current full scope unmeasured. No release authorization.

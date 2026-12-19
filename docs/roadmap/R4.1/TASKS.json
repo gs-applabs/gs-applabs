@@ -1346,6 +1346,20 @@
             "GS2-O05.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-40",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "a48f052307ae0f05742e942c522b83285ddd2c77",
+          "commits": [
+            "a48f052307ae0f05742e942c522b83285ddd2c77"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Compact Spectrum toolbar and taskbar role geometry where existing role renderer is used."
         }
       ]
     },
@@ -1578,6 +1592,20 @@
             "GS2-O06.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-40",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "a48f052307ae0f05742e942c522b83285ddd2c77",
+          "commits": [
+            "a48f052307ae0f05742e942c522b83285ddd2c77"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Compact Start quick access geometry."
         }
       ]
     },
@@ -1708,6 +1736,20 @@
             "GS2-O07.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-40",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "a48f052307ae0f05742e942c522b83285ddd2c77",
+          "commits": [
+            "a48f052307ae0f05742e942c522b83285ddd2c77"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Compact Explorer navigation and small file icon geometry."
         }
       ]
     },
@@ -4466,6 +4508,20 @@
             "GS3-O24.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-40",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "a48f052307ae0f05742e942c522b83285ddd2c77",
+          "commits": [
+            "a48f052307ae0f05742e942c522b83285ddd2c77"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Independent 16-unit 36-role geometry, canonical mark retained; 296 planned logical/DPI samples and 16 sheets."
         }
       ]
     },
@@ -4821,6 +4877,20 @@
             "GS3-O26.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-40",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "a48f052307ae0f05742e942c522b83285ddd2c77",
+          "commits": [
+            "a48f052307ae0f05742e942c522b83285ddd2c77"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Logical size selection independent of physical DPI, premium and historical art unchanged."
         }
       ]
     },
