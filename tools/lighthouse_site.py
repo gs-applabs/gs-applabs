@@ -20,3 +20,5 @@ for route,label in [("","home"),("features/","features")]:
         print("OPPORTUNITIES",label,mode,[(k,v.get("details",{}).get("overallSavingsMs")) for k,v in audits.items() if v.get("details",{}).get("type")=="opportunity" and v.get("details",{}).get("overallSavingsMs",0)>0],flush=True)
         for key in ("layout-shifts","layout-shift-elements","cls-culprits-insight"):
             if key in audits:print("CLS_DIAGNOSTIC",label,mode,key,json.dumps(audits[key].get("details",{}),ensure_ascii=False)[:12000],flush=True)
+        for key in ("largest-contentful-paint-element","lcp-breakdown-insight","long-tasks","bootup-time","mainthread-work-breakdown"):
+            if key in audits:print("PERF_DIAGNOSTIC",label,mode,key,json.dumps(audits[key].get("details",{}),ensure_ascii=False)[:12000],flush=True)
