@@ -31,4 +31,4 @@ with sync_playwright() as p:
         context.close()
     browser.close()
 (out/"accessibility-performance-baseline.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-print("REPORT:",len(report),"cases; automated findings require manual review; local lab timings are not Lighthouse or field Core Web Vitals.")
+print("REPORT:",len(report),"cases; zero-violation cases:",sum(not r["violations"] for r in report),"; rule findings:",sum(len(r["violations"]) for r in report),"; automated findings require manual review; local lab timings are not Lighthouse or field Core Web Vitals.")
