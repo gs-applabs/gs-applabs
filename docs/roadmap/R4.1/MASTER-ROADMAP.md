@@ -1102,3 +1102,9 @@ Owner confirmed the Glass Spectrum from the OPSIS intro is the canonical website
 - [CI 50453464642](https://github.com/gs-applabs/EnfiaPro/actions/runs/50453464642): 999/999 tests; installer baseline, injected failed upgrade with automatic rollback, version upgrade and reinstall passed. [Visual 50453470732](https://github.com/gs-applabs/EnfiaPro/actions/runs/50453470732): 55 captures; two layout defects fixed.
 - Handoff gates: **2/7 closed** (E-01, E-03 in CI), E-02/E-04/E-05/E-07 partial, E-06 blocked. Certification stays **12/24 (50.00%)**, no credit added.
 - NOT VERIFIED: physical Windows, power loss, high contrast, 100–200% DPI, legal accuracy. Details: `TASKS.json` → `enfiaClaudeClosureR41`.
+
+### 2026-12-19 — ENFIA Pro R4.1 merged to main
+
+- Owner approved; `main` fast-forwarded fa8e76d → 7145bce. No release.
+- On main: [CI 50455685627](https://github.com/gs-applabs/EnfiaPro/actions/runs/50455685627) and [WPF 0.7.0 acceptance 50455685587](https://github.com/gs-applabs/EnfiaPro/actions/runs/50455685587) passed.
+- Handoff gates now **3/7 closed** (E-01, E-02, E-03 in CI). Certification unchanged **12/24**.

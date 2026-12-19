@@ -17173,7 +17173,7 @@
     "branch": "r41/enfia-closure",
     "candidateSha": "7145bcef82507ee8fd3284330daa0a3517279456",
     "baseSha": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
-    "mergedToMain": false,
+    "mergedToMain": true,
     "productionRelease": false,
     "rulePackSha256": "24ae1695d375ce455127701b65262a54f41afae816d132fcf8f4a032ddd83302",
     "branchDisposition": "4 non-main remote branches contained in main at fa8e76d; 0 open PRs; none deleted",
@@ -17203,7 +17203,7 @@
     },
     "gates": {
       "E-01": "closed",
-      "E-02": "partial: exact WPF 0.7 producer acceptance not run on candidate",
+      "E-02": "closed: exact-SHA CI install/upgrade/reinstall with profile sentinel, WPF 0.7.0 producer acceptance; production pin unchanged",
       "E-03": "closed in CI failure injection; physical power-loss NOT VERIFIED",
       "E-04": "partial, legal gate blocked: official sources and independent human review",
       "E-05": "partial: high contrast, 100-200% DPI, keyboard/accessibility, physical review NOT VERIFIED",
@@ -17211,13 +17211,19 @@
       "E-07": "partial: signing, hosting and release authority are owner decisions"
     },
     "implementationGates": {
-      "closed": 2,
+      "closed": 3,
       "total": 7
     },
     "certification": {
       "verified": 12,
       "total": 24,
       "added": 0
+    },
+    "mainCi": {
+      "sha": "7145bcef82507ee8fd3284330daa0a3517279456",
+      "ci": 50455685627,
+      "wpf070ProducerAcceptance": 50455685587,
+      "conclusion": "success"
     }
   }
 }
