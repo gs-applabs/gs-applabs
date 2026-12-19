@@ -149,7 +149,7 @@ french.PlayIntro=Voir l’introduction Kombos (15 s)
 german.PlayIntro=Kombos-Einführung ansehen (15 s)'''.encode()
     setup=replace_once(setup,b'[CustomMessages]',messages,'installer/Kombos.iss')
     run=r'''[Run]
-Filename: "{app}\{#MyAppExeName}"; Parameters: "--installer-intro {language}"; Description: "{cm:PlayIntro}"; Flags: unchecked waituntilterminated postinstall skipifsilent runasoriginaluser'''.encode()
+Filename: "{app}\{#MyAppExeName}"; Parameters: "--installer-intro {language}"; Description: "{cm:PlayIntro}"; Flags: unchecked waituntilterminated postinstall skipifsilent runasoriginaluser; Check: IsNormalInstall'''.encode()
     setup=replace_once(setup,b'[Run]',run,'installer/Kombos.iss')
     changes={video:assets['Kombos.mp4'],poster:assets['posters/Kombos.png'],'IntroWindow.cs':player,
             'App.xaml.cs':app,'Kombos.csproj':proj,'installer/Kombos.iss':setup}

@@ -91,7 +91,7 @@ jobs:
           verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
           verify_candidate san-shmera Chronikologio 81756785874e304e197ade8fc320a47d22bce0eb
-          verify_candidate Kombos Kombos 5080ead216a6d257a8e8d927677a27b745bff20f
+          verify_candidate Kombos Kombos d5acb8d93338a8b7eb6c284b6eda5df0559990b0
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
         with:
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: '5080ead216a6d257a8e8d927677a27b745bff20f'
+          ref: 'd5acb8d93338a8b7eb6c284b6eda5df0559990b0'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -202,7 +202,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: '5080ead216a6d257a8e8d927677a27b745bff20f'
+          ref: 'd5acb8d93338a8b7eb6c284b6eda5df0559990b0'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -230,7 +230,7 @@ jobs:
           ./tools/ci-install-inno.ps1
           ./tools/release.ps1
           if ($LASTEXITCODE -ne 0) { throw 'Setup build failed' }
-      - name: Fresh install, exact installed intro bytes, launch and uninstall
+      - name: Fresh install, exact payload, same-version repair, launch and uninstall
         shell: powershell
         run: |
           $ErrorActionPreference = 'Stop'
@@ -241,7 +241,7 @@ jobs:
           if ($manifest -notmatch '^(?<hash>[a-fA-F0-9]{64})(?:[ \t]+[^\r\n]+)?$') { throw 'Invalid installer manifest' }
           if ((Get-FileHash $setup -Algorithm SHA256).Hash -ne $Matches.hash) { throw 'Installer hash mismatch' }
           $exeHash=(Get-FileHash 'publish/Kombos.exe' -Algorithm SHA256).Hash
-          ./tools/e2e-installer.ps1 -Scenario fresh -NewSetup $setup -Repository 'gs-applabs/Kombos' -Out "$env:RUNNER_TEMP/r7-installer-e2e" -ExpectedExeSha256 $exeHash -ExpectedIntroVideoSha256 'b3d2f94a1b55b5abb8368f569e470a150dc93c571fa971c6d468e315904f24d4' -ExpectedIntroPosterSha256 '36843cd7bd5f52a2965865195b4f3875674cd4912cda80d42c98d10723747bfc'
+          ./tools/e2e-installer.ps1 -Scenario fresh -NewSetup $setup -Repository 'gs-applabs/Kombos' -Out "$env:RUNNER_TEMP/r7-installer-e2e" -ExpectedExeSha256 $exeHash -ExpectedIntroVideoSha256 'b3d2f94a1b55b5abb8368f569e470a150dc93c571fa971c6d468e315904f24d4' -ExpectedIntroPosterSha256 '36843cd7bd5f52a2965865195b4f3875674cd4912cda80d42c98d10723747bfc' -VerifyRepair
           if ($LASTEXITCODE -ne 0) { throw 'Fresh lifecycle failed' }
       - uses: actions/upload-artifact@v4
         if: always()
