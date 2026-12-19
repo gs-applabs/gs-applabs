@@ -17547,7 +17547,17 @@
         ],
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "finalCi": [
+          {
+            "id": 50466269649,
+            "conclusion": "success"
+          },
+          {
+            "id": 50466269647,
+            "conclusion": "success"
+          }
+        ]
       },
       {
         "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-19",
@@ -17568,6 +17578,41 @@
           {
             "id": 50466906820,
             "status": "queued"
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false,
+        "finalCi": [
+          {
+            "id": 50466906820,
+            "conclusion": "success"
+          },
+          {
+            "id": 50466906809,
+            "conclusion": "success"
+          }
+        ]
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-20",
+        "date": "2026-12-19",
+        "sourceChanges": [
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "d7c221117744547f4b395b9f3843f16c37890b8f",
+            "scope": "Existing BrandMark startup overlay, theme-aware bilingual title/version, bounded motion and smoke, intro sequencing"
+          }
+        ],
+        "observedCi": [
+          {
+            "id": 50468734564,
+            "status": "in_progress"
+          },
+          {
+            "id": 50468734613,
+            "status": "in_progress"
           }
         ],
         "certificationCreditAdded": 0,
@@ -17747,12 +17792,17 @@
       "artifact": 17301705963,
       "result": "success",
       "base": "2c4e802048110f3c683701eefdcca693c2b4edf3",
-      "nextBase": "2c4e802048110f3c683701eefdcca693c2b4edf3",
-      "nextVerification": "success"
+      "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
+      "nextVerification": "pending",
+      "previousAppCi": [
+        50466906809,
+        50466906820
+      ],
+      "previousAppCiResult": "success"
     },
     "kombos": {
       "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
-      "source": "af2945938165d9b4c651a9ca0cd2e0443c3dc924",
+      "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "runs": [
         {
           "id": 50465039656,
@@ -17761,12 +17811,12 @@
         }
       ],
       "status": "success; native build/test, not physical playback",
-      "run": 50465104670,
-      "artifact": 17299948784,
-      "tests": 213,
+      "run": 50467537259,
+      "artifact": 17301073312,
+      "tests": 220,
       "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "nextRun": 50467537259,
-      "nextStatus": "queued",
+      "nextStatus": "success",
       "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests"
     },
     "release": false,

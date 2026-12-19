@@ -1169,3 +1169,6 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 ## OPSIS-SIGNATURE-ULTRA-GIGA-38B (2026-12-19)
 
 - [a34f529](https://github.com/gs-applabs/Opsis/commit/a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32): downloaded artifact 17301206344, independently verified 222 PNG hashes, dimensions, nonempty alpha, six surface sheets and ZIP CRC. Corrected component caption palette selection after examining light/dark sheets. PASS37 plugin failure reproduced same source assertion as core; repaired in 38A, fresh CI pending. No new criterion credit or production release.
+
+### 2026-12-19 — Chronikologio ULTRA GIGA 20 / R7 PASS 18
+- Kombos exact R7 policy candidate 50467537259 PASS, 220/220 tests and 0 warnings/errors, artifact 17301073312. Chronikologio 18/19 exact Windows/WPF both pass. [d7c2211](https://github.com/gs-applabs/san-shmera/commit/d7c221117744547f4b395b9f3843f16c37890b8f): theme-aware existing-brand splash with accessibility and intro sequencing; new Windows/WPF CI in progress. Refresh detached R7 base; no physical approval or release.

@@ -168,7 +168,7 @@
       "candidateAdapter": {
         "status": "workflow-and-native-build-pass",
         "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
-        "source": "af2945938165d9b4c651a9ca0cd2e0443c3dc924",
+        "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "mode": "detached-active-player-candidate",
         "targetRefChanged": false,
         "observedRuns": [
@@ -178,12 +178,12 @@
             "conclusion": null
           }
         ],
-        "run": 50465104670,
-        "artifact": 17299948784,
-        "tests": 213,
+        "run": 50467537259,
+        "artifact": 17301073312,
+        "tests": 220,
         "failures": 0,
         "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
-        "nextVerification": "queued",
+        "nextVerification": "success",
         "nextRun": 50467537259,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests"
       }
@@ -211,8 +211,13 @@
         "run": 50466980055,
         "artifact": 17301705963,
         "targetRefChanged": false,
-        "nextBase": "2c4e802048110f3c683701eefdcca693c2b4edf3",
-        "nextVerification": "success"
+        "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
+        "nextVerification": "pending",
+        "previousAppCi": [
+          50466906809,
+          50466906820
+        ],
+        "previousAppCiResult": "success"
       }
     },
     {

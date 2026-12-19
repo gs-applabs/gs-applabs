@@ -90,7 +90,7 @@ jobs:
           )
           verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
-          verify_candidate san-shmera Chronikologio 2c4e802048110f3c683701eefdcca693c2b4edf3
+          verify_candidate san-shmera Chronikologio d7c221117744547f4b395b9f3843f16c37890b8f
           verify_candidate Kombos Kombos 0d618813f7d503ac78a9973e4bcf23dec89320f7
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
