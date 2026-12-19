@@ -79,7 +79,7 @@ jobs:
               printf '%s  %s\n' 'f19e9c226e124e3ec4167e2a481e0c53b6856311a15c53f26cf53e1ac4d8b28b' src/Chronikologio.Wpf/Assets/intro/intro.mp4 '46dff187a65c68b74b51716b87a5c03008e2315ab3d26ad3b974c55c8cab6bdc' src/Chronikologio.Wpf/Assets/intro/poster-clean.png | sha256sum --strict -c -
               grep -F 'VideoSha256="f19e9c226e124e3ec4167e2a481e0c53b6856311a15c53f26cf53e1ac4d8b28b"' src/Chronikologio.Wpf/IntroWindow.cs
             elif [[ "$app" == Kombos ]]; then
-              expected="$(printf '%s\n' App.xaml.cs Assets/intro/intro.mp4 Assets/intro/poster-clean.png IntroWindow.cs Kombos.csproj installer/Kombos.iss Services/SettingsStore.cs MainWindow.xaml.cs SettingsWindow.xaml SettingsWindow.xaml.cs Kombos.Tests/SettingsStoreTests.cs | sort)"
+              expected="$(printf '%s\n' App.xaml.cs Assets/intro/intro.mp4 Assets/intro/poster-clean.png IntroWindow.cs Kombos.csproj installer/Kombos.iss Services/SettingsStore.cs MainWindow.xaml.cs SettingsWindow.xaml SettingsWindow.xaml.cs Kombos.Tests/SettingsStoreTests.cs Kombos.Tests/KombosIntroVisualTests.cs | sort)"
               test "$(git diff --name-only "$base" "$candidate" | sort)" = "$expected"
               printf '%s  %s\n' 'b3d2f94a1b55b5abb8368f569e470a150dc93c571fa971c6d468e315904f24d4' Assets/intro/intro.mp4 '36843cd7bd5f52a2965865195b4f3875674cd4912cda80d42c98d10723747bfc' Assets/intro/poster-clean.png | sha256sum --strict -c -
               grep -F 'StartupUri = null;' App.xaml.cs
@@ -90,7 +90,7 @@ jobs:
           )
           verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
-          verify_candidate san-shmera Chronikologio d7c221117744547f4b395b9f3843f16c37890b8f
+          verify_candidate san-shmera Chronikologio 81756785874e304e197ade8fc320a47d22bce0eb
           verify_candidate Kombos Kombos 4da4d77fb68c64c72386c9ea4b18d71a01cd7a31
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
@@ -131,5 +131,27 @@ jobs:
         run: |
           dotnet build Kombos.csproj -c Release
           if ($LASTEXITCODE -ne 0) { throw 'Candidate build failed' }
+          $env:KOMBOS_R7_RENDER_DIR = Join-Path $env:RUNNER_TEMP 'kombos-r7-render'
+          $env:KOMBOS_R7_RENDER_POSTER = (Resolve-Path 'bin/Release/net11.0-windows/Assets/intro/poster-clean.png').Path
           dotnet test Kombos.Tests/Kombos.Tests.csproj -c Release
           if ($LASTEXITCODE -ne 0) { throw 'Candidate tests failed' }
+          Add-Type -AssemblyName System.Drawing
+          $files = @(Get-ChildItem $env:KOMBOS_R7_RENDER_DIR -File -Filter '*.png')
+          if ($files.Count -ne 16) { throw "Expected 16 review renders, got $($files.Count)" }
+          foreach ($language in @('greek','english','french','german')) {
+            foreach ($dpi in @(96,192)) {
+              foreach ($state in @('poster','controls')) {
+                $file = Join-Path $env:KOMBOS_R7_RENDER_DIR "r7-$language-$state-$dpi.png"
+                $image = [Drawing.Image]::FromFile($file)
+                try {
+                  if ($image.Width -ne (800*$dpi/96) -or $image.Height -ne (450*$dpi/96) -or [Math]::Abs($image.HorizontalResolution-$dpi) -ge 1 -or [Math]::Abs($image.VerticalResolution-$dpi) -ge 1) { throw "Wrong review dimensions: $file" }
+                } finally { $image.Dispose() }
+              }
+            }
+          }
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kombos-r7-render-review
+          path: ${{ runner.temp }}/kombos-r7-render/*.png
+          if-no-files-found: error
+          retention-days: 30

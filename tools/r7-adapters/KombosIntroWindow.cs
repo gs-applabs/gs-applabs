@@ -49,6 +49,7 @@ internal sealed class IntroWindow:Window
         var skip=new Button{Content=T("Παράλειψη","Skip","Passer","Überspringen")+" ⏵",HorizontalAlignment=HorizontalAlignment.Right,VerticalAlignment=VerticalAlignment.Top,
             Margin=new Thickness(0,_root.Height*.03,width*.02,0),Padding=new Thickness(14,7,14,7),FontSize=14,Cursor=Cursors.Hand,
             Background=new SolidColorBrush(Color.FromRgb(0x10,0x1B,0x30)),Foreground=new SolidColorBrush(Color.FromRgb(0xEE,0xF6,0xFF)),BorderBrush=new SolidColorBrush(Color.FromRgb(0x79,0x96,0xB6))};
+        System.Windows.Automation.AutomationProperties.SetName(skip,T("Παράλειψη","Skip","Passer","Überspringen"));
         skip.Click+=(_,_)=>Finish();
         _mute.Content=T("Σίγαση","Mute","Muet","Stumm");
         System.Windows.Automation.AutomationProperties.SetName(_volume,T("Ένταση","Volume","Volume","Lautstärke"));
@@ -84,19 +85,56 @@ internal sealed class IntroWindow:Window
         _fallback.Interval=TimeSpan.FromSeconds(3);_fallback.Start();
     }
 
+    private bool LoadVerifiedPoster(string path)
+    {
+        using var still=new FileStream(path,FileMode.Open,FileAccess.Read,FileShare.Read);
+        if(still.Length>2*1024*1024||!Convert.ToHexString(SHA256.HashData(still)).Equals(PosterSha256,StringComparison.OrdinalIgnoreCase))return false;
+        still.Position=0;var poster=new BitmapImage();
+        poster.BeginInit();poster.CacheOption=BitmapCacheOption.OnLoad;poster.StreamSource=still;poster.DecodePixelWidth=1280;poster.EndInit();
+        _poster.Source=poster;return true;
+    }
+
+    // Render-only evidence from the actual control tree and verified poster.
+    // No Show(), decoder, timer, settings or network. Audio controls are shown as a review state.
+    internal static void CapturePosterReview(string language,string posterPath,string output,int dpi,bool controls)
+    {
+        if(dpi is not (96 or 192))throw new ArgumentOutOfRangeException(nameof(dpi));
+        var window=new IntroWindow(language,reportProcessExit:false);
+        try
+        {
+            if(!window.LoadVerifiedPoster(posterPath))throw new InvalidDataException("Review poster hash mismatch.");
+            window._root.Width=800;window._root.Height=450;
+            window._audio.Visibility=controls?Visibility.Visible:Visibility.Collapsed;
+            window._root.Measure(new Size(800,450));window._root.Arrange(new Rect(0,0,800,450));window._root.UpdateLayout();
+            var skip=(Button)window._root.Children[window._root.Children.Count-1];
+            string expected=language switch{"greek"=>"Παράλειψη","french"=>"Passer","german"=>"Überspringen",_=>"Skip"};
+            if(System.Windows.Automation.AutomationProperties.GetName(skip)!=expected||skip.ActualWidth<=0||skip.ActualHeight<=0)
+                throw new InvalidOperationException("Review skip layout/name mismatch.");
+            if(controls&&(window._audio.ActualWidth<=0||window._volume.ActualWidth<=0||
+                string.IsNullOrWhiteSpace(System.Windows.Automation.AutomationProperties.GetName(window._volume))))
+                throw new InvalidOperationException("Review audio layout/name mismatch.");
+            if(controls)
+            {
+                var a=new Rect(window._audio.TranslatePoint(new Point(0,0),window._root),window._audio.RenderSize);
+                var b=new Rect(skip.TranslatePoint(new Point(0,0),window._root),skip.RenderSize);
+                if(a.IntersectsWith(b))throw new InvalidOperationException("Review controls overlap.");
+            }
+            int width=800*dpi/96,height=450*dpi/96;
+            var bitmap=new RenderTargetBitmap(width,height,dpi,dpi,PixelFormats.Pbgra32);
+            bitmap.Render(window._root);
+            var encoder=new PngBitmapEncoder();encoder.Frames.Add(BitmapFrame.Create(bitmap));
+            using var stream=File.Create(output);encoder.Save(stream);
+        }
+        finally{window.Close();}
+    }
+
     private async Task StartAsync()
     {
         if(_closed)return;
         _deadline.Start();
         try
         {
-            using(var still=new FileStream(Path.Combine(Folder,"poster-clean.png"),FileMode.Open,FileAccess.Read,FileShare.Read))
-            {
-                if(still.Length>2*1024*1024||!Convert.ToHexString(SHA256.HashData(still)).Equals(PosterSha256,StringComparison.OrdinalIgnoreCase)){ReportOutcome(Rejected);Finish();return;}
-                still.Position=0;var poster=new BitmapImage();
-                poster.BeginInit();poster.CacheOption=BitmapCacheOption.OnLoad;poster.StreamSource=still;poster.DecodePixelWidth=1280;poster.EndInit();
-                _poster.Source=poster;
-            }
+            if(!LoadVerifiedPoster(Path.Combine(Folder,"poster-clean.png"))){ReportOutcome(Rejected);Finish();return;}
             if(!SystemParameters.ClientAreaAnimation||SystemParameters.HighContrast){ShowPosterOnly();return;}
             var video=Path.Combine(Folder,"intro.mp4");
             // Verified and played through the same locked file: only the approved bytes reach the decoder.

@@ -156,6 +156,9 @@ Filename: "{app}\{#MyAppExeName}"; Parameters: "--installer-intro {language}"; D
     import runpy
     prefs=runpy.run_path(str(Path(__file__).resolve().parent/'r7-adapters'/'kombos_preferences.py'))
     changes.update(prefs['changes'](head,current,replace_once))
+    visual_test='Kombos.Tests/KombosIntroVisualTests.cs'
+    req(absent(head,visual_test),'Kombos visual test already exists; reconcile first')
+    changes[visual_test]=(Path(__file__).resolve().parent/'r7-adapters'/'KombosIntroVisualTests.cs').read_bytes()
     return changes
 def changes_for(head,mode,app,raw,assets,pins):
     if mode=='archive':
