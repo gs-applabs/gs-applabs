@@ -1765,6 +1765,21 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/7288434859c8142a59baf1ac41952073db9a955a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
           "scope": "XP toolbar and Vista/7 address history dropdown uses bounded per-tab history, current cursor and identity checks; restores breadcrumb after tab switch."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-43",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a",
+          "commits": [
+            "a0f8d0bb530932a8f6ebd48c8d2d0c31f442af0d",
+            "6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
+          "scope": "Windows 11 dedicated companion command bar with nine functional actions, existing guarded file commands, sort/view/more menus and accessibility labels; 8/10 native-control Ribbon subset retained."
         }
       ]
     },
@@ -4593,6 +4608,21 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/7288434859c8142a59baf1ac41952073db9a955a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
           "scope": "XP green solid arrows, Vista deep blue split gloss and 7 lighter blue split gloss; 16 logical pixel personal folder emblems on existing era-specific bases."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-43",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a",
+          "commits": [
+            "a0f8d0bb530932a8f6ebd48c8d2d0c31f442af0d",
+            "6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
+          "scope": "Nine original command glyphs and 8/10 ribbon bottom group captions, separators, independent period-inspired tab palettes. Two headless evidence sheets added; physical fidelity open."
         }
       ]
     },
@@ -5009,6 +5039,21 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/7288434859c8142a59baf1ac41952073db9a955a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
           "scope": "Reference ledger for XP/Vista/7 history and icons; no claims of full shell or native Libraries parity."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-43",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a",
+          "commits": [
+            "a0f8d0bb530932a8f6ebd48c8d2d0c31f442af0d",
+            "6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
+          "scope": "Actual independent Win11 command bar and Win8/10 Ribbon treatment; profile selector/cancel retained, no fictitious native Share or Libraries."
         }
       ]
     },
