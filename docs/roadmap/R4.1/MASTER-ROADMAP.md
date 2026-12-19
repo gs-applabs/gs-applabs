@@ -1172,3 +1172,8 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 
 ### 2026-12-19 — Chronikologio ULTRA GIGA 20 / R7 PASS 18
 - Kombos exact R7 policy candidate 50467537259 PASS, 220/220 tests and 0 warnings/errors, artifact 17301073312. Chronikologio 18/19 exact Windows/WPF both pass. [d7c2211](https://github.com/gs-applabs/san-shmera/commit/d7c221117744547f4b395b9f3843f16c37890b8f): theme-aware existing-brand splash with accessibility and intro sequencing; new Windows/WPF CI in progress. Refresh detached R7 base; no physical approval or release.
+
+
+### Website ULTRA 16 — pre-render download cards and stabilize comparison
+
+CI 50466383919 passed: 455 hashed files, seven pinned home previews totaling 318232 bytes, offline runtime, 48/48 axe cases with zero reported violations. Lighthouse home mobile 86 (LCP 2260.6ms, TBT 487ms, CLS 0), home desktop and Explorer mobile 100, Explorer desktop 76 (CLS 0.9035). The staged homepage pre-renders nine per-app OS panels and nine Download Center cards via the existing runtime in a loopback-only Chromium build pass. No duplicated release policy or unapproved assets. The runtime reuses cards and changes filter membership/labels; no-JS retains the same staged links. Packaging moves existing browser installation before hashing. Feature Explorer comparison is a static collapsed disclosure, populated on demand, and result cards no longer use estimated intrinsic heights. Existing catalogue tests 28/28 and JS syntax checks passed; new runtime and performance measurements pending. Source delivery through e4e10740e6c3eeb4c4e0ca30bfd05bb87dc0568b. No installer, native R7, provider or public deployment changes.
