@@ -21,7 +21,7 @@ with sync_playwright() as p:
         assert page.locator('meta[http-equiv="Content-Security-Policy"]').count()==1
         assert page.locator(".home-feature").count()==9
         assert page.locator(".home-feature-media img[src^=\'assets/home-captures/\']").count()==7
-        assert page.locator(".spot-link img").get_attribute("src")=="assets/home-captures/opsis-wallpapers.webp"
+        assert page.locator(".spot-link img").evaluate("(img)=>img.src")==base+"assets/home-captures/opsis-wallpapers.webp"
         import json
         captures=json.loads(page.request.get(base+"assets/home-captures/manifest.json").text())
         assert len(captures)==7
