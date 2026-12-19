@@ -55,3 +55,6 @@
 
 /* Keep the optional comparison in a stable, pre-rendered disclosure; avoid estimated heights in the results grid. */
 .explorer-result{content-visibility:visible;contain-intrinsic-size:none}.app-comparison>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:650}.app-comparison>summary::after{content:'+';margin-inline-start:auto}.app-comparison[open]>summary::after{content:'−'}
+
+/* Reserve the scrollbar gutter and keep the pre-rendered explorer geometry stable. */
+html{scrollbar-gutter:stable}.explorer #feature-result-count{min-height:1.6em}.explorer-result{min-width:0}
