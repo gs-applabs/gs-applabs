@@ -3219,7 +3219,24 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51B",
+          "state": "source_observation_or_remediation_pending_acceptance",
+          "branch": "integration/r41-unified",
+          "head": "ac32f8f3c98c4001de2e6c29b8e7513173ef62c1",
+          "commits": [
+            "ac32f8f3c98c4001de2e6c29b8e7513173ef62c1"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/ac32f8f3c98c4001de2e6c29b8e7513173ef62c1",
+          "scope": "Refuse legacy HKCU uninstaller execution and recursive arbitrary directory cleanup before application close or rollback snapshot; read-only recheck before payload copy; localized messages in 14 languages; current ABI, UI, standalone/integrated checks and ordinary shutdown path retained. CI 50539468568 pending.",
+          "remaining": "Exact migration fixture and installer compilation; retain main convergence and standalone/integrated repair scope."
+        }
+      ]
     },
     {
       "id": "OpsisNewsCrawler-N02",
@@ -3327,7 +3344,24 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51B",
+          "state": "source_observation_or_remediation_pending_acceptance",
+          "branch": "integration/r41-unified",
+          "head": "ac32f8f3c98c4001de2e6c29b8e7513173ef62c1",
+          "commits": [
+            "ac32f8f3c98c4001de2e6c29b8e7513173ef62c1"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/ac32f8f3c98c4001de2e6c29b8e7513173ef62c1",
+          "scope": "Refuse legacy HKCU uninstaller execution and recursive arbitrary directory cleanup before application close or rollback snapshot; read-only recheck before payload copy; localized messages in 14 languages; current ABI, UI, standalone/integrated checks and ordinary shutdown path retained. CI 50539468568 pending.",
+          "remaining": "Exact migration fixture and installer compilation; retain main convergence and standalone/integrated repair scope."
+        }
+      ]
     },
     {
       "id": "san-shmera-CULTURAL",
@@ -3680,6 +3714,19 @@
           "evidence": "https://github.com/gs-applabs/GearWin/commit/dabbd1b82116b2f7e9c76dda644deb2414b11082",
           "scope": "Existing same-version reinstall path is now explicitly distinguished from upgrade in installer welcome in 14 languages; retains current file replacement flags and settings. This is not a new independent repair engine.",
           "remaining": "Compile and exact same-version missing/corrupt-file repair, preserve tweaks and tasks, optional explicit repair command and maintenance UI."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51B",
+          "state": "source_observation_or_remediation_pending_acceptance",
+          "branch": "master",
+          "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+          "commits": [],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+          "scope": "Correction to prior parallel repair entry: current master is 260 commits ahead of old branch baseline and already implements explicit /REPAIR, matching version/scope, repair-mode payload overwrite, localized welcome and repeat/negative acceptance fixtures. Old branch dabbd1b is redundant, retained as historical, not merge target. No current master source modification.",
+          "remaining": "Exact existing repair evidence and remaining roadmap source reconciliation; no new certification credit."
         }
       ]
     },
@@ -3715,6 +3762,19 @@
           "evidence": "https://github.com/gs-applabs/GearWin/commit/dabbd1b82116b2f7e9c76dda644deb2414b11082",
           "scope": "Existing same-version reinstall path is now explicitly distinguished from upgrade in installer welcome in 14 languages; retains current file replacement flags and settings. This is not a new independent repair engine.",
           "remaining": "Compile and exact same-version missing/corrupt-file repair, preserve tweaks and tasks, optional explicit repair command and maintenance UI."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51B",
+          "state": "source_observation_or_remediation_pending_acceptance",
+          "branch": "master",
+          "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+          "commits": [],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+          "scope": "Correction to prior parallel repair entry: current master is 260 commits ahead of old branch baseline and already implements explicit /REPAIR, matching version/scope, repair-mode payload overwrite, localized welcome and repeat/negative acceptance fixtures. Old branch dabbd1b is redundant, retained as historical, not merge target. No current master source modification.",
+          "remaining": "Exact existing repair evidence and remaining roadmap source reconciliation; no new certification credit."
         }
       ]
     },
@@ -3750,6 +3810,21 @@
           "evidence": "https://github.com/gs-applabs/Kombos/commit/7e901c2bc1676187e3afa48e5192c08975f75fe4",
           "scope": "Replaced elevated execution of HKCU-controlled legacy uninstall command and arbitrary recursive migration-directory deletion with localized explicit manual-migration refusal. Four installer languages. Existing machine-wide install path retained.",
           "remaining": "Verify legacy migration under original user, preserved settings/conversations, startup preferences, exact compile and installer acceptance. No automatic migration or repair certification."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51B",
+          "state": "source_observation_or_remediation_pending_acceptance",
+          "branch": "chatgpt/r41-source-closure-51",
+          "head": "a7f4ab982e16c463be2920887914a1154ff6b7df",
+          "commits": [
+            "a7f4ab982e16c463be2920887914a1154ff6b7df"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Kombos/commit/a7f4ab982e16c463be2920887914a1154ff6b7df",
+          "scope": "Forward-port read-only legacy per-user migration refusal onto actual current master 46963a8 (56 commits newer than old parallel baseline). Preserve current explicit /REPAIR admission, skip pages and no repair-side task/autostart mutation. Windows build/test 50539394711 success; installer-specific execution not asserted.",
+          "remaining": "Manual legacy migration and exact repair installer acceptance; integrate reviewed change without replacing master history."
         }
       ]
     },
@@ -3821,6 +3896,21 @@
           "evidence": "https://github.com/gs-applabs/Kombos/commit/7e901c2bc1676187e3afa48e5192c08975f75fe4",
           "scope": "Replaced elevated execution of HKCU-controlled legacy uninstall command and arbitrary recursive migration-directory deletion with localized explicit manual-migration refusal. Four installer languages. Existing machine-wide install path retained.",
           "remaining": "Verify legacy migration under original user, preserved settings/conversations, startup preferences, exact compile and installer acceptance. No automatic migration or repair certification."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51B",
+          "state": "source_observation_or_remediation_pending_acceptance",
+          "branch": "chatgpt/r41-source-closure-51",
+          "head": "a7f4ab982e16c463be2920887914a1154ff6b7df",
+          "commits": [
+            "a7f4ab982e16c463be2920887914a1154ff6b7df"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Kombos/commit/a7f4ab982e16c463be2920887914a1154ff6b7df",
+          "scope": "Forward-port read-only legacy per-user migration refusal onto actual current master 46963a8 (56 commits newer than old parallel baseline). Preserve current explicit /REPAIR admission, skip pages and no repair-side task/autostart mutation. Windows build/test 50539394711 success; installer-specific execution not asserted.",
+          "remaining": "Manual legacy migration and exact repair installer acceptance; integrate reviewed change without replacing master history."
         }
       ]
     },
