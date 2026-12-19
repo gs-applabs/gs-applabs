@@ -2,7 +2,7 @@ name: GS App Labs site - validate and publish
 on:
   push:
     branches: [main]
-    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/build_verified_icons.py', 'tools/build_home_captures.py', 'tools/prerender_home.py', 'tools/check_site.py', 'tools/package_public_site.py', 'tools/browser_test.py', 'tools/offline_runtime_test.py', 'tools/cross_browser_test.py', 'tools/audit_site.py', 'tools/lighthouse_site.py', 'tools/test_download_catalogue.cjs', 'tools/build_offline_guide.py', 'tools/build_site_seo.py', 'tools/test_site_seo.py', 'tools/sync_site_downloads.py', 'tools/test_sync_site_downloads.py', 'tools/verify_mirrors.py', 'tools/test_mirrors.py', 'distribution/sourceforge-projects.json', 'site.webmanifest', 'tools/refresh_releases.py', 'distribution/catalogue-approvals.json', '.github/workflows/refresh-catalogue.yml']
+    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/build_verified_icons.py', 'tools/build_home_captures.py', 'tools/prerender_home.py', 'tools/check_site.py', 'tools/package_public_site.py', 'tools/browser_test.py', 'tools/offline_runtime_test.py', 'tools/cross_browser_test.py', 'tools/audit_site.py', 'tools/lighthouse_site.py', 'tools/check_publication_readiness.cjs', 'tools/test_download_catalogue.cjs', 'tools/build_offline_guide.py', 'tools/build_site_seo.py', 'tools/test_site_seo.py', 'tools/sync_site_downloads.py', 'tools/test_sync_site_downloads.py', 'tools/verify_mirrors.py', 'tools/test_mirrors.py', 'distribution/sourceforge-projects.json', 'site.webmanifest', 'tools/refresh_releases.py', 'distribution/catalogue-approvals.json', '.github/workflows/refresh-catalogue.yml']
   workflow_dispatch:
   schedule:
     - cron: '21 5 * * 1,4'
@@ -15,6 +15,8 @@ jobs:
   verify:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
+    outputs:
+      publish_ready: ${{ steps.publication.outputs.ready }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -39,6 +41,7 @@ jobs:
           node --check product.js
           node --check feature-explorer.js
           node tools/test_download_catalogue.cjs
+          node tools/check_publication_readiness.cjs --self-test
           node --check site-worker.js
           python tools/build_offline_guide.py
           python tools/test_site_seo.py
@@ -72,7 +75,8 @@ jobs:
           python tools/offline_runtime_test.py
           npm install --prefix /tmp/gs-qa --no-save --ignore-scripts --no-audit --no-fund axe-core@4.10.3
           GS_AXE_PATH=/tmp/gs-qa/node_modules/axe-core/axe.min.js python tools/audit_site.py
-      - name: Lighthouse lab baseline (report-only)
+      - name: Lighthouse lab measurements
+        id: lighthouse
         continue-on-error: true
         timeout-minutes: 10
         run: |
@@ -83,6 +87,13 @@ jobs:
           trap 'kill $! 2>/dev/null || true' EXIT
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8766/ >/dev/null && break; sleep 1; done
           python tools/lighthouse_site.py
+      - name: Evaluate publication readiness
+        id: publication
+        if: always()
+        continue-on-error: true
+        env:
+          GS_LIGHTHOUSE_OUTCOME: ${{ steps.lighthouse.outcome }}
+        run: node tools/check_publication_readiness.cjs /tmp/gs-public /tmp/gs-website-previews
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -102,7 +113,7 @@ jobs:
           path: /tmp/gs-public
   deploy:
     needs: verify
-    if: github.ref == 'refs/heads/main'
+    if: github.ref == 'refs/heads/main' && needs.verify.outputs.publish_ready == 'true'
     runs-on: ubuntu-24.04
     permissions:
       pages: write
