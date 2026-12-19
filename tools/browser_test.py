@@ -20,6 +20,14 @@ with sync_playwright() as p:
         assert page.request.get(base+"robots.txt").ok
         assert page.locator('meta[http-equiv="Content-Security-Policy"]').count()==1
         assert page.locator(".home-feature").count()==9
+        assert page.locator(".home-feature-media img[src^=\'assets/home-captures/\']").count()==7
+        assert page.locator(".spot-link img").get_attribute("src")=="assets/home-captures/opsis-wallpapers.webp"
+        import json
+        captures=json.loads(page.request.get(base+"assets/home-captures/manifest.json").text())
+        assert len(captures)==7
+        for capture in captures:
+            response=page.request.get(base+capture["preview"])
+            assert response.ok and len(response.body())==capture["bytes"]<=300*1024
         for slug in ("opsis","hellenika","world-literature","enfia"):
             icon=page.locator(f'a.orbit-tile[href="{slug}/"] img')
             assert icon.get_attribute("src")==f"assets/projects/{slug}-verified-r41.webp"
