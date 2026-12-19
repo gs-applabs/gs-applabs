@@ -17289,6 +17289,27 @@
           "prFootprint": 50340638697,
           "prFootprintConclusion": "cancelled"
         }
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-18",
+        "date": "2026-12-19",
+        "sourceChanges": [
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "9952f4cfee52696e6171bd8ac1a961ebc8fe39ef",
+            "scope": "Intro audio controls, reduced motion before video admission, bounded size, single-start"
+          },
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "57891f223f301cc2b90b6679467ad13672df69e0",
+            "scope": "Existing WPF smoke exercises audio control and range without playback"
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
       }
     ],
     "scopeChanges": [
@@ -17455,14 +17476,16 @@
     "source": "af2945938165d9b4c651a9ca0cd2e0443c3dc924",
     "verifiedAssets": 20,
     "totalAssets": 20,
-    "verifiedActivePlayerAdapters": 3,
+    "verifiedActivePlayerAdapters": 4,
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
       "run": 50464697699,
       "artifact": 17300292218,
       "result": "success",
-      "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2"
+      "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
+      "nextBase": "57891f223f301cc2b90b6679467ad13672df69e0",
+      "nextVerification": "pending"
     },
     "kombos": {
       "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
@@ -17474,9 +17497,27 @@
           "conclusion": null
         }
       ],
-      "status": "awaiting exact replay and Windows build/test"
+      "status": "success; native build/test, not physical playback",
+      "run": 50465104670,
+      "artifact": 17299948784,
+      "tests": 213
     },
     "release": false,
-    "criterionCreditAdded": 0
+    "criterionCreditAdded": 0,
+    "enfia": {
+      "head": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+      "videoBlob": "9d3561f0a0df0f4311c799c96da6c3c0a08b4e58",
+      "posterBlob": "2c96528235ab76e81fe6f87b2c708650e959a9b4",
+      "matchesCentralGitBlobs": true,
+      "setupPlayerPresent": true,
+      "ci": [
+        50465616340,
+        50465616396
+      ],
+      "result": "success",
+      "nativePlaybackVerified": false,
+      "sharedLineupApproved": false,
+      "owner": "parallel Claude lane; no duplicate edits"
+    }
   }
 }

@@ -33,7 +33,7 @@
     "remote_asset_count": 22,
     "application_activation": false,
     "verifiedCandidateOrArchivePatches": 9,
-    "verifiedActivePlayerAdapters": 3,
+    "verifiedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "stagingRun": 50298253144,
     "stagingResult": "success",
@@ -166,7 +166,7 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "implemented-awaiting-exact-CI",
+        "status": "workflow-and-native-build-pass",
         "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
         "source": "af2945938165d9b4c651a9ca0cd2e0443c3dc924",
         "mode": "detached-active-player-candidate",
@@ -177,7 +177,11 @@
             "status": "in_progress",
             "conclusion": null
           }
-        ]
+        ],
+        "run": 50465104670,
+        "artifact": 17299948784,
+        "tests": 213,
+        "failures": 0
       }
     },
     {
@@ -202,7 +206,9 @@
         "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
         "run": 50464697699,
         "artifact": 17300292218,
-        "targetRefChanged": false
+        "targetRefChanged": false,
+        "nextBase": "57891f223f301cc2b90b6679467ad13672df69e0",
+        "nextVerification": "pending"
       }
     },
     {
@@ -221,6 +227,21 @@
         "result": "success",
         "targetRefChanged": false,
         "retentionDays": 30
+      },
+      "currentSourceObservation": {
+        "head": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+        "videoBlob": "9d3561f0a0df0f4311c799c96da6c3c0a08b4e58",
+        "posterBlob": "2c96528235ab76e81fe6f87b2c708650e959a9b4",
+        "matchesCentralGitBlobs": true,
+        "setupPlayerPresent": true,
+        "ci": [
+          50465616340,
+          50465616396
+        ],
+        "result": "success",
+        "nativePlaybackVerified": false,
+        "sharedLineupApproved": false,
+        "owner": "parallel Claude lane; no duplicate edits"
       }
     },
     {

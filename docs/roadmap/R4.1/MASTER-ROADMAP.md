@@ -1136,3 +1136,6 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 
 ### 2026-12-19 — R7 PASS 14 Kombos
 - PASS13 50464697699 success, artifact 17300292218. [af29459](https://github.com/gs-applabs/gs-applabs/commit/af2945938165d9b4c651a9ca0cd2e0443c3dc924): native WPF isolated optional setup intro candidate from 0d618813f7d503ac78a9973e4bcf23dec89320f7; exact assets/hash admission, audio controls, four locales, reduced motion and skip. Detached importer and exact replay Windows build/tests added; no application branch changes or production approval. Remaining first-run preferences, splash, native playback and logo acceptance explicitly open.
+
+### 2026-12-19 — R7 PASS 15
+- Kombos exact R7 candidate workflow 50465104670 PASS, artifact 17299948784, native build 0 errors/warnings and 213/213 tests. ENFIA Pro parallel main 7c962685 exact R7 media blobs and both CI success; no duplicate changes. Chronikologio [57891f2](https://github.com/gs-applabs/san-shmera/commit/57891f223f301cc2b90b6679467ad13672df69e0) on existing PR: isolated intro audio controls and WPF smoke, new CI required. Regenerate R7 candidate at this base; no production activation or criterion credit.
