@@ -15,5 +15,5 @@ self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const key
 self.addEventListener('fetch',event=>{
  const req=event.request,u=new URL(req.url);
  if(req.method!=='GET'||req.mode!=='navigate'||u.origin!==scope.origin||!u.pathname.startsWith(scope.pathname)||!routes.has(u.pathname.slice(scope.pathname.length)))return;
- event.respondWith((async()=>{try{return await fetch(req)}catch{const saved=await caches.match(guide,{cacheName:version});return saved||new Response('Offline documentation unavailable. Reconnect and enable the offline guide.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}})());
+ event.respondWith((async()=>{try{return await fetch(req,{cache:'no-store'})}catch{const saved=await caches.match(guide,{cacheName:version});return saved||new Response('Offline documentation unavailable. Reconnect and enable the offline guide.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}})}})());
 });
