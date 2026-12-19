@@ -59,9 +59,15 @@
       },
       "candidateAdapter": {
         "nextRun": 50500217580,
-        "nextBase": "92e737d18598204ad776e24c9a534b946f122283",
+        "nextBase": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
         "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
-        "nextVerification": "in_progress"
+        "nextVerification": "in_progress",
+        "base": "92e737d18598204ad776e24c9a534b946f122283",
+        "run": 50500217580,
+        "artifact": 17314921235,
+        "status": "patch verification only",
+        "repairCi": 50499940495,
+        "repairResult": "blocked before setup"
       }
     },
     {
@@ -173,7 +179,7 @@
       },
       "candidateAdapter": {
         "status": "workflow-pass",
-        "base": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+        "base": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
         "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "mode": "detached-active-player-candidate",
         "targetRefChanged": false,
@@ -184,12 +190,12 @@
             "conclusion": null
           }
         ],
-        "run": 50497876100,
-        "artifact": 17313692876,
+        "run": 50500217580,
+        "artifact": 17314921235,
         "tests": 230,
         "failures": 0,
         "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
-        "nextVerification": "in_progress",
+        "nextVerification": "success",
         "nextRun": 50500217580,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
         "nextBase": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
@@ -201,12 +207,12 @@
         ],
         "appCiResult": "success",
         "visualReview": "virtual render metadata/layout checks PASS; physical/branding/playback not established",
-        "visualArtifact": 17313577296,
+        "visualArtifact": 17314716661,
         "visualImages": 16,
-        "installerResult": "success: first actual same-version repair",
-        "installerEvidence": 17313408046,
+        "installerResult": "success: repeat and negative repair",
+        "installerEvidence": 17314652057,
         "repairMode": "source implemented; exact repair test pending",
-        "installerChecks": 43
+        "installerChecks": 57
       }
     },
     {
@@ -228,12 +234,12 @@
       },
       "candidateAdapter": {
         "status": "native candidate job success",
-        "base": "81756785874e304e197ade8fc320a47d22bce0eb",
-        "run": 50497876100,
-        "artifact": 17313692876,
+        "base": "912408ea22ae3b3267a0c5100b9d3525e430911c",
+        "run": 50500217580,
+        "artifact": 17314921235,
         "targetRefChanged": false,
         "nextBase": "912408ea22ae3b3267a0c5100b9d3525e430911c",
-        "nextVerification": "in_progress",
+        "nextVerification": "success",
         "previousAppCi": [
           50466906809,
           50466906820
@@ -241,19 +247,17 @@
         "previousAppCiResult": "success",
         "appCi": [
           {
-            "id": 50481341443,
-            "conclusion": "success"
-          },
-          {
-            "id": 50481341462,
-            "conclusion": "success"
+            "id": 50499739836,
+            "conclusion": "success",
+            "event": "pull_request"
           }
         ],
         "appCiResult": "success",
         "visualReview": "16 startup captures validated, full source WPF workflow success",
         "nextRun": 50500217580,
-        "visualArtifact": 17307861526,
-        "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa"
+        "visualArtifact": 17315340279,
+        "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
+        "installerEvidence": 17314424083
       }
     },
     {

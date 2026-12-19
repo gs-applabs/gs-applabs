@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "authority": "Owner explicit all-application repair installation requirement",
   "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-  "state": "three application source implementations; Kombos first exact repair lifecycle passed; remaining product rollout and full commercial maintenance gates pending",
+  "state": "five application source implementations; two exact scoped repair lifecycle successes; GearWin blocked by desktop tests; reader installer CI pending",
   "requirements": [
     {
       "id": "REPAIR-01",
@@ -42,36 +42,42 @@
       "branch": "master",
       "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
       "installer": "installer/Kombos.iss",
-      "status": "repair E2E PASS on prior exact pilot; repeat and negative cases added, current CI pending",
+      "status": "exact candidate repair lifecycle PASS, repeat and negative version/absence gates passed; maintenance entry and rollback pending",
       "existing": "same-version lifecycle repair fixture existed; now explicit repair mode, no migration/autostart/intro on repair",
       "evidence": {
-        "source": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
-        "run": 50497876100,
-        "artifact": 17313408046,
-        "checksPassed": 43,
+        "source": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+        "run": 50500217580,
+        "artifact": 17314652057,
+        "checksPassed": 57,
         "checksFailed": 0,
-        "tests": 230,
-        "scope": "detached exact R7 candidate: fresh install, repair corrupted executable/missing shared DLL and R7 poster, launch/uninstall, preserve private fixture, settings and startup"
+        "scope": "detached exact R7 candidate; fresh, repair, repeat, version mismatch refusal, absent refusal, launch, uninstall, settings and private fixture retained"
       },
       "pending": {
-        "appCi": 50500148867,
-        "centralCi": 50500217580,
-        "scope": "repeat repair; mismatched registered version and absent-install refusal"
+        "scope": "trusted maintenance cache/ARP/in-app entry, interruption/cancellation/locked-file recovery, physical playback"
       }
     },
     {
       "app": "GearWin",
       "repo": "GearWin",
       "branch": "master",
-      "head": "92e737d18598204ad776e24c9a534b946f122283",
+      "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
       "installer": "installer/OptimizerWpf.iss",
-      "status": "explicit repair mode implementation and reusable installer lifecycle CI pending",
+      "status": "repair source implemented; full lifecycle blocked by desktop tests before installer build",
       "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
       "pending": {
-        "installerCi": 50499940495,
-        "centralCi": 50500217580
+        "source": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+        "introRegressionRun": 50532598987,
+        "introRegressionResult": "success",
+        "scope": "updated static repair regression; full desktop/migration failures need reconciliation before installer acceptance; do not disable gates"
       },
-      "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests"
+      "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
+      "evidence": {
+        "source": "92e737d18598204ad776e24c9a534b946f122283",
+        "run": 50499940495,
+        "job": 155820826158,
+        "failedTests": 12,
+        "scope": "11 other failures plus outdated static count assertion introduced by repair; no actual repair E2E"
+      }
     },
     {
       "app": "OPSIS Spectrum",
@@ -120,32 +126,47 @@
         "installer/ChronikologioHistoricalReview.iss",
         "installer/ChronikologioLimitedReview.iss"
       ],
-      "status": "Heritage Preview repair implementation and tests; PR42 CI pending",
+      "status": "Heritage Preview repair and repeat/absence installer workflow PASS; other identities pending",
       "existing": "existing InitializeSetup; preserve restricted content scope and private calendar/GEDCOM data; never interchange preview and release",
       "pending": {
-        "windows": 50499736489,
-        "wpf": 50499739836,
-        "centralCi": 50500217580
+        "scope": "production/review installer identities, exact R7 installed playback, maintenance entry, rights and recovery"
       },
-      "scope": "preview identity only; production and other review identities not changed"
+      "scope": "preview identity only; production and other review identities not changed",
+      "evidence": {
+        "source": "912408ea22ae3b3267a0c5100b9d3525e430911c",
+        "run": 50499739836,
+        "job": 155820200855,
+        "artifact": 17314424083,
+        "previewInstaller": 17315415048,
+        "scope": "PR42 existing installed lifecycle; exact payload repair, repeat, private calendar/setting retention, absent refusal and ten-minute resource gate"
+      }
     },
     {
       "app": "HELLENIKA",
       "repo": "HELLENIKA",
       "branch": "main",
-      "head": "6eb12bae50e8ae2274795316c07b1199b465739f",
+      "head": "4e3c71cfe89daac6c807eb13c047d6f92eed3c15",
       "installer": "installer/HELLENIKA.iss",
-      "status": "audit existing owner and active reader candidate",
-      "existing": "per-user scope, existing PrepareToInstall; full tree truncated, direct installer file verified"
+      "status": "existing embedded/external/wrapped installer repair source and negative/repeat fixtures added; CI pending",
+      "existing": "per-user scope, existing PrepareToInstall; full tree truncated, direct installer file verified",
+      "pending": {
+        "run": 50532850107,
+        "wpf": 50532850112,
+        "scope": "fixture CI; preserve production external SHA admission, bind immutable corpus/package identity and test private profile; reconcile reader branch"
+      }
     },
     {
       "app": "Παγκόσμια Λογοτεχνία",
       "repo": "Pagkosmia-Logotechnia-App",
       "branch": "main",
-      "head": "44e07b7dd0c8ccbce3e560703f6614d1120d43d9",
+      "head": "0668246b09c18c610c3bfd2630d2643a7178b581",
       "installer": "installer/PGK.iss",
-      "status": "audit existing owner and active reader candidate",
-      "existing": "per-user preview and install QA identities; older Pagkosmia-Logotechnia repo also has installer, do not duplicate"
+      "status": "per-user edition repair source and repeat exact payload QA added; CI pending",
+      "existing": "per-user preview and install QA identities; older Pagkosmia-Logotechnia repo also has installer, do not duplicate",
+      "pending": {
+        "run": 50532675348,
+        "scope": "reader fixture CI; private profile retention and negative E2E remain open; reconcile active reader/MP4 branches"
+      }
     },
     {
       "app": "EnterSoftOne / SoftOne Scheduled Importer",
@@ -162,61 +183,91 @@
     "ci": 50497720717,
     "ciResult": "success (normal build/tests and syntax; not installer repair)",
     "centralSource": "d95bd674cbfa56a6abc4b4dadbb357e14eec2407",
-    "repairRun": 50497876100,
+    "repairRun": 50500217580,
     "repairResult": "success",
-    "artifact": 17313408046,
-    "checksPassed": 43,
+    "artifact": 17314652057,
+    "checksPassed": 57,
     "checksFailed": 0,
     "nativeTests": 230,
     "nextSource": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
     "nextRun": 50500217580,
-    "nextStatus": "in_progress"
+    "nextStatus": "in_progress",
+    "source": "46963a831ffd04c1f75cd1e162a65179d3bbac63"
   },
   "productionRelease": false,
   "certificationCreditAdded": 0,
   "latestPass": {
-    "pass": "ULTRA GIGA 27",
+    "pass": "ULTRA GIGA 28",
     "date": "2026-12-19",
     "apps": [
       {
         "repo": "Kombos",
         "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
-        "status": "repair E2E PASS on prior exact pilot; repeat and negative cases added, current CI pending",
+        "status": "exact candidate repair lifecycle PASS, repeat and negative version/absence gates passed; maintenance entry and rollback pending",
         "evidence": {
-          "source": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
-          "run": 50497876100,
-          "artifact": 17313408046,
-          "checksPassed": 43,
+          "source": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+          "run": 50500217580,
+          "artifact": 17314652057,
+          "checksPassed": 57,
           "checksFailed": 0,
-          "tests": 230,
-          "scope": "detached exact R7 candidate: fresh install, repair corrupted executable/missing shared DLL and R7 poster, launch/uninstall, preserve private fixture, settings and startup"
+          "scope": "detached exact R7 candidate; fresh, repair, repeat, version mismatch refusal, absent refusal, launch, uninstall, settings and private fixture retained"
         },
         "pending": {
-          "appCi": 50500148867,
-          "centralCi": 50500217580,
-          "scope": "repeat repair; mismatched registered version and absent-install refusal"
+          "scope": "trusted maintenance cache/ARP/in-app entry, interruption/cancellation/locked-file recovery, physical playback"
         }
       },
       {
         "repo": "san-shmera",
         "head": "912408ea22ae3b3267a0c5100b9d3525e430911c",
-        "status": "Heritage Preview repair implementation and tests; PR42 CI pending",
-        "pending": {
-          "windows": 50499736489,
-          "wpf": 50499739836,
-          "centralCi": 50500217580
+        "status": "Heritage Preview repair and repeat/absence installer workflow PASS; other identities pending",
+        "evidence": {
+          "source": "912408ea22ae3b3267a0c5100b9d3525e430911c",
+          "run": 50499739836,
+          "job": 155820200855,
+          "artifact": 17314424083,
+          "previewInstaller": 17315415048,
+          "scope": "PR42 existing installed lifecycle; exact payload repair, repeat, private calendar/setting retention, absent refusal and ten-minute resource gate"
         },
-        "scope": "preview identity only; production and other review identities not changed"
+        "pending": {
+          "scope": "production/review installer identities, exact R7 installed playback, maintenance entry, rights and recovery"
+        }
       },
       {
         "repo": "GearWin",
-        "head": "92e737d18598204ad776e24c9a534b946f122283",
-        "status": "explicit repair mode implementation and reusable installer lifecycle CI pending",
-        "pending": {
-          "installerCi": 50499940495,
-          "centralCi": 50500217580
+        "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+        "status": "repair source implemented; full lifecycle blocked by desktop tests before installer build",
+        "evidence": {
+          "source": "92e737d18598204ad776e24c9a534b946f122283",
+          "run": 50499940495,
+          "job": 155820826158,
+          "failedTests": 12,
+          "scope": "11 other failures plus outdated static count assertion introduced by repair; no actual repair E2E"
         },
-        "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests"
+        "pending": {
+          "source": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+          "introRegressionRun": 50532598987,
+          "introRegressionResult": "success",
+          "scope": "updated static repair regression; full desktop/migration failures need reconciliation before installer acceptance; do not disable gates"
+        }
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "head": "0668246b09c18c610c3bfd2630d2643a7178b581",
+        "status": "per-user edition repair source and repeat exact payload QA added; CI pending",
+        "pending": {
+          "run": 50532675348,
+          "scope": "reader fixture CI; private profile retention and negative E2E remain open; reconcile active reader/MP4 branches"
+        }
+      },
+      {
+        "repo": "HELLENIKA",
+        "head": "4e3c71cfe89daac6c807eb13c047d6f92eed3c15",
+        "status": "existing embedded/external/wrapped installer repair source and negative/repeat fixtures added; CI pending",
+        "pending": {
+          "run": 50532850107,
+          "wpf": 50532850112,
+          "scope": "fixture CI; preserve production external SHA admission, bind immutable corpus/package identity and test private profile; reconcile reader branch"
+        }
       }
     ],
     "physicalAcceptance": false,

@@ -20,23 +20,20 @@
     }
   ],
   "previousVerifiedR7": {
-    "base": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
-    "run": 50497876100,
-    "artifact": 17313692876,
+    "base": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+    "run": 50500217580,
+    "artifact": 17314921235,
     "tests": 230,
-    "visualArtifact": 17313577296,
-    "installerEvidence": 17313408046,
-    "installerChecks": 43,
-    "installerResult": "success: first repair lifecycle"
+    "visualArtifact": 17314716661,
+    "installerEvidence": 17314652057,
+    "installerChecks": 57,
+    "installerResult": "success: repeat/version mismatch/absence gates"
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
   "productionRelease": false,
   "pendingVisualReview": {
-    "run": 50500217580,
-    "source": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
-    "status": "in_progress",
-    "scope": "repeat and negative repair cases on exact current base",
+    "scope": "physical/branding and native playback remain pending",
     "physicalAcceptance": false
   },
   "previousCandidate": {

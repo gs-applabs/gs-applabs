@@ -2,12 +2,9 @@
   "candidate": "912408ea22ae3b3267a0c5100b9d3525e430911c",
   "applicationCi": [
     {
-      "id": 50499736489,
-      "status": "in_progress"
-    },
-    {
       "id": 50499739836,
-      "status": "in_progress",
+      "status": "completed",
+      "conclusion": "success",
       "event": "pull_request"
     }
   ],
@@ -41,9 +38,9 @@
     }
   ],
   "previousVerifiedR7": {
-    "base": "81756785874e304e197ade8fc320a47d22bce0eb",
-    "run": 50497876100,
-    "artifact": 17313692876,
+    "base": "912408ea22ae3b3267a0c5100b9d3525e430911c",
+    "run": 50500217580,
+    "artifact": 17314921235,
     "scope": "native candidate success"
   },
   "nativePlaybackVerified": false,
@@ -72,18 +69,18 @@
     "physicalAcceptance": false
   },
   "pendingExactR7Native": {
-    "source": "771dee82e5b01bf9b7e4c32d59dc31e3bb4216aa",
     "run": 50500217580,
-    "status": "in_progress"
+    "status": "success"
   },
   "currentPreviewInstaller": {
-    "run": 50481341462,
-    "artifact": 17308050588,
+    "run": 50499739836,
+    "artifact": 17315415048,
     "scope": "source preview installer, not active R7"
   },
   "pendingRepair": {
     "scope": "Heritage Preview only",
     "run": 50499739836,
-    "status": "in_progress"
+    "status": "success",
+    "artifact": 17314424083
   }
 }
