@@ -16,8 +16,8 @@ const meta=el('div',r.name,'eyebrow'),h=el('h2'),link=el('a',r.f[1+i]);link.href
 a.append(meta,h,el('span',labels[r.stage][i],'stage'),el('p',r.f[3+i],'fine'));return a}));
 if(!matches.length)results.append(el('p',i?'Δεν βρέθηκαν λειτουργίες.':'No matching features.'));
 }
-function locale(){const i=root.lang==='el'?1:0;const p=product.value||'all',s=stage.value||'all';options(product,[['all',i?'Όλες οι εφαρμογές':'All products'],...apps.map(([slug,a])=>[slug,a.name])],p);options(stage,Object.entries(labels).map(([v,t])=>[v,t[i]]),s);query.placeholder=i?'π.χ. ημερολόγιο, αναγνώστης':'e.g. calendar, reader';render()}
-const params=new URLSearchParams(location.search);locale();if(params.has('q'))query.value=params.get('q').slice(0,200);if(apps.some(([slug])=>slug===params.get('product')))product.value=params.get('product');if(Object.hasOwn(labels,params.get('stage')))stage.value=params.get('stage');render();
+function locale(renderNow=true){const i=root.lang==='el'?1:0;const p=product.value||'all',s=stage.value||'all';options(product,[['all',i?'Όλες οι εφαρμογές':'All products'],...apps.map(([slug,a])=>[slug,a.name])],p);options(stage,Object.entries(labels).map(([v,t])=>[v,t[i]]),s);query.placeholder=i?'π.χ. ημερολόγιο, αναγνώστης':'e.g. calendar, reader';if(renderNow)render()}
+const params=new URLSearchParams(location.search);locale(false);if(params.has('q'))query.value=params.get('q').slice(0,200);if(apps.some(([slug])=>slug===params.get('product')))product.value=params.get('product');if(Object.hasOwn(labels,params.get('stage')))stage.value=params.get('stage');render();
 query.addEventListener('input',render);product.addEventListener('change',render);stage.addEventListener('change',render);q('#feature-reset').addEventListener('click',()=>{query.value='';product.value=stage.value='all';render();query.focus()});
 new MutationObserver(locale).observe(root,{attributes:true,attributeFilter:['lang']});
 
