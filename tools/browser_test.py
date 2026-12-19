@@ -96,6 +96,9 @@ with sync_playwright() as p:
         page.goto(base+"features/",wait_until="domcontentloaded")
         assert page.locator("#feature-results").get_attribute("data-prebuilt")=="true"
         assert page.locator(".site-breadcrumb").count()==1
+        assert page.locator("#gs-mobile-nav").count()==1
+        assert page.locator(".site-product-menu").count()==1
+        assert page.locator("[data-static-features][aria-current=page]").count()==1
         assert page.locator(".explorer-result").count()==109
         page.locator("#gs-app-comparison summary").click()
         page.locator("#gs-compare-left").select_option("media")
