@@ -166,8 +166,8 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "workflow-and-native-build-pass",
-        "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+        "status": "native-build-and-render-pass; overall workflow failed before setup",
+        "base": "fc72613cb1f8558700909b09be72aec0138dfe55",
         "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "mode": "detached-active-player-candidate",
         "targetRefChanged": false,
@@ -178,25 +178,26 @@
             "conclusion": null
           }
         ],
-        "run": 50481547832,
-        "artifact": 17306963923,
+        "run": 50482045115,
+        "artifact": 17307014782,
         "tests": 230,
         "failures": 0,
-        "nextSource": "708346986709bb34ffd34bc09497909fe2ad7d89",
+        "nextSource": "11103647f468524b59b439cee7f2cfa0d8f4e89e",
         "nextVerification": "in_progress",
-        "nextRun": 50482045115,
+        "nextRun": 50495705715,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-        "nextBase": "fc72613cb1f8558700909b09be72aec0138dfe55",
+        "nextBase": "5080ead216a6d257a8e8d927677a27b745bff20f",
         "appCi": [
           {
-            "id": 50481972361,
-            "conclusion": "success"
+            "id": 50495679740,
+            "status": "in_progress"
           }
         ],
         "appCiResult": "success",
         "visualReview": "virtual render metadata/layout checks PASS; physical/branding/playback not established",
-        "visualArtifact": 17306649432,
-        "visualImages": 16
+        "visualArtifact": 17307661572,
+        "visualImages": 16,
+        "installerResult": "failed PowerShell syntax preflight; setup not built"
       }
     },
     {
@@ -217,10 +218,10 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "workflow-pass",
+        "status": "exact candidate native build and real-library smoke pass (job 155766225923); overall workflow failed in Kombos installer",
         "base": "81756785874e304e197ade8fc320a47d22bce0eb",
-        "run": 50481547832,
-        "artifact": 17306963923,
+        "run": 50482045115,
+        "artifact": 17307014782,
         "targetRefChanged": false,
         "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
         "nextVerification": "in_progress",
@@ -236,13 +237,13 @@
           },
           {
             "id": 50481341462,
-            "status": "in_progress",
-            "visualSmoke": "success"
+            "conclusion": "success"
           }
         ],
         "appCiResult": "success",
-        "visualReview": "16 required startup WPF render checks PASS in real-library smoke step 155763864272; artifact upload pending",
-        "nextRun": 50482045115
+        "visualReview": "16 startup captures validated, full source WPF workflow success",
+        "nextRun": 50495705715,
+        "visualArtifact": 17307861526
       }
     },
     {

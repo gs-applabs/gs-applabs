@@ -8,9 +8,8 @@
     },
     {
       "id": 50481341462,
-      "status": "in_progress",
-      "visualSmoke": "success",
-      "job": 155763864272
+      "status": "completed",
+      "conclusion": "success"
     }
   ],
   "additionalEvidence": [
@@ -43,9 +42,11 @@
     }
   ],
   "previousVerifiedR7": {
-    "run": 50481547832,
-    "artifact": 17306963923,
-    "base": "81756785874e304e197ade8fc320a47d22bce0eb"
+    "run": 50482045115,
+    "artifact": 17307014782,
+    "base": "81756785874e304e197ade8fc320a47d22bce0eb",
+    "job": 155766225923,
+    "scope": "exact candidate native build and real-library smoke"
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
@@ -69,12 +70,17 @@
   "pendingVisualReview": {
     "expectedImages": 16,
     "smokeValidation": "success",
-    "artifactUpload": "pending",
+    "artifact": 17307861526,
     "physicalAcceptance": false
   },
   "pendingExactR7Native": {
-    "source": "708346986709bb34ffd34bc09497909fe2ad7d89",
-    "run": 50482045115,
+    "source": "11103647f468524b59b439cee7f2cfa0d8f4e89e",
+    "run": 50495705715,
     "status": "in_progress"
+  },
+  "currentPreviewInstaller": {
+    "run": 50481341462,
+    "artifact": 17308050588,
+    "scope": "source preview installer, not active R7"
   }
 }

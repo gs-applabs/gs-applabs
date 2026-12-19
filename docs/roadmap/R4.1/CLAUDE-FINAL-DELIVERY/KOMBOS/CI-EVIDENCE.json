@@ -1,10 +1,9 @@
 {
-  "candidate": "fc72613cb1f8558700909b09be72aec0138dfe55",
+  "candidate": "5080ead216a6d257a8e8d927677a27b745bff20f",
   "applicationCi": [
     {
-      "id": 50481972361,
-      "status": "completed",
-      "conclusion": "success"
+      "id": 50495679740,
+      "status": "in_progress"
     }
   ],
   "additionalEvidence": [
@@ -21,31 +20,31 @@
     }
   ],
   "previousVerifiedR7": {
-    "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
-    "run": 50481547832,
-    "artifact": 17306963923,
+    "base": "fc72613cb1f8558700909b09be72aec0138dfe55",
+    "run": 50482045115,
+    "artifact": 17307014782,
     "tests": 230,
-    "visualArtifact": 17306649432,
-    "visualImages": 16
+    "visualArtifact": 17307661572,
+    "visualImages": 16,
+    "installerResult": "failed before setup build"
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
   "productionRelease": false,
   "pendingVisualReview": {
-    "run": 50482045115,
-    "source": "708346986709bb34ffd34bc09497909fe2ad7d89",
+    "run": 50495705715,
+    "source": "11103647f468524b59b439cee7f2cfa0d8f4e89e",
     "status": "in_progress",
-    "scope": "new exact base and installer gate",
+    "scope": "corrected exact base and installer gate",
     "physicalAcceptance": false
   },
   "previousCandidate": {
-    "candidate": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+    "candidate": "fc72613cb1f8558700909b09be72aec0138dfe55",
     "applicationCi": [
       {
-        "id": 50479616824,
+        "id": 50481972361,
         "status": "completed",
-        "conclusion": "success",
-        "name": "Windows build and tests"
+        "conclusion": "success"
       }
     ]
   }

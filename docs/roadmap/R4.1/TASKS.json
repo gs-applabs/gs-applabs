@@ -18337,6 +18337,17 @@
             "visualSmoke": "success",
             "job": 155763864272
           }
+        ],
+        "finalCi": [
+          {
+            "id": 50481341443,
+            "conclusion": "success"
+          },
+          {
+            "id": 50481341462,
+            "conclusion": "success",
+            "artifact": 17307861526
+          }
         ]
       }
     ],
@@ -18492,6 +18503,19 @@
           }
         ],
         "fullSourceClosure": false
+      },
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "head": "5080ead216a6d257a8e8d927677a27b745bff20f",
+        "scope": "Restore lifecycle script from exact prior source, apply literal paired digest checks without substitution corruption; add PowerShell syntax preflight to normal Windows CI",
+        "ci": [
+          {
+            "id": 50495679740,
+            "status": "in_progress"
+          }
+        ],
+        "fullSourceClosure": false
       }
     ],
     "handoffs": [
@@ -18517,7 +18541,7 @@
     "preparationPacks": [
       {
         "repo": "Kombos",
-        "candidate": "fc72613cb1f8558700909b09be72aec0138dfe55",
+        "candidate": "5080ead216a6d257a8e8d927677a27b745bff20f",
         "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/KOMBOS",
         "status": "preparation-only",
         "fullSourceClosure": false,
@@ -18601,9 +18625,9 @@
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
-      "run": 50481547832,
-      "artifact": 17306963923,
-      "result": "success",
+      "run": 50482045115,
+      "artifact": 17307014782,
+      "result": "native candidate job success",
       "base": "81756785874e304e197ade8fc320a47d22bce0eb",
       "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
       "nextVerification": "in_progress",
@@ -18613,16 +18637,17 @@
       ],
       "previousAppCiResult": "success",
       "appCi": [
-        50468734564,
-        50468734613
+        50481341443,
+        50481341462
       ],
       "visualSmoke": "success",
       "visualImagesExpectedAndValidated": 16,
-      "visualArtifact": "pending",
-      "nextRun": 50482045115
+      "visualArtifact": 17307861526,
+      "nextRun": 50495705715,
+      "installerArtifact": 17308050588
     },
     "kombos": {
-      "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+      "base": "fc72613cb1f8558700909b09be72aec0138dfe55",
       "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "runs": [
         {
@@ -18632,14 +18657,14 @@
         }
       ],
       "status": "success; native build/test, not physical playback",
-      "run": 50481547832,
-      "artifact": 17306963923,
+      "run": 50482045115,
+      "artifact": 17307014782,
       "tests": 230,
-      "nextSource": "708346986709bb34ffd34bc09497909fe2ad7d89",
-      "nextRun": 50482045115,
+      "nextSource": "11103647f468524b59b439cee7f2cfa0d8f4e89e",
+      "nextRun": 50495705715,
       "nextStatus": "in_progress",
       "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-      "nextBase": "fc72613cb1f8558700909b09be72aec0138dfe55",
+      "nextBase": "5080ead216a6d257a8e8d927677a27b745bff20f",
       "sourceCi": [
         {
           "id": 50479616824,
@@ -18648,8 +18673,8 @@
           "name": "Windows build and tests"
         }
       ],
-      "result": "success",
-      "visualArtifact": 17306649432,
+      "result": "native pass; installer syntax preflight failure; overall failure",
+      "visualArtifact": 17307661572,
       "visualImages": 16
     },
     "release": false,
