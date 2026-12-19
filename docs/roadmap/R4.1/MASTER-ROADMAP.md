@@ -88,6 +88,8 @@ Cinematic distinct 55/75 implemented-or-observed milestones (73.33%); R135–R14
 
 ### ENFIA Pro
 
+- 2026-12-19: released [v3.2.0](https://github.com/gs-applabs/EnfiaPro/releases/tag/v3.2.0) at 7c96268 on explicit user request. Fixes misread Greek number input (85,5 → 855, 12.000 → 12) present in 3.1.0; 1018/1018 tests, CI green, Windows Sandbox install/upgrade/uninstall passed. No gate percentages changed.
+
 - Source reconciliation: B3 full <=2022 E9 column layout (needs official forms); B6 administrative/commerciality mapping (needs authoritative data); B8 value linkage beyond existing KAEK geometry only with lawful source; D4 human-reviewed draft rules completion; D5 manifest server absent, deployment decision required; A8 category D and historical amendments only with primary law. No invented law or duplicate calculator.
 - Final gates: Legal acceptance, actual assessments, current WPF and installer; pre-1979 source gap blocked.
 

@@ -17519,5 +17519,20 @@
       "sharedLineupApproved": false,
       "owner": "parallel Claude lane; no duplicate edits"
     }
+  },
+  "enfiaRelease320": {
+    "date": "2026-12-19",
+    "sha": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+    "release": "https://github.com/gs-applabs/EnfiaPro/releases/tag/v3.2.0",
+    "installerSha256": "374d6b9dd0634cc29d43650e9c2380fa6cbd117ff1d7cb696675b18c2a6d4ffa",
+    "ci": [
+      50465616396,
+      50465616340
+    ],
+    "tests": "1018/1018",
+    "authorization": "explicit user request in the EnfiaPro session",
+    "fix": "Greek number input was misread since at least 3.1.0 (85,5 became 855; 12.000 became 12)",
+    "windowsSandbox": "install 3.1.0, upgrade to 3.2.0 with user data kept, start, idle, uninstall: passed; intro playback not verified there",
+    "notCertified": "legal accuracy, code signing, 100-200% scaling, high contrast, power loss"
   }
 }
