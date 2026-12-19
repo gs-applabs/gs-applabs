@@ -42,3 +42,7 @@
 
 /* Home experience coverage: label actual captures and explanatory diagrams separately. */
 .home-evidence,.spot-evidence{display:block;color:var(--muted);font-size:.77rem;line-height:1.45;overflow-wrap:anywhere}.home-evidence{margin:.5rem 0 .75rem}.spot-evidence{padding:0 10px 10px}.home-feature[data-home-kind=diagram] .home-feature-media{background:var(--bg)}.home-feature[data-home-kind=diagram] .home-feature-media img{object-fit:contain}.spot-dots{flex:1;min-width:0}.spot-dots button{flex:0 0 44px}@media(max-width:760px){.spot-dots{order:4;flex-basis:100%}.spot-dots button{flex:1 0 44px}.home-feature-copy .home-evidence{margin-top:.7rem}}
+
+/* Defer layout/paint of below-fold catalogue content without removing it from search or the DOM. */
+@supports(content-visibility:auto){.explorer-result{content-visibility:auto;contain-intrinsic-size:auto 205px}.home-feature{content-visibility:auto;contain-intrinsic-size:auto 290px}.appcard{content-visibility:auto;contain-intrinsic-size:auto 780px}}
+@media print{.explorer-result,.home-feature,.appcard{content-visibility:visible!important;contain-intrinsic-size:none!important}}
