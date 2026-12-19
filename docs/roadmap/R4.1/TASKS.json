@@ -1360,6 +1360,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Compact Spectrum toolbar and taskbar role geometry where existing role renderer is used."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SPECTRUM-GIGA-44",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "c300b90430badf7a2a4aa9b74d4e8907438481bc",
+          "commits": [
+            "65ee4d05ca6acad04f808e7c0fa1fc84cf3eacd5",
+            "d2ad01e4a6c609db9e56f538270a5aac01677ba4",
+            "c300b90430badf7a2a4aa9b74d4e8907438481bc"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c300b90430badf7a2a4aa9b74d4e8907438481bc/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Distinct Spectrum taskbar status glyphs driven by existing snapshots, no new polling; historical taskbar VM PASS 50498527245, not full Spectrum physical acceptance."
         }
       ]
     },
@@ -1606,6 +1622,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Compact Start quick access geometry."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SPECTRUM-GIGA-44",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "c300b90430badf7a2a4aa9b74d4e8907438481bc",
+          "commits": [
+            "65ee4d05ca6acad04f808e7c0fa1fc84cf3eacd5",
+            "d2ad01e4a6c609db9e56f538270a5aac01677ba4",
+            "c300b90430badf7a2a4aa9b74d4e8907438481bc"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c300b90430badf7a2a4aa9b74d4e8907438481bc/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Adaptive Start rail bound and DPI button size; canonical artwork retained."
         }
       ]
     },
@@ -1780,6 +1812,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
           "scope": "Windows 11 dedicated companion command bar with nine functional actions, existing guarded file commands, sort/view/more menus and accessibility labels; 8/10 native-control Ribbon subset retained."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SPECTRUM-GIGA-44",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "c300b90430badf7a2a4aa9b74d4e8907438481bc",
+          "commits": [
+            "65ee4d05ca6acad04f808e7c0fa1fc84cf3eacd5",
+            "d2ad01e4a6c609db9e56f538270a5aac01677ba4",
+            "c300b90430badf7a2a4aa9b74d4e8907438481bc"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c300b90430badf7a2a4aa9b74d4e8907438481bc/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Spectrum address/commands/tabs, labeled commands using existing guarded browser actions, bounded history and local breadcrumb support."
         }
       ]
     },
@@ -4623,6 +4671,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
           "scope": "Nine original command glyphs and 8/10 ribbon bottom group captions, separators, independent period-inspired tab palettes. Two headless evidence sheets added; physical fidelity open."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SPECTRUM-GIGA-44",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "c300b90430badf7a2a4aa9b74d4e8907438481bc",
+          "commits": [
+            "65ee4d05ca6acad04f808e7c0fa1fc84cf3eacd5",
+            "d2ad01e4a6c609db9e56f538270a5aac01677ba4",
+            "c300b90430badf7a2a4aa9b74d4e8907438481bc"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c300b90430badf7a2a4aa9b74d4e8907438481bc/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Original Spectrum command/status vocabulary with six planned light/dark DPI evidence sheets; strict historical schema 3 for two new PASS43 sheets."
         }
       ]
     },
@@ -5054,6 +5118,22 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/6d1908d6020b0e0e0d2f8c23bbd625ecc3d4698a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
           "scope": "Actual independent Win11 command bar and Win8/10 Ribbon treatment; profile selector/cancel retained, no fictitious native Share or Libraries."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SPECTRUM-GIGA-44",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "c300b90430badf7a2a4aa9b74d4e8907438481bc",
+          "commits": [
+            "65ee4d05ca6acad04f808e7c0fa1fc84cf3eacd5",
+            "d2ad01e4a6c609db9e56f538270a5aac01677ba4",
+            "c300b90430badf7a2a4aa9b74d4e8907438481bc"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c300b90430badf7a2a4aa9b74d4e8907438481bc/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Independent Spectrum command style and layout, original palette and accessible labels; current CI pending."
         }
       ]
     },
