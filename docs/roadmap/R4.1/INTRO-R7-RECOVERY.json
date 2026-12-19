@@ -167,7 +167,7 @@
       },
       "candidateAdapter": {
         "status": "workflow-and-native-build-pass",
-        "base": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
+        "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
         "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "mode": "detached-active-player-candidate",
         "targetRefChanged": false,
@@ -178,13 +178,13 @@
             "conclusion": null
           }
         ],
-        "run": 50472674088,
-        "artifact": 17303901198,
-        "tests": 226,
+        "run": 50479826414,
+        "artifact": 17306886078,
+        "tests": 229,
         "failures": 0,
-        "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
-        "nextVerification": "pending",
-        "nextRun": 50467537259,
+        "nextSource": "4480c1499f6454a049cc0e4433cd2c0d9b5a686f",
+        "nextVerification": "in_progress",
+        "nextRun": 50481547832,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
         "nextBase": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
         "appCi": [
@@ -195,7 +195,8 @@
             "name": "Windows build and tests"
           }
         ],
-        "appCiResult": "success"
+        "appCiResult": "success",
+        "visualReview": "16 renders of actual verified poster/control tree, four locales, 96/192 DPI, no playback"
       }
     },
     {
@@ -218,11 +219,11 @@
       "candidateAdapter": {
         "status": "workflow-pass",
         "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
-        "run": 50472674088,
-        "artifact": 17303901198,
+        "run": 50479826414,
+        "artifact": 17306886078,
         "targetRefChanged": false,
-        "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
-        "nextVerification": "success",
+        "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
+        "nextVerification": "in_progress",
         "previousAppCi": [
           50466906809,
           50466906820
@@ -232,7 +233,8 @@
           50468734564,
           50468734613
         ],
-        "appCiResult": "success"
+        "appCiResult": "success",
+        "visualReview": "16 required actual WPF splash and Appearance renders, EL/EN × heritage light/dark × 96/192 DPI"
       }
     },
     {

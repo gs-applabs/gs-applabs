@@ -1,15 +1,13 @@
 {
-  "candidate": "d7c221117744547f4b395b9f3843f16c37890b8f",
+  "candidate": "81756785874e304e197ade8fc320a47d22bce0eb",
   "applicationCi": [
     {
-      "id": 50468734564,
-      "status": "completed",
-      "conclusion": "success"
+      "id": 50481341443,
+      "status": "in_progress"
     },
     {
-      "id": 50468734613,
-      "status": "completed",
-      "conclusion": "success"
+      "id": 50481341462,
+      "status": "in_progress"
     }
   ],
   "additionalEvidence": [
@@ -42,11 +40,31 @@
     }
   ],
   "previousVerifiedR7": {
-    "run": 50472674088,
-    "artifact": 17303901198,
+    "run": 50479826414,
+    "artifact": 17306886078,
     "base": "d7c221117744547f4b395b9f3843f16c37890b8f"
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
-  "productionRelease": false
+  "productionRelease": false,
+  "previousCandidate": {
+    "candidate": "d7c221117744547f4b395b9f3843f16c37890b8f",
+    "applicationCi": [
+      {
+        "id": 50468734564,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 50468734613,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "scope": "previous verified base; do not transfer exact results"
+  },
+  "pendingVisualReview": {
+    "expectedImages": 16,
+    "physicalAcceptance": false
+  }
 }

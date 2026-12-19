@@ -18237,6 +18237,31 @@
             "conclusion": "success"
           }
         ]
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-23",
+        "date": "2026-12-19",
+        "sourceChanges": [
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "81756785874e304e197ade8fc320a47d22bce0eb",
+            "scope": "16 actual WPF startup render captures + metadata checks"
+          }
+        ],
+        "observedCi": [
+          {
+            "id": 50481341443,
+            "status": "in_progress"
+          },
+          {
+            "id": 50481341462,
+            "status": "in_progress"
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
       }
     ],
     "scopeChanges": [
@@ -18361,6 +18386,23 @@
           }
         ],
         "fullSourceClosure": false
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "feat/r4-calendar-nonvisual",
+        "head": "81756785874e304e197ade8fc320a47d22bce0eb",
+        "scope": "Existing WPF render matrix extended with 16 required startup splash and settings PNGs; accessibility names and dimensions/DPI checked, no media playback",
+        "ci": [
+          {
+            "id": 50481341443,
+            "status": "in_progress"
+          },
+          {
+            "id": 50481341462,
+            "status": "in_progress"
+          }
+        ],
+        "fullSourceClosure": false
       }
     ],
     "handoffs": [
@@ -18394,7 +18436,7 @@
       },
       {
         "repo": "san-shmera",
-        "candidate": "d7c221117744547f4b395b9f3843f16c37890b8f",
+        "candidate": "81756785874e304e197ade8fc320a47d22bce0eb",
         "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/CHRONIKOLOGIO",
         "status": "preparation-only",
         "fullSourceClosure": false,
@@ -18470,12 +18512,12 @@
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
-      "run": 50472674088,
-      "artifact": 17303901198,
+      "run": 50479826414,
+      "artifact": 17306886078,
       "result": "success",
       "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
-      "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
-      "nextVerification": "success",
+      "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
+      "nextVerification": "in_progress",
       "previousAppCi": [
         50466906809,
         50466906820
@@ -18487,7 +18529,7 @@
       ]
     },
     "kombos": {
-      "base": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
+      "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
       "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "runs": [
         {
@@ -18497,12 +18539,12 @@
         }
       ],
       "status": "success; native build/test, not physical playback",
-      "run": 50472674088,
-      "artifact": 17303901198,
-      "tests": 226,
-      "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
-      "nextRun": 50467537259,
-      "nextStatus": "pending",
+      "run": 50479826414,
+      "artifact": 17306886078,
+      "tests": 229,
+      "nextSource": "4480c1499f6454a049cc0e4433cd2c0d9b5a686f",
+      "nextRun": 50481547832,
+      "nextStatus": "in_progress",
       "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
       "nextBase": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
       "sourceCi": [

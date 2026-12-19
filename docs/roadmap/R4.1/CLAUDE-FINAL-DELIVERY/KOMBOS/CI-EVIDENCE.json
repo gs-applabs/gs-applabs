@@ -22,11 +22,19 @@
     }
   ],
   "previousVerifiedR7": {
-    "run": 50472674088,
-    "artifact": 17303901198,
-    "base": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8"
+    "run": 50479826414,
+    "artifact": 17306886078,
+    "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+    "tests": 229
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
-  "productionRelease": false
+  "productionRelease": false,
+  "pendingVisualReview": {
+    "source": "4480c1499f6454a049cc0e4433cd2c0d9b5a686f",
+    "run": 50481547832,
+    "status": "in_progress",
+    "expectedImages": 16,
+    "physicalAcceptance": false
+  }
 }

@@ -1197,3 +1197,6 @@ CI 50466383919 passed: 455 hashed files, seven pinned home previews totaling 318
 
 ### 2026-12-19 — R7 PASS 20 / Kombos gateway
 - R7 50472674088 PASS, 226/226 native candidate tests; artifact 17303901198. Kombos [4da4d77](https://github.com/gs-applabs/Kombos/commit/4da4d77fb68c64c72386c9ea4b18d71a01cd7a31) local route isolation and blank completion handling, three HTTP fixtures; new exact CI pending at readback. Chronikologio pinned preview installer evidence retained. Added two seven-file preparation packs under CLAUDE-FINAL-DELIVERY, not final product delivery. No historical credit or release.
+
+### 2026-12-19 — R7 PASS 21 / startup visual matrix
+- Exact previous R7 CI 50479826414 PASS, Kombos 229/229; artifact 17306886078. Chronikologio [8175678](https://github.com/gs-applabs/san-shmera/commit/81756785874e304e197ade8fc320a47d22bce0eb) adds 16 WPF startup/settings renders. Central [4480c14](https://github.com/gs-applabs/gs-applabs/commit/4480c1499f6454a049cc0e4433cd2c0d9b5a686f) adds 16 Kombos poster/control renders in existing candidate CI. New results pending. Handoff lock updated; no physical visual approval or release.
