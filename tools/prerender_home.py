@@ -35,6 +35,23 @@ def build(root):
                 grid.setAttribute('data-prebuilt','true');
                 return {panels,grid:safeHTML(grid)};
             }""",base)
+            # Pre-render only stable, documented search results and breadcrumb on both routes.
+            explorer_pages={}
+            for route,relative in [('features/','../'),('features.html','')]:
+                page.goto(base+route,wait_until='domcontentloaded')
+                page.wait_for_function("document.querySelectorAll('.explorer-result').length===109")
+                explorer_pages[route]=page.evaluate("""({base,relative})=>{
+                    function copy(node){
+                        const clone=node.cloneNode(true);
+                        for(const a of clone.querySelectorAll('a[href]')){
+                            if(a.href.startsWith(base))a.setAttribute('href',relative+a.href.slice(base.length));
+                        }
+                        return clone.outerHTML;
+                    }
+                    const results=document.querySelector('#feature-results');
+                    results.dataset.prebuilt='true';
+                    return {results:copy(results),breadcrumb:copy(document.querySelector('.site-breadcrumb'))};
+                }""",{'base':base,'relative':relative})
             assert not errors,errors
             context.close();browser.close()
         assert len(result['panels'])==9
@@ -49,6 +66,16 @@ def build(root):
         html=html.replace(marker,result['grid'])
         assert base not in html
         pagefile.write_text(html,encoding='utf-8')
+        for route,content in explorer_pages.items():
+            dest=root/('features/index.html' if route=='features/' else 'features.html')
+            source=dest.read_text(encoding='utf-8')
+            placeholder='<div id="feature-results" class="explorer-results"></div>'
+            assert source.count(placeholder)==1
+            source=source.replace(placeholder,content['results'])
+            source=source.replace('<main id="main"',content['breadcrumb']+'<main id="main"',1)
+            assert base not in source
+            dest.write_text(source,encoding='utf-8')
+        print('PASS: 109 pre-rendered feature results and breadcrumb on both explorer routes')
         print('PASS: pre-rendered nine application download panels and nine Download Center cards from existing validated runtime')
     finally:
         server.shutdown();server.server_close();thread.join(timeout=5)
