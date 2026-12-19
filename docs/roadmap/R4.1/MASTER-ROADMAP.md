@@ -1112,3 +1112,7 @@ Owner confirmed the Glass Spectrum from the OPSIS intro is the canonical website
 ### 2026-12-19 — ENFIA Pro installer intro R7 on main
 
 - `main` 7145bce → [7d247f6](https://github.com/gs-applabs/EnfiaPro/commit/7d247f6f225c5fd84110cdd3d00e1769d62d96ff): optional Spectrum R7 intro after setup, unchanged media. [CI 50456789083](https://github.com/gs-applabs/EnfiaPro/actions/runs/50456789083) and WPF 0.7.0 acceptance 50456789063 passed. No release; gates and certification unchanged.
+
+## OPSIS historical shell — ULTRA GIGA 34A–34B (2026-12-19)
+
+Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe). [Evidence reconciliation](https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md). PASS 33B exact artifact downloaded and independently verified: 1,332 PNG dimensions and hashes, 37 role sheets, 104 shared-art groups. Corrected visible large Aero outlines, XP Documents and Desktop art; CI integrity gate now verifies canonical identity, bytes and PNG CRC. Fresh source CI and historical/physical comparisons remain separate. 161 visible branches enumerated; eight relevant heads already ancestors; full semantic reconciliation remains open. Linked evidence to existing O05/O06/O07/O08/O24/O26 workstreams without new package or criterion. Historical baseline 35/87 evidenced, 29/87 verified, 52 unassessed; current full-scope source/certification not measured. No new credit, no release authorization.

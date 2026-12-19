@@ -1190,7 +1190,35 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-34AB",
+          "state": "partial-source-and-exact-artifact-integrity",
+          "branch": "develop/3.6.0.3800",
+          "head": "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe",
+          "commits": [
+            "defe1e1fd82d8e9b610d3c8d5249d5cf59f194ca",
+            "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "artifact": {
+            "source": "1848975ddb6cca0562c9b730d8fb63501bdf02e4",
+            "run": 50456765603,
+            "id": 17297078010,
+            "sha256": "ecacf9b5c87e13d17a845e5b64fa7f265c9e4cfe55652ef1dcbe4197abefaea8",
+            "iconsVerified": 1332,
+            "roleSheets": 37,
+            "sharedArtGroups": 104,
+            "integrity": "PASS",
+            "historicalFidelity": "not certified"
+          },
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
+          "scope": "GS2-O05: historical taskbar, state and grouped DWM previews, explicit app ID grouping, subset of Jump Lists; broader appearance persistence, rollback and live shell acceptance remain."
+        }
+      ]
     },
     {
       "id": "Opsis-O06",
@@ -1346,7 +1374,35 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-34AB",
+          "state": "partial-source-and-exact-artifact-integrity",
+          "branch": "develop/3.6.0.3800",
+          "head": "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe",
+          "commits": [
+            "defe1e1fd82d8e9b610d3c8d5249d5cf59f194ca",
+            "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "artifact": {
+            "source": "1848975ddb6cca0562c9b730d8fb63501bdf02e4",
+            "run": 50456765603,
+            "id": 17297078010,
+            "sha256": "ecacf9b5c87e13d17a845e5b64fa7f265c9e4cfe55652ef1dcbe4197abefaea8",
+            "iconsVerified": 1332,
+            "roleSheets": 37,
+            "sharedArtGroups": 104,
+            "integrity": "PASS",
+            "historicalFidelity": "not certified"
+          },
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
+          "scope": "GS2-O06: historical Start and power signs, shared typography, native control semantics; full routing, keyboard/accessibility matrix remains."
+        }
+      ]
     },
     {
       "id": "Opsis-O07",
@@ -1370,7 +1426,35 @@
           "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
           "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-34AB",
+          "state": "partial-source-and-exact-artifact-integrity",
+          "branch": "develop/3.6.0.3800",
+          "head": "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe",
+          "commits": [
+            "defe1e1fd82d8e9b610d3c8d5249d5cf59f194ca",
+            "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "artifact": {
+            "source": "1848975ddb6cca0562c9b730d8fb63501bdf02e4",
+            "run": 50456765603,
+            "id": 17297078010,
+            "sha256": "ecacf9b5c87e13d17a845e5b64fa7f265c9e4cfe55652ef1dcbe4197abefaea8",
+            "iconsVerified": 1332,
+            "roleSheets": 37,
+            "sharedArtGroups": 104,
+            "integrity": "PASS",
+            "historicalFidelity": "not certified"
+          },
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
+          "scope": "GS2-O07: era Explorer layout, functional Ribbon, breadcrumbs, control and scrollbar paint, independent logical/physical icon DPI. Actual mixed DPI multi-monitor remains."
+        }
+      ]
     },
     {
       "id": "Opsis-O08",
@@ -1388,7 +1472,35 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-34AB",
+          "state": "partial-source-and-exact-artifact-integrity",
+          "branch": "develop/3.6.0.3800",
+          "head": "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe",
+          "commits": [
+            "defe1e1fd82d8e9b610d3c8d5249d5cf59f194ca",
+            "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "artifact": {
+            "source": "1848975ddb6cca0562c9b730d8fb63501bdf02e4",
+            "run": 50456765603,
+            "id": 17297078010,
+            "sha256": "ecacf9b5c87e13d17a845e5b64fa7f265c9e4cfe55652ef1dcbe4197abefaea8",
+            "iconsVerified": 1332,
+            "roleSheets": 37,
+            "sharedArtGroups": 104,
+            "integrity": "PASS",
+            "historicalFidelity": "not certified"
+          },
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
+          "scope": "GS2-O08: actual tray state/volume and 11 Quick Settings routing; broader session tests remain."
+        }
+      ]
     },
     {
       "id": "Opsis-O09",
@@ -3649,7 +3761,35 @@
           "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
           "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-34AB",
+          "state": "partial-source-and-exact-artifact-integrity",
+          "branch": "develop/3.6.0.3800",
+          "head": "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe",
+          "commits": [
+            "defe1e1fd82d8e9b610d3c8d5249d5cf59f194ca",
+            "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "artifact": {
+            "source": "1848975ddb6cca0562c9b730d8fb63501bdf02e4",
+            "run": 50456765603,
+            "id": 17297078010,
+            "sha256": "ecacf9b5c87e13d17a845e5b64fa7f265c9e4cfe55652ef1dcbe4197abefaea8",
+            "iconsVerified": 1332,
+            "roleSheets": 37,
+            "sharedArtGroups": 104,
+            "integrity": "PASS",
+            "historicalFidelity": "not certified"
+          },
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
+          "scope": "GS3-O24: source-led art, evidence export, independent integrity validation; full all-locale, DPI, keyboard and physical gate remains."
+        }
+      ]
     },
     {
       "id": "Opsis-O25",
@@ -3863,7 +4003,35 @@
           "sourceClosure": false,
           "certificationCreditAdded": 0
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-34AB",
+          "state": "partial-source-and-exact-artifact-integrity",
+          "branch": "develop/3.6.0.3800",
+          "head": "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe",
+          "commits": [
+            "defe1e1fd82d8e9b610d3c8d5249d5cf59f194ca",
+            "2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "artifact": {
+            "source": "1848975ddb6cca0562c9b730d8fb63501bdf02e4",
+            "run": 50456765603,
+            "id": 17297078010,
+            "sha256": "ecacf9b5c87e13d17a845e5b64fa7f265c9e4cfe55652ef1dcbe4197abefaea8",
+            "iconsVerified": 1332,
+            "roleSheets": 37,
+            "sharedArtGroups": 104,
+            "integrity": "PASS",
+            "historicalFidelity": "not certified"
+          },
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
+          "scope": "GS3-O26: historical profiles and independent EPIFANEIA reflection/host diagnostics; full all-theme/all-language UX remains."
+        }
+      ]
     },
     {
       "id": "Opsis-O27",
