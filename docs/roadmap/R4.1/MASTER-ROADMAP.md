@@ -1122,3 +1122,10 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 
 ### 2026-12-19 — R7 PASS 13
 - PASS12 exact central CI 50464477766: media/hash/patch assertions passed for all three candidate adapters; Media Suite 6/6. Workflow failed during temporary directory cleanup; upload skipped. Corrected cleanup with automatic Git maintenance disabled, bounded retries, original exit status retained; no test waiver or certification credit. Chronikologio PASS17 Windows 50450376576 and WPF 50450376610 both success. No production release.
+
+
+### Website ULTRA 14 — mobile first render, offline reproduction and branding audit
+
+- Verified CI 50453542556: 48/48 axe cases with no reported violations; Lighthouse home desktop 100 (CLS 0.00508), home mobile 78 (CLS 0.1613, TBT 613 ms), Explorer desktop/mobile 100/100, all other categories 100. Pages publish skipped. CI 50453881203 failed offline heading assertion after activation and cache checks; not certified.
+- Source [2f8c80a](https://github.com/gs-applabs/gs-applabs/commit/2f8c80a85b6818f0d7a35a7f51cdb101877ddc13): pre-rendered home header controls and navigation, mobile first-paint layout, offline no-store document fetch, dedicated origin shutdown test with explicit service worker and response diagnostics. Readback 11/11, JS syntax 2/2, catalogue tests 28/28, snapshot unchanged and approvals/mirrors empty. New website CI 50464809876 pending at inspection.
+- Separate branding CI 50464809904 failed on two build-generated posters before generation. [bda4046](https://github.com/gs-applabs/gs-applabs/commit/bda4046c194f028a861c981ee901a2434ae089ba) reconciles source-only audit with 109 exact registered WebP paths; generated outputs still checked by post-build/package validation. New branding result pending. Parallel R7 work detected; no changes to native adapters, shared lineup or archive. No native release changes, SourceForge activation, live deployment, real-device or full WCAG certification claimed.
