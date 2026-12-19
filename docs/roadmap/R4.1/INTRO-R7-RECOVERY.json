@@ -183,9 +183,12 @@
         "tests": 220,
         "failures": 0,
         "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
-        "nextVerification": "success",
+        "nextVerification": "pending",
         "nextRun": 50467537259,
-        "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests"
+        "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
+        "nextBase": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
+        "appCi": 50472543427,
+        "appCiResult": "success"
       }
     },
     {
@@ -207,17 +210,22 @@
       },
       "candidateAdapter": {
         "status": "workflow-pass",
-        "base": "2c4e802048110f3c683701eefdcca693c2b4edf3",
-        "run": 50466980055,
-        "artifact": 17301705963,
+        "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
+        "run": 50468801959,
+        "artifact": 17301164672,
         "targetRefChanged": false,
         "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
-        "nextVerification": "pending",
+        "nextVerification": "success",
         "previousAppCi": [
           50466906809,
           50466906820
         ],
-        "previousAppCiResult": "success"
+        "previousAppCiResult": "success",
+        "appCi": [
+          50468734564,
+          50468734613
+        ],
+        "appCiResult": "success"
       }
     },
     {

@@ -18156,7 +18156,17 @@
         ],
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "finalCi": [
+          {
+            "id": 50468734564,
+            "conclusion": "success"
+          },
+          {
+            "id": 50468734613,
+            "conclusion": "success"
+          }
+        ]
       }
     ],
     "scopeChanges": [
@@ -18233,6 +18243,36 @@
           {
             "id": 50450376610,
             "result": "in_progress"
+          }
+        ],
+        "fullSourceClosure": false
+      },
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "head": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
+        "scope": "Bound quick-ask to 16000 characters at UI and provider entry, cancellation before call, palette query bound 300 and single action/shutdown guard; six regression cases added",
+        "ci": [
+          {
+            "id": 50472543427,
+            "result": "success"
+          }
+        ],
+        "fullSourceClosure": false
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "feat/r4-calendar-nonvisual",
+        "head": "d7c221117744547f4b395b9f3843f16c37890b8f",
+        "scope": "Startup splash and R7 intro preferences; exact source and detached patch checks",
+        "ci": [
+          {
+            "id": 50468734564,
+            "result": "success"
+          },
+          {
+            "id": 50468734613,
+            "result": "success"
           }
         ],
         "fullSourceClosure": false
@@ -18327,17 +18367,21 @@
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
-      "run": 50466980055,
-      "artifact": 17301705963,
+      "run": 50468801959,
+      "artifact": 17301164672,
       "result": "success",
-      "base": "2c4e802048110f3c683701eefdcca693c2b4edf3",
+      "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
       "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
-      "nextVerification": "pending",
+      "nextVerification": "success",
       "previousAppCi": [
         50466906809,
         50466906820
       ],
-      "previousAppCiResult": "success"
+      "previousAppCiResult": "success",
+      "appCi": [
+        50468734564,
+        50468734613
+      ]
     },
     "kombos": {
       "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
@@ -18355,8 +18399,15 @@
       "tests": 220,
       "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "nextRun": 50467537259,
-      "nextStatus": "success",
-      "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests"
+      "nextStatus": "pending",
+      "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
+      "nextBase": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
+      "sourceCi": [
+        {
+          "id": 50472543427,
+          "conclusion": "success"
+        }
+      ]
     },
     "release": false,
     "criterionCreditAdded": 0,
