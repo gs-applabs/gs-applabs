@@ -151,8 +151,12 @@ german.PlayIntro=Kombos-Einführung ansehen (15 s)'''.encode()
     run=r'''[Run]
 Filename: "{app}\{#MyAppExeName}"; Parameters: "--installer-intro {language}"; Description: "{cm:PlayIntro}"; Flags: unchecked waituntilterminated postinstall skipifsilent runasoriginaluser'''.encode()
     setup=replace_once(setup,b'[Run]',run,'installer/Kombos.iss')
-    return {video:assets['Kombos.mp4'],poster:assets['posters/Kombos.png'],'IntroWindow.cs':player,
+    changes={video:assets['Kombos.mp4'],poster:assets['posters/Kombos.png'],'IntroWindow.cs':player,
             'App.xaml.cs':app,'Kombos.csproj':proj,'installer/Kombos.iss':setup}
+    import runpy
+    prefs=runpy.run_path(str(Path(__file__).resolve().parent/'r7-adapters'/'kombos_preferences.py'))
+    changes.update(prefs['changes'](head,current,replace_once))
+    return changes
 def changes_for(head,mode,app,raw,assets,pins):
     if mode=='archive':
         check_repo('gs-applabs'); root='assets/intro-r7/'

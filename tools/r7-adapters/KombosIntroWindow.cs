@@ -32,15 +32,18 @@ internal sealed class IntroWindow:Window
     private FileStream? _videoLock;
     private bool _closed,_posterOnly;
 
-    internal IntroWindow(string? language)
+    private readonly bool _reportProcessExit;
+    private void ReportOutcome(int result){if(_reportProcessExit)Environment.ExitCode=result;}
+    internal IntroWindow(string? language,bool reportProcessExit=true)
     {
+        _reportProcessExit=reportProcessExit;
         language=language?.ToLowerInvariant();
         string T(string el,string en,string fr,string de)=>language switch{"greek"=>el,"french"=>fr,"german"=>de,_=>en};
         Title=T("Κόμβος","Kombos","Kombos","Kombos")+" · GS App Labs";
         WindowStartupLocation=WindowStartupLocation.CenterScreen;Topmost=true;ResizeMode=ResizeMode.NoResize;
         SizeToContent=SizeToContent.WidthAndHeight;Background=new SolidColorBrush(Color.FromRgb(5,8,19));
         var area=SystemParameters.WorkArea;
-        double width=Math.Max(320,Math.Min(1280,Math.Min(area.Width-48,(area.Height-80)*16/9)));
+        double width=Math.Max(1,Math.Min(1280,Math.Min(area.Width-48,(area.Height-80)*16/9)));
         _root=new Grid{Width=width,Height=width*9/16};
         _root.Children.Add(_poster);
         var skip=new Button{Content=T("Παράλειψη","Skip","Passer","Überspringen")+" ⏵",HorizontalAlignment=HorizontalAlignment.Right,VerticalAlignment=VerticalAlignment.Top,
@@ -75,7 +78,7 @@ internal sealed class IntroWindow:Window
     private void ShowPosterOnly()
     {
         if(_closed||_posterOnly)return;
-        _posterOnly=true;Environment.ExitCode=PosterFallback;_fallback.Stop();_audio.Visibility=Visibility.Collapsed;
+        _posterOnly=true;ReportOutcome(PosterFallback);_fallback.Stop();_audio.Visibility=Visibility.Collapsed;
         if(_media is not null){_media.Close();_media.Visibility=Visibility.Collapsed;}
         if(_poster.Source is null){Finish();return;}
         _fallback.Interval=TimeSpan.FromSeconds(3);_fallback.Start();
@@ -89,25 +92,26 @@ internal sealed class IntroWindow:Window
         {
             using(var still=new FileStream(Path.Combine(Folder,"poster-clean.png"),FileMode.Open,FileAccess.Read,FileShare.Read))
             {
-                if(still.Length>2*1024*1024||!Convert.ToHexString(SHA256.HashData(still)).Equals(PosterSha256,StringComparison.OrdinalIgnoreCase)){Environment.ExitCode=Rejected;Finish();return;}
+                if(still.Length>2*1024*1024||!Convert.ToHexString(SHA256.HashData(still)).Equals(PosterSha256,StringComparison.OrdinalIgnoreCase)){ReportOutcome(Rejected);Finish();return;}
                 still.Position=0;var poster=new BitmapImage();
                 poster.BeginInit();poster.CacheOption=BitmapCacheOption.OnLoad;poster.StreamSource=still;poster.DecodePixelWidth=1280;poster.EndInit();
                 _poster.Source=poster;
             }
+            if(!SystemParameters.ClientAreaAnimation||SystemParameters.HighContrast){ShowPosterOnly();return;}
             var video=Path.Combine(Folder,"intro.mp4");
             // Verified and played through the same locked file: only the approved bytes reach the decoder.
             var file=new FileStream(video,FileMode.Open,FileAccess.Read,FileShare.Read);
             _videoLock=file;
-            if(file.Length>16*1024*1024){Environment.ExitCode=Rejected;Finish();return;}
+            if(file.Length>16*1024*1024){ReportOutcome(Rejected);Finish();return;}
             var hash=await Task.Run(()=>Convert.ToHexString(SHA256.HashData(file)));
             if(_closed)return;
-            if(!hash.Equals(VideoSha256,StringComparison.OrdinalIgnoreCase)){Environment.ExitCode=Rejected;Finish();return;}
+            if(!hash.Equals(VideoSha256,StringComparison.OrdinalIgnoreCase)){ReportOutcome(Rejected);Finish();return;}
             // Reduced motion: the still only.
-            if(!SystemParameters.ClientAreaAnimation){ShowPosterOnly();return;}
+            if(!SystemParameters.ClientAreaAnimation||SystemParameters.HighContrast){ShowPosterOnly();return;}
             _fallback.Start(); // bounds the start of the decoder, not the playback
             var media=new MediaElement{LoadedBehavior=MediaState.Manual,UnloadedBehavior=MediaState.Close,Stretch=Stretch.Uniform,Volume=.72,Opacity=0};
             _media=media;UpdateAudio();
-            media.MediaOpened+=(_,_)=>{if(!_closed&&!_posterOnly){Environment.ExitCode=Played;_fallback.Stop();media.Opacity=1;_audio.Visibility=Visibility.Visible;}};
+            media.MediaOpened+=(_,_)=>{if(!_closed&&!_posterOnly){ReportOutcome(Played);_fallback.Stop();media.Opacity=1;_audio.Visibility=Visibility.Visible;}};
             media.MediaEnded+=(_,_)=>Finish();
             media.MediaFailed+=(_,_)=>ShowPosterOnly();
             _root.Children.Insert(1,media); // under the skip button
