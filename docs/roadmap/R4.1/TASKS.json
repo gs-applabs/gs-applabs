@@ -1401,6 +1401,20 @@
           },
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
           "scope": "GS2-O06: historical Start and power signs, shared typography, native control semantics; full routing, keyboard/accessibility matrix remains."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-35A",
+          "state": "partial-source-design-gate-pass",
+          "branch": "develop/3.6.0.3800",
+          "head": "cb006088c2cad32a4b792a464d764f7d1cfdc2c7",
+          "commits": [
+            "cb006088c2cad32a4b792a464d764f7d1cfdc2c7"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Existing Spectrum Start quick-access icons; action semantics unchanged."
         }
       ]
     },
@@ -1453,6 +1467,20 @@
           },
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
           "scope": "GS2-O07: era Explorer layout, functional Ribbon, breadcrumbs, control and scrollbar paint, independent logical/physical icon DPI. Actual mixed DPI multi-monitor remains."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-35A",
+          "state": "partial-source-design-gate-pass",
+          "branch": "develop/3.6.0.3800",
+          "head": "cb006088c2cad32a4b792a464d764f7d1cfdc2c7",
+          "commits": [
+            "cb006088c2cad32a4b792a464d764f7d1cfdc2c7"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Spectrum Explorer no longer maps icon art to Windows 11; all 37 shared roles authored."
         }
       ]
     },
@@ -3788,6 +3816,20 @@
           },
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
           "scope": "GS3-O24: source-led art, evidence export, independent integrity validation; full all-locale, DPI, keyboard and physical gate remains."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-35A",
+          "state": "partial-source-design-gate-pass",
+          "branch": "develop/3.6.0.3800",
+          "head": "cb006088c2cad32a4b792a464d764f7d1cfdc2c7",
+          "commits": [
+            "cb006088c2cad32a4b792a464d764f7d1cfdc2c7"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Independent six-size component-art matrix and shell picker schematic; live DPI pending."
         }
       ]
     },
@@ -4030,6 +4072,20 @@
           },
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
           "scope": "GS3-O26: historical profiles and independent EPIFANEIA reflection/host diagnostics; full all-theme/all-language UX remains."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-35A",
+          "state": "partial-source-design-gate-pass",
+          "branch": "develop/3.6.0.3800",
+          "head": "cb006088c2cad32a4b792a464d764f7d1cfdc2c7",
+          "commits": [
+            "cb006088c2cad32a4b792a464d764f7d1cfdc2c7"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Original Spectrum shell icon family and preserved canonical Start mark; taskbar and window chrome refinements remain."
         }
       ]
     },
