@@ -18,3 +18,5 @@ for route,label in [("","home"),("features/","features")]:
         audits=data["audits"]
         print("METRICS",label,mode,{k:audits.get(k,{}).get("numericValue") for k in ("first-contentful-paint","largest-contentful-paint","total-blocking-time","cumulative-layout-shift","speed-index")},flush=True)
         print("OPPORTUNITIES",label,mode,[(k,v.get("details",{}).get("overallSavingsMs")) for k,v in audits.items() if v.get("details",{}).get("type")=="opportunity" and v.get("details",{}).get("overallSavingsMs",0)>0],flush=True)
+        for key in ("layout-shifts","layout-shift-elements","cls-culprits-insight"):
+            if key in audits:print("CLS_DIAGNOSTIC",label,mode,key,json.dumps(audits[key].get("details",{}),ensure_ascii=False)[:12000],flush=True)
