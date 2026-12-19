@@ -5,6 +5,7 @@ from build_site_seo import build as build_seo
 from sync_site_downloads import sync as sync_downloads
 from build_verified_icons import build as build_verified_icons
 from build_home_captures import build as build_home_captures
+from prerender_home import build as prerender_home
 ROOT=Path(__file__).resolve().parents[1]
 OUT=Path(sys.argv[1]).resolve()
 assert not OUT.exists(), "Use a new empty staging directory"
@@ -45,6 +46,7 @@ files |= build_verified_icons(OUT)
 files |= build_home_captures(OUT)
 sync_downloads(OUT,pages)
 files |= build_seo(OUT,os.environ.get('GS_SITE_BASE_URL') or None)
+prerender_home(OUT)
 for name in sorted(files):
     payload=(OUT/name).read_bytes()
     inventory.append({'path':name,'bytes':len(payload),'sha256':hashlib.sha256(payload).hexdigest()})
