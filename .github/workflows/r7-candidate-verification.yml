@@ -91,7 +91,7 @@ jobs:
           verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
           verify_candidate san-shmera Chronikologio 81756785874e304e197ade8fc320a47d22bce0eb
-          verify_candidate Kombos Kombos fc72613cb1f8558700909b09be72aec0138dfe55
+          verify_candidate Kombos Kombos 5080ead216a6d257a8e8d927677a27b745bff20f
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
         with:
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: 'fc72613cb1f8558700909b09be72aec0138dfe55'
+          ref: '5080ead216a6d257a8e8d927677a27b745bff20f'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -202,7 +202,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: 'fc72613cb1f8558700909b09be72aec0138dfe55'
+          ref: '5080ead216a6d257a8e8d927677a27b745bff20f'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -220,7 +220,7 @@ jobs:
           if ($LASTEXITCODE -ne 0 -or $actual -ne $record.tree) { throw 'Candidate tree mismatch' }
           $tokens=$null; $errors=$null
           [void][System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path 'tools/e2e-installer.ps1').Path,[ref]$tokens,[ref]$errors)
-          if ($errors.Count -gt 0) { $errors | Out-String | Write-Host; throw 'Lifecycle script syntax error' }
+          if ($errors.Count -gt 0) { $errors | ForEach-Object { Write-Host "$($_.Extent.StartLineNumber): $($_.Message)" }; throw 'Lifecycle script syntax error' }
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: '11.0.x'
