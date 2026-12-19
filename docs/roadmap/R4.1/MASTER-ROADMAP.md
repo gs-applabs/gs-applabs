@@ -1200,3 +1200,6 @@ CI 50466383919 passed: 455 hashed files, seven pinned home previews totaling 318
 
 ### 2026-12-19 — R7 PASS 21 / startup visual matrix
 - Exact previous R7 CI 50479826414 PASS, Kombos 229/229; artifact 17306886078. Chronikologio [8175678](https://github.com/gs-applabs/san-shmera/commit/81756785874e304e197ade8fc320a47d22bce0eb) adds 16 WPF startup/settings renders. Central [4480c14](https://github.com/gs-applabs/gs-applabs/commit/4480c1499f6454a049cc0e4433cd2c0d9b5a686f) adds 16 Kombos poster/control renders in existing candidate CI. New results pending. Handoff lock updated; no physical visual approval or release.
+
+### 2026-12-19 — R7 PASS 22 / exact installer admission
+- R7 50481547832 PASS: 230/230, 16 Kombos virtual captures artifact 17306649432, patches 17306963923. Chronikologio render/packed smoke PASS; full WPF run pending. Kombos [fc72613](https://github.com/gs-applabs/Kombos/commit/fc72613cb1f8558700909b09be72aec0138dfe55) existing lifecycle script checks installed intro digests, CI PASS. [7083469](https://github.com/gs-applabs/gs-applabs/commit/708346986709bb34ffd34bc09497909fe2ad7d89) adds exact Chronikologio native build/smoke and Kombos fresh install gate. New run 50482045115 pending; no release or criterion credit.

@@ -18261,7 +18261,19 @@
         ],
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "latestCi": [
+          {
+            "id": 50481341443,
+            "conclusion": "success"
+          },
+          {
+            "id": 50481341462,
+            "status": "in_progress",
+            "visualSmoke": "success",
+            "job": 155763864272
+          }
+        ]
       }
     ],
     "scopeChanges": [
@@ -18403,6 +18415,19 @@
           }
         ],
         "fullSourceClosure": false
+      },
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "head": "fc72613cb1f8558700909b09be72aec0138dfe55",
+        "scope": "Existing installer E2E optional paired exact R7 media digests, validation before lifecycle and installed bytes checks; no duplicate installer or production release",
+        "ci": [
+          {
+            "id": 50481972361,
+            "result": "success"
+          }
+        ],
+        "fullSourceClosure": false
       }
     ],
     "handoffs": [
@@ -18428,7 +18453,7 @@
     "preparationPacks": [
       {
         "repo": "Kombos",
-        "candidate": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+        "candidate": "fc72613cb1f8558700909b09be72aec0138dfe55",
         "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/KOMBOS",
         "status": "preparation-only",
         "fullSourceClosure": false,
@@ -18512,10 +18537,10 @@
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
-      "run": 50479826414,
-      "artifact": 17306886078,
+      "run": 50481547832,
+      "artifact": 17306963923,
       "result": "success",
-      "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
+      "base": "81756785874e304e197ade8fc320a47d22bce0eb",
       "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
       "nextVerification": "in_progress",
       "previousAppCi": [
@@ -18526,7 +18551,11 @@
       "appCi": [
         50468734564,
         50468734613
-      ]
+      ],
+      "visualSmoke": "success",
+      "visualImagesExpectedAndValidated": 16,
+      "visualArtifact": "pending",
+      "nextRun": 50482045115
     },
     "kombos": {
       "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
@@ -18539,14 +18568,14 @@
         }
       ],
       "status": "success; native build/test, not physical playback",
-      "run": 50479826414,
-      "artifact": 17306886078,
-      "tests": 229,
-      "nextSource": "4480c1499f6454a049cc0e4433cd2c0d9b5a686f",
-      "nextRun": 50481547832,
+      "run": 50481547832,
+      "artifact": 17306963923,
+      "tests": 230,
+      "nextSource": "708346986709bb34ffd34bc09497909fe2ad7d89",
+      "nextRun": 50482045115,
       "nextStatus": "in_progress",
       "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-      "nextBase": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+      "nextBase": "fc72613cb1f8558700909b09be72aec0138dfe55",
       "sourceCi": [
         {
           "id": 50479616824,
@@ -18555,7 +18584,9 @@
           "name": "Windows build and tests"
         }
       ],
-      "result": "success"
+      "result": "success",
+      "visualArtifact": 17306649432,
+      "visualImages": 16
     },
     "release": false,
     "criterionCreditAdded": 0,

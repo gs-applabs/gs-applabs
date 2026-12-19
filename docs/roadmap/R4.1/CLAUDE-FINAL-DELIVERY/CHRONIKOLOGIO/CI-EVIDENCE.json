@@ -3,11 +3,14 @@
   "applicationCi": [
     {
       "id": 50481341443,
-      "status": "in_progress"
+      "status": "completed",
+      "conclusion": "success"
     },
     {
       "id": 50481341462,
-      "status": "in_progress"
+      "status": "in_progress",
+      "visualSmoke": "success",
+      "job": 155763864272
     }
   ],
   "additionalEvidence": [
@@ -40,9 +43,9 @@
     }
   ],
   "previousVerifiedR7": {
-    "run": 50479826414,
-    "artifact": 17306886078,
-    "base": "d7c221117744547f4b395b9f3843f16c37890b8f"
+    "run": 50481547832,
+    "artifact": 17306963923,
+    "base": "81756785874e304e197ade8fc320a47d22bce0eb"
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
@@ -65,6 +68,13 @@
   },
   "pendingVisualReview": {
     "expectedImages": 16,
+    "smokeValidation": "success",
+    "artifactUpload": "pending",
     "physicalAcceptance": false
+  },
+  "pendingExactR7Native": {
+    "source": "708346986709bb34ffd34bc09497909fe2ad7d89",
+    "run": 50482045115,
+    "status": "in_progress"
   }
 }

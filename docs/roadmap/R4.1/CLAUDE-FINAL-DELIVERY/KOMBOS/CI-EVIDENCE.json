@@ -1,11 +1,10 @@
 {
-  "candidate": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+  "candidate": "fc72613cb1f8558700909b09be72aec0138dfe55",
   "applicationCi": [
     {
-      "id": 50479616824,
+      "id": 50481972361,
       "status": "completed",
-      "conclusion": "success",
-      "name": "Windows build and tests"
+      "conclusion": "success"
     }
   ],
   "additionalEvidence": [
@@ -22,19 +21,32 @@
     }
   ],
   "previousVerifiedR7": {
-    "run": 50479826414,
-    "artifact": 17306886078,
     "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
-    "tests": 229
+    "run": 50481547832,
+    "artifact": 17306963923,
+    "tests": 230,
+    "visualArtifact": 17306649432,
+    "visualImages": 16
   },
   "nativePlaybackVerified": false,
   "physicalVisualAcceptance": false,
   "productionRelease": false,
   "pendingVisualReview": {
-    "source": "4480c1499f6454a049cc0e4433cd2c0d9b5a686f",
-    "run": 50481547832,
+    "run": 50482045115,
+    "source": "708346986709bb34ffd34bc09497909fe2ad7d89",
     "status": "in_progress",
-    "expectedImages": 16,
+    "scope": "new exact base and installer gate",
     "physicalAcceptance": false
+  },
+  "previousCandidate": {
+    "candidate": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+    "applicationCi": [
+      {
+        "id": 50479616824,
+        "status": "completed",
+        "conclusion": "success",
+        "name": "Windows build and tests"
+      }
+    ]
   }
 }

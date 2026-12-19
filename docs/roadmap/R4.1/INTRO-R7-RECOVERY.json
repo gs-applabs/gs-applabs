@@ -178,25 +178,25 @@
             "conclusion": null
           }
         ],
-        "run": 50479826414,
-        "artifact": 17306886078,
-        "tests": 229,
+        "run": 50481547832,
+        "artifact": 17306963923,
+        "tests": 230,
         "failures": 0,
-        "nextSource": "4480c1499f6454a049cc0e4433cd2c0d9b5a686f",
+        "nextSource": "708346986709bb34ffd34bc09497909fe2ad7d89",
         "nextVerification": "in_progress",
-        "nextRun": 50481547832,
+        "nextRun": 50482045115,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-        "nextBase": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+        "nextBase": "fc72613cb1f8558700909b09be72aec0138dfe55",
         "appCi": [
           {
-            "id": 50479616824,
-            "status": "completed",
-            "conclusion": "success",
-            "name": "Windows build and tests"
+            "id": 50481972361,
+            "conclusion": "success"
           }
         ],
         "appCiResult": "success",
-        "visualReview": "16 renders of actual verified poster/control tree, four locales, 96/192 DPI, no playback"
+        "visualReview": "virtual render metadata/layout checks PASS; physical/branding/playback not established",
+        "visualArtifact": 17306649432,
+        "visualImages": 16
       }
     },
     {
@@ -218,9 +218,9 @@
       },
       "candidateAdapter": {
         "status": "workflow-pass",
-        "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
-        "run": 50479826414,
-        "artifact": 17306886078,
+        "base": "81756785874e304e197ade8fc320a47d22bce0eb",
+        "run": 50481547832,
+        "artifact": 17306963923,
         "targetRefChanged": false,
         "nextBase": "81756785874e304e197ade8fc320a47d22bce0eb",
         "nextVerification": "in_progress",
@@ -230,11 +230,19 @@
         ],
         "previousAppCiResult": "success",
         "appCi": [
-          50468734564,
-          50468734613
+          {
+            "id": 50481341443,
+            "conclusion": "success"
+          },
+          {
+            "id": 50481341462,
+            "status": "in_progress",
+            "visualSmoke": "success"
+          }
         ],
         "appCiResult": "success",
-        "visualReview": "16 required actual WPF splash and Appearance renders, EL/EN × heritage light/dark × 96/192 DPI"
+        "visualReview": "16 required startup WPF render checks PASS in real-library smoke step 155763864272; artifact upload pending",
+        "nextRun": 50482045115
       }
     },
     {

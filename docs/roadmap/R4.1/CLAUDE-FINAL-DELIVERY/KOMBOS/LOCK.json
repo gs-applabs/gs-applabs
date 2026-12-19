@@ -3,9 +3,9 @@
   "date": "2026-12-19",
   "repo": "gs-applabs/Kombos",
   "branch": "master",
-  "candidate": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+  "candidate": "fc72613cb1f8558700909b09be72aec0138dfe55",
   "baseBranch": "master",
-  "baseSha": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+  "baseSha": "fc72613cb1f8558700909b09be72aec0138dfe55",
   "pr": null,
   "centralRoadmap": {
     "repo": "gs-applabs/gs-applabs",
@@ -13,9 +13,9 @@
     "path": "docs/roadmap/R4.1/TASKS.json"
   },
   "previousVerifiedR7": {
-    "base": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
-    "run": 50472674088,
-    "artifact": 17303901198
+    "base": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+    "run": 50481547832,
+    "artifact": 17306963923
   },
   "status": "preparation-only; no ownership switch or production approval",
   "productionRelease": false
