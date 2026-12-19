@@ -1836,6 +1836,106 @@
               "conclusion": "success"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-SHELL-GIGA-50C",
+          "state": "source_contract_correction_pending_exact_ci",
+          "branch": "develop/3.6.0.3800",
+          "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "commits": [
+            "6393fe78ef455ec428ad9f17241674fd9bb4c308"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "scope": "PASS50A core failed source assertion in WindhawkReviewR41.test.cjs for exact centered recipe expression. Restored explicit center calculation, then applied equivalent tray-bound clamp; test unchanged, no disabled checks. Exact 50C CI pending.",
+          "ciAtReadback": [
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187884,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187842,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187817,
+              "name": "Design reference evidence",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187806,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070438,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070380,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070366,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070362,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998560,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998538,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998497,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998473,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ]
         }
       ]
     },
@@ -2171,6 +2271,106 @@
               "name": "Design reference evidence",
               "status": "completed",
               "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-SHELL-GIGA-50C",
+          "state": "source_contract_correction_pending_exact_ci",
+          "branch": "develop/3.6.0.3800",
+          "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "commits": [
+            "6393fe78ef455ec428ad9f17241674fd9bb4c308"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "scope": "PASS50A core failed source assertion in WindhawkReviewR41.test.cjs for exact centered recipe expression. Restored explicit center calculation, then applied equivalent tray-bound clamp; test unchanged, no disabled checks. Exact 50C CI pending.",
+          "ciAtReadback": [
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187884,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187842,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187817,
+              "name": "Design reference evidence",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187806,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070438,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070380,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070366,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070362,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998560,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998538,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998497,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998473,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
             }
           ]
         }
@@ -5570,6 +5770,106 @@
               "conclusion": "success"
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-SHELL-GIGA-50C",
+          "state": "source_contract_correction_pending_exact_ci",
+          "branch": "develop/3.6.0.3800",
+          "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "commits": [
+            "6393fe78ef455ec428ad9f17241674fd9bb4c308"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "scope": "PASS50A core failed source assertion in WindhawkReviewR41.test.cjs for exact centered recipe expression. Restored explicit center calculation, then applied equivalent tray-bound clamp; test unchanged, no disabled checks. Exact 50C CI pending.",
+          "ciAtReadback": [
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187884,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187842,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187817,
+              "name": "Design reference evidence",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187806,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070438,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070380,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070366,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070362,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998560,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998538,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998497,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998473,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ]
         }
       ]
     },
@@ -6178,6 +6478,106 @@
               "name": "Design reference evidence",
               "status": "completed",
               "conclusion": "success"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-SHELL-GIGA-50C",
+          "state": "source_contract_correction_pending_exact_ci",
+          "branch": "develop/3.6.0.3800",
+          "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "commits": [
+            "6393fe78ef455ec428ad9f17241674fd9bb4c308"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/6393fe78ef455ec428ad9f17241674fd9bb4c308",
+          "scope": "PASS50A core failed source assertion in WindhawkReviewR41.test.cjs for exact centered recipe expression. Restored explicit center calculation, then applied equivalent tray-bound clamp; test unchanged, no disabled checks. Exact 50C CI pending.",
+          "ciAtReadback": [
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187884,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187842,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187817,
+              "name": "Design reference evidence",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "6393fe78ef455ec428ad9f17241674fd9bb4c308",
+              "id": 50538187806,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070438,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070380,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070366,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "0b2c055d56ed61c5de27c57ba3e1509668a5eebd",
+              "id": 50538070362,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998560,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998538,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998497,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "head": "664bc72b234d76791a195188e38824d5e2e1fe6e",
+              "id": 50537998473,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
             }
           ]
         }
