@@ -826,6 +826,23 @@
             "GS2-O02.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "Native-only container startup diagnostic now requires no container hotkey owner and zero compatibility HWND, preserving actual native host and restricted mode assertions. Exact lifecycle rerun pending."
         }
       ]
     },
@@ -1048,6 +1065,23 @@
             "GS2-O03.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "Remove dormant native registration and reserved keyboard hooks; mouse-only classic Start, local commands and tray retained."
         }
       ]
     },
@@ -1655,6 +1689,23 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/c300b90430badf7a2a4aa9b74d4e8907438481bc/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Adaptive Start rail bound and DPI button size; canonical artwork retained."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "No Windows key suppression path in classic Start; explicit native action helpers unchanged."
         }
       ]
     },
@@ -2415,6 +2466,23 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/9340f314f8c86d4bd756c85286369db24d3f167a/docs/R41-WEATHER-WIDGET-GIGA46.md",
           "scope": "Existing OPSIS host only: 30 existing Studio scene resource lifecycle (release on pause/mode/pagehide, bounded texture upload), honest preview labels; not shared-provider cinematic acceptance. Existing WeatherHub single-flight rounded point and fallback timestamp semantics. No new 4K assets."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "46A 4/4; 46B/C plugin tests failed on two mock fixtures; corrected actual browser load order and GPU max texture/getError mocks; new idempotent release and oversize texture assertions, 47A 4/4. Physical GPU acceptance pending."
         }
       ]
     },
@@ -4218,6 +4286,23 @@
             "GS3-O16.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "162 live branch ref snapshot, all 25 historical ledger rows rechecked against exact candidate; 3716 overlapping rows, 1169 identical, 1274 divergent, 1107 absent, 166 incoming-deletion. No semantic closure claimed."
         }
       ]
     },
@@ -4296,6 +4381,23 @@
             "GS3-O18.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "Existing 20+5 real startup checks now assert no global keyboard owners across modes. 47B failed obsolete native-only assertion; correction 47D pending exact CI."
         }
       ]
     },
@@ -4358,6 +4460,23 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/9340f314f8c86d4bd756c85286369db24d3f167a/docs/R41-WEATHER-WIDGET-GIGA46.md",
           "scope": "Single Lazy weather provider owner, 4 concurrent refreshes and 8 retry keys, 60s failure cooldown, finite range admission; existing cache and timers reused."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "Removed dormant keyboard allocation/handlers; WebGL mock resource cleanup and oversize texture regression tests passed exact 47A standard CI; no new CPU/RAM benchmark."
         }
       ]
     },
@@ -4434,6 +4553,23 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "scope": "PASS45D four standard workflows successful (50500356751/738/760/766); 45A–C 3/4 each, historical design coverage failures retained. Live installed Windhawk/provider scope migration remains open."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "No global keyboard registrations/probes/remaps in three known owners, no new chords. Physical Office and third-party input review pending."
         }
       ]
     },
@@ -4512,6 +4648,23 @@
             "GS3-O22.3"
           ],
           "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "47A 4/4, 47B native-only lifecycle failure, 47C design correction contract and cumulative design gate passed, fresh 47D CI pending."
         }
       ]
     },
@@ -4821,6 +4974,23 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/9340f314f8c86d4bd756c85286369db24d3f167a/docs/R41-WEATHER-WIDGET-GIGA46.md",
           "scope": "Existing gallery reduced effects and explicit illustrative/missing previews; actual artwork inventory remains unchanged; no new visual credit."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-CORE-GIGA-47",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "48b058a67b4c2b1f77818425228d6c075e757734",
+          "commits": [
+            "f775b814800391cb530e08fcdc8c60224d64b3f0",
+            "dc395d352e8eea2d25d17ba6fe523a0badae3045",
+            "eaf42af9b193f01a7e90396886825f114ece1f0a",
+            "48b058a67b4c2b1f77818425228d6c075e757734"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
+          "scope": "Append-only formal link for known PASS41B reason; original entry and failed historical results unchanged; exact aggregate gate since PASS40 passed 50534198030."
         }
       ]
     },
