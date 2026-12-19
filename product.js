@@ -44,6 +44,69 @@ for(const [i,row] of rowsForSearch.entries()){const f=app.features[i],pair=f[9].
  panel.append(label,note,frame,captions,range);row.querySelector('.feature-visual').append(panel);new MutationObserver(localize).observe(root,{attributes:true,attributeFilter:['lang']});localize();
 }
 
+
+/* Interactive teaching models. Never execute native commands or use private data. */
+const labFeatures={opsis:'zones',gearwin:'cleanup',media:'enhancer',crawler:'news',kombos:'catalog',chronikologio:'calendar-tools',hellenika:'parallel','world-literature':'r41-reader',enfia:'years','opsis-ui':'controls'};
+const labFeature=app.features.find(f=>f[0]===labFeatures[slug]);
+if(labFeature){
+ const node=(tag,cls)=>{const e=document.createElement(tag);if(cls)e.className=cls;return e};
+ const loc=(en,el)=>root.lang==='el'?el:en;
+ const words=[];
+ const textNode=(tag,en,el,cls)=>{const e=node(tag,cls);words.push([e,en,el]);e.textContent=loc(en,el);return e};
+ const lab=node('details','interactive-lab');lab.id='gs-interactive-lab';
+ const title=textNode('summary','Try an interactive example','Δοκίμασε ένα διαδραστικό παράδειγμα');
+ const intro=textNode('p','Educational simulation in the browser. Sample data only; not the native application or a certified result.','Εκπαιδευτική προσομοίωση στον browser. Μόνο δοκιμαστικά δεδομένα· όχι η εγγενής εφαρμογή ή πιστοποιημένο αποτέλεσμα.','fine');
+ const heading=textNode('h3',labFeature[1],labFeature[2]);const inputs=node('div','lab-inputs');const result=node('div','lab-result');result.setAttribute('role','status');result.dataset.labOutput='true';
+ const reset=textNode('button','Reset example','Επαναφορά παραδείγματος','secondary');reset.type='button';
+ const link=textNode('a','Read the related feature guide →','Διάβασε τον αντίστοιχο οδηγό →');link.href='#'+labFeature[0];
+ const controls=[];let render=()=>{};
+ function field(en,el,control){const wrap=node('div','lab-field');const label=textNode('label',en,el);control.id='lab-field-'+controls.length;label.htmlFor=control.id;wrap.append(label,control);inputs.append(wrap);control.addEventListener('input',()=>render());controls.push({control,value:control.value,checked:control.checked});return control}
+ function select(en,el,options){const s=node('select');for(const [v,a,b] of options){const o=textNode('option',a,b);o.value=v;s.append(o)}return field(en,el,s)}
+ function input(en,el,type,value,attrs={}){const c=node('input');c.type=type;c.value=value;for(const [k,v] of Object.entries(attrs))c[k]=v;return field(en,el,c)}
+ function show(lines){result.replaceChildren(...lines.map(s=>{const e=node('p');e.textContent=s;return e}))}
+ if(slug==='opsis'){
+  const layout=select('Workspace layout','Διάταξη χώρου',[['2','Two columns','Δύο στήλες'],['3','Three columns','Τρεις στήλες'],['4','Four zones','Τέσσερις ζώνες']]);
+  render=()=>{show([loc('Illustrative workspace zones: ','Ενδεικτικές ζώνες χώρου: ')+layout.value]);const grid=node('div','lab-zones');grid.style.gridTemplateColumns='repeat('+ (layout.value==='3'?3:2) +',minmax(0,1fr))';for(let i=0;i<Number(layout.value);i++){const z=node('span');z.textContent=loc('Zone ','Ζώνη ')+(i+1);grid.append(z)}result.append(grid)};
+ }else if(slug==='gearwin'){
+  const a=input('Sample temporary files (120 MB)','Δοκιμαστικά προσωρινά αρχεία (120 MB)','checkbox','yes'),c=input('Sample application cache (80 MB)','Δοκιμαστική cache εφαρμογής (80 MB)','checkbox','yes');
+  render=()=>show([loc('Selected sample total: ','Σύνολο δοκιμαστικής επιλογής: ')+((a.checked?120:0)+(c.checked?80:0))+' MB',loc('Nothing is deleted. Review selections before real cleanup.','Δεν διαγράφεται τίποτα. Έλεγξε τις επιλογές πριν από πραγματική εκκαθάριση.')]);
+ }else if(slug==='media'){
+  const bands=[32,64,125,250,500,1000,2000,4000,8000,16000].map(hz=>input(hz+' Hz',hz+' Hz','range','0',{min:'-12',max:'12',step:'1'}));
+  const bypass=input('Master bypass','Παράκαμψη master','checkbox','yes');
+  render=()=>{show([loc('Illustrative EQ gains in dB; no audio processing.','Ενδεικτικές ρυθμίσεις EQ σε dB· χωρίς επεξεργασία ήχου.'),loc('Bypass: ','Παράκαμψη: ')+(bypass.checked?loc('on','ενεργή'):loc('off','ανενεργή'))]);const grid=node('div','lab-eq');for(const [i,c] of bands.entries()){const bar=node('span');const n=bypass.checked?0:Number(c.value);bar.style.setProperty('--gain',String((n+12)/24*100)+'%');bar.textContent=n+' dB';bar.title=[32,64,125,250,500,1000,2000,4000,8000,16000][i]+' Hz';grid.append(bar)}result.append(grid)};
+ }else if(slug==='crawler'){
+  const category=select('Sample feed','Δοκιμαστική ροή',[['all','All sample items','Όλα τα δείγματα'],['tech','Technology','Τεχνολογία'],['culture','Culture','Πολιτισμός']]);
+  const saved=input('Show saved sample only','Μόνο αποθηκευμένο δείγμα','checkbox','yes');
+  const items=[['tech','Sample software article','Δοκιμαστικό άρθρο λογισμικού',true],['culture','Sample museum article','Δοκιμαστικό άρθρο μουσείου',false],['tech','Sample research article','Δοκιμαστικό άρθρο έρευνας',false]];
+  render=()=>{const found=items.filter(a=>(category.value==='all'||a[0]===category.value)&&(!saved.checked||a[3]));show([loc('Sample results: ','Δοκιμαστικά αποτελέσματα: ')+found.length,...found.map(a=>loc(a[1],a[2]))])};
+ }else if(slug==='kombos'){
+  const category=select('Tool category','Κατηγορία εργαλείων',[['text','Text','Κείμενο'],['image','Image','Εικόνα'],['code','Code','Κώδικας'],['agents','Agents','Agents']]);
+  const local=input('Local-only preference','Προτίμηση τοπικής λειτουργίας','checkbox','yes');
+  const labels={text:['Draft and revise','Σύνταξη και αναθεώρηση'],image:['Create and inspect images','Δημιουργία και έλεγχος εικόνων'],code:['Review and test code','Έλεγχος και δοκιμή κώδικα'],agents:['Coordinate tasks','Συντονισμός εργασιών']};
+  render=()=>show([loc(...labels[category.value]),local.checked?loc('Check local model and hardware requirements.','Έλεγξε απαιτήσεις τοπικού μοντέλου και υλικού.'):loc('Check provider access, consent and possible costs.','Έλεγξε πρόσβαση παρόχου, συναίνεση και πιθανές χρεώσεις.'),loc('No external provider is called.','Δεν γίνεται κλήση σε εξωτερικό πάροχο.')]);
+ }else if(slug==='chronikologio'){
+  const a=input('Start date','Αρχική ημερομηνία','date','2026-01-01'),b=input('End date','Τελική ημερομηνία','date','2026-01-08');
+  render=()=>{const x=Date.parse(a.value+'T00:00:00Z'),y=Date.parse(b.value+'T00:00:00Z');show([Number.isFinite(x)&&Number.isFinite(y)?loc('Signed calendar-day difference: ','Διαφορά ημερολογιακών ημερών με πρόσημο: ')+(y-x)/86400000:loc('Choose two valid dates.','Επίλεξε δύο έγκυρες ημερομηνίες.'),loc('Calendar days only, not public holidays or business days.','Μόνο ημερολογιακές ημέρες, όχι αργίες ή εργάσιμες.')])};
+ }else if(slug==='hellenika'){
+  const mode=select('Reading mode','Λειτουργία ανάγνωσης',[['original','Original','Πρωτότυπο'],['parallel','Greek parallel','Παράλληλη ελληνική'],['triple','Triple view','Τρίγλωσση προβολή']]);
+  render=()=>{const lines=['Ὁ ἥλιος λάμπει.'];if(mode.value!=='original')lines.push('Ο ήλιος λάμπει.');if(mode.value==='triple')lines.push('The sun shines.');show([loc('Constructed language sample, not a corpus quotation.','Κατασκευασμένο γλωσσικό παράδειγμα, όχι χωρίο του corpus.'),...lines])};
+ }else if(slug==='world-literature'){
+  const page=input('Sample reading position','Δοκιμαστική θέση ανάγνωσης','range','1',{min:'1',max:'10',step:'1'});
+  const focus=input('Focus mode','Λειτουργία εστίασης','checkbox','yes');
+  render=()=>{show([loc('Sample page ','Δοκιμαστική σελίδα ')+page.value+' / 10',loc('Progress: ','Πρόοδος: ')+(Number(page.value)*10)+'%',focus.checked?loc('Focus mode enabled in this example.','Λειτουργία εστίασης ενεργή στο δείγμα.'):loc('Standard reading view.','Κανονική προβολή ανάγνωσης.')]);const bar=node('progress');bar.max=10;bar.value=Number(page.value);bar.setAttribute('aria-label',loc('Example reading progress','Πρόοδος δοκιμαστικής ανάγνωσης'));result.append(bar)};
+ }else if(slug==='enfia'){
+  const year=select('Compare sample years','Σύγκριση δοκιμαστικών ετών',[['2025','2024 → 2025','2024 → 2025'],['2026','2025 → 2026','2025 → 2026']]);
+  render=()=>show([loc('Fictional property record · area: ','Εικονική εγγραφή ακινήτου · επιφάνεια: ')+(year.value==='2025'?'70 → 75 m² (+5)':'75 → 75 m² (0)'),loc('Demonstration only: no tax estimate or filing recommendation.','Μόνο επίδειξη: χωρίς εκτίμηση φόρου ή σύσταση δήλωσης.')]);
+ }else if(slug==='opsis-ui'){
+  const style=select('Sample control style','Δοκιμαστικό στυλ χειριστηρίου',[['round','Rounded','Στρογγυλεμένο'],['square','Square','Τετράγωνο']]);
+  const enabled=input('Enabled state','Ενεργή κατάσταση','checkbox','yes');enabled.checked=true;controls.at(-1).checked=true;
+  render=()=>{show([loc('Illustrative web control; not the native design library.','Ενδεικτικό στοιχείο web· όχι η εγγενής βιβλιοθήκη σχεδιασμού.')]);const sample=node('button','secondary lab-sample');sample.type='button';sample.disabled=!enabled.checked;sample.style.borderRadius=style.value==='round'?'20px':'2px';sample.textContent=enabled.checked?loc('Enabled sample','Ενεργό δείγμα'):loc('Disabled sample','Ανενεργό δείγμα');sample.addEventListener('click',()=>{sample.textContent=loc('Clicked','Πατήθηκε')});result.append(sample)};
+ }
+ function syncLab(){for(const [e,en,el] of words)e.textContent=loc(en,el);render()}
+ reset.addEventListener('click',()=>{for(const x of controls){x.control.value=x.value;if(x.control.type==='checkbox')x.control.checked=x.checked}render()});
+ lab.append(title,intro,heading,inputs,result,reset,link);host.querySelector('.feature-list').before(lab);new MutationObserver(syncLab).observe(root,{attributes:true,attributeFilter:['lang']});syncLab();
+}
+
 function localizeTourControls(){const el=root.lang==='el';for(const demo of all('[data-demo]',host)){demo.querySelector('[data-prev]').setAttribute('aria-label',el?'Προηγούμενο βήμα':'Previous step');demo.querySelector('[data-next]').setAttribute('aria-label',el?'Επόμενο βήμα':'Next step');}host.querySelector('.feature-index-grid')?.setAttribute('aria-label',el?'Πλοήγηση λειτουργιών':'Feature navigation');}new MutationObserver(localizeTourControls).observe(root,{attributes:true,attributeFilter:['lang']});localizeTourControls();
 sync();new MutationObserver(sync).observe(root,{attributes:true,attributeFilter:['data-theme','lang']});
 const jumps=all('.feature-jump',host);if(jumps.length&&'IntersectionObserver' in window){const links=new Map(jumps.map(a=>[a.hash.slice(1),a]));const mark=id=>{for(const [key,a] of links){if(key===id)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')}};const active=new Set();const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting)active.add(e.target);else active.delete(e.target)}const visible=[...active].sort((a,b)=>Math.abs(a.getBoundingClientRect().top)-Math.abs(b.getBoundingClientRect().top))[0];if(visible)mark(visible.id)},{rootMargin:'-12% 0px -52% 0px'});all('.feature-row',host).forEach(row=>observer.observe(row));jumps.forEach(a=>a.addEventListener('click',()=>mark(a.hash.slice(1))));}
