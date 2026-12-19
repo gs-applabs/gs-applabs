@@ -17310,6 +17310,31 @@
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
         "release": false
+      },
+      {
+        "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-19",
+        "date": "2026-12-19",
+        "sourceChanges": [
+          {
+            "repo": "san-shmera",
+            "branch": "feat/r4-calendar-nonvisual",
+            "commit": "2c4e802048110f3c683701eefdcca693c2b4edf3",
+            "scope": "Persistent Never/Once/Always intro settings, modal preview, one-shot admission, isolated exit status, EL/EN and WPF smoke"
+          }
+        ],
+        "observedCi": [
+          {
+            "id": 50466906809,
+            "status": "queued"
+          },
+          {
+            "id": 50466906820,
+            "status": "queued"
+          }
+        ],
+        "certificationCreditAdded": 0,
+        "fullSourceCompletionPercent": null,
+        "release": false
       }
     ],
     "scopeChanges": [
@@ -17480,11 +17505,11 @@
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
-      "run": 50464697699,
-      "artifact": 17300292218,
+      "run": 50466327372,
+      "artifact": 17301131679,
       "result": "success",
-      "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
-      "nextBase": "57891f223f301cc2b90b6679467ad13672df69e0",
+      "base": "57891f223f301cc2b90b6679467ad13672df69e0",
+      "nextBase": "2c4e802048110f3c683701eefdcca693c2b4edf3",
       "nextVerification": "pending"
     },
     "kombos": {

@@ -203,11 +203,11 @@
       },
       "candidateAdapter": {
         "status": "workflow-pass",
-        "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
-        "run": 50464697699,
-        "artifact": 17300292218,
+        "base": "57891f223f301cc2b90b6679467ad13672df69e0",
+        "run": 50466327372,
+        "artifact": 17301131679,
         "targetRefChanged": false,
-        "nextBase": "57891f223f301cc2b90b6679467ad13672df69e0",
+        "nextBase": "2c4e802048110f3c683701eefdcca693c2b4edf3",
         "nextVerification": "pending"
       }
     },
