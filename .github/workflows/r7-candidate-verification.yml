@@ -88,10 +88,10 @@ jobs:
               sha256sum wpf/OptimizerWpf/Assets/intro/intro.mp4 wpf/OptimizerWpf/Assets/intro/poster-clean.png
             fi
           )
-          verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
+          verify_candidate GearWin GearWin 92e737d18598204ad776e24c9a534b946f122283
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
-          verify_candidate san-shmera Chronikologio 81756785874e304e197ade8fc320a47d22bce0eb
-          verify_candidate Kombos Kombos d5acb8d93338a8b7eb6c284b6eda5df0559990b0
+          verify_candidate san-shmera Chronikologio 912408ea22ae3b3267a0c5100b9d3525e430911c
+          verify_candidate Kombos Kombos 46963a831ffd04c1f75cd1e162a65179d3bbac63
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
         with:
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: 'd5acb8d93338a8b7eb6c284b6eda5df0559990b0'
+          ref: '46963a831ffd04c1f75cd1e162a65179d3bbac63'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -164,7 +164,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/san-shmera
-          ref: '81756785874e304e197ade8fc320a47d22bce0eb'
+          ref: '912408ea22ae3b3267a0c5100b9d3525e430911c'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
@@ -202,7 +202,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: 'd5acb8d93338a8b7eb6c284b6eda5df0559990b0'
+          ref: '46963a831ffd04c1f75cd1e162a65179d3bbac63'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:
