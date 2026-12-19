@@ -95,6 +95,25 @@ def replace_pin(b,old,new,path):
     matches=list(re.finditer(re.escape(old.encode()),b,re.I))
     req(len(matches)==1,'unexpected pin count: '+path)
     m=matches[0];return b[:m.start()]+(new.upper() if m.group().isupper() else new).encode()+b[m.end():]
+def chronikologio_changes(head,assets,pins):
+    check_repo('san-shmera')
+    root='src/Chronikologio.Wpf/'
+    video=root+'Assets/intro/intro.mp4'
+    poster=root+'Assets/intro/poster-clean.png'
+    req(git('rev-parse',head+':src/Chronikologio.Windows/chronikologio.ico').decode().strip()=='d7733fa6c922d7b03bb3497bfccf80857c797535','Chronikologio icon changed')
+    old='00b9708964c7caa540edce7b9ed223f0101d083772292fd47140984b033f3d29'
+    req(sha(current(head,video))==old,'Chronikologio old video mismatch')
+    req(git('rev-parse',head+':'+poster).decode().strip()=='8fbafbfc62118bdbc49c05e04d89d7570c5b77d5','Chronikologio old poster mismatch')
+    path=root+'IntroWindow.cs'
+    project=current(head,root+'Chronikologio.Wpf.csproj')
+    req(b'<None Include="Assets/intro/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest"/>' in project,'Chronikologio publish contract changed')
+    player=current(head,path)
+    req(b'Path.Combine(Folder,"intro.mp4")' in player and b'Path.Combine(Folder,"poster-clean.png")' in player,'Chronikologio player paths changed')
+    changes={video:assets['Chronikologio.mp4'],poster:assets['posters/Chronikologio.png'],
+             path:replace_pin(player,old,pins['Chronikologio.mp4'],path)}
+    found=git('grep','-i','-l',old,head,'--','src','installer','tools','.github').decode().splitlines()
+    req(all(s.split(':',1)[1] in changes for s in found),'additional active Chronikologio pins must be reviewed')
+    return changes
 def changes_for(head,mode,app,raw,assets,pins):
     if mode=='archive':
         check_repo('gs-applabs'); root='assets/intro-r7/'
@@ -104,7 +123,8 @@ def changes_for(head,mode,app,raw,assets,pins):
         changes={root+app+'.mp4':assets[app+'.mp4'],root+'poster.png':assets['posters/'+app+'.png'],root+'SHA256SUMS.txt':f"{pins[app+'.mp4']}  {app}.mp4\n{pins['posters/'+app+'.png']}  poster.png\n".encode()}
     else:
         if app=='Media-Suite': return media_changes(head,assets,pins)
-        req(app=='GearWin','only GearWin and Media Suite have active-candidate adapters; use stage for other apps');check_repo('GearWin')
+        if app=='Chronikologio': return chronikologio_changes(head,assets,pins)
+        req(app=='GearWin','only GearWin, Media Suite and Chronikologio have active-candidate adapters; use stage for other apps');check_repo('GearWin')
         root='wpf/OptimizerWpf/';video=root+'Assets/intro/intro.mp4';poster=root+'Assets/intro/poster-clean.png'
         req(git('rev-parse',head+':'+root+'AppIcon.ico').decode().strip()==GEAR_ICON,'GearWin icon changed')
         req(sha(current(head,video))==GEAR_OLD,'GearWin old video mismatch')

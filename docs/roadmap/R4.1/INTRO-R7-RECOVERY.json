@@ -182,6 +182,12 @@
         "result": "success",
         "targetRefChanged": false,
         "retentionDays": 30
+      },
+      "candidateAdapter": {
+        "status": "implemented-awaiting-exact-CI",
+        "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
+        "mode": "detached-active-player-candidate",
+        "targetRefChanged": false
       }
     },
     {
