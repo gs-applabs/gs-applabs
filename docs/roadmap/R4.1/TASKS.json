@@ -757,7 +757,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O01.1",
+            "GS2-O01.2",
+            "GS2-O01.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O02",
@@ -786,6 +807,25 @@
           "scope": "Existing 8-direction resizing, side auto-hide and drag scroll retained; perpendicular-axis work-area recovery during edge resize, three geometry regression assertions. Physical mixed-DPI acceptance pending.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O02.1",
+            "GS2-O02.2",
+            "GS2-O02.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -989,6 +1029,25 @@
           "scope": "Shell Picker uses DPI-adjusted available client width for labels; action panel wraps; no shell admission or recovery changes.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O03.1",
+            "GS2-O03.2",
+            "GS2-O03.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -1014,7 +1073,28 @@
           "commit": "f02fe53bed0c9bdf01850bda5a7c88b3e0841f44",
           "scope": "Independent era chrome choice, eight profiles, custom caption on three OPSIS windows, existing secondary palette owner and DWM material request with painted fallback. Claude verification pending."
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O04.1",
+            "GS2-O04.2",
+            "GS2-O04.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O05",
@@ -1247,6 +1327,25 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/c973babacca23c2d0e770d7f2e31fe8eaeee7741/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Enable existing tray status reader for Spectrum.",
           "ciObservation": "Core failed at source contract battery guard moved to shared classifier; design and installer passed, other workflows pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O05.1",
+            "GS2-O05.2",
+            "GS2-O05.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -1460,6 +1559,25 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/f1082b2bcc5c731194b70cf804d772851e8ffa70/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Start action rail and canonical mark header.",
           "ciObservation": "All five exact workflows passed."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O06.1",
+            "GS2-O06.2",
+            "GS2-O06.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -1571,6 +1689,25 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Premium painted material for role icons at 32 DIP and above.",
           "ciObservation": "New CI queued; no physical or GPU certification."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O07.1",
+            "GS2-O07.2",
+            "GS2-O07.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -1647,6 +1784,25 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Source test verifies shared battery classifier and widget call; no waiver.",
           "ciObservation": "New CI queued; no physical or GPU certification."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O08.1",
+            "GS2-O08.2",
+            "GS2-O08.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -1666,7 +1822,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O09.1",
+            "GS2-O09.2",
+            "GS2-O09.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O10",
@@ -1684,7 +1861,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O10.1",
+            "GS2-O10.2",
+            "GS2-O10.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "CINEMATIC",
@@ -2004,7 +2202,34 @@
           }
         ]
       },
-      "next": "Complete residual implementation, assets/model integration and installer source reconciliation, then consolidated Claude QA of final pinned candidate."
+      "next": "Complete residual implementation, assets/model integration and installer source reconciliation, then consolidated Claude QA of final pinned candidate.",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O11.1",
+            "GS2-O11.2",
+            "GS2-O11.3",
+            "GS2-O12.1",
+            "GS2-O12.2",
+            "GS2-O12.3",
+            "GS2-O13.1",
+            "GS2-O13.2",
+            "GS2-O13.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O14",
@@ -2029,7 +2254,28 @@
           "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
           "scope": "Integrated self-contained installer source; actual exact upgrade CI pending."
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O14.1",
+            "GS2-O14.2",
+            "GS2-O14.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-ACCEPT",
@@ -2051,7 +2297,31 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS2-O15.1",
+            "GS2-O15.2",
+            "GS2-O15.3",
+            "GS3-O29.1",
+            "GS3-O29.2",
+            "GS3-O29.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "OpsisMediaSuite-M01",
@@ -3741,7 +4011,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O16.1",
+            "GS3-O16.2",
+            "GS3-O16.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O17",
@@ -3759,7 +4050,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O17.1",
+            "GS3-O17.2",
+            "GS3-O17.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O18",
@@ -3777,7 +4089,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O18.1",
+            "GS3-O18.2",
+            "GS3-O18.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O19",
@@ -3802,7 +4135,28 @@
           "merge": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
           "scope": "Integrated scoped native shell/start/era or reliability source; complete criterion assessment pending."
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O19.1",
+            "GS3-O19.2",
+            "GS3-O19.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O20",
@@ -3831,7 +4185,28 @@
           "commit": "c368bda95587426713a4673b81a86e1716289121",
           "scope": "Companion Start visual profile separation, era art, grouped Explorer edits and Windhawk bounded inventory/readback; exact acceptance pending."
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O20.1",
+            "GS3-O20.2",
+            "GS3-O20.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O21",
@@ -3849,7 +4224,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O21.1",
+            "GS3-O21.2",
+            "GS3-O21.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O22",
@@ -3867,7 +4263,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O22.1",
+            "GS3-O22.2",
+            "GS3-O22.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-UI-ADOPTION",
@@ -3885,7 +4302,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O23.1",
+            "GS3-O23.2",
+            "GS3-O23.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O24",
@@ -4009,6 +4447,25 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Independent PASS36 artifact integrity and explicit light/dark caption evidence palette; physical review pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O24.1",
+            "GS3-O24.2",
+            "GS3-O24.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -4034,7 +4491,28 @@
           "commit": "5a591eb4fd635c2dedfa9b6e3e028119bc783f4a",
           "scope": "Bounded Rainmeter scalar parameters"
         }
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O25.1",
+            "GS3-O25.2",
+            "GS3-O25.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O26",
@@ -4324,6 +4802,25 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Independent PASS36 artifact integrity and explicit light/dark caption evidence palette; physical review pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O26.1",
+            "GS3-O26.2",
+            "GS3-O26.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
         }
       ]
     },
@@ -4343,7 +4840,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O27.1",
+            "GS3-O27.2",
+            "GS3-O27.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "Opsis-O28",
@@ -4361,7 +4879,28 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-39",
+          "state": "criterion-evidence-crosswalk",
+          "branch": "develop/3.6.0.3800",
+          "head": "302d0c2c67995b043bc1a17786fe3553eaf98d2c",
+          "commits": [
+            "302d0c2c67995b043bc1a17786fe3553eaf98d2c"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/302d0c2c67995b043bc1a17786fe3553eaf98d2c/docs/R41-P39-CRITERIA-CROSSWALK.json",
+          "criteria": [
+            "GS3-O28.1",
+            "GS3-O28.2",
+            "GS3-O28.3"
+          ],
+          "scope": "Owner paths and exact/ancestor workflow evidence crosswalked; not full semantic or original acceptance review."
+        }
+      ]
     },
     {
       "id": "OpsisNewsCrawler-UI-ADOPTION",
