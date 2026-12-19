@@ -24,6 +24,8 @@ with sync_playwright() as p:
         timing=page.evaluate("()=>{const n=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:n.domContentLoadedEventEnd,resources:performance.getEntriesByType('resource').length,localTransferredBytes:performance.getEntriesByType('resource').filter(r=>r.name.startsWith(location.origin+'/')).reduce((n,r)=>n+r.transferSize,0)}}")
         report.append({"route":route or "/","width":width,"theme":theme,"lab_open":bool(lab.count()),"violations":result["violations"],"incomplete":result["incomplete"],"passed_rules":len(result["passes"]),"timing":timing})
         print(route or "/",width,theme,"axe violations:",len(result["violations"]),flush=True)
+        for v in result["violations"]:
+            print("AXE",v["id"],[(n["target"],n.get("failureSummary","")) for n in v["nodes"][:3]],flush=True)
         context.close()
     browser.close()
 (out/"accessibility-performance-baseline.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
