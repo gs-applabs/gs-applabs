@@ -1750,6 +1750,21 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/a48f052307ae0f05742e942c522b83285ddd2c77/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Compact Explorer navigation and small file icon geometry."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-42",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "7288434859c8142a59baf1ac41952073db9a955a",
+          "commits": [
+            "953de55d5cc4dea97c63f1d9346e6b6bad03736c",
+            "7288434859c8142a59baf1ac41952073db9a955a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/7288434859c8142a59baf1ac41952073db9a955a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
+          "scope": "XP toolbar and Vista/7 address history dropdown uses bounded per-tab history, current cursor and identity checks; restores breadcrumb after tab switch."
         }
       ]
     },
@@ -4380,6 +4395,15 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
           "scope": "Reviewed public candidate 521428b native and earlier host steps passed; unified package and WPF failed. Exact current preview workflow uses that source, normal dependency unchanged."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-41-CI-RESULT",
+          "state": "exact-opt-in-ci-pass",
+          "head": "2cfa29e4ef34b2628196004ab84523d82391db46",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "scope": "Exact opt-in preview workflows 50482081302 and 50482127233 succeeded; artifact 17307696334 manifest available. 41A 5/5, 41B 4/5 (design metadata), 41C 4/4. Production pin unchanged, upstream unified/WPF and physical QA open. Aggregate design-register correction pending."
         }
       ]
     },
@@ -4554,6 +4578,21 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
           "scope": "PASS40 518/518 PNG verified independently, 12+16 icon sheets and six surface sheets declared; selected dark 16 logical sheet inspected; one compact border diagnostic, not visual acceptance."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-42",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "7288434859c8142a59baf1ac41952073db9a955a",
+          "commits": [
+            "953de55d5cc4dea97c63f1d9346e6b6bad03736c",
+            "7288434859c8142a59baf1ac41952073db9a955a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/7288434859c8142a59baf1ac41952073db9a955a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
+          "scope": "XP green solid arrows, Vista deep blue split gloss and 7 lighter blue split gloss; 16 logical pixel personal folder emblems on existing era-specific bases."
         }
       ]
     },
@@ -4955,6 +4994,21 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/3e3730c7ab6168a72d04e1b970dd0f5b36f227ac/docs/SIGNATURE-COMPOSITION-PREVIEW.md",
           "scope": "Opt-in host capture frame epoch, stale WebView/handle identity and expiry guards; shared existing binder; current preview CI pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-HISTORICAL-ULTRA-GIGA-42",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "7288434859c8142a59baf1ac41952073db9a955a",
+          "commits": [
+            "953de55d5cc4dea97c63f1d9346e6b6bad03736c",
+            "7288434859c8142a59baf1ac41952073db9a955a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/7288434859c8142a59baf1ac41952073db9a955a/docs/R41-HISTORICAL-SHELL-FIDELITY.md",
+          "scope": "Reference ledger for XP/Vista/7 history and icons; no claims of full shell or native Libraries parity."
         }
       ]
     },
