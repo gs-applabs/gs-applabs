@@ -17166,5 +17166,58 @@
     ],
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "enfiaClaudeClosureR41": {
+    "date": "2026-12-19",
+    "repo": "gs-applabs/EnfiaPro",
+    "branch": "r41/enfia-closure",
+    "candidateSha": "7145bcef82507ee8fd3284330daa0a3517279456",
+    "baseSha": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+    "mergedToMain": false,
+    "productionRelease": false,
+    "rulePackSha256": "24ae1695d375ce455127701b65262a54f41afae816d132fcf8f4a032ddd83302",
+    "branchDisposition": "4 non-main remote branches contained in main at fa8e76d; 0 open PRs; none deleted",
+    "ci": {
+      "run": 50453464642,
+      "conclusion": "success",
+      "tests": "999/999",
+      "installerAcceptance": "baseline 0, injected failed upgrade exit 5 with rollback, version upgrade 0, explicit reinstall 0",
+      "installerSha256": "b7860a16c64c909b2b9d23ae14000798e3be66b219819c4c079637dd8c2c0c66",
+      "artifacts": {
+        "enfia-test-results": 17295478904,
+        "enfia-exact-installer": 17295379697,
+        "enfia-installer-acceptance": 17294714799
+      }
+    },
+    "visualEvidence": {
+      "run": 50453470732,
+      "screenshots": 55,
+      "review": "AI review of sources and transfer views after two layout fixes; baseline 55 of fa8e76d reviewed (run 50292250929); no human review claimed",
+      "artifactDigests": {
+        "Light": "sha256:f8828bedfd2a1c328a7b3c716c510256e33387902669d425615c14cec22c20b1",
+        "Dark": "sha256:5ac84e42813e7baa5fa28fb008069c5d6e71e3a20eab16cabe16e5e0e59cccf9",
+        "Sepia": "sha256:dbd4758df204a71f59b080f0a599ba2982e2fa73b7072314e39783e9311a59a8",
+        "Midnight": "sha256:595fe04197a2a7a9a04a2b728923996b30b4a253db6533fa6d0e2e6017fec71c",
+        "Forest": "sha256:748ea71f17a41c828fd759bcbf5e3f40e2eca2e848559c0ac103dfbe698dbde8"
+      }
+    },
+    "gates": {
+      "E-01": "closed",
+      "E-02": "partial: exact WPF 0.7 producer acceptance not run on candidate",
+      "E-03": "closed in CI failure injection; physical power-loss NOT VERIFIED",
+      "E-04": "partial, legal gate blocked: official sources and independent human review",
+      "E-05": "partial: high contrast, 100-200% DPI, keyboard/accessibility, physical review NOT VERIFIED",
+      "E-06": "blocked: official E9 forms up to 2022, B6/B8 data, GS3-E07 original scope, real assessments",
+      "E-07": "partial: signing, hosting and release authority are owner decisions"
+    },
+    "implementationGates": {
+      "closed": 2,
+      "total": 7
+    },
+    "certification": {
+      "verified": 12,
+      "total": 24,
+      "added": 0
+    }
   }
 }

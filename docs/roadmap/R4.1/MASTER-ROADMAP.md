@@ -1095,3 +1095,10 @@ Owner confirmed the Glass Spectrum from the OPSIS intro is the canonical website
 
 - Source delivery [0e0a1d0](https://github.com/gs-applabs/gs-applabs/commit/0e0a1d095bd316d761ea0f590db3a52de2583381): explicit offline document-route allowlist, successful HTML-only guide cache with redirect rejection, activation-aware opt-in UI and retained cache removal feedback. New Chromium regression exercises actual network-offline mode, all 109 manual records, absence of release links, non-document route exclusion, unregister and cache removal.
 - Readback 10/10 source paths; JS parse 2/2; catalogue regression 28/28; six-release snapshot unchanged, approval and mirror maps empty. [CI 50453881203](https://github.com/gs-applabs/gs-applabs/actions/runs/50453881203) pending; prior [CI 50453542556](https://github.com/gs-applabs/gs-applabs/actions/runs/50453542556) still running media build at inspection. No new Lighthouse/axe or offline runtime certification claimed. R7 approval, SourceForge authorization, real devices and Pages configuration remain open.
+
+### 2026-12-19 — ENFIA Pro, Claude R4.1 closure candidate
+
+- Candidate [7145bce](https://github.com/gs-applabs/EnfiaPro/commit/7145bcef82507ee8fd3284330daa0a3517279456) on `r41/enfia-closure` (base fa8e76d). Not merged, no release.
+- [CI 50453464642](https://github.com/gs-applabs/EnfiaPro/actions/runs/50453464642): 999/999 tests; installer baseline, injected failed upgrade with automatic rollback, version upgrade and reinstall passed. [Visual 50453470732](https://github.com/gs-applabs/EnfiaPro/actions/runs/50453470732): 55 captures; two layout defects fixed.
+- Handoff gates: **2/7 closed** (E-01, E-03 in CI), E-02/E-04/E-05/E-07 partial, E-06 blocked. Certification stays **12/24 (50.00%)**, no credit added.
+- NOT VERIFIED: physical Windows, power loss, high contrast, 100–200% DPI, legal accuracy. Details: `TASKS.json` → `enfiaClaudeClosureR41`.
