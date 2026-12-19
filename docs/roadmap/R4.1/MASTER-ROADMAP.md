@@ -1150,3 +1150,15 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 
 ### 2026-12-19 — Chronikologio ULTRA GIGA 19 / R7 PASS 16
 - [2c4e802](https://github.com/gs-applabs/san-shmera/commit/2c4e802048110f3c683701eefdcca693c2b4edf3): persistent intro modes, modal preview, opt-in and smoke assertions on existing branch. Exact previous R7 replay 50466327372 PASS; artifact 17301131679. Refresh detached candidate base. Windows 50466906820/WPF 50466906809 queued at observation. No active R7 replacement, release or criterion credit.
+
+## OPSIS-SIGNATURE-ULTRA-GIGA-36 (2026-12-19)
+
+- [f1082b2](https://github.com/gs-applabs/Opsis/commit/f1082b2bcc5c731194b70cf804d772851e8ffa70): Spectrum taskbar own palette, app imagery and geometric active marker. Start action rail and canonical mark header. Spectrum owned caption faces. Shared palette and six component sheets. Signature palette and caption geometry. All five exact workflows passed. No new criterion credit. Historical baseline 35/87 evidenced, 29/87 verified, current full scope unmeasured. No production release.
+
+## OPSIS-SIGNATURE-ULTRA-GIGA-37 (2026-12-19)
+
+- [c973bab](https://github.com/gs-applabs/Opsis/commit/c973babacca23c2d0e770d7f2e31fe8eaeee7741): Enable existing tray status reader for Spectrum. Explorer common palette. Existing quick settings widget/flyout state and settings links. Shared palette in Explorer and flyout. Spectrum tray integrated into existing owner. Core failed at source contract battery guard moved to shared classifier; design and installer passed, other workflows pending. No new criterion credit. Historical baseline 35/87 evidenced, 29/87 verified, current full scope unmeasured. No production release.
+
+## OPSIS-SIGNATURE-ULTRA-GIGA-38 (2026-12-19)
+
+- [8823486](https://github.com/gs-applabs/Opsis/commit/882348685716920e3bfb32b87f224ab937da462b): Premium painted material for role icons at 32 DIP and above. Source test verifies shared battery classifier and widget call; no waiver. Six new dark background icon sheets; existing integrity checks retained. Painted material separate from opt-in GPU composition. Provider acceptance still open. New CI queued; no physical or GPU certification. No new criterion credit. Historical baseline 35/87 evidenced, 29/87 verified, current full scope unmeasured. No production release.

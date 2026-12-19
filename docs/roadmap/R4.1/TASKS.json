@@ -1217,6 +1217,36 @@
           },
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
           "scope": "GS2-O05: historical taskbar, state and grouped DWM previews, explicit app ID grouping, subset of Jump Lists; broader appearance persistence, rollback and live shell acceptance remain."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-36",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "f1082b2bcc5c731194b70cf804d772851e8ffa70",
+          "commits": [
+            "f1082b2bcc5c731194b70cf804d772851e8ffa70"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/f1082b2bcc5c731194b70cf804d772851e8ffa70/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Spectrum taskbar own palette, app imagery and geometric active marker.",
+          "ciObservation": "All five exact workflows passed."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-37",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "c973babacca23c2d0e770d7f2e31fe8eaeee7741",
+          "commits": [
+            "c973babacca23c2d0e770d7f2e31fe8eaeee7741"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c973babacca23c2d0e770d7f2e31fe8eaeee7741/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Enable existing tray status reader for Spectrum.",
+          "ciObservation": "Core failed at source contract battery guard moved to shared classifier; design and installer passed, other workflows pending."
         }
       ]
     },
@@ -1415,6 +1445,21 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Existing Spectrum Start quick-access icons; action semantics unchanged."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-36",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "f1082b2bcc5c731194b70cf804d772851e8ffa70",
+          "commits": [
+            "f1082b2bcc5c731194b70cf804d772851e8ffa70"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/f1082b2bcc5c731194b70cf804d772851e8ffa70/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Start action rail and canonical mark header.",
+          "ciObservation": "All five exact workflows passed."
         }
       ]
     },
@@ -1481,6 +1526,51 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Spectrum Explorer no longer maps icon art to Windows 11; all 37 shared roles authored."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-36",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "f1082b2bcc5c731194b70cf804d772851e8ffa70",
+          "commits": [
+            "f1082b2bcc5c731194b70cf804d772851e8ffa70"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/f1082b2bcc5c731194b70cf804d772851e8ffa70/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Spectrum owned caption faces.",
+          "ciObservation": "All five exact workflows passed."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-37",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "c973babacca23c2d0e770d7f2e31fe8eaeee7741",
+          "commits": [
+            "c973babacca23c2d0e770d7f2e31fe8eaeee7741"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c973babacca23c2d0e770d7f2e31fe8eaeee7741/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Explorer common palette.",
+          "ciObservation": "Core failed at source contract battery guard moved to shared classifier; design and installer passed, other workflows pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-38",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "882348685716920e3bfb32b87f224ab937da462b",
+          "commits": [
+            "882348685716920e3bfb32b87f224ab937da462b"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Premium painted material for role icons at 32 DIP and above.",
+          "ciObservation": "New CI queued; no physical or GPU certification."
         }
       ]
     },
@@ -1527,6 +1617,36 @@
           },
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2864c4e2e7420eaf0aaf84f5463f724efe4a0dbe/docs/R41-P34-EVIDENCE-RECONCILIATION.md",
           "scope": "GS2-O08: actual tray state/volume and 11 Quick Settings routing; broader session tests remain."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-37",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "c973babacca23c2d0e770d7f2e31fe8eaeee7741",
+          "commits": [
+            "c973babacca23c2d0e770d7f2e31fe8eaeee7741"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c973babacca23c2d0e770d7f2e31fe8eaeee7741/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Existing quick settings widget/flyout state and settings links.",
+          "ciObservation": "Core failed at source contract battery guard moved to shared classifier; design and installer passed, other workflows pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-38",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "882348685716920e3bfb32b87f224ab937da462b",
+          "commits": [
+            "882348685716920e3bfb32b87f224ab937da462b"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Source test verifies shared battery classifier and widget call; no waiver.",
+          "ciObservation": "New CI queued; no physical or GPU certification."
         }
       ]
     },
@@ -3830,6 +3950,51 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Independent six-size component-art matrix and shell picker schematic; live DPI pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-36",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "f1082b2bcc5c731194b70cf804d772851e8ffa70",
+          "commits": [
+            "f1082b2bcc5c731194b70cf804d772851e8ffa70"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/f1082b2bcc5c731194b70cf804d772851e8ffa70/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Shared palette and six component sheets.",
+          "ciObservation": "All five exact workflows passed."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-37",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "c973babacca23c2d0e770d7f2e31fe8eaeee7741",
+          "commits": [
+            "c973babacca23c2d0e770d7f2e31fe8eaeee7741"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c973babacca23c2d0e770d7f2e31fe8eaeee7741/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Shared palette in Explorer and flyout.",
+          "ciObservation": "Core failed at source contract battery guard moved to shared classifier; design and installer passed, other workflows pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-38",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "882348685716920e3bfb32b87f224ab937da462b",
+          "commits": [
+            "882348685716920e3bfb32b87f224ab937da462b"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Six new dark background icon sheets; existing integrity checks retained.",
+          "ciObservation": "New CI queued; no physical or GPU certification."
         }
       ]
     },
@@ -4086,6 +4251,51 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/cb006088c2cad32a4b792a464d764f7d1cfdc2c7/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Original Spectrum shell icon family and preserved canonical Start mark; taskbar and window chrome refinements remain."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-36",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "f1082b2bcc5c731194b70cf804d772851e8ffa70",
+          "commits": [
+            "f1082b2bcc5c731194b70cf804d772851e8ffa70"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/f1082b2bcc5c731194b70cf804d772851e8ffa70/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Signature palette and caption geometry.",
+          "ciObservation": "All five exact workflows passed."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-37",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "c973babacca23c2d0e770d7f2e31fe8eaeee7741",
+          "commits": [
+            "c973babacca23c2d0e770d7f2e31fe8eaeee7741"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/c973babacca23c2d0e770d7f2e31fe8eaeee7741/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Spectrum tray integrated into existing owner.",
+          "ciObservation": "Core failed at source contract battery guard moved to shared classifier; design and installer passed, other workflows pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-38",
+          "state": "partial-source",
+          "branch": "develop/3.6.0.3800",
+          "head": "882348685716920e3bfb32b87f224ab937da462b",
+          "commits": [
+            "882348685716920e3bfb32b87f224ab937da462b"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Painted material separate from opt-in GPU composition. Provider acceptance still open.",
+          "ciObservation": "New CI queued; no physical or GPU certification."
         }
       ]
     },
