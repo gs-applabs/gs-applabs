@@ -3995,6 +3995,20 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Six new dark background icon sheets; existing integrity checks retained.",
           "ciObservation": "New CI queued; no physical or GPU certification."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-38B",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32",
+          "commits": [
+            "a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Independent PASS36 artifact integrity and explicit light/dark caption evidence palette; physical review pending."
         }
       ]
     },
@@ -4296,6 +4310,20 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/882348685716920e3bfb32b87f224ab937da462b/docs/R41-P35-SPECTRUM-SIGNATURE.md",
           "scope": "Painted material separate from opt-in GPU composition. Provider acceptance still open.",
           "ciObservation": "New CI queued; no physical or GPU certification."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "OPSIS-SIGNATURE-ULTRA-GIGA-38B",
+          "state": "partial-source-ci-pending",
+          "branch": "develop/3.6.0.3800",
+          "head": "a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32",
+          "commits": [
+            "a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/blob/a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32/docs/R41-P35-SPECTRUM-SIGNATURE.md",
+          "scope": "Independent PASS36 artifact integrity and explicit light/dark caption evidence palette; physical review pending."
         }
       ]
     },

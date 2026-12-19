@@ -1165,3 +1165,7 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 
 ### 2026-12-19 — R7 PASS 17
 - Kombos [fe51f23](https://github.com/gs-applabs/gs-applabs/commit/fe51f23564ed1dde1c687296b0afe9444c71c29c): persistent intro settings, modal preview, motion-safe existing splash and tests in detached candidate importer. CI 50467537259 queued. Chronikologio exact R7 replay 50466980055 PASS, artifact 17301705963. No production activation, no new historical criterion credit.
+
+## OPSIS-SIGNATURE-ULTRA-GIGA-38B (2026-12-19)
+
+- [a34f529](https://github.com/gs-applabs/Opsis/commit/a34f5297f9b92dc4ef057dc1bb1dcc4c6692eb32): downloaded artifact 17301206344, independently verified 222 PNG hashes, dimensions, nonempty alpha, six surface sheets and ZIP CRC. Corrected component caption palette selection after examining light/dark sheets. PASS37 plugin failure reproduced same source assertion as core; repaired in 38A, fresh CI pending. No new criterion credit or production release.
