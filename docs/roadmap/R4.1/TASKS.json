@@ -17020,7 +17020,15 @@
         ],
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "finalCi": {
+          "push": [
+            50340396897,
+            50340396877
+          ],
+          "result": "success",
+          "otherPrFootprint": "cancelled"
+        }
       },
       {
         "pass": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-16",
@@ -17046,7 +17054,17 @@
         ],
         "certificationCreditAdded": 0,
         "fullSourceCompletionPercent": null,
-        "release": false
+        "release": false,
+        "finalCi": {
+          "push": [
+            50340628943
+          ],
+          "prWpf": 50340638698,
+          "prWindows": 50340638619,
+          "result": "success",
+          "prFootprint": 50340638697,
+          "prFootprintConclusion": "cancelled"
+        }
       }
     ],
     "scopeChanges": [
@@ -17092,5 +17110,61 @@
         "reason": "Exact current software and installer tests passed; remaining independent legal/original forms/official geographic and physical/release acceptance gates and automatic failed-installer rollback not closed. Pause ENFIA while addressing actionable Chronikologio residuals; not a completed application."
       }
     }
+  },
+  "finalDeliveryHandoff20261219": {
+    "authority": "Owner explicit request to complete Kombos and Chronikologio for handoff, prepare Media Suite and ENFIA Pro Claude files; R4.1 only",
+    "date": "2026-12-19",
+    "sourceProgress": [
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "head": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
+        "scope": "Anywhere bounded scrollable UI, corrected shortcut hints in 4 languages, command palette match count and safe activation, keyboard guard",
+        "ci": [
+          {
+            "id": 50450340203,
+            "result": "success"
+          }
+        ],
+        "fullSourceClosure": false
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "feat/r4-calendar-nonvisual",
+        "head": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
+        "scope": "Pass17 bounded cross-search, Enter behavior and polite result status, synthetic assertions",
+        "ci": [
+          {
+            "id": 50450376576,
+            "result": "in_progress"
+          },
+          {
+            "id": 50450376610,
+            "result": "in_progress"
+          }
+        ],
+        "fullSourceClosure": false
+      }
+    ],
+    "handoffs": [
+      {
+        "repo": "OpsisMediaSuite",
+        "candidate": "d9dbaae2a751a8f51f3d9d96e3f10675cc6d8ecf",
+        "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/MEDIA-SUITE",
+        "handoffCommit": "f035e1f8b5461bdc66c045fa3cc9d6b0ea63c055",
+        "executionOwner": "CLAUDE",
+        "sourceAndVisualGatesOpen": true
+      },
+      {
+        "repo": "EnfiaPro",
+        "candidate": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+        "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/ENFIA-PRO",
+        "handoffCommit": "f035e1f8b5461bdc66c045fa3cc9d6b0ea63c055",
+        "executionOwner": "CLAUDE",
+        "sourceAndVisualGatesOpen": true
+      }
+    ],
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
