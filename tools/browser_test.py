@@ -48,6 +48,8 @@ with sync_playwright() as p:
         assert page.locator(".development-notice").is_visible()
         assert page.locator(".appcard .product-stage").count()==9
         assert page.locator("#downloads tbody tr").count()==6
+        assert page.locator("#gs-download-grid").get_attribute("data-prebuilt")=="true"
+        assert page.locator(".appcard .gs-platform-downloads").count()==9
         assert page.locator("#gs-download-grid .download-product").count()==9
         assert page.locator("#gs-download-grid .linux-roadmap button:disabled").count()==9
         assert page.locator("#gs-download-grid [data-platform-download]").count()==8
@@ -93,6 +95,7 @@ with sync_playwright() as p:
         page.screenshot(path=str(out/f"home-{name}.png"),full_page=True)
         page.goto(base+"features/",wait_until="domcontentloaded")
         assert page.locator(".explorer-result").count()==109
+        page.locator("#gs-app-comparison summary").click()
         page.locator("#gs-compare-left").select_option("media")
         page.locator("#gs-compare-right").select_option("gearwin")
         assert page.locator(".comparison-product").count()==2
@@ -231,6 +234,8 @@ with sync_playwright() as p:
     page=fallback.new_page()
     page.goto(base,wait_until="domcontentloaded")
     assert page.locator("#gs-hero-spotlight").is_visible()
+    assert page.locator("#gs-download-grid .download-product").count()==9
+    assert page.locator(".appcard .gs-platform-downloads").count()==9
     assert page.locator(".spot-link").get_attribute("href")=="opsis/#wallpapers"
     assert page.locator(".spot-dots button:disabled").count()==9
     assert page.locator("#gs-spot-play").is_disabled()
