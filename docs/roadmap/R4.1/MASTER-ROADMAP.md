@@ -1162,3 +1162,6 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 ## OPSIS-SIGNATURE-ULTRA-GIGA-38 (2026-12-19)
 
 - [8823486](https://github.com/gs-applabs/Opsis/commit/882348685716920e3bfb32b87f224ab937da462b): Premium painted material for role icons at 32 DIP and above. Source test verifies shared battery classifier and widget call; no waiver. Six new dark background icon sheets; existing integrity checks retained. Painted material separate from opt-in GPU composition. Provider acceptance still open. New CI queued; no physical or GPU certification. No new criterion credit. Historical baseline 35/87 evidenced, 29/87 verified, current full scope unmeasured. No production release.
+
+### 2026-12-19 — R7 PASS 17
+- Kombos [fe51f23](https://github.com/gs-applabs/gs-applabs/commit/fe51f23564ed1dde1c687296b0afe9444c71c29c): persistent intro settings, modal preview, motion-safe existing splash and tests in detached candidate importer. CI 50467537259 queued. Chronikologio exact R7 replay 50466980055 PASS, artifact 17301705963. No production activation, no new historical criterion credit.

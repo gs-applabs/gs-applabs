@@ -181,7 +181,11 @@
         "run": 50465104670,
         "artifact": 17299948784,
         "tests": 213,
-        "failures": 0
+        "failures": 0,
+        "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
+        "nextVerification": "queued",
+        "nextRun": 50467537259,
+        "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests"
       }
     },
     {
@@ -203,12 +207,12 @@
       },
       "candidateAdapter": {
         "status": "workflow-pass",
-        "base": "57891f223f301cc2b90b6679467ad13672df69e0",
-        "run": 50466327372,
-        "artifact": 17301131679,
+        "base": "2c4e802048110f3c683701eefdcca693c2b4edf3",
+        "run": 50466980055,
+        "artifact": 17301705963,
         "targetRefChanged": false,
         "nextBase": "2c4e802048110f3c683701eefdcca693c2b4edf3",
-        "nextVerification": "pending"
+        "nextVerification": "success"
       }
     },
     {
