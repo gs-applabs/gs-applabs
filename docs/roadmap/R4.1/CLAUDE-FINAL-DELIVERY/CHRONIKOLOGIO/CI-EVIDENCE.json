@@ -1,0 +1,52 @@
+{
+  "candidate": "d7c221117744547f4b395b9f3843f16c37890b8f",
+  "applicationCi": [
+    {
+      "id": 50468734564,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50468734613,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "additionalEvidence": [
+    {
+      "run": 50468734613,
+      "artifact": 17302712115,
+      "name": "heritage-preview-installer",
+      "scope": "isolated preview installer; no production rights approval"
+    },
+    {
+      "run": 50468734613,
+      "artifact": 17302174093,
+      "name": "wpf-preview"
+    },
+    {
+      "run": 50468734613,
+      "artifact": 17302896307,
+      "name": "heritage-installer-audit"
+    },
+    {
+      "run": 50468734613,
+      "artifact": 17301859184,
+      "name": "heritage-embedded-resource-audit"
+    },
+    {
+      "run": 50472674088,
+      "artifact": 17303901198,
+      "name": "r7-verified-candidates",
+      "scope": "detached exact R7 patch"
+    }
+  ],
+  "previousVerifiedR7": {
+    "run": 50472674088,
+    "artifact": 17303901198,
+    "base": "d7c221117744547f4b395b9f3843f16c37890b8f"
+  },
+  "nativePlaybackVerified": false,
+  "physicalVisualAcceptance": false,
+  "productionRelease": false
+}

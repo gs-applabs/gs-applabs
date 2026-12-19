@@ -91,7 +91,7 @@ jobs:
           verify_candidate GearWin GearWin 663418f92d30bd79d00575ca1b9c141fba25b3b1
           verify_candidate OpsisMediaSuite Media-Suite 097d4d4587e08ebccc84197e3464d9a0c266075a
           verify_candidate san-shmera Chronikologio d7c221117744547f4b395b9f3843f16c37890b8f
-          verify_candidate Kombos Kombos b8a9c60b3d8d293dc5bb83da47f1123d786aeac8
+          verify_candidate Kombos Kombos 4da4d77fb68c64c72386c9ea4b18d71a01cd7a31
       - name: Retain verified candidate patches
         uses: actions/upload-artifact@v4
         with:
@@ -108,7 +108,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Kombos
-          ref: 'b8a9c60b3d8d293dc5bb83da47f1123d786aeac8'
+          ref: '4da4d77fb68c64c72386c9ea4b18d71a01cd7a31'
           persist-credentials: false
       - uses: actions/download-artifact@v4
         with:

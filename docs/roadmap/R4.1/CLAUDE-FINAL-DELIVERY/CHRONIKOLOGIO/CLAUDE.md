@@ -1,0 +1,3 @@
+# Claude — CHRONIKOLOGIO
+
+Work in the existing repository only, following the original R4.1 requirements. This preparation pack preserves the latest known source lock, the prior verified R7 artifact and explicit residual tasks. Do not execute release or change ownership from this pack alone. Never overwrite parallel work; compare all live branches and exact current CI first. Do not copy the previously verified R7 patch to a different base without regeneration. Do not infer native playback, legal rights, physical usability or a full acceptance percentage from build success. Use free sources and preserve real approved current logos. Record exact commits, run IDs and artifacts for each gate; separate code, visual and acceptance.

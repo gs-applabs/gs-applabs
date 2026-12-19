@@ -1,0 +1,468 @@
+{
+  "schemaVersion": 1,
+  "repo": "san-shmera",
+  "status": "preparation-only",
+  "metrics": {
+    "total": 18,
+    "verified": 9,
+    "implemented": 1,
+    "unassessed": 8
+  },
+  "workstreams": [
+    {
+      "id": "san-shmera-CULTURAL",
+      "title": "Cultural atlas and historical reference, rights and privacy",
+      "legacyCriteria": [
+        "GS2-C01.1",
+        "GS2-C01.2",
+        "GS2-C01.3",
+        "GS2-C03.1",
+        "GS2-C03.2",
+        "GS2-C03.3",
+        "GS3-C06.1",
+        "GS3-C06.2",
+        "GS3-C06.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "san-shmera-C02",
+      "title": "Canonical calendar/feed",
+      "legacyCriteria": [
+        "GS2-C02.1",
+        "GS2-C02.2",
+        "GS2-C02.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "san-shmera-ACCEPT",
+      "title": "Product release and acceptance",
+      "legacyCriteria": [
+        "GS2-C04.1",
+        "GS2-C04.2",
+        "GS2-C04.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "san-shmera-UI-ADOPTION",
+      "title": "Canonical shared UI/host integration",
+      "legacyCriteria": [
+        "GS3-C05.1",
+        "GS3-C05.2",
+        "GS3-C05.3"
+      ],
+      "state": "reconcile-current-source"
+    }
+  ],
+  "legacyRequirements": [
+    {
+      "id": "GS2-C01",
+      "owner": "san-shmera",
+      "ledgerOwner": "san-shmera",
+      "title": "Chronikologio rights/physical",
+      "recoveredScopeSummary": "Verify actual rights scope and physical 0/9 baseline, exact evidence, separate metadata from release.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-G05",
+        "GS2-G02"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-C01.1",
+          "title": "Inventory calendar sources and rights",
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "8fd5fed107e28dde9ddb30da520e926cbb94d06b",
+          "runs": [
+            50275021858
+          ],
+          "note": "Exact prior Windows job 155066626336 completed rights inventory, footprint and source register steps successfully; 3267 declared image paths, 546 review tasks, 18 high priority, 736 unknown creator flags; 17 candidate sources, 16 pending and 1 restricted. Later Core failure separate; no full run PASS or rights clearance.",
+          "assessed_in": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11",
+          "evidence_kind": "exact_scoped_ci"
+        },
+        {
+          "id": "GS2-C01.2",
+          "title": "Validate offline source provenance and data safety",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-C01.3",
+          "title": "Close confirmed missing rights and coverage",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": null,
+      "execution": [
+        {
+          "id": "GS2-C01-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-C02",
+      "owner": "san-shmera",
+      "ledgerOwner": "san-shmera",
+      "title": "Canonical calendar/feed",
+      "recoveredScopeSummary": "Stable event IDs, DailySnapshot date/region/language, feed exchange/private opt-in.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-C01",
+        "GS2-G04"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-C02.1",
+          "title": "Verify ICS parse import recurrence and exception handling",
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
+          "runs": [
+            48495644243
+          ],
+          "note": "Exact final Core suite includes personal and advanced ICS import recurrence and exception tests.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-C02.2",
+          "title": "Exercise export round-trip and personal models",
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
+          "runs": [
+            48495644243
+          ],
+          "note": "Exact Core suite includes full ICS export/read round-trip and combined backup merge tests.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-C02.3",
+          "title": "Validate canonical feed data",
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "b34296bbf798bec98cddb85540207994719727a3",
+          "runs": [
+            48502458184
+          ],
+          "note": "Exact core and plugin test step passed in job 148999871559: canonical wire payload compared to both regional stores and both languages for 366 dates, with UTF8 bound. Remaining installer job still running; independent historical source rights not certified.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "b34296bbf798bec98cddb85540207994719727a3",
+        "scope": "Exact core and plugin test step passed in job 148999871559: canonical wire payload compared to both regional stores and both languages for 366 dates, with UTF8 bound. Remaining installer job still running; independent historical source rights not certified."
+      },
+      "execution": [
+        {
+          "id": "GS2-C02-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-C03",
+      "owner": "san-shmera",
+      "ledgerOwner": "san-shmera",
+      "title": "WPF cultural experience/data",
+      "recoveredScopeSummary": "Timeline, offline corpus, accessibility, WPF 0.6.1 and approved visuals.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-C02",
+        "GS2-U07",
+        "GS3-C06"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-C03.1",
+          "title": "Verify WPF navigation and genealogy integration",
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "8fd5fed107e28dde9ddb30da520e926cbb94d06b",
+          "runs": [
+            50275021954
+          ],
+          "note": "Exact prior WPF job 155066626984 completed real-library and packed smoke, navigation and synthetic genealogy graph/search/relationships/back/pagination/clear; WPF workflow PASS. Not physical or latest candidate acceptance.",
+          "assessed_in": "R41-FOCUSED-APP-CHRONIKOLOGIO-ULTRA-GIGA-11",
+          "evidence_kind": "exact_scoped_ci"
+        },
+        {
+          "id": "GS2-C03.2",
+          "title": "Exercise all-culture accessibility and theme matrix",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-C03.3",
+          "title": "Validate rights and preview resources",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "48459096231",
+        "scope": "WPF preview and genealogy integration; all-culture native accessibility and rights gates open."
+      },
+      "execution": [
+        {
+          "id": "GS2-C03-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS2-C03-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    },
+    {
+      "id": "GS2-C04",
+      "owner": "san-shmera",
+      "ledgerOwner": "san-shmera",
+      "title": "2.0 publication/plugin",
+      "recoveredScopeSummary": "Rights, actual upgrade, plugin ABI/standalone certification; reconcile published 2.0 first.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-C03",
+        "GS3-G09",
+        "GS2-G06"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-C04.1",
+          "title": "Verify hosted plugin and standalone 2.0 candidate",
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "478603493fde3811668ad9ab3073ea3576fa5a57",
+          "runs": [
+            48499131828
+          ],
+          "note": "Exact final 2.0 candidate passed existing plugin package and standalone WPF candidate workflow; draft publication skipped.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-C04.2",
+          "title": "Run exact upgrade and uninstall matrix",
+          "state": "verified",
+          "note": "Exact 2.0.0 internal candidate 48701562607 success, Alpha3 upgrade stage success. Full uninstall matrix not independently established; remains unassessed. ROLLING03: Exact candidate job 149702166351 success, workflow invokes tools/test-wpf-installer.ps1 -PreviousVersion 2.0.0-alpha.3. Inspected same-SHA script asserts Program Files upgrade, HKLM, private calendar retention, installed smoke, normal launch, graceful close, reinstall, uninstall, owned vs foreign task isolation and settings retention. Alpha3 to 2.0 scope only; no release promotion.",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
+          "runs": [
+            48701562607
+          ],
+          "assessed_in": "ROLLING03",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-C04.3",
+          "title": "Complete production acceptance before promotion",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "478603493fde3811668ad9ab3073ea3576fa5a57",
+        "scope": "Exact final 2.0 candidate passed existing plugin package and standalone WPF candidate workflow; draft publication skipped."
+      },
+      "execution": [
+        {
+          "id": "GS2-C04-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS3-C05",
+      "owner": "san-shmera",
+      "ledgerOwner": "san-shmera",
+      "title": "Chronikologio 0.7 adapter",
+      "recoveredScopeSummary": "Existing IPluginWidgetProvider/IPluginHostSettingsAware, ABI/FeedKey, built-in calendar replacement only while active, fallback on stop/crash; no second timer.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-C02",
+        "GS2-O10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS3-C05.1",
+          "title": "Recover exact calendar host extension requirement",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-C05.2",
+          "title": "Implement approved capability in existing plugin",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-C05.3",
+          "title": "Run actual host coexistence acceptance",
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+          "runs": [
+            49259448983,
+            49259328877,
+            49259328852,
+            49259328856
+          ],
+          "note": "Current exact Chronikologio 2.0.0 plugin, not older 1.2.1: job 151549413913 actual hosted calendar/feeds, 484 core +95 plugin PASS, WPF smoke, one loaded shared Opsis.UI 0.7.0.0, runtime 11.0.0 and 11.0.1 with unchanged installed plugin payload, real four-app coexistence PASS. Scope current host coexistence only; original extension scope and physical acceptance separate.",
+          "assessed_in": "CLOSURE20",
+          "evidence_kind": "exact_current_native_host_and_consumer_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "planned",
+      "priorEvidence": null,
+      "execution": [
+        {
+          "id": "GS3-C05-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS3-C05-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    },
+    {
+      "id": "GS3-C06",
+      "owner": "san-shmera",
+      "ledgerOwner": "san-shmera",
+      "title": "Cultural atlas/personal calendar/offline",
+      "recoveredScopeSummary": "Rights and approved sources; saints/names/flags/history/photos/atlas/GEDCOM; timezone/region/locale/dedup/search/accessibility; physical 0/9 separately.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-C02",
+        "GS2-C01"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS3-C06.1",
+          "title": "Verify private GEDCOM graph and offline preservation",
+          "state": "verified",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "d54255bd5e8fafbc73fce314b16e97b98b406d04",
+          "runs": [
+            48495644243
+          ],
+          "note": "Exact Core/plugin final-version tests including GEDCOM graph bounds and private local graph traversal PASS; rights and broader privacy gate separate.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS3-C06.2",
+          "title": "Validate atlas and rights records",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-C06.3",
+          "title": "Test import and export with consent and privacy",
+          "state": "implemented",
+          "repo": "gs-applabs/san-shmera",
+          "commit": "478603493fde3811668ad9ab3073ea3576fa5a57",
+          "runs": [
+            48499131828
+          ],
+          "note": "Exact full CI PASS for private ICS archive linked-ancestor rejection; broad GEDCOM import/export consent and privacy matrix not yet closed.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "VALIDATE_EXISTING_SOURCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/san-shmera",
+        "ref": "478603493fde3811668ad9ab3073ea3576fa5a57",
+        "scope": "Exact full CI PASS for private ICS archive linked-ancestor rejection; broad GEDCOM import/export consent and privacy matrix not yet closed."
+      },
+      "execution": [
+        {
+          "id": "GS3-C06-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS3-C06-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "C-R7",
+      "scope": "Replay exact candidate, approve current real logos and lineup, verify native playback/skip/mute/volume/once and reduced motion; splash actual render in EL/EN, existing theme and DPI matrix",
+      "state": "implemented-candidate; physical/visual review pending"
+    },
+    {
+      "id": "C-RIGHTS",
+      "scope": "Review exact offline provenance, restricted Synaxarion and atlas/preview source licence records; independent rights and coverage decisions, no invented clearance",
+      "state": "pending"
+    },
+    {
+      "id": "C-PRIVACY",
+      "scope": "Exercise private GEDCOM consent and in-memory graph/clear/error; ICS import/export privacy and explicit consent; no automatic GEDCOM export outside supported scope",
+      "state": "partial"
+    },
+    {
+      "id": "C-HOST",
+      "scope": "Recover original GS3-C05 extension scope, then verify existing plugin lifecycle stop/crash/pause, coexistence and canonical shared UI",
+      "state": "partial"
+    },
+    {
+      "id": "C-ACCEPT",
+      "scope": "Current PR42 ancestry and conflict checks, physical all-culture accessibility, isolated installer audit and public content scope; release remains blocked until exact gates and owner approval",
+      "state": "pending"
+    }
+  ],
+  "productionRelease": false
+}

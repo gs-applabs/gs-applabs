@@ -1,0 +1,32 @@
+{
+  "candidate": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+  "applicationCi": [
+    {
+      "id": 50479616824,
+      "status": "completed",
+      "conclusion": "success",
+      "name": "Windows build and tests"
+    }
+  ],
+  "additionalEvidence": [
+    {
+      "run": 50472543427,
+      "result": "success",
+      "sha": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8"
+    },
+    {
+      "run": 50472674088,
+      "result": "success",
+      "sha": "0b78e5e88226ae2f2874543276ee96be1cfdad70",
+      "scope": "Detached R7 patch at previous Kombos base, 226 tests"
+    }
+  ],
+  "previousVerifiedR7": {
+    "run": 50472674088,
+    "artifact": 17303901198,
+    "base": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8"
+  },
+  "nativePlaybackVerified": false,
+  "physicalVisualAcceptance": false,
+  "productionRelease": false
+}

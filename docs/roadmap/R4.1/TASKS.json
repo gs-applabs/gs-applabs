@@ -18346,6 +18346,21 @@
           }
         ],
         "fullSourceClosure": false
+      },
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "head": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+        "scope": "Explicit local-only gateway route isolation, blank completion rejection, redacted local failure and three HTTP tests with injected local provider; production loopback unchanged",
+        "ci": [
+          {
+            "id": 50479616824,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Windows build and tests"
+          }
+        ],
+        "fullSourceClosure": false
       }
     ],
     "handoffs": [
@@ -18367,7 +18382,25 @@
       }
     ],
     "certificationCreditAdded": 0,
-    "productionRelease": false
+    "productionRelease": false,
+    "preparationPacks": [
+      {
+        "repo": "Kombos",
+        "candidate": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+        "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/KOMBOS",
+        "status": "preparation-only",
+        "fullSourceClosure": false,
+        "productionRelease": false
+      },
+      {
+        "repo": "san-shmera",
+        "candidate": "d7c221117744547f4b395b9f3843f16c37890b8f",
+        "path": "docs/roadmap/R4.1/CLAUDE-FINAL-DELIVERY/CHRONIKOLOGIO",
+        "status": "preparation-only",
+        "fullSourceClosure": false,
+        "productionRelease": false
+      }
+    ]
   },
   "enfiaClaudeClosureR41": {
     "date": "2026-12-19",
@@ -18437,8 +18470,8 @@
     "implementedActivePlayerAdapters": 4,
     "verifiedArchiveOnlyPatches": 7,
     "chronikologio": {
-      "run": 50468801959,
-      "artifact": 17301164672,
+      "run": 50472674088,
+      "artifact": 17303901198,
       "result": "success",
       "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
       "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
@@ -18454,7 +18487,7 @@
       ]
     },
     "kombos": {
-      "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
+      "base": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
       "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "runs": [
         {
@@ -18464,20 +18497,23 @@
         }
       ],
       "status": "success; native build/test, not physical playback",
-      "run": 50467537259,
-      "artifact": 17301073312,
-      "tests": 220,
+      "run": 50472674088,
+      "artifact": 17303901198,
+      "tests": 226,
       "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
       "nextRun": 50467537259,
       "nextStatus": "pending",
       "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-      "nextBase": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
+      "nextBase": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
       "sourceCi": [
         {
-          "id": 50472543427,
-          "conclusion": "success"
+          "id": 50479616824,
+          "status": "completed",
+          "conclusion": "success",
+          "name": "Windows build and tests"
         }
-      ]
+      ],
+      "result": "success"
     },
     "release": false,
     "criterionCreditAdded": 0,

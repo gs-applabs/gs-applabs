@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "repo": "Kombos",
+  "status": "preparation-only",
+  "metrics": {
+    "total": 18,
+    "verified": 10,
+    "implemented": 1,
+    "unassessed": 7
+  },
+  "workstreams": [
+    {
+      "id": "Kombos-UI-ADOPTION",
+      "title": "Canonical shared UI/host integration",
+      "legacyCriteria": [
+        "GS2-U04.1",
+        "GS2-U04.2",
+        "GS2-U04.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "Kombos-K01",
+      "title": "AI provider/privacy/plugin trust",
+      "legacyCriteria": [
+        "GS2-K01.1",
+        "GS2-K01.2",
+        "GS2-K01.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "Kombos-K02",
+      "title": "Shared opt-in gateway",
+      "legacyCriteria": [
+        "GS2-K02.1",
+        "GS2-K02.2",
+        "GS2-K02.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "Kombos-K03",
+      "title": "AnywhereBar/commands",
+      "legacyCriteria": [
+        "GS2-K03.1",
+        "GS2-K03.2",
+        "GS2-K03.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "Kombos-ACCEPT",
+      "title": "Product release and acceptance",
+      "legacyCriteria": [
+        "GS2-K04.1",
+        "GS2-K04.2",
+        "GS2-K04.3"
+      ],
+      "state": "reconcile-current-source"
+    },
+    {
+      "id": "Kombos-K05",
+      "title": "Provider resilience/local AI/tool permissions",
+      "legacyCriteria": [
+        "GS3-K05.1",
+        "GS3-K05.2",
+        "GS3-K05.3"
+      ],
+      "state": "reconcile-current-source"
+    }
+  ],
+  "legacyRequirements": [
+    {
+      "id": "GS2-U04",
+      "owner": "Kombos",
+      "ledgerOwner": "Kombos",
+      "title": "Loaded WPF DLL Kombos",
+      "recoveredScopeSummary": "Verify exact output/loaded WPF assembly and hash, prior post-test failure evidence; no repeat of passed scope.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-U02"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-U04.1",
+          "title": "Pin Kombos WPF dependency and installed hash",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "360daee697cb1a5713c94cd63c13c3259d65322e",
+          "runs": [
+            48714164806,
+            48714164821
+          ],
+          "note": "ROLLING03: Existing MSBuild pin retained; release and installer e2e now verify published/installed Opsis.UI.Wpf.dll exact SHA256 and assembly identity against existing manifest. No new CI result yet. ROLLING04 exact installer build failed with PowerShell parser error due to source transformation interpreting regex $ anchor as replacement suffix. Both scripts reconstructed from prior baseline preserving literal anchor and all digest checks; exact new CI pending. ROLLING05 corrected 360daee build/tests PASS; installed DLL gate pending. ROLLING06: exact build and installer both completed success. Inspected tools/release.ps1 and tools/e2e-installer.ps1 at this SHA: published and installed Opsis.UI.Wpf.dll must match canonical manifest SHA256 and assembly name/version. Build setup and all four e2e scenarios passed (jobs 149746371707, 149746371748, 149746371755, 149746371772). Distinct installed pin check, not re-crediting previous consumer build or lifecycle. GS2-U04 operational criteria complete; original full scope unavailable.",
+          "assessed_in": "ROLLING06",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-U04.2",
+          "title": "Pass exact WPF consumer build and tests",
+          "state": "verified",
+          "repo": "gs-applabs/Opsis.UI-public",
+          "commit": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+          "runs": [
+            48530352569
+          ],
+          "note": "Frozen exact Kombos consumer build/test job 149095942567 PASS; deployed build/test DLL hash checked. Scope exact frozen consumer, not a newer head or installed hash.",
+          "assessed_in": "CORE11",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-U04.3",
+          "title": "Certify candidate lifecycle without publication",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "4486540033450d39709f193209725f23bf9c7564",
+          "runs": [
+            48708795073
+          ],
+          "note": "ROLLING03: Exact prior candidate four installer e2e scenarios PASS (Windows 2022 fresh, per-user migration, same-version repair; Windows 2025 fresh); actual candidate EXE hash, startup, settings retention, uninstall, no publication. Job 149727210208 log confirms same-version repair not newer upgrade. New pin gate pending; transactional rollback not claimed.",
+          "assessed_in": "ROLLING03",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/Opsis.UI-public",
+        "ref": "48283155646",
+        "scope": "Kombos consumer job 148231680035: 156/156 tests and deployed DLL hash; candidate publication not authorized."
+      },
+      "execution": [
+        {
+          "id": "GS2-U04-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-K01",
+      "owner": "Kombos",
+      "ledgerOwner": "Kombos",
+      "title": "AI provider/privacy/plugin trust",
+      "recoveredScopeSummary": "Existing PluginTrust and GatewayServer; consent, scoped tokens, no paid calls by default.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-G05",
+        "GS2-U04"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-K01.1",
+          "title": "Verify plugin trust and loopback request admission",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
+          "note": "Exact 174/174 tests including existing PluginTrust and GatewaySafety plus installer PASS; no full privacy certification.",
+          "runs": [
+            48496192799,
+            48496192843
+          ],
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-K01.2",
+          "title": "Reject malformed HTTP content and message payloads",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "aeec17e84030efe46c1ffe0ddb9d80bb85740745",
+          "note": "Exact corrected strict MIME and JSON tests PASS; installed candidate E2E PASS.",
+          "runs": [
+            48494199521,
+            48494199548
+          ],
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-K01.3",
+          "title": "Prevent provider error secrets leaking to client or diagnostics",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
+          "note": "Exact Windows CI 174/174 PASS, including provider redaction and broken logger/fallback fixture; does not establish full privacy audit.",
+          "runs": [
+            48496192799
+          ],
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
+        "scope": "Exact 174/174 tests including existing PluginTrust and GatewaySafety plus installer PASS; no full privacy certification."
+      },
+      "execution": [
+        {
+          "id": "GS2-K01-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-K02",
+      "owner": "Kombos",
+      "ledgerOwner": "Kombos",
+      "title": "Shared opt-in gateway",
+      "recoveredScopeSummary": "Authenticated local gateway, request limits/cancel/timeout/fallback and typed API.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-K01",
+        "GS2-G04"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-K02.1",
+          "title": "Bound gateway cancellation and listener restart",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "5fa8412c3887e67094ecf3838c4236bf22c1d708",
+          "note": "Exact Windows CI 174/174 PASS, including new loopback provider deadline and prior restart fixtures; installer E2E remains independent.",
+          "runs": [
+            48496192799
+          ],
+          "assessed_in": "ACC02",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-K02.2",
+          "title": "Prevent duplicate paid fallback after response failure",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "807482a259f6de0f48f0797f10397c8900fca2eb",
+          "note": "Exact build/tests pass including response failure after successful provider call fixture, one call, redacted 500. Installer pending.",
+          "runs": [
+            48499294847
+          ],
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-K02.3",
+          "title": "Run cross-app permission and provider fallback tests",
+          "state": "implemented",
+          "repo": "gs-applabs/Kombos",
+          "commit": "7135b37899d0bb0ed8fe89e772138aa36df4271e",
+          "runs": [
+            48502609561,
+            48502609298
+          ],
+          "note": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending. Exact installer-e2e 48502609298 subsequently PASS; wider actual cross-app client permissions remain open. ROLLING01: duplicate provider alias fallback guard and synthetic loopback regression committed; exact new CI pending; no new verified credit. ROLLING02 exact 182/182 and installer PASS, still no full cross-app permission matrix. ROLLING11 exact ac10219e handles generic transport failures after cancellation; new CI pending; full cross-app permission remains open. ROLLING12 prior ac10219e 2/2 CI PASS; full permission matrix remains open. FUNCTIONAL04: optional 256-bit bearer token (hash only stored), rotation and opt-out through existing settings, fixed-time check before provider selection, UI dispatcher provider snapshot, central provider first. Exact 3e8a257 Windows build 49273210246 job 151596545848 198/198 PASS, including authorized local HTTP fallback and denied missing/incorrect token; all actual external clients and OS-level per-app identity not yet certified. FUNCTIONAL06 adds authorized GET /v1/models for native external clients, advertising only the actual automatic routing model (no provider request, no credentials). Same browser and token protections. Fixture namespace error in CI 49275233095 corrected at 5853141b; corrected CI pending. Actual external client permissions still open.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "VALIDATE_EXISTING_SOURCE",
+          "r4Observation": "5853141 exact 49275571390 job 151604726186 200/200 PASS; GET /v1/models and local auth scoped. Actual external-client permissions open."
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "7135b37899d0bb0ed8fe89e772138aa36df4271e",
+        "scope": "Exact build/tests 176/176 PASS. Browser-origin and fetch-metadata denial, duplicate JSON field rejection, native loopback client fallback with injected providers. Does not authenticate arbitrary local processes or certify all cross-app consumers; installer pending. Exact installer 48502609298 PASS; wider cross-app matrix open."
+      },
+      "execution": [
+        {
+          "id": "GS2-K02-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-K03",
+      "owner": "Kombos",
+      "ledgerOwner": "Kombos",
+      "title": "AnywhereBar/commands",
+      "recoveredScopeSummary": "Command palette, conflict-free global shortcuts/overlay, explicit action registration.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-K02",
+        "GS3-G09"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-K03.1",
+          "title": "Verify existing AnywhereBar and shell integration",
+          "state": "unassessed",
+          "note": "ROLLING12 ed68d54c Anywhere in-place cancellation and copy workflow; exact CI and actual shell acceptance pending. ROLLING15 6190eb6f explicit Anywhere Send and selectable response, shared request guard; actual global hotkey and shell integration open, no promotion. FUNCTIONAL05: added localized persistent tray menu access to the existing Anywhere window, including conflict notification fallback and idempotent hotkey registration. Exact e25ff596 build/test 49274522315 199/199 PASS; actual Windows shell/hotkey conflict interactive acceptance not run.",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-K03.2",
+          "title": "Exercise optional shell negotiation",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-K03.3",
+          "title": "Test visibility and fallback under host shutdown",
+          "state": "unassessed",
+          "note": "ROLLING07 691b08d7 closes existing Anywhere bar on actual host shutdown and rejects opening during exit; prevents appending a quick reply while main history is in flight or host exits; five policy cases and build/tests 48734730811 PASS. Physical visibility, hotkey negotiation and actual host shutdown acceptance remain unverified; no criterion credit. FUNCTIONAL05: guard against dispatcher shutdown and reuse existing singleton opening from tray and conflict notification. Physical visibility and host integration remain open.",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "da23ec3ea327b6752b1531ff8a69c6291fe63897",
+        "scope": "Existing AnywhereBarWindow in exact green candidate; optional shell negotiation still not verified."
+      },
+      "execution": [
+        {
+          "id": "GS2-K03-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-K04",
+      "owner": "Kombos",
+      "ledgerOwner": "Kombos",
+      "title": "Kombos release acceptance",
+      "recoveredScopeSummary": "Exact build/tests/privacy, optional provider smoke and WPF acceptance; installer last.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-K02",
+        "GS2-K03",
+        "GS3-K05",
+        "GS2-U07",
+        "GS2-G06"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-K04.1",
+          "title": "Verify exact WPF installer and update payload",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "86cd53ecf8c101a5f6cd845d40d953e772048638",
+          "runs": [
+            48539838340
+          ],
+          "note": "Exact candidate setup includes WPF DLL (job 149128759303); from-latest job 149129662064 verifies candidate setup SHA256 and installed executable matches exact candidate bytes, valid in-app update filename. Same-version repair not newer-version upgrade; rollback and physical usability separate.",
+          "assessed_in": "CORE07",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-K04.2",
+          "title": "Run clean lifecycle and rollback acceptance",
+          "state": "verified",
+          "repo": "gs-applabs/Kombos",
+          "commit": "2f6d55781bcd04a2a37e4732a0c9622d5589ebfe",
+          "runs": [
+            49272081839
+          ],
+          "assessed_in": "MEDIA-KOMBO-CLOSURE-03",
+          "evidence_kind": "exact_scoped_ci",
+          "note": "Clean lifecycle and explicit recovery to exact published baseline PASS: all four installer scenarios; from-latest job 151593455284 proves prior EXE SHA256, version, profile exact bytes, registration, single executable, launch/respond and cleanup. Not interrupted transaction, legacy transactional recovery or physical acceptance; original full scope unavailable.",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-K04.3",
+          "title": "Complete physical usability gates",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/Kombos",
+        "ref": "48465404322",
+        "scope": "Exact installer lifecycle five jobs pass; full physical and rollback acceptance not claimed."
+      },
+      "execution": [
+        {
+          "id": "GS2-K04-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS3-K05",
+      "owner": "Kombos",
+      "ledgerOwner": "Kombos",
+      "title": "Provider resilience/local AI/tool permissions",
+      "recoveredScopeSummary": "Optional local models/providers, budget/cancel/timeout, conversation/memory import-export, privacy/redaction/plugin permissions; typed commands/artifacts, no arbitrary privileged shell, registered AnywhereBar.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-K01",
+        "GS2-K02"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS3-K05.1",
+          "title": "Recover exact gateway follow-on requirement",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-K05.2",
+          "title": "Implement approved permission fallback in existing gateway",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-K05.3",
+          "title": "Verify cross-app acceptance",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "planned",
+      "priorEvidence": null,
+      "execution": [
+        {
+          "id": "GS3-K05-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    }
+  ],
+  "tasks": [
+    {
+      "id": "K-R7",
+      "scope": "Replay latest generated Kombos R7 binary patch at exact current source; confirm new build/tests; compare shared brand to current real icon; exercise actual media and existing setup/startup/tray/once/always/reduced-motion; no old R5 restoration",
+      "state": "implemented-candidate; new exact CI pending"
+    },
+    {
+      "id": "K-GATEWAY",
+      "scope": "Review exact local-route and token tests, run actual authorized external app clients with synthetic providers, explicit local model and remote fallback isolated, document unsupported fields and identity limits; recover original GS3-K05 requirement before inventing features",
+      "state": "partial"
+    },
+    {
+      "id": "K-SHELL",
+      "scope": "Exercise actual tray Anywhere, palette, dismissal and focus, optional shell negotiation and host shutdown; no conflicting global Windows/Office shortcuts",
+      "state": "partial"
+    },
+    {
+      "id": "K-UI",
+      "scope": "Use only admitted OPSIS.UI producer DLL; capture current WPF settings and Anywhere/palette at exact candidate in EL/EN/FR/DE and light/dark; 100–200% DPI; preserve current icon and existing welcome/splash",
+      "state": "pending"
+    },
+    {
+      "id": "K-INSTALL",
+      "scope": "Exact installer lifecycle, genuine version upgrade versus repair, recovery/rollback and uninstall, actual user-profile preservation; physical and release acceptance remain separate",
+      "state": "pending"
+    }
+  ],
+  "productionRelease": false
+}

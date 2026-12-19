@@ -167,7 +167,7 @@
       },
       "candidateAdapter": {
         "status": "workflow-and-native-build-pass",
-        "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
+        "base": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
         "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "mode": "detached-active-player-candidate",
         "targetRefChanged": false,
@@ -178,16 +178,23 @@
             "conclusion": null
           }
         ],
-        "run": 50467537259,
-        "artifact": 17301073312,
-        "tests": 220,
+        "run": 50472674088,
+        "artifact": 17303901198,
+        "tests": 226,
         "failures": 0,
         "nextSource": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "nextVerification": "pending",
         "nextRun": 50467537259,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-        "nextBase": "b8a9c60b3d8d293dc5bb83da47f1123d786aeac8",
-        "appCi": 50472543427,
+        "nextBase": "4da4d77fb68c64c72386c9ea4b18d71a01cd7a31",
+        "appCi": [
+          {
+            "id": 50479616824,
+            "status": "completed",
+            "conclusion": "success",
+            "name": "Windows build and tests"
+          }
+        ],
         "appCiResult": "success"
       }
     },
@@ -211,8 +218,8 @@
       "candidateAdapter": {
         "status": "workflow-pass",
         "base": "d7c221117744547f4b395b9f3843f16c37890b8f",
-        "run": 50468801959,
-        "artifact": 17301164672,
+        "run": 50472674088,
+        "artifact": 17303901198,
         "targetRefChanged": false,
         "nextBase": "d7c221117744547f4b395b9f3843f16c37890b8f",
         "nextVerification": "success",
