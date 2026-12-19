@@ -10,6 +10,15 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = ['index.html','showcase.html','support.html','features.html','features/index.html']+[p for slug in ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature','enfia','opsis-ui'] for p in (slug+'.html',slug+'/index.html')]
 PRODUCTS = ['opsis','gearwin','media','crawler','kombos','chronikologio','hellenika','world-literature']
+# Source audit runs before feature media generation. The exact registry-backed
+# poster paths are deferred here only; build/check_site.py and the staged
+# public package validate their existence and manifest identity after generation.
+features = json.loads((ROOT/'product-features.js').read_text(encoding='utf-8').split('=',1)[1].strip().rstrip(';'))
+GENERATED_POSTERS = {
+    f'assets/feature-demos/{slug}/{feature[0]}.webp'
+    for slug, app in features.items() for feature in app['features']
+}
+assert len(GENERATED_POSTERS) == 109
 errors = []
 def require(condition, message):
     if not condition:
@@ -35,7 +44,13 @@ def check_ref(ref, page):
     path = urlsplit(ref).path
     require(not path.lower().endswith('.png'), f'{page}: legacy PNG {ref}')
     if not urlsplit(ref).netloc and path and not path.startswith('/'):
-        require(((ROOT / page).parent / unquote(path)).is_file(), f'{page}: missing local {ref}')
+        resolved = ((ROOT / page).parent / unquote(path)).resolve()
+        # Do not accept arbitrary missing paths or traversal outside the repo.
+        generated = (resolved.is_relative_to(ROOT) and
+                     resolved.relative_to(ROOT).as_posix() in GENERATED_POSTERS and
+                     not urlsplit(ref).query and not urlsplit(ref).fragment)
+        require(resolved.is_relative_to(ROOT) and (resolved.is_file() or generated),
+                f'{page}: missing local {ref}')
     prefix = 'https://raw.githubusercontent.com/gs-applabs/gs-applabs/main/'
     if ref.startswith(prefix):
         require((ROOT / unquote(ref[len(prefix):])).is_file(),f'{page}: missing local raw asset {ref}')
