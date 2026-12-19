@@ -46,3 +46,6 @@
 /* Defer layout/paint of below-fold catalogue content without removing it from search or the DOM. */
 @supports(content-visibility:auto){.explorer-result{content-visibility:auto;contain-intrinsic-size:auto 205px}.home-feature{content-visibility:auto;contain-intrinsic-size:auto 290px}.appcard{content-visibility:auto;contain-intrinsic-size:auto 780px}}
 @media print{.explorer-result,.home-feature,.appcard{content-visibility:visible!important;contain-intrinsic-size:none!important}}
+
+/* Stable initial hero: the screenshot, evidence caption, and all navigation slots exist before JS. */
+.hero-art .spot-link img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:var(--bg)}.spot-evidence{min-height:2.5rem}.spot-dots{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.spot-dots button{width:100%;min-width:0;min-height:44px;padding:4px}.spot-bar>button{flex:0 0 44px}.spot-count{flex:0 0 auto}.spot-film-controls{min-height:44px}.spot-bar button:disabled,.spot-film-controls button:disabled{opacity:.6;cursor:default}@media(max-width:760px){.spot-dots{flex-basis:100%;grid-template-columns:repeat(5,minmax(0,1fr))}}
