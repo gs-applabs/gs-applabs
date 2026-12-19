@@ -100,7 +100,7 @@ if(labFeature){
  }else if(slug==='opsis-ui'){
   const style=select('Sample control style','Δοκιμαστικό στυλ χειριστηρίου',[['round','Rounded','Στρογγυλεμένο'],['square','Square','Τετράγωνο']]);
   const enabled=input('Enabled state','Ενεργή κατάσταση','checkbox','yes');enabled.checked=true;controls.at(-1).checked=true;
-  render=()=>{show([loc('Illustrative web control; not the native design library.','Ενδεικτικό στοιχείο web· όχι η εγγενής βιβλιοθήκη σχεδιασμού.')]);const sample=node('button','secondary lab-sample');sample.type='button';sample.disabled=!enabled.checked;sample.style.borderRadius=style.value==='round'?'20px':'2px';sample.textContent=enabled.checked?loc('Enabled sample','Ενεργό δείγμα'):loc('Disabled sample','Ανενεργό δείγμα');sample.addEventListener('click',()=>{sample.textContent=loc('Clicked','Πατήθηκε')});result.append(sample)};
+  render=()=>{show([loc('Illustrative web control; not the native design library.','Ενδεικτικό στοιχείο web· όχι η εγγενής βιβλιοθήκη σχεδιασμού.'),loc('Style: ','Στυλ: ')+(style.value==='round'?loc('Rounded','Στρογγυλεμένο'):loc('Square','Τετράγωνο'))]);const sample=node('button','secondary lab-sample');sample.type='button';sample.disabled=!enabled.checked;sample.style.borderRadius=style.value==='round'?'20px':'2px';sample.textContent=enabled.checked?loc('Enabled sample','Ενεργό δείγμα'):loc('Disabled sample','Ανενεργό δείγμα');sample.addEventListener('click',()=>{sample.textContent=loc('Clicked','Πατήθηκε')});result.append(sample)};
  }
  function syncLab(){for(const [e,en,el] of words)e.textContent=loc(en,el);render()}
  reset.addEventListener('click',()=>{for(const x of controls){x.control.value=x.value;if(x.control.type==='checkbox')x.control.checked=x.checked}render()});
