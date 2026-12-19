@@ -3030,6 +3030,22 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2c42a8aa7e9e71e4e73b5ac15c8833bdf3f98953/docs/merge-r41/P49-PR-RECONCILIATION.json",
           "scope": "64 open PRs inventoried; 16 changed-file inventories, 38 overlapping rows (5 identical, 33 divergent, zero absent/deleted in these selected PRs), 12 targeted scope observations. Recovered PR81 official Media Suite family icon exact producer Git blob fc93d91e2a35d9290019461106875e1c95c50215; updated source record and appended existing design reference without restoring old ledger. Prior PASS48 core, installer, design passed; plugin still in progress at readback. PASS49 exact CI pending.",
           "remaining": "48 open PRs without changed-file inventory in this ledger, remaining branch semantic convergence, updated intro branding and physical UI approval, exact CI, all previously open source and acceptance requirements."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "develop/3.6.0.3800",
+          "head": "233f191e6723aa373acb75b181d7a1187848c390",
+          "commits": [
+            "7d910f8ac1de334dabcd681af385eead7341c895",
+            "233f191e6723aa373acb75b181d7a1187848c390"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/233f191e6723aa373acb75b181d7a1187848c390",
+          "scope": "PASS50C core and plugin failed obsolete static 278px Start 8 width assertion. PASS50D updated the assertion to verify the new full-work-area width/height/origin, center/tray bound and actual ExplorerLayout reuse; other checks retained. PASS51A adds localized accessible volume (14 languages), local Space skip and reduced-motion behavior; guards both async initialization stages and idempotent fallback. Approved existing R5 bytes unchanged; R7 MP4 identity and real video adoption still open.",
+          "remaining": "Exact CI, R7 approved asset and player mode, physical/audio accessibility, remaining source convergence."
         }
       ]
     },
@@ -3648,7 +3664,24 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "claude/gearwin-7.5-sync01",
+          "head": "dabbd1b82116b2f7e9c76dda644deb2414b11082",
+          "commits": [
+            "dabbd1b82116b2f7e9c76dda644deb2414b11082"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/dabbd1b82116b2f7e9c76dda644deb2414b11082",
+          "scope": "Existing same-version reinstall path is now explicitly distinguished from upgrade in installer welcome in 14 languages; retains current file replacement flags and settings. This is not a new independent repair engine.",
+          "remaining": "Compile and exact same-version missing/corrupt-file repair, preserve tweaks and tasks, optional explicit repair command and maintenance UI."
+        }
+      ]
     },
     {
       "id": "GearWin-ACCEPT",
@@ -3666,7 +3699,24 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "claude/gearwin-7.5-sync01",
+          "head": "dabbd1b82116b2f7e9c76dda644deb2414b11082",
+          "commits": [
+            "dabbd1b82116b2f7e9c76dda644deb2414b11082"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/dabbd1b82116b2f7e9c76dda644deb2414b11082",
+          "scope": "Existing same-version reinstall path is now explicitly distinguished from upgrade in installer welcome in 14 languages; retains current file replacement flags and settings. This is not a new independent repair engine.",
+          "remaining": "Compile and exact same-version missing/corrupt-file repair, preserve tweaks and tasks, optional explicit repair command and maintenance UI."
+        }
+      ]
     },
     {
       "id": "Kombos-K01",
@@ -3684,7 +3734,24 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "claude/r4-kombos",
+          "head": "7e901c2bc1676187e3afa48e5192c08975f75fe4",
+          "commits": [
+            "7e901c2bc1676187e3afa48e5192c08975f75fe4"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Kombos/commit/7e901c2bc1676187e3afa48e5192c08975f75fe4",
+          "scope": "Replaced elevated execution of HKCU-controlled legacy uninstall command and arbitrary recursive migration-directory deletion with localized explicit manual-migration refusal. Four installer languages. Existing machine-wide install path retained.",
+          "remaining": "Verify legacy migration under original user, preserved settings/conversations, startup preferences, exact compile and installer acceptance. No automatic migration or repair certification."
+        }
+      ]
     },
     {
       "id": "Kombos-K02",
@@ -3738,7 +3805,24 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "claude/r4-kombos",
+          "head": "7e901c2bc1676187e3afa48e5192c08975f75fe4",
+          "commits": [
+            "7e901c2bc1676187e3afa48e5192c08975f75fe4"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Kombos/commit/7e901c2bc1676187e3afa48e5192c08975f75fe4",
+          "scope": "Replaced elevated execution of HKCU-controlled legacy uninstall command and arbitrary recursive migration-directory deletion with localized explicit manual-migration refusal. Four installer languages. Existing machine-wide install path retained.",
+          "remaining": "Verify legacy migration under original user, preserved settings/conversations, startup preferences, exact compile and installer acceptance. No automatic migration or repair certification."
+        }
+      ]
     },
     {
       "id": "EnfiaPro-E01",
@@ -4630,6 +4714,21 @@
             "3f2119088fc0407a347556b522c3f839ebd37c63"
           ],
           "scope": "Background integrity check now covers appended corpus as well as sidecar for enforced builds; no acceptance credit; native run pending."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "c42cfaff795b40d3fd9d518f7dde866c1e692bfb",
+          "commits": [
+            "c42cfaff795b40d3fd9d518f7dde866c1e692bfb"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/HELLENIKA/commit/c42cfaff795b40d3fd9d518f7dde866c1e692bfb",
+          "scope": "Isolated 1.5 alpha.15 preview setup distinguishes same-version reinstall, adds explicit /REPAIR=1 gate requiring matching registered version and isolated install directory. No change to stable installer, WPF pin or corpus.",
+          "remaining": "Exact Inno compile, interactive/silent repair, damaged payload and profile retention, stable setup path."
         }
       ]
     },
@@ -4655,7 +4754,24 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "2b045d2a3f4ce0c18c14a6f93e8d0932879f652a",
+          "commits": [
+            "2b045d2a3f4ce0c18c14a6f93e8d0932879f652a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/2b045d2a3f4ce0c18c14a6f93e8d0932879f652a",
+          "scope": "Isolated 1.5 alpha.16 preview setup distinguishes same-version reinstall, adds explicit /REPAIR=1 gate requiring matching registered version and isolated install directory. Existing running mutex, real corpus and WPF pin retained; no stable installer change.",
+          "remaining": "Exact Inno compile, interactive/silent repair, damaged payload and profile retention, stable setup path."
+        }
+      ]
     },
     {
       "id": "gs-applabs-D01",
@@ -5248,6 +5364,22 @@
           "evidence": "https://github.com/gs-applabs/Opsis/blob/2c42a8aa7e9e71e4e73b5ac15c8833bdf3f98953/docs/merge-r41/P49-PR-RECONCILIATION.json",
           "scope": "64 open PRs inventoried; 16 changed-file inventories, 38 overlapping rows (5 identical, 33 divergent, zero absent/deleted in these selected PRs), 12 targeted scope observations. Recovered PR81 official Media Suite family icon exact producer Git blob fc93d91e2a35d9290019461106875e1c95c50215; updated source record and appended existing design reference without restoring old ledger. Prior PASS48 core, installer, design passed; plugin still in progress at readback. PASS49 exact CI pending.",
           "remaining": "48 open PRs without changed-file inventory in this ledger, remaining branch semantic convergence, updated intro branding and physical UI approval, exact CI, all previously open source and acceptance requirements."
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "develop/3.6.0.3800",
+          "head": "233f191e6723aa373acb75b181d7a1187848c390",
+          "commits": [
+            "7d910f8ac1de334dabcd681af385eead7341c895",
+            "233f191e6723aa373acb75b181d7a1187848c390"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/233f191e6723aa373acb75b181d7a1187848c390",
+          "scope": "PASS50C core and plugin failed obsolete static 278px Start 8 width assertion. PASS50D updated the assertion to verify the new full-work-area width/height/origin, center/tray bound and actual ExplorerLayout reuse; other checks retained. PASS51A adds localized accessible volume (14 languages), local Space skip and reduced-motion behavior; guards both async initialization stages and idempotent fallback. Approved existing R5 bytes unchanged; R7 MP4 identity and real video adoption still open.",
+          "remaining": "Exact CI, R7 approved asset and player mode, physical/audio accessibility, remaining source convergence."
         }
       ]
     },
@@ -5870,6 +6002,22 @@
               "conclusion": null
             }
           ]
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "develop/3.6.0.3800",
+          "head": "233f191e6723aa373acb75b181d7a1187848c390",
+          "commits": [
+            "7d910f8ac1de334dabcd681af385eead7341c895",
+            "233f191e6723aa373acb75b181d7a1187848c390"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/233f191e6723aa373acb75b181d7a1187848c390",
+          "scope": "PASS50C core and plugin failed obsolete static 278px Start 8 width assertion. PASS50D updated the assertion to verify the new full-work-area width/height/origin, center/tray bound and actual ExplorerLayout reuse; other checks retained. PASS51A adds localized accessible volume (14 languages), local Space skip and reduced-motion behavior; guards both async initialization stages and idempotent fallback. Approved existing R5 bytes unchanged; R7 MP4 identity and real video adoption still open.",
+          "remaining": "Exact CI, R7 approved asset and player mode, physical/audio accessibility, remaining source convergence."
         }
       ]
     },
@@ -7825,6 +7973,21 @@
           "scope": "Exclude pinned WPF DLL from single-file bundling so existing publish hash and installer pin remain separately verifiable; Windows publish pending.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "c42cfaff795b40d3fd9d518f7dde866c1e692bfb",
+          "commits": [
+            "c42cfaff795b40d3fd9d518f7dde866c1e692bfb"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/HELLENIKA/commit/c42cfaff795b40d3fd9d518f7dde866c1e692bfb",
+          "scope": "Isolated 1.5 alpha.15 preview setup distinguishes same-version reinstall, adds explicit /REPAIR=1 gate requiring matching registered version and isolated install directory. No change to stable installer, WPF pin or corpus.",
+          "remaining": "Exact Inno compile, interactive/silent repair, damaged payload and profile retention, stable setup path."
         }
       ]
     },
@@ -7844,7 +8007,24 @@
       "state": "reconcile-current-source",
       "codeComplete": null,
       "acceptanceComplete": null,
-      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners"
+      "executionOwner": "ChatGPT (reader/UI); preserve original nonvisual/editorial owners",
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-19",
+          "pass": "FAMILY-SOURCE-CLOSURE-51",
+          "state": "targeted_source_changes_pending_acceptance",
+          "branch": "integration/r41-reader-main-reconciled",
+          "head": "2b045d2a3f4ce0c18c14a6f93e8d0932879f652a",
+          "commits": [
+            "2b045d2a3f4ce0c18c14a6f93e8d0932879f652a"
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/2b045d2a3f4ce0c18c14a6f93e8d0932879f652a",
+          "scope": "Isolated 1.5 alpha.16 preview setup distinguishes same-version reinstall, adds explicit /REPAIR=1 gate requiring matching registered version and isolated install directory. Existing running mutex, real corpus and WPF pin retained; no stable installer change.",
+          "remaining": "Exact Inno compile, interactive/silent repair, damaged payload and profile retention, stable setup path."
+        }
+      ]
     }
   ],
   "legacyRequirements": [
