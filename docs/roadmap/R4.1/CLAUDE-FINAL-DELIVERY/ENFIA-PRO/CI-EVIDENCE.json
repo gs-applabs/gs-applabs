@@ -1,0 +1,18 @@
+{
+  "candidate": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+  "observed": [
+    {
+      "id": 50293199147,
+      "name": "ENFIA development WPF 0.7.0 exact producer candidate acceptance",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50293199169,
+      "name": "ci",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "notes": "Snapshot only; recheck live, cancelled is not success, no evidence transfer to new SHA."
+}

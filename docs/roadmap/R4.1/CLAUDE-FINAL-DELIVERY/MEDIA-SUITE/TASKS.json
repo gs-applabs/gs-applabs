@@ -1,0 +1,781 @@
+{
+  "schemaVersion": 1,
+  "scope": "Software and visual acceptance; preserve approved art; only correct evidenced UI defects. No new creative production or R4.5.",
+  "lock": {
+    "schemaVersion": 1,
+    "date": "2026-12-19",
+    "repo": "gs-applabs/OpsisMediaSuite",
+    "branch": "chatgpt/r4-visual-closure",
+    "candidate": "d9dbaae2a751a8f51f3d9d96e3f10675cc6d8ecf",
+    "baseBranch": "master",
+    "baseSha": "4d0ef3233e3dd13d379835fbe7ee3424c3bdb875",
+    "pr": 55,
+    "centralRoadmap": {
+      "repo": "gs-applabs/gs-applabs",
+      "sha": "71264eb44c0fb4e3f1ac362c23ef55befcc4a7f5",
+      "path": "docs/roadmap/R4.1/TASKS.json"
+    },
+    "productionRelease": false
+  },
+  "baselineHistorical": {
+    "total": 24,
+    "verified": 15,
+    "implemented": 2,
+    "unassessed": 7
+  },
+  "tasks": [
+    {
+      "id": "M-01",
+      "priority": "P0",
+      "action": "Synchronize all branch tips and PRs 55/45/3/51/47; inspect three historic divergent installer/flyout branches and any newer changes. Reconcile functional deltas (external session control, taskbar placement, global lock toast, Greek ID3) without restoring unsafe hooks or stale dependencies. No ancestry-only merge.",
+      "acceptance": "Compare matrix with per-path disposition, preserved branches, exact candidate SHA.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "M-02",
+      "priority": "P0",
+      "action": "Complete installer lifecycle 50297869070 (cancelled). Verify install/upgrade/uninstall, exact payload/ASAR SHA256, preserved profile, prior installer identity, rollback, Defender freshness/retry. Do not waive security or mark cancelled as PASS.",
+      "acceptance": "Fresh exact installer workflow and independent logs; no unsigned production release.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "M-03",
+      "priority": "P0",
+      "action": "Complete single configuration path, remaining IPC authorization audit, bounded preference read/write, path/media-ticket identity, async command gate and cancellation; run malicious input and stale sender tests.",
+      "acceptance": "Criterion-level M01.2/M05.1 evidence; no blanket IPC approval.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "M-04",
+      "priority": "P0",
+      "action": "Complete real OPSIS host contract: shared UI 0.7 candidate after producer promotion, exact ABI/AUMID, multiple player isolation, restart, pause/resume, fallback and disposal; preserve production pins until verified.",
+      "acceptance": "Installed host/plugin matrix with source+DLL hashes, GS3-M07.1/.2/.3.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "M-05",
+      "priority": "P1",
+      "action": "Visual matrix: all 20 skins/languages, Player, Flyout, Equalizer, Photo, Collage A3, Converter, Help, 100/125/150/175/200% DPI, narrow screens, RTL where supported, keyboard focus, contrast and reduced motion. Compare actual screenshots; preserve approved branding.",
+      "acceptance": "Native screenshot evidence linked to exact revision; no fabricated screenshots.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "M-06",
+      "priority": "P1",
+      "action": "Reconcile R7 30fps authentic intro asset, first run/skip/mute/reduced motion and splash. Current historic R6 20fps evidence does not establish R7. Do not invent logo or substitute asset; block missing source.",
+      "acceptance": "Asset identity, exact media hash and runtime test, or named blocker.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "M-07",
+      "priority": "P1",
+      "action": "Validate real codecs, subtitle round-trip/HTTPS/RAR, DSP, native transport, Collage A3 print/export and resource soak. Physical audio output explicitly optional per owner 18 Dec: NOT_TESTED if unavailable; real output errors remain failures. Real print and physical DPI remain separate.",
+      "acceptance": "Exact workflow logs; distinguish software tests from physical acceptance.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "M-08",
+      "priority": "P0",
+      "action": "Map every historical requirement in TASKS.json; verify fresh exact consolidated candidate; no branch deletion or production promotion before authorization.",
+      "acceptance": "Final report, updated central ledger, rollback plan and release candidate evidence.",
+      "status": "open-or-reconcile-first"
+    }
+  ],
+  "existingWorkstreams": [
+    {
+      "id": "OpsisMediaSuite-M01",
+      "owner": "OpsisMediaSuite",
+      "title": "Συμφιλίωση PR/native candidate",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M01"
+      ],
+      "legacyCriteria": [
+        "GS2-M01.1",
+        "GS2-M01.2",
+        "GS2-M01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M02",
+      "owner": "OpsisMediaSuite",
+      "title": "Media transport/session",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M02"
+      ],
+      "legacyCriteria": [
+        "GS2-M02.1",
+        "GS2-M02.2",
+        "GS2-M02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M03",
+      "owner": "OpsisMediaSuite",
+      "title": "Native DSP/converters/subtitles",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M03"
+      ],
+      "legacyCriteria": [
+        "GS2-M03.1",
+        "GS2-M03.2",
+        "GS2-M03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M04",
+      "owner": "OpsisMediaSuite",
+      "title": "Creative/Collage A3",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M04"
+      ],
+      "legacyCriteria": [
+        "GS2-M04.1",
+        "GS2-M04.2",
+        "GS2-M04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M05",
+      "owner": "OpsisMediaSuite",
+      "title": "Electron security",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-M05"
+      ],
+      "legacyCriteria": [
+        "GS2-M05.1",
+        "GS2-M05.2",
+        "GS2-M05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-ACCEPT",
+      "owner": "OpsisMediaSuite",
+      "title": "Product release and acceptance",
+      "kind": "acceptance",
+      "legacyPackages": [
+        "GS2-M06"
+      ],
+      "legacyCriteria": [
+        "GS2-M06.1",
+        "GS2-M06.2",
+        "GS2-M06.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-UI-ADOPTION",
+      "owner": "OpsisMediaSuite",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-M07"
+      ],
+      "legacyCriteria": [
+        "GS3-M07.1",
+        "GS3-M07.2",
+        "GS3-M07.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "OpsisMediaSuite-M08",
+      "owner": "OpsisMediaSuite",
+      "title": "Native media/creative/physical",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-M08"
+      ],
+      "legacyCriteria": [
+        "GS3-M08.1",
+        "GS3-M08.2",
+        "GS3-M08.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    }
+  ],
+  "historicalPackages": [
+    {
+      "id": "GS2-M01",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "Συμφιλίωση PR/native candidate",
+      "recoveredScopeSummary": "Compare PRs 45/48/49 and actual candidate; preserve A3/taskbar fixes, no blind merges.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-G02"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-M01.1",
+          "title": "Inventory unified player and converter ownership",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "53605d2b5c7cd5fc8f8274284e197ab0f8657377",
+          "runs": [],
+          "note": "Source ownership inventory completed on exact 53605d2. See docs/roadmap/MEDIA-SUITE-FOCUS02-OWNERSHIP.md in this roadmap commit. Reviewed package entrypoint, main initialization, renderer audio/video ownership and shared transport, separate converters/FFmpeg and lifecycle; inventory only, not full lifecycle unification.",
+          "assessed_in": "MEDIA-FOCUS-02",
+          "evidence_kind": "exact_source_inventory",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M01.2",
+          "title": "Verify single lifecycle and configuration path",
+          "state": "unassessed",
+          "note": "ROLLING10 draft PR 54 exact 343b7536: suite HTTP/download shutdown cancellation, exclusive file ownership and shared drain implemented; configuration consolidation and exact runtime acceptance remain open. No promotion. ROLLING11 exact 7f9938de repairs HTTP failure precedence; PR54 not merged, prior hour soak passed but new CI pending. ROLLING12 PR54 4/4 PASS and fast-forward merged exact 7f9938de; integration push CI pending, full configuration path acceptance open.  CLOSURE03 exact ab7bf7b CI 49272011119 PASS actual active FFmpeg cancellation/drain. FUNCTIONAL04 adds photo ratings to shared settings backup and stale-write barrier, same schema used at main/renderer boundary. Full configuration path not yet closed. FUNCTIONAL04 exact 5276cb5 CI 49273413046 PASS 570/570 plus actual photo rating restore in two later processes. FUNCTIONAL05 routes audio/video converter options and destination mode/folder writes through existing shared backup validator and reload lock, including stale async picker and rebuild writes. Real renderer fixture and unit regression added; exact CI pending. Not full configuration closure. FUNCTIONAL05 exact ae7acc9f CI 49274693574 PASS 571/571 and real renderer converter restore barrier. Full single configuration path still open.",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST",
+          "r4Observation": "867c5fb exact 49275509158 job 151604504921 571/571 PASS; real converter settings restore/stale controls and active FFmpeg drain. Full single configuration owner still open."
+        },
+        {
+          "id": "GS2-M01.3",
+          "title": "Exercise unified startup and shutdown",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "f11e76af14c76d495a71cd6025c0f2301663200f",
+          "runs": [
+            48707950399
+          ],
+          "note": "Exact 53605d2 General job 149708685267 runs real Electron selftest and three-process queue restart; shutdown FFmpeg cancellation unit test passes. However selftest and queue restart use app.exit, bypassing normal app.quit and before-quit coordination. Normal close/quit integration acceptance still required. FOCUS03 source now routes successful actual Electron selftest through app.quit, requires coordinated drain marker in runner, adds busy flags. Exact new head pending; not promoted. FOCUS04 cancels suite automatic update timers at before-quit and prevents new automatic update checks; exact CI pending. Active-work drain and unified lifecycle remain open. ROLLING03: Exact FOCUS05 general job 149723755092 passed 563/563 and real Electron startup, three process restart and normal app.quit coordinated shutdown (drained=true; pending=0; ffmpeg=0; aux=0; mediaBusy=false). Scoped normal lifecycle only; active-work drain and single configuration path remain open.",
+          "assessed_in": "ROLLING03",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": null,
+      "execution": [
+        {
+          "id": "GS2-M01-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-M02",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "Media transport/session",
+      "recoveredScopeSummary": "One session owner, real state, shared audio capture policy, media keys arbitration and cleanup.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-M01",
+        "GS3-G09"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-M02.1",
+          "title": "Verify shared media transport contract",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "53605d2b5c7cd5fc8f8274284e197ab0f8657377",
+          "runs": [
+            48703499793
+          ],
+          "note": "Exact 53605d2 General 48703499793 job 149708685267 real renderer PASS: audio ownership parks video without losing selection; parked video resumes via keyboard; OS media route owns loaded video, OS pause/play actual video, parked releases owner; common transport visible and legacy video play hidden; flyout seek changes actual media currentTime and stop halts playback; system session owns transport and repeat registration cannot claim second owner. Reviewed currentOsMedia, routeMediaCommand and one navigator.mediaSession in renderer/app.js. This is shared local routing, distinct from host native SMTC integration already credited.",
+          "assessed_in": "MEDIA-FOCUS-02",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M02.2",
+          "title": "Test host commands and identity checks",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "08a8eba0b8104d8f5544db9b25ee0a8d53ede329",
+          "runs": [
+            48702374180,
+            48702381707,
+            48702381709
+          ],
+          "note": "Exact 08a8eba0 general job 149704917787: 552/552 tests PASS, including bounded native events and fixed commands, keyboard command contract, changed media file identity and method rejection. Native job 149704945064 actual LibVLC command parsing, seek and chapters, pipe acknowledgements, DirectShow pipe and Media Foundation transport all PASS; strict physical render endpoint gate FAIL/BLOCKED separately. Plugin contract/identity job 149704944994 PASS. Scoped commands and identity checks only; unified transport ownership and physical audio remain unverified.",
+          "assessed_in": "MEDIA-FOCUS-01",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M02.3",
+          "title": "Run native SMTC integration",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
+          "runs": [
+            48549860756
+          ],
+          "note": "Exact host a8522998797d274fae73d6e31bc284f79cc50ea2 compatibility job 149163660538 explicitly checks out Media Suite fe9a6d3, runs actual four-app coexistence and live SMTC transport. 12:56:19 UTC readiness JSON passed, actual playing session title, finite position and 120 s duration, followed by PASS live four-app media source. This is native Windows SMTC integration on a pinned provider, not latest standalone candidate or physical audio.",
+          "assessed_in": "CORE08",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": null,
+      "execution": [
+        {
+          "id": "GS2-M02-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-M03",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "Native DSP/converters/subtitles",
+      "recoveredScopeSummary": "Native audio/video, DSP, conversion/subtitles/track readback, lifecycle and quality.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-M01"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-M03.1",
+          "title": "Run real FFmpeg conversion fixtures",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380346
+          ],
+          "note": "Job 149137535104 actual FFmpeg conversion tests 29-46 across WAV/FLAC/MP3/AAC/Ogg/Opus/AIFF/ALAC/WMA decode expected codec/rate/channels/duration; cancellation removes partial output and preserves sources. Physical output is separate.",
+          "assessed_in": "CORE07",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M03.2",
+          "title": "Verify DSP and native playback behavior",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380541,
+            48542380346,
+            48542380493
+          ],
+          "note": "Exact DSP native CMake/CTest on Windows and Ubuntu PASS (job 149137535762 PCM 44100/48000/96000 Hz, response, bypass, bounds and finite PCM); physical WASAPI test skipped. Exact renderer/native DSP tests pass. Native job 149137535617 actual LibVLC picture, subtitles and frame advancement verified before separate strict endpoint failure; native picture/audio behavior scoped to software and decode, physical output and listening gate remain open.",
+          "assessed_in": "CORE09",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M03.3",
+          "title": "Verify physical audio output and device changes",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48463997757",
+        "scope": "Real FFmpeg conversion and native DSP integration tests; physical audio output remains blocked."
+      },
+      "execution": [
+        {
+          "id": "GS2-M03-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS2-M03-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    },
+    {
+      "id": "GS2-M04",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "Creative/Collage A3",
+      "recoveredScopeSummary": "Free canvas, shape rotation, fonts/colors, titles, templates, effects, undo/redo, export/print and unsaved edits.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-M01"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-M04.1",
+          "title": "Verify unified Collage A3 document persistence",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380346
+          ],
+          "note": "Job 149137535104 test 271 saves new real project file, reopens and compares validated exact document data; rejects overwrite, ungranted media, wrong sender; source bytes preserved. A3 creative schema and project constraints tests 257-259 pass.",
+          "assessed_in": "CORE07",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M04.2",
+          "title": "Test export dimensions and failure recovery",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380346
+          ],
+          "note": "Job 149137535104 actual renderer export 4096 PNG/JPEG/WebP/PDF, actual A4 PDF, A3 landscape preview, cancellation releases temporary surface, stale selection denied, clear preserves originals. Physical print remains separate.",
+          "assessed_in": "CORE07",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M04.3",
+          "title": "Run real print and creative output acceptance",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "932a3928a1cb6b50e898a8952d53f3f60a2a697f",
+        "scope": "Unified Collage A3 source integrated; full creative/print acceptance not claimed."
+      },
+      "execution": [
+        {
+          "id": "GS2-M04-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS2-M04-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    },
+    {
+      "id": "GS2-M05",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "Electron security",
+      "recoveredScopeSummary": "Lockfile/support, secure preload/IPC, codec licences, native package and installer last.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-M01",
+        "GS2-G05"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-M05.1",
+          "title": "Audit renderer IPC and navigation privileges",
+          "state": "implemented",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "7a8b9654158eaa76440b39221abcd11a3ed18fb8",
+          "runs": [
+            48496009494
+          ],
+          "note": "Existing renderer IPC and navigation static security gates PASS and selected file ticket regression PASS; broad audit of remaining channels not closed. FOCUS02 exact 3e9e834 passed 556/556 including isolated print/intro restrictions. FOCUS03 restricts Help preload and main-only suite mutations; real renderer check added. New tests pending and broad channel audit not complete. FOCUS04 scopes splash actions to family/update modes, rejects stale senders and serializes download preflight; real renderer denial checks and static regressions committed. Full IPC audit remains open. ROLLING03 exact FOCUS05 general job 149723755092 passed security and renderer denial tests for Welcome/Family/Update/Help; broad IPC audit remains incomplete.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "VALIDATE_EXISTING_SOURCE"
+        },
+        {
+          "id": "GS2-M05.2",
+          "title": "Run dependency and local-path security tests",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "7a8b9654158eaa76440b39221abcd11a3ed18fb8",
+          "runs": [
+            48496009494
+          ],
+          "note": "Exact dependency audit and security/unit/local path tests PASS, including new stream identity test; renderer self-test also PASS.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M05.3",
+          "title": "Resolve remaining confirmed security findings",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
+          "runs": [
+            48498929825
+          ],
+          "note": "Exact scoped confirmed local media grant replacement finding fixed and regression passes with dependency, unit/security and actual Electron renderer CI. This does not claim exhaustive security audit.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
+        "scope": "Exact dependency audit and security/unit/local path tests PASS, including new stream identity test; renderer self-test also PASS. Existing renderer IPC and navigation static security gates PASS and selected file ticket regression PASS; broad audit of remaining channels not closed. Existing local media grant invalidates changed file identity and rechecks consent snapshot. Exact CI pending; native open remains path-based, no complete TOCTOU guarantee. Exact latest 48498929825 PASS."
+      },
+      "execution": [
+        {
+          "id": "GS2-M05-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-M06",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "Media Suite 3.0 acceptance",
+      "recoveredScopeSummary": "Standalone exact 3.0 candidate, physical audio/render endpoint, CI and installer last.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-M02",
+        "GS2-M03",
+        "GS2-M04",
+        "GS2-M05",
+        "GS3-M08",
+        "GS2-G06"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-M06.1",
+          "title": "Verify RC package and exact installer payload",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380369,
+            48542380410
+          ],
+          "note": "Exact candidate lifecycle and rc-security jobs 149137535680/149145464525 passed actual installer/portable/source/checksum staging, source identity, SHA256 and scans; packaged native worker placement and actual packaged resource command pipe verified in job 149137535802. No public release claimed.",
+          "assessed_in": "CORE07",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M06.2",
+          "title": "Exercise install upgrade uninstall and rollback",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "fdb2b7b7594bd418b8fdf14c96befa5aee5049a2",
+          "runs": [
+            48707955473,
+            48723993933
+          ],
+          "note": "Previously existing installer work reconciled: exact 48542380369 job 149137535680 log proves install, synthetic 2.4.2 to 3.0.0 upgrade, uninstall, reinstall, repair and profile preservation; explicit rollback is not tested, so only partial implementation credited. FOCUS04 implements explicit recovery rollback CI: uninstall candidate, reinstall exact synthetic 2.4.2 ASAR (SHA256 equality), verify profile marker and packaged selftest, then reinstall candidate. Pending exact CI; interrupted transaction rollback not covered. FOCUS05 adds a CI-only separately compiled fault fixture (missing external payload after normal payload files), requires nonzero 4/5 exit, injected fault log, unchanged base ASAR SHA256, executable/profile preservation and packaged selftest. No claim of transactional rollback implementation or certification until this runs; fixture never staged as release. ROLLING06 exact f11e76a installer lifecycle job 149723773762 failed at line 42: previous ASAR bytes not restored after injected fault. Added same-product ASAR backup/hash and graceful failed-setup restoration to existing installer; other overwritten files, legacy migration, registry recovery and abrupt termination not covered. Exact new installer lifecycle in progress. Full criterion remains implemented, not verified. ROLLING07 exact fdb2b7b7 installer lifecycle 48723993933, job 149776958141, PASS injected mid-install fault restores exact synthetic base and profile, PASS explicit recovery rollback to exact synthetic base payload and profile preservation, PASS install / synthetic base upgrade / uninstall / reinstall / repair / profile preservation. RC security job 149786465855 PASS. Scope synthetic same-product ASAR and profile recovery, not whole installation tree, registry, legacy migration or killed process. No physical or production release claim.",
+          "assessed_in": "ROLLING07",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-M06.3",
+          "title": "Complete physical audio and native release gates",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48463997822",
+        "scope": "RC package and installer lifecycle accepted in VM; physical audio/native and release gates open."
+      },
+      "execution": [
+        {
+          "id": "GS2-M06-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS2-M06-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    },
+    {
+      "id": "GS3-M07",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "0.7 taskbar/media/widget adapter",
+      "recoveredScopeSummary": "Existing taskbar-policy/plugin, not WPF rewrite; real state/registration/ownership, mini-player work area/thumbnails/Jump List/media keys/fullscreen; no host/crash/multi-session/legacy.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-M02",
+        "GS3-U10",
+        "GS3-O23",
+        "GS3-G09"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS3-M07.1",
+          "title": "Verify media transport under shared host contract",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-M07.2",
+          "title": "Integrate certified 0.7 extension when available",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-M07.3",
+          "title": "Test suite coexistence and fallback",
+          "state": "implemented",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "fe9a6d3668564194d8c900005fe1c9e735a2e8fd",
+          "runs": [
+            48549860756,
+            48701355791
+          ],
+          "note": "Previously existing coexistence work reconciled, no new verification credit: pinned Media Suite real four-app live coexistence in host 48549860756, latest host da94eca8 compatibility 48701355791 repeats real four-app coexistence PASS job 149701479948. Standalone fallback tests are not host-specific fallback evidence. Scope remains partial; native SMTC already counted elsewhere. FOCUS04 host plugin enumerates machine/user registry candidates and skips stale/untrusted paths; adds regression for valid fallback and rejects relative paths. Exact plugin and real host acceptance pending; no additional verification credit. FUNCTIONAL06 shares live resolver between host menu/navigation/widget and launch, skips inaccessible registry candidates and revalidates path before process creation; injected locator/launcher contract regression, no actual host transport certification. Exact CI pending.",
+          "assessed_in": "MEDIA-FOCUS-03",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "VALIDATE_EXISTING_SOURCE",
+          "r4Observation": "867c5fb exact 49275509209 job 151604504507 15/15 plugin tests; actual host lifecycle not certified."
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/Opsis",
+        "ref": "48293913520",
+        "scope": "Real media transport and family compatibility; final 0.7 extension acceptance open."
+      },
+      "execution": [
+        {
+          "id": "GS3-M07-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS3-M07-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    },
+    {
+      "id": "GS3-M08",
+      "owner": "OpsisMediaSuite",
+      "ledgerOwner": "OpsisMediaSuite",
+      "title": "Native media/creative/physical",
+      "recoveredScopeSummary": "Native audio/DSP, subtitle timing/tracks/converter errors/cancel/licensing; A3 canvas/rotation/text/templates/undo/export; Photo unsaved edits, ICC/metadata/print; physical audio and soak not VM.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-M03",
+        "GS2-M04",
+        "GS2-M05"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS3-M08.1",
+          "title": "Verify real native playback and frame advancement",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380493
+          ],
+          "note": "Job 149137535617 completed actual LibVLC picture/subtitle/frame tests before separate strict audio endpoint failure. 12:11:09 UTC frame JSON moving, paused, stablePause, frameAccepted, frameVerified, pixelsChanged, stillPaused all true; physicalDisplayVerified false. This criterion is scoped to actual decoded playback/frame advancement; workflow as a whole remains failed.",
+          "assessed_in": "CORE07",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS3-M08.2",
+          "title": "Verify strict physical audio output evidence",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-M08.3",
+          "title": "Run creative and codec regression matrix",
+          "state": "verified",
+          "repo": "gs-applabs/OpsisMediaSuite",
+          "commit": "355e057096b2f60bee66dbd58d00b0180e5d2c8c",
+          "runs": [
+            48542380346,
+            48542380321,
+            48542380408
+          ],
+          "note": "Exact candidate CI job 149137535104 actual original-source 4096 PNG/JPEG/WebP/PDF and A4/A3 creative regression, native codec/FFmpeg tests; job 149137535398 disposable Windows VM K-Lite/LAV explicit H.264/AAC graph and inventory; job 149137535131 actual RAR listing and extraction. All three workflows PASS. No physical display/audio or printing claim.",
+          "assessed_in": "CORE08",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/OpsisMediaSuite",
+        "ref": "48298132193",
+        "scope": "Native MF playback and actual frame advancement passed before strict output gate blocked on missing render endpoint."
+      },
+      "execution": [
+        {
+          "id": "GS3-M08-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS3-M08-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    }
+  ],
+  "notes": "Historical scope copied from exact central lock; reconstructed criteria are not original acceptance. Handoff tasks do not replace historical requirements."
+}

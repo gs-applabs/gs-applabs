@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "repo": "gs-applabs/OpsisMediaSuite",
+  "branch": "chatgpt/r4-visual-closure",
+  "candidate": "d9dbaae2a751a8f51f3d9d96e3f10675cc6d8ecf",
+  "baseBranch": "master",
+  "baseSha": "4d0ef3233e3dd13d379835fbe7ee3424c3bdb875",
+  "pr": 55,
+  "centralRoadmap": {
+    "repo": "gs-applabs/gs-applabs",
+    "sha": "71264eb44c0fb4e3f1ac362c23ef55befcc4a7f5",
+    "path": "docs/roadmap/R4.1/TASKS.json"
+  },
+  "productionRelease": false
+}

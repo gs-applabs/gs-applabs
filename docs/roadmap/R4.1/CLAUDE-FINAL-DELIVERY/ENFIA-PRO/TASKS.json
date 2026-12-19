@@ -1,0 +1,877 @@
+{
+  "schemaVersion": 1,
+  "scope": "Technical and visual closure only. Independent legal and official-data verification is a separate gate; no invented tax rules, values, forms or production approval.",
+  "lock": {
+    "schemaVersion": 1,
+    "date": "2026-12-19",
+    "repo": "gs-applabs/EnfiaPro",
+    "branch": "main",
+    "candidate": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+    "baseBranch": "main",
+    "baseSha": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+    "pr": null,
+    "centralRoadmap": {
+      "repo": "gs-applabs/gs-applabs",
+      "sha": "71264eb44c0fb4e3f1ac362c23ef55befcc4a7f5",
+      "path": "docs/roadmap/R4.1/TASKS.json"
+    },
+    "productionRelease": false
+  },
+  "baselineHistorical": {
+    "total": 24,
+    "verified": 12,
+    "implemented": 0,
+    "unassessed": 12
+  },
+  "tasks": [
+    {
+      "id": "E-01",
+      "priority": "P0",
+      "action": "Synchronize current main and every branch; recheck previously observed four non-main branches contained, no open PR; preserve refs. Use exact source+rule pack identity; review later changes before modifying.",
+      "acceptance": "Branch matrix, exact source lock and rule pack SHA256.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "E-02",
+      "priority": "P0",
+      "action": "Re-run 975/975 baseline and exact WPF 0.7 producer acceptance; production pin remains independently controlled. Verify packaged/executable hashes, clean install, version-changing upgrade, explicit previous-package reinstall, profile integrity.",
+      "acceptance": "Fresh exact CI and installed evidence; no transfer of older test results.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "E-03",
+      "priority": "P0",
+      "action": "Complete automatic failed-install rollback, crash-safe recovery and restore journal behavior; inject failures, test recovery from interrupted staging, validate mutex and path protections. Explicit prior-package reinstall is not automatic rollback.",
+      "acceptance": "Failure-injection tests and rollback evidence; retain staging if rollback fails.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "E-04",
+      "priority": "P0",
+      "action": "Audit official FEK intake, provenance, SHA256, missing PDFs, sparse numbering, review/stale approval, rule publication, recovery and update authenticity. Keep supported years and known E9 limitations. No rate changes without primary legal evidence.",
+      "acceptance": "Exact official sources + independent human review, or blocked; tests alone not legal acceptance.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "E-05",
+      "priority": "P1",
+      "action": "Visual review: five themes, E9 editable grid, customer and property views, yearly comparisons, charts, report/print/A5 as applicable, settings, keyboard/focus, high contrast, 100–200% DPI, accessibility and reduced motion. Reuse shared components; compare existing 55 screenshot evidence and fresh native captures.",
+      "acceptance": "Per-screen screenshot matrix, visual defect disposition, no claimed human review without evidence.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "E-06",
+      "priority": "P0",
+      "action": "Reconcile B3 historical forms and B6/B8 authoritative data coverage, GS3-E07 original extension scope and official assessment comparison. Unsupported years must fail closed; projections labelled. Independent tax-law accuracy cannot be inferred.",
+      "acceptance": "Source/legal gate separate, exact blockers and reviewer decision.",
+      "status": "open-or-reconcile-first"
+    },
+    {
+      "id": "E-07",
+      "priority": "P0",
+      "action": "Map all historical criteria and reconcile central audit against current head; verify installer, signing/hosting/release authority; update master roadmap only with scoped evidence.",
+      "acceptance": "Final closure report, test/visual/legal statuses separated, no production release.",
+      "status": "open-or-reconcile-first"
+    }
+  ],
+  "existingWorkstreams": [
+    {
+      "id": "EnfiaPro-UI-ADOPTION",
+      "owner": "EnfiaPro",
+      "title": "Canonical shared UI/host integration",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-U05"
+      ],
+      "legacyCriteria": [
+        "GS2-U05.1",
+        "GS2-U05.2",
+        "GS2-U05.3"
+      ],
+      "readerRequirements": [],
+      "state": "candidate integration fixes committed; final exact verification pending",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "commits": [
+          "df065ae1f682870b42527085eb2e83feb35fbd30"
+        ]
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-07",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "df4c4d5adf53378df3623b3e58799bde90665932",
+          "commit": "df4c4d5adf53378df3623b3e58799bde90665932",
+          "scope": "Concurrent work adopted without duplication: pin genuine WPF 0.7.0 producer artifact and verify exact candidate; basic CI 50270831909 and WPF candidate 50270831721 passed. Production pin unchanged.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
+    },
+    {
+      "id": "EnfiaPro-E01",
+      "owner": "EnfiaPro",
+      "title": "Legal/WPF baselines",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E01"
+      ],
+      "legacyCriteria": [
+        "GS2-E01.1",
+        "GS2-E01.2",
+        "GS2-E01.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "scope": "Rule input coverage audit and separate software/legal acceptance.",
+          "certificationCreditAdded": 2,
+          "productionRelease": false
+        }
+      ]
+    },
+    {
+      "id": "EnfiaPro-E02",
+      "owner": "EnfiaPro",
+      "title": "Official law intake",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E02"
+      ],
+      "legacyCriteria": [
+        "GS2-E02.1",
+        "GS2-E02.2",
+        "GS2-E02.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "scope": "Mocked PDF and gap recovery exercised in exact passing CI.",
+          "certificationCreditAdded": 1,
+          "productionRelease": false
+        }
+      ]
+    },
+    {
+      "id": "EnfiaPro-E03",
+      "owner": "EnfiaPro",
+      "title": "Versioned tax rule engine",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E03"
+      ],
+      "legacyCriteria": [
+        "GS2-E03.1",
+        "GS2-E03.2",
+        "GS2-E03.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E04",
+      "owner": "EnfiaPro",
+      "title": "E9/accessibility",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E04"
+      ],
+      "legacyCriteria": [
+        "GS2-E04.1",
+        "GS2-E04.2",
+        "GS2-E04.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-03",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "1a973988996bcae5a12c6e22bf8b6127171ddbe4",
+          "commit": "8d10fb2f8ced39fb13f2ca89c96703509deaeaf7",
+          "scope": "Respect cancellation of declaration replacement, unify existing import year input bounds across snapshot and import, guard work-list consent, accessible prompt input. Ten boundary regression cases added at exact head. No tax-rule change.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
+    },
+    {
+      "id": "EnfiaPro-E05",
+      "owner": "EnfiaPro",
+      "title": "ENFIA production",
+      "kind": "software",
+      "legacyPackages": [
+        "GS2-E05"
+      ],
+      "legacyCriteria": [
+        "GS2-E05.1",
+        "GS2-E05.2",
+        "GS2-E05.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null
+    },
+    {
+      "id": "EnfiaPro-E06",
+      "owner": "EnfiaPro",
+      "title": "Legal evidence/review/rollback",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-E06"
+      ],
+      "legacyCriteria": [
+        "GS3-E06.1",
+        "GS3-E06.2",
+        "GS3-E06.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "evidence": {
+        "closureSourceIncrements": [
+          {
+            "pass": "R41-CROSSAPP-SOURCE-08",
+            "commit": "fc5f0b594d2c37ef99b29ca3b703c6142309ba16",
+            "scope": "D5 offline rules publication staging: bind reviewer record to exact version and SHA256, reject drafts, generate compatible manifest plus immutable named rules payload and ready marker. No deployment, no legal validation, no new tax coefficients; reviewer evidence and hosting decision external."
+          }
+        ]
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "5801343ce0a087987a039c65e6b1907d92f384ae",
+          "scope": "Reject ambiguous updater manifest fields, URI credentials, malformed versions and direct hashes; isolate each download; validate length and flush; numeric year.sequence.uN rule ordering; staged ZIP restore with rollback and preserved staging on rollback failure.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "3b336508e7910e4ebf7a33299d5b1eda462e0198",
+          "scope": "AI active install uses shared update lease, rejects stale reviewed rules, atomic backup and install; rollback test accepts IOException/UnauthorizedAccessException while asserting preserved original files.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
+    },
+    {
+      "id": "EnfiaPro-E07",
+      "owner": "EnfiaPro",
+      "title": "E9/calculation/accessibility",
+      "kind": "software",
+      "legacyPackages": [
+        "GS3-E07"
+      ],
+      "legacyCriteria": [
+        "GS3-E07.1",
+        "GS3-E07.2",
+        "GS3-E07.3"
+      ],
+      "readerRequirements": [],
+      "state": "reconcile-current-source",
+      "codeComplete": null,
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "a01e4057989653fcd1ee657c992b0f1e34e45a24",
+          "scope": "Replace mouse-only dashboard surfaces with native WPF Buttons, theme-aware template, keyboard focus/hover/pressed/disabled states, UI Automation labels and wrapped titles and values. No tax calculation changes.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-06",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "54900b8fd3f410a38e15f9b6fc2b8d56700aef56",
+          "scope": "Single-source annual E9 comparison counts, collapsible accessible four-category chart, separate ambiguous row count, two structured-count test assertions; no tax rule changes.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-ULTRA-GIGA-09",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "c7624e1d14aa55da8ad00b51c6720add90d61442",
+          "scope": "Reuse accessible chart helper in working-list comparison for actual proposed E9 row changes, codes 1/2/3; existing comparison/confirmation logic unchanged.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-01",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "458b318aee1927f622c2024179032110a804e856",
+          "scope": "HTML report: explicit same-input historical scenario, retain failed-year rows and per-year warnings, regression test; no tax rule changes.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-02",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "da82cd7cf3f1b0987c6e8c9e39f5f12ee9aa66a8",
+          "scope": "Exact local shortcut admission; protect editor gestures and AltGr/Windows modifiers; suppress repeat actions; improve command palette keyboard and item-only double click; 15 parameterized cases. Previous report revision passed both CI.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-03",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "3407f525aee751b901c6b8089a73c63fd01aded7",
+          "scope": "Customer metadata/output isolation on new/open; validate malformed project before applying; unique temporary flushed atomic project/settings/autosave; metadata-only recovery; 10 test cases.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-03",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "80b3f03ef19f255cea8cb3c9304bcb2ae8195eeb",
+          "scope": "Atomic ZIP export preserves prior backup on error, disallows backup inside data directory; preflight paths, duplicate names, traversal, reparse points, file/dir conflicts; per-file atomic restore; 3 new tests. No whole-archive rollback claim.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        },
+        {
+          "date": "2026-12-18",
+          "pass": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-04",
+          "state": "partial-source-closure",
+          "branch": "main",
+          "head": "ba392f24ac6b82182c96255a2ad48a3ead839ca8",
+          "scope": "Shared E9 historical-form warning for both current and archived exports; strict year admission, snapshot-only declaration header; three tests; no invented historical layout.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false
+        }
+      ]
+    }
+  ],
+  "historicalPackages": [
+    {
+      "id": "GS2-U05",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "ENFIA WPF",
+      "recoveredScopeSummary": "Recover failed CI and exact pin admission without weakening guards.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-U02"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-U05.1",
+          "title": "Pin ENFIA WPF dependency and deployed hash",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4352587be8731e438fa64321129e491cb9b12de6",
+          "runs": [
+            48493611330
+          ],
+          "note": "Exact pinned public WPF candidate and deployed DLL verified.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-U05.2",
+          "title": "Pass exact WPF consumer tests",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4352587be8731e438fa64321129e491cb9b12de6",
+          "runs": [
+            48493611330
+          ],
+          "note": "Existing EnfiaPro test suite passed on exact WPF candidate.",
+          "assessed_in": "ACC02",
+          "evidence_kind": "reassessed_prior_exact_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-U05.3",
+          "title": "Certify upgrade and rollback against candidate",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "48464399288",
+        "scope": "Merged exact WPF acceptance, 869-test candidate and deployed hash; production pin not promoted."
+      },
+      "execution": [
+        {
+          "id": "GS2-U05-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-E01",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "Legal/WPF baselines",
+      "recoveredScopeSummary": "Recover private failed CI and legal source/rule versions separately.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-G02",
+        "GS2-U05"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-E01.1",
+          "title": "Verify exact WPF runtime and core test baseline",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "be4da78ebd047437120fc6f8e9a5b326c3b5e3f5",
+          "runs": [
+            49262900747
+          ],
+          "note": "Exact WPF net11.0-windows build and actual test host verified: 881 passed, zero failed/skipped; project test payload hash gate executed. This is core test baseline only, not installer, tax-law or physical release acceptance. Later packaging changes separately pending.",
+          "assessed_in": "CLOSURE22-APPLICATIONS",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-E01.2",
+          "title": "Audit supported tax-year rule inputs",
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "runs": [
+            50288705274,
+            50288705299
+          ],
+          "note": "Audited actual rule inputs, eras, supported/missing dates, verify flags and limits at rules blob f2be3478278862c1dc81c61234e95fbac24edea5; documented in docs/R41-TAX-YEAR-INPUT-AUDIT.md at aa94da0. Scope audit only, not legal validation.",
+          "assessed_in": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "evidence_kind": "documented_scoped_audit"
+        },
+        {
+          "id": "GS2-E01.3",
+          "title": "Separate legal review from software certification",
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "aa94da0d090040f3eb5ddcbe9d0e5105f417319a",
+          "runs": [
+            50288705274,
+            50288705299
+          ],
+          "note": "Explicit separate software acceptance (971/971 exact 08C), legal NOT GRANTED, release NOT GRANTED, physical NOT GRANTED, documented in docs/R41-TAX-YEAR-INPUT-AUDIT.md. No legal/release credit.",
+          "assessed_in": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "evidence_kind": "documented_scoped_audit"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "48464399302",
+        "scope": "Postmerge regular test baseline passed; legal correctness remains separate."
+      },
+      "execution": [
+        {
+          "id": "GS2-E01-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-E02",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "Official law intake",
+      "recoveredScopeSummary": "Official source/date/hash, dedup/extraction, ambiguity review.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-E01",
+        "GS2-G05"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-E02.1",
+          "title": "Verify official FEK intake and provenance",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-E02.2",
+          "title": "Exercise missing PDF and gap recovery",
+          "state": "verified",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "86c17c0180c101924315b5d5d09847408fe53b17",
+          "runs": [
+            50288705274,
+            50288705299
+          ],
+          "note": "Exact 971/971 suites exercise sparse numbering, tree API failure, ET full-text gaps, mocked missing PDF recovery and dedup, and missing/non-PDF failure. Mocked service evidence only, not live official provenance.",
+          "assessed_in": "R41-FOCUSED-APP-ENFIA-ULTRA-GIGA-09",
+          "evidence_kind": "exact_scoped_ci"
+        },
+        {
+          "id": "GS2-E02.3",
+          "title": "Run automated editorial review queue",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "cb4f297e9748382dc1eac9a5628a651d3d993f6e",
+        "scope": "LawWatchRepoTests cover official FEK intake, gap fallback, missing PDF scan and memory; full official pipeline remains open."
+      },
+      "execution": [
+        {
+          "id": "GS2-E02-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-E03",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "Versioned tax rule engine",
+      "recoveredScopeSummary": "Existing deterministic Calculator per year, golden tests, versioned promotion/rollback.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-E02",
+        "GS3-E06"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-E03.1",
+          "title": "Verify calculation and rounding fixtures",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "569afaa4acb112188343921bd0c78fc41d8b40a5",
+          "runs": [
+            48701927790
+          ],
+          "note": "Exact 870/870 test run 149703392637 PASS, including CalculationTests Rounding_AwayFromZero, Building_AllCoefficients_And_Ownership and existing tax calculation fixtures. Not legal/tax-year human review.",
+          "assessed_in": "CORE11",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-E03.2",
+          "title": "Cross-check rules against official legal source",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-E03.3",
+          "title": "Record human-reviewed tax-year acceptance",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "48463780933",
+        "scope": "Calculation and rules regressions among 869/869 tests; tax-year human review not certified."
+      },
+      "execution": [
+        {
+          "id": "GS2-E03-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS2-E04",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "E9/accessibility",
+      "recoveredScopeSummary": "Import/export, property consistency, guided/expert, accessible and private storage.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-E01",
+        "GS2-U07"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-E04.1",
+          "title": "Reject oversized external-link macro and formula E9 workbook inputs",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4352587be8731e438fa64321129e491cb9b12de6",
+          "runs": [
+            48493611330,
+            48493611336
+          ],
+          "note": "Archive admission, formula and sparse-sheet tests passed; not complete E9 UI acceptance.",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-E04.2",
+          "title": "Exercise actual E9 import and audit round-trip with valid fixtures",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "fa2137d03117f63634b3d699703c30746f626364",
+          "runs": [
+            48498664117,
+            48498664100
+          ],
+          "note": "Exact exported/imported E9 field fixture, stable identity, area/ownership, irrigation change and duplicate refusal regression; both CI PASS. No legal certification.",
+          "assessed_in": "ACC03",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS2-E04.3",
+          "title": "Verify privacy and accessibility in E9 UI",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "5c3310aea586c3341247d455f585e963bbcc7952",
+          "runs": [
+            48501584891,
+            48501584830
+          ],
+          "note": "Both exact CI PASS. E9 controls carry automation names/labels, AFM mask and explicit clipboard consent; STA test checks names and masking. Physical screen-reader and broad privacy review remain separate.",
+          "assessed_in": "ACC04",
+          "evidence_kind": "exact_scoped_ci",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "5c3310aea586c3341247d455f585e963bbcc7952",
+        "scope": "Both exact CI PASS. E9 controls carry automation names/labels, AFM mask and explicit clipboard consent; STA test checks names and masking. Physical screen-reader and broad privacy review remain separate."
+      },
+      "execution": [
+        {
+          "id": "GS2-E04-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS2-E04-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    },
+    {
+      "id": "GS2-E05",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "ENFIA production",
+      "recoveredScopeSummary": "Exact rules/source package, WPF regression, legal traceability and installer last.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-E03",
+        "GS2-E04",
+        "GS3-E07",
+        "GS2-G06"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS2-E05.1",
+          "title": "Verify all tax rule and E9 prerequisites",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-E05.2",
+          "title": "Run exact final candidate build and installer",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS2-E05.3",
+          "title": "Record legal and release acceptance separately",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "planned",
+      "priorEvidence": null,
+      "execution": [
+        {
+          "id": "GS2-E05-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS3-E06",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "Legal evidence/review/rollback",
+      "recoveredScopeSummary": "Official FEK/AADE metadata/hash/dedup/parse/diff/classify, bounded schedule, deterministic effective dates and tests, approval/rollback, no personal data sent without consent.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-E02"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS3-E06.1",
+          "title": "Verify rules update digest manifest and size",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4e4a36eccb332c49bbb43a6b4c2eda0e622cca74",
+          "runs": [
+            48708799592
+          ],
+          "note": "Bounded streaming manifest/rules download, HTTPS redirect rejection, SHA-256 syntax and digest verification; exact CI pending. Not legal or authenticity certification. ROLLING02 exact Windows .NET 11 job 149726608727 passed 874/874 including new regressions; scoped software evidence only. ROLLING03 source hardening (duplicate JSON fields and stale on-disk version guard) committed; new CI pending; previously verified exact baseline preserved. ROLLING03 exact 56eb8e6 CI 48712817058 passed 876/876; newer annual comparison commit separate.",
+          "assessed_in": "ROLLING02",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS3-E06.2",
+          "title": "Test corruption and redirect rejection without replacement",
+          "state": "verified",
+          "repo": "gs-applabs/EnfiaPro",
+          "commit": "4e4a36eccb332c49bbb43a6b4c2eda0e622cca74",
+          "runs": [
+            48708799592
+          ],
+          "note": "Regression tests for redirect, oversized manifest and digest mismatch preserving previous rules; exact CI pending. No claim tests executed. ROLLING02 exact Windows .NET 11 job 149726608727 passed 874/874 including new regressions; scoped software evidence only. ROLLING03 source hardening (duplicate JSON fields and stale on-disk version guard) committed; new CI pending; previously verified exact baseline preserved. ROLLING03 exact 56eb8e6 CI 48712817058 passed 876/876; newer annual comparison commit separate.",
+          "assessed_in": "ROLLING02",
+          "evidence_kind": "scoped_current_implementation",
+          "nextAction": "PRESERVE_SCOPED_EVIDENCE"
+        },
+        {
+          "id": "GS3-E06.3",
+          "title": "Complete editorial and legal review workflow",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "partial",
+      "priorEvidence": {
+        "repo": "gs-applabs/EnfiaPro",
+        "ref": "cb4f297e9748382dc1eac9a5628a651d3d993f6e",
+        "scope": "RulesUpdateSafetyTests reject corrupt hash, malformed manifest, oversize and redirect without replacement; editorial/legal review workflow remains open."
+      },
+      "execution": [
+        {
+          "id": "GS3-E06-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        }
+      ]
+    },
+    {
+      "id": "GS3-E07",
+      "owner": "EnfiaPro",
+      "ledgerOwner": "EnfiaPro",
+      "title": "E9/calculation/accessibility",
+      "recoveredScopeSummary": "E9 years, inheritance/transactions, property forms, exemptions/deadlines/effective dates; undo/validation/keyboard/high contrast/print/export/backups; official law+regression, no second Calculator.",
+      "sourceQualification": "Reconstructed from the previously read R3-NEXT-40 planning overlay; not byte-verified original R3 or exact original acceptance. Preserve actual original acceptance when recovered.",
+      "dependsOn": [
+        "GS2-E03",
+        "GS2-E04"
+      ],
+      "historicalOnly": false,
+      "originalPackageAcceptance": "NOT_FULLY_CERTIFIED",
+      "criteria": [
+        {
+          "id": "GS3-E07.1",
+          "title": "Recover exact final E9 calculation extension requirement",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-E07.2",
+          "title": "Implement only legally validated rules and UI",
+          "state": "unassessed",
+          "note": "ROLLING04 adds read-only comparison of local yearly E9 snapshots using unique ATAK, ambiguous rows reviewed separately, no tax calculation rule changes; original approved calculation extension scope remains open. Exact 8b746d9 CI 48713574009 879/879 PASS, annual comparison, not tax calculation extension.",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        },
+        {
+          "id": "GS3-E07.3",
+          "title": "Run reviewed tax-year and accessibility acceptance",
+          "state": "unassessed",
+          "nextAction": "AUDIT_EXISTING_OWNER_FIRST"
+        }
+      ],
+      "priorPackageStatus": "planned",
+      "priorEvidence": null,
+      "execution": [
+        {
+          "id": "GS3-E07-F",
+          "owner": "CLAUDE",
+          "rule": "RECONCILE_FIRST; nonvisual backend/data/logic/test only. No UI/UX, graphics, wallpapers, renderer, skins or design changes. Final delivery after functional and visual gates."
+        },
+        {
+          "id": "GS3-E07-V",
+          "owner": "CHATGPT",
+          "rule": "Exclusive visual/UI/UX/art/graphics/wallpaper work. Reuse approved assets. No duplicate backend.",
+          "countsAsAdditionalCriterion": false
+        }
+      ]
+    }
+  ],
+  "notes": "Historical scope copied from exact central lock; reconstructed criteria are not original acceptance. Handoff tasks do not replace historical requirements."
+}

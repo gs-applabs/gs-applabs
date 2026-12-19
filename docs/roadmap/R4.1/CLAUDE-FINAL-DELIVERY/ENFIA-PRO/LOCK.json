@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "repo": "gs-applabs/EnfiaPro",
+  "branch": "main",
+  "candidate": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+  "baseBranch": "main",
+  "baseSha": "fa8e76d0b00aee6c50873d44fc699153dd38f743",
+  "pr": null,
+  "centralRoadmap": {
+    "repo": "gs-applabs/gs-applabs",
+    "sha": "71264eb44c0fb4e3f1ac362c23ef55befcc4a7f5",
+    "path": "docs/roadmap/R4.1/TASKS.json"
+  },
+  "productionRelease": false
+}

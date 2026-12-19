@@ -1,0 +1,84 @@
+{
+  "candidate": "d9dbaae2a751a8f51f3d9d96e3f10675cc6d8ecf",
+  "observed": [
+    {
+      "id": 50297868995,
+      "name": "Real subtitle RAR CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869124,
+      "name": "R16.9 dependency security resolution (test only)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869030,
+      "name": "Opsis plugin build and contract CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869068,
+      "name": "Media Suite repository retention",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869035,
+      "name": "OPSIS Audio DSP CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869148,
+      "name": "Experimental AudioWorklet DSP CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869009,
+      "name": "K-Lite Mega isolated codec CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869174,
+      "name": "Public subtitle HTTPS and renderer CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869024,
+      "name": "Native playback host CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869069,
+      "name": "Hour-long resource soak (test only)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869070,
+      "name": "Installer lifecycle CI (test only)",
+      "status": "completed",
+      "conclusion": "cancelled"
+    },
+    {
+      "id": 50297869103,
+      "name": "CI",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 50297869005,
+      "name": "Packaged native candidate (test only)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "notes": "Snapshot only; recheck live, cancelled is not success, no evidence transfer to new SHA."
+}
