@@ -166,8 +166,8 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "native-build-and-render-pass; overall workflow failed before setup",
-        "base": "fc72613cb1f8558700909b09be72aec0138dfe55",
+        "status": "verify/native PASS; installer workflow failure on exit status after checks",
+        "base": "5080ead216a6d257a8e8d927677a27b745bff20f",
         "source": "fe51f23564ed1dde1c687296b0afe9444c71c29c",
         "mode": "detached-active-player-candidate",
         "targetRefChanged": false,
@@ -178,26 +178,28 @@
             "conclusion": null
           }
         ],
-        "run": 50482045115,
+        "run": 50495705715,
         "artifact": 17307014782,
         "tests": 230,
         "failures": 0,
-        "nextSource": "11103647f468524b59b439cee7f2cfa0d8f4e89e",
+        "nextSource": "d95bd674cbfa56a6abc4b4dadbb357e14eec2407",
         "nextVerification": "in_progress",
-        "nextRun": 50495705715,
+        "nextRun": 50497876100,
         "nextScope": "Never/Once/Always, four locales, preview, existing splash reduced-motion, minimized bypass, persistence failure rollback, regression tests",
-        "nextBase": "5080ead216a6d257a8e8d927677a27b745bff20f",
+        "nextBase": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
         "appCi": [
           {
-            "id": 50495679740,
-            "status": "in_progress"
+            "id": 50497720717,
+            "conclusion": "success"
           }
         ],
         "appCiResult": "success",
         "visualReview": "virtual render metadata/layout checks PASS; physical/branding/playback not established",
         "visualArtifact": 17307661572,
         "visualImages": 16,
-        "installerResult": "failed PowerShell syntax preflight; setup not built"
+        "installerResult": "all observed checks PASS; job failed on stale/nonzero exit; no full PASS claimed",
+        "installerEvidence": 17313016555,
+        "repairMode": "source implemented; exact repair test pending"
       }
     },
     {

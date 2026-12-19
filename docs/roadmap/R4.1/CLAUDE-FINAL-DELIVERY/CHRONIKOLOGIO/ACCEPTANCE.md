@@ -7,3 +7,6 @@
 - [ ] **C-ACCEPT** — Current PR42 ancestry and conflict checks, physical all-culture accessibility, isolated installer audit and public content scope; release remains blocked until exact gates and owner approval. Current state: pending.
 
 Previous scoped successes are retained, not inflated into product-wide completion. Exact CI after every changed candidate; independent evidence for real media playback, visual acceptance and release. No new historical criterion credit until evidence matches the original requirement.
+
+## Owner requirement — R41-INSTALL-REPAIR (2026-12-19)
+- [ ] Reconcile the existing installer/update owner with the central `docs/roadmap/R4.1/INSTALLATION-REPAIR.md` contract. Exact-version Repair must preserve private data, settings and startup, restore verified owned payload, and pass native disposable repair, negative, and recovery tests independently of upgrade. No duplicate setup engine or release promotion. Kombos pilot remains pending full repair E2E.

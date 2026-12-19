@@ -51,3 +51,7 @@ Status: open/reconcile first.
 
 ## Release boundary
 All actionable source and UI work must be dispositioned; separate software, visual, physical, and legal gates. Do not declare 100% without scoped proof. No public release authorized.
+
+
+## Owner requirement — R41-INSTALL-REPAIR (2026-12-19)
+- [ ] Reconcile the existing installer/update owner with the central `docs/roadmap/R4.1/INSTALLATION-REPAIR.md` contract. Exact-version Repair must preserve private data, settings and startup, restore verified owned payload, and pass native disposable repair, negative, and recovery tests independently of upgrade. No duplicate setup engine or release promotion. Kombos pilot remains pending full repair E2E.

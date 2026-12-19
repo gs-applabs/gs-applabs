@@ -7,3 +7,6 @@
 - [ ] **K-INSTALL** — Exact installer lifecycle, genuine version upgrade versus repair, recovery/rollback and uninstall, actual user-profile preservation; physical and release acceptance remain separate. Current state: pending.
 
 Previous scoped successes are retained, not inflated into product-wide completion. Exact CI after every changed candidate; independent evidence for real media playback, visual acceptance and release. No new historical criterion credit until evidence matches the original requirement.
+
+## Owner requirement — R41-INSTALL-REPAIR (2026-12-19)
+- [ ] Reconcile the existing installer/update owner with the central `docs/roadmap/R4.1/INSTALLATION-REPAIR.md` contract. Exact-version Repair must preserve private data, settings and startup, restore verified owned payload, and pass native disposable repair, negative, and recovery tests independently of upgrade. No duplicate setup engine or release promotion. Kombos pilot remains pending full repair E2E.

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "R41-INSTALL-REPAIR",
+  "date": "2026-12-19",
+  "authority": "Owner explicit all-application repair installation requirement",
+  "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
+  "state": "pilot source implemented; cross-application rollout and exact acceptance pending",
+  "requirements": [
+    {
+      "id": "REPAIR-01",
+      "requirement": "Expose localized Repair Installation in existing maintenance wizard and application Help/Diagnostics. Windows Apps & Features / Modify must use an authenticated exact-version maintenance source; no new competing updater."
+    },
+    {
+      "id": "REPAIR-02",
+      "requirement": "Repair original product identity, version, architecture, installation scope and canonical registered path. Reject mismatched versions or products; never silently upgrade/downgrade. Recover missing program binary from authoritative registry and verified manifest."
+    },
+    {
+      "id": "REPAIR-03",
+      "requirement": "Restore only owned executable, DLL, assets, shared UI and dependency payload from authenticated exact package. Validate hashes and signatures where applicable; no privileged execution of user-writable or unverified cached installers. Preserve settings, data, conversations, tax records, calendars, translations, bookmarks, plugins and license/credentials. Preserve startup choices."
+    },
+    {
+      "id": "REPAIR-04",
+      "requirement": "No uninstall/reinstall shortcut deleting user data, no first-run reset, no intro, no unsolicited network or launch. Maintain a single installed identity. Use existing installer/update/recovery ownership and do not duplicate concurrent work."
+    },
+    {
+      "id": "REPAIR-05",
+      "requirement": "Provide explicit review of affected files, error and cancellation reporting, safe recovery from interrupted operation; if exact package unavailable, stop and offer a verified matching installer, do not pretend repair succeeded."
+    },
+    {
+      "id": "REPAIR-06",
+      "requirement": "For supported Linux packages use the native package-manager reinstall/verification or exact portable payload repair, preserving user XDG/home and permissions; separate distro evidence. Do not promise platform support before native tests."
+    },
+    {
+      "id": "REPAIR-07",
+      "requirement": "Disposable CI: fresh install, remove owned DLL/asset, corrupt executable, same-version repair, exact SHA256 and byte-identical private data/setting fixture, unchanged autostart, launch, repeat repair idempotence, uninstall. Reject missing installation/wrong version, test cancellation/locked files and rollback independently. Distinguish from upgrade and physical acceptance."
+    }
+  ],
+  "applications": [
+    {
+      "app": "Kombos",
+      "repo": "Kombos",
+      "branch": "master",
+      "head": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+      "installer": "installer/Kombos.iss",
+      "status": "source-implemented; real repair CI pending",
+      "existing": "same-version lifecycle repair fixture existed; now explicit repair mode, no migration/autostart/intro on repair"
+    },
+    {
+      "app": "GearWin",
+      "repo": "GearWin",
+      "branch": "master",
+      "head": "88cb708d3028cbff00a788e84defdbb83677d6b1",
+      "installer": "installer/OptimizerWpf.iss",
+      "status": "existing in-place reinstall; reconcile",
+      "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine"
+    },
+    {
+      "app": "OPSIS Spectrum",
+      "repo": "Opsis",
+      "branch": "main",
+      "head": "6f318ddd236e61659e25c85bdfc408225a2bab78",
+      "installer": "installer.iss",
+      "status": "audit existing owner and candidate branches",
+      "existing": "existing InitializeWizard and PrepareToInstall; dependency include"
+    },
+    {
+      "app": "OPSIS Media Suite",
+      "repo": "OpsisMediaSuite",
+      "branch": "master",
+      "head": "0bfd0d8af337fc0d4a7a79e0b99da0939fd07285",
+      "installer": "installer/OpsisMediaSuite.iss",
+      "status": "coordinate existing Claude lane",
+      "existing": "existing PrepareToInstall, CurStepChanged, DeinitializeSetup; preserve recovery and media preferences"
+    },
+    {
+      "app": "OPSIS News Crawler",
+      "repo": "OpsisNewsCrawler",
+      "branch": "main",
+      "head": "77ab354de7de5386816b90d797bd4672f8c5dde6",
+      "installer": "OpsisNewsCrawler.iss",
+      "status": "audit existing owner and candidate branches",
+      "existing": "existing install detection, dependency/skip-page lifecycle; protect local feed/index and settings"
+    },
+    {
+      "app": "ENFIA Pro",
+      "repo": "EnfiaPro",
+      "branch": "main",
+      "head": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+      "installer": "installer/EnfiaPro.iss",
+      "status": "coordinate existing Claude lane",
+      "existing": "isolated-test and admin scope, existing setup/recovery hooks; protect tax and E9 data"
+    },
+    {
+      "app": "Χρονικολόγιο",
+      "repo": "san-shmera",
+      "branch": "feat/r4-calendar-nonvisual",
+      "head": "81756785874e304e197ade8fc320a47d22bce0eb",
+      "installer": "installer/ChronikologioHeritagePreview.iss",
+      "relatedInstallers": [
+        "installer/Chronikologio.iss",
+        "installer/ChronikologioHistoricalReview.iss",
+        "installer/ChronikologioLimitedReview.iss"
+      ],
+      "status": "reconcile production versus review installer identities",
+      "existing": "existing InitializeSetup; preserve restricted content scope and private calendar/GEDCOM data; never interchange preview and release"
+    },
+    {
+      "app": "HELLENIKA",
+      "repo": "HELLENIKA",
+      "branch": "main",
+      "head": "6eb12bae50e8ae2274795316c07b1199b465739f",
+      "installer": "installer/HELLENIKA.iss",
+      "status": "audit existing owner and active reader candidate",
+      "existing": "per-user scope, existing PrepareToInstall; full tree truncated, direct installer file verified"
+    },
+    {
+      "app": "Παγκόσμια Λογοτεχνία",
+      "repo": "Pagkosmia-Logotechnia-App",
+      "branch": "main",
+      "head": "44e07b7dd0c8ccbce3e560703f6614d1120d43d9",
+      "installer": "installer/PGK.iss",
+      "status": "audit existing owner and active reader candidate",
+      "existing": "per-user preview and install QA identities; older Pagkosmia-Logotechnia repo also has installer, do not duplicate"
+    },
+    {
+      "app": "EnterSoftOne / SoftOne Scheduled Importer",
+      "repo": null,
+      "branch": null,
+      "head": null,
+      "installer": null,
+      "status": "blocked: source repo not identified in accessible organization",
+      "existing": "EnterSoftOne repository lookup 404; retain requirement, do not invent source"
+    }
+  ],
+  "pilot": {
+    "commit": "d5acb8d93338a8b7eb6c284b6eda5df0559990b0",
+    "ci": 50497720717,
+    "ciResult": "success (normal build/tests and syntax; not installer repair)",
+    "centralSource": "d95bd674cbfa56a6abc4b4dadbb357e14eec2407",
+    "repairRun": 50497876100,
+    "repairResult": "in_progress"
+  },
+  "productionRelease": false,
+  "certificationCreditAdded": 0
+}
