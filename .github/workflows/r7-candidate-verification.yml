@@ -31,8 +31,23 @@ jobs:
             set -euo pipefail
             repo="$1"; app="$2"; base="$3"
             dir="$(mktemp -d)"
-            trap 'rm -rf "$dir"' EXIT
+            cleanup() {
+              local rc=$?
+              trap - EXIT
+              cd "$GITHUB_WORKSPACE"
+              # A disposable checkout can still be releasing Git maintenance files.
+              for attempt in 1 2 3; do
+                if rm -rf -- "$dir"; then exit "$rc"; fi
+                sleep 1
+              done
+              echo "::error::Temporary candidate cleanup failed"
+              if [[ "$rc" -ne 0 ]]; then exit "$rc"; fi
+              exit 1
+            }
+            trap cleanup EXIT
             git -C "$dir" init -q
+            git -C "$dir" config gc.auto 0
+            git -C "$dir" config maintenance.auto false
             cd "$dir"
             git remote add origin "https://github.com/gs-applabs/$repo.git"
             git fetch --no-tags --depth=1 origin "$base"

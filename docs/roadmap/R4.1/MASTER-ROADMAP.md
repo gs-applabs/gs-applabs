@@ -1119,3 +1119,6 @@ Exact current candidate [2864c4e](https://github.com/gs-applabs/Opsis/commit/286
 
 ### 2026-12-19 — R7 PASS 12 Chronikologio candidate
 - Existing universal importer extended to third active-player candidate, Chronikologio PR #42 4824d0efce6eef04708654e190dc6d2b3d7361b2; exact existing source/icon/publish checks, coordinated MP4/poster/runtime hash; detached patch replay added to existing verification workflow. No branch activation or new historical criterion credit; shared lineup and native playback remain open.
+
+### 2026-12-19 — R7 PASS 13
+- PASS12 exact central CI 50464477766: media/hash/patch assertions passed for all three candidate adapters; Media Suite 6/6. Workflow failed during temporary directory cleanup; upload skipped. Corrected cleanup with automatic Git maintenance disabled, bounded retries, original exit status retained; no test waiver or certification credit. Chronikologio PASS17 Windows 50450376576 and WPF 50450376610 both success. No production release.

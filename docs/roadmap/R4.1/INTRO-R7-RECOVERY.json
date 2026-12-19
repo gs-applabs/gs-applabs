@@ -184,10 +184,14 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "implemented-awaiting-exact-CI",
+        "status": "replay-and-hashes-pass-artifact-not-retained",
         "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
-        "mode": "detached-active-player-candidate",
-        "targetRefChanged": false
+        "run": 50464477766,
+        "job": 155711283932,
+        "detachedCandidate": "8d57d2341f84521d837820f34d15c8abb919de27",
+        "targetRefChanged": false,
+        "artifactRetained": false,
+        "workflowResult": "failure-cleanup"
       }
     },
     {
