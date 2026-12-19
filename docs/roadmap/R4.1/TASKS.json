@@ -17449,5 +17449,34 @@
       "wpf070ProducerAcceptance": 50455685587,
       "conclusion": "success"
     }
+  },
+  "r7CandidateCheckpoint20261219": {
+    "scope": "Recovered R7, no activation",
+    "source": "af2945938165d9b4c651a9ca0cd2e0443c3dc924",
+    "verifiedAssets": 20,
+    "totalAssets": 20,
+    "verifiedActivePlayerAdapters": 3,
+    "implementedActivePlayerAdapters": 4,
+    "verifiedArchiveOnlyPatches": 7,
+    "chronikologio": {
+      "run": 50464697699,
+      "artifact": 17300292218,
+      "result": "success",
+      "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2"
+    },
+    "kombos": {
+      "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
+      "source": "af2945938165d9b4c651a9ca0cd2e0443c3dc924",
+      "runs": [
+        {
+          "id": 50465039656,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ],
+      "status": "awaiting exact replay and Windows build/test"
+    },
+    "release": false,
+    "criterionCreditAdded": 0
   }
 }

@@ -33,7 +33,7 @@
     "remote_asset_count": 22,
     "application_activation": false,
     "verifiedCandidateOrArchivePatches": 9,
-    "verifiedActivePlayerAdapters": 2,
+    "verifiedActivePlayerAdapters": 3,
     "verifiedArchiveOnlyPatches": 7,
     "stagingRun": 50298253144,
     "stagingResult": "success",
@@ -164,6 +164,20 @@
         "result": "success",
         "targetRefChanged": false,
         "retentionDays": 30
+      },
+      "candidateAdapter": {
+        "status": "implemented-awaiting-exact-CI",
+        "base": "0d618813f7d503ac78a9973e4bcf23dec89320f7",
+        "source": "af2945938165d9b4c651a9ca0cd2e0443c3dc924",
+        "mode": "detached-active-player-candidate",
+        "targetRefChanged": false,
+        "observedRuns": [
+          {
+            "id": 50465039656,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ]
       }
     },
     {
@@ -184,14 +198,11 @@
         "retentionDays": 30
       },
       "candidateAdapter": {
-        "status": "replay-and-hashes-pass-artifact-not-retained",
+        "status": "workflow-pass",
         "base": "4824d0efce6eef04708654e190dc6d2b3d7361b2",
-        "run": 50464477766,
-        "job": 155711283932,
-        "detachedCandidate": "8d57d2341f84521d837820f34d15c8abb919de27",
-        "targetRefChanged": false,
-        "artifactRetained": false,
-        "workflowResult": "failure-cleanup"
+        "run": 50464697699,
+        "artifact": 17300292218,
+        "targetRefChanged": false
       }
     },
     {

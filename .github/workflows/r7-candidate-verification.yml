@@ -99,3 +99,37 @@ jobs:
           path: r7-candidates/
           if-no-files-found: error
           retention-days: 30
+
+  kombos-native-build:
+    needs: verify
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: gs-applabs/Kombos
+          ref: '0d618813f7d503ac78a9973e4bcf23dec89320f7'
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: r7-verified-candidates
+          path: ${{ runner.temp }}/r7-patches
+      - name: Replay verified Kombos candidate
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          git apply --index "$env:RUNNER_TEMP/r7-patches/Kombos.patch"
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate patch rejected' }
+          $record = Get-Content "$env:RUNNER_TEMP/r7-patches/Kombos.txt" | ConvertFrom-StringData
+          $actual = git write-tree
+          if ($LASTEXITCODE -ne 0 -or $actual -ne $record.tree) { throw 'Candidate tree mismatch' }
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '11.0.x'
+      - name: Build and test candidate
+        shell: pwsh
+        run: |
+          dotnet build Kombos.csproj -c Release
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate build failed' }
+          dotnet test Kombos.Tests/Kombos.Tests.csproj -c Release
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate tests failed' }
