@@ -115,6 +115,26 @@ with sync_playwright() as p:
         for slug,count in [("crawler",16),("chronikologio",13),("opsis",14),("gearwin",12),("media",10),("kombos",9),("hellenika",11),("world-literature",10),("enfia",9),("opsis-ui",5)]:
             page.goto(base+slug+"/",wait_until="domcontentloaded")
             assert page.locator(".feature-row").count()==count
+            lab=page.locator("#gs-interactive-lab")
+            assert lab.count()==1
+            lab.locator("summary").click()
+            assert lab.locator("[data-lab-output]").is_visible()
+            old=lab.locator("[data-lab-output]").inner_text()
+            control=lab.locator(".lab-inputs input,.lab-inputs select").first
+            tag=control.evaluate("(e)=>e.tagName")
+            typ=control.get_attribute("type")
+            if tag=="SELECT":
+                control.select_option(index=1)
+            elif typ=="checkbox":
+                control.click()
+            elif typ=="range":
+                control.fill("2")
+            elif typ=="date":
+                control.fill("2026-01-03")
+            assert lab.locator("[data-lab-output]").inner_text()!=old,slug
+            lab.locator("button").filter(has_text="Reset example").click()
+            assert lab.locator("[data-lab-output]").inner_text()==old,slug
+            lab.locator("summary").click()
             page.locator("#gs-tour-search").fill("zzzz-no-such-feature")
             assert page.locator(".feature-row:visible").count()==0
             page.locator("#gs-tour-search").fill("")
@@ -130,7 +150,7 @@ with sync_playwright() as p:
             assert page.locator("[data-demo]").count()==count
             assert page.locator(".generated-illustration").count()==count
             for clip in page.locator("[data-clip]").evaluate_all("(nodes) => nodes.map(n=>n.dataset.clip)"):
-                for file in [clip,clip.replace(".webm",".webp")]:
+                for file in [clip,clip.replace(".webm",".webp"),clip.replace(".webm",".mp4")]:
                     response=page.request.head(base+"assets/feature-demos/"+file)
                     assert response.ok,(file,response.status)
             assert page.locator(".appcard").count()==0
