@@ -11,15 +11,19 @@ routes=["","features/","support.html","showcase.html","opsis/","gearwin/","media
 report=[]
 with sync_playwright() as p:
     browser=p.chromium.launch(headless=True)
-    for route,width in [(r,1440) for r in routes]+[("",390),("gearwin/",390)]:
+    for route,width,theme in [(r,w,t) for r,w in ([(r,1440) for r in routes]+[("",390),("gearwin/",390)]) for t in ("dark","light","glass")]:
         context=browser.new_context(viewport={"width":width,"height":900},locale="el-GR",color_scheme="dark",reduced_motion="reduce")
         page=context.new_page()
+        page.add_init_script("localStorage.setItem(\'gs-theme\',"+json.dumps(theme)+")")
         page.goto(base+route,wait_until="domcontentloaded")
+        assert page.locator("html").get_attribute("data-theme")==theme
+        lab=page.locator("#gs-interactive-lab")
+        if lab.count():lab.locator("summary").click()
         page.add_script_tag(path=str(axe))
         result=page.evaluate("async()=>await axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}})")
         timing=page.evaluate("()=>{const n=performance.getEntriesByType('navigation')[0];return {domContentLoadedMs:n.domContentLoadedEventEnd,resources:performance.getEntriesByType('resource').length,localTransferredBytes:performance.getEntriesByType('resource').filter(r=>r.name.startsWith(location.origin+'/')).reduce((n,r)=>n+r.transferSize,0)}}")
-        report.append({"route":route or "/","width":width,"violations":result["violations"],"incomplete":result["incomplete"],"passed_rules":len(result["passes"]),"timing":timing})
-        print(route or "/",width,"axe violations:",len(result["violations"]),flush=True)
+        report.append({"route":route or "/","width":width,"theme":theme,"lab_open":bool(lab.count()),"violations":result["violations"],"incomplete":result["incomplete"],"passed_rules":len(result["passes"]),"timing":timing})
+        print(route or "/",width,theme,"axe violations:",len(result["violations"]),flush=True)
         context.close()
     browser.close()
 (out/"accessibility-performance-baseline.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
