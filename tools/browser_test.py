@@ -94,6 +94,8 @@ with sync_playwright() as p:
         page.locator("#theme").click();page.locator("#lang").click()
         page.screenshot(path=str(out/f"home-{name}.png"),full_page=True)
         page.goto(base+"features/",wait_until="domcontentloaded")
+        assert page.locator("#feature-results").get_attribute("data-prebuilt")=="true"
+        assert page.locator(".site-breadcrumb").count()==1
         assert page.locator(".explorer-result").count()==109
         page.locator("#gs-app-comparison summary").click()
         page.locator("#gs-compare-left").select_option("media")
@@ -248,6 +250,11 @@ with sync_playwright() as p:
         assert anchors.count()>0,repo
         for anchor in anchors.all():
             assert anchor.get_attribute("href")==release["installer"]["url"],repo
+    for route in ("features/","features.html"):
+        page.goto(base+route,wait_until="domcontentloaded")
+        assert page.locator(".explorer-result").count()==109
+        assert page.locator(".site-breadcrumb").count()==1
+        assert page.locator(".explorer-result h2 a").first.get_attribute("href")
     fallback.close()
     print("PASS: no-JavaScript homepage, initial feature preview and exact release fallbacks.")
     browser.close()
