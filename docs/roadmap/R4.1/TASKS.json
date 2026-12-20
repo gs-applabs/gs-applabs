@@ -23191,5 +23191,149 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra56": {
+    "date": "2026-12-20",
+    "entries": [
+      {
+        "pass": "ULTRA-56A",
+        "repo": "GearWin",
+        "branch": "chatgpt/r41-current-source-closure",
+        "head": "f20266470454fc428fd9b65c58a458b877d9a2c3",
+        "scope": "UpdateSelection rejects duplicate selectable package identities on save, matching and restore, case-insensitive, retaining separation of providers; regression fixture. No driver or installation authorization changed.",
+        "remaining": "Exact consumer WPF matrix 50591749847 pending; no direct push workflow on this branch. Skin changes and physical verification remain open.",
+        "evidence": "https://github.com/gs-applabs/GearWin/commit/f20266470454fc428fd9b65c58a458b877d9a2c3",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-56B",
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "head": "b6db72daf3e7617057bea3dff631b7c425b97107",
+        "scope": "AutomationStudio reads bounded actual primary configuration, refuses damaged/invalid UTF-8 rather than automatically recovering stale enabled rules; synthetic corrupt-primary/valid-backup regression.",
+        "remaining": "Exact runs 50591406434, 50591406543, 50591406446 in progress; 50591406442 success. Portable reader now requires UTF-8 with optional BOM; explicit review required for other legacy encodings. No new shell visual work.",
+        "evidence": "https://github.com/gs-applabs/Opsis/commit/b6db72daf3e7617057bea3dff631b7c425b97107",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-56C",
+        "repo": "OpsisMediaSuite",
+        "branch": "feat/tray-menu-minimize",
+        "head": "35292142cbf7b1bfeb6661c7169648c05c194bb3",
+        "scope": "Treat invalid decoded true-peak input as unverified, never silence or positive-gain admission; bounded sorted union of actual played ranges, avoiding overlap and order errors; regressions.",
+        "remaining": "50591504103 success; 50591504177, 50591504133, 50591504154, 50591504223 in progress. Existing true-peak approximation retained; no physical audio certification.",
+        "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/35292142cbf7b1bfeb6661c7169648c05c194bb3",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-56D",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "5f745b4d8c81327f652d51cce2db492428602a83",
+        "scope": "Apply authored air lift consistently to wind/vortex drift while preserving water constraints and speed cap; analytic constant-drag, loop and budget tests.",
+        "remaining": "50591583114: three jobs completed successfully, two quick-suite jobs in progress. New final candidate includes 56G; no actual artwork/render or GPU acceptance.",
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/5f745b4d8c81327f652d51cce2db492428602a83",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-56E1",
+        "repo": "HELLENIKA",
+        "branch": "integration/r41-reader-main-reconciled",
+        "head": "9fe28ddd9a7d78b51e9ae56474e4eaa87a778858",
+        "scope": "Strict UTF-8 snapshot validation, indexed annotation merging retaining duplicate conflict behavior, regression invalid bytes preserve polytonic notes.",
+        "remaining": "Exact 50591230588 success, 63/63 tests, synthetic build fixture. No corpus content or branding edits.",
+        "evidence": "https://github.com/gs-applabs/HELLENIKA/commit/9fe28ddd9a7d78b51e9ae56474e4eaa87a778858",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-56E2",
+        "repo": "Pagkosmia-Logotechnia-App",
+        "branch": "integration/r41-reader-main-reconciled",
+        "head": "e6470854e13cb8478bc4be85e00b4fd00598e038",
+        "scope": "Indexed personal note, highlight and journal merge; preserve current/ambiguous values, count conflicts; smoke regression.",
+        "remaining": "50591266080 editorial and exact pinned WPF jobs success; Windows fixture build in progress. No corpus or production translation change.",
+        "evidence": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/e6470854e13cb8478bc4be85e00b4fd00598e038",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-56F",
+        "repo": "gs-applabs",
+        "branch": "main",
+        "head": "f5759aa45ac929f9e657c8eab894c5940bf877e3",
+        "scope": "Replace assertion-based static download validation with explicit fail-closed checks even under python -O, reject duplicate catalogue JSON keys and duplicate href; validate all projections before staged writes.",
+        "remaining": "50591316584 refresh, mirrors, catalogue tests and educational media steps success; full website verification in progress. Existing conditional Pages workflow triggered by main push; no new application release, catalogue approval, mirror or Linux asset.",
+        "evidence": "https://github.com/gs-applabs/gs-applabs/commit/f5759aa45ac929f9e657c8eab894c5940bf877e3",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-56G",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "ae2d6118283a5f416a002365c751c7ff5d7982d4",
+        "scope": "Reuse one existing WPF matrix to pin exact current GearWin, Kombos, HELLENIKA, PGK, ENFIA development and Chronikologio integration candidates. No ABI or binary pin promotion.",
+        "remaining": "50591749847 pending; 50591750096 pending, 50591750083 and 50591750084 queued. No final credit before exact run.",
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/ae2d6118283a5f416a002365c751c7ff5d7982d4",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      }
+    ],
+    "priorExactEvidence": {
+      "opsis55": {
+        "head": "8288ff0487cecdf49be4df147b9a60131a5ee475",
+        "runs": [
+          50589779071,
+          50589779111,
+          50589779043,
+          50589779076
+        ],
+        "success": 4,
+        "total": 4
+      },
+      "media55": {
+        "head": "a8d262726495698676bc9668adc1deb7e59ffb8b",
+        "run": 50589998375,
+        "passed": 633,
+        "total": 633,
+        "skipped": 0,
+        "otherSuccessfulRuns": [
+          50589998387,
+          50589998406,
+          50589998376
+        ],
+        "installerRun": 50589998386,
+        "installerStatus": "in_progress"
+      },
+      "crawler55": {
+        "head": "58254d9fdb361821c1721cb3e690fba0192d1562",
+        "runs": [
+          50590134392,
+          50590134424
+        ],
+        "installerJobsPassed": 11,
+        "installerJobsTotal": 11,
+        "legacyRefusalJob": 156102421925
+      },
+      "ui55": {
+        "head": "7c83ea879964c9215d09438aff8335c52d41210c",
+        "runs": [
+          50589948596,
+          50589948664,
+          50589948584,
+          50589948583
+        ],
+        "success": 4,
+        "total": 4,
+        "unifiedDistributionJob": 156102226979
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
