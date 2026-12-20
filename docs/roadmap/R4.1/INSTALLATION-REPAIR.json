@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "authority": "Owner explicit all-application repair installation requirement",
   "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-  "state": "Exact GearWin corrected installer passed; no all-app repair certification",
+  "state": "New GearWin updater/storage candidate pending exact installer; no all-app repair certification",
   "requirements": [
     {
       "id": "REPAIR-01",
@@ -60,13 +60,14 @@
       "app": "GearWin",
       "repo": "GearWin",
       "branch": "chatgpt/r41-current-source-closure",
-      "head": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
+      "head": "47afe213a4772c0ac201ee1dff1ed3d732e8fb70",
       "installer": "installer/OptimizerWpf.iss",
-      "status": "Exact corrected SMART startup installer PASS; trusted entry, interruption and physical gates remain",
+      "status": "Prior corrected worker installer passed; new updater/storage candidate pending",
       "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
       "pending": {
-        "source": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
-        "scope": "Trusted ARP/in-app maintenance entry, interruption and physical acceptance remain separate; full native certification pending."
+        "source": "47afe213a4772c0ac201ee1dff1ed3d732e8fb70",
+        "run": 50652831508,
+        "scope": "Exact new updater/storage UI candidate installer lifecycle; prior 8/8 evidence remains hash-bound."
       },
       "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
       "evidence": {

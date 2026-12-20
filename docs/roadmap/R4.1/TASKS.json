@@ -24364,5 +24364,38 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra66GearWin": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-66A-C",
+    "gearwin": {
+      "branch": "chatgpt/r41-current-source-closure",
+      "head": "47afe213a4772c0ac201ee1dff1ed3d732e8fb70",
+      "commits": [
+        {
+          "sha": "f7fe15412babb9ee33a0502a4bf73fabb132cee9",
+          "scope": "Preserve blue gear and green download circular 190 DIP controls; native Button keyboard and automation, focus ring, reduced motion, command deck above inventory and driver status."
+        },
+        {
+          "sha": "a800287ff8929993c6512b7ceea01933565c2f52",
+          "scope": "Await combined app/Windows/driver phases, single batch owner, linked cancellation, no next phase after cancellation, static busy across view recreation, five regression cases, eight requested native deck captures."
+        },
+        {
+          "sha": "47afe213a4772c0ac201ee1dff1ed3d732e8fb70",
+          "scope": "Remove conflicting fixed storage row columns (100/90 DIP versus 150/120 minimum buttons). Reflow file metadata and distinct recycle/shred actions on wrapping row; cloud scan buttons auto width, stable automation IDs and layout guard. Existing explicit destructive confirmation retained."
+        }
+      ],
+      "priorVerifiedHead": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
+      "runs": {
+        "certification": 50652831655,
+        "snapshots": 50652831460,
+        "recovery": 50652831506,
+        "installer": 50652831508,
+        "security": 50652831578
+      },
+      "state": "source committed, exact final candidate CI queued/pending; no new native acceptance or release"
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }

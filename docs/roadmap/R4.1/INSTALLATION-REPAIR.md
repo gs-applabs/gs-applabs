@@ -71,3 +71,7 @@ GearWin ULTRA62 installer 50645451301 failed before E2E because test output Gear
 
 ## 2026-12-20 — ULTRA GIGA 65
 GearWin exact corrected worker candidate 25d3e5f7ff61132c6dba2a40882e47799caa99a4 installer 50646150398 passed 8/8 jobs, six Windows 2022/2025 lifecycle scenarios. No all-app repair certification; trusted maintenance entry/interruption and physical gates remain independent.
+
+
+## 2026-12-20 — ULTRA GIGA 66A–C
+New GearWin circular updater and storage candidate 47afe213a4772c0ac201ee1dff1ed3d732e8fb70; exact installer workflow 50652831508 pending. Prior ULTRA63 8/8 evidence not transferred to new source.
