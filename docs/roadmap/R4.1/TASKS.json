@@ -24223,5 +24223,75 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra64": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-64",
+    "chron": {
+      "repo": "gs-applabs/san-shmera",
+      "branch": "feat/r4-calendar-nonvisual",
+      "parent": "a7132baf93299f811b1517a5428d2e6993b57c10",
+      "head": "fdd7347c26d4726e2b2292f0b40fabc04edd7efa",
+      "scope": "Calendar tools horizontal viewport constraint, responsive one/two column results, stretch workspace host, three distinct localized action names/IDs, heading levels, eight explicit top/bottom compact/wide dark/light virtual viewport captures with actual control bounds assertions and PNG dimensions check. No calendrical logic modified; not physical display certification.",
+      "runs": {
+        "pushPreview": 50646898250,
+        "pushTests": 50646898378,
+        "prPreview": 50646902911
+      },
+      "state": "submitted; exact CI running/queued; no new render claims"
+    },
+    "gearwin": {
+      "head": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
+      "recovery": {
+        "run": 50645451272,
+        "jobsPassed": 4,
+        "jobsTotal": 4,
+        "windows2025": {
+          "job": 156274906137,
+          "tests": 2918,
+          "migrationTests": 117,
+          "baselineDelta": 1,
+          "temperatureDelta": 1,
+          "smartStart": 296,
+          "smartEnd": 875,
+          "smartDelta": 579,
+          "isolatedStart": 223,
+          "isolatedEnd": 226,
+          "isolatedDelta": 3,
+          "isolatedAfterFinalizers": 226
+        },
+        "windows2022": {
+          "job": 156274906450,
+          "smartDelta": 581,
+          "isolatedDelta": 3
+        }
+      },
+      "latest": {
+        "head": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
+        "security": {
+          "run": 50646150395,
+          "result": "success"
+        },
+        "snapshots": {
+          "run": 50646150467,
+          "result": "success"
+        },
+        "installer": {
+          "run": 50646150398,
+          "result": "in progress"
+        },
+        "recovery": {
+          "run": 50646150421,
+          "result": "in progress"
+        },
+        "certification": {
+          "run": 50646150371,
+          "result": "pending"
+        }
+      },
+      "remaining": "Exact current worker startup and installer, full 300-minute endurance in normal/tray and populated Windows 2022 UWP, physical SMART states."
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
