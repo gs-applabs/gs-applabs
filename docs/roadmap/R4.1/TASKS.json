@@ -4426,7 +4426,7 @@
         "GS2-W04.3"
       ],
       "readerRequirements": [],
-      "state": "exact candidate certification started; partial evidence; physical gates remain",
+      "state": "prior exact candidate installer and recovery passed; new build-path fix requires recertification",
       "codeComplete": null,
       "acceptanceComplete": null,
       "sourceProgressEvidence": [
@@ -4562,6 +4562,38 @@
           "pass": "ULTRA-58A",
           "state": "exact_candidate_certification_started_partial",
           "evidence": "https://github.com/gs-applabs/GearWin/commit/37e1a73d2a60a8fb31bd62ff79f87733ad8b956b"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-59A",
+          "head": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+          "scope": "Deterministic companion PathMap, Release no debug symbols; reject actual checkout path and own PDB before packaging, regression extends shipped companion/migration DLL checks; no changes to privileges or security acceptance.",
+          "priorEvidence": {
+            "run": 50596408916,
+            "passedJobs": 8,
+            "totalJobs": 8,
+            "desktop": {
+              "passed": 2904,
+              "total": 2904
+            },
+            "migration": {
+              "passed": 117,
+              "total": 117
+            },
+            "recommendedIcons": {
+              "passed": 1,
+              "total": 1
+            },
+            "offline": {
+              "passed": 38,
+              "total": 38
+            },
+            "freshRepairJob": 156124395511,
+            "scope": "Actual corruption/missing component repair and repeat; exact restored executable and DLL, unchanged settings/private fixture, intro/poster byte match, missing-registration refusal; six Windows 2022/2025 lifecycle scenarios."
+          },
+          "state": "exact corrected candidate CI in progress; prior repair, recovery and visual scope passed",
+          "remaining": "Current exact build/security/full native/physical acceptance; Windows 2022 populated UWP and endurance still open",
+          "certificationCreditAdded": 0
         }
       ]
     },
@@ -23574,6 +23606,192 @@
       "GS2-W03.2"
     ],
     "remaining": "All uncompleted jobs, exact deployed DLL/intro, independently reviewed captures, full source criterion reconciliation, real hardware/multi-monitor/UAC and privilege/physical recovery matrix. No automatic 100% claim.",
+    "certificationCreditAdded": 0,
+    "productionRelease": false
+  },
+  "ultra59": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-59",
+    "scope": "Exact candidate certification readback, original failures retained, one root-cause source correction, and visual artifact inspection; no OPSIS Spectrum product changes or release.",
+    "gearwin": {
+      "head": "37e1a73d2a60a8fb31bd62ff79f87733ad8b956b",
+      "installer": {
+        "run": 50596408916,
+        "passedJobs": 8,
+        "totalJobs": 8,
+        "desktop": {
+          "passed": 2904,
+          "total": 2904
+        },
+        "migration": {
+          "passed": 117,
+          "total": 117
+        },
+        "recommendedIcons": {
+          "passed": 1,
+          "total": 1
+        },
+        "offline": {
+          "passed": 38,
+          "total": 38
+        },
+        "freshRepairJob": 156124395511,
+        "scope": "Actual corruption/missing component repair and repeat; exact restored executable and DLL, unchanged settings/private fixture, intro/poster byte match, missing-registration refusal; six Windows 2022/2025 lifecycle scenarios."
+      },
+      "recovery": {
+        "run": 50596408915,
+        "passedJobs": 4,
+        "totalJobs": 4
+      },
+      "native": {
+        "run": 50596408914,
+        "passedJobs": 6,
+        "failedJobs": 1,
+        "runningJobs": 2,
+        "notApplicableJobs": 1,
+        "windows2025": {
+          "job": 156121343851,
+          "pages": 364,
+          "screenshots": 221,
+          "statusLayouts": 800,
+          "semanticContrastCases": 300,
+          "realUwpRows": 2,
+          "failures": 0
+        },
+        "windows2022": {
+          "job": 156121343868,
+          "pages": 364,
+          "screenshots": 221,
+          "statusLayouts": 800,
+          "failures": 1,
+          "independentProbe": "total=32; eligible=0",
+          "scope": "Runner had no eligible removable Store package; no populated native acceptance or software defect inferred. Retry rejected 403 while endurance running. No test disabled."
+        }
+      },
+      "security": {
+        "run": 50596408989,
+        "attempt1": {
+          "job": 156121343785,
+          "result": "failed Defender signature RPC"
+        },
+        "attempt2": {
+          "job": 156147902011,
+          "defenderScanned": 2,
+          "defenderDetections": 0,
+          "result": "failed trace scan: GearWin.ModHost.dll embedded checkout path; later security gates not run"
+        }
+      },
+      "correction": {
+        "head": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+        "parent": "37e1a73d2a60a8fb31bd62ff79f87733ad8b956b",
+        "files": [
+          "wpf/GearWin.ModHost/GearWin.ModHost.csproj",
+          "wpf/OptimizerWpf.Tests/ReleaseHygieneTests.cs",
+          "tools/build-setup-ci.ps1"
+        ],
+        "scope": "Deterministic companion PathMap, Release no debug symbols; reject actual checkout path and own PDB before packaging, regression extends shipped companion/migration DLL checks; no changes to privileges or security acceptance.",
+        "runs": [
+          50605682709,
+          50605682539,
+          50605682533,
+          50605682544,
+          50605682536
+        ],
+        "state": "in progress; exact new artifact not certified"
+      }
+    },
+    "visual": [
+      {
+        "repo": "GearWin",
+        "head": "37e1a73d2a60a8fb31bd62ff79f87733ad8b956b",
+        "run": 50596408940,
+        "artifact": 17353963421,
+        "zipSha256": "596752a3bd416eae332ff759e31094a0958a2707346c57bff3e4856e8740117c",
+        "images": 26,
+        "dimensions": {
+          "1044x788": 26
+        },
+        "blank": 0,
+        "duplicatePixelGroups": [],
+        "reviewed": 26,
+        "scope": "Actual WPF main-page light/dark contact sheets, all visually inspected at reduced size; intended 1400x850 window is clamped by runner. Not physical DPI, full scroll-content or all-skins approval."
+      },
+      {
+        "repo": "san-shmera",
+        "head": "95c06da6e42b3c9a4f4ab380bcad1e57fe0d75e0",
+        "run": 50595582651,
+        "artifact": 17354545892,
+        "zipSha256": "fd6b192d1397baf5e8a295a766f4e4e2b3048ee32510d783775244039a588548",
+        "images": 65,
+        "blank": 0,
+        "duplicatePixelGroups": [
+          [
+            "wpf-calendar-1.png",
+            "wpf-calendar-8.png"
+          ],
+          [
+            "wpf-list-selection.png",
+            "wpf-theme-6.png"
+          ],
+          [
+            "wpf-theme-1.png",
+            "wpf-theme-8.png"
+          ]
+        ],
+        "reviewed": 9,
+        "scope": "Native captures decoded; nine reviewed contact-sheet views. White native month calendar in dark theme is a visual residual. Duplicate captures need state/theme interpretation, not automatically a failure. No physical monitor approval."
+      }
+    ],
+    "media": {
+      "head": "8162499f3db5174fc4491a8e9ae13b70945194d9",
+      "parents": [
+        "36b3baff9ead0509e02e2523d778186041467347",
+        "ae2129cb1c9fb9063452d23f8f429f0d3741d459"
+      ],
+      "scope": "Parallel merge read back; canonical blue SVG equality and before/after guards preserved.",
+      "tests": {
+        "run": 50596477528,
+        "passed": 636,
+        "total": 636
+      },
+      "workflowsPassed": 4,
+      "workflowsTotal": 5,
+      "installer": {
+        "run": 50596477557,
+        "previousJob": 156121569454,
+        "retryJob": 156147918751,
+        "state": "in_progress"
+      }
+    },
+    "chron": {
+      "head": "95c06da6e42b3c9a4f4ab380bcad1e57fe0d75e0",
+      "tests": {
+        "run": 50595582691,
+        "core": 531,
+        "plugin": 98
+      },
+      "workflowsPassed": 10,
+      "workflowsTotal": 11,
+      "preview": 50595582651,
+      "footprint": {
+        "run": 50595582765,
+        "retryJob": 156147928568,
+        "state": "in_progress"
+      }
+    },
+    "sharedUi": {
+      "head": "71b99b5e4cdab0fd5bd8091f9e75e1795e966418",
+      "runs": [
+        50595698856,
+        50595698860,
+        50595698876,
+        50595698855
+      ],
+      "passed": 4,
+      "total": 4,
+      "consumerGearWinPin": "1b108b442a7c8a8c117bf060c427438a675eaf93",
+      "scope": "Prior exact pins, not newest GearWin source; no binary promotion."
+    },
     "certificationCreditAdded": 0,
     "productionRelease": false
   }
