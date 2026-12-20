@@ -108,6 +108,7 @@ jobs:
           path: /tmp/gs-public/
           if-no-files-found: error
           compression-level: 1
+          include-hidden-files: true
       - uses: actions/upload-pages-artifact@v3
         with:
           path: /tmp/gs-public
