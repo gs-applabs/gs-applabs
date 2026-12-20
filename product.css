@@ -38,3 +38,14 @@
 
 /* Light theme: retain each product hue while using a darker foreground accent. */
 html[data-theme=light] .product-page.opsis{--feature-accent:#146c79}html[data-theme=light] .product-page.gearwin{--feature-accent:#245d9b}html[data-theme=light] .product-page.media{--feature-accent:#6142a4}html[data-theme=light] .product-page.kombos{--feature-accent:#92366e}html[data-theme=light] .product-page.hellenika,html[data-theme=light] .product-page.world-literature{--feature-accent:#79501e}html[data-theme=light] .product-page.enfia{--feature-accent:#206c57}html[data-theme=light] .product-page.opsis-ui{--feature-accent:#285f95}
+
+/* R4.1 contrast remediation: text tokens only; preserve decorative gradients,
+   original product hues, logos, and the already-verified light theme. */
+html:is([data-theme=dark],[data-theme=glass]) .product-page.gearwin{--feature-text-accent:#81b2e8}
+html:is([data-theme=dark],[data-theme=glass]) .product-page.media{--feature-text-accent:#bdaef0}
+html:is([data-theme=dark],[data-theme=glass]) .product-page.kombos{--feature-text-accent:#dda7cd}
+html:is([data-theme=dark],[data-theme=glass]) .product-page:is(.hellenika,.world-literature){--feature-text-accent:#d2b481}
+html:is([data-theme=dark],[data-theme=glass]) .product-page.enfia{--feature-text-accent:#84c2b2}
+html:is([data-theme=dark],[data-theme=glass]) .product-page.opsis-ui{--feature-text-accent:#96bde6}
+.product-page :is(.feature-num,.step-index,.workflow-strip span,.diagram-flow span,.diagram-flow b){color:var(--feature-text-accent,var(--feature-accent))}
+.product-page .feature-index-grid a:hover:not([aria-current=location]){color:var(--feature-text-accent,var(--feature-accent))}
