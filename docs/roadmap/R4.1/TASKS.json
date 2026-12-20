@@ -3201,7 +3201,21 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-20",
+          "pass": "RELEASE-HEAD-RECONCILIATION",
+          "state": "published_release_verified_metadata_remaining_acceptance_open",
+          "head": "0bfd0d8af337fc0d4a7a79e0b99da0939fd07285",
+          "release": "v3.0.0",
+          "releaseCommit": "c15a21ac0b88141b05856e0a083ba1228ab8887b",
+          "certificationCreditAdded": 0,
+          "productionReleaseAction": false,
+          "scope": "Unsigned; physical audio, mixed DPI/multiple screens and Win10 not certified; PR56 feature audit 515 individual control evidence cells empty. Use current master and review PR56 before adding features; old visual branch already merged.",
+          "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/releases/tag/v3.0.0"
+        }
+      ]
     },
     {
       "id": "OpsisNewsCrawler-N01",
@@ -4041,7 +4055,21 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-20",
+          "pass": "RELEASE-HEAD-RECONCILIATION",
+          "state": "published_release_verified_metadata_remaining_acceptance_open",
+          "head": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+          "release": "v3.2.0",
+          "releaseCommit": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+          "certificationCreditAdded": 0,
+          "productionReleaseAction": false,
+          "scope": "Legal accuracy, signature, mixed DPI/high contrast and power loss not certified; correction of Greek decimal input requires users to review previously saved values. Prior closure branch is ancestor 3 commits behind.",
+          "evidence": "https://github.com/gs-applabs/EnfiaPro/releases/tag/v3.2.0"
+        }
+      ]
     },
     {
       "id": "HELLENIKA-CORPUS",
@@ -7269,6 +7297,18 @@
           "scope": "Shared E9 historical-form warning for both current and archived exports; strict year admission, snapshot-only declaration header; three tests; no invented historical layout.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "RELEASE-HEAD-RECONCILIATION",
+          "state": "published_release_verified_metadata_remaining_acceptance_open",
+          "head": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+          "release": "v3.2.0",
+          "releaseCommit": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+          "certificationCreditAdded": 0,
+          "productionReleaseAction": false,
+          "scope": "Legal accuracy, signature, mixed DPI/high contrast and power loss not certified; correction of Greek decimal input requires users to review previously saved values. Prior closure branch is ancestor 3 commits behind.",
+          "evidence": "https://github.com/gs-applabs/EnfiaPro/releases/tag/v3.2.0"
         }
       ]
     },
@@ -20939,5 +20979,178 @@
       "physicalAcceptance": false,
       "productionRelease": false
     }
+  },
+  "releaseHeadReconciliation20261220": {
+    "date": "2026-12-20",
+    "type": "release-and-head-reconciliation",
+    "scope": "GitHub metadata, exact tag commits, assets, selected branch comparisons and workflow results; not full semantic re-audit or binary verification.",
+    "repositoriesVisible": 16,
+    "applications": [
+      {
+        "repo": "OpsisMediaSuite",
+        "branch": "master",
+        "head": "0bfd0d8af337fc0d4a7a79e0b99da0939fd07285",
+        "release": "v3.0.0",
+        "releaseCommit": "c15a21ac0b88141b05856e0a083ba1228ab8887b",
+        "published": "2026-12-19T11:08:27Z",
+        "installerBytes": 304009119,
+        "releaseCi": {
+          "successfulRuns": 14,
+          "tests": 624,
+          "failed": 0,
+          "skipped": 0
+        },
+        "mainCi": {
+          "successfulRuns": 4
+        },
+        "nextPR": {
+          "number": 56,
+          "head": "f7b9d1258d33e39b68ed1a9b99afef4947737b1b",
+          "ahead": 6,
+          "behind": 0,
+          "ci": [
+            50536513149,
+            50536513106,
+            50536513069,
+            50536513117
+          ],
+          "tests": 631,
+          "failed": 0,
+          "skipped": 0
+        },
+        "limits": "Unsigned; physical audio, mixed DPI/multiple screens and Win10 not certified; PR56 feature audit 515 individual control evidence cells empty. Use current master and review PR56 before adding features; old visual branch already merged."
+      },
+      {
+        "repo": "EnfiaPro",
+        "branch": "main",
+        "head": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+        "release": "v3.2.0",
+        "published": "2026-12-19T08:41:19Z",
+        "installerBytes": 24002700,
+        "ci": [
+          50465616396,
+          50465616340
+        ],
+        "tests": 1018,
+        "failed": 0,
+        "skipped": 0,
+        "openPRs": 0,
+        "limits": "Legal accuracy, signature, mixed DPI/high contrast and power loss not certified; correction of Greek decimal input requires users to review previously saved values. Prior closure branch is ancestor 3 commits behind."
+      },
+      {
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "head": "233f191e6723aa373acb75b181d7a1187848c390",
+        "release": "v3.0.1.3645",
+        "ci": [
+          50538966449,
+          50538966433,
+          50538966430,
+          50538966426
+        ],
+        "status": "4/4 success, development only",
+        "ahead": 2476,
+        "behind": 0
+      },
+      {
+        "repo": "GearWin",
+        "branch": "master",
+        "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+        "release": "v7.1.0.3",
+        "ci": [
+          50532598987
+        ],
+        "status": "intro regression success, full new repair lifecycle not certified; old parallel branch 260 behind"
+      },
+      {
+        "repo": "Kombos",
+        "branch": "master",
+        "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+        "release": "v4.9.9",
+        "candidate": "a7f4ab982e16c463be2920887914a1154ff6b7df",
+        "ci": [
+          50539394711
+        ],
+        "status": "candidate 1 ahead 0 behind, Windows CI success; exact master repair evidence recorded separately"
+      },
+      {
+        "repo": "OpsisNewsCrawler",
+        "branch": "main",
+        "head": "77ab354de7de5386816b90d797bd4672f8c5dde6",
+        "release": "v0.31.0",
+        "candidate": "ac32f8f3c98c4001de2e6c29b8e7513173ef62c1",
+        "ahead": 7,
+        "behind": 1,
+        "ci": [
+          50539468568
+        ],
+        "status": "candidate 897/898 core tests; legacy source assertion fails after security change, no installer acceptance on new candidate"
+      },
+      {
+        "repo": "san-shmera",
+        "branch": "main",
+        "head": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+        "release": "v2.0.0",
+        "status": "Heritage preview repair evidence separate; no exact main workflow observed"
+      },
+      {
+        "repo": "HELLENIKA",
+        "branch": "main",
+        "head": "7d48c302772ebf2fbcebce205b66588810cfc4f4",
+        "release": "v1.1.2-beta",
+        "candidate": "c42cfaff795b40d3fd9d518f7dde866c1e692bfb",
+        "ahead": 157,
+        "behind": 171,
+        "ci": [
+          50539069654
+        ],
+        "status": "candidate WPF success, reconcile corpus and stable installer without overwrite"
+      },
+      {
+        "repo": "Pagkosmia-Logotechnia-App",
+        "branch": "main",
+        "head": "0fe74b84374b39011d035b2d5c15b8bf747f3f65",
+        "release": null,
+        "candidate": "2b045d2a3f4ce0c18c14a6f93e8d0932879f652a",
+        "ahead": 195,
+        "behind": 79,
+        "ci": [
+          50539499877,
+          50539499912,
+          50539074212
+        ],
+        "status": "main and candidate CI successful; separate legacy repo data-r260 is data prerelease not application release"
+      },
+      {
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "521428b3e98c5591a4a29f77f8cd1c374a4b518c",
+        "release": "v0.6.1",
+        "ahead": 226,
+        "behind": 0,
+        "ci": [
+          50450571999,
+          50450564945,
+          50450569568,
+          50450567248
+        ],
+        "status": "core and cinematic success, WPF two GearWin consumer jobs fail, native Composition and exact Opsis host pass but unified distribution fails artifact admission"
+      },
+      {
+        "repo": "EnterSoftOne",
+        "status": "not found among 16 accessible gs-applabs repositories; no code or release claim"
+      }
+    ],
+    "historicalMetrics": {
+      "total": 303,
+      "verified": 117,
+      "implemented": 13,
+      "unassessed": 173
+    },
+    "currentFullSourceCompletionPercent": null,
+    "currentFullCertificationPercent": null,
+    "certificationCreditAdded": 0,
+    "applicationSourceChanges": false,
+    "productionReleaseAction": false
   }
 }
