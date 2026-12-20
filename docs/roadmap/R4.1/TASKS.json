@@ -24293,5 +24293,76 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra65": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-65",
+    "kombos": {
+      "head": "54c0095c9f43ec7986068f6743fee6d618c42de4",
+      "parent": "5a019cd68fbb0e300640dec13de88d42303791c6",
+      "branch": "chatgpt/r41-source-closure-51",
+      "scope": "Local accent/case-insensitive multi-term command search; exact/prefix/phrase rank with stable ties; existing 60-result display cap and 300-character input bound; no new execution or provider path. Localized title, query, result and no-match state (EL/EN/FR/DE), result automation names and stretched rows. Eight new regression cases and four native palette screenshots in two themes; candidate branch artifact only, no master gallery publication.",
+      "runs": {
+        "windows": 50650111854,
+        "snapshots": 50650111898
+      },
+      "state": "running at readback"
+    },
+    "chron": {
+      "head": "fdd7347c26d4726e2b2292f0b40fabc04edd7efa",
+      "preview": 50646898250,
+      "windows": 50646898378,
+      "prWorkflowsPassed": 11,
+      "prWorkflowsTotal": 11,
+      "previewArtifact": 17374474675,
+      "expectedPngs": 73,
+      "layout": {
+        "compactViewportDips": 539,
+        "compactColumns": 1,
+        "wideViewportDips": 969,
+        "wideColumns": 2,
+        "themeLanguagePairs": 2,
+        "topBottomCaptures": 8
+      },
+      "state": "CI exact layout and PNG checks passed; artifact listed, not independently visually inspected in this pass"
+    },
+    "gearwin": {
+      "head": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
+      "recovery": {
+        "run": 50646150421,
+        "passedJobs": 4,
+        "totalJobs": 4,
+        "windows2022": {
+          "job": 156277119853,
+          "tests": 2919,
+          "migrationTests": 117,
+          "smartDelta": 579,
+          "isolatedDelta": 3,
+          "inheritedTestHost": "valid exit"
+        },
+        "windows2025": {
+          "job": 156277119815,
+          "tests": 2919,
+          "migrationTests": 117,
+          "smartDelta": 581,
+          "isolatedDelta": 3,
+          "inheritedTestHost": "valid exit"
+        }
+      },
+      "installer": {
+        "run": 50646150398,
+        "passedJobs": 8,
+        "totalJobs": 8
+      },
+      "security": 50646150395,
+      "snapshots": 50646150467,
+      "certification": {
+        "run": 50646150371,
+        "state": "pending"
+      },
+      "remaining": "Full five-hour normal/tray and populated Windows 2022 UWP; actual physical SMART states."
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
