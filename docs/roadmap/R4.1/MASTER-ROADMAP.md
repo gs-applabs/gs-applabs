@@ -1431,3 +1431,23 @@ Owner instruction: finish code and visualizations per application; **OPSIS Spect
 
 Existing website 56F run 50591316584 verify/deploy jobs concluded success; no new website source or release in 57. Checked current HELLENIKA/PGK/ENFIA candidate icon blobs against existing website pins; identical, so retain immutable pins. Media Suite authoritative root SVG is b7ce3537a469478af5917a49b874cdd22fc936de. No new raster art, videos, physical screen render approval or production corpus certification. No new branch, release, force push or default application branch write. Historical baseline remains 130/303 evidenced (42.90%) and 117/303 verified (38.61%); whole-roadmap criterion recount and full branch disposition remain open. No new criterion credit. These are incremental source passes, not completed application closure.
 
+
+
+## ULTRA GIGA 58A — start exact GearWin certification (2026-12-20)
+
+Owner explicitly requires certification as well as implementation at 100% for every application, keeping OPSIS Spectrum last. The goal is all applicable criteria genuinely passed; a green subset or an older head is not a full certificate. No automatic release.
+
+- GearWin parallel owner committed dashboard preview startup fix `1720b2e` (theme and language loaded before constructing preview). Full refreshed inventory 69 branches, five open PRs; no conflicting edit made to preview, no blanket branch disposition.
+- [GearWin exact 7.5.0-dev.1 candidate `37e1a73`](https://github.com/gs-applabs/GearWin/commit/37e1a73d2a60a8fb31bd62ff79f87733ad8b956b): enabled five existing certification workflows on the active candidate. Existing candidate security checks explicitly select candidate build rather than released package, and retain strict checksum/Defender checks. No new workflow, application binary/source behavior change, production promotion or branch creation.
+
+| Exact run | Scope | State at readback |
+| --- | --- | --- |
+| [50596408914](https://github.com/gs-applabs/GearWin/actions/runs/50596408914) | Windows 2022/2025 all-language UI and clickthrough, setup, reinstall, startup, endurance; BIOS/UEFI boot clone | queued |
+| [50596408916](https://github.com/gs-applabs/GearWin/actions/runs/50596408916) | Desktop/migration, exact installer and install/upgrade/repair/uninstall matrix | offline job 156121343942 passed 38/38; rest pending |
+| [50596408915](https://github.com/gs-applabs/GearWin/actions/runs/50596408915) | Disposable Windows/Ubuntu recovery | in progress |
+| [50596408940](https://github.com/gs-applabs/GearWin/actions/runs/50596408940) | Actual WPF captures and native navigation | queued |
+| [50596408989](https://github.com/gs-applabs/GearWin/actions/runs/50596408989) | Exact candidate security and integrity | queued |
+
+Other application readback: Media Suite final blue-logo correction `ae2129c` passes 635/635 core, dependency/K-Lite/native all pass, installer 50595655054 still running. ENFIA 1027/1027, KOMBO 229/229, Crawler 1029/1029 plus installer, HELLENIKA 63/63, PGK fixture WPF CI success at their exact 57 heads. Chronikologio corrected loaded-calendar smoke 50595582651 still running. Shared UI matrix 50595698856 not yet complete; GearWin pin is before the parallel dashboard fix, not the current exact standalone candidate. No new OPSIS Spectrum development.
+
+Historical MASTER ROADMAP 130/303 evidenced (42.90%), 117/303 verified (38.61%). No additional criterion credit without complete evidence. Current criterion-based implementation and certification percentages remain unknown; physical hardware, visual approval, rights and legal acceptance where applicable remain independent. Actual run evidence and remaining gates are also registered in TASKS.json.

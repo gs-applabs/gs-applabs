@@ -4426,7 +4426,7 @@
         "GS2-W04.3"
       ],
       "readerRequirements": [],
-      "state": "reconcile-current-source",
+      "state": "exact candidate certification started; partial evidence; physical gates remain",
       "codeComplete": null,
       "acceptanceComplete": null,
       "sourceProgressEvidence": [
@@ -4494,6 +4494,74 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/GearWin/commit/78e10a21137d52572243d683e5c8e0c9fd840489"
+        },
+        {
+          "date": "2026-12-20",
+          "ownerDecision": "User explicitly requests 100% application implementation and certification; do not defer certification to another development agent. OPSIS Spectrum last. Actual proof required; no release authorized.",
+          "repository": "gs-applabs/GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "37e1a73d2a60a8fb31bd62ff79f87733ad8b956b",
+          "version": "7.5.0-dev.1",
+          "parent": "1720b2e9b18ff528c74343401fb030abcdeab4de",
+          "scope": "Activate five existing test-only workflows on this candidate; preserve prior Claude dashboard startup fix. No new workflow or branch, no application binary change, no release. Security candidate admission uses strict checksum and Defender failure policy, never substitutes published release.",
+          "inventory": {
+            "branches": 69,
+            "openPullRequests": 5,
+            "scope": "GearWin full paginated refresh after parallel dashboard commit; no claim complete branch disposition"
+          },
+          "gates": [
+            {
+              "name": "certification",
+              "run": 50596408914,
+              "scope": "BIOS/UEFI boot clone, two Windows all-language UI and clickthrough, exact setup/reinstall/startup/endurance",
+              "state": "queued"
+            },
+            {
+              "name": "installer-e2e",
+              "run": 50596408916,
+              "scope": "full desktop/migration tests, exact installer, fresh/from-latest/in-app across Windows 2022 and 2025; repair fixtures",
+              "state": "partial",
+              "passedJob": {
+                "id": 156121343942,
+                "scope": "offline cloning unit tests",
+                "passed": 38,
+                "total": 38
+              }
+            },
+            {
+              "name": "recovery-vm",
+              "run": 50596408915,
+              "scope": "Windows and Ubuntu dual-version disposable recovery",
+              "state": "in_progress"
+            },
+            {
+              "name": "Product snapshots",
+              "run": 50596408940,
+              "scope": "actual WPF render captures and main-tab routing",
+              "state": "queued"
+            },
+            {
+              "name": "security-scan",
+              "run": 50596408989,
+              "scope": "exact candidate build, checksums, Defender, source/dependency checks",
+              "state": "queued"
+            }
+          ],
+          "criteria": [
+            "GS2-U03.3",
+            "GS2-W04.1",
+            "GS2-W04.2",
+            "GS2-W04.3",
+            "GS3-W05.1",
+            "GS2-W01.2",
+            "GS2-W03.2"
+          ],
+          "remaining": "All uncompleted jobs, exact deployed DLL/intro, independently reviewed captures, full source criterion reconciliation, real hardware/multi-monitor/UAC and privilege/physical recovery matrix. No automatic 100% claim.",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "pass": "ULTRA-58A",
+          "state": "exact_candidate_certification_started_partial",
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/37e1a73d2a60a8fb31bd62ff79f87733ad8b956b"
         }
       ]
     },
@@ -23375,5 +23443,138 @@
       },
       "criterionCreditAdded": 0
     }
+  },
+  "ultra57Readback": {
+    "date": "2026-12-20",
+    "scope": "Previously recorded in MASTER-ROADMAP commit 43da1f0. Exact current heads rechecked.",
+    "apps": [
+      {
+        "repo": "EnfiaPro",
+        "head": "432910adb2f4fde311e3a7084d02e0207053d2ce",
+        "run": 50594318805,
+        "passed": 1027,
+        "total": 1027,
+        "scope": "automated tests only; zero failures/skips"
+      },
+      {
+        "repo": "Kombos",
+        "head": "ac8a002eb5da01e6819d4b49fa2a57b98694e088",
+        "run": 50594477348,
+        "passed": 229,
+        "total": 229,
+        "scope": "automated tests only; zero failures/skips"
+      },
+      {
+        "repo": "OpsisNewsCrawler",
+        "head": "d3b5019832e82c7f22cd616301df1b48676ce088",
+        "run": 50594736757,
+        "passed": 1029,
+        "total": 1029,
+        "scope": "automated tests only; zero failures/skips"
+      },
+      {
+        "repo": "HELLENIKA",
+        "head": "839aa11e40f1a8ffda5ea990c18e8d7abd0b093c",
+        "run": 50595076926,
+        "passed": 63,
+        "total": 63,
+        "scope": "automated tests only; zero failures/skips"
+      },
+      {
+        "repo": "OpsisMediaSuite",
+        "head": "ae2129cb1c9fb9063452d23f8f429f0d3741d459",
+        "run": 50595655010,
+        "passed": 635,
+        "total": 635,
+        "scope": "automated tests only; zero failures/skips"
+      }
+    ],
+    "pgk": {
+      "head": "59f8384c861acc901e3ce6e15711193cd49f7380",
+      "run": 50595164876,
+      "state": "success",
+      "scope": "fixture and WPF CI, not production corpus"
+    },
+    "chron": {
+      "head": "95c06da6e42b3c9a4f4ab380bcad1e57fe0d75e0",
+      "run": 50595582651,
+      "state": "in_progress"
+    },
+    "mediaInstaller": {
+      "run": 50595655054,
+      "state": "in_progress"
+    },
+    "sharedUI": {
+      "head": "71b99b5e4cdab0fd5bd8091f9e75e1795e966418",
+      "run": 50595698856,
+      "state": "queued",
+      "gearwinPin": "1b108b442a7c8a8c117bf060c427438a675eaf93",
+      "note": "Does not include subsequent Claude dashboard startup fix; latest exact standalone certification separately triggered."
+    }
+  },
+  "ultra58": {
+    "date": "2026-12-20",
+    "ownerDecision": "User explicitly requests 100% application implementation and certification; do not defer certification to another development agent. OPSIS Spectrum last. Actual proof required; no release authorized.",
+    "repository": "gs-applabs/GearWin",
+    "branch": "chatgpt/r41-current-source-closure",
+    "head": "37e1a73d2a60a8fb31bd62ff79f87733ad8b956b",
+    "version": "7.5.0-dev.1",
+    "parent": "1720b2e9b18ff528c74343401fb030abcdeab4de",
+    "scope": "Activate five existing test-only workflows on this candidate; preserve prior Claude dashboard startup fix. No new workflow or branch, no application binary change, no release. Security candidate admission uses strict checksum and Defender failure policy, never substitutes published release.",
+    "inventory": {
+      "branches": 69,
+      "openPullRequests": 5,
+      "scope": "GearWin full paginated refresh after parallel dashboard commit; no claim complete branch disposition"
+    },
+    "gates": [
+      {
+        "name": "certification",
+        "run": 50596408914,
+        "scope": "BIOS/UEFI boot clone, two Windows all-language UI and clickthrough, exact setup/reinstall/startup/endurance",
+        "state": "queued"
+      },
+      {
+        "name": "installer-e2e",
+        "run": 50596408916,
+        "scope": "full desktop/migration tests, exact installer, fresh/from-latest/in-app across Windows 2022 and 2025; repair fixtures",
+        "state": "partial",
+        "passedJob": {
+          "id": 156121343942,
+          "scope": "offline cloning unit tests",
+          "passed": 38,
+          "total": 38
+        }
+      },
+      {
+        "name": "recovery-vm",
+        "run": 50596408915,
+        "scope": "Windows and Ubuntu dual-version disposable recovery",
+        "state": "in_progress"
+      },
+      {
+        "name": "Product snapshots",
+        "run": 50596408940,
+        "scope": "actual WPF render captures and main-tab routing",
+        "state": "queued"
+      },
+      {
+        "name": "security-scan",
+        "run": 50596408989,
+        "scope": "exact candidate build, checksums, Defender, source/dependency checks",
+        "state": "queued"
+      }
+    ],
+    "criteria": [
+      "GS2-U03.3",
+      "GS2-W04.1",
+      "GS2-W04.2",
+      "GS2-W04.3",
+      "GS3-W05.1",
+      "GS2-W01.2",
+      "GS2-W03.2"
+    ],
+    "remaining": "All uncompleted jobs, exact deployed DLL/intro, independently reviewed captures, full source criterion reconciliation, real hardware/multi-monitor/UAC and privilege/physical recovery matrix. No automatic 100% claim.",
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
