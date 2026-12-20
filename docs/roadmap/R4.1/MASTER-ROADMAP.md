@@ -1407,3 +1407,9 @@ Five application/producer repositories changed; existing candidate branches and 
 - HELLENIKA 56E1: 63/63 Windows tests, zero skips; synthetic WPF build CI passed. PGK Windows fixture not yet complete.
 
 Eight source/pipeline commits across seven repositories; no new application release or branch. Main website source update triggers the existing conditional Pages workflow; final deployment was not confirmed. No new art or translation assets generated. Historical criterion baseline remains 130/303 evidenced (42.90%) and 117/303 verified (38.61%). No unsupported criterion credit. Whole current roadmap recount remains open; tests are not feature percentages.
+
+### ULTRA 56 exact follow-up
+
+- Cinematic 56D 50591583114: all five jobs passed, 956 tests discovered per OS, 952 passed and 4 skipped per OS (1904/1912 combined). No physical or media certification. The subsequent 56G exact consumer candidate still has its own pending matrix.
+- PGK 56E2 50591266080: all three jobs passed; Windows synthetic fixture build, installed reader/UI/intro smoke, install/uninstall and exact pinned WPF test succeeded. Production corpus remains independently gated.
+- Media 56C dependencies, packaged native, K-Lite succeeded; core and installer still running at readback. No release or criterion credit added.
