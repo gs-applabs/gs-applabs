@@ -2,6 +2,7 @@
 import json,os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
+from contrast_evidence import sample_case
 base="http://127.0.0.1:8765/"
 out=Path("/tmp/gs-website-previews")
 out.mkdir(exist_ok=True)
@@ -9,6 +10,7 @@ axe=Path(os.environ["GS_AXE_PATH"])
 assert axe.is_file()
 routes=["","features/","support.html","showcase.html","opsis/","gearwin/","media/","crawler/","kombos/","chronikologio/","hellenika/","world-literature/","enfia/","opsis-ui/"]
 report=[]
+contrast_report=[]
 with sync_playwright() as p:
     browser=p.chromium.launch(headless=True)
     for route,width,theme in [(r,w,t) for r,w in ([(r,1440) for r in routes]+[("",390),("gearwin/",390)]) for t in ("dark","light","glass")]:
@@ -28,6 +30,14 @@ with sync_playwright() as p:
         print(route or "/",width,theme,"axe violations:",len(result["violations"]),flush=True)
         for v in result["violations"]:
             print("AXE",v["id"],[(n["target"],n.get("failureSummary","")) for n in v["nodes"][:3]],flush=True)
+        # Diagnostic only: this cannot clear an axe finding or grant WCAG conformance.
+        try:
+            sampled=sample_case(page,result)
+            sampled["status"]="sampled"
+        except Exception as error:
+            sampled={"status":"diagnostic-error","error":str(error),"sampled_selectors":0,"below_threshold_samples":0}
+        contrast_report.append({"route":route or "/","width":width,"theme":theme,**sampled})
+        print("CONTRAST_SCREEN",route or "/",width,theme,sampled["status"],sampled["sampled_selectors"],sampled["below_threshold_samples"],flush=True)
         context.close()
     browser.close()
 (out/"accessibility-performance-baseline.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
@@ -42,3 +52,7 @@ for case in report:
 counts=Counter(r["rule"] for r in queue)
 (out/"manual-accessibility-review.json").write_text(json.dumps({"status":"manual-review-required" if queue else "no-axe-incomplete-records","case_rule_records":len(queue),"by_rule":dict(counts),"records":queue,"limitations":["Axe incomplete is not an automatic violation or a manual pass.","Review contrast against actual composed backgrounds, keyboard and screen-reader behavior, and video alternatives separately."]},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("MANUAL_REVIEW",dict(counts),flush=True)
+
+contrast_summary={"status":"screening-only","cases":contrast_report,"sampled_selectors":sum(r["sampled_selectors"] for r in contrast_report),"below_threshold_samples":sum(r["below_threshold_samples"] for r in contrast_report),"diagnostic_errors":sum(r["status"]=="diagnostic-error" for r in contrast_report),"limitations":["Measured only visible direct text at up to four scroll positions per case.","The screenshot suppresses text fill while preserving CSS color. Other content, overlays, clipping, gradients and rendering changes can affect conservative pixel samples.","Icons, unsupported color/paint states and offscreen or unmatched nodes are not cleared.","A low sample requires visual confirmation; a high sample does not certify WCAG.","Original axe incomplete findings remain in the manual review queue."]}
+(out/"rendered-contrast-screening.json").write_text(json.dumps(contrast_summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print("CONTRAST_SCREEN_SUMMARY",{k:v for k,v in contrast_summary.items() if k not in ("cases","limitations")},flush=True)
