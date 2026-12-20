@@ -29,6 +29,8 @@ bind('download',(x,r)=>x.href=r.installer.url);bind('checksum',(x,r)=>x.href=r.c
 all('[data-portable-wrap]').forEach(x=>x.hidden=!releaseRecord(x.dataset.portableWrap)?.portable);
 bind('portable',(x,r)=>{if(r.portable)x.href=r.portable;else{x.removeAttribute('href');x.hidden=true;}});
 const dlg=q('#lightbox');all('[data-image]').forEach(x=>x.addEventListener('click',()=>{q('#large-image').src=x.dataset.image;q('#large-image').alt=x.dataset.caption;q('#image-caption').textContent=x.dataset.caption;dlg.showModal()}));q('#close-lightbox').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});const nav=document.querySelector('header nav');if(nav&&!nav.querySelector('[data-static-features]')){const a=document.createElement('a');a.href=new URL('features/',document.querySelector('script[src$="site.js"]').src).href;a.dataset.en='Features';a.dataset.el='Λειτουργίες';a.textContent='Features';if(location.pathname.endsWith('/features/')||location.pathname.endsWith('/features.html')||location.pathname.endsWith('/features/index.html'))a.setAttribute('aria-current','page');nav.prepend(a)}
+/* Skip links must move keyboard focus, not merely scroll a non-focusable main. */
+const mainContent=q('main#main');if(mainContent){if(!mainContent.hasAttribute('tabindex'))mainContent.tabIndex=-1;for(const skip of all('a.skip[href="#main"]'))skip.addEventListener('click',()=>mainContent.focus({preventScroll:true}));}
 /* Responsive navigation: progressively enhance existing links, never remove fallback navigation. */
 const header=q('header.top'), mainNav=header?.querySelector('nav'), controls=header?.querySelector('.controls');
 if(header&&mainNav&&controls){
@@ -38,9 +40,9 @@ if(header&&mainNav&&controls){
  const glyph=toggle.querySelector('.menu-glyph')||document.createElement('span');glyph.className='menu-glyph';glyph.setAttribute('aria-hidden','true');glyph.textContent='☰';
  const label=toggle.querySelector('[data-en]')||document.createElement('span');label.dataset.en='Menu';label.dataset.el='Μενού';label.textContent='Menu';if(!glyph.isConnected)toggle.append(glyph);if(!label.isConnected)toggle.append(label);if(!toggle.isConnected)controls.append(toggle);
  function setMenu(open){const narrow=compact.matches;const visible=narrow&&open;toggle.hidden=!narrow;toggle.setAttribute('aria-expanded',String(visible));glyph.textContent=visible?'×':'☰';mainNav.hidden=narrow&&!visible;header.classList.toggle('menu-open',visible);}
- toggle.addEventListener('click',()=>setMenu(toggle.getAttribute('aria-expanded')!=='true'));
+ toggle.addEventListener('click',ev=>{const open=toggle.getAttribute('aria-expanded')!=='true';setMenu(open);if(open&&ev.detail===0)mainNav.querySelector('a[href],summary,button:not([disabled])')?.focus();});
  mainNav.addEventListener('click',ev=>{if(compact.matches&&ev.target.closest('a')){setMenu(false);toggle.focus({preventScroll:true});}});
- document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){setMenu(false);toggle.focus();}});
+ document.addEventListener('keydown',ev=>{if(ev.key==='Escape'&&toggle.getAttribute('aria-expanded')==='true'){const nested=mainNav.querySelector('details[open]');if(nested&&nested.contains(document.activeElement))return;setMenu(false);toggle.focus();}});
  document.addEventListener('pointerdown',ev=>{if(toggle.getAttribute('aria-expanded')==='true'&&!header.contains(ev.target)){const restore=mainNav.contains(document.activeElement);setMenu(false);if(restore)toggle.focus({preventScroll:true});}});
  const resizeMenu=()=>{const wasInNav=mainNav.contains(document.activeElement),wasToggle=document.activeElement===toggle;setMenu(false);if(compact.matches&&wasInNav)toggle.focus({preventScroll:true});if(!compact.matches&&wasToggle)mainNav.querySelector('a')?.focus({preventScroll:true});};
  if(compact.addEventListener)compact.addEventListener('change',resizeMenu);else compact.addListener(resizeMenu);
