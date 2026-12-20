@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "authority": "Owner explicit all-application repair installation requirement",
   "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-  "state": "exact scoped GearWin corrected and Media Suite merged candidate repair receipts passed; no all-app maintenance certification",
+  "state": "previous exact scoped GearWin and Media Suite repair receipts retained; GearWin diagnostic candidate rerun pending; no all-app maintenance certification",
   "requirements": [
     {
       "id": "REPAIR-01",
@@ -60,12 +60,14 @@
       "app": "GearWin",
       "repo": "GearWin",
       "branch": "chatgpt/r41-current-source-closure",
-      "head": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+      "head": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
       "installer": "installer/OptimizerWpf.iss",
-      "status": "exact corrected candidate repair lifecycle PASS; broader maintenance entry and interruption/physical gates open",
+      "status": "prior exact corrected candidate repair passed; diagnostic-only current candidate installer lifecycle pending",
       "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
       "pending": {
-        "scope": "Trusted ARP/in-app maintenance source, wrong-version/locked-file interruption and physical acceptance remain separate."
+        "source": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
+        "run": 50630725509,
+        "scope": "Exact installer lifecycle recheck; trusted maintenance entry/interruption/physical gates remain separate."
       },
       "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
       "evidence": {
@@ -163,7 +165,15 @@
         "artifact": 17314424083,
         "previewInstaller": 17315415048,
         "scope": "PR42 existing installed lifecycle; exact payload repair, repeat, private calendar/setting retention, absent refusal and ten-minute resource gate"
-      }
+      },
+      "additionalEvidence": [
+        {
+          "source": "a7132baf93299f811b1517a5428d2e6993b57c10",
+          "run": 50610248617,
+          "job": 156164758599,
+          "scope": "Installed reminder cleanup exits without UI and clean standalone uninstall PASS."
+        }
+      ]
     },
     {
       "app": "HELLENIKA",

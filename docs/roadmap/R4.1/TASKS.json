@@ -4426,7 +4426,7 @@
         "GS2-W04.3"
       ],
       "readerRequirements": [],
-      "state": "corrected exact installer/recovery/security/snapshot workflows PASS; native full acceptance pending",
+      "state": "prior exact four workflows PASS; 5-hour handle growth failed on pre-fix candidate; strict native coverage and isolated resource diagnostics open",
       "codeComplete": null,
       "acceptanceComplete": null,
       "sourceProgressEvidence": [
@@ -4645,6 +4645,16 @@
           },
           "remaining": "Final native certification, current UI matrix, hardware, visual approval",
           "certificationCreditAdded": 0
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-61B",
+          "head": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
+          "scope": "Separate read-only baseline, temperature and SMART processes, 18 cycles each with before/immediate/settled/closed/after-finalizers observations. Disposable CI only, bounded per process, no production preference change or application binary source modification; accelerated sampling is not real five-minute cadence; no forced GC in endurance.",
+          "run": 50630725453,
+          "state": "in progress",
+          "remaining": "Prove root cause and fix; exact five-hour normal/tray and populated Windows 2022 UWP; no threshold relaxation.",
+          "certificationCreditAdded": 0
         }
       ]
     },
@@ -4781,6 +4791,16 @@
           "evidence": "https://github.com/gs-applabs/Kombos/commit/a7f4ab982e16c463be2920887914a1154ff6b7df",
           "scope": "Forward-port read-only legacy per-user migration refusal onto actual current master 46963a8 (56 commits newer than old parallel baseline). Preserve current explicit /REPAIR admission, skip pages and no repair-side task/autostart mutation. Windows build/test 50539394711 success; installer-specific execution not asserted.",
           "remaining": "Manual legacy migration and exact repair installer acceptance; integrate reviewed change without replacing master history."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-61A",
+          "head": "5a019cd68fbb0e300640dec13de88d42303791c6",
+          "scope": "Project chip replacement resolved by immutable project ID; no collision with translated All or New or duplicate captions, bring focused chip into view; stable automation IDs and names for rename/duplicate/detach. Native STA Button identity regression; full physical keyboard focus not certified.",
+          "run": 50630158528,
+          "tests": 230,
+          "state": "exact regression passed; physical visual and keyboard acceptance open",
+          "certificationCreditAdded": 0
         }
       ]
     },
@@ -23960,6 +23980,130 @@
       ],
       "latestHead": "a7132baf93299f811b1517a5428d2e6993b57c10",
       "remaining": "Exact latest compile, real WPF smoke and render review, package-footprint clean uninstall and loose-to-packed upgrade; legacy interactive intro argument remains a separate parity concern."
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
+  },
+  "ultra61": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-61",
+    "scope": "Exact readback of parallel ULTRA 60 results, actual five-hour failure sample analysis, isolated alert resource probe, stable project keyboard focus and actual calendar capture review. OPSIS Spectrum untouched.",
+    "gearwin": {
+      "certifiedScopeHead": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+      "exactWorkflows": {
+        "installer": 50605682709,
+        "recovery": 50605682533,
+        "snapshots": 50605682536,
+        "security": 50605682544,
+        "passed": 4,
+        "total": 5
+      },
+      "native": {
+        "run": 50605682539,
+        "windows2025": 156214588560,
+        "windows2025Result": "success",
+        "windows2022": 156214588551,
+        "windows2022Result": "failure; independent total=32, eligible=0; populated UWP unavailable, strict gate retained",
+        "endurance": "two in progress",
+        "successJobs": 6
+      },
+      "priorEndurance": {
+        "head": "37e1a73d2a60a8fb31bd62ff79f87733ad8b956b",
+        "run": 50596408914,
+        "sampleCountEach": 1201,
+        "minutes": 300,
+        "normal": {
+          "job": 156123771533,
+          "artifact": 17365918328,
+          "handlesStart": 1029,
+          "handlesMiddle": 1118,
+          "handlesEnd": 1227,
+          "handlesGrowth": 198,
+          "privateStartMiB": 110.48,
+          "privateEndMiB": 112.57,
+          "cpuMachinePercent": 4.281,
+          "gdiMedianStart": 61,
+          "gdiMedianEnd": 61
+        },
+        "tray": {
+          "job": 156123771535,
+          "artifact": 17366101903,
+          "handlesStart": 890,
+          "handlesMiddle": 993,
+          "handlesEnd": 1085,
+          "handlesGrowth": 195,
+          "privateStartMiB": 54.39,
+          "privateEndMiB": 60.23,
+          "cpuMachinePercent": 0.011,
+          "gdiMedianStart": 15,
+          "gdiMedianEnd": 15
+        },
+        "limit": 150,
+        "result": "both failed handle growth, no threshold change",
+        "analysis": "Both CSVs inspected; largest recurrent positive changes phase-locked to 300 seconds, normal at sample phase 19 (mean +13.87), tray at phase 16 (mean +14.25). AlertService five-minute temperature/SMART cadence is a lead, not proven cause. Stable GDI counts do not identify kernel handle type."
+      },
+      "diagnostic": {
+        "head": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
+        "files": [
+          "tools/ci/AlertResourceProbe/AlertResourceProbe.csproj",
+          "tools/ci/AlertResourceProbe/Program.cs",
+          "tools/ci/measure-alert-resources.ps1",
+          ".github/workflows/recovery-vm.yml"
+        ],
+        "scope": "Separate read-only baseline, temperature and SMART processes, 18 cycles each with before/immediate/settled/closed/after-finalizers observations. Disposable CI only, bounded per process, no production preference change or application binary source modification; accelerated sampling is not real five-minute cadence; no forced GC in endurance.",
+        "run": 50630725453,
+        "windowsJobs": [
+          156228664462,
+          156228664695
+        ],
+        "state": "in progress",
+        "otherRuns": [
+          50630725539,
+          50630725483,
+          50630725618,
+          50630725509
+        ]
+      }
+    },
+    "kombos": {
+      "head": "5a019cd68fbb0e300640dec13de88d42303791c6",
+      "parent": "ac8a002eb5da01e6819d4b49fa2a57b98694e088",
+      "run": 50630158528,
+      "job": 156226900781,
+      "tests": {
+        "passed": 230,
+        "total": 230,
+        "skipped": 0
+      },
+      "scope": "Project chip replacement resolved by immutable project ID; no collision with translated All or New or duplicate captions, bring focused chip into view; stable automation IDs and names for rename/duplicate/detach. Native STA Button identity regression; full physical keyboard focus not certified."
+    },
+    "chron": {
+      "head": "a7132baf93299f811b1517a5428d2e6993b57c10",
+      "scope": "Parallel ULTRA60 source corrections verified at exact head, not duplicated",
+      "workflowsPassed": 11,
+      "workflowsTotal": 11,
+      "core": 531,
+      "plugin": 98,
+      "previewRun": 50610248618,
+      "previewJob": 156164758947,
+      "artifact": 17359899030,
+      "zipSha256": "c222568a5933a43b0e0cf39bbd8cdddeb4aa8b53f2ddb3ea764ff2f7ace88f57",
+      "imageCount": 65,
+      "visual": "Actual wpf-month.png reviewed: dark calendar surface now matches dark palette, readable date grid and selected day. Ten Calendar Tools captures reviewed; runner viewport clips far-right content, no full physical viewport or all mode visual approval.",
+      "footprint": {
+        "run": 50610248617,
+        "job": 156164758599,
+        "artifact": 17359716656,
+        "scope": "Installed reminder cleanup exits without UI and clean standalone uninstall PASS."
+      }
+    },
+    "media": {
+      "head": "8162499f3db5174fc4491a8e9ae13b70945194d9",
+      "tests": 636,
+      "workflowsPassed": 5,
+      "workflowsTotal": 5,
+      "installerRun": 50596477557,
+      "scope": "Exact lifecycle completed including repair/repeat/rollback, installed native playback and private fixture; published-security scan still different scope."
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
