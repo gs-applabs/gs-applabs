@@ -2,7 +2,7 @@
 import json,os
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-from contrast_evidence import sample_case
+from contrast_evidence import sample_case, recheck_baseline
 base="http://127.0.0.1:8765/"
 out=Path("/tmp/gs-website-previews")
 out.mkdir(exist_ok=True)
@@ -34,9 +34,12 @@ with sync_playwright() as p:
         try:
             sampled=sample_case(page,result)
             sampled["status"]="sampled"
+            sampled["pass23_regression"]=recheck_baseline(page,route,width,theme)
         except Exception as error:
             sampled={"status":"diagnostic-error","error":str(error),"sampled_selectors":0,"below_threshold_samples":0}
         contrast_report.append({"route":route or "/","width":width,"theme":theme,**sampled})
+        for item in sampled.get("pass23_regression",[]):
+            print("CONTRAST_RECHECK",route,width,theme,item["status"],item["selector"],item["baseline_ratio"],(item["measurement"] or {}).get("min_ratio"),flush=True)
         print("CONTRAST_SCREEN",route or "/",width,theme,sampled["status"],sampled["sampled_selectors"],sampled["below_threshold_samples"],flush=True)
         context.close()
     browser.close()
@@ -56,3 +59,8 @@ print("MANUAL_REVIEW",dict(counts),flush=True)
 contrast_summary={"status":"screening-only","cases":contrast_report,"sampled_selectors":sum(r["sampled_selectors"] for r in contrast_report),"below_threshold_samples":sum(r["below_threshold_samples"] for r in contrast_report),"diagnostic_errors":sum(r["status"]=="diagnostic-error" for r in contrast_report),"limitations":["Measured only visible direct text at up to four scroll positions per case.","The screenshot suppresses text fill while preserving CSS color. Other content, overlays, clipping, gradients and rendering changes can affect conservative pixel samples.","Icons, unsupported color/paint states and offscreen or unmatched nodes are not cleared.","A low sample requires visual confirmation; a high sample does not certify WCAG.","Original axe incomplete findings remain in the manual review queue."]}
 (out/"rendered-contrast-screening.json").write_text(json.dumps(contrast_summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("CONTRAST_SCREEN_SUMMARY",{k:v for k,v in contrast_summary.items() if k not in ("cases","limitations")},flush=True)
+
+baseline_results=[{"route":c["route"],"width":c["width"],"theme":c["theme"],**r} for c in contrast_report for r in c.get("pass23_regression",[])]
+baseline_summary={"expected":18,"reported":len(baseline_results),"measured":sum(r["measurement"] is not None for r in baseline_results),"at_or_above_threshold":sum(r["status"]=="at-or-above-threshold" for r in baseline_results),"below_threshold":sum(r["status"]=="below-threshold" for r in baseline_results),"unmeasured":sum(r["status"]=="unmeasured" for r in baseline_results),"status":"screening-only","records":baseline_results}
+(out/"contrast-pass23-regression.json").write_text(json.dumps(baseline_summary,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print("CONTRAST_RECHECK_SUMMARY",{k:v for k,v in baseline_summary.items() if k!="records"},flush=True)
