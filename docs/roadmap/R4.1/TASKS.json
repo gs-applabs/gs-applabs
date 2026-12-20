@@ -636,6 +636,48 @@
             "89844d909a0f9712219bc20a27fd6fca93f62ee2"
           ],
           "scope": "51 exact cinematic source blobs (32 additions, 19 modifications) consolidated in existing engine directory from 432303d1; no overlapping engine tree, no deletes. QA-only scripts, tests and fixture not transferred per owner scope. Single unified manifest carries WPF ABI, product file version, assembly name and target framework. No full tree convergence or approved binaries claimed."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52C",
+          "repo": "Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "head": "45138df28b74878a7912b913d05fc20b7f32c600",
+          "ids": [
+            "UI-PRODUCER"
+          ],
+          "scope": "One required GearWin lane using current 52B source, no overwritten historical 0.6.1 binary and no continue-on-error. Full test project and exact DLL hash gates remain. Refresh exact Kombos/HELLENIKA/PGK integration and released ENFIA 3.2.0 pins. Previous source and visual failures retained as evidence, not reclassified. Chronikologio smoke unchanged.",
+          "remaining": "Exact new producer/core/consumer/composition/distribution workflows; no production promotion.",
+          "ciAtReadback": [
+            {
+              "id": 50578785511,
+              "name": "Public WPF 0.7.0 NET 11 candidate certification",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50578785560,
+              "name": "Cinematic R134 verification and QA bootstrap",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50578785628,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50578785585,
+              "name": "Signature DirectComposition smoke",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_or_gate_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/45138df28b74878a7912b913d05fc20b7f32c600"
         }
       ]
     },
@@ -3249,6 +3291,31 @@
           "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/ac32f8f3c98c4001de2e6c29b8e7513173ef62c1",
           "scope": "Refuse legacy HKCU uninstaller execution and recursive arbitrary directory cleanup before application close or rollback snapshot; read-only recheck before payload copy; localized messages in 14 languages; current ABI, UI, standalone/integrated checks and ordinary shutdown path retained. CI 50539468568 pending.",
           "remaining": "Exact migration fixture and installer compilation; retain main convergence and standalone/integrated repair scope."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52A",
+          "repo": "OpsisNewsCrawler",
+          "branch": "integration/r41-unified",
+          "head": "713619718b4f736e220b4d1ba2a2fbbd39665526",
+          "ids": [
+            "OpsisNewsCrawler-N01",
+            "OpsisNewsCrawler-ACCEPT"
+          ],
+          "scope": "Replace obsolete old-per-user-removal source assertion with separate no-script/scoped PID force-close and read-only legacy-refusal ordering tests. Retain all security behavior from 51B. No runtime source change in 52A.",
+          "remaining": "Exact Windows CI and installer E2E; reconcile main without losing six other candidate commits.",
+          "ciAtReadback": [
+            {
+              "id": 50578605230,
+              "name": "Windows build and tests",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "state": "targeted_source_or_gate_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/713619718b4f736e220b4d1ba2a2fbbd39665526"
         }
       ]
     },
@@ -3374,6 +3441,31 @@
           "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/ac32f8f3c98c4001de2e6c29b8e7513173ef62c1",
           "scope": "Refuse legacy HKCU uninstaller execution and recursive arbitrary directory cleanup before application close or rollback snapshot; read-only recheck before payload copy; localized messages in 14 languages; current ABI, UI, standalone/integrated checks and ordinary shutdown path retained. CI 50539468568 pending.",
           "remaining": "Exact migration fixture and installer compilation; retain main convergence and standalone/integrated repair scope."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52A",
+          "repo": "OpsisNewsCrawler",
+          "branch": "integration/r41-unified",
+          "head": "713619718b4f736e220b4d1ba2a2fbbd39665526",
+          "ids": [
+            "OpsisNewsCrawler-N01",
+            "OpsisNewsCrawler-ACCEPT"
+          ],
+          "scope": "Replace obsolete old-per-user-removal source assertion with separate no-script/scoped PID force-close and read-only legacy-refusal ordering tests. Retain all security behavior from 51B. No runtime source change in 52A.",
+          "remaining": "Exact Windows CI and installer E2E; reconcile main without losing six other candidate commits.",
+          "ciAtReadback": [
+            {
+              "id": 50578605230,
+              "name": "Windows build and tests",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "state": "targeted_source_or_gate_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/713619718b4f736e220b4d1ba2a2fbbd39665526"
         }
       ]
     },
@@ -3741,6 +3833,24 @@
           "evidence": "https://github.com/gs-applabs/GearWin/commit/1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
           "scope": "Correction to prior parallel repair entry: current master is 260 commits ahead of old branch baseline and already implements explicit /REPAIR, matching version/scope, repair-mode payload overwrite, localized welcome and repeat/negative acceptance fixtures. Old branch dabbd1b is redundant, retained as historical, not merge target. No current master source modification.",
           "remaining": "Exact existing repair evidence and remaining roadmap source reconciliation; no new certification credit."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52B",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "cd1ebda172654c5393d66d361989b2229e8aa33a",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-ACCEPT"
+          ],
+          "scope": "Current master-based candidate, real nonempty disposable byte fixtures for consent, provider and wrapper tests; new negative missing/empty/changed-during-consent test. Driver rescan now clears stale/ambiguous selections and rejects secondary review-only offers; regression added. Runtime elevation gate unchanged. Old divergent branch retained, not used as base.",
+          "remaining": "Full existing current GearWin tests, telemetry/localization residuals if reproduced, physical driver acceptance and repair lifecycle; exact WPF consumer gate.",
+          "ciAtReadback": [],
+          "state": "targeted_source_or_gate_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/cd1ebda172654c5393d66d361989b2229e8aa33a"
         }
       ]
     },
@@ -3789,6 +3899,24 @@
           "evidence": "https://github.com/gs-applabs/GearWin/commit/1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
           "scope": "Correction to prior parallel repair entry: current master is 260 commits ahead of old branch baseline and already implements explicit /REPAIR, matching version/scope, repair-mode payload overwrite, localized welcome and repeat/negative acceptance fixtures. Old branch dabbd1b is redundant, retained as historical, not merge target. No current master source modification.",
           "remaining": "Exact existing repair evidence and remaining roadmap source reconciliation; no new certification credit."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52B",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "cd1ebda172654c5393d66d361989b2229e8aa33a",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-ACCEPT"
+          ],
+          "scope": "Current master-based candidate, real nonempty disposable byte fixtures for consent, provider and wrapper tests; new negative missing/empty/changed-during-consent test. Driver rescan now clears stale/ambiguous selections and rejects secondary review-only offers; regression added. Runtime elevation gate unchanged. Old divergent branch retained, not used as base.",
+          "remaining": "Full existing current GearWin tests, telemetry/localization residuals if reproduced, physical driver acceptance and repair lifecycle; exact WPF consumer gate.",
+          "ciAtReadback": [],
+          "state": "targeted_source_or_gate_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/cd1ebda172654c5393d66d361989b2229e8aa33a"
         }
       ]
     },
@@ -21152,5 +21280,115 @@
     "certificationCreditAdded": 0,
     "applicationSourceChanges": false,
     "productionReleaseAction": false
+  },
+  "ultra52CurrentSourceClosure": {
+    "date": "2026-12-20",
+    "entries": [
+      {
+        "pass": "ULTRA-52A",
+        "repo": "OpsisNewsCrawler",
+        "branch": "integration/r41-unified",
+        "head": "713619718b4f736e220b4d1ba2a2fbbd39665526",
+        "ids": [
+          "OpsisNewsCrawler-N01",
+          "OpsisNewsCrawler-ACCEPT"
+        ],
+        "scope": "Replace obsolete old-per-user-removal source assertion with separate no-script/scoped PID force-close and read-only legacy-refusal ordering tests. Retain all security behavior from 51B. No runtime source change in 52A.",
+        "remaining": "Exact Windows CI and installer E2E; reconcile main without losing six other candidate commits.",
+        "ciAtReadback": [
+          {
+            "id": 50578605230,
+            "name": "Windows build and tests",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "state": "targeted_source_or_gate_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/713619718b4f736e220b4d1ba2a2fbbd39665526"
+      },
+      {
+        "pass": "ULTRA-52B",
+        "repo": "GearWin",
+        "branch": "chatgpt/r41-current-source-closure",
+        "head": "cd1ebda172654c5393d66d361989b2229e8aa33a",
+        "ids": [
+          "GearWin-W03",
+          "GearWin-ACCEPT"
+        ],
+        "scope": "Current master-based candidate, real nonempty disposable byte fixtures for consent, provider and wrapper tests; new negative missing/empty/changed-during-consent test. Driver rescan now clears stale/ambiguous selections and rejects secondary review-only offers; regression added. Runtime elevation gate unchanged. Old divergent branch retained, not used as base.",
+        "remaining": "Full existing current GearWin tests, telemetry/localization residuals if reproduced, physical driver acceptance and repair lifecycle; exact WPF consumer gate.",
+        "ciAtReadback": [],
+        "state": "targeted_source_or_gate_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/GearWin/commit/cd1ebda172654c5393d66d361989b2229e8aa33a"
+      },
+      {
+        "pass": "ULTRA-52C",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "45138df28b74878a7912b913d05fc20b7f32c600",
+        "ids": [
+          "UI-PRODUCER"
+        ],
+        "scope": "One required GearWin lane using current 52B source, no overwritten historical 0.6.1 binary and no continue-on-error. Full test project and exact DLL hash gates remain. Refresh exact Kombos/HELLENIKA/PGK integration and released ENFIA 3.2.0 pins. Previous source and visual failures retained as evidence, not reclassified. Chronikologio smoke unchanged.",
+        "remaining": "Exact new producer/core/consumer/composition/distribution workflows; no production promotion.",
+        "ciAtReadback": [
+          {
+            "id": 50578785511,
+            "name": "Public WPF 0.7.0 NET 11 candidate certification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50578785560,
+            "name": "Cinematic R134 verification and QA bootstrap",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50578785628,
+            "name": "ci",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50578785585,
+            "name": "Signature DirectComposition smoke",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "state": "targeted_source_or_gate_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/45138df28b74878a7912b913d05fc20b7f32c600"
+      }
+    ],
+    "priorEvidence": {
+      "crawler": {
+        "run": 50539468568,
+        "passed": 897,
+        "total": 898
+      },
+      "gearwinHistoricalSource": {
+        "job": 155670044389,
+        "passed": 2861,
+        "total": 2873
+      },
+      "gearwinHistoricalVisual": {
+        "job": 155670044407,
+        "passed": 2862,
+        "total": 2873
+      },
+      "unifiedDistribution": {
+        "job": 155672253701,
+        "result": "failure: required WPF workflow failure"
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
