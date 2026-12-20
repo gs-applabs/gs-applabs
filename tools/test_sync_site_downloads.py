@@ -12,7 +12,17 @@ class FallbackTests(unittest.TestCase):
         self.assertIn(">v99.0.0</span>",new);self.assertIn(">1.5 MB</td>",new)
         self.assertIn(self.r["installer"]["url"],new);self.assertIn(self.r["checksum"],new)
     def test_wrong_repo(self):
-        with self.assertRaises(AssertionError):validate("Opsis",self.r)
+        with self.assertRaises(ValueError):validate("Opsis",self.r)
+    def test_validation_survives_optimized_python(self):
+        import subprocess,sys
+        from pathlib import Path
+        code="from sync_site_downloads import validate; validate('Opsis',"+repr(self.r)+")"
+        run=subprocess.run([sys.executable,"-O","-c",code],cwd=Path(__file__).parent,capture_output=True,text=True)
+        self.assertNotEqual(run.returncode,0)
+        self.assertIn("catalogue link identity mismatch",run.stderr)
+    def test_duplicate_href_rejected_even_when_portable_missing(self):
+        with self.assertRaises(ValueError):
+            sync_html('<a data-portable="GearWin" href="old" href="other">ZIP</a>',{"GearWin":self.r})
     def test_missing_portable(self):
         new=sync_html('<a data-portable="GearWin" href="old">ZIP</a>',{"GearWin":self.r})
         self.assertNotIn('href=',new);self.assertIn('hidden',new)
