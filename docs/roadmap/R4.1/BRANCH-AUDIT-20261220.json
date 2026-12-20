@@ -540,5 +540,142 @@
       "aheadOfMain": 121,
       "decision": "Existing candidate contains all other branch histories; exact 11 PR workflows passed. No duplicate code."
     }
+  },
+  "followUp69": {
+    "scope": "Branch ancestry and changed-file metadata, not full file content review; public canonical candidate kept distinct from legacy archive. Counts use the earlier 559 branch inventory.",
+    "newBranchNames": 93,
+    "comparableNewBranchNames": 83,
+    "noCommonAncestor": 10,
+    "cumulativeAttempted": 397,
+    "cumulativeComparable": 387,
+    "totalInventoriedBranches": 559,
+    "remainingUnattempted": 162,
+    "repositories": [
+      {
+        "name": "Opsis.UI",
+        "baseline": "e8a3322a48e100fd0427d4a7813340c3d4156689",
+        "branches": 28,
+        "identical": 1,
+        "ahead": 4,
+        "diverged": 13,
+        "noCommonAncestor": 10,
+        "decision": "Legacy only; do not merge unrelated histories or repin."
+      },
+      {
+        "name": "Opsis.UI-public",
+        "baseline": "ec1377dd58874c9fd7746adc90274d555b3c5e42",
+        "branches": 20,
+        "identical": 1,
+        "ahead": 7,
+        "behind": 3,
+        "diverged": 9,
+        "candidate": "71b99b5e4cdab0fd5bd8091f9e75e1795e966418",
+        "candidateAheadOfMain": 235,
+        "successfulExactRuns": [
+          50595698856,
+          50595698860,
+          50595698876,
+          50595698855
+        ],
+        "decision": "No change to existing provider lock, release or production adoption."
+      },
+      {
+        "name": "HELLENIKA",
+        "baseline": "6cf33eb8944a9eb317545e5ab0467dd284b60318",
+        "branches": 14,
+        "identical": 1,
+        "behind": 5,
+        "diverged": 8,
+        "readerCandidate": "839aa11e40f1a8ffda5ea990c18e8d7abd0b093c",
+        "readerRun": 50595076926,
+        "installerEvidenceCommit": "2a315b585ce19ba3e05d91cd76287690255e132d",
+        "installerRuns": [
+          50663877583,
+          50663877494
+        ],
+        "decision": "Reused 15 added lines from existing installer integrity branch without replacing repair/registration safeguards. Exact CI queued."
+      },
+      {
+        "name": "Pagkosmia-Logotechnia-App",
+        "baseline": "e1cfd0feb900d81bf858a96562f33b85367b5d71",
+        "branches": 13,
+        "identical": 1,
+        "behind": 7,
+        "diverged": 5,
+        "readerRun": 50595164876,
+        "previousMainRuns": [
+          50661711297,
+          50661711212
+        ],
+        "latestBaselineRuns": [
+          50663373676,
+          50663373638
+        ],
+        "decision": "No wholesale merge into actively changing main; previous exact CI not attributed to new head."
+      },
+      {
+        "name": "Pagkosmia-Logotechnia",
+        "branches": 11,
+        "identical": 1,
+        "behind": 1,
+        "ahead": 1,
+        "diverged": 8,
+        "decision": "Historical recovery retry requested; no publication or transfer of private corpus."
+      },
+      {
+        "name": "OpsisAppearance",
+        "branches": 2,
+        "identical": 1,
+        "diverged": 1,
+        "decision": "Existing contents: read hardening identified; update rejected with 403 archived/read-only. No unarchive."
+      },
+      {
+        "name": "OpsisMediaPlayerPro",
+        "branches": 1,
+        "identical": 1
+      },
+      {
+        "name": "-",
+        "branches": 1,
+        "identical": 1
+      },
+      {
+        "name": "gs-applabs",
+        "baseline": "40b007e025b874409b24e11a0a4035d43fbfe26c",
+        "branches": 3,
+        "identical": 1,
+        "behind": 1,
+        "diverged": 1
+      }
+    ],
+    "previousClosure": {
+      "gearwin": {
+        "recovery": 50656694720,
+        "security": 50656694713,
+        "snapshots": 50656694726,
+        "installer": 50656694781,
+        "allFour": "success",
+        "fullCertification": 50656694745,
+        "fullState": "in_progress"
+      },
+      "kombos": {
+        "windows": 50659489023,
+        "snapshots": 50659489015,
+        "state": "both success"
+      },
+      "crawler": {
+        "windows": 50659186517,
+        "windowsState": "success",
+        "installer": 50659186732,
+        "installerState": "queued"
+      }
+    },
+    "blockers": [
+      "10 legacy branch names have no common ancestor; no automatic merge.",
+      "Archived OpsisAppearance rejects updates.",
+      "Historical job logs returned BlobNotFound; retries accepted for two legacy UI workflows and one corpus recovery workflow; no new success claimed.",
+      "Physical QA and exact pending workflows remain open.",
+      "OPSIS Spectrum deferred; no change."
+    ]
   }
 }
