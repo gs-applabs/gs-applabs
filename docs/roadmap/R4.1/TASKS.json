@@ -678,6 +678,114 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/45138df28b74878a7912b913d05fc20b7f32c600"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52E",
+          "repo": "Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "head": "5dc68cc2633b105c0c3b34743cbe002d0683bd1f",
+          "ids": [
+            "UI-PRODUCER"
+          ],
+          "scope": "Refresh GearWin to 52D; explicitly pass PGK 0.7.0.0 product file version only in manifest/hash-verified certification build. Existing 0.6.1 production pin, frozen ABI and publish prohibition retained. Previous 52C had WPF producer, HELLENIKA, Kombos and ENFIA pass; GearWin 2893/2899, PGK file-version admission failed, unified distribution blocked.",
+          "remaining": "Exact required full consumer matrix and unified distribution success. No production pin replacement.",
+          "ciAtReadback": [
+            {
+              "id": 50580519312,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580519317,
+              "name": "Public WPF 0.7.0 NET 11 candidate certification",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580519275,
+              "name": "Cinematic R134 verification and QA bootstrap",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50580519287,
+              "name": "Signature DirectComposition smoke",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/5dc68cc2633b105c0c3b34743cbe002d0683bd1f"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52F",
+          "repo": "Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "head": "f61297cbf4694c60cc4c747247ad3dd807a2c6fb",
+          "ids": [
+            "CINEMATIC",
+            "UI-PRODUCER"
+          ],
+          "scope": "Reject nonfinite JSON exponent values, Windows reserved device and potential short aliases, parent case collision and file/directory conflicts. Include exact production queue digest in source snapshot receipt. New four tests included in mandatory Windows/Linux gate. Exact predecessor source blob matched integrated Cinematic branch. No new scene or approval.",
+          "remaining": "Physical GPU/rendering, reviewed assets/models and actual production scene certification; full 75-criterion scope not closed.",
+          "evidenceResults": {
+            "run": 50580613893,
+            "requiredWindows": {
+              "passed": 62,
+              "total": 62
+            },
+            "requiredLinux": {
+              "passed": 62,
+              "total": 62
+            },
+            "discoveryWindows": {
+              "passed": 949,
+              "total": 953,
+              "skipped": 4
+            },
+            "discoveryLinux": {
+              "passed": 949,
+              "total": 953,
+              "skipped": 4
+            },
+            "newTestsPerOS": 4,
+            "hostContract": "success"
+          },
+          "ciAtReadback": [
+            {
+              "id": 50580613893,
+              "name": "Cinematic R134 verification and QA bootstrap",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50580613795,
+              "name": "Public WPF 0.7.0 NET 11 candidate certification",
+              "status": "pending",
+              "conclusion": null
+            },
+            {
+              "id": 50580613815,
+              "name": "Signature DirectComposition smoke",
+              "status": "pending",
+              "conclusion": null
+            },
+            {
+              "id": 50580613791,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/f61297cbf4694c60cc4c747247ad3dd807a2c6fb"
         }
       ]
     },
@@ -703,7 +811,28 @@
           "c1a1e23bd104c3e0a7276c3829168b8a958c204f",
           "f2e26584c0ef2f74f095521fde9ec854359c5617"
         ]
-      }
+      },
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52D",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "78e10a21137d52572243d683e5c8e0c9fd840489",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-UI-ADOPTION",
+            "GearWin-ACCEPT"
+          ],
+          "scope": "Complete 14-language game inventory (2 keys), recovery inspection (5 keys), resource monitor (1 key) catalogs; system information and resource monitor action/accessibility names use catalog. Intro already has all 14 languages; update explicit reviewed Greek count. Retain clock retirement and detailed game scan single-flight checks on actual new owners. Historical account scanner excludes eight exact archive paths; personal-path scanner excludes only archived copy of its own forbidden fixture strings. No runtime maintenance privilege change.",
+          "remaining": "Exact full suite and independently reviewed archived exceptions, no standalone GearWin CI run yet; new UI producer matrix uses exact commit.",
+          "ciAtReadback": [],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/78e10a21137d52572243d683e5c8e0c9fd840489"
+        }
+      ]
     },
     {
       "id": "Kombos-UI-ADOPTION",
@@ -2985,6 +3114,72 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
           "scope": "46A 4/4; 46B/C plugin tests failed on two mock fixtures; corrected actual browser load order and GPU max texture/getError mocks; new idempotent release and oversize texture assertions, 47A 4/4. Physical GPU acceptance pending."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52F",
+          "repo": "Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "head": "f61297cbf4694c60cc4c747247ad3dd807a2c6fb",
+          "ids": [
+            "CINEMATIC",
+            "UI-PRODUCER"
+          ],
+          "scope": "Reject nonfinite JSON exponent values, Windows reserved device and potential short aliases, parent case collision and file/directory conflicts. Include exact production queue digest in source snapshot receipt. New four tests included in mandatory Windows/Linux gate. Exact predecessor source blob matched integrated Cinematic branch. No new scene or approval.",
+          "remaining": "Physical GPU/rendering, reviewed assets/models and actual production scene certification; full 75-criterion scope not closed.",
+          "evidenceResults": {
+            "run": 50580613893,
+            "requiredWindows": {
+              "passed": 62,
+              "total": 62
+            },
+            "requiredLinux": {
+              "passed": 62,
+              "total": 62
+            },
+            "discoveryWindows": {
+              "passed": 949,
+              "total": 953,
+              "skipped": 4
+            },
+            "discoveryLinux": {
+              "passed": 949,
+              "total": 953,
+              "skipped": 4
+            },
+            "newTestsPerOS": 4,
+            "hostContract": "success"
+          },
+          "ciAtReadback": [
+            {
+              "id": 50580613893,
+              "name": "Cinematic R134 verification and QA bootstrap",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50580613795,
+              "name": "Public WPF 0.7.0 NET 11 candidate certification",
+              "status": "pending",
+              "conclusion": null
+            },
+            {
+              "id": 50580613815,
+              "name": "Signature DirectComposition smoke",
+              "status": "pending",
+              "conclusion": null
+            },
+            {
+              "id": 50580613791,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/f61297cbf4694c60cc4c747247ad3dd807a2c6fb"
         }
       ]
     },
@@ -3851,6 +4046,25 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/GearWin/commit/cd1ebda172654c5393d66d361989b2229e8aa33a"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52D",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "78e10a21137d52572243d683e5c8e0c9fd840489",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-UI-ADOPTION",
+            "GearWin-ACCEPT"
+          ],
+          "scope": "Complete 14-language game inventory (2 keys), recovery inspection (5 keys), resource monitor (1 key) catalogs; system information and resource monitor action/accessibility names use catalog. Intro already has all 14 languages; update explicit reviewed Greek count. Retain clock retirement and detailed game scan single-flight checks on actual new owners. Historical account scanner excludes eight exact archive paths; personal-path scanner excludes only archived copy of its own forbidden fixture strings. No runtime maintenance privilege change.",
+          "remaining": "Exact full suite and independently reviewed archived exceptions, no standalone GearWin CI run yet; new UI producer matrix uses exact commit.",
+          "ciAtReadback": [],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/78e10a21137d52572243d683e5c8e0c9fd840489"
         }
       ]
     },
@@ -3917,6 +4131,25 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/GearWin/commit/cd1ebda172654c5393d66d361989b2229e8aa33a"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52D",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "78e10a21137d52572243d683e5c8e0c9fd840489",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-UI-ADOPTION",
+            "GearWin-ACCEPT"
+          ],
+          "scope": "Complete 14-language game inventory (2 keys), recovery inspection (5 keys), resource monitor (1 key) catalogs; system information and resource monitor action/accessibility names use catalog. Intro already has all 14 languages; update explicit reviewed Greek count. Retain clock retirement and detailed game scan single-flight checks on actual new owners. Historical account scanner excludes eight exact archive paths; personal-path scanner excludes only archived copy of its own forbidden fixture strings. No runtime maintenance privilege change.",
+          "remaining": "Exact full suite and independently reviewed archived exceptions, no standalone GearWin CI run yet; new UI producer matrix uses exact commit.",
+          "ciAtReadback": [],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/78e10a21137d52572243d683e5c8e0c9fd840489"
         }
       ]
     },
@@ -5474,6 +5707,53 @@
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/blob/48b058a67b4c2b1f77818425228d6c075e757734/docs/R41-KEYBOARD-COMPATIBILITY.md",
           "scope": "No global keyboard registrations/probes/remaps in three known owners, no new chords. Physical Office and third-party input review pending."
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52G/H",
+          "repo": "Opsis",
+          "branch": "develop/3.6.0.3800",
+          "head": "01cba4324c16cd7c7180486ed5970822ac8e445b",
+          "commits": [
+            "41cb3c8f6662f9708d8695b929bb715e00270a44",
+            "01cba4324c16cd7c7180486ed5970822ac8e445b"
+          ],
+          "ids": [
+            "Opsis-O20",
+            "Opsis-O26"
+          ],
+          "scope": "Fresh installed CLI identity check under signed file handles; repeat write admission and final global scope/owner checks after editor backup callback, retaining receipt/readback. No new mod, setting or privilege. Initial design run 50580688056 failed incomplete metadata; own new record corrected in 52H, no schema/test weakening.",
+          "remaining": "Exact 52H CI and actual signed Windhawk installation acceptance; external concurrent edits still cannot be made atomic.",
+          "ciAtReadback": [
+            {
+              "id": 50580788800,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "id": 50580788754,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580788892,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580788762,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/01cba4324c16cd7c7180486ed5970822ac8e445b"
         }
       ]
     },
@@ -6974,6 +7254,53 @@
               "conclusion": null
             }
           ]
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52G/H",
+          "repo": "Opsis",
+          "branch": "develop/3.6.0.3800",
+          "head": "01cba4324c16cd7c7180486ed5970822ac8e445b",
+          "commits": [
+            "41cb3c8f6662f9708d8695b929bb715e00270a44",
+            "01cba4324c16cd7c7180486ed5970822ac8e445b"
+          ],
+          "ids": [
+            "Opsis-O20",
+            "Opsis-O26"
+          ],
+          "scope": "Fresh installed CLI identity check under signed file handles; repeat write admission and final global scope/owner checks after editor backup callback, retaining receipt/readback. No new mod, setting or privilege. Initial design run 50580688056 failed incomplete metadata; own new record corrected in 52H, no schema/test weakening.",
+          "remaining": "Exact 52H CI and actual signed Windhawk installation acceptance; external concurrent edits still cannot be made atomic.",
+          "ciAtReadback": [
+            {
+              "id": 50580788800,
+              "name": "Design reference evidence",
+              "status": "completed",
+              "conclusion": "failure"
+            },
+            {
+              "id": 50580788754,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580788892,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580788762,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_partial_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis/commit/01cba4324c16cd7c7180486ed5970822ac8e445b"
         }
       ]
     },
@@ -21386,6 +21713,200 @@
       "unifiedDistribution": {
         "job": 155672253701,
         "result": "failure: required WPF workflow failure"
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
+  },
+  "ultra52Followup": {
+    "date": "2026-12-20",
+    "entries": [
+      {
+        "pass": "ULTRA-52D",
+        "repo": "GearWin",
+        "branch": "chatgpt/r41-current-source-closure",
+        "head": "78e10a21137d52572243d683e5c8e0c9fd840489",
+        "ids": [
+          "GearWin-W03",
+          "GearWin-UI-ADOPTION",
+          "GearWin-ACCEPT"
+        ],
+        "scope": "Complete 14-language game inventory (2 keys), recovery inspection (5 keys), resource monitor (1 key) catalogs; system information and resource monitor action/accessibility names use catalog. Intro already has all 14 languages; update explicit reviewed Greek count. Retain clock retirement and detailed game scan single-flight checks on actual new owners. Historical account scanner excludes eight exact archive paths; personal-path scanner excludes only archived copy of its own forbidden fixture strings. No runtime maintenance privilege change.",
+        "remaining": "Exact full suite and independently reviewed archived exceptions, no standalone GearWin CI run yet; new UI producer matrix uses exact commit.",
+        "ciAtReadback": [],
+        "state": "targeted_source_changes_partial_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/GearWin/commit/78e10a21137d52572243d683e5c8e0c9fd840489"
+      },
+      {
+        "pass": "ULTRA-52E",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "5dc68cc2633b105c0c3b34743cbe002d0683bd1f",
+        "ids": [
+          "UI-PRODUCER"
+        ],
+        "scope": "Refresh GearWin to 52D; explicitly pass PGK 0.7.0.0 product file version only in manifest/hash-verified certification build. Existing 0.6.1 production pin, frozen ABI and publish prohibition retained. Previous 52C had WPF producer, HELLENIKA, Kombos and ENFIA pass; GearWin 2893/2899, PGK file-version admission failed, unified distribution blocked.",
+        "remaining": "Exact required full consumer matrix and unified distribution success. No production pin replacement.",
+        "ciAtReadback": [
+          {
+            "id": 50580519312,
+            "name": "ci",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50580519317,
+            "name": "Public WPF 0.7.0 NET 11 candidate certification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50580519275,
+            "name": "Cinematic R134 verification and QA bootstrap",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50580519287,
+            "name": "Signature DirectComposition smoke",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "state": "targeted_source_changes_partial_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/5dc68cc2633b105c0c3b34743cbe002d0683bd1f"
+      },
+      {
+        "pass": "ULTRA-52F",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "f61297cbf4694c60cc4c747247ad3dd807a2c6fb",
+        "ids": [
+          "CINEMATIC",
+          "UI-PRODUCER"
+        ],
+        "scope": "Reject nonfinite JSON exponent values, Windows reserved device and potential short aliases, parent case collision and file/directory conflicts. Include exact production queue digest in source snapshot receipt. New four tests included in mandatory Windows/Linux gate. Exact predecessor source blob matched integrated Cinematic branch. No new scene or approval.",
+        "remaining": "Physical GPU/rendering, reviewed assets/models and actual production scene certification; full 75-criterion scope not closed.",
+        "evidenceResults": {
+          "run": 50580613893,
+          "requiredWindows": {
+            "passed": 62,
+            "total": 62
+          },
+          "requiredLinux": {
+            "passed": 62,
+            "total": 62
+          },
+          "discoveryWindows": {
+            "passed": 949,
+            "total": 953,
+            "skipped": 4
+          },
+          "discoveryLinux": {
+            "passed": 949,
+            "total": 953,
+            "skipped": 4
+          },
+          "newTestsPerOS": 4,
+          "hostContract": "success"
+        },
+        "ciAtReadback": [
+          {
+            "id": 50580613893,
+            "name": "Cinematic R134 verification and QA bootstrap",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50580613795,
+            "name": "Public WPF 0.7.0 NET 11 candidate certification",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "id": 50580613815,
+            "name": "Signature DirectComposition smoke",
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "id": 50580613791,
+            "name": "ci",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "state": "targeted_source_changes_partial_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/f61297cbf4694c60cc4c747247ad3dd807a2c6fb"
+      },
+      {
+        "pass": "ULTRA-52G/H",
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "head": "01cba4324c16cd7c7180486ed5970822ac8e445b",
+        "commits": [
+          "41cb3c8f6662f9708d8695b929bb715e00270a44",
+          "01cba4324c16cd7c7180486ed5970822ac8e445b"
+        ],
+        "ids": [
+          "Opsis-O20",
+          "Opsis-O26"
+        ],
+        "scope": "Fresh installed CLI identity check under signed file handles; repeat write admission and final global scope/owner checks after editor backup callback, retaining receipt/readback. No new mod, setting or privilege. Initial design run 50580688056 failed incomplete metadata; own new record corrected in 52H, no schema/test weakening.",
+        "remaining": "Exact 52H CI and actual signed Windhawk installation acceptance; external concurrent edits still cannot be made atomic.",
+        "ciAtReadback": [
+          {
+            "id": 50580788800,
+            "name": "Design reference evidence",
+            "status": "completed",
+            "conclusion": "failure"
+          },
+          {
+            "id": 50580788754,
+            "name": "OPSIS 3800 core foundation (development only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50580788892,
+            "name": "OPSIS 3800 actual installer upgrade acceptance",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50580788762,
+            "name": "Opsis RC plugin compatibility",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "state": "targeted_source_changes_partial_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/Opsis/commit/01cba4324c16cd7c7180486ed5970822ac8e445b"
+      }
+    ],
+    "priorEvidence": {
+      "wpf52C": {
+        "run": 50578785511,
+        "gearwinPassed": 2893,
+        "gearwinTotal": 2899,
+        "pgk": "explicit product version missing",
+        "otherRows": "producer, HELLENIKA, Kombos, ENFIA success"
+      },
+      "composition52C": {
+        "run": 50578785585,
+        "result": "failure"
+      },
+      "initialDesign52G": {
+        "run": 50580688056,
+        "result": "failure: incomplete new record"
       }
     },
     "certificationCreditAdded": 0,
