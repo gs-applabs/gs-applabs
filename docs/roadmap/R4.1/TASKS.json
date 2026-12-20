@@ -24448,5 +24448,51 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra67BC": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-67B-C",
+    "gearwin": {
+      "branch": "chatgpt/r41-current-source-closure",
+      "head": "652eb5f5ce84a1ab8fb835f7a112e3b5b11071aa",
+      "commits": [
+        {
+          "sha": "7bb5e8c203b3eb1797b4c37e439e48a287222dd3",
+          "scope": "SDIO independent WMI before/after comparison under coordinator lease; exact unique device instance and primary hardware ID; higher/lower/same/unknown counts, protected JSON, driver history, safe cancellation of review/download only."
+        },
+        {
+          "sha": "652eb5f5ce84a1ab8fb835f7a112e3b5b11071aa",
+          "scope": "Documented SDIO script parameters inside script, per-command onerror guards (previous command semantics), explicit protected pack/index/extraction/report paths, native argument list, device-list output and selected-pack download; no forced reboot/installation for review/download."
+        }
+      ],
+      "references": [
+        "https://www.glenn.delahoy.com/snappy-driver-installer-origin/",
+        "https://www.glenn.delahoy.com/community/snappy-driver-installer-origin/scripting-doesnt-work-from-v2-till-now-used-to-work-in-v1-18/",
+        "https://www.scribd.com/document/960289752/SDIO-Reference-Manual"
+      ],
+      "runs": {
+        "installer": 50655718455,
+        "security": 50655718795,
+        "certification": 50655718481,
+        "recovery": 50655718512,
+        "snapshots": 50655718523
+      },
+      "state": "Source committed; exact final candidate CI queued/pending; SDIO hardware execution, report interoperability and per-device candidate selection unverified",
+      "priorVerified": {
+        "head": "47afe213a4772c0ac201ee1dff1ed3d732e8fb70",
+        "installer": 50652831508,
+        "installerJobs": "8/8",
+        "recovery": 50652831506,
+        "security": 50652831578,
+        "snapshots": 50652831460
+      },
+      "priorSdioPreview": {
+        "head": "3b94a0336856ef3a2a9749a2e474cc0baa569b13",
+        "run": 50654931080,
+        "artifact": 17378197661
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
