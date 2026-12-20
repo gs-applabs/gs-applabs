@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "authority": "Owner explicit all-application repair installation requirement",
   "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-  "state": "previous exact scoped GearWin and Media Suite repair receipts retained; GearWin diagnostic candidate rerun pending; no all-app maintenance certification",
+  "state": "Previous exact GearWin installer workflow verified; new isolated SMART worker candidate pending; no all-app repair certification",
   "requirements": [
     {
       "id": "REPAIR-01",
@@ -60,14 +60,14 @@
       "app": "GearWin",
       "repo": "GearWin",
       "branch": "chatgpt/r41-current-source-closure",
-      "head": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
+      "head": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
       "installer": "installer/OptimizerWpf.iss",
-      "status": "prior exact corrected candidate repair passed; diagnostic-only current candidate installer lifecycle pending",
+      "status": "Prior exact diagnostic candidate installer workflow PASS; isolated SMART worker candidate installer run pending",
       "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
       "pending": {
-        "source": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
-        "run": 50630725509,
-        "scope": "Exact installer lifecycle recheck; trusted maintenance entry/interruption/physical gates remain separate."
+        "source": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
+        "run": 50645451301,
+        "scope": "Exact installer lifecycle recheck for SMART worker source, other trusted maintenance entry/interruption/physical gates remain separate."
       },
       "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
       "evidence": {
@@ -93,6 +93,13 @@
           "passedJobs": 8,
           "totalJobs": 8,
           "scope": "Exact corrected 7.5.0-dev.1 candidate: 6 lifecycle scenarios, repair, repeat, missing component and exact exe restoration, profile preservation, intro/poster byte verification."
+        },
+        {
+          "source": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
+          "run": 50630725509,
+          "passedJobs": 8,
+          "totalJobs": 8,
+          "scope": "Exact diagnostic candidate installer workflow completed all eight jobs; separate from current SMART worker candidate."
         }
       ]
     },

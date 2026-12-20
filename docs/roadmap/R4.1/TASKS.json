@@ -24107,5 +24107,64 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra62": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-62",
+    "gearwin": {
+      "diagnostic": {
+        "head": "ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1",
+        "run": 50630725453,
+        "windows": [
+          {
+            "runner": "windows-2022",
+            "job": 156228664462,
+            "baselineDelta": 1,
+            "temperatureDelta": 1,
+            "smartFirst": 289,
+            "smartLast": 870,
+            "smartDelta": 581,
+            "afterFinalizers": 262
+          },
+          {
+            "runner": "windows-2025",
+            "job": 156228664695,
+            "baselineDelta": 1,
+            "temperatureDelta": 1,
+            "smartFirst": 296,
+            "smartLast": 877,
+            "smartDelta": 581,
+            "afterFinalizers": 269
+          }
+        ],
+        "scope": "Actual 18-cycle logs, both Windows jobs success. WMI SMART path implicated; finalizer-dependent retention observed, specific native handle type not established. Short diagnostic not endurance acceptance."
+      },
+      "previousExact": {
+        "installer": 50630725509,
+        "installerJobsPassed": 8,
+        "recovery": 50630725453,
+        "recoveryJobsPassed": 4,
+        "security": 50630725618,
+        "snapshots": 50630725483,
+        "certification": 50630725539,
+        "state": "four of five workflows completed success, native certification pending"
+      },
+      "candidate": {
+        "head": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
+        "branch": "chatgpt/r41-current-source-closure",
+        "scope": "Read-only same installed apphost, exact single drive argument, existing identity/SMART logic, bounded child lifetime and exit-code protocol; periodic alerts and Home SMART cache use isolated worker; CI adds isolated-smart comparison and unit tests. No forced collection in product, no disabled alerts or reduced acceptance limits.",
+        "runs": {
+          "installer": 50645451301,
+          "recovery": 50645451272,
+          "certification": 50645451269,
+          "security": 50645451233,
+          "snapshots": 50645451194
+        },
+        "state": "submitted; no candidate acceptance yet",
+        "remaining": "Verify worker launch and observation on runners, process lifetime, exact five-hour normal and tray, populated UWP Windows 2022 and real hardware (SMART known states)."
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }

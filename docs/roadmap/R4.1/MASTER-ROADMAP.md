@@ -1490,3 +1490,11 @@ Historical 130/303 evidenced (42.90%), 117/303 verified (38.61%) unchanged; this
 - **Media Suite** merged `8162499`: 5/5 exact PR workflows, 636/636; lifecycle retry PASS, repair/repeat/rollback. Published 3.0.0 security scope remains distinct from exact candidate. No OPSIS Spectrum product writes.
 
 Historical roadmap baseline unchanged (130/303 evidenced, 42.90%; 117/303 verified, 38.61%). No global criterion recount or unsupported new credit.
+
+
+## ULTRA GIGA 62 — SMART resource isolation (2026-12-20)
+
+- Exact GearWin diagnostic [50630725453](https://github.com/gs-applabs/GearWin/actions/runs/50630725453) completed all four jobs. Windows 2022/2025 each measured baseline +1, temperature +1, SMART **+581** settled handles (289→870 and 296→877); after finalizers 262 and 269 respectively. The SMART provider path reproduces finalizer-dependent resource retention; exact native handle type remains unknown. No forced GC in production or endurance acceptance.
+- Prior exact candidate `ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1` installer run 50630725509 completed all eight jobs, security and snapshots also succeeded; native certification remains pending. Earlier full native run 50605682539 still has independent Windows 2022 populated UWP failure and two running five-hour jobs.
+- [GearWin 62 `c8fca81`](https://github.com/gs-applabs/GearWin/commit/c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f): recurring SMART checks in alert and Home cache now use a bounded, read-only child of the same installed GearWin executable. Existing physical identity and provider interpretation unchanged; valid drive letters only, distinct healthy/unhealthy/unknown exit codes, no UI, no settings mutation, no alert suppression, no threshold relaxation. Unit cases and fourth isolated SMART diagnostic added. Exact CI: recovery 50645451272, installer 50645451301, certification 50645451269, security 50645451233, snapshots 50645451194. Candidate submitted, not yet certified. Need actual worker launch, handle retention and real-device validation, full 300-minute normal/tray and populated UWP sweep.
+- OPSIS Spectrum not modified. Historical baseline remains 130/303 evidenced (42.90%) and 117/303 verified (38.61%). No global criterion recount, release or added certification credit.
