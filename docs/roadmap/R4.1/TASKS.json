@@ -22850,5 +22850,152 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra54": {
+    "date": "2026-12-20",
+    "entries": [
+      {
+        "pass": "ULTRA-54A",
+        "repo": "Kombos",
+        "branch": "chatgpt/r41-source-closure-51",
+        "head": "807f3bb179b0889504d612afb29c22c9beb4b2af",
+        "ids": [
+          "Kombos-K01"
+        ],
+        "scope": "Local ChatGPT import follows current_node through parents in chronological conversation order, rejects broken/cyclic selected paths without joining alternate replies; legacy exports without selection retain timestamp ordering. Claude importer ignores unknown sender rather than relabeling as assistant. Five regression cases. Initial intermediate 986f347 fixed by 807f3bb before final acceptance.",
+        "remaining": "Legacy exports without a selection still cannot distinguish branches; complete memory/import/export and privacy/physical acceptance not asserted.",
+        "runs": [
+          {
+            "id": 50585614166,
+            "conclusion": "success",
+            "status": "completed"
+          }
+        ],
+        "results": {
+          "passed": 227,
+          "total": 227,
+          "skipped": 0
+        },
+        "evidence": "https://github.com/gs-applabs/Kombos/commit/807f3bb179b0889504d612afb29c22c9beb4b2af",
+        "state": "targeted_source_and_exact_ci_pass_remaining_scope_open",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-54B",
+        "repo": "san-shmera",
+        "branch": "feat/r4-calendar-nonvisual",
+        "head": "5b24ca4fcf5664075b446bdb0a62418e485ac6b3",
+        "ids": [
+          "san-shmera-C02",
+          "san-shmera-CULTURAL"
+        ],
+        "scope": "ShortText no longer reports holidays-only or death-only days as empty, truncation avoids broken UTF-16 surrogate pair and handles zero limits. Three regression methods. Original 49b65ff on historical-reference-transfer was one commit beyond common ancestor 629149d; actual newer PR42 candidate 912408e was 98 commits ahead. Both touched blobs matched common ancestor. Genuine two-parent merge retains all existing historical/calendar/repair changes and exact two-file fix; no main merge.",
+        "remaining": "Latest exact PR42 suite pending; other open branch dispositions and physical/rights acceptance remain.",
+        "runs": [],
+        "evidence": "https://github.com/gs-applabs/san-shmera/commit/5b24ca4fcf5664075b446bdb0a62418e485ac6b3",
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-54C-D",
+        "repo": "OpsisNewsCrawler",
+        "branch": "integration/r41-unified",
+        "head": "74e94a0d147868ebaf2b19ba6dc9787e0d5e48f6",
+        "ids": [
+          "OpsisNewsCrawler-N03",
+          "OpsisNewsCrawler-N07"
+        ],
+        "scope": "Bound exponential backoff over entire signed integer range and server retry limit. Family feed line/title truncation never splits surrogate pairs, retain locked same-day feed only for same normalized path, not another profile/folder. Nine new regression cases; no ABI changes.",
+        "remaining": "Exact Windows CI pending; independent host/live-provider tests remain; registry race not closed.",
+        "runs": [
+          {
+            "id": 50585694184,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/74e94a0d147868ebaf2b19ba6dc9787e0d5e48f6",
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-54E",
+        "repo": "san-shmera",
+        "branch": "feat/r4-calendar-nonvisual",
+        "head": "4a91dd13f8a769809b95da4e6afc8751a4413e70",
+        "ids": [
+          "san-shmera-ACCEPT"
+        ],
+        "scope": "Reused newer existing repair implementation via genuine 54B convergence; accept common /REPAIR=1 and retain legacy /REPAIR; refuse explicitly redirected location or mismatched registered version before wizard, retain recheck before payload. Extend existing disposable repair lifecycle with version and directory refusals and retained profile bytes.",
+        "remaining": "Latest PR42 compiler/installer/CI pending; published installer unchanged, power-loss rollback and physical acceptance not certified.",
+        "runs": [
+          {
+            "id": 50585884542,
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50585884495,
+            "status": "pending",
+            "conclusion": null
+          },
+          {
+            "id": 50585881507,
+            "status": "queued",
+            "conclusion": null
+          }
+        ],
+        "evidence": "https://github.com/gs-applabs/san-shmera/commit/4a91dd13f8a769809b95da4e6afc8751a4413e70",
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      }
+    ],
+    "priorExactEvidence": {
+      "gearwin": {
+        "head": "b57aa43eef14b198e8a7b36b7c1136306e29aeb4",
+        "producerHead": "ccbd1b0f6ade329b6a123c1d8d4e1404cfc2c97f",
+        "run": 50582463617,
+        "job": 156078877618,
+        "passed": 2901,
+        "total": 2901,
+        "skipped": 0
+      },
+      "ui": {
+        "head": "ccbd1b0f6ade329b6a123c1d8d4e1404cfc2c97f",
+        "runs": [
+          50582463611,
+          50582463642,
+          50582463617,
+          50582463618
+        ],
+        "result": "4/4 success; WPF 6/6 jobs; unified distribution success",
+        "artifact": {
+          "id": 17348466477,
+          "name": "Opsis.UI-unified-0.7.0-development",
+          "size": 195930
+        },
+        "note": "Exact prior source pins only; no release/pin promotion."
+      },
+      "media": {
+        "head": "362a9e18cc474e58f94a7c5c6763da08b8e5324e",
+        "runs": [
+          50582520398,
+          50582520521,
+          50582520322,
+          50582520346,
+          50582520381
+        ],
+        "passed": 632,
+        "total": 632,
+        "installerLifecycle": "success including repair and profile retention",
+        "result": "5/5 workflows success; candidate PR56 not merged"
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
