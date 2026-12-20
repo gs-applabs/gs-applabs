@@ -66,6 +66,7 @@ def sample_case(page,result):
             page.evaluate("(y)=>window.scrollTo({top:y,behavior:'instant'})",y)
             page.wait_for_timeout(40)
             rects=page.evaluate(COLLECT,candidates)
+            actual_y=page.evaluate("scrollY")
             if not rects:continue
             style=page.add_style_tag(content="*{-webkit-text-fill-color:transparent!important;text-shadow:none!important}")
             try:
@@ -78,12 +79,12 @@ def sample_case(page,result):
                 for x1,y1,x2,y2 in r.pop("rects"):
                     box=(math.ceil(x1),math.ceil(y1),math.floor(x2),math.floor(y2))
                     if box[2]<=box[0] or box[3]<=box[1]:continue
-                    colors=image.crop(box).getcolors(maxcolors=16777216)
+                    colors=image.crop(box).getcolors(maxcolors=(box[2]-box[0])*(box[3]-box[1]))
                     values=[contrast(r["fg"],color) for count,color in colors]
                     if values:mins.append(min(values));maxs.append(max(values))
                 if not mins:continue
                 r.update(min_ratio=round(min(mins),3),max_ratio=round(max(maxs),3),
-                         scroll_y=page.evaluate("scrollY"),below_screening_threshold=min(mins)<r["expected"])
+                         scroll_y=actual_y,below_screening_threshold=min(mins)<r["expected"])
                 key=r["selector"]
                 if key not in seen or r["min_ratio"]<seen[key]["min_ratio"]:seen[key]=r
     finally:
