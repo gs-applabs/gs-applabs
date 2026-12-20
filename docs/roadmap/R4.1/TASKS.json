@@ -786,6 +786,48 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/f61297cbf4694c60cc4c747247ad3dd807a2c6fb"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53A",
+          "repo": "Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "head": "d37fcd351b4636f055655d9d5091f0b77f790141",
+          "ids": [
+            "UI-PRODUCER"
+          ],
+          "scope": "Exact new GearWin pin. Prior 52F WPF producer, ENFIA, Kombos, PGK and HELLENIKA succeeded, GearWin 2898/2900; composition/unified distribution failed. Retain all admission rules.",
+          "remaining": "Full WPF and distribution gates.",
+          "ciAtReadback": [
+            {
+              "id": 50581760934,
+              "name": "Signature DirectComposition smoke",
+              "status": "queued",
+              "conclusion": null
+            },
+            {
+              "id": 50581761001,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50581760957,
+              "name": "Public WPF 0.7.0 NET 11 candidate certification",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50581760969,
+              "name": "Cinematic R134 verification and QA bootstrap",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/d37fcd351b4636f055655d9d5091f0b77f790141"
         }
       ]
     },
@@ -831,6 +873,24 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/GearWin/commit/78e10a21137d52572243d683e5c8e0c9fd840489"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53A",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "32efa15f1931f5426e366d7055419762dc9a21a1",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-UI-ADOPTION"
+          ],
+          "scope": "Three remaining native diagnostic labels and accessible names localized in all 14 languages; verify five existing expanded visual evidence labels and format arguments. Prior full current GearWin 2898/2900; localization failures addressed without filtering test suite.",
+          "remaining": "Exact new full GearWin tests through UI producer; independent visual/physical acceptance.",
+          "ciAtReadback": [],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/32efa15f1931f5426e366d7055419762dc9a21a1"
         }
       ]
     },
@@ -3348,7 +3408,52 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53C",
+          "repo": "OpsisMediaSuite",
+          "branch": "feat/tray-menu-minimize",
+          "head": "3acad1a149a407f320079f768377eeebc29e46cc",
+          "ids": [
+            "OpsisMediaSuite-M01",
+            "OpsisMediaSuite-ACCEPT"
+          ],
+          "scope": "Extend existing open PR56 head (not merged master) with explicit /REPAIR=1 exact machine registration/version/location gate before legacy autostart migration. Four installer languages, ready memo, negative version-changing repair fixture and damaged ASAR/repeat repair lifecycle. Preserve already implemented PR56 media functions and published 3.0.0 bytes.",
+          "remaining": "Actual installer lifecycle, candidate build and security tests; physical audio/display, advanced media feature residuals and full rollback not closed.",
+          "ciAtReadback": [
+            {
+              "id": 50581934904,
+              "name": "R16.9 dependency security resolution (test only)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50581934943,
+              "name": "CI",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50581934921,
+              "name": "Installer lifecycle CI (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50581935085,
+              "name": "Packaged native candidate (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/3acad1a149a407f320079f768377eeebc29e46cc"
+        }
+      ]
     },
     {
       "id": "OpsisMediaSuite-M02",
@@ -3451,6 +3556,49 @@
           "productionReleaseAction": false,
           "scope": "Unsigned; physical audio, mixed DPI/multiple screens and Win10 not certified; PR56 feature audit 515 individual control evidence cells empty. Use current master and review PR56 before adding features; old visual branch already merged.",
           "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/releases/tag/v3.0.0"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53C",
+          "repo": "OpsisMediaSuite",
+          "branch": "feat/tray-menu-minimize",
+          "head": "3acad1a149a407f320079f768377eeebc29e46cc",
+          "ids": [
+            "OpsisMediaSuite-M01",
+            "OpsisMediaSuite-ACCEPT"
+          ],
+          "scope": "Extend existing open PR56 head (not merged master) with explicit /REPAIR=1 exact machine registration/version/location gate before legacy autostart migration. Four installer languages, ready memo, negative version-changing repair fixture and damaged ASAR/repeat repair lifecycle. Preserve already implemented PR56 media functions and published 3.0.0 bytes.",
+          "remaining": "Actual installer lifecycle, candidate build and security tests; physical audio/display, advanced media feature residuals and full rollback not closed.",
+          "ciAtReadback": [
+            {
+              "id": 50581934904,
+              "name": "R16.9 dependency security resolution (test only)",
+              "status": "completed",
+              "conclusion": "success"
+            },
+            {
+              "id": 50581934943,
+              "name": "CI",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50581934921,
+              "name": "Installer lifecycle CI (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50581935085,
+              "name": "Packaged native candidate (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/3acad1a149a407f320079f768377eeebc29e46cc"
         }
       ]
     },
@@ -4065,6 +4213,24 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/GearWin/commit/78e10a21137d52572243d683e5c8e0c9fd840489"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53A",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "32efa15f1931f5426e366d7055419762dc9a21a1",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-UI-ADOPTION"
+          ],
+          "scope": "Three remaining native diagnostic labels and accessible names localized in all 14 languages; verify five existing expanded visual evidence labels and format arguments. Prior full current GearWin 2898/2900; localization failures addressed without filtering test suite.",
+          "remaining": "Exact new full GearWin tests through UI producer; independent visual/physical acceptance.",
+          "ciAtReadback": [],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/32efa15f1931f5426e366d7055419762dc9a21a1"
         }
       ]
     },
@@ -4429,6 +4595,31 @@
           "productionReleaseAction": false,
           "scope": "Legal accuracy, signature, mixed DPI/high contrast and power loss not certified; correction of Greek decimal input requires users to review previously saved values. Prior closure branch is ancestor 3 commits behind.",
           "evidence": "https://github.com/gs-applabs/EnfiaPro/releases/tag/v3.2.0"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53B",
+          "repo": "EnfiaPro",
+          "branch": "r41/current-release-repair",
+          "head": "7a07f6d52eea9f2d705496aeecf206ff258397a4",
+          "ids": [
+            "EnfiaPro-E05",
+            "EnfiaPro-E06"
+          ],
+          "scope": "New candidate from released 3.2.0 main, explicit /REPAIR=1 exact registered version/location/scope gate before runtime preparation and backup; same-version ready memo; recognize repair even if app executable missing. Extend disposable lifecycle with damaged DLL repair, repeated repair, wrong path/version refusals and original profile/payload checks. Normal upgrade/downgrade retained; published 3.2.0 and legal rules untouched.",
+          "remaining": "Exact installer compilation and lifecycle results, reparse/power loss/new-file rollback coverage, legal and physical acceptance.",
+          "ciAtReadback": [
+            {
+              "id": 50581859065,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/7a07f6d52eea9f2d705496aeecf206ff258397a4"
         }
       ]
     },
@@ -7722,6 +7913,31 @@
           "scope": "AI active install uses shared update lease, rejects stale reviewed rules, atomic backup and install; rollback test accepts IOException/UnauthorizedAccessException while asserting preserved original files.",
           "certificationCreditAdded": 0,
           "productionRelease": false
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53B",
+          "repo": "EnfiaPro",
+          "branch": "r41/current-release-repair",
+          "head": "7a07f6d52eea9f2d705496aeecf206ff258397a4",
+          "ids": [
+            "EnfiaPro-E05",
+            "EnfiaPro-E06"
+          ],
+          "scope": "New candidate from released 3.2.0 main, explicit /REPAIR=1 exact registered version/location/scope gate before runtime preparation and backup; same-version ready memo; recognize repair even if app executable missing. Extend disposable lifecycle with damaged DLL repair, repeated repair, wrong path/version refusals and original profile/payload checks. Normal upgrade/downgrade retained; published 3.2.0 and legal rules untouched.",
+          "remaining": "Exact installer compilation and lifecycle results, reparse/power loss/new-file rollback coverage, legal and physical acceptance.",
+          "ciAtReadback": [
+            {
+              "id": 50581859065,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/7a07f6d52eea9f2d705496aeecf206ff258397a4"
         }
       ]
     },
@@ -22057,5 +22273,156 @@
         }
       ]
     }
+  },
+  "ultra53": {
+    "date": "2026-12-20",
+    "entries": [
+      {
+        "pass": "ULTRA-53A",
+        "repo": "GearWin",
+        "branch": "chatgpt/r41-current-source-closure",
+        "head": "32efa15f1931f5426e366d7055419762dc9a21a1",
+        "ids": [
+          "GearWin-W03",
+          "GearWin-UI-ADOPTION"
+        ],
+        "scope": "Three remaining native diagnostic labels and accessible names localized in all 14 languages; verify five existing expanded visual evidence labels and format arguments. Prior full current GearWin 2898/2900; localization failures addressed without filtering test suite.",
+        "remaining": "Exact new full GearWin tests through UI producer; independent visual/physical acceptance.",
+        "ciAtReadback": [],
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/GearWin/commit/32efa15f1931f5426e366d7055419762dc9a21a1"
+      },
+      {
+        "pass": "ULTRA-53A",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "d37fcd351b4636f055655d9d5091f0b77f790141",
+        "ids": [
+          "UI-PRODUCER"
+        ],
+        "scope": "Exact new GearWin pin. Prior 52F WPF producer, ENFIA, Kombos, PGK and HELLENIKA succeeded, GearWin 2898/2900; composition/unified distribution failed. Retain all admission rules.",
+        "remaining": "Full WPF and distribution gates.",
+        "ciAtReadback": [
+          {
+            "id": 50581760934,
+            "name": "Signature DirectComposition smoke",
+            "status": "queued",
+            "conclusion": null
+          },
+          {
+            "id": 50581761001,
+            "name": "ci",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50581760957,
+            "name": "Public WPF 0.7.0 NET 11 candidate certification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50581760969,
+            "name": "Cinematic R134 verification and QA bootstrap",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/d37fcd351b4636f055655d9d5091f0b77f790141"
+      },
+      {
+        "pass": "ULTRA-53B",
+        "repo": "EnfiaPro",
+        "branch": "r41/current-release-repair",
+        "head": "7a07f6d52eea9f2d705496aeecf206ff258397a4",
+        "ids": [
+          "EnfiaPro-E05",
+          "EnfiaPro-E06"
+        ],
+        "scope": "New candidate from released 3.2.0 main, explicit /REPAIR=1 exact registered version/location/scope gate before runtime preparation and backup; same-version ready memo; recognize repair even if app executable missing. Extend disposable lifecycle with damaged DLL repair, repeated repair, wrong path/version refusals and original profile/payload checks. Normal upgrade/downgrade retained; published 3.2.0 and legal rules untouched.",
+        "remaining": "Exact installer compilation and lifecycle results, reparse/power loss/new-file rollback coverage, legal and physical acceptance.",
+        "ciAtReadback": [
+          {
+            "id": 50581859065,
+            "name": "ci",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/7a07f6d52eea9f2d705496aeecf206ff258397a4"
+      },
+      {
+        "pass": "ULTRA-53C",
+        "repo": "OpsisMediaSuite",
+        "branch": "feat/tray-menu-minimize",
+        "head": "3acad1a149a407f320079f768377eeebc29e46cc",
+        "ids": [
+          "OpsisMediaSuite-M01",
+          "OpsisMediaSuite-ACCEPT"
+        ],
+        "scope": "Extend existing open PR56 head (not merged master) with explicit /REPAIR=1 exact machine registration/version/location gate before legacy autostart migration. Four installer languages, ready memo, negative version-changing repair fixture and damaged ASAR/repeat repair lifecycle. Preserve already implemented PR56 media functions and published 3.0.0 bytes.",
+        "remaining": "Actual installer lifecycle, candidate build and security tests; physical audio/display, advanced media feature residuals and full rollback not closed.",
+        "ciAtReadback": [
+          {
+            "id": 50581934904,
+            "name": "R16.9 dependency security resolution (test only)",
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50581934943,
+            "name": "CI",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50581934921,
+            "name": "Installer lifecycle CI (test only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50581935085,
+            "name": "Packaged native candidate (test only)",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/3acad1a149a407f320079f768377eeebc29e46cc"
+      }
+    ],
+    "priorEvidence": {
+      "opsis52I": {
+        "head": "ae7797b7c60264ed3f76d711a7ca0d54e0efc4f1",
+        "runs": [
+          50580941175,
+          50580941150,
+          50580941153,
+          50580941137
+        ],
+        "result": "4/4 success"
+      },
+      "wpf52F": {
+        "run": 50580613795,
+        "gearwinPassed": 2898,
+        "gearwinTotal": 2900,
+        "otherJobs": "5/5 success",
+        "distributionRun": 50580613815,
+        "distributionResult": "failure"
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
