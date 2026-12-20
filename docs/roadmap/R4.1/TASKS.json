@@ -4426,7 +4426,7 @@
         "GS2-W04.3"
       ],
       "readerRequirements": [],
-      "state": "prior exact candidate installer and recovery passed; new build-path fix requires recertification",
+      "state": "corrected exact installer/recovery/security/snapshot workflows PASS; native full acceptance pending",
       "codeComplete": null,
       "acceptanceComplete": null,
       "sourceProgressEvidence": [
@@ -4593,6 +4593,57 @@
           },
           "state": "exact corrected candidate CI in progress; prior repair, recovery and visual scope passed",
           "remaining": "Current exact build/security/full native/physical acceptance; Windows 2022 populated UWP and endurance still open",
+          "certificationCreditAdded": 0
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-60",
+          "head": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+          "scope": "Exact corrected security and installer gate success",
+          "evidence": {
+            "head": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+            "installer": {
+              "run": 50605682709,
+              "passedJobs": 8,
+              "totalJobs": 8,
+              "desktop": 2905,
+              "migration": 117,
+              "offline": 38,
+              "icons": 1,
+              "fixtureRepairJob": 156152344614,
+              "artifact": 17358270802
+            },
+            "recovery": {
+              "run": 50605682533,
+              "passedJobs": 4,
+              "totalJobs": 4
+            },
+            "snapshots": {
+              "run": 50605682536,
+              "state": "success"
+            },
+            "security": {
+              "run": 50605682544,
+              "job": 156150344251,
+              "state": "success",
+              "checks": [
+                "exact candidate build and SHA-256",
+                "Defender two assets, no reported threats",
+                "portable trace scan clean",
+                "gitleaks",
+                "standard-user protected journal ACL",
+                "NuGet vulnerability scan"
+              ]
+            },
+            "certification": {
+              "run": 50605682539,
+              "state": "pending",
+              "previousRun": 50596408914,
+              "note": "Prior run has two endurance jobs running and Windows 2022 native populated UWP failure. No weakening or skipping of gate."
+            },
+            "status": "4/5 exact workflows passed; full final acceptance pending"
+          },
+          "remaining": "Final native certification, current UI matrix, hardware, visual approval",
           "certificationCreditAdded": 0
         }
       ]
@@ -23791,6 +23842,124 @@
       "total": 4,
       "consumerGearWinPin": "1b108b442a7c8a8c117bf060c427438a675eaf93",
       "scope": "Prior exact pins, not newest GearWin source; no binary promotion."
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
+  },
+  "ultra60": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-60",
+    "scope": "GearWin exact corrected build/security/repair verification; Media Suite lifecycle retry completed; Chronikologio native calendar and legacy uninstaller remediation with shared task ownership. No release or OPSIS Spectrum product edits.",
+    "gearwin": {
+      "head": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+      "installer": {
+        "run": 50605682709,
+        "passedJobs": 8,
+        "totalJobs": 8,
+        "desktop": 2905,
+        "migration": 117,
+        "offline": 38,
+        "icons": 1,
+        "fixtureRepairJob": 156152344614,
+        "artifact": 17358270802
+      },
+      "recovery": {
+        "run": 50605682533,
+        "passedJobs": 4,
+        "totalJobs": 4
+      },
+      "snapshots": {
+        "run": 50605682536,
+        "state": "success"
+      },
+      "security": {
+        "run": 50605682544,
+        "job": 156150344251,
+        "state": "success",
+        "checks": [
+          "exact candidate build and SHA-256",
+          "Defender two assets, no reported threats",
+          "portable trace scan clean",
+          "gitleaks",
+          "standard-user protected journal ACL",
+          "NuGet vulnerability scan"
+        ]
+      },
+      "certification": {
+        "run": 50605682539,
+        "state": "pending",
+        "previousRun": 50596408914,
+        "note": "Prior run has two endurance jobs running and Windows 2022 native populated UWP failure. No weakening or skipping of gate."
+      },
+      "status": "4/5 exact workflows passed; full final acceptance pending"
+    },
+    "media": {
+      "head": "8162499f3db5174fc4491a8e9ae13b70945194d9",
+      "core": {
+        "run": 50596477528,
+        "passed": 636,
+        "total": 636
+      },
+      "runs": [
+        50596477533,
+        50596477534,
+        50596477528,
+        50596477538,
+        50596477557
+      ],
+      "passed": 5,
+      "total": 5,
+      "lifecycle": {
+        "run": 50596477557,
+        "job": 156147918751,
+        "state": "success",
+        "scope": "Installed 3.0.0 synthetic-base upgrade and rollback, same-version repair/repeat, private fixture retention, uninstall/reinstall, real installed playback/flyout and shutdown; no physical audio device certification."
+      },
+      "publishedSecurity": {
+        "job": 156156028085,
+        "scope": "Published 3.0.0 distribution, not candidate binary; 1949 trace-scanned files, six approved exact matches, no unapproved traces.",
+        "state": "success"
+      }
+    },
+    "chron": {
+      "branch": "feat/r4-calendar-nonvisual",
+      "previousHead": "95c06da6e42b3c9a4f4ab380bcad1e57fe0d75e0",
+      "previousFootprint": {
+        "run": 50595582765,
+        "retryJob": 156147928568,
+        "state": "cancelled",
+        "artifact": 17359115203,
+        "observedOrphans": [
+          "unins000",
+          "_unins.tmp",
+          "Chronikologio"
+        ],
+        "rootCause": "Legacy WinForms entry point did not admit installer --remove-installation-reminder-tasks, routing it to blocking invalid-link dialog. CI had already measured clean install, then hung in uninstall."
+      },
+      "commits": [
+        {
+          "head": "12c872be6ce4ce2567dd86e4a4f306f7375150ff",
+          "scope": "App-local native WPF calendar template with palette resources, original date/automation engine, day/selection/today/focus/disabled states and real control smoke.",
+          "failedRun": 50609936742,
+          "failedJob": 156163766043,
+          "failure": "Native year mode failed; month and palette check reached year step."
+        },
+        {
+          "head": "b6c151142e6fc2b941fb0bbe83a8081e29937d2d",
+          "scope": "Shared existing task-scheduler uninstall routine linked into both Windows front ends, legacy silent command before UI initialization, bounded direct installed command regression and uninstall logs. Retain exact task identity/action/principal checks. No change to distribution identity.",
+          "runs": [
+            50610071377,
+            50610071433
+          ]
+        },
+        {
+          "head": "a7132baf93299f811b1517a5428d2e6993b57c10",
+          "scope": "Explicit native DisplayMode triggers for Year/Decade, correct DayTitleTemplate resource key, native all-three-mode checks. Cross-checked Microsoft WPF documented template contract and Fluent reference structure.",
+          "state": "latest exact CI started; not certified"
+        }
+      ],
+      "latestHead": "a7132baf93299f811b1517a5428d2e6993b57c10",
+      "remaining": "Exact latest compile, real WPF smoke and render review, package-footprint clean uninstall and loose-to-packed upgrade; legacy interactive intro argument remains a separate parity concern."
     },
     "certificationCreditAdded": 0,
     "productionRelease": false

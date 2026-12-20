@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "authority": "Owner explicit all-application repair installation requirement",
   "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-  "state": "historical scoped repair receipts retained; GearWin previous exact 7.5 dev lifecycle passed; latest candidate revalidation pending",
+  "state": "exact scoped GearWin corrected and Media Suite merged candidate repair receipts passed; no all-app maintenance certification",
   "requirements": [
     {
       "id": "REPAIR-01",
@@ -62,12 +62,10 @@
       "branch": "chatgpt/r41-current-source-closure",
       "head": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
       "installer": "installer/OptimizerWpf.iss",
-      "status": "prior exact 7.5.0-dev.1 repair lifecycle passed; corrected ModHost candidate rerun pending",
+      "status": "exact corrected candidate repair lifecycle PASS; broader maintenance entry and interruption/physical gates open",
       "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
       "pending": {
-        "source": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
-        "run": 50605682709,
-        "scope": "Same current exact installer lifecycle, trusted maintenance entry and interruption/physical acceptance remain separate."
+        "scope": "Trusted ARP/in-app maintenance source, wrong-version/locked-file interruption and physical acceptance remain separate."
       },
       "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
       "evidence": {
@@ -85,6 +83,14 @@
           "passedJobs": 8,
           "totalJobs": 8,
           "scope": "Actual corruption/missing component repair and repeat; exact restored executable and DLL, unchanged settings/private fixture, intro/poster byte match, missing-registration refusal; six Windows 2022/2025 lifecycle scenarios."
+        },
+        {
+          "source": "4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d",
+          "run": 50605682709,
+          "job": 156152344614,
+          "passedJobs": 8,
+          "totalJobs": 8,
+          "scope": "Exact corrected 7.5.0-dev.1 candidate: 6 lifecycle scenarios, repair, repeat, missing component and exact exe restoration, profile preservation, intro/poster byte verification."
         }
       ]
     },
@@ -100,11 +106,20 @@
     {
       "app": "OPSIS Media Suite",
       "repo": "OpsisMediaSuite",
-      "branch": "master",
-      "head": "0bfd0d8af337fc0d4a7a79e0b99da0939fd07285",
+      "branch": "feat/tray-menu-minimize",
+      "head": "8162499f3db5174fc4491a8e9ae13b70945194d9",
       "installer": "installer/OpsisMediaSuite.iss",
-      "status": "coordinate existing Claude lane",
-      "existing": "existing PrepareToInstall, CurStepChanged, DeinitializeSetup; preserve recovery and media preferences"
+      "status": "exact merged candidate lifecycle, repair/repeat and rollback PASS; broader commercial maintenance gates open",
+      "existing": "existing PrepareToInstall, CurStepChanged, DeinitializeSetup; preserve recovery and media preferences",
+      "evidence": {
+        "source": "8162499f3db5174fc4491a8e9ae13b70945194d9",
+        "run": 50596477557,
+        "job": 156147918751,
+        "scope": "Installed 3.0.0 synthetic-base upgrade and rollback, same-version repair/repeat, private fixture retention, uninstall/reinstall, real installed playback/flyout and shutdown; no physical audio device certification."
+      },
+      "pending": {
+        "scope": "Trusted maintenance entry, physical device/audio and untested interruption scenarios remain separate."
+      }
     },
     {
       "app": "OPSIS News Crawler",

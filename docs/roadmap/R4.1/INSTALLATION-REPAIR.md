@@ -49,3 +49,9 @@ Kombos exact source d5acb8d93338a8b7eb6c284b6eda5df0559990b0, normal CI 50497720
 
 ## 2026-12-20 — ULTRA GIGA 59
 GearWin candidate 37e1a73d2a60a8fb31bd62ff79f87733ad8b956b: 50596408916 all eight jobs successful, including two fresh OS scenarios. Windows 2022 fresh job 156124395511 verified corruption/missing component restoration and repeat, exact settings and private fixture preservation, installed intro and poster bytes, single identity, startup and uninstall, and absent-identity refusal. Prior blocker before installer build is resolved for this exact candidate. New build-hygiene candidate 4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d requires its own lifecycle 50605682709. Trusted maintenance entry, interruption and physical acceptance remain separate. No all-products repair certificate.
+
+
+## 2026-12-20 — ULTRA GIGA 60
+- GearWin corrected candidate 4f3be5f3c27c37ff9c72bb5e2339150d8cf58b4d: exact lifecycle 50605682709 8/8, fresh Windows 2022 job 156152344614 actual repair/repeat, private fixture preservation, missing component/executable restoration and absent refusal. Full security 50605682544 passed, including portable trace scan. No certificate for physical hardware or every maintenance-entry/rollback scenario.
+- Media Suite merged candidate 8162499f3db5174fc4491a8e9ae13b70945194d9: 50596477557 job 156147918751 successful install, synthetic-base upgrade/rollback, exact same-version repair/repeat, profile retention and uninstall/reinstall. All five PR workflows passed. Physical audio and trusted repair entry still separate.
+- Chronikologio legacy package footprint twice cancelled at uninstall; new source `b6c1511` handles existing reminder cleanup command without UI through the same scheduler ownership routine used by WPF. Latest `a7132ba` also includes corrected calendar visuals. Exact installer revalidation pending; no additional repair certification.
