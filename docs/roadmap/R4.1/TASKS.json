@@ -22997,5 +22997,199 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra55": {
+    "date": "2026-12-20",
+    "entries": [
+      {
+        "pass": "ULTRA-55A",
+        "repo": "EnfiaPro",
+        "branch": "r41/current-release-repair",
+        "head": "23dd430258a6f07968179452b77ef2ab10c58368",
+        "ids": [
+          "EnfiaPro-E07"
+        ],
+        "scope": "Preserve all seven E9 Table 2 area categories 10–16 in a single archived property with decimal vector, exact category export, comparison, clipboard projection and read-only historical grid summary. Reject negatives. Project schema 2 only when needed prevents older released applications silently dropping categories. Legacy single-category files remain schema 1. Mixed rows blocked from working-list transfer and FieldTax; no tax rule invented. Actual workbook → archive → workbook roundtrip regression. Existing repair retained.",
+        "remaining": "Mixed-category tax calculation, editing/working-list support, legal review of allocation and physical acceptance remain. Other historical E9 fields were not expanded.",
+        "runs": [
+          {
+            "id": 50589626279,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "results": {
+          "passed": 1022,
+          "total": 1022,
+          "skipped": 0,
+          "installerLifecycle": "success"
+        },
+        "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/23dd430258a6f07968179452b77ef2ab10c58368",
+        "state": "targeted_source_and_exact_ci_pass_remaining_scope_open",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-55B",
+        "repo": "Opsis",
+        "branch": "develop/3.6.0.3800",
+        "head": "8288ff0487cecdf49be4df147b9a60131a5ee475",
+        "scope": "Existing owned-settings recovery journal reads fixed bounded bytes from actual open handle, rejects trailing data, invalid root and nonobject entries. Recheck reparse admission. Extend actual child-process recovery smoke with oversized/invalid JSON and array root; verify prior live bytes and intent preserved.",
+        "remaining": "Exact core/recovery/installer/plugin CI in progress; no change to keyboard or system mutation permissions, no new shell visuals or physical certification.",
+        "runs": [
+          {
+            "id": 50589779071,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589779111,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589779043,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589779076,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "evidence": "https://github.com/gs-applabs/Opsis/commit/8288ff0487cecdf49be4df147b9a60131a5ee475",
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-55C",
+        "repo": "OpsisMediaSuite",
+        "branch": "feat/tray-menu-minimize",
+        "head": "a8d262726495698676bc9668adc1deb7e59ffb8b",
+        "ids": [
+          "OpsisMediaSuite-M02"
+        ],
+        "scope": "Track pending video activation generation across source ticket, decoder and FX activation; Stop/Pause invalidates pending activation, releases ticket/session and replaces element without losing queue. Existing native ownership path kept; add VM execution of actual renderer cancellation helper and integration wiring assertions.",
+        "remaining": "Exact PR56 CI pending; full real UI timing and advanced audio/network playback remain open. No claim that every side effect already started is revocable.",
+        "runs": [
+          {
+            "id": 50589998375,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589998386,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589998376,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589998406,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589998387,
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/a8d262726495698676bc9668adc1deb7e59ffb8b",
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-55D",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "7c83ea879964c9215d09438aff8335c52d41210c",
+        "scope": "Cinematic production input snapshot checks actual opened regular-file identity/size against path and expected bytes, checks final size/mtime, bounded JSON reads, POSIX no-follow/nonblocking where available; existing manifest digest and rights gates remain. Add input admission regression. Selected integrated UI candidate includes the newer 52F snapshot logic; older parallel file differs, no blind overwrite of candidate.",
+        "remaining": "Cinematic Windows/Linux discovery 954 each, 950 passed and 4 skipped per OS; physical GPU/visual approval, production source/model evidence and new unified distribution remain open. No new scene or artwork.",
+        "runs": [
+          {
+            "id": 50589948596,
+            "status": "completed",
+            "conclusion": "success"
+          },
+          {
+            "id": 50589948664,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589948584,
+            "status": "in_progress"
+          },
+          {
+            "id": 50589948583,
+            "status": "queued"
+          }
+        ],
+        "results": {
+          "windows": {
+            "total": 954,
+            "passed": 950,
+            "skipped": 4
+          },
+          "linux": {
+            "total": 954,
+            "passed": 950,
+            "skipped": 4
+          }
+        },
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/7c83ea879964c9215d09438aff8335c52d41210c",
+        "state": "targeted_source_and_exact_ci_pass_remaining_scope_open",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      },
+      {
+        "pass": "ULTRA-55E",
+        "repo": "OpsisNewsCrawler",
+        "branch": "integration/r41-unified",
+        "head": "58254d9fdb361821c1721cb3e690fba0192d1562",
+        "ids": [
+          "OpsisNewsCrawler-ACCEPT"
+        ],
+        "scope": "Align existing disposable from-per-user installer E2E scenario with already implemented secure refusal instead of obsolete automatic migration success. Check refusal reason, legacy running process, executable digest, HKCU registration/startup and configuration preserved, no new HKLM install. Add existing installer-e2e workflow trigger for current integration branch only; no new workflow or release.",
+        "remaining": "Exact installer build, scenario outcomes, real host and Windows tests pending; if legacy release asset unavailable existing skip is not acceptance. Runtime migration guard unchanged.",
+        "runs": [
+          {
+            "id": 50590134424,
+            "status": "queued"
+          },
+          {
+            "id": 50590134392,
+            "status": "queued"
+          }
+        ],
+        "evidence": "https://github.com/gs-applabs/OpsisNewsCrawler/commit/58254d9fdb361821c1721cb3e690fba0192d1562",
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false
+      }
+    ],
+    "priorExactEvidence": {
+      "crawler54": {
+        "head": "74e94a0d147868ebaf2b19ba6dc9787e0d5e48f6",
+        "run": 50585694184,
+        "corePassed": 906,
+        "pluginPassed": 118,
+        "total": 1024,
+        "skipped": 0
+      },
+      "chronikologio54": {
+        "head": "4a91dd13f8a769809b95da4e6afc8751a4413e70",
+        "run": 50585884495,
+        "corePassed": 531,
+        "pluginPassed": 98,
+        "resourceSoakFocusedPassed": 2,
+        "installerRun": 50585884542,
+        "installerE2E": "success",
+        "packageFootprintRun": 50585884473,
+        "packageFootprint": "cancelled",
+        "result": "10/11 PR workflows succeeded, one cancelled"
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
