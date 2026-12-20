@@ -5754,6 +5754,41 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/commit/01cba4324c16cd7c7180486ed5970822ac8e445b"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52I",
+          "branch": "develop/3.6.0.3800",
+          "head": "ae7797b7c60264ed3f76d711a7ca0d54e0efc4f1",
+          "scope": "52H failed the existing append-only gate after correcting its own metadata in place. Preserve both failed record snapshots in docs/merge-r41/P52-WINDHAWK-EVIDENCE-HISTORY.json; retain current register unchanged and append explicit audit note. Gate unchanged; no retroactive success claim.",
+          "ciAtReadback": [
+            {
+              "id": 50580941175,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580941150,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580941153,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580941137,
+              "name": "Design reference evidence",
+              "status": "queued",
+              "conclusion": null
+            }
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -7301,6 +7336,41 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis/commit/01cba4324c16cd7c7180486ed5970822ac8e445b"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-52I",
+          "branch": "develop/3.6.0.3800",
+          "head": "ae7797b7c60264ed3f76d711a7ca0d54e0efc4f1",
+          "scope": "52H failed the existing append-only gate after correcting its own metadata in place. Preserve both failed record snapshots in docs/merge-r41/P52-WINDHAWK-EVIDENCE-HISTORY.json; retain current register unchanged and append explicit audit note. Gate unchanged; no retroactive success claim.",
+          "ciAtReadback": [
+            {
+              "id": 50580941175,
+              "name": "OPSIS 3800 core foundation (development only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580941150,
+              "name": "Opsis RC plugin compatibility",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580941153,
+              "name": "OPSIS 3800 actual installer upgrade acceptance",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50580941137,
+              "name": "Design reference evidence",
+              "status": "queued",
+              "conclusion": null
+            }
+          ],
+          "certificationCreditAdded": 0,
+          "productionRelease": false
         }
       ]
     },
@@ -21910,6 +21980,82 @@
       }
     },
     "certificationCreditAdded": 0,
-    "productionRelease": false
+    "productionRelease": false,
+    "audit52I": {
+      "date": "2026-12-20",
+      "pass": "ULTRA-52I",
+      "branch": "develop/3.6.0.3800",
+      "head": "ae7797b7c60264ed3f76d711a7ca0d54e0efc4f1",
+      "scope": "52H failed the existing append-only gate after correcting its own metadata in place. Preserve both failed record snapshots in docs/merge-r41/P52-WINDHAWK-EVIDENCE-HISTORY.json; retain current register unchanged and append explicit audit note. Gate unchanged; no retroactive success claim.",
+      "ciAtReadback": [
+        {
+          "id": 50580941175,
+          "name": "OPSIS 3800 core foundation (development only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50580941150,
+          "name": "Opsis RC plugin compatibility",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50580941153,
+          "name": "OPSIS 3800 actual installer upgrade acceptance",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50580941137,
+          "name": "Design reference evidence",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "certificationCreditAdded": 0,
+      "productionRelease": false
+    },
+    "wpf52EReadback": {
+      "run": 50580519317,
+      "jobs": [
+        {
+          "id": 156072427396,
+          "name": "wpf",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156072958891,
+          "name": "WPF 0.7.0 integration - Kombos-development",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156072958894,
+          "name": "WPF 0.7.0 integration - PGK-public-development",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156072958918,
+          "name": "WPF 0.7.0 integration - GearWin-7.5-visual",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 156072958931,
+          "name": "WPF 0.7.0 integration - ENFIA-Pro-current",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 156072958969,
+          "name": "WPF 0.7.0 integration - HELLENIKA-development",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
   }
 }
