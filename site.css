@@ -58,3 +58,7 @@
 
 /* Reserve the scrollbar gutter and keep the pre-rendered explorer geometry stable. */
 html{scrollbar-gutter:stable}.explorer #feature-result-count{min-height:1.6em}.explorer-result{min-width:0}
+
+/* Keyboard focus for all native form controls, including the interactive labs. */
+select:focus-visible,textarea:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid var(--primary);outline-offset:3px}
+@media(forced-colors:active){a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex="0"]:focus-visible{outline:3px solid Highlight!important;outline-offset:3px}}
