@@ -24397,5 +24397,56 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra67Sdio": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-67A",
+    "gearwin": {
+      "branch": "chatgpt/r41-current-source-closure",
+      "head": "3b94a0336856ef3a2a9749a2e474cc0baa569b13",
+      "scope": "Permanent SDIO provider card, explicit download/review/integrate, install discovery, persistent busy/status/report, coordinator admission, protected unique scripts/reports, no unattended elevated SDIO launch or fake update counts, explicit integration confirmation and mandatory restore/driver export, no timeout kill of active integration. Script-level regression tests; actual SDIO driver compatibility and execution remain unverified.",
+      "runs": [
+        {
+          "name": "recovery-vm",
+          "id": 50654931163,
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "name": "Product snapshots",
+          "id": 50654931080,
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "name": "security-scan",
+          "id": 50654931074,
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "name": "certification",
+          "id": 50654931585,
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "name": "installer-e2e",
+          "id": 50654931110,
+          "status": "pending",
+          "conclusion": null
+        }
+      ],
+      "prior": {
+        "head": "47afe213a4772c0ac201ee1dff1ed3d732e8fb70",
+        "snapshots": 50652831460,
+        "recovery": 50652831506,
+        "security": 50652831578,
+        "passed": 3,
+        "remaining": "installer/full certification"
+      }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }
