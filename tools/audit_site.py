@@ -32,3 +32,13 @@ with sync_playwright() as p:
     browser.close()
 (out/"accessibility-performance-baseline.json").write_text(json.dumps(report,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
 print("REPORT:",len(report),"cases; zero-violation cases:",sum(not r["violations"] for r in report),"; rule findings:",sum(len(r["violations"]) for r in report),"; automated findings require manual review; local lab timings are not Lighthouse or field Core Web Vitals.")
+
+# Preserve unresolved findings as an explicit review queue, not automatic failures or passes.
+from collections import Counter
+queue=[]
+for case in report:
+    for rule in case["incomplete"]:
+        queue.append({"route":case["route"],"width":case["width"],"theme":case["theme"],"rule":rule["id"],"nodes":len(rule["nodes"]),"targets":[n["target"] for n in rule["nodes"]]})
+counts=Counter(r["rule"] for r in queue)
+(out/"manual-accessibility-review.json").write_text(json.dumps({"status":"manual-review-required" if queue else "no-axe-incomplete-records","case_rule_records":len(queue),"by_rule":dict(counts),"records":queue,"limitations":["Axe incomplete is not an automatic violation or a manual pass.","Review contrast against actual composed backgrounds, keyboard and screen-reader behavior, and video alternatives separately."]},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+print("MANUAL_REVIEW",dict(counts),flush=True)
