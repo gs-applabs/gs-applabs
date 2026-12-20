@@ -20,6 +20,7 @@ with sync_playwright() as p:
         assert page.request.get(base+"robots.txt").ok
         assert page.locator('meta[http-equiv="Content-Security-Policy"]').count()==1
         assert page.locator(".home-feature").count()==9
+        assert page.locator(".hero-art[role=group]").count()==1
         assert page.locator(".home-feature-media img[src^=\'assets/home-captures/\']").count()==7
         assert page.locator(".spot-link img").evaluate("(img)=>img.src")==base+"assets/home-captures/opsis-wallpapers.webp"
         import json
@@ -160,6 +161,7 @@ with sync_playwright() as p:
             assert page.locator("[data-product-tour]").evaluate("(el) => el.classList.contains(\'reading-mode\')")
             page.locator("#gs-tour-tools button").click()
             assert page.locator(".feature-share").count()==count
+            assert page.locator(".feature-index-grid[role=navigation][aria-label]").count()==1
             if page.locator(".theme-comparison").count():
                 paired=page.locator(".theme-comparison").first
                 assert paired.locator("summary").is_visible()
