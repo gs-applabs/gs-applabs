@@ -63,3 +63,7 @@ GearWin latest diagnostic-only candidate ed7f2cc56e1185444f85f9d6ed105e5a834ac2f
 
 ## 2026-12-20 — ULTRA GIGA 62
 GearWin diagnostic candidate ed7f2cc56e1185444f85f9d6ed105e5a834ac2f1 installer 50630725509 completed all eight jobs. New SMART worker candidate c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f must independently pass exact installer lifecycle 50645451301; no transfer of evidence to new source, no all-app certification.
+
+
+## 2026-12-20 — ULTRA GIGA 63
+GearWin ULTRA62 installer 50645451301 failed before E2E because test output GearWin.dll remained locked by GearWin PID 3208. Corrected startup candidate 25d3e5f7ff61132c6dba2a40882e47799caa99a4 must pass exact installer lifecycle 50646150398. No transfer of prior installer evidence to a new source hash.

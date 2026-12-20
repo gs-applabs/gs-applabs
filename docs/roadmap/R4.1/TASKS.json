@@ -24166,5 +24166,62 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra63": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-63",
+    "gearwin": {
+      "prior": {
+        "head": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
+        "installer": {
+          "run": 50645451301,
+          "job": 156274906943,
+          "result": "failure",
+          "error": "MSB3027/MSB3021 GearWin.exe child PID 3208 held test output GearWin.dll; test-host marker inherited by child, startup returned before worker dispatch; inferred from exact source and build logs"
+        },
+        "security": {
+          "run": 50645451233,
+          "result": "success"
+        },
+        "snapshots": {
+          "run": 50645451194,
+          "result": "success"
+        },
+        "recovery": {
+          "run": 50645451272,
+          "windows2022": {
+            "job": 156274906450,
+            "result": "success",
+            "tests": 2918,
+            "migrationTests": 117,
+            "baselineDelta": 1,
+            "temperatureDelta": 1,
+            "smartDelta": 581,
+            "isolatedSmartDelta": 3,
+            "isolatedStart": 217,
+            "isolatedEnd": 220,
+            "afterFinalizers": 220
+          },
+          "windows2025": "in progress at readback",
+          "linuxJobsPassed": 2
+        },
+        "native": "pending"
+      },
+      "candidate": {
+        "head": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
+        "scope": "Explicit SMART mode before inherited WPF test-host guard; in-process tests do not spawn real hardware workers; separate CI regression launches exact child with inherited test marker; no production SMART suppression or changed acceptance thresholds.",
+        "runs": {
+          "recovery": 50646150421,
+          "snapshots": 50646150467,
+          "installer": 50646150398,
+          "security": 50646150395,
+          "certification": 50646150371
+        },
+        "state": "queued/pending at readback"
+      },
+      "remaining": "New exact installer and recovery; both Windows diagnostic results, 300-minute normal/tray and populated UWP Windows 2022; physical hardware SMART known states."
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }

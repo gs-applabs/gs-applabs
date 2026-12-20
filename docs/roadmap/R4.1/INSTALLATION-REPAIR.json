@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "authority": "Owner explicit all-application repair installation requirement",
   "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-  "state": "Previous exact GearWin installer workflow verified; new isolated SMART worker candidate pending; no all-app repair certification",
+  "state": "GearWin worker test-host lock fixed in source, exact new installer pending; no all-app repair certification",
   "requirements": [
     {
       "id": "REPAIR-01",
@@ -60,14 +60,14 @@
       "app": "GearWin",
       "repo": "GearWin",
       "branch": "chatgpt/r41-current-source-closure",
-      "head": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
+      "head": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
       "installer": "installer/OptimizerWpf.iss",
-      "status": "Prior exact diagnostic candidate installer workflow PASS; isolated SMART worker candidate installer run pending",
+      "status": "Corrected worker startup/test-host isolation; exact new installer pending",
       "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
       "pending": {
-        "source": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
-        "run": 50645451301,
-        "scope": "Exact installer lifecycle recheck for SMART worker source, other trusted maintenance entry/interruption/physical gates remain separate."
+        "source": "25d3e5f7ff61132c6dba2a40882e47799caa99a4",
+        "run": 50646150398,
+        "scope": "New exact installer lifecycle including repair; trusted maintenance entry/interruption/physical gates remain separate."
       },
       "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
       "evidence": {
@@ -100,6 +100,13 @@
           "passedJobs": 8,
           "totalJobs": 8,
           "scope": "Exact diagnostic candidate installer workflow completed all eight jobs; separate from current SMART worker candidate."
+        },
+        {
+          "source": "c8fca81c2a873ad39a46b3e429d8e1bdb7f7765f",
+          "run": 50645451301,
+          "job": 156274906943,
+          "scope": "Installer build failed because test output GearWin.dll was locked by a child GearWin process (MSB3027/MSB3021); no E2E scenario executed.",
+          "result": "failure"
         }
       ]
     },
