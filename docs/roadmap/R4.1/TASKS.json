@@ -828,6 +828,48 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/d37fcd351b4636f055655d9d5091f0b77f790141"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53E",
+          "repo": "Opsis.UI-public",
+          "branch": "candidate/ui-0.7.0",
+          "head": "ccbd1b0f6ade329b6a123c1d8d4e1404cfc2c97f",
+          "ids": [
+            "UI-PRODUCER"
+          ],
+          "scope": "Update exact GearWin consumer pin to 53E. Previous 53A other 5 WPF jobs succeeded, GearWin 2899/2900. Keep existing admission rules and full test project.",
+          "remaining": "Exact WPF distribution and integration results.",
+          "ciAtReadback": [
+            {
+              "id": 50582463617,
+              "name": "Public WPF 0.7.0 NET 11 candidate certification",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582463611,
+              "name": "Cinematic R134 verification and QA bootstrap",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582463618,
+              "name": "Signature DirectComposition smoke",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582463642,
+              "name": "ci",
+              "status": "in_progress",
+              "conclusion": null
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/ccbd1b0f6ade329b6a123c1d8d4e1404cfc2c97f"
         }
       ]
     },
@@ -891,6 +933,24 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/GearWin/commit/32efa15f1931f5426e366d7055419762dc9a21a1"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53E",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "b57aa43eef14b198e8a7b36b7c1136306e29aeb4",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-UI-ADOPTION"
+          ],
+          "scope": "Localize disk telemetry automation labels for usage and temperature in all 14 catalogs, preserve units and add regression. Previous 53A full GearWin suite 2899/2900; one remaining localization assertion reproduced. No full suite filters.",
+          "remaining": "Exact new full test matrix, physical display/screen reader.",
+          "ciAtReadback": [],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/b57aa43eef14b198e8a7b36b7c1136306e29aeb4"
         }
       ]
     },
@@ -3471,7 +3531,58 @@
       "readerRequirements": [],
       "state": "reconcile-current-source",
       "codeComplete": null,
-      "acceptanceComplete": null
+      "acceptanceComplete": null,
+      "sourceProgressEvidence": [
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53F",
+          "repo": "OpsisMediaSuite",
+          "branch": "feat/tray-menu-minimize",
+          "head": "362a9e18cc474e58f94a7c5c6763da08b8e5324e",
+          "ids": [
+            "OpsisMediaSuite-M02",
+            "OpsisMediaSuite-ACCEPT"
+          ],
+          "scope": "Bind async video snapshots/clipboard/save-result status and metadata queries to generation, occurrence ID, source, native owner and exact video element. Superseded metadata requests cannot open a new dialog for an unrelated selection; explicit already-started save/clipboard side effects cannot be revoked. Add regression for duplicate source and changed owner/element. Preserve PR56 and 53C repair.",
+          "remaining": "Exact current CI, actual installer lifecycle and physical/native interaction. Advanced audio/network playback features remain open.",
+          "ciAtReadback": [
+            {
+              "id": 50582520398,
+              "name": "Packaged native candidate (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520521,
+              "name": "K-Lite Mega isolated codec CI",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520322,
+              "name": "CI",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520346,
+              "name": "Installer lifecycle CI (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520381,
+              "name": "R16.9 dependency security resolution (test only)",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/362a9e18cc474e58f94a7c5c6763da08b8e5324e"
+        }
+      ]
     },
     {
       "id": "OpsisMediaSuite-M03",
@@ -3599,6 +3710,55 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/3acad1a149a407f320079f768377eeebc29e46cc"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53F",
+          "repo": "OpsisMediaSuite",
+          "branch": "feat/tray-menu-minimize",
+          "head": "362a9e18cc474e58f94a7c5c6763da08b8e5324e",
+          "ids": [
+            "OpsisMediaSuite-M02",
+            "OpsisMediaSuite-ACCEPT"
+          ],
+          "scope": "Bind async video snapshots/clipboard/save-result status and metadata queries to generation, occurrence ID, source, native owner and exact video element. Superseded metadata requests cannot open a new dialog for an unrelated selection; explicit already-started save/clipboard side effects cannot be revoked. Add regression for duplicate source and changed owner/element. Preserve PR56 and 53C repair.",
+          "remaining": "Exact current CI, actual installer lifecycle and physical/native interaction. Advanced audio/network playback features remain open.",
+          "ciAtReadback": [
+            {
+              "id": 50582520398,
+              "name": "Packaged native candidate (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520521,
+              "name": "K-Lite Mega isolated codec CI",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520322,
+              "name": "CI",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520346,
+              "name": "Installer lifecycle CI (test only)",
+              "status": "in_progress",
+              "conclusion": null
+            },
+            {
+              "id": 50582520381,
+              "name": "R16.9 dependency security resolution (test only)",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/362a9e18cc474e58f94a7c5c6763da08b8e5324e"
         }
       ]
     },
@@ -4231,6 +4391,24 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/GearWin/commit/32efa15f1931f5426e366d7055419762dc9a21a1"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53E",
+          "repo": "GearWin",
+          "branch": "chatgpt/r41-current-source-closure",
+          "head": "b57aa43eef14b198e8a7b36b7c1136306e29aeb4",
+          "ids": [
+            "GearWin-W03",
+            "GearWin-UI-ADOPTION"
+          ],
+          "scope": "Localize disk telemetry automation labels for usage and temperature in all 14 catalogs, preserve units and add regression. Previous 53A full GearWin suite 2899/2900; one remaining localization assertion reproduced. No full suite filters.",
+          "remaining": "Exact new full test matrix, physical display/screen reader.",
+          "ciAtReadback": [],
+          "state": "targeted_source_changes_pending_acceptance",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/GearWin/commit/b57aa43eef14b198e8a7b36b7c1136306e29aeb4"
         }
       ]
     },
@@ -7938,6 +8116,38 @@
           "certificationCreditAdded": 0,
           "productionRelease": false,
           "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/7a07f6d52eea9f2d705496aeecf206ff258397a4"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53D",
+          "repo": "EnfiaPro",
+          "branch": "r41/current-release-repair",
+          "head": "12425c39159f6c18999c5538ea272585ffe4194a",
+          "ids": [
+            "EnfiaPro-E07",
+            "EnfiaPro-E06"
+          ],
+          "scope": "Reject lossy E9 field import when multiple positive area categories or negative area would be silently discarded by current single-category model. Four real workbook regression cases, no tax rule changes. 53B explicit repair retained; 53D exact full CI 1022/1022 tests and installer lifecycle step passed, including damaged DLL repair/repeat and refusal paths.",
+          "remaining": "Lossless multi-category property model still needed; unsupported imports explicitly refused, not legally invalidated. Historical forms, legal review and physical/power-loss acceptance remain.",
+          "results": {
+            "tests": 1022,
+            "passed": 1022,
+            "skipped": 0,
+            "run": 50582339434,
+            "installerLifecycle": "success"
+          },
+          "ciAtReadback": [
+            {
+              "id": 50582339434,
+              "name": "ci",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "state": "targeted_source_and_exact_ci_pass_remaining_scope_open",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/12425c39159f6c18999c5538ea272585ffe4194a"
         }
       ]
     },
@@ -8050,6 +8260,38 @@
           "productionReleaseAction": false,
           "scope": "Legal accuracy, signature, mixed DPI/high contrast and power loss not certified; correction of Greek decimal input requires users to review previously saved values. Prior closure branch is ancestor 3 commits behind.",
           "evidence": "https://github.com/gs-applabs/EnfiaPro/releases/tag/v3.2.0"
+        },
+        {
+          "date": "2026-12-20",
+          "pass": "ULTRA-53D",
+          "repo": "EnfiaPro",
+          "branch": "r41/current-release-repair",
+          "head": "12425c39159f6c18999c5538ea272585ffe4194a",
+          "ids": [
+            "EnfiaPro-E07",
+            "EnfiaPro-E06"
+          ],
+          "scope": "Reject lossy E9 field import when multiple positive area categories or negative area would be silently discarded by current single-category model. Four real workbook regression cases, no tax rule changes. 53B explicit repair retained; 53D exact full CI 1022/1022 tests and installer lifecycle step passed, including damaged DLL repair/repeat and refusal paths.",
+          "remaining": "Lossless multi-category property model still needed; unsupported imports explicitly refused, not legally invalidated. Historical forms, legal review and physical/power-loss acceptance remain.",
+          "results": {
+            "tests": 1022,
+            "passed": 1022,
+            "skipped": 0,
+            "run": 50582339434,
+            "installerLifecycle": "success"
+          },
+          "ciAtReadback": [
+            {
+              "id": 50582339434,
+              "name": "ci",
+              "status": "completed",
+              "conclusion": "success"
+            }
+          ],
+          "state": "targeted_source_and_exact_ci_pass_remaining_scope_open",
+          "certificationCreditAdded": 0,
+          "productionRelease": false,
+          "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/12425c39159f6c18999c5538ea272585ffe4194a"
         }
       ]
     },
@@ -22421,6 +22663,190 @@
         "distributionRun": 50580613815,
         "distributionResult": "failure"
       }
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
+  },
+  "ultra53Followup": {
+    "date": "2026-12-20",
+    "entries": [
+      {
+        "pass": "ULTRA-53D",
+        "repo": "EnfiaPro",
+        "branch": "r41/current-release-repair",
+        "head": "12425c39159f6c18999c5538ea272585ffe4194a",
+        "ids": [
+          "EnfiaPro-E07",
+          "EnfiaPro-E06"
+        ],
+        "scope": "Reject lossy E9 field import when multiple positive area categories or negative area would be silently discarded by current single-category model. Four real workbook regression cases, no tax rule changes. 53B explicit repair retained; 53D exact full CI 1022/1022 tests and installer lifecycle step passed, including damaged DLL repair/repeat and refusal paths.",
+        "remaining": "Lossless multi-category property model still needed; unsupported imports explicitly refused, not legally invalidated. Historical forms, legal review and physical/power-loss acceptance remain.",
+        "results": {
+          "tests": 1022,
+          "passed": 1022,
+          "skipped": 0,
+          "run": 50582339434,
+          "installerLifecycle": "success"
+        },
+        "ciAtReadback": [
+          {
+            "id": 50582339434,
+            "name": "ci",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "state": "targeted_source_and_exact_ci_pass_remaining_scope_open",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/EnfiaPro/commit/12425c39159f6c18999c5538ea272585ffe4194a"
+      },
+      {
+        "pass": "ULTRA-53E",
+        "repo": "GearWin",
+        "branch": "chatgpt/r41-current-source-closure",
+        "head": "b57aa43eef14b198e8a7b36b7c1136306e29aeb4",
+        "ids": [
+          "GearWin-W03",
+          "GearWin-UI-ADOPTION"
+        ],
+        "scope": "Localize disk telemetry automation labels for usage and temperature in all 14 catalogs, preserve units and add regression. Previous 53A full GearWin suite 2899/2900; one remaining localization assertion reproduced. No full suite filters.",
+        "remaining": "Exact new full test matrix, physical display/screen reader.",
+        "ciAtReadback": [],
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/GearWin/commit/b57aa43eef14b198e8a7b36b7c1136306e29aeb4"
+      },
+      {
+        "pass": "ULTRA-53E",
+        "repo": "Opsis.UI-public",
+        "branch": "candidate/ui-0.7.0",
+        "head": "ccbd1b0f6ade329b6a123c1d8d4e1404cfc2c97f",
+        "ids": [
+          "UI-PRODUCER"
+        ],
+        "scope": "Update exact GearWin consumer pin to 53E. Previous 53A other 5 WPF jobs succeeded, GearWin 2899/2900. Keep existing admission rules and full test project.",
+        "remaining": "Exact WPF distribution and integration results.",
+        "ciAtReadback": [
+          {
+            "id": 50582463617,
+            "name": "Public WPF 0.7.0 NET 11 candidate certification",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50582463611,
+            "name": "Cinematic R134 verification and QA bootstrap",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50582463618,
+            "name": "Signature DirectComposition smoke",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50582463642,
+            "name": "ci",
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/Opsis.UI-public/commit/ccbd1b0f6ade329b6a123c1d8d4e1404cfc2c97f"
+      },
+      {
+        "pass": "ULTRA-53F",
+        "repo": "OpsisMediaSuite",
+        "branch": "feat/tray-menu-minimize",
+        "head": "362a9e18cc474e58f94a7c5c6763da08b8e5324e",
+        "ids": [
+          "OpsisMediaSuite-M02",
+          "OpsisMediaSuite-ACCEPT"
+        ],
+        "scope": "Bind async video snapshots/clipboard/save-result status and metadata queries to generation, occurrence ID, source, native owner and exact video element. Superseded metadata requests cannot open a new dialog for an unrelated selection; explicit already-started save/clipboard side effects cannot be revoked. Add regression for duplicate source and changed owner/element. Preserve PR56 and 53C repair.",
+        "remaining": "Exact current CI, actual installer lifecycle and physical/native interaction. Advanced audio/network playback features remain open.",
+        "ciAtReadback": [
+          {
+            "id": 50582520398,
+            "name": "Packaged native candidate (test only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50582520521,
+            "name": "K-Lite Mega isolated codec CI",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50582520322,
+            "name": "CI",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50582520346,
+            "name": "Installer lifecycle CI (test only)",
+            "status": "in_progress",
+            "conclusion": null
+          },
+          {
+            "id": 50582520381,
+            "name": "R16.9 dependency security resolution (test only)",
+            "status": "completed",
+            "conclusion": "success"
+          }
+        ],
+        "state": "targeted_source_changes_pending_acceptance",
+        "certificationCreditAdded": 0,
+        "productionRelease": false,
+        "evidence": "https://github.com/gs-applabs/OpsisMediaSuite/commit/362a9e18cc474e58f94a7c5c6763da08b8e5324e"
+      }
+    ],
+    "priorEvidence": {
+      "enfia53B": {
+        "run": 50581859065,
+        "passed": 1018,
+        "total": 1018,
+        "installerLifecycle": "success"
+      },
+      "wpf53A": {
+        "run": 50581760957,
+        "gearwinPassed": 2899,
+        "gearwinTotal": 2900,
+        "otherJobs": "5/5 success"
+      },
+      "media53C": [
+        {
+          "id": 50581934921,
+          "name": "Installer lifecycle CI (test only)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 50581934904,
+          "name": "R16.9 dependency security resolution (test only)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50581935085,
+          "name": "Packaged native candidate (test only)",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "id": 50581934943,
+          "name": "CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
