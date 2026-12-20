@@ -57,9 +57,12 @@ def sample_case(page,result):
                 if key=="nonBmp" or len(node["target"])!=1 or not isinstance(node["target"][0],str):continue
                 candidates.append({"selector":node["target"][0],"reason":key,
                     "expected":3.0 if data.get("expectedContrastRatio")=="3:1" else 4.5})
+    return {"check_reasons":reasons,"candidate_nodes":len(candidates),**sample_targets(page,candidates)}
+
+def sample_targets(page,candidates,positions=None):
     seen={}
     height=page.evaluate("Math.max(0,document.documentElement.scrollHeight-innerHeight)")
-    positions=sorted({0,min(750,height),round(height/2),height})
+    positions=sorted({0,min(750,height),round(height/2),height} if positions is None else set(positions))
     initial=page.evaluate("scrollY")
     try:
         for y in positions:
@@ -89,6 +92,163 @@ def sample_case(page,result):
                 if key not in seen or r["min_ratio"]<seen[key]["min_ratio"]:seen[key]=r
     finally:
         page.evaluate("(y)=>window.scrollTo({top:y,behavior:'instant'})",initial)
-    return {"check_reasons":reasons,"candidate_nodes":len(candidates),
-            "sampled_selectors":len(seen),"measurements":list(seen.values()),
+    return {"sampled_selectors":len(seen),"measurements":list(seen.values()),
             "below_threshold_samples":sum(r["below_screening_threshold"] for r in seen.values())}
+
+# Exact 18 low screening samples from CI 50649881973, not a WCAG violation list.
+PASS23_BASELINE = [
+  [
+    "gearwin/",
+    1440,
+    "dark",
+    "div[data-clip=\"gearwin/security.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    6213,
+    4.341
+  ],
+  [
+    "gearwin/",
+    1440,
+    "dark",
+    "div[data-clip=\"gearwin/backup.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    12276,
+    4.406
+  ],
+  [
+    "gearwin/",
+    1440,
+    "glass",
+    "#cleanup > .feature-visual > .workflow-strip > div:nth-child(1) > span",
+    6213,
+    4.46
+  ],
+  [
+    "gearwin/",
+    1440,
+    "glass",
+    "div[data-clip=\"gearwin/security.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    6213,
+    3.669
+  ],
+  [
+    "gearwin/",
+    1440,
+    "glass",
+    "div[data-clip=\"gearwin/backup.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    12276,
+    3.818
+  ],
+  [
+    "media/",
+    1440,
+    "glass",
+    "div[data-clip=\"media/video.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    5746,
+    4.257
+  ],
+  [
+    "kombos/",
+    1440,
+    "glass",
+    "div[data-clip=\"kombos/projects.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    5199,
+    4.296
+  ],
+  [
+    "hellenika/",
+    1440,
+    "glass",
+    "div[data-clip=\"hellenika/r41-design.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    12490,
+    4.455
+  ],
+  [
+    "world-literature/",
+    1440,
+    "glass",
+    "#r41-design > .feature-visual > .feature-demo[data-demo=\"\"] > .demo-frame:nth-child(1) > .step-index",
+    10054,
+    4.377
+  ],
+  [
+    "enfia/",
+    1440,
+    "glass",
+    "div[data-clip=\"enfia/inheritance.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    4454,
+    4.177
+  ],
+  [
+    "enfia/",
+    1440,
+    "glass",
+    "div[data-clip=\"enfia/historical-rules.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    9058,
+    4.356
+  ],
+  [
+    "opsis-ui/",
+    1440,
+    "glass",
+    "div[data-clip=\"opsis-ui/themes.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    2838,
+    4.356
+  ],
+  [
+    "opsis-ui/",
+    1440,
+    "glass",
+    "div[data-clip=\"opsis-ui/consumer-parity.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    5824,
+    4.494
+  ],
+  [
+    "gearwin/",
+    390,
+    "dark",
+    "div[data-clip=\"gearwin/gaming.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    9738,
+    4.291
+  ],
+  [
+    "gearwin/",
+    390,
+    "glass",
+    "#gaming > .feature-copy > .feature-num",
+    9738,
+    4.484
+  ],
+  [
+    "gearwin/",
+    390,
+    "glass",
+    "div[data-clip=\"gearwin/gaming.webm\"] > .demo-frame:nth-child(1) > .step-index",
+    9738,
+    3.662
+  ],
+  [
+    "gearwin/",
+    390,
+    "glass",
+    "#vivetool > .feature-visual > .workflow-strip > div:nth-child(1) > span",
+    16520,
+    4.377
+  ],
+  [
+    "gearwin/",
+    390,
+    "glass",
+    "#vivetool > .feature-visual > .workflow-strip > div:nth-child(2) > span",
+    16520,
+    4.377
+  ]
+]
+def recheck_baseline(page,route,width,theme):
+    rows=[r for r in PASS23_BASELINE if r[:3]==[route,width,theme]]
+    results=[]
+    for _,_,_,selector,y,old in rows:
+        rec=sample_targets(page,[{"selector":selector,"reason":"PASS23-baseline","expected":4.5}],positions=[y])
+        measured=rec["measurements"][0] if rec["measurements"] else None
+        results.append({"selector":selector,"baseline_ratio":old,"baseline_scroll_y":y,
+                        "measurement":measured,"status":"unmeasured" if not measured else
+                        ("below-threshold" if measured["below_screening_threshold"] else "at-or-above-threshold")})
+    return results
