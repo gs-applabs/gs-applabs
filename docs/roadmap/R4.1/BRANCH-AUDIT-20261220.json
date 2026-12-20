@@ -498,5 +498,47 @@
       "ci": 50594318805,
       "state": "Existing candidate CI success, no duplicate repair implementation or new release."
     }
+  },
+  "followUp68CDE": {
+    "scope": "All remote branch heads compared by ancestry in three more repositories. Divergent branches reviewed by file/commit comparison; no claim of full line-by-line ecosystem review.",
+    "cumulativeBranches": 304,
+    "totalInventoriedBranches": 559,
+    "applications": 6,
+    "media": {
+      "branches": 71,
+      "uniqueHeads": 71,
+      "ancestors": 67,
+      "divergent": 3,
+      "baseline": "5f2f45315fc83955e3ee0951753fd9a30cc9b36a",
+      "divergentHeads": [
+        "56e2087410aa332a2867f088141056c613be484d",
+        "9bdc7c60183e6ca3b8a536f07e99a96ebe15612b",
+        "9fbf5284640c5f2da15c34c11c3fac86c63f58d5"
+      ],
+      "decision": "Legacy 2.4.x flyout branches differ extensively; no wholesale merge. Existing visual/collage branches are ancestors."
+    },
+    "crawler": {
+      "branches": 79,
+      "uniqueHeads": 77,
+      "ancestors": 75,
+      "divergent": 3,
+      "baseline": "d3b5019832e82c7f22cd616301df1b48676ce088",
+      "divergentHeads": [
+        "e115096ccac9f933837fc304f257570855ae4027",
+        "c07f99c0da78808d1a3ae3ed2cb3d2ee4d93f9d3",
+        "eed84fd3af1fda352a14d4e9ae859367243971b3"
+      ],
+      "decision": "main already contains test-data isolation branch. Candidate changes and main changes disjoint; merged exact blobs and existing PNG icon with three parents."
+    },
+    "chron": {
+      "branches": 62,
+      "uniqueHeads": 61,
+      "ancestors": 61,
+      "divergent": 0,
+      "baseline": "fdd7347c26d4726e2b2292f0b40fabc04edd7efa",
+      "main": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+      "aheadOfMain": 121,
+      "decision": "Existing candidate contains all other branch histories; exact 11 PR workflows passed. No duplicate code."
+    }
   }
 }

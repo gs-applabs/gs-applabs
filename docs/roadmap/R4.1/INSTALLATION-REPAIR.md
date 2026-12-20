@@ -83,3 +83,7 @@ ULTRA66 exact installer 50652831508 passed all 8 jobs. SDIO final source 652eb5f
 
 ## 2026-12-20 — ULTRA GIGA 68A
 Branch audit found older repair-caption branch is superseded by current RepairMode and matching target checks; do not duplicate or regress. ULTRA67C installer preflight 50655718455 failed; exact reconciled candidate 7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f, installer 50656694781 pending.
+
+
+## 2026-12-20 — ULTRA GIGA 68C–E
+Crawler unified merge e0769c937a883d2fa8c289c6749f4a573b75c2a8 installer 50659186732 pending; previous candidate and main installer successes remain hash-bound. GearWin 7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f recovery 4/4, security and snapshots passed; exact installer 50656694781 in progress. No all-app repair certification.

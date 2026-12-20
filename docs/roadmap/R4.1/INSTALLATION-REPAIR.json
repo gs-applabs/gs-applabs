@@ -67,7 +67,7 @@
       "pending": {
         "source": "7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f",
         "run": 50656694781,
-        "scope": "Exact SDIO regression reconciliation candidate; prior installer failed before lifecycle, no new installer credit."
+        "scope": "Exact reconciled SDIO candidate installer running; recovery, security and snapshots passed."
       },
       "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
       "evidence": {
