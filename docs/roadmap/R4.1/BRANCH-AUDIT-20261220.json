@@ -442,5 +442,61 @@
     ],
     "existingUpdateSelection": "Exact WU revision and Catalog device instance/package selection keys, duplicate rejection for restoring selection, no title-only matching. Already present; do not reimplement.",
     "limitations": "SDIO per-device result format and real hardware installation unverified; no duplicate implementation or old branch merges authorized by this audit."
+  },
+  "followUp68B": {
+    "scope": "All 15 Kombos and all eight EnfiaPro remote branch heads compared by ancestry; no full file-by-file audit of remaining ecosystem repositories.",
+    "kombos": {
+      "head": "cc65903f9ee26faf6801379c4c764013c1ddbaad",
+      "parent": "54c0095c9f43ec7986068f6743fee6d618c42de4",
+      "branches": 15,
+      "ancestorBranches": 12,
+      "divergedBranches": 2,
+      "currentBranch": 1,
+      "divergent": [
+        {
+          "branch": "claude/r4-kombos",
+          "head": "7e901c2bc1676187e3afa48e5192c08975f75fe4",
+          "scope": "Installer wording superseded by existing RepairMode/RepairTitle/RepairDetails."
+        },
+        {
+          "branch": "fix/media-suite-icon",
+          "head": "81550535983b038421cc3428076607b6b5361b30",
+          "scope": "Reused identical official Media Suite icon blob fc93d91e2a35d9290019461106875e1c95c50215, verified against Media Suite master 5f2f45315fc83955e3ee0951753fd9a30cc9b36a. No redraw."
+        }
+      ],
+      "prior": {
+        "windowsRun": 50650111854,
+        "passed": 238,
+        "failed": 0,
+        "snapshotRun": 50650111898,
+        "snapshotJob": 156289521426,
+        "exitCode": -1073740771,
+        "artifact": 17374994919,
+        "actualPngCount": 13,
+        "verifiedFiles": [
+          "0-command-palette.png",
+          "0-command-empty.png"
+        ],
+        "scope": "Partial first-theme gallery; both palette shots exist, crash before second-theme gallery. Exact native root cause unconfirmed."
+      },
+      "scope": "CI-only rendering and lifecycle correction: software rendering, separate main window and transient palette capture loops, dispatcher drain, explicit theme and close verification, per-shot diagnostic trace and error artifact. No lowering of existing four-palette-image validation. Reuse official icon.",
+      "runs": {
+        "windows": 50657937168,
+        "snapshots": 50657937218
+      },
+      "state": "Source committed; exact new CI pending/in progress."
+    },
+    "enfia": {
+      "head": "432910adb2f4fde311e3a7084d02e0207053d2ce",
+      "branches": 8,
+      "ancestors": 7,
+      "diverged": 0,
+      "main": "7c96268597f5509209f82bd5e76c533cf6b2a001",
+      "aheadOfMain": 4,
+      "release": "v3.2.0",
+      "releaseDate": "2026-12-19",
+      "ci": 50594318805,
+      "state": "Existing candidate CI success, no duplicate repair implementation or new release."
+    }
   }
 }
