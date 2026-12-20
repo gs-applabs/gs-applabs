@@ -24494,5 +24494,30 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "ultra68A": {
+    "date": "2026-12-20",
+    "pass": "ULTRA-68A",
+    "audit": "docs/roadmap/R4.1/BRANCH-AUDIT-20261220.json",
+    "gearwin": {
+      "head": "7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f",
+      "parent": "652eb5f5ce84a1ab8fb835f7a112e3b5b11071aa",
+      "scope": "Reuse ShellLauncher, StatusService.RunOwnedAsync, snap progress bar to device pixels. Reconcile exact official product name exception, require no recursive elevated script deletion, assert absence of executable install command not substring of enableinstall off. Six common Windows regression failures addressed in source/tests. Independent installer-only DNS adapter evidence failure retained as open; no weakened network mutation checks.",
+      "priorFailed": {
+        "recovery": 50655718512,
+        "installer": 50655718455,
+        "security": 50655718795
+      },
+      "runs": {
+        "recovery": 50656694720,
+        "security": 50656694713,
+        "installer": 50656694781,
+        "snapshots": 50656694726,
+        "certification": 50656694745
+      },
+      "state": "candidate committed; new CI not certified"
+    },
+    "certificationCreditAdded": 0,
+    "productionRelease": false
   }
 }

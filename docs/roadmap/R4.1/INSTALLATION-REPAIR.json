@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "authority": "Owner explicit all-application repair installation requirement",
   "scope": "All distributed applications and supported installer/package formats, not archived duplicates or standalone shared library",
-  "state": "New GearWin SDIO candidate exact installer pending; no all-app repair certification",
+  "state": "GearWin exact new candidate pending; no all-app repair certification",
   "requirements": [
     {
       "id": "REPAIR-01",
@@ -60,14 +60,14 @@
       "app": "GearWin",
       "repo": "GearWin",
       "branch": "chatgpt/r41-current-source-closure",
-      "head": "652eb5f5ce84a1ab8fb835f7a112e3b5b11071aa",
+      "head": "7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f",
       "installer": "installer/OptimizerWpf.iss",
-      "status": "ULTRA66 installer passed 8/8; final SDIO candidate pending",
+      "status": "ULTRA66 8/8 remains prior hash-bound; ULTRA67C installer failed regression preflight; ULTRA68A pending",
       "existing": "installer documents repair by reinstall, existing detected-version prompt; do not duplicate update/restore engine",
       "pending": {
-        "source": "652eb5f5ce84a1ab8fb835f7a112e3b5b11071aa",
-        "run": 50655718455,
-        "scope": "Exact new SDIO integration candidate installer lifecycle; prior ULTRA66 8/8 evidence remains hash-bound."
+        "source": "7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f",
+        "run": 50656694781,
+        "scope": "Exact SDIO regression reconciliation candidate; prior installer failed before lifecycle, no new installer credit."
       },
       "scope": "14 locale titles/details; exact repair separate from silent in-app update; repeat and absent tests",
       "evidence": {

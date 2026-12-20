@@ -1,0 +1,446 @@
+{
+  "date": "2026-12-20",
+  "scope": "Organization inventory of visible repositories and paginated branch listings; full recursive tree and update/driver file hash inventory plus ancestry comparison for all 64 distinct GearWin heads (69 branch names). No line-by-line audit of every file in every repository.",
+  "repositories": [
+    {
+      "name": "GearWin",
+      "branches": 69
+    },
+    {
+      "name": "Kombos",
+      "branches": 15
+    },
+    {
+      "name": "OpsisMediaSuite",
+      "branches": 71
+    },
+    {
+      "name": "Opsis",
+      "branches": 162
+    },
+    {
+      "name": "OpsisNewsCrawler",
+      "branches": 79
+    },
+    {
+      "name": "OpsisAppearance",
+      "branches": 2
+    },
+    {
+      "name": "OpsisMediaPlayerPro",
+      "branches": 1
+    },
+    {
+      "name": "Opsis.UI",
+      "branches": 28
+    },
+    {
+      "name": "EnfiaPro",
+      "branches": 8
+    },
+    {
+      "name": "san-shmera",
+      "branches": 62
+    },
+    {
+      "name": "-",
+      "branches": 1
+    },
+    {
+      "name": "gs-applabs",
+      "branches": 3
+    },
+    {
+      "name": "HELLENIKA",
+      "branches": 14
+    },
+    {
+      "name": "Pagkosmia-Logotechnia",
+      "branches": 11
+    },
+    {
+      "name": "Pagkosmia-Logotechnia-App",
+      "branches": 13
+    },
+    {
+      "name": "Opsis.UI-public",
+      "branches": 20
+    }
+  ],
+  "totalRepositories": 16,
+  "totalBranches": 559,
+  "gearwin": {
+    "master": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+    "candidate": "7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f",
+    "treeScanBaseline": "652eb5f5ce84a1ab8fb835f7a112e3b5b11071aa",
+    "uniqueHeads": 64,
+    "ancestorHeads": 60,
+    "divergedHeads": 3,
+    "currentHead": 1,
+    "branches": [
+      {
+        "name": "acceptance/gearwin-7.3.0",
+        "head": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+        "relation": "ancestor"
+      },
+      {
+        "name": "audit/7.1.0-endurance-retry-20261202",
+        "head": "1d372c8ce9e87ce962c41337ad92d97b226d9cda",
+        "relation": "ancestor"
+      },
+      {
+        "name": "audit/7.1.0-inapp-retry-20261202",
+        "head": "c4ffde332d0970c441a9627d190e26ef56bced67",
+        "relation": "ancestor"
+      },
+      {
+        "name": "audit/7.1.0-password-display-20261202",
+        "head": "36d9913b602ae92d13f5f02fe5863c8723537d5f",
+        "relation": "ancestor"
+      },
+      {
+        "name": "audit/7.1.0-stability-20261202",
+        "head": "dfad469c445c402a9d94022f2d7412369757382d",
+        "relation": "ancestor"
+      },
+      {
+        "name": "audit/7.1.0-ui-routing-20261202",
+        "head": "3dab9680a702eb3945e57a2d314157bf8d799c0f",
+        "relation": "ancestor"
+      },
+      {
+        "name": "chatgpt/r41-current-source-closure",
+        "head": "7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f",
+        "relation": "current"
+      },
+      {
+        "name": "claude/full-audit",
+        "head": "5f29c176d7e087ed6869c37eb594a86c61814309",
+        "relation": "ancestor"
+      },
+      {
+        "name": "claude/gearwin-7.5-sync01",
+        "head": "dabbd1b82116b2f7e9c76dda644deb2414b11082",
+        "relation": "diverged",
+        "ahead": 1,
+        "behind": 279,
+        "scope": "Same-version repair wording. Current candidate already implements separate RepairMode, RepairTitle and RepairDetails, with matching installation safeguards; do not port obsolete caption logic."
+      },
+      {
+        "name": "claude/probe-weekly-7103",
+        "head": "f070c69d3b20689b3245e485e5ed0cd81121866d",
+        "relation": "ancestor"
+      },
+      {
+        "name": "claude/security-hardening",
+        "head": "c0878f5ee5eb8617efb46d61b137bef3d778a322",
+        "relation": "ancestor"
+      },
+      {
+        "name": "claude/7.1.0.2-release",
+        "head": "7cf0813a55d08725d3c3c95e9a67f8dbbaf1ff9b",
+        "relation": "ancestor"
+      },
+      {
+        "name": "claude/7.1.0.4-release",
+        "head": "cd3b2ca6352e31b4bf292253d576bec022f38f63",
+        "relation": "diverged",
+        "ahead": 4,
+        "behind": 1016,
+        "scope": "Legacy 7.1.1 GPU bulk sampling, widget settings and dashboard preview. Current widget already guards invalid positions; current GPU sampling still limits counter instances to 256. Evaluate targeted reuse independently, not wholesale old release/version merge."
+      },
+      {
+        "name": "codex/installer-integrity-qa",
+        "head": "6e2a10f8b09822a5b692ebd13ceadc775c0bed69",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/gearwin-7.3.0",
+        "head": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-audit-baseline-20261202",
+        "head": "f4b3396688618681667cdb4c8d9356b56ff40027",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-audit-native-20261202",
+        "head": "dfad469c445c402a9d94022f2d7412369757382d",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-audit-reconcile-20261202",
+        "head": "ff1a0899569baa4fac592cb44a351db0126748b5",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-core-discovery-20261201",
+        "head": "71d96130c86996cb5bce4be14732db90215e4d5d",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-driver-lifecycle-20261202",
+        "head": "890a0d9b7d2c9eb23c3532da67c191d91c601133",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-endurance-retry-20261202",
+        "head": "2c571a025f7b374c45f2ae6e70a75a8138e82eeb",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-git-readback-20261201",
+        "head": "dddc2c2319ed23ac5057f40140027873c272d21b",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-inapp-binding-fix-20261202",
+        "head": "c4ffde332d0970c441a9627d190e26ef56bced67",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-inapp-fixture-20261202",
+        "head": "b6f439a9535bd6aa69ef890e1f30e04aba4d585c",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-native-cleanup-20261201",
+        "head": "0f80c3938eebd080ab5b0400ebf3432dd37374d1",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-password-display-20261202",
+        "head": "36d9913b602ae92d13f5f02fe5863c8723537d5f",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-registry-backup-20261201",
+        "head": "1948c40865fb69dc407f2517bb9305264bc0d9e7",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-registry-restore-ui-20261201",
+        "head": "5dd9b00270e1c24b5a316c6393487460fd00c487",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-scheduled-maintenance-20261201",
+        "head": "6968466e3af9f48a58fb8d34c1a024c9389e683a",
+        "relation": "ancestor"
+      },
+      {
+        "name": "dev/giga-ui-routing-20261202",
+        "head": "3dab9680a702eb3945e57a2d314157bf8d799c0f",
+        "relation": "ancestor"
+      },
+      {
+        "name": "docs/gearwin-7.3-acceptance-evidence",
+        "head": "11956c81d04811f4268f0fe45fca44c2ef42385e",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feat/migration-package-plan",
+        "head": "be723003c6b87c5b7067151d71c656a8392a5775",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feature/gearwin-7.3-board-scan-aura",
+        "head": "efee075febebd2b708ea8e5e7dc4ed2e9a968618",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feature/gearwin-7.3-home-tile-artwork",
+        "head": "ad166fe4fa2cbe1814fbcbf50d19d8694b0f74f8",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feature/gearwin-7.3-recovery-safety",
+        "head": "9400e44821201439f45a720f00c40e527b45a350",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feature/gearwin-7.3-release-engineering",
+        "head": "c36b1347622beefb1b79e8df38675e7dc0bf2979",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feature/gearwin-7.3-roadmap-closure",
+        "head": "d294ed9a760fae1afc9dd0e85b4deaae59b6962f",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feature/gearwin-7.3-universal-update",
+        "head": "cef557503601ed7ff93b34fc6454b24c219879eb",
+        "relation": "ancestor"
+      },
+      {
+        "name": "feature/gearwin-7.3-ux-quick-wins",
+        "head": "8c31d630a93a2858ba0942a8a8f49ed0433102ea",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/gearwin-7.3-responsiveness",
+        "head": "fb091dcfe25b1b276073cd6bcb954c0a59b38245",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/gearwin-7102-maintenance-stability",
+        "head": "631c0c480800f5645e1c3f805de06cfb7569e099",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/gearwin-7102-recovery-stability",
+        "head": "6d4212fafdc3ae7566c25091bd13e2313158a2c6",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/gearwin-7102-stability-20261209",
+        "head": "1ba7306181726da6be1f96dbd8d755d725988292",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/gearwin-release-updater",
+        "head": "cb5d9b3763eccc61b27cb13e8926d36745943ebd",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/media-suite-icon",
+        "head": "4e04975b483049553464a312f942ae9a78e1a203",
+        "relation": "diverged",
+        "ahead": 1,
+        "behind": 21,
+        "scope": "PR #27 has exact latest OpsisMediaSuite master icon (blob fc93d91e2a35d9290019461106875e1c95c50215). Current candidate still has old blob df2467a44e6e5b238eb0da801dd39a1574a3e4d7. Reuse existing PR asset, do not redraw; leave PR unchanged while exact candidate CI is running."
+      },
+      {
+        "name": "fix/opsis-3600-gearwin-rc2-version-test",
+        "head": "5e2af8942905da88473b214fd2295c3a6de8889c",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/opsis-3600-gearwin-ultra-compile",
+        "head": "c1f84ad9978be233da2a6e3a3229fadc88a63c76",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/r3-wpf061-exact-candidate",
+        "head": "e6b9c3b9283a0dd3da6078336b8dff4cc40a0e00",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/r5-installer-current-logo",
+        "head": "2ef24ef444c76895c909b761b85c37659a6acf86",
+        "relation": "ancestor"
+      },
+      {
+        "name": "fix/tray-popup-reentrant-close-20261209",
+        "head": "85e6f7804967b0efe823c281c6f505541ad45aeb",
+        "relation": "ancestor"
+      },
+      {
+        "name": "installer-app-logo",
+        "head": "e090ef379d47872b86d00936827d9e759191c51d",
+        "relation": "ancestor"
+      },
+      {
+        "name": "installer-dark-mode",
+        "head": "c8dea013a14b0889f6fe04ae92f0382fd63b9fa5",
+        "relation": "ancestor"
+      },
+      {
+        "name": "integration/gearwin-7.1.0.2-stability",
+        "head": "ebb4d233bddd67922d4ad9b5f88a913f9a5781d5",
+        "relation": "ancestor"
+      },
+      {
+        "name": "integration/gearwin-7.3-functional-smartupdate",
+        "head": "cc33aaf9cb8eedd3410eafd2020ead44f18c2787",
+        "relation": "ancestor"
+      },
+      {
+        "name": "integration/gearwin-7.3-visual-performance",
+        "head": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
+        "relation": "ancestor"
+      },
+      {
+        "name": "integration/opsis-ui6-wpf-tokens",
+        "head": "348f1e68882468a762dbc19b130b35f09876ece8",
+        "relation": "ancestor"
+      },
+      {
+        "name": "integration/opsis-wpf061-net11",
+        "head": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+        "relation": "ancestor"
+      },
+      {
+        "name": "master",
+        "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+        "relation": "ancestor"
+      },
+      {
+        "name": "opsis-detect-exe-only",
+        "head": "bd63f7195a92b9363349fa957c233925925b5f6c",
+        "relation": "ancestor"
+      },
+      {
+        "name": "opsis-intro",
+        "head": "04db7a2990999d45ec6bae92fe2d9bb771f8aa53",
+        "relation": "ancestor"
+      },
+      {
+        "name": "qa/7102-intro-fc443017",
+        "head": "6d2b47296caed150fc6c55b39aabc114c6f8d6cb",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.0.0-net11",
+        "head": "57e48151b467d0c8b1f5e031299ee7c4ca5c77e2",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.0.0-validation",
+        "head": "80ca071092c2613a489b5160cd709d36b9d444b0",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.1.0-certification",
+        "head": "b1cf7f52c629475f9e3cf76aca64fda2a5978421",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.1.0-final",
+        "head": "392567db685d84002f87f7bdb947ba92056a3e87",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.1.0-rc1",
+        "head": "41cff0db87606c2b8249517f6300caf07e0c6099",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.1.0-rc2",
+        "head": "9b104ee8934afcb50951f76501771d4ae375ffcf",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.1.0-ultra",
+        "head": "e3588ac4e52cc2c9ad924cd55a3cec8bfeea8116",
+        "relation": "ancestor"
+      },
+      {
+        "name": "release/7.1.0.2-certification",
+        "head": "fc443017c79f1c38b182b328491dfd990555a908",
+        "relation": "ancestor"
+      }
+    ],
+    "openPullRequests": [
+      27,
+      19,
+      9,
+      8,
+      6
+    ],
+    "existingUpdateSelection": "Exact WU revision and Catalog device instance/package selection keys, duplicate rejection for restoring selection, no title-only matching. Already present; do not reimplement.",
+    "limitations": "SDIO per-device result format and real hardware installation unverified; no duplicate implementation or old branch merges authorized by this audit."
+  }
+}

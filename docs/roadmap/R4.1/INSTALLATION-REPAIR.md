@@ -79,3 +79,7 @@ New GearWin circular updater and storage candidate 47afe213a4772c0ac201ee1dff1ed
 
 ## 2026-12-20 — ULTRA GIGA 67B–C
 ULTRA66 exact installer 50652831508 passed all 8 jobs. SDIO final source 652eb5f5ce84a1ab8fb835f7a112e3b5b11071aa has a new installer workflow 50655718455 pending. Hardware validation and interrupted servicing remain separate.
+
+
+## 2026-12-20 — ULTRA GIGA 68A
+Branch audit found older repair-caption branch is superseded by current RepairMode and matching target checks; do not duplicate or regress. ULTRA67C installer preflight 50655718455 failed; exact reconciled candidate 7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f, installer 50656694781 pending.
