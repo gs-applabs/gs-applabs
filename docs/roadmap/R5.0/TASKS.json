@@ -942,7 +942,34 @@
           "snapshots": 50801166007
         },
         "state": "source committed, CI pending at observation",
-        "noCertificationCredit": true
+        "noCertificationCredit": true,
+        "verification": {
+          "commit": "e82ce0e1a2c0799ae608679e1349fcfd80d9fe83",
+          "focused": {
+            "run": 50801165975,
+            "passed": 378,
+            "total": 378,
+            "newHealthCases": 5,
+            "newHealthPassed": 5
+          },
+          "productSnapshots": {
+            "run": 50801166007,
+            "status": "success"
+          },
+          "security": {
+            "run": 50801165868,
+            "status": "success"
+          },
+          "recovery": {
+            "run": 50801165859,
+            "status": "success"
+          },
+          "installer": {
+            "run": 50801165886,
+            "status": "in_progress at observation"
+          },
+          "noFullCertification": true
+        }
       }
     },
     {
@@ -975,7 +1002,23 @@
       "r41CarryForwardIds": [
         "GearWin-W02"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "currentR5ResidualEvidence": {
+        "commit": "c91b7b560ffcf086e0dcb817fd2c81ea19e72507",
+        "parent": "8c118feef0211401e3d3f396e722ba6b23c8aa74",
+        "branch": "chatgpt/r41-current-source-closure",
+        "scope": "Existing Event Log owner extended: observed daily counts with selectable chart, existing search and problem filter, explicit read-limit/incomplete coverage, unknown timestamps ignored, strict earlier-install correlation not cause, four localized labels across 14 languages; four new regression cases. No new background collector.",
+        "remaining": "Timestamped resource/process recording and incident replay, real recorded fixture, native DPI/accessibility, retention/resource budget and platform disposition; not full GW-02.",
+        "runs": {
+          "focused": 50802554709,
+          "recovery": 50802554718,
+          "installer": 50802554687,
+          "security": 50802554693,
+          "snapshots": 50802554803
+        },
+        "status": "source committed, exact CI pending",
+        "certificationCreditAdded": 0
+      }
     },
     {
       "id": "GW-03",
@@ -1059,7 +1102,11 @@
           "91ab33c84704a8ecfe337bdd2a98394e27bab74a",
           "36341f6d5f758a65ee9134acb1ed570bde445ea3"
         ],
-        "integratedHead": "e82ce0e1a2c0799ae608679e1349fcfd80d9fe83"
+        "integratedHead": "e82ce0e1a2c0799ae608679e1349fcfd80d9fe83",
+        "latestObservedSuccessor": {
+          "commit": "8c118feef0211401e3d3f396e722ba6b23c8aa74",
+          "scope": "Concurrent branch addition of user-defined game categories, series and collections with local filtering; preserved in current candidate, no duplicate work; native and exact regression acceptance pending."
+        }
       }
     },
     {
