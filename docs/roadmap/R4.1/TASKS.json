@@ -24898,7 +24898,7 @@
       {
         "id": "ILW-04",
         "title": "Interactive wallpaper production batch",
-        "state": "planned",
+        "state": "partial-source: Signature and Tide existing scene enhancements; production authoring started; 0/24 final packages",
         "targetCount": 24,
         "groups": [
           {
@@ -25105,7 +25105,7 @@
       "certificationCreditAdded": 0
     },
     "signatureMouseResponse": {
-      "state": "implemented-candidate; exact runtime tests pending",
+      "state": "published WebView2 CI PASS on both Windows runners; physical acceptance pending",
       "existingSceneId": "opsis-glass-signature",
       "sourceCommit": "b2c1a6d6adc493e4fb87f342f649bac5a47bc6cb",
       "head": "7d777a7b2c0f5267770c5b2f18f0fc1595b883a1",
@@ -25130,7 +25130,47 @@
       "currentRun": 50783268750,
       "validation": "Actual published child-frame fixed-time WebGL and Canvas2D pixel comparisons; synthetic parent messages; compare zero strength with neutral; verify subscription retirement; no physical acceptance yet",
       "productionCountAdded": 0,
-      "limitations": "Existing scene enhancement only, not a new WebM hybrid package; 24 planned production targets unchanged; no new certification credit."
+      "limitations": "Existing scene enhancement only, not a new WebM hybrid package; 24 planned production targets unchanged; no new certification credit.",
+      "validationRun": {
+        "run": 50783268750,
+        "windows2022": "PASS",
+        "windows2025": "PASS",
+        "warningsPerBuild": 26,
+        "errors": 0
+      }
+    },
+    "tideHybridTexture": {
+      "state": "implemented; first exact hybrid runtime CI PASS; subsequent source revisions pending",
+      "existingMode": "Studio Tide",
+      "productionTarget": "Moonlit Lagoon — reuse existing Moonlit Tide, no duplicate",
+      "branch": "roadmap/r41-5-spectrum-brand",
+      "sourceCommit": "aefced421aca925058ff09964f2341b2e8b84f12",
+      "authoringCommit": "69c63a70fa5591a71e460c8fb57860be58438513",
+      "head": "18c2dde96e2d07bd0c86a654b342ba3d125b9e79",
+      "changes": "Optional fixed local silent VP9/WebM water layer, reuse existing video recovery/media elements and existing Tide WebGL texture slot, live localized pointer ripples, preserve procedural fallback, unload on reduced motion/low power/pause/mode change; bound failed decoder reset.",
+      "runtimeEvidence": {
+        "run": 50789128859,
+        "windows2022": "PASS",
+        "windows2025": "PASS",
+        "scope": "diagnostic locally recorded WebM, actual WebView2 decode and texture comparison, fixed-time pointer comparison, reduced-motion decoder release, procedural fallback; not approved art or physical GPU"
+      },
+      "authoring": {
+        "path": "tools/wallpaper/render-tide-motion.py",
+        "profileTest": {
+          "width": 640,
+          "height": 360,
+          "frames": 60,
+          "fps": 30,
+          "seconds": 2,
+          "codec": "vp9",
+          "audio": false,
+          "bytes": 38231,
+          "sha256": "924e2fb4c9bed914500834a784ff618178976c28cd38f13bd4cea07a2b1a891a"
+        },
+        "profiles2k4k": "Source implemented; full production renders not yet verified or committed"
+      },
+      "productionCountAdded": 0,
+      "limitations": "No approved binary texture, no finished new hybrid scene package, no actual 2K/4K GPU performance or installer acceptance; exact latest source CI pending."
     }
   }
 }
