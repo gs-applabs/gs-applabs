@@ -119,7 +119,18 @@
         "sourceCodeVerified": true,
         "runtimeNotCertified": true
       },
-      "countSharedAssetsOnce": true
+      "countSharedAssetsOnce": true,
+      "ownerApprovedScanPresentation": {
+        "date": "2026-12-21",
+        "assetBlob": "e946e12fab1ecc57d1aa576e67ea9b103856d947",
+        "assetSha256": "e69cd6d54efd04a96d096564469a2931e8a8dc8a7afd55209dc1d17857004421",
+        "retainExactAsset": true,
+        "newInformationLayout": true,
+        "noNewRenderer": true,
+        "scopedImplementationAuthorized": true,
+        "releaseAuthorized": false,
+        "implementationEvidence": null
+      }
     },
     "sourceFirst": {
       "mandatory": true,
@@ -468,7 +479,7 @@
     {
       "id": "GW-01",
       "repository": "gs-applabs/GearWin",
-      "scopeAndAcceptance": "Explainable system health: weighted observable metrics, show missing sensors/confidence and recommendations, no fake 100% score; known-good/bad/unknown fixtures.",
+      "scopeAndAcceptance": "Explainable system health: weighted observable metrics, show missing sensors/confidence and recommendations, no fake 100% score; known-good/bad/unknown fixtures. Owner-approved existing motherboard asset retained exactly; new scan detail card and ordered checklist, same real stage pipeline, focus crop from same asset, unknown data explicit. Scoped implementation authorized; native acceptance pending.",
       "origin": "R5.0",
       "inheritedIds": [
         "R45-GW-01"
@@ -5345,7 +5356,8 @@
       "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
       "admitted": false,
       "implemented": null,
-      "certified": false
+      "certified": false,
+      "scanRedesignDisposition": "NOT_NEEDED_OWNER_APPROVED_ORIGINAL_ASSET_AND_RENDERER"
     },
     {
       "id": "WRI-06",
