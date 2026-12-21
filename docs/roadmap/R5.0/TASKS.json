@@ -129,7 +129,21 @@
         "noNewRenderer": true,
         "scopedImplementationAuthorized": true,
         "releaseAuthorized": false,
-        "implementationEvidence": null
+        "implementationEvidence": {
+          "repository": "gs-applabs/GearWin",
+          "branch": "feature/r5-healthcheck-presentation",
+          "baseCommit": "1e6417e8c555a84fb2d9f58d5b6293bbcb1222a3",
+          "implementationCommit": "2699c8fec4f62935740029f41e503c14049e5a54",
+          "verifiedHead": "9ede51336a6cd5e85ebe5a71d022f0125d79d270",
+          "sourceChangesVerified": true,
+          "unchangedAssetBlob": "e946e12fab1ecc57d1aa576e67ea9b103856d947",
+          "unchangedRegionsBlob": "9f6f2f510fa143ba9812cb7fd018c7b2c0af8c16",
+          "ciRunId": 50789560870,
+          "ciStatusAtRecording": "in_progress",
+          "nativeVisualAcceptance": false,
+          "merged": false,
+          "released": false
+        }
       }
     },
     "sourceFirst": {
@@ -509,7 +523,26 @@
         "WRI-01",
         "WRI-03",
         "WRI-05"
-      ]
+      ],
+      "scopedImplementation": {
+        "scope": "owner-approved scan information arrangement; existing artwork and regions unchanged",
+        "status": "SOURCE_IMPLEMENTED_CI_IN_PROGRESS",
+        "evidence": {
+          "repository": "gs-applabs/GearWin",
+          "branch": "feature/r5-healthcheck-presentation",
+          "baseCommit": "1e6417e8c555a84fb2d9f58d5b6293bbcb1222a3",
+          "implementationCommit": "2699c8fec4f62935740029f41e503c14049e5a54",
+          "verifiedHead": "9ede51336a6cd5e85ebe5a71d022f0125d79d270",
+          "sourceChangesVerified": true,
+          "unchangedAssetBlob": "e946e12fab1ecc57d1aa576e67ea9b103856d947",
+          "unchangedRegionsBlob": "9f6f2f510fa143ba9812cb7fd018c7b2c0af8c16",
+          "ciRunId": 50789560870,
+          "ciStatusAtRecording": "in_progress",
+          "nativeVisualAcceptance": false,
+          "merged": false,
+          "released": false
+        }
+      }
     },
     {
       "id": "GW-02",
