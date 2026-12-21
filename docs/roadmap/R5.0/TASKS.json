@@ -133,7 +133,19 @@
         "content_rights_and_feasibility"
       ],
       "noFilenameAbsenceInference": true,
-      "noDuplicateEngines": true
+      "noDuplicateEngines": true,
+      "spectrumInventory": {
+        "path": "SPECTRUM-SOURCE-INVENTORY.json",
+        "refs": 163,
+        "completeTrees": 163,
+        "uniqueMarkdownBlobs": 278,
+        "uniqueTargetedCodeBlobs": 91,
+        "documentRetrievalEvidenceCount": 46,
+        "semanticReviewComplete": false,
+        "latestInspectedDevelopmentHead": "04816965d52e71d4f79da5208412cbb9ae0b2448",
+        "preserveKeyboardCompatibilityGate": true,
+        "preserveWebView2ProcessFreezeRetirement": true
+      }
     }
   },
   "rule": "All original scopes, acceptance, dependencies and repository owners retained. Mapping is planning consolidation only, not proof of equivalent scope. Resolve dependencies through canonicalWorkstream; execute only verified missing deltas, no duplicate engine or credit. Preserve distinct acceptance and actual repository ownership for cross-app packages. Existing implemented baseline features are not redone. R4.1 obligations remain in R4.1.",
