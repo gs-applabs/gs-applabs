@@ -24739,5 +24739,114 @@
     },
     "certificationCreditAdded": 0,
     "productionRelease": false
+  },
+  "releaseRebaseline20261221": {
+    "date": "2026-12-21",
+    "scope": "Owner correction: published versions distinct from development targets. Archived repositories excluded from active work. No new tests, source merge or release; exact existing evidence read back.",
+    "activeInventory": {
+      "basis": "2026-12-20 inventory",
+      "repositories": 13,
+      "branches": 528,
+      "attempted": 366,
+      "remaining": 162,
+      "excluded": [
+        "OpsisAppearance",
+        "Opsis.UI",
+        "OpsisMediaPlayerPro"
+      ]
+    },
+    "gearwin": {
+      "published": {
+        "version": "7.1.1",
+        "sha": "e5de23d260a81c41c7a1bbe52b3bbdcc3087c725",
+        "workflowsPassed": 10,
+        "workflowsTotal": 10,
+        "certificationRun": 50610846983,
+        "certificationJobsPassed": 9,
+        "certificationJobsTotal": 9,
+        "desktopTests": 2065,
+        "migrationTests": 117,
+        "endurance": {
+          "minutesEach": 300,
+          "samplesEach": 1201,
+          "normalHandlesDelta": -33,
+          "trayHandlesDelta": 80
+        },
+        "physicalAcceptance": false,
+        "installerSigned": false
+      },
+      "development": {
+        "sha": "392b5c3f1368a8fa8e669c3e6efcad2dc2730c5e",
+        "branch": "chatgpt/r41-current-source-closure",
+        "aheadOfRelease": 1017,
+        "behindRelease": 3,
+        "releaseOnlyChangedPaths": 17,
+        "previousSource": "7ca4ad2ceb61790910fce7ef1e14f760dacf2b5f",
+        "previousCertificationRun": 50656694745,
+        "previousCertificationJobs": {
+          "passed": 6,
+          "failed": 3,
+          "skipped": 1
+        },
+        "remaining": [
+          "Reconcile bulk GPU sampling and selective sensor refresh from successful v7.1.1 into R4.1 candidate, preserving current lifecycle and provider guards",
+          "Review remaining 17 release-side paths; finite widget coordinates already implemented on both sides",
+          "Verify residual handle growth and real UWP coverage without relaxing thresholds",
+          "Complete circular updater, SDIO real integration, production UI provider and R7/physical acceptance"
+        ]
+      },
+      "historicalCriteria": {
+        "verified": 8,
+        "implementedOnly": 1,
+        "total": 18,
+        "scope": "legacy R4.1 registry; not exact current full completion"
+      },
+      "currentSourceCompletion": null,
+      "currentVisualCompletion": null
+    },
+    "mediaSuite": {
+      "published": {
+        "version": "3.1.1",
+        "sha": "1f9cd67d9303c3e7953a88ae19b95896e23ce143",
+        "workflowsPassed": 4,
+        "workflowsTotal": 4,
+        "testsPassed": 640,
+        "testsTotal": 640,
+        "ci": 50662362345,
+        "packaged": 50662362373,
+        "security": 50662362343,
+        "lifecycle": 50662362459,
+        "installerSha256": "9861d41c12268bb84c92ebd6dcebfeb408b8b17ab652221f5c68ea9b9dbe362a",
+        "installerSigned": false
+      },
+      "development": {
+        "sha": "4fc2eb3b07e2e25517fbc71f546cc69272951ec0",
+        "branch": "master",
+        "aheadOfRelease": 2,
+        "behindRelease": 0,
+        "changedPaths": [
+          "package.json",
+          "test/test-inventory.test.js"
+        ],
+        "ci": 50668814636,
+        "testsPassed": 645,
+        "testsTotal": 645,
+        "remaining": [
+          "Shared 0.7 taskbar/media/widget host adapter and native host coexistence",
+          "Verify remaining legacy flyout differences selectively",
+          "Finish localization Help/family, narrow/DPI/contrast/accessibility matrix and physical audio/print where applicable",
+          "Final R7/native integration acceptance, signing decision"
+        ]
+      },
+      "historicalCriteria": {
+        "verified": 15,
+        "implementedOnly": 2,
+        "total": 24,
+        "scope": "legacy R4.1 registry; not exact current full completion"
+      },
+      "currentSourceCompletion": null,
+      "currentVisualCompletion": null
+    },
+    "certificationPolicy": "Source and visuals first; consolidated full final certification only on frozen exact candidates. No new long run dispatched."
   }
 }
