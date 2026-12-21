@@ -1,11 +1,11 @@
 {
   "schema": "gs-applabs.active-roadmap.v1",
-  "effective": "2026-12-15",
-  "active": "docs/roadmap/R4.1/MASTER-ROADMAP.md",
-  "tasks": "docs/roadmap/R4.1/TASKS.json",
-  "revision": "R4.1",
+  "effective": "2026-12-21",
+  "active": "docs/roadmap/R5.0/MASTER-ROADMAP.md",
+  "tasks": "docs/roadmap/R5.0/TASKS.json",
+  "revision": "R5.0",
   "status": "ACTIVE_UNIFIED_MASTER",
-  "precedence": "R4.1 is the sole active execution registry. R4 and reader-only R4.1 are historical provenance. Preserve existing ownership, branch isolation, approval and exact acceptance gates. No automatic release or source merge.",
+  "precedence": "R5.0 sole active development and coordination registry, incorporating all R4.1 and R4.5 residuals. Use carry-forward exact source records and distinct acceptance, existing owners and safety rules. Historical R4.1 and R4.5 are not competing queues. No blanket release or certification; legacy PGK deletion HOLD.",
   "historicalR4": {
     "schema": "gs-applabs.active-roadmap.v1",
     "effective": "2026-12-14",
@@ -29,5 +29,47 @@
     "revision": "R4-SYNC01",
     "packageMembers": 31,
     "reconciliation": "docs/roadmap/R4/RECONCILIATION-SYNC01.json"
+  },
+  "carryForward": "docs/roadmap/R5.0/R41-CARRY-FORWARD.json",
+  "historicalR41": {
+    "schema": "gs-applabs.active-roadmap.v1",
+    "effective": "2026-12-15",
+    "active": "docs/roadmap/R4.1/MASTER-ROADMAP.md",
+    "tasks": "docs/roadmap/R4.1/TASKS.json",
+    "revision": "R4.1",
+    "status": "ACTIVE_UNIFIED_MASTER",
+    "precedence": "R4.1 is the sole active execution registry. R4 and reader-only R4.1 are historical provenance. Preserve existing ownership, branch isolation, approval and exact acceptance gates. No automatic release or source merge.",
+    "historicalR4": {
+      "schema": "gs-applabs.active-roadmap.v1",
+      "effective": "2026-12-14",
+      "active": "docs/roadmap/R4/MASTER-ROADMAP.md",
+      "tasks": "docs/roadmap/R4/TASKS.json",
+      "claude": "docs/roadmap/R4/CLAUDE.md",
+      "visual": "docs/roadmap/R4/VISUAL-TASKS.json",
+      "repoLock": "docs/roadmap/R4/REPOSITORY-LOCK.json",
+      "ci": "docs/roadmap/R4/CI-EVIDENCE.json",
+      "packageCommit": "618b7f62dd834f326c59ec1d9af3627610bb2a20",
+      "package": "docs/roadmap/R4/GS-APP-LABS-R4-CLAUDE-HANDOFF.zip",
+      "sha256": "7854c9929a4bf71b28d16f10178b1847801ee393cb8d85c76f223e420c31d4dd",
+      "precedence": "R4 is the single coordination entry point; retain all R3 historical evidence and product roadmaps as source references. Reconcile any subsequent R3 or per-app delta into R4 before claiming a task. No automatic source merge or certification. Claude exclusively nonvisual; ChatGPT exclusively visual/UI/UX/art/graphics/wallpapers. Functional implementation then QA then installer.",
+      "status": "scope summaries reconstructed; original immutable R3 acceptance still needs recovery",
+      "counts": {
+        "verified": 112,
+        "implemented": 13,
+        "unassessed": 187,
+        "total": 312
+      },
+      "revision": "R4-SYNC01",
+      "packageMembers": 31,
+      "reconciliation": "docs/roadmap/R4/RECONCILIATION-SYNC01.json"
+    },
+    "sourceCommit": "95c990829e42e2f836c5c1bf50a9295c30903653",
+    "sourceBlob": "8e581182e70b55f20966bda04b8285231012c212",
+    "supersededForExecution": true
+  },
+  "historicalR45": {
+    "sourceCommit": "11d216699df813577473f4593c5f4a8f253901ed",
+    "path": "docs/roadmap/R4.5/TASKS.json",
+    "supersededForExecution": true
   }
 }

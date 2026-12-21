@@ -1,5 +1,8 @@
 # GS APP LABS — MASTER ROADMAP 4.1 (UNIFIED)
 
+> **SUPERSEDED FOR EXECUTION — 2026-12-21.** This is the preserved historical R4.1 ledger. The sole active standard is [R5.0](../R5.0/MASTER-ROADMAP.md), with all residual obligations in [R41-CARRY-FORWARD.json](../R5.0/R41-CARRY-FORWARD.json). The original text below is retained for provenance; its old authority claims are superseded.
+
+
 **SOLE ACTIVE MASTER · 15/12/2026 · CODE FIRST / CERTIFICATION LAST**
 
 Owner explicitly authorized R4 + R4.1 consolidation into R4.1. The historical R4 and reader-only R4.1 plans are superseded for execution, not deleted. Preserve existing per-package ownership (ChatGPT visual and reader work, original nonvisual/editorial assignments), branch isolation, exact delivery and consumer hash gates, and no release without approvals. Consolidating plans does not authorize unrelated product merges or changes to stable ABI.

@@ -1,5 +1,5 @@
-# Active master roadmap — R4.1 (unified)
+# Active master roadmap — R5.0 (unified)
 
-Use [R4.1/MASTER-ROADMAP.md](R4.1/MASTER-ROADMAP.md) and [R4.1/TASKS.json](R4.1/TASKS.json) as the sole active coordination and execution registry. Preserve existing ownership and approvals; code first, certification last. Do not duplicate execution or infer acceptance from historical metrics.
+**SOLE ACTIVE STANDARD · 2026-12-21 · owner approved.** Use [R5.0/MASTER-ROADMAP.md](R5.0/MASTER-ROADMAP.md), [R5.0/TASKS.json](R5.0/TASKS.json) and its [exact R4.1 carry-forward annex](R5.0/R41-CARRY-FORWARD.json) for all future development and progress. Complete existing R4.1 residuals first, then verified R5/R4.5 deltas; Source First / Content First, exact owners, code first and independent final acceptance last. Preserve the full predecessor evidence and distinct criterion acceptance. No duplicate execution, automatic release or certification. PGK legacy repository deletion stays HOLD.
 
-The [historical R4 master](R4/MASTER-ROADMAP.md), [R4 tasks](R4/TASKS.json), and [R4 SYNC01 handoff](R4/GS-APP-LABS-R4-CLAUDE-HANDOFF.zip) remain provenance, not separate execution queues. The original R4 pointer metadata is retained under historicalR4 in ACTIVE-ROADMAP.json.
+Historical [R4.1 snapshot](https://github.com/gs-applabs/gs-applabs/blob/95c990829e42e2f836c5c1bf50a9295c30903653/docs/roadmap/R4.1/TASKS.json) and [R4.5 source](https://github.com/gs-applabs/gs-applabs/blob/11d216699df813577473f4593c5f4a8f253901ed/docs/roadmap/R4.5/TASKS.json) are provenance, not separate execution queues. The original pointer and R4 history remain in ACTIVE-ROADMAP.json.
