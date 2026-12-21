@@ -210,6 +210,27 @@
             "latestObservedR41Head": "3bb7ef3d2687094ed7fa2de64d093b3b8d1b0a96",
             "parallelChanges": "Four later R4.1 commits, source paths disjoint from health-check patch; reconcile active candidate before integration; recheck all nine failures on exact latest merged candidate.",
             "noTransferredCertification": true
+          },
+          "currentR5Candidate": {
+            "branch": "chatgpt/r41-current-source-closure",
+            "mergeCommit": "90f000ba6577a68cea9d501d720f5b354c437685",
+            "parents": [
+              "3bb7ef3d2687094ed7fa2de64d093b3b8d1b0a96",
+              "9ede51336a6cd5e85ebe5a71d022f0125d79d270"
+            ],
+            "residualCommit": "f0e78ab0fea50188ba69fd90ba1b7e8247338a96",
+            "scope": "Seven approved presentation files reconciled with 22 disjoint later R4.1 files; existing motherboard and region blobs unchanged. Restore Bloatware section map, stable updater search anchor, conservative Visual C++ suffix protection, separate circular caption band, review existing four 14-language catalog shards and extend regression tests.",
+            "verification": {
+              "focusedRun": 50799678289,
+              "securityRun": 50799678272,
+              "snapshotRun": 50799678350,
+              "recoveryRun": 50799678265,
+              "installerRun": 50799678371,
+              "state": "pending/queued when observed; no new PASS asserted"
+            },
+            "sourceOnly": true,
+            "releaseAuthorized": false,
+            "nativeVisualAcceptance": false
           }
         }
       }
@@ -677,7 +698,50 @@
         "CINEMATIC",
         "Opsis-O24"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "currentR41ResidualEvidence": {
+        "sourceCommit": "17ba2f52d7d4da2116c62f5b41594e341452b1e6",
+        "branch": "roadmap/r41-5-spectrum-brand",
+        "productionRun": 50793731714,
+        "renderJobs": {
+          "passed": 2,
+          "total": 2
+        },
+        "webviewJobs": {
+          "passed": 4,
+          "total": 4
+        },
+        "regressionRun": 50793731578,
+        "regressionJobs": {
+          "passed": 2,
+          "total": 2
+        },
+        "candidates": [
+          {
+            "profile": "2k",
+            "width": 2560,
+            "height": 1440,
+            "fps": 30,
+            "frames": 240,
+            "bytes": 519680,
+            "sha256": "a5d63fbdb87729d39f487765a9de53b89469ae493fec14f806a9e3a4c94f58ab",
+            "artifactId": 17435420212
+          },
+          {
+            "profile": "4k",
+            "width": 3840,
+            "height": 2160,
+            "fps": 30,
+            "frames": 240,
+            "bytes": 859867,
+            "sha256": "30786f6e25edccb614c3a745220ff2eac48c2e38d92b689be8c549ed7decf405",
+            "artifactId": 17435107709
+          }
+        ],
+        "scope": "Actual VP9 candidate generation, independent ffprobe/hash and published WebView2 decode/pointer/fallback on hosted runners; not full wallpaper art, physical GPU, installer, final package or Scene Director acceptance.",
+        "finishedWallpaperPacks": 0,
+        "targetWallpaperPacks": 24
+      }
     },
     {
       "id": "OPS-04",
@@ -755,7 +819,7 @@
       ],
       "scopedImplementation": {
         "scope": "owner-approved scan information arrangement; existing artwork and regions unchanged",
-        "status": "SOURCE_IMPLEMENTED_SCOPED_TESTS_PASS_FULL_CI_FAILURE",
+        "status": "RECONCILED_IN_DEVELOPMENT_CANDIDATE_RESIDUAL_FIXES_CI_PENDING",
         "evidence": {
           "repository": "gs-applabs/GearWin",
           "branch": "feature/r5-healthcheck-presentation",
@@ -816,6 +880,27 @@
             "latestObservedR41Head": "3bb7ef3d2687094ed7fa2de64d093b3b8d1b0a96",
             "parallelChanges": "Four later R4.1 commits, source paths disjoint from health-check patch; reconcile active candidate before integration; recheck all nine failures on exact latest merged candidate.",
             "noTransferredCertification": true
+          },
+          "currentR5Candidate": {
+            "branch": "chatgpt/r41-current-source-closure",
+            "mergeCommit": "90f000ba6577a68cea9d501d720f5b354c437685",
+            "parents": [
+              "3bb7ef3d2687094ed7fa2de64d093b3b8d1b0a96",
+              "9ede51336a6cd5e85ebe5a71d022f0125d79d270"
+            ],
+            "residualCommit": "f0e78ab0fea50188ba69fd90ba1b7e8247338a96",
+            "scope": "Seven approved presentation files reconciled with 22 disjoint later R4.1 files; existing motherboard and region blobs unchanged. Restore Bloatware section map, stable updater search anchor, conservative Visual C++ suffix protection, separate circular caption band, review existing four 14-language catalog shards and extend regression tests.",
+            "verification": {
+              "focusedRun": 50799678289,
+              "securityRun": 50799678272,
+              "snapshotRun": 50799678350,
+              "recoveryRun": 50799678265,
+              "installerRun": 50799678371,
+              "state": "pending/queued when observed; no new PASS asserted"
+            },
+            "sourceOnly": true,
+            "releaseAuthorized": false,
+            "nativeVisualAcceptance": false
           }
         }
       },
@@ -888,7 +973,14 @@
         "GearWin-W03",
         "GearWin-W05"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "currentR41ResidualEvidence": {
+        "commit": "f0e78ab0fea50188ba69fd90ba1b7e8247338a96",
+        "branch": "chatgpt/r41-current-source-closure",
+        "scope": "Existing circular updater caption bands and stable search anchor; prior R4.1 outcome badges retained. Existing Bloatware fixes, no separate updater owner.",
+        "run": 50799678289,
+        "status": "pending; not a full GW-03 implementation or acceptance"
+      }
     },
     {
       "id": "GW-04",
