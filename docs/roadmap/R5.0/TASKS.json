@@ -140,11 +140,21 @@
         "completeTrees": 163,
         "uniqueMarkdownBlobs": 278,
         "uniqueTargetedCodeBlobs": 91,
-        "documentRetrievalEvidenceCount": 46,
+        "documentRetrievalEvidenceCount": 117,
         "semanticReviewComplete": false,
         "latestInspectedDevelopmentHead": "04816965d52e71d4f79da5208412cbb9ae0b2448",
         "preserveKeyboardCompatibilityGate": true,
-        "preserveWebView2ProcessFreezeRetirement": true
+        "preserveWebView2ProcessFreezeRetirement": true,
+        "contentPathEvidence": {
+          "capitalEntries": 52,
+          "capitalPathsPresent": 52,
+          "islandEntries": 93,
+          "islandPathsPresent": 93,
+          "rightsCertified": false,
+          "visualCertified": false,
+          "legacySpriteReconciliationPending": 4
+        },
+        "historicalReferenceReview": "Source First III"
       }
     }
   },
