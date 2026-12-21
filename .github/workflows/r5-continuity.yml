@@ -18,5 +18,5 @@ jobs:
         with:
           fetch-depth: 0
           persist-credentials: false
-      - name: Exercise actual pinned continuity gate with isolated Git fixtures
+      - name: Exercise actual candidate continuity gate with isolated Git fixtures
         run: python3 .github/scripts/test-r5-continuity.py

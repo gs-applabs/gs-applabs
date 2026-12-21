@@ -43,9 +43,14 @@ jobs:
           def records(ref,optional=False):
               data=read(ref,journal,optional)
               out={}
-              for m in re.finditer(r"<!-- R5-CONTINUITY (\{[^\r\n]*\}) -->",data):
+              # Reject damaged markers rather than silently ignoring them.
+              starts=list(re.finditer(r"<!--\s*R5-CONTINUITY\b",data))
+              for start in starts:
+                  line=data[start.start():].splitlines()[0]
+                  m=re.match(r"<!-- R5-CONTINUITY (\{[^\r\n]*\}) -->",line)
+                  if not m:raise ValueError("Malformed R5-CONTINUITY record")
                   item=json.loads(m.group(1))
-                  if not isinstance(item,dict) or not item.get("id") or item["id"] in out:raise ValueError("Invalid/duplicate continuity ID")
+                  if not isinstance(item,dict) or not isinstance(item.get("id"),str) or not item["id"].strip() or item["id"] in out:raise ValueError("Invalid/duplicate continuity ID")
                   out[item["id"]]=item
               return out
           old,new=records(before,True),records(after)
@@ -54,9 +59,19 @@ jobs:
           ext={".cs",".fs",".vb",".xaml",".csproj",".fsproj",".sln",".props",".targets",".c",".cpp",".h",".rs",".go",".java",".kt",".swift",".js",".jsx",".mjs",".cjs",".ts",".tsx",".css",".scss",".html",".py",".ps1",".sh",".bat",".cmd",".iss",".nsi",".svg",".ico",".png",".jpg",".jpeg",".webp",".gif",".avif",".mp4",".webm",".dll",".exe",".ttf",".otf"}
           def substantive(p):
               q=p.lower()
-              if q in {" .github/workflows/r5-continuity.yml".strip(),".github/workflows/r5-continuity-reusable.yml"}:return False
-              if q.startswith("docs/") and q.endswith((".md",".json")):return False
-              return Path(q).suffix in ext or q.startswith((".github/workflows/","installer/","installers/")) or q in {"package.json","package-lock.json","global.json","nuget.config"}
+              leaf=Path(q).name
+              suffix=Path(q).suffix
+              # Instructions and the guard itself are not exempt.
+              if leaf in {"agents.md","claude.md","gemini.md","copilot-instructions.md","codeowners",".gitattributes",".gitignore",".gitmodules","dockerfile","makefile"}:return True
+              if q.startswith((".github/workflows/",".github/actions/","installer/","installers/")):return True
+              if suffix in ext:return True
+              # Runtime/build/configuration sources, including nested manifests and locales.
+              if leaf in {"package.json","package-lock.json","pnpm-lock.yaml","yarn.lock","global.json","nuget.config","packages.config","requirements.txt","pyproject.toml","cargo.toml","cargo.lock","vercel.json","docker-compose.yml","docker-compose.yaml"}:return True
+              if suffix in {".json",".jsonc",".xml",".config",".yaml",".yml",".toml",".ini",".resx",".rc",".manifest",".lock"}:
+                  return q.startswith(("src/","wpf/","app/","apps/","lib/","libs/","packages/","config/","configs/","resources/","locales/","themes/","wallpapers/","addons/","tests/","tools/","assets/")) or "/" not in q
+              # Bulk corpus/documentation outside runtime/config roots remains governed
+              # by the existing editorial/source integrity pipeline, not this gate.
+              return False
           required={p for p in changed if substantive(p)}
           coverage=set()
           def nonempty(x):return isinstance(x,str) and bool(x.strip())
@@ -67,7 +82,7 @@ jobs:
               for field in ("requirements","paths","preserve"):
                   if not isinstance(e.get(field),list) or not e[field] or not all(nonempty(x) for x in e[field]):raise ValueError(k+": invalid "+field)
               sha=e.get("baseline","")
-              if not re.fullmatch(r"[a-f0-9]{40}",sha) or sha==after or subprocess.run(["git","merge-base","--is-ancestor",sha,after]).returncode:raise ValueError(k+": baseline is not an exact prior ancestor")
+              if not isinstance(sha,str) or not re.fullmatch(r"[a-f0-9]{40}",sha) or sha==after or subprocess.run(["git","merge-base","--is-ancestor",sha,after]).returncode:raise ValueError(k+": baseline is not an exact prior ancestor")
               coverage.update(e["paths"])
           missing=required-coverage
           if missing:raise ValueError("New R5-CONTINUITY record required for: "+", ".join(sorted(missing)))

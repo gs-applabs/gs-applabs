@@ -8,7 +8,7 @@ import tempfile
 import textwrap
 import unittest
 
-PIN = "9ea53a9ea823db4dfe0fdef574ff30402bc99c8e"
+PIN = "HEAD"  # Exercise the actual candidate workflow, not an earlier version.
 WORKFLOW = ".github/workflows/r5-continuity-reusable.yml"
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -179,6 +179,58 @@ class ContinuityGateTests(unittest.TestCase):
         self.change_source()
         self.append(self.record(baseline=mid))
         self.check(self.commit("scoped change"))
+
+
+    def test_nested_runtime_json_requires_evidence(self):
+        self.put("wpf/App/Locales/el.json", '{"text":"fixture"}')
+        self.check(self.commit("locale change"), expected_error="wpf/App/Locales/el.json")
+
+    def test_nested_config_requires_evidence(self):
+        self.put("src/App/settings.config", "<configuration/>")
+        self.check(self.commit("runtime config"), expected_error="src/App/settings.config")
+
+    def test_nested_package_manifest_requires_evidence(self):
+        self.put("frontend/package.json", '{"name":"fixture"}')
+        self.check(self.commit("nested dependency change"), expected_error="frontend/package.json")
+
+    def test_instruction_edit_with_tokens_requires_evidence(self):
+        self.put("AGENTS.md", "R5-CONTINUITY docs/roadmap/R5.0/MASTER-ROADMAP.md docs/roadmap/R5.0/TASKS.json ROADMAP.md\nchanged decision\n")
+        self.check(self.commit("instruction edit"), expected_error="AGENTS.md")
+
+    def test_claude_instruction_requires_evidence(self):
+        self.put("CLAUDE.md", "new instruction\n")
+        self.check(self.commit("Claude instructions"), expected_error="CLAUDE.md")
+
+    def test_gate_caller_change_requires_evidence(self):
+        self.put(".github/workflows/r5-continuity.yml", "name: altered\n")
+        self.check(self.commit("gate caller change"), expected_error=".github/workflows/r5-continuity.yml")
+
+    def test_gate_implementation_change_requires_evidence(self):
+        self.put(".github/workflows/r5-continuity-reusable.yml", "name: altered\n")
+        self.check(self.commit("gate change"), expected_error=".github/workflows/r5-continuity-reusable.yml")
+
+    def test_malformed_marker_rejected_even_without_source_changes(self):
+        self.put("ROADMAP.md", "# Journal\n<!-- R5-CONTINUITY {broken\n")
+        self.check(self.commit("broken marker"), expected_error="Malformed R5-CONTINUITY record")
+
+    def test_non_string_id_rejected(self):
+        self.append(self.record(id=17))
+        self.check(self.commit("invalid record id"), expected_error="Invalid/duplicate continuity ID")
+
+    def test_non_string_baseline_rejected(self):
+        self.change_source()
+        self.append(self.record(baseline=17))
+        self.check(self.commit("invalid baseline type"), expected_error="baseline is not an exact prior ancestor")
+
+    def test_editorial_fixture_outside_runtime_roots_not_globally_blocked(self):
+        self.put("corpus/example.json", '{"id":"fixture"}')
+        self.check(self.commit("editorial fixture"))
+
+    def test_instruction_and_config_change_with_record_allowed(self):
+        self.put("CLAUDE.md", "read AGENTS.md\n")
+        self.put("src/App/settings.json", '{"fixture":true}')
+        self.append(self.record(paths=["CLAUDE.md","src/App/settings.json"]))
+        self.check(self.commit("recorded instructions and config"))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
