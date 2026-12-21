@@ -18,6 +18,9 @@ Published 3.1.1 at 1f9cd67: 640/640 tests, 4/4 workflows; master 4fc2eb3: 645/64
 | UX-09 | Unified visual acceptance: OPSIS.UI 0.7.0 + Signature Glass, original branding and approved R7 intro, shared vector icons, tokens and states, tooltips/help and native/fallback composition | Actual application screenshots for each module/layout, light/dark and representative locales/DPI, all 20 skins and all 20 locales checked for strings/layout; no generic mockup as final evidence; intro asset hash and playback acceptance |
 | UX-10 | Consolidated final certification after code and visualization closure | Exact candidate: complete inventory mapping, all regression suites, security, installer install/upgrade/repair/rollback/uninstall, real data migration, host integration and native Windows/Linux capability matrix, actual screenshot artifacts and separate physical hardware gates; no new release without approval |
 
+## Shared visualizer content with OPSIS Spectrum
+[Hardware and Music Integration](HARDWARE-MUSIC-INTEGRATION.md) is mandatory for UX-02/03/09 and R45-MED-05. Preserve the existing 20 common animated visualizers and Album Art, converge versioned IDs/recipes/palettes and compatible renderer artifacts, test both hosts, allow optional consented desktop handoff, avoid duplicate capture/DSP and count shared creative assets once. Source presence is not runtime or live IPC certification.
+
 ## Global interaction contract
 - Basic mode exposes everyday tasks; advanced categories retain every option with plain-language tooltip, units/range/default/side effects, keyboard focus and per-control/category reset. Dangerous/destructive actions require explicit confirmation; search only navigates.
 - Unified semantic vector iconography; OPSIS.UI 0.7.0 exact producer pin and Signature Glass with accessible non-glass fallback. Preserve 20 skins, 20 languages, R7 intro, approved official logo, existing data and preferences.
