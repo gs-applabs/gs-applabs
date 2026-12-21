@@ -114,12 +114,32 @@
 - **Ολοκληρωμένα / scoped evidence:** Exact candidate provider, reproducible DLL, historical design exports 9/9; 55/75 cinematic observed/implemented historical
 - **Εκκρεμή:** Production pin coordination, actual all consumer/native/physical acceptance, cinematic output, Linux
 
-### Ιστοσελίδα / διανομή
-- Repo: [gs-applabs](https://github.com/gs-applabs/gs-applabs); 4 branches; selected SHA [45f6f1b](https://github.com/gs-applabs/gs-applabs/commit/45f6f1bb74e1ed03d856bcc1d1c2d0a2e95975a5).
-- **Τεσταρισμένα:** Roadmap readback PASS; no website runtime tests verified
-- **Runs:** —
-- **Ολοκληρωμένα / scoped evidence:** Active unified roadmap; website separate runtime acceptance
-- **Εκκρεμή:** Real pages/screenshots/downloads, responsiveness, trust center, release manifest
+### Ιστοσελίδα / διανομή — ULTRA GIGA WEBSITE PASS 25
+
+Η προηγούμενη ένδειξη «δεν επαληθεύτηκαν runtime tests» αντικαθίσταται από τα ακριβή browser/CI αποτελέσματα που υποδείχθηκαν από τον ιδιοκτήτη και επαληθεύτηκαν στους δύο κύκλους εκτέλεσης.
+
+| Κριτήριο | PASS 24 / 50662912572 | PASS 25 / 50722444193 |
+|---|---:|---:|
+| Δειγματοληπτική αντίθεση | 1042/1042 | 1040/1040 |
+| Κάτω από όριο / διαγνωστικά σφάλματα | 0 / 0 | 0 / 0 |
+| Επανέλεγχοι 18 διορθώσεων | 18/18 | 18/18 |
+| Ελάχιστη αναλογία των 18 σημείων | 5,413:1 | 5,413:1 |
+| axe cases χωρίς violations | 48/48 | 48/48 |
+| Keyboard cases | 4/4 | 4/4 |
+| Lighthouse medians: Home desktop/mobile, Features desktop/mobile | 100 / 98 / 100 / 100 | 100 / 98 / 100 / 100 |
+| Μέση τιμή τεσσάρων διαμέσων Performance | 99,5/100 | 99,5/100 |
+| Lighthouse performance runs ≥95 | 12/12 | 12/12 |
+| Publication Readiness | PASS | PASS |
+| Verify job | PASS | PASS |
+| Publish website step | SKIPPED | SKIPPED |
+
+- [Run 50662912572](https://github.com/gs-applabs/gs-applabs/actions/runs/50662912572) — commit 320c8038e4443414d1fe62b84ef79f745c7addf3, verify logs 156333203062.
+- [Run 50722444193](https://github.com/gs-applabs/gs-applabs/actions/runs/50722444193) — commit [20bb2c5](https://github.com/gs-applabs/gs-applabs/commit/20bb2c5ec7242d47339f6aa556ed3eef73df7be8), verify logs 156517571511, completed SUCCESS. Publication-readiness JSON reports 1040 sampled, zero below threshold, 18 regression passes, 4 keyboard cases, 48 axe cases and 51 incomplete rule records. Local lab, not field Core Web Vitals.
+- Owner-supplied PASS 25 ledger: prior 1020/1038 contrast (98.27%), corrected 1042/1042 (100%), minimum 3.662→5.413; publication protection engine tests 27/27 (previous 15), download catalogue 28/28, file integrity 455/455, seven local preview routes; branding, sampled contrast, Lighthouse target, keyboard and offline runtime marked 100% within their own scopes. The 27/28, 455 and seven-route counts are retained as owner-provided evidence, not independently re-executed or verified from these logs.
+- **Completed, scoped:** automated publication protection against regression, browser contrast corrections, lab performance and keyboard checks, publication readiness. No claim of live deployment or full WCAG compliance.
+- **Remaining:** manual WCAG review (including incomplete axe records and video captions), actual physical-device checks, latest authentic product screenshots and approved R7 intros, SourceForge authorization and GitHub Pages configuration/deployment. Publication gate PASS is not publication itself. Historical 0/9 R4.1 VERIFIED figures remain frozen historical counts; no automatic certification transfer into the 71 current R5 packages.
+- Documentation [9588f7e](https://github.com/gs-applabs/gs-applabs/commit/9588f7eee664bfdc3592f2c62b48c407e6aeb4ac), historical R4.1 ledger [be384fd](https://github.com/gs-applabs/gs-applabs/commit/be384fddf59d9439bf103920b50ba287b3971be4). R5 remains sole active standard.
+
 
 ## 4. Πλήρης κατάλογος 71 πακέτων R5
 
