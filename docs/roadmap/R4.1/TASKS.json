@@ -25103,6 +25103,34 @@
       },
       "productionCount": 0,
       "certificationCreditAdded": 0
+    },
+    "signatureMouseResponse": {
+      "state": "implemented-candidate; exact runtime tests pending",
+      "existingSceneId": "opsis-glass-signature",
+      "sourceCommit": "b2c1a6d6adc493e4fb87f342f649bac5a47bc6cb",
+      "head": "7d777a7b2c0f5267770c5b2f18f0fc1595b883a1",
+      "branch": "roadmap/r41-5-spectrum-brand",
+      "changes": [
+        "Reuse existing local v1 pointer subscription and animation loop",
+        "Masked cursor-following light and bounded peripheral ribbon/floor refraction in existing WebGL and Canvas2D backends",
+        "Per-scene bilingual strength slider 0..1, default 0.65; disable/reduced-motion/pause retire subscription",
+        "Retain original approved scene, reflection mask, posters, emblem and CSP"
+      ],
+      "assetBlobs": {
+        "scene": "8c527918611a5df7a5506b7b10ad9c740e119dbe",
+        "mask": "62b84c49241d2c16a1b1a72b2ddb7ed7212cfefd",
+        "posterPng": "a9e3a5706b96e408a714671a07e9a10d612e6211",
+        "posterWebp": "73392080c22683f1d2a87dcea1870b9b23573594"
+      },
+      "priorApiEvidence": {
+        "run": 50779179861,
+        "windows2022": "PASS",
+        "windows2025": "PASS"
+      },
+      "currentRun": 50783268750,
+      "validation": "Actual published child-frame fixed-time WebGL and Canvas2D pixel comparisons; synthetic parent messages; compare zero strength with neutral; verify subscription retirement; no physical acceptance yet",
+      "productionCountAdded": 0,
+      "limitations": "Existing scene enhancement only, not a new WebM hybrid package; 24 planned production targets unchanged; no new certification credit."
     }
   }
 }
