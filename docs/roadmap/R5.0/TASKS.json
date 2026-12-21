@@ -1,0 +1,3020 @@
+{
+  "schemaVersion": 1,
+  "revision": "5.0-unified",
+  "date": "2026-12-21",
+  "status": "UNIFIED_FUTURE_PLAN_INACTIVE",
+  "executionAuthorized": false,
+  "authority": "Owner directs merger of outstanding R4.5 into R5.0. No separate R4.5 execution queue or activation milestone. R4.1 remains sole active master until evidence closure and explicit R5 activation.",
+  "sources": {
+    "r45Registry": {
+      "url": "https://github.com/gs-applabs/gs-applabs/blob/roadmap/r4.5-draft/docs/roadmap/R4.5/TASKS.json",
+      "blob": "35a3eb59e823721b7528e72ac9807f95deea1e5b"
+    },
+    "r5MasterBeforeMerge": {
+      "url": "https://github.com/gs-applabs/gs-applabs/blob/roadmap/r5.0-draft/docs/roadmap/R5.0/MASTER-ROADMAP.md",
+      "blob": "b9bc05420896c8aff959f70396ed25ca88ddf346"
+    },
+    "r5MediaUX": {
+      "url": "https://github.com/gs-applabs/gs-applabs/blob/roadmap/r5.0-draft/docs/roadmap/R5.0/MEDIA-SUITE-ULTIMATE-UX.md",
+      "blob": "40c7a5c197804de5ea11e8e86ce01c117bbd6ad0"
+    },
+    "r41": "../R4.1/TASKS.json"
+  },
+  "counts": {
+    "originalR5Records": 44,
+    "importedR45Records": 65,
+    "mappedToExistingR5": 38,
+    "additionalStandalone": 27,
+    "uniquePlanningWorkstreams": 71,
+    "totalRequirementRecords": 109,
+    "retiredAliases": 4
+  },
+  "activation": {
+    "requiresR41FullClosure": true,
+    "requiresR41Acceptance": true,
+    "requiresExplicitOwnerApproval": true,
+    "requiresFinalBaselineDeltaAudit": true,
+    "requiresFeasibilityAndFreeSourceGate": true,
+    "requiresLinuxArchitectureAdmission": true,
+    "requiresNativeOwnershipDesignAdmission": true,
+    "requiresSeparateR45Activation": false,
+    "requiresExplicitR5Approval": true
+  },
+  "policy": {
+    "noMandatoryPaidDependencies": true,
+    "noThinContent": true,
+    "completeWorkNotSample": true,
+    "existingR41ObligationsRemainR41": true,
+    "editorialPriority": "translation and full philological review before ancillary reader features",
+    "sourcePlan": "PRODUCTION-AND-SOURCES.md",
+    "corpusVault": {
+      "mode": "local-first hybrid GitHub",
+      "initialTextBudgetGB": 20,
+      "mandatoryPaidStorage": false,
+      "networkOnCacheHit": false,
+      "rightsAllowlist": true,
+      "canonicalOwnerPreserved": true,
+      "localDiskAccess": "not available in this chat; user or explicitly authorized local execution required",
+      "durableCrossSession": "GitHub manifests and allowed text shards"
+    },
+    "crossPlatform": {
+      "mandatory": true,
+      "windows": "win-x64 existing functionality preserved",
+      "linux": "native desktop linux-x64; broad modern distro compatibility; explicit per-feature capabilities",
+      "arm64": "optional later validation, not assumed",
+      "desktopFramework": "Avalonia open-source candidate, Electron existing; platform adapters",
+      "distroCertification": "actual tested versions only; capability-based best effort for other compatible distributions",
+      "noMandatoryWineOrPaidRuntime": true,
+      "noPlatformFeatureFabrication": true,
+      "annex": "LINUX-COMPATIBILITY.md",
+      "allNewFeaturesRequirePlatformDisposition": true
+    },
+    "nativeOwnership": {
+      "id": "R45-NATIVE-OWNER-CONTRACT",
+      "mandatory": true,
+      "annex": "NATIVE-OS-COEXISTENCE.md",
+      "default": "Respect current owner and user preference; native-first for new configuration only after supported functional admission; never silently migrate.",
+      "modes": [
+        "auto",
+        "native",
+        "gs",
+        "off"
+      ],
+      "experimental": "Explicit isolated lab opt-in only; no automatic ViVeTool changes or undocumented native writes.",
+      "oneOwnerPerResource": true,
+      "resourceScope": "user/session/desktop/display or system-wide as appropriate; global owner if native capability cannot be separated",
+      "failClosed": true,
+      "requireReviewedRevalidationAfterOsChange": true,
+      "requireRealPerformanceComparison": true,
+      "existingR41ObligationsRemainR41": true
+    }
+  },
+  "rule": "All original scopes, acceptance, dependencies and repository owners retained. Mapping is planning consolidation only, not proof of equivalent scope. Resolve dependencies through canonicalWorkstream; execute only verified missing deltas, no duplicate engine or credit. Preserve distinct acceptance and actual repository ownership for cross-app packages. Existing implemented baseline features are not redone. R4.1 obligations remain in R4.1.",
+  "workstreams": [
+    {
+      "id": "CORE-01",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "scopeAndAcceptance": "shared command IDs/searchable actions/keyboard remapping; one command owner per app, test focus and conflict handling.",
+      "origin": "R5.0",
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CORE-02",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "scopeAndAcceptance": "typed local automation/events with capability/consent boundary; test replay/dedup and unauthorized denial, no arbitrary privileged shell.",
+      "origin": "R5.0",
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CORE-03",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "scopeAndAcceptance": "optional encrypted portable incremental backup with migration preview, checksums, restore dry-run; test cross-version restore and corruption, reuse existing backup/repair owners.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-GOV-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CORE-04",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "scopeAndAcceptance": "adaptive beginner/pro layouts, docking/saved panels, semantic tokens, accessible status; real 100–200% DPI, narrow/wide and reduced motion/contrast tests.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-UI-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CORE-05",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "scopeAndAcceptance": "performance lab: measured cold/warm startup, idle CPU/GPU, memory/handles, large-data workflows and reproducible baseline; no invented metrics.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-GOV-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CORE-06",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "scopeAndAcceptance": "distribution: existing updater/repair plus build provenance, SBOM, signed manifest verification, opt-in staged channels/rollback, offline packs; reject tampered/wrong channel, preserve profile, one progress window. Signing requires keys.",
+      "origin": "R5.0",
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "OPS-01",
+      "repository": "gs-applabs/Opsis",
+      "scopeAndAcceptance": "desktop choreography with editable rules/transition previews, per-monitor mapping and reversible journal; unplug/mixed-DPI tests.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-OPS-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "OPS-02",
+      "repository": "gs-applabs/Opsis",
+      "scopeAndAcceptance": "Living Earth weather/season/daylight scenes, Greek and European capitals, realistic vegetation/cloud/water with deterministic seeds and fallback; real 2K/4K assets and playback, pause under load.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-OPS-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "OPS-03",
+      "repository": "gs-applabs/Opsis",
+      "scopeAndAcceptance": "Scene Director: existing renderer with keyframe curves/camera/layers/materials, proxy and hardware budgets; real authored/exported scene and installed playback.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-UI-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "OPS-04",
+      "repository": "gs-applabs/Opsis",
+      "scopeAndAcceptance": "workspace studio with application layouts, per-context dashboard and change rehearsal; consented apply/rollback and resource budget; no duplicate R45 workspace engine.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-OPS-06"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "GW-01",
+      "repository": "gs-applabs/GearWin",
+      "scopeAndAcceptance": "Explainable system health: weighted observable metrics, show missing sensors/confidence and recommendations, no fake 100% score; known-good/bad/unknown fixtures.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-GW-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "GW-02",
+      "repository": "gs-applabs/GearWin",
+      "scopeAndAcceptance": "Diagnostic recorder: time-correlated telemetry and incident replay, process/resource attribution without unsupported causality; bounded recording, actual fixture.",
+      "origin": "R5.0",
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "GW-03",
+      "repository": "gs-applabs/GearWin",
+      "scopeAndAcceptance": "Safe maintenance planner: dependency/risk preview, update/SDIO per-device evidence, rollback journal, circular update control, no automatic privileged install; real sandbox/device gates.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-GW-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "GW-04",
+      "repository": "gs-applabs/GearWin",
+      "scopeAndAcceptance": "Gaming and Storage command center: game/library compatibility, selective profiles, storage map, large-file review, before/after reproducible benchmarks; no unsafe deletion or unverifiable FPS promises.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-GW-03",
+        "R45-GW-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "KOM-01",
+      "repository": "gs-applabs/Kombos",
+      "scopeAndAcceptance": "local workflow studio with typed input/output, versioned templates, checkpoint resume and explicit write approval; real replay and cost cap.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-KOM-01",
+        "R45-KOM-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "KOM-02",
+      "repository": "gs-applabs/Kombos",
+      "scopeAndAcceptance": "research workspace over existing R45 local retrieval: citation verification, evidence notebook, export and purge; offline corpus fixture.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-KOM-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "KOM-03",
+      "repository": "gs-applabs/Kombos",
+      "scopeAndAcceptance": "provider control plane: per-task routing rules, local-first capability negotiation and eval dashboards with real recorded results; no paid service needed for baseline, no fabricated scores.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-KOM-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "NEWS-01",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "scopeAndAcceptance": "event dossier: cross-source timeline, correction/version differences, provenance and source independence indicators; evaluate real lawful feed fixtures, no fabricated article content.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-NEWS-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "NEWS-02",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "scopeAndAcceptance": "research dashboards: saved entities, alerts with duplicate suppression, explainable relevance, export briefings with links; offline/online failover and source freshness.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-NEWS-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "NEWS-03",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "scopeAndAcceptance": "market workbench: watchlists, normalized history, comparative overlays and economic events; timestamp, currency, delayed/stale labeling and actual provider limits. No invented live quotes or paid-feed claims.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-NEWS-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CHR-01",
+      "repository": "gs-applabs/san-shmera",
+      "scopeAndAcceptance": "interactive historical atlas with time slider and source-backed event/person/place relations; real historical sources, uncertainty and conflicting dates.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-CHR-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CHR-02",
+      "repository": "gs-applabs/san-shmera",
+      "scopeAndAcceptance": "heritage exhibition builder: thematic timelines, images, biographies, narrative trails, offline packs with rights; complete exhibitions, not samples.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-CHR-02",
+        "R45-CHR-03",
+        "R45-CHR-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "CHR-03",
+      "repository": "gs-applabs/san-shmera",
+      "scopeAndAcceptance": "family history research notebook: evidence links, duplicate/relationship review, GEDCOM round-trip, calendar/DST verification; privacy-first local storage.",
+      "origin": "R5.0",
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "ENF-01",
+      "repository": "gs-applabs/EnfiaPro",
+      "scopeAndAcceptance": "property change diff and explainable tax reconciliation with per-rule source/year, amounts and uncertainties; official forms and verified assessments, no invented rules.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-ENF-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "ENF-02",
+      "repository": "gs-applabs/EnfiaPro",
+      "scopeAndAcceptance": "property scenario workspace: E9 variations, non-destructive comparison, map/geometry where lawfully available, audit trail; no filing actions or authoritative property boundaries inferred.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-ENF-02",
+        "R45-ENF-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "ENF-03",
+      "repository": "gs-applabs/EnfiaPro",
+      "scopeAndAcceptance": "accounting portfolio: bulk Excel import review, duplicate/missing-field checks, historical comparisons, evidence pack export and encrypted client separation; fixture and access/privacy tests. Legal acceptance separate.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-ENF-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "HEL-01",
+      "repository": "gs-applabs/HELLENIKA",
+      "scopeAndAcceptance": "critical-edition workspace: compare lawful witnesses/editions, link uncertain readings, Greek/English alignment and citations; actual source evidence, no duplicate glossary/morphology.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-HEL-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "HEL-02",
+      "repository": "gs-applabs/HELLENIKA",
+      "scopeAndAcceptance": "corpus production: reuse R45 LIT vault, incremental dedup/hash, resumable translations and independent editorial sampling; complete source-led corpus before ancillary enhancements. Human scholarly review separate.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-HEL-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "HEL-03",
+      "repository": "gs-applabs/HELLENIKA",
+      "scopeAndAcceptance": "professional reader exports: study editions with notes/citations, glossary and aligned text, PDF/EPUB only where supported/rights-cleared; actual rendered output and stable references.",
+      "origin": "R5.0",
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "PGK-01",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "scopeAndAcceptance": "complete rights-cleared editions with aligned source/translation, independent philological review, variant notes and per-work provenance; no counting drafts as approved translations.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-PGK-02",
+        "R45-PGK-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "PGK-02",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "scopeAndAcceptance": "publishing studio: original covers/back covers/illustrations consistent with approved style, typography, proof and reproducible print/digital exports; real assets, rights and actual export.",
+      "origin": "R5.0",
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "PGK-03",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "scopeAndAcceptance": "literary research and learning: cross-work evidence, themes, movements, reading journals, notes and annotated comparisons; actual cited excerpts and privacy-safe local storage; content first.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-PGK-01",
+        "R45-PGK-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WEB-01",
+      "repository": "gs-applabs/gs-applabs",
+      "scopeAndAcceptance": "product studio: actual interactive walkthroughs, screen/video evidence, verified release downloads per OS, accessibility/mobile, versioned changelogs.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-WEB-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WEB-02",
+      "repository": "gs-applabs/gs-applabs",
+      "scopeAndAcceptance": "transparent trust center: release manifest/hash, OS capability matrix, measured quality/status, known limitations, support guides and diagnostics redaction; no fabricated availability/certification.",
+      "origin": "R5.0",
+      "inheritedIds": [
+        "R45-WEB-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-01",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Unified navigation: Home/Now Playing, Music, Audio Enhancer, Video, Subtitles, Photo Studio, Converter, Settings; persistent context bar, contextual commands, category cards, basic/advanced views, responsive navigation and shortcuts",
+      "acceptance": "Every existing command mapped to stable ID and reachable via menus or search; no orphaned screens; restore last workspace and settings safely",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-02",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Music: album/artist/genre/folder/playlist, queue, cover grid/list, track details, editable metadata with preview, smart collections and configurable player panels",
+      "acceptance": "Existing playback, queue, metadata, playlists, resume and keyboard actions survive redesign; real supported files, missing-file and corrupted metadata tests; reuse R45-MED-01",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [
+        "R45-MED-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-03",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Enhancer: basic sound profile; advanced EQ, dynamics, spatial, loudness, filters and device-specific controls only where DSP supports them; per-control and category reset, A/B bypass, numeric values and units, signal/clipping indicator sourced from actual engine",
+      "acceptance": "Existing DSP mappings/ranges/presets intact; changes apply exactly once, reset only selected scope; physical endpoint and clipping evidence separately required; reuse R45-MED-02",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [
+        "R45-MED-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-04",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Video: unobtrusive transport, chapters, tracks, playback speed, fullscreen/mini player, advanced video settings; independent subtitles center for import, selection, styling, timing, preview, synchronization and batch operations",
+      "acceptance": "Real playback and subtitle round-trip including Linux, keyboard and accessibility, existing subtitle paths and formats retained; preserve original files; integrate R45-MED-03",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [
+        "R45-MED-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-05",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Photo Studio: browser/catalog, collection filters, compare, edit workspace with histogram where supported, non-destructive edit history, collage, metadata, batch preview and export",
+      "acceptance": "Original bytes preserved; actual edits and exports, EXIF/ICC and supported codec checks, collage and batch regressions; use R45-MED-04; no claims for unsupported RAW/HEIC",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [
+        "R45-MED-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-06",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Converter: unified jobs for existing audio/video/photo/subtitle operations where compatible; source/output preview, presets, codec/container validation, queue reorder/pause/cancel/retry where backend supports, logs and summary",
+      "acceptance": "Actual encoding outputs inspected, cancel/retry and collision handling; bounded resources, partial file cleanup, no silent overwrite; existing engines retained",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-07",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Universal search, favorites, recent settings: stable searchable command/setting registry, synonyms, accents, locale aliases, route and focus target, optional user-managed recent/favorites",
+      "acceptance": "All baseline 144 destinations plus newly inventoried ones resolve to exact live visible controls; searches never execute actions, change values or invoke privilege; privacy and clear-history controls",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-08",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Modern, Classic, Compact: layout families independent of all 20 skins; dock/resize/collapse panels, context menus, shortcut editor, per-layout persistence, sane reset",
+      "acceptance": "Three layouts × 20 skins × 20 locales logical matrix, targeted real renders and automated coverage; mixed DPI 100–200%, long/RTL text where applicable, keyboard, reduced motion, contrast and minimum size; settings migration round-trip",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-09",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Unified visual acceptance: OPSIS.UI 0.7.0 + Signature Glass, original branding and approved R7 intro, shared vector icons, tokens and states, tooltips/help and native/fallback composition",
+      "acceptance": "Actual application screenshots for each module/layout, light/dark and representative locales/DPI, all 20 skins and all 20 locales checked for strings/layout; no generic mockup as final evidence; intro asset hash and playback acceptance",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "UX-10",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "scope": "Consolidated final certification after code and visualization closure",
+      "acceptance": "Exact candidate: complete inventory mapping, all regression suites, security, installer install/upgrade/repair/rollback/uninstall, real data migration, host integration and native Windows/Linux capability matrix, actual screenshot artifacts and separate physical hardware gates; no new release without approval",
+      "origin": "R5.0_owner_amendment",
+      "mandatory": true,
+      "inheritedIds": [],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-UI-04",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "title": "Developer accessibility inspector",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-UI-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-OPS-02",
+      "repository": "gs-applabs/Opsis",
+      "title": "Virtual research collections",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-OPS-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-OPS-04",
+      "repository": "gs-applabs/Opsis",
+      "title": "Theme recipe variant editor",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-OPS-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-GW-05",
+      "repository": "gs-applabs/GearWin",
+      "title": "Migration preflight report delta",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-GW-05"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-MED-05",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "title": "New finished creative collections",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-MED-05"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-HEL-04",
+      "repository": "gs-applabs/HELLENIKA",
+      "title": "Full learning courses after corpus",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-HEL-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-WEB-02",
+      "repository": "gs-applabs/gs-applabs",
+      "title": "Approved content discovery layer",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-WEB-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-GOV-01",
+      "repository": "gs-applabs/gs-applabs",
+      "title": "Activation and exact baseline delta",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-GOV-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-GOV-04",
+      "repository": "gs-applabs/gs-applabs",
+      "title": "Free-source and production feasibility",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-GOV-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LIT-01",
+      "repository": "gs-applabs/HELLENIKA",
+      "title": "Persistent cache on current corpus owners",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LIT-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LIT-02",
+      "repository": "gs-applabs/HELLENIKA",
+      "title": "Measured translation throughput improvements",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LIT-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LIT-03",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "title": "Measured semantic review throughput",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LIT-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LIT-04",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "title": "Collection-level completeness and reproducible delivery",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LIT-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-01",
+      "repository": "gs-applabs/gs-applabs",
+      "title": "Cross-platform architecture and capability contract",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-01"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-02",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "title": "OPSIS.UI Linux design adapter",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-02"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-03",
+      "repository": "gs-applabs/gs-applabs",
+      "title": "Cross-distro packaging, updates and local integration",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-03"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-04",
+      "repository": "gs-applabs/gs-applabs",
+      "title": "Linux compatibility and Windows regression matrix",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-04"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-05",
+      "repository": "gs-applabs/Opsis",
+      "title": "OPSIS Linux personalization and desktop adapters",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-05"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-06",
+      "repository": "gs-applabs/GearWin",
+      "title": "GearWin Linux system care",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-06"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-07",
+      "repository": "gs-applabs/OpsisMediaSuite",
+      "title": "Media Suite native Linux packaging and audio/video providers",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-07"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-08",
+      "repository": "gs-applabs/Kombos",
+      "title": "Kombos Linux agent workspace",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-08"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-09",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "title": "News Crawler Linux reader and desktop integration",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-09"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-10",
+      "repository": "gs-applabs/san-shmera",
+      "title": "Chronikologio Linux cultural calendar",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-10"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-11",
+      "repository": "gs-applabs/HELLENIKA",
+      "title": "HELLENIKA / ancient Greek literature Linux reader",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-11"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-12",
+      "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+      "title": "World Literature Linux reader",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-12"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-13",
+      "repository": "gs-applabs/EnfiaPro",
+      "title": "ENFIA Pro Linux desktop",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-13"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "R45-LNX-14",
+      "repository": "gs-applabs/gs-applabs",
+      "title": "Remaining application discovery and Linux scope",
+      "origin": "R4.5",
+      "inheritedIds": [
+        "R45-LNX-14"
+      ],
+      "state": "planned_reconcile_first",
+      "implemented": null,
+      "certified": false
+    }
+  ],
+  "inheritedRequirements": [
+    {
+      "id": "R45-UI-01",
+      "canonicalWorkstream": "CORE-04",
+      "originalRecord": {
+        "id": "R45-UI-01",
+        "repository": "gs-applabs/Opsis.UI-public",
+        "priority": "P1",
+        "title": "User-selectable cross-framework density only if missing",
+        "scope": "Add persisted per-user density and independent reading text scaling on existing tokens; compare current WPF/WinForms/CSS values and eliminate parity work already owed by R4.1.",
+        "acceptance": "Actual three-framework layout and keyboard validation at 100–200% DPI; no second token system.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Adaptive density & typography",
+        "previousScope": "Ενιαία κλίμακα Compact/Comfort/Reading ανά μέγεθος οθόνης, με ανεξάρτητη προσαρμογή κειμένου.",
+        "previousAcceptance": "Οι ίδιοι semantic tokens αποδίδονται σε WPF/WinForms/CSS, χωρίς αποκοπή στο 100–200% DPI.",
+        "disposition": "delta",
+        "evidence": "Opsis.UI design/opsis-ui6-tokens.json; src/Opsis.UI/Tokens.cs; R4.1 passes 6/24",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-UI-03",
+      "canonicalWorkstream": "OPS-03",
+      "originalRecord": {
+        "id": "R45-UI-03",
+        "repository": "gs-applabs/Opsis.UI-public",
+        "priority": "P1",
+        "title": "Production authoring on existing renderer",
+        "scope": "Only operator-facing editable timeline, reusable non-destructive scene variants, shot review and batch orchestration beyond existing recipe/batch/renderer, if not already present. Existing required renderer/render targets remain R4.1.",
+        "acceptance": "One actual scene rendered with pinned recipe, edit/replay and visual loop review; existing production code reused; no paid dependency or claim of GPU access.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Cinematic Director",
+        "previousScope": "Production Cinematic Director: υπάρχων engine, deterministic timeline, πραγματικές 3D/2.5D σκηνές και batch render μέσω υπάρχοντος renderer ή Blender CLI/FFmpeg ως εξωτερικά εργαλεία παραγωγής, όχι δεύτερος runtime. Ελεύθερα/πρωτότυπα assets, σταθερή κάμερα/καιρός/φωτισμός, offline reproducible scene recipes.",
+        "previousAcceptance": "Πραγματικό end-to-end rendered video και source pack, frame count/PTS/resolution μέσω ffprobe, visual temporal and loop review, no fake motion or upscaled native label, tested OPSIS playback, CPU/GPU/power budget, no mandatory subscription. Full UHD60/30–60s target subject to actual R4.1 contract and hardware; lower tiers explicitly labeled, not substitute for required target.",
+        "disposition": "delta",
+        "evidence": "Opsis.UI-public tools/cinematic-engine/batch.py (dc59b07); scenes.py (d8eb616); R4.1 passes 17–19",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-UI-04",
+      "canonicalWorkstream": "R45-UI-04",
+      "originalRecord": {
+        "id": "R45-UI-04",
+        "repository": "gs-applabs/Opsis.UI-public",
+        "priority": "P2",
+        "title": "Developer accessibility inspector",
+        "scope": "Only interactive cross-framework inspection/export of semantic states and contrast diagnostics beyond existing samples/QA.",
+        "acceptance": "Real catalog coverage and repeatable contrast/state export; no duplicate test harness.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Accessible design playground",
+        "previousScope": "Διαδραστικός κατάλογος controls με states, contrast simulator, DPI preview και export θεμάτων.",
+        "previousAcceptance": "Κάθε εγκεκριμένο control εμφανίζει states και accessibility metadata, με exact version contract.",
+        "disposition": "conditional_delta",
+        "evidence": "Opsis.UI controls, tokens and R4.1 0.7 producer gates; existing gallery not exhaustively examined",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-OPS-01",
+      "canonicalWorkstream": "OPS-01",
+      "originalRecord": {
+        "id": "R45-OPS-01",
+        "repository": "gs-applabs/Opsis",
+        "priority": "P1",
+        "title": "Context rules and workspace transition simulation",
+        "scope": "Extend existing profile transaction: explainable opt-in rules, dry-run topology map and portable monitor remapping across changed hardware if absent. Absorbs OPS-05.\nNative coexistence amendment: Apply exclusive native or GS ownership to workspace/shell resources; reuse ShellAuthorityManager; preserve external changes on recovery.",
+        "acceptance": "Rules are deterministic, show differences, never switch shell without consent; 1/2/3-monitor restore and rollback using existing owner.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Contextual workspaces",
+        "previousScope": "Προφίλ εργασίας/παιχνιδιών/ανάγνωσης με κανόνες οθόνης, τροφοδοσίας και εφαρμογής· συντονισμός υπαρχόντων shell/profile owners.",
+        "previousAcceptance": "Προεπισκόπηση αλλαγών, ατομική εφαρμογή, undo και offline fallback, χωρίς αυθαίρετο shell switch.",
+        "disposition": "delta",
+        "evidence": "Opsis WorkspaceProfileService.cs (3296600), VirtualWorkspaces.cs, MonitorTopologyService.cs, ProfileMonitorMappingDialog.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-OPS-02",
+      "canonicalWorkstream": "R45-OPS-02",
+      "originalRecord": {
+        "id": "R45-OPS-02",
+        "repository": "gs-applabs/Opsis",
+        "priority": "P1",
+        "title": "Virtual research collections",
+        "scope": "Existing saved sessions, library import/export and folders are not new. Add metadata-only tags, virtual file collections and saved content queries, only after inspecting native Explorer search integration.",
+        "acceptance": "No file mutation; indexed queries and tags survive restart; validate performance and removable drives.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Explorer research workspace",
+        "previousScope": "Εικονικές συλλογές αρχείων, tags, saved queries, side-by-side previews και project boards πάνω στον υπάρχοντα Explorer Studio.",
+        "previousAcceptance": "Καμία μετακίνηση αρχείου χωρίς εντολή· ακριβής αναζήτηση και ανάκτηση συλλογών μετά από restart.",
+        "disposition": "delta",
+        "evidence": "Opsis ExplorerSessionStore.cs (6742fef), OpsisExplorerStudioForm.cs, ExplorerViewProfiles.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-OPS-03",
+      "canonicalWorkstream": "OPS-02",
+      "originalRecord": {
+        "id": "R45-OPS-03",
+        "repository": "gs-applabs/Opsis",
+        "priority": "P1",
+        "title": "24 demonstrably new finished scenes",
+        "scope": "Inventory existing standard/weather/add-on/seasonal/astronomy and all source variants; 24 new distinct scenes after removing overlap, not remaking Red Canyon/Winter Pines/Firefly or other R4.1 obligations.\nNative coexistence amendment: Separate cinematic content production from playback owner. Native video/day-night wallpaper is observed experimental only; native rendering/setting integration only with verified public API or explicit user Windows Settings handoff. No concurrent GS WorkerW, decoder/WebView or wallpaper timer when Windows owns same scope; static fallback if uncertain.",
+        "acceptance": "24 distinct rights-cleared original gallery entries with native static UHD, actual motion video under approved quality contract, provenance and real install/playback; no web reference as output.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-UI-03",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Living Worlds gallery",
+        "previousScope": "Living Worlds — 24 πλήρεις πρωτότυπες τελικές σκηνές, 4 ανά 6 θεματικές συλλογές. Δημιουργία static UHD και πραγματικής animation, όχι web εικόνες/μακέτες. Original/free assets with recorded license; GPU/CPU render route and offline delivery using existing gallery.",
+        "previousAcceptance": "24/24 admitted gallery entries only after native 3840×2160 static, playable 30–60s FHD60 and UHD60 when required by admitted baseline, preview, fallback, recipe/source and manifest SHA256. ffprobe verifies frames/PTS; visual inspection verifies actual distinct motion, continuity, seams, no watermarks, no duplicated assets. Real install/playback/resource evidence, no placeholder. If GPU unavailable, mark blocked; do not claim final product. Lower quality tiers are optional and labeled.",
+        "disposition": "content_delta",
+        "evidence": "Opsis WallpaperGalleryCatalog.cs, WeatherSceneComposer.cs; Cinematic scenes.py; R4.1 gallery/visual passes 16/19",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-OPS-04",
+      "canonicalWorkstream": "R45-OPS-04",
+      "originalRecord": {
+        "id": "R45-OPS-04",
+        "repository": "gs-applabs/Opsis",
+        "priority": "P2",
+        "title": "Theme recipe variant editor",
+        "scope": "Existing theme packs, preview and transactional install are baseline. Add side-by-side recipe comparison, named variants and selective non-destructive component reuse only if absent.\nNative coexistence amendment: Native theme settings vs GS theme variants: no simultaneous writers; preserve user changes and never overwrite unmanaged settings.",
+        "acceptance": "Existing bundle schema/owner reused; deterministic variants, preview and conflict-safe reversible apply.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Personalization Studio",
+        "previousScope": "Δημιουργία δικού σου theme recipe: wallpaper, accent, chrome, widgets, preview πριν από εφαρμογή, shareable pack.",
+        "previousAcceptance": "Round-trip export/import χωρίς κρυφά paths ή εκτελέσιμο κώδικα· ο χρήστης εγκρίνει κάθε αλλαγή.",
+        "disposition": "delta",
+        "evidence": "Opsis OpsisThemeBundle.cs (911cc25), ThemeManager, existing reviewed import/export",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-OPS-06",
+      "canonicalWorkstream": "OPS-04",
+      "originalRecord": {
+        "id": "R45-OPS-06",
+        "repository": "gs-applabs/Opsis",
+        "priority": "P3",
+        "title": "Focus-aware dashboard composition",
+        "scope": "Only user-authored focus/briefing layout policies over existing widgets, no new feed engine; defer if insufficient differentiated value.\nNative coexistence amendment: Widgets and taskbar/Start surfaces must not duplicate native host or polling; non-overlapping supplemental content only.",
+        "acceptance": "Actual offline widget composition with opt-in scheduling and resource budgets.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Ambient dashboard",
+        "previousScope": "Παραμετροποιήσιμο dashboard ημερήσιου briefing και focus sessions από υπάρχοντα widget feeds, χωρίς δεύτερο data owner.",
+        "previousAcceptance": "Εμφανίζει πηγή/ώρα ανανέωσης, pause ανά feed, graceful offline και opt-in.",
+        "disposition": "conditional_delta",
+        "evidence": "Opsis existing widgets/dashboard; R4.1 O24/O25 and cross-app shell integration",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GW-01",
+      "canonicalWorkstream": "GW-01",
+      "originalRecord": {
+        "id": "R45-GW-01",
+        "repository": "gs-applabs/GearWin",
+        "priority": "P1",
+        "title": "Explainable longitudinal correlation",
+        "scope": "Existing health timeline correlates crashes and recent installs. Add cross-metric baseline/variance comparison and user-set retention only for verified gaps.",
+        "acceptance": "Actual histories with explicit missing data; causal claims prohibited; before/after report validated.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "PC health history",
+        "previousScope": "Χρονοσειρές θερμοκρασίας, boot, δίσκου, RAM και συμβάντων, baseline ανά μηχάνημα και τεκμηριωμένες ανωμαλίες.",
+        "previousAcceptance": "Ο χρήστης ορίζει retention, εμφανίζεται confidence/unknown και δεν γίνεται αυθαίρετη διάγνωση.",
+        "disposition": "delta",
+        "evidence": "GearWin HealthTimelineService.cs (18f92e6), HealthScoreHistoryService, DiskHealthHistoryService",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GW-02",
+      "canonicalWorkstream": "GW-03",
+      "originalRecord": {
+        "id": "R45-GW-02",
+        "repository": "gs-applabs/GearWin",
+        "priority": "P1",
+        "title": "Maintenance dependency planning",
+        "scope": "Existing schedules not new. Only risk/impact preview, dependency-aware sequencing and consented maintenance plan across existing operations, if not already wired.\nNative coexistence amendment: Use native Windows Update/Task Scheduler/Defender/storage settings where supported; no second scheduler, servicing engine or competing optimizer writes. ViVeTool remains one GearWin owner; flag success not functional capability.",
+        "acceptance": "Dry-run, prerequisite/risk details, per-operation consent and rollback feasibility; existing scheduler reused.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Maintenance planner",
+        "previousScope": "Συστάσεις με κόστος χρόνου, impact, prerequisites, dry-run, παράθυρο συντήρησης και rollback plan.",
+        "previousAcceptance": "Καμία privileged αλλαγή χωρίς consent και έλεγχο owner· audit trail πριν/μετά.",
+        "disposition": "delta",
+        "evidence": "GearWin TaskSchedulerService.cs (a33fdec), MaintenanceCenterWindow, SystemMaintenanceService",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GW-03",
+      "canonicalWorkstream": "GW-04",
+      "originalRecord": {
+        "id": "R45-GW-03",
+        "repository": "gs-applabs/GearWin",
+        "priority": "P2",
+        "title": "Repeatable comparative benchmark reports",
+        "scope": "Keep only standardized reproducible before/after workload methodology and export not found in final baseline; no duplicate sensors or gaming optimizer.",
+        "acceptance": "Actual measured hardware baseline, repeatability, cancel/thermal stop and source-specific metadata.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Performance laboratory",
+        "previousScope": "Επαναλήψιμα benchmarks εκκίνησης, CPU/GPU/δίσκου και frame pacing με σύγκριση πριν/μετά.",
+        "previousAcceptance": "Ίδιες συνθήκες και μεθοδολογία, export με metadata, θερμικά όρια και ακύρωση.",
+        "disposition": "conditional_delta",
+        "evidence": "GearWin integration/gearwin-7.3-visual-performance; PerformanceProfileService; R4.1 Performance scope",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GW-04",
+      "canonicalWorkstream": "GW-04",
+      "originalRecord": {
+        "id": "R45-GW-04",
+        "repository": "gs-applabs/GearWin",
+        "priority": "P2",
+        "title": "Storage visualization and trend",
+        "scope": "Remove duplicate-finder proposal. Only treemap and historical size/change attribution over existing scan capabilities if not present.",
+        "acceptance": "Read-only scan, no deletion by default, bounded memory, no junction traversal hazards.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Storage intelligence",
+        "previousScope": "Treemap, εντοπισμός μεγάλων αρχείων και πιθανών διπλοτύπων με hash, ταξινόμηση ανά ηλικία/τύπο.",
+        "previousAcceptance": "Read-only scan default· καμία αυτόματη διαγραφή, junction-safe, recycle/quarantine όπου υποστηρίζεται.",
+        "disposition": "delta",
+        "evidence": "GearWin DuplicateFileService.cs (edd1f6a) read-only SHA256 scan and separate deletion review",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GW-05",
+      "canonicalWorkstream": "R45-GW-05",
+      "originalRecord": {
+        "id": "R45-GW-05",
+        "repository": "gs-applabs/GearWin",
+        "priority": "P2",
+        "title": "Migration preflight report delta",
+        "scope": "Existing inventory, planner, verification and migration are baseline. Keep only comparative target-machine incompatibility explanation and rehearsal using existing plans if absent.",
+        "acceptance": "No credentials/license keys; actual fixture restore simulation and compatibility evidence.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Migration readiness",
+        "previousScope": "Αναφορά συμβατότητας μεταφοράς σε νέο PC: εφαρμογές, ρυθμίσεις, drivers και recoverable manifest.",
+        "previousAcceptance": "Δεν αποκαλύπτονται credentials ή license keys· επιλεκτική δοκιμή restore σε fixture.",
+        "disposition": "conditional_delta",
+        "evidence": "GearWin migration/GearWin.Migration.Core/ApplicationInventory.cs, PackagePlanner.cs, PackageVerification.cs, ProfileBundle.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-MED-01",
+      "canonicalWorkstream": "UX-02",
+      "originalRecord": {
+        "id": "R45-MED-01",
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "priority": "P1",
+        "title": "Incremental cross-media index",
+        "scope": "Existing on-demand folder scan explicitly has no watcher. Extend existing library with opt-in incremental watch, unified metadata and cross-media smart collections if missing; no parallel library.",
+        "acceptance": "Actual offline index, file change reconciliation and no original modifications.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Unified media library",
+        "previousScope": "Τοπική βιβλιοθήκη μουσικής/βίντεο/φωτογραφιών, έξυπνες λίστες, metadata conflicts, duplicate candidates και watch folders.",
+        "previousAcceptance": "Ευρετήριο χωρίς αλλαγές originals, incremental rescan, δικαιώματα και offline λειτουργία.",
+        "disposition": "delta",
+        "evidence": "Media Suite music-library.js (3b4e389), renderer/photolib.js, metadata modules",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-MED-02",
+      "canonicalWorkstream": "UX-03",
+      "originalRecord": {
+        "id": "R45-MED-02",
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "priority": "P1",
+        "title": "Endpoint comparison/calibration workflow",
+        "scope": "Existing equalizer, DSP and endpoint inventory baseline. Add measured A/B loudness and saved calibration differences only if absent.\nNative coexistence amendment: One DSP/sink per stream/device where resources conflict; respect existing Media Suite audio ownership gate and OS audio processing; no double equalization or gain.",
+        "acceptance": "Actual audio endpoint measurements and clipping checks; no fake calibration or hidden gain.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Listening profiles",
+        "previousScope": "Calibration ανά endpoint/ακουστικά, loudness normalization, A/B presets και σαφής ένδειξη clipping.",
+        "previousAcceptance": "Μετρήσιμη σύγκριση loudness και latency, limiter ασφαλής, no hidden gain.",
+        "disposition": "conditional_delta",
+        "evidence": "Media Suite renderer/audiolib.js, native-player/AudioEndpointInventory.cs; R4.1 DSP",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-MED-03",
+      "canonicalWorkstream": "UX-04",
+      "originalRecord": {
+        "id": "R45-MED-03",
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "priority": "P2",
+        "title": "Non-destructive editing timeline",
+        "scope": "Existing autosync, subtitle batch and format tools not new. Retain visual editing timeline, chapters, waveform and reusable edit decision list only where missing.",
+        "acceptance": "Real export from edit list, original bytes retained, A/V sync and subtitle round-trip.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Video & subtitle studio",
+        "previousScope": "Μη καταστροφική timeline για trim/chapters, waveform, subtitle alignment και batch recipes.",
+        "previousAcceptance": "Originals διατηρούνται, timebase/Unicode round-trip, preview και ακυρώσιμο export.",
+        "disposition": "delta",
+        "evidence": "Media Suite subtitle-autosync.js (f692d4b), subtitle-batch.js, subtitle-multi.js",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-MED-04",
+      "canonicalWorkstream": "UX-05",
+      "originalRecord": {
+        "id": "R45-MED-04",
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "priority": "P2",
+        "title": "Advanced photo edit recipes",
+        "scope": "Remove RAW/HEIC/ICC as new obligation where R4.1 already covers them. Keep virtual copies, histogram/soft-proof and contact-sheet workflow only beyond verified baseline.",
+        "acceptance": "Actual supported codecs and color pipeline; no claim of RAW support without real decode; preserve originals.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Photo workflow",
+        "previousScope": "Μη καταστροφικό RAW/HEIC/ICC μόνο αν δεν έχει ήδη καλυφθεί από R4.1· νέα virtual copies, histogram, soft proof και contact sheets.",
+        "previousAcceptance": "Μηδενική μεταβολή originals, διατήρηση metadata και color profile όπου υποστηρίζεται, σαφείς περιορισμοί codec.",
+        "disposition": "delta",
+        "evidence": "Media Suite renderer/photo.js, photolib.js, photo-metadata.js; R4.1 Photo/Collage pass 23",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-MED-05",
+      "canonicalWorkstream": "R45-MED-05",
+      "originalRecord": {
+        "id": "R45-MED-05",
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "priority": "P3",
+        "title": "New finished creative collections",
+        "scope": "20 genuinely new, distinct production assets beyond existing visualizers, collage and R4.1 visuals; no new renderer.",
+        "acceptance": "Actual assets installed and previewed; rights/source recipe and no duplicates.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Media creation packs",
+        "previousScope": "Πρωτότυπα visualizers, collage collections, title cards, photo slideshows και reusable export presets.",
+        "previousAcceptance": "Πιλοτικά 20 assets με provenance και deterministic recipe export, χωρίς νέα δεύτερη DSP/renderer βάση.",
+        "disposition": "content_delta",
+        "evidence": "Media Suite existing renderer/collage.js and R4.1 creative visual work",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-KOM-01",
+      "canonicalWorkstream": "KOM-01",
+      "originalRecord": {
+        "id": "R45-KOM-01",
+        "repository": "gs-applabs/Kombos",
+        "priority": "P1",
+        "title": "Typed workflow DAG editor",
+        "scope": "Only multi-step graph execution, checkpoints and replay beyond current agent/gateway commands; inspect all orchestration code before admitting.",
+        "acceptance": "Actual local workflow with deterministic dry-run, explicit approval for external writes and bounded costs.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Workflow canvas",
+        "previousScope": "Οπτικός συντάκτης πολυβηματικών flows με typed inputs/outputs, human approvals, retry, checkpoints και templates.",
+        "previousAcceptance": "Replay dry-run, explicit consent πριν από external writes, branch/error handling και cost cap.",
+        "disposition": "conditional_delta",
+        "evidence": "Kombos Services/GatewayServer.cs, PendingWrites.cs, PluginTrust.cs; R4.1 gateway/tool consent",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-KOM-02",
+      "canonicalWorkstream": "KOM-02",
+      "originalRecord": {
+        "id": "R45-KOM-02",
+        "repository": "gs-applabs/Kombos",
+        "priority": "P1",
+        "title": "Local cited content retrieval",
+        "scope": "Reuse existing project index; add opt-in full-text content retrieval, passage citations and purge; embeddings optional, no paid dependency.",
+        "acceptance": "Actual local text search with source citations, deletion and no implicit cloud transfer.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Local project knowledge",
+        "previousScope": "Επιλεκτικό local RAG από φακέλους με citations, incremental indexing, αποκλεισμούς και διαγραφή index.",
+        "previousAcceptance": "Καμία αυτόματη αποστολή αρχείων σε cloud· citations επαληθεύσιμα και purge tested.",
+        "disposition": "delta",
+        "evidence": "Kombos ProjectMemoryStore.cs (caf1862) indexes paths/hashes, not file contents",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-KOM-03",
+      "canonicalWorkstream": "KOM-03",
+      "originalRecord": {
+        "id": "R45-KOM-03",
+        "repository": "gs-applabs/Kombos",
+        "priority": "P2",
+        "title": "Reproducible provider evaluation",
+        "scope": "Existing usage logging and budget not new. Add user-owned comparison workloads and results, with free/local provider feasibility gate.",
+        "acceptance": "Actual calls only, comparable tasks, budget and privacy checks; no fake scores.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Model evaluation lab",
+        "previousScope": "Συγκριτική αξιολόγηση providers με κοινά prompts, latency, κόστος, output quality και privacy policy.",
+        "previousAcceptance": "Μετρήσεις από actual calls, όχι εικονικά scores· secrets redacted, budget respected.",
+        "disposition": "conditional_delta",
+        "evidence": "Kombos UsageLogStore.cs, GatewayAttemptBudget.cs, provider clients",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-KOM-04",
+      "canonicalWorkstream": "KOM-01",
+      "originalRecord": {
+        "id": "R45-KOM-04",
+        "repository": "gs-applabs/Kombos",
+        "priority": "P2",
+        "title": "Complete workflow templates",
+        "scope": "15 runnable multi-step templates for real user workflows beyond simple existing presets, conditional on KOM-01.",
+        "acceptance": "Each template has input contract, actual dry-run and safe consent; no mere prompt list.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Agent template gallery",
+        "previousScope": "Επιμελημένα workflows για ERP/reporting, coding, ανάγνωση, research και προσωπική παραγωγικότητα.",
+        "previousAcceptance": "Πιλοτικά 15 templates με scopes, εκτιμώμενες ανάγκες, dry-run, ασφαλή default και version history.",
+        "disposition": "content_delta",
+        "evidence": "Kombos PresetsStore.cs (2006de4) already stores presets/personas",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-NEWS-01",
+      "canonicalWorkstream": "NEWS-01",
+      "originalRecord": {
+        "id": "R45-NEWS-01",
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "priority": "P1",
+        "title": "Cross-source story evolution",
+        "scope": "Existing archive, dedup and topic detection not new. Add stable event grouping and chronological cross-source evidence with manual splits/merges if absent.",
+        "acceptance": "Evaluate distinct events and correction history on actual lawful feeds; no fabricated article content.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Story evolution",
+        "previousScope": "Ομαδοποίηση συναφών άρθρων σε evolving stories με χρονογραμμή, πηγές, διαφοροποίηση γεγονότος/δημοσίευσης, corrections.",
+        "previousAcceptance": "Δεν συγχωνεύονται διαφορετικά γεγονότα· επιθεώρηση clusters και manual split/merge.",
+        "disposition": "delta",
+        "evidence": "Crawler NewsArchive.cs (1c940ab) records title changes; EmergingTopics.cs (5521a2f), HeadlineDedup.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-NEWS-02",
+      "canonicalWorkstream": "NEWS-02",
+      "originalRecord": {
+        "id": "R45-NEWS-02",
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "priority": "P1",
+        "title": "Personal editorial workspace",
+        "scope": "Retain only persistent topic/entity watchlists, curated reading workflow and user-defined briefing composition if absent. Absorbs NEWS-04 only where useful.",
+        "acceptance": "Actual substantial free feed coverage, timestamps, local opt-in profile, no full article redistribution without permission.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Personal editorial desk",
+        "previousScope": "Θεματικοί φάκελοι, watchlists οντοτήτων, read-later, briefing επιλογών και τοπικό αρχείο.",
+        "previousAcceptance": "Opt-in personalization, source attribution, no invented headlines, feed timestamps.",
+        "disposition": "delta",
+        "evidence": "Crawler NewsArchive.cs (1c940ab), NewsDigest.cs, NewsKeywordFilter.cs, Portfolio.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-NEWS-03",
+      "canonicalWorkstream": "NEWS-03",
+      "originalRecord": {
+        "id": "R45-NEWS-03",
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "priority": "P2",
+        "title": "Historical comparative market research",
+        "scope": "Existing finance data and portfolios not new. Comparative overlays and event-linked data only for verified free historical datasets, rates and terms.",
+        "acceptance": "Real free sufficient data series with timestamps and currencies; no paid-feed substitute or sparse demo.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Market intelligence views",
+        "previousScope": "Συγκριτικοί δείκτες, overlays, event markers και watchlist dashboard με freshness/market-status.",
+        "previousAcceptance": "Σαφές delayed/real-time label, currency/timezone/source, no investment recommendation.",
+        "disposition": "conditional_delta",
+        "evidence": "Crawler MarketMetrics.cs, Portfolio.cs, EconomicCalendar.cs, FinanceSourcePolicy.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-CHR-01",
+      "canonicalWorkstream": "CHR-01",
+      "originalRecord": {
+        "id": "R45-CHR-01",
+        "repository": "gs-applabs/san-shmera",
+        "priority": "P1",
+        "title": "Cross-domain evidence relationships",
+        "scope": "Existing genealogy and atlas not new. Add typed non-genealogical event/person/place relations and evidence links across existing datasets only where absent.",
+        "acceptance": "Actual rights-cleared graph and source provenance, ambiguity handling, no duplicate person DB.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Historical knowledge graph",
+        "previousScope": "Σχέσεις προσώπων/τόπων/γεγονότων/εποχών πάνω στον υφιστάμενο πολιτιστικό άτλαντα.",
+        "previousAcceptance": "Stable IDs, citations, alias normalization, ambiguous entity review και μη καταστροφική συγχώνευση.",
+        "disposition": "delta",
+        "evidence": "Chronikologio GenealogyGraph.cs, AtlasCatalog.cs (1518b63), HistoryLink.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-CHR-02",
+      "canonicalWorkstream": "CHR-02",
+      "originalRecord": {
+        "id": "R45-CHR-02",
+        "repository": "gs-applabs/san-shmera",
+        "priority": "P1",
+        "title": "Complete curated historical journeys",
+        "scope": "12 substantive source-backed routes on existing atlas/timeline, only after removing existing exhibitions/journeys and obtaining free sources.",
+        "acceptance": "Each full route has chronology, places, narrative and rights; no thin samples.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Interactive historical journeys",
+        "previousScope": "Θεματικές διαδρομές όπως αρχαία Ελλάδα, Βυζάντιο, 1821, νεότερη Ευρώπη, επιστήμη και τέχνη.",
+        "previousAcceptance": "Πιλοτικά 12 επιμελημένες διαδρομές με πηγές και χρονική/γεωγραφική αβεβαιότητα.",
+        "disposition": "content_delta",
+        "evidence": "Chronikologio AtlasCatalog.cs (1518b63), HistoryCatalog, HistoryQuizDialog.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-CHR-03",
+      "canonicalWorkstream": "CHR-02",
+      "originalRecord": {
+        "id": "R45-CHR-03",
+        "repository": "gs-applabs/san-shmera",
+        "priority": "P2",
+        "title": "Expanded heritage collections",
+        "scope": "No new calendar or cultural pack format. Add six substantial missing themes/regions if source coverage adequate.",
+        "acceptance": "Complete scope per pack, source and dates verified, no duplicate events.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Calendar & heritage packs",
+        "previousScope": "Δεύτερο επίπεδο θεματικών πολιτιστικών ημερολογίων και τοπικής ιστορίας Ελλάδας/Κύπρου.",
+        "previousAcceptance": "Πιλοτικά 6 θεματικά packs, ελεγμένα δικαιώματα και ημερομηνίες, χωρίς duplicate event IDs.",
+        "disposition": "content_delta",
+        "evidence": "Chronikologio CulturalPack.cs, PersonalCalendar.cs, CalendarTools.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-CHR-04",
+      "canonicalWorkstream": "CHR-02",
+      "originalRecord": {
+        "id": "R45-CHR-04",
+        "repository": "gs-applabs/san-shmera",
+        "priority": "P2",
+        "title": "Curated offline museum exhibitions",
+        "scope": "Existing museum catalog and quiz baseline. Only authored narrative exhibitions, offline admitted artwork and linked thematic viewing beyond catalog browsing.",
+        "acceptance": "8 substantial exhibits if open-access source/art coverage passes gate; real offline gallery, provenance, no automatic remote image pulls.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Museum mode",
+        "previousScope": "Διαδραστικές εκθέσεις ημέρας/εποχής, galleries, quizzes και offline παρουσιάσεις.",
+        "previousAcceptance": "Πιλοτικά 8 εκθέσεις, license/attribution ανά asset, προσβάσιμη ανάγνωση και export.",
+        "disposition": "delta",
+        "evidence": "Chronikologio MuseumCatalog.cs (f617e3e), local Met object data; HistoryQuizDialog.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-HEL-02",
+      "canonicalWorkstream": "HEL-01",
+      "originalRecord": {
+        "id": "R45-HEL-02",
+        "repository": "gs-applabs/HELLENIKA",
+        "priority": "P2",
+        "title": "Evidence for difficult passages",
+        "scope": "Only lawful multiple-edition comparison beyond existing audits, prioritized for translation quality; no fabricated variants or new critical edition.",
+        "acceptance": "Complete applicable edition source, traceable variant evidence; defer if sources insufficient.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LIT-03",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Critical witness comparison",
+        "previousScope": "Νόμιμες παράλληλες μαρτυρίες για δύσκολα χωρία και δεύτερο πέρασμα επιμέλειας, όχι νέα κριτική έκδοση χωρίς πλήρη και προσπελάσιμα δεδομένα. Προτεραιότητα στην παραγωγή μετάφρασης.",
+        "previousAcceptance": "Πηγές pinned και προσπελάσιμες offline, σαφής διάκριση έκδοσης/παραλλαγής/ερμηνείας, no invented variants, no paid corpus dependency. Reader extras after translation targets.",
+        "disposition": "conditional_delta",
+        "evidence": "HELLENIKA editorial-reviews, herodotus-audit, thucydides-audit, reader R41-LIB-13",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-HEL-03",
+      "canonicalWorkstream": "HEL-02",
+      "originalRecord": {
+        "id": "R45-HEL-03",
+        "repository": "gs-applabs/HELLENIKA",
+        "priority": "P1",
+        "title": "New complete source-led Greek corpus",
+        "scope": "Existing required works, translations and illustrations must finish in R4.1. After exact final inventory, add only missing complete surviving works and clearly defined fragments from lawful sources.",
+        "acceptance": "100% approved source IDs, new Greek translation, full philological review, real reader/export and artwork; no arbitrary five-work cap.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LIT-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "New complete corpora",
+        "previousScope": "Πληρότητα μεταφρασμένου corpus: πρώτα ολοκλήρωση όλων των υποχρεώσεων R4.1 μέσα στο R4.1, κατόπιν πλήρης απογραφή και κάλυψη νέου εγκεκριμένου corpus αρχαίας ελληνικής γραμματείας από Perseus/First1KGreek και επαληθευμένες ανοικτές εκδόσεις. Όχι όριο 5 έργων ή αποσπασματική επιλογή. Πλήρη έργα/βιβλία ανά συγγραφέα, αρχαίο κείμενο→νέα ελληνικά.",
+        "previousAcceptance": "100% of approved and accessible canonical passage inventory per admitted work; source alignment, faithful translation, philological review, per-book complete export, covers/back covers and illustrations per approved spec. Missing/fragmentary witnesses explicitly listed, never counted complete; source limits distinguish surviving fragments from omissions.",
+        "disposition": "content_delta",
+        "evidence": "HELLENIKA consolidated-manifest.json (0f6bc54), data/library-audit, translation-master and R4.1 passes 33/34",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-HEL-04",
+      "canonicalWorkstream": "R45-HEL-04",
+      "originalRecord": {
+        "id": "R45-HEL-04",
+        "repository": "gs-applabs/HELLENIKA",
+        "priority": "P3",
+        "title": "Full learning courses after corpus",
+        "scope": "Only coherent complete learning paths beyond existing glossary/readers after production targets; defer if no substantive sources or no capacity.",
+        "acceptance": "At least 10 meaningful lessons if admitted; verified exercises and offline evidence.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-HEL-03",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Ancient Greek learning paths",
+        "previousScope": "Εκπαιδευτικές διαδρομές και ασκήσεις μόνο μετά τις εγκεκριμένες προτεραιότητες μετάφρασης και επιμέλειας, με ουσιαστικό ελεύθερο corpus.",
+        "previousAcceptance": "Πλήρης αυτοτελής κύκλος τουλάχιστον 10 μαθημάτων εφόσον υπάρχει επαρκής πηγή, verified answers, citations, accessible offline mode. Otherwise defer.",
+        "disposition": "conditional_delta",
+        "evidence": "R4.1 reader glossary/concordance/search/speech and existing texts",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-PGK-01",
+      "canonicalWorkstream": "PGK-03",
+      "originalRecord": {
+        "id": "R45-PGK-01",
+        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "priority": "P3",
+        "title": "Evidence-linked comparative analysis",
+        "scope": "Only actual cross-work motif relationships beyond existing movements/author pages; lower priority after complete collections.",
+        "acceptance": "Real citations and complete theme scope; no generated unsupported associations.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-PGK-03",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Comparative literature studio",
+        "previousScope": "Συγκριτική λογοτεχνία μόνο μετά την παραγωγή πλήρων νέων συλλογών και εφόσον τα κείμενα/συσχετίσεις επαρκούν.",
+        "previousAcceptance": "Πραγματικές παραπομπές, πλήρης θεματική κάλυψη ορισμένου κύκλου, no fabricated links; defer rather than a small demo.",
+        "disposition": "conditional_delta",
+        "evidence": "R41-LIB-14 literary movements, series, journal; R4.1 reader scope",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-PGK-02",
+      "canonicalWorkstream": "PGK-01",
+      "originalRecord": {
+        "id": "R45-PGK-02",
+        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "priority": "P2",
+        "title": "Separate annotated editions",
+        "scope": "Only source-supported notes, character relations and historical contexts distinct from existing work details; no canonical changes.",
+        "acceptance": "Complete approved book commentary, source evidence and opt-in spoilers, after collection acceptance.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-PGK-03",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Reader editions",
+        "previousScope": "Σχολιασμένες εκδόσεις και ιστορικό πλαίσιο μόνο μετά την πλήρη έκδοση έργων της επιλεγμένης συλλογής.",
+        "previousAcceptance": "Ξεχωριστή βαθμίδα σχολιασμού, no canonical alteration, source/rights evidence per note, spoilers opt-in.",
+        "disposition": "conditional_delta",
+        "evidence": "R41-LIB-08/14/16 author details, movement/journal and export",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-PGK-03",
+      "canonicalWorkstream": "PGK-01",
+      "originalRecord": {
+        "id": "R45-PGK-03",
+        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "priority": "P1",
+        "title": "New complete public-domain author collections",
+        "scope": "Subtract existing titles and incomplete R4.1 obligations from author-level catalogue; do not treat Doyle, Verne, Dumas, Hugo as wholly new. Prioritize genuinely absent collections (Austen/Zola candidates only, not verified absent), complete missing lawful titles of established cycles only after R4.1 closure.",
+        "acceptance": "Full bibliographic membership and original-language bytes, rights, translations, complete review and art; no duplicate work IDs or eight-title cap.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LIT-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Complete famous public-domain author collections",
+        "previousScope": "Νέες πλήρεις σειρές διάσημων συγγραφέων, όχι μεμονωμένα τυχαία έργα. Προτεραιότητα σε ολοκληρωμένους κύκλους Zola/Rougon-Macquart, Doyle/Holmes, Austen/6 novels, Dumas/Musketeers, Balzac/Comédie humaine, Verne/Voyages extraordinaires, Dickens/novels, Twain/Tom Sawyer-Huck Finn, με επιπλέον συγγραφείς μόνο μετά verified catalogue and delta audit. Εξαίρεση ήδη καλυμμένων τίτλων· συμπλήρωση ελλιπών σειρών όπου εφικτό. Original-language public-domain text preferred; new Greek translation, not modern copyrighted translations.",
+        "previousAcceptance": "100% of independently defined collection membership, originals lawfully redistributable in intended jurisdictions, full source editions acquired offline and hashed before starting. All works translated and philologically reviewed, cover/back cover/illustrations and A5/reader integration. No cap of 8 titles; no paid API or licensed modern translation; no collection labelled complete until every approved title accepted. Source gaps block collection, not silently shrink it.",
+        "disposition": "content_delta",
+        "evidence": "R260 manifest (709df68) already has Verne, Holmes, Dumas opening/preface, Hugo and other works; R125 coverage (4d1f91e) historical only",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-PGK-04",
+      "canonicalWorkstream": "PGK-03",
+      "originalRecord": {
+        "id": "R45-PGK-04",
+        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "priority": "P3",
+        "title": "Complete discussion packs",
+        "scope": "No duplicate EPUB or journal work. Only complete reading-club discussion sets and accessible editorial editions if beyond final baseline.",
+        "acceptance": "10 useful full packs if admitted; preserve reader and export contracts.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-PGK-03",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Reading clubs & accessible editions",
+        "previousScope": "Reading clubs and accessible editions only after complete author collections, full coherent reading packs and free source rights.",
+        "previousAcceptance": "At least 10 useful complete packs or defer; valid accessible EPUB where supported; no mandatory cloud.",
+        "disposition": "conditional_delta",
+        "evidence": "R41-LIB-12/14/16/18 reading journal, annotations, export, accessibility",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-ENF-01",
+      "canonicalWorkstream": "ENF-01",
+      "originalRecord": {
+        "id": "R45-ENF-01",
+        "repository": "gs-applabs/EnfiaPro",
+        "priority": "P1",
+        "title": "Explainable multi-year variance",
+        "scope": "Existing calculations/reports are baseline. Only portfolio-level decomposition of changes by rules and inputs, if not already available.",
+        "acceptance": "Verified official cases, exact inputs and rules per year; no inferred values.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Property portfolio analytics",
+        "previousScope": "Ιστορική εξέλιξη επιβαρύνσεων ανά ακίνητο/δικαίωμα/έτος και explainable variance waterfall.",
+        "previousAcceptance": "Κάθε ποσό traceable σε versioned inputs/rules· μη διαθέσιμα δεδομένα δεν γίνονται μηδέν.",
+        "disposition": "conditional_delta",
+        "evidence": "EnfiaPro Calculator.cs, ProjectFile.cs, E9Store.cs, ReportService.cs",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-ENF-02",
+      "canonicalWorkstream": "ENF-02",
+      "originalRecord": {
+        "id": "R45-ENF-02",
+        "repository": "gs-applabs/EnfiaPro",
+        "priority": "P1",
+        "title": "Non-destructive scenario comparison",
+        "scope": "No new calculator. Compare existing calculators under immutable alternative scenarios and show attribution, only after UI/source audit.",
+        "acceptance": "No submission, original portfolio unchanged, reviewed legal examples and versioned rules.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Scenario laboratory",
+        "previousScope": "Σύγκριση υποθετικών αλλαγών ποσοστού, δικαιώματος, επιφάνειας, χρόνου και documented rules, χωρίς υποβολή.",
+        "previousAcceptance": "Original portfolio immutable, σαφή υπόθεση και διαφορά, official cases reviewed by qualified reviewer.",
+        "disposition": "conditional_delta",
+        "evidence": "EnfiaPro Calculator, Usufruct, InheritanceCalculator, DonationCalculator, E9Draft",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-ENF-03",
+      "canonicalWorkstream": "ENF-02",
+      "originalRecord": {
+        "id": "R45-ENF-03",
+        "repository": "gs-applabs/EnfiaPro",
+        "priority": "P2",
+        "title": "Property-specific evidence linking",
+        "scope": "Existing legal document library is not new. Add user-approved links between individual property entries and document/page/evidence, privacy-safe dossier export only if absent.",
+        "acceptance": "Original bytes, source/hash, local privacy and redaction, no automatic legal conclusion.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Property evidence dossier",
+        "previousScope": "Ελεγχόμενος συσχετισμός εγγράφων/παραστατικών/χαρτών και audit pack ανά ακίνητο, με local encryption.",
+        "previousAcceptance": "Αρχικά αρχεία ανέπαφα, source/date/hash, export με redaction και no automatic legal conclusion.",
+        "disposition": "delta",
+        "evidence": "EnfiaPro DocLibrary.cs (c8692e8) already imports PDFs, stores local reviewed text and indexes",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-ENF-04",
+      "canonicalWorkstream": "ENF-03",
+      "originalRecord": {
+        "id": "R45-ENF-04",
+        "repository": "gs-applabs/EnfiaPro",
+        "priority": "P2",
+        "title": "Multi-year consistency workbench",
+        "scope": "Do not repeat R4.1 E9 comparison/validation. Retain only cross-source longitudinal inconsistency explanations beyond existing compare tools.",
+        "acceptance": "Official forms and real reviewed fixtures; user confirmation, no automatic AADE changes.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Data quality workbench",
+        "previousScope": "Έλεγχος ασυνέπειας μεταξύ ετών/πηγών, explainable suggested corrections και comparison views.",
+        "previousAcceptance": "Μόνο επιβεβαιωμένες διορθώσεις από χρήστη· no fabricated values, no automatic AADE submission.",
+        "disposition": "conditional_delta",
+        "evidence": "EnfiaPro E9Audit.cs (2de60f4), E9Draft, E9Import, E9Tools; R4.1 E9 correctness",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-WEB-01",
+      "canonicalWorkstream": "WEB-01",
+      "originalRecord": {
+        "id": "R45-WEB-01",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P1",
+        "title": "Interactive actual feature walkthroughs",
+        "scope": "Existing product pages are baseline. Only interactive real-version walkthrough and capability differences linked to admitted assets.",
+        "acceptance": "Actual screenshots and version evidence; no simulated preview as released feature.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Interactive product tours",
+        "previousScope": "Περιηγήσεις με πραγματικά screenshots, capability map και συγκρίσεις εκδόσεων ανά προϊόν.",
+        "previousAcceptance": "Διαχωρισμός διαθέσιμων/preview, captions, light/dark, no false certification claims.",
+        "disposition": "delta",
+        "evidence": "gs-applabs product-features.js, product.js, product.css; existing product pages",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-WEB-02",
+      "canonicalWorkstream": "R45-WEB-02",
+      "originalRecord": {
+        "id": "R45-WEB-02",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P2",
+        "title": "Approved content discovery layer",
+        "scope": "Extend existing product/release catalogue only with discoverability of rights-cleared book/scene/heritage packs; no competing download manifest.",
+        "acceptance": "Substantial actual published collections, hashes, rights, no private content.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Content discovery",
+        "previousScope": "Δημόσιος κατάλογος μόνο εγκεκριμένων wallpapers, βιβλίων, θεματικών εκθέσεων και media packs με filters και release manifests.",
+        "previousAcceptance": "No private corpus or unapproved assets, hashes, licenses, accessibility και mobile layout.",
+        "disposition": "conditional_delta",
+        "evidence": "gs-applabs catalog.js, distribution/catalogue-approvals.json, release-data.js",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-WEB-03",
+      "canonicalWorkstream": "WEB-02",
+      "originalRecord": {
+        "id": "R45-WEB-03",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P2",
+        "title": "Version-aware diagnostics and support",
+        "scope": "Existing support page not new. Add guided offline troubleshooting/opt-in redacted diagnostic bundle tied to actual app version.",
+        "acceptance": "Actual reproducible support flows; no automatic personal-data upload.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Support & feedback hub",
+        "previousScope": "Ενιαία βάση γνώσεων, guided troubleshooting, opt-in issue export και δημόσιος status/changelog πίνακας.",
+        "previousAcceptance": "Καμία διαβίβαση personal data χωρίς review, reproducible versioned help, no forced registration.",
+        "disposition": "delta",
+        "evidence": "gs-applabs support.html, release-preflight.ps1",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GOV-01",
+      "canonicalWorkstream": "R45-GOV-01",
+      "originalRecord": {
+        "id": "R45-GOV-01",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P0",
+        "title": "Activation and exact baseline delta",
+        "scope": "Keep R4.1 sole active. Reconcile all relevant divergent exact heads and open PRs, resolve inherited requirements and final acceptance before activation.\nNative coexistence amendment: At activation, audit all native/third-party overlaps across final R4.1 branches and current Windows stable/Insider releases. Each feature has an explicit owner and transition/failure contract; preserve ongoing R4.1 fixes.",
+        "acceptance": "Owner approval, complete R4.1 closure and per-task unique residual evidence. No unreviewed assumption.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [],
+        "previousTitle": "R4.5 activation & delta audit",
+        "previousScope": "Μετά το πλήρες R4.1 closure, exact-tree delta audit, baseline, feasibility/free-source gate για κάθε πακέτο. Καμία μετάθεση εκκρεμότητας R4.1 στο R4.5.",
+        "previousAcceptance": "Ρητή έγκριση owner, R4.1 πλήρως αποδεκτό, πραγματικά προσπελάσιμη πηγή/άδεια/όγκος, end-to-end μικρό δοκιμαστικό παραγωγής με εργαλεία χωρίς υποχρεωτική πληρωμή, διαθέσιμο execution hardware, κόστος/χρόνος και πλήρης κατάλογος παραδοτέων. Όσα δεν περνούν αποκλείονται ή ανασχεδιάζονται πριν από ανάπτυξη.",
+        "disposition": "gate",
+        "evidence": "R4.1 TASKS 9483ab2; source closure plan passes 1–46 and SYNC01",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-GOV-02",
+      "canonicalWorkstream": "CORE-03",
+      "originalRecord": {
+        "id": "R45-GOV-02",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P1",
+        "title": "Opt-in portable cross-app preferences",
+        "scope": "Only non-sensitive shareable profile values and deep-link contracts beyond existing interop; no new central data owner.\nNative coexistence amendment: Global shortcut registry/check against Windows, Office365 and installed apps; avoid foreground app shortcuts even if RegisterHotKey succeeds; release on disable, never intercept reserved OS input. Reuse existing HotkeyManager and per-app owners.",
+        "acceptance": "Explicit scope/consent, encryption where appropriate, actual round-trip and independent app ownership.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04"
+        ],
+        "previousTitle": "Cross-app personal workspace",
+        "previousScope": "Προαιρετικό φορητό profile manifest για theme, favorites, approved links και επιλεκτικά backups· deep links μεταξύ εφαρμογών.",
+        "previousAcceptance": "Κάθε εφαρμογή διατηρεί data ownership· encrypted/export opt-in, no implicit sharing of tax or AI data.",
+        "disposition": "conditional_delta",
+        "evidence": "R4.1 common gateway/interop/ownership, Opsis workspace profiles",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GOV-03",
+      "canonicalWorkstream": "CORE-05",
+      "originalRecord": {
+        "id": "R45-GOV-03",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P1",
+        "title": "Measured user-workflow quality trends",
+        "scope": "Do not repeat CI, release tests or certification. Add longitudinal actual performance and resource regression budgets measured after final R4.1 baseline.\nNative coexistence amendment: Include matched idle/active CPU, GPU engines, VRAM/RAM, wakeups, energy where sensor exists, frame pacing and crash/handle evidence for native-only vs GS-only; measure no duplicate active resource consumers, no fixed unsupported threshold.",
+        "acceptance": "Comparable workloads and hardware; actual results, no arbitrary target guarantee.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04"
+        ],
+        "previousTitle": "Quality and sustainability budgets",
+        "previousScope": "Ανεξάρτητα baseline/target measurements για launch, memory, UI responsiveness, resource usage, accessibility και regressions.",
+        "previousAcceptance": "Μηδενικά νέα critical blockers, exact reproducible evidence, product-specific targets validated after baseline.",
+        "disposition": "delta",
+        "evidence": "R4.1 CI/QA policy; source closure acceptance passes 41–46",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "mapped_to_existing_R5_workstream_distinct_acceptance"
+    },
+    {
+      "id": "R45-GOV-04",
+      "canonicalWorkstream": "R45-GOV-04",
+      "originalRecord": {
+        "id": "R45-GOV-04",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P0",
+        "title": "Free-source and production feasibility",
+        "scope": "Require actual lawful full source, coverage, free toolchain and resource feasibility for each retained candidate; do not duplicate existing legal acceptance.",
+        "acceptance": "Source/rights/size/coverage and actual end-to-end feasibility proof, otherwise defer.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01"
+        ],
+        "previousTitle": "Free-source & feasibility admission",
+        "previousScope": "Mandatory gate for every task: source availability/rights, full coverage, actual toolchain/hardware, realistic execution and delivery path, no mandatory paid API/subscription. If free alternative is insufficient, defer rather than deliver a thin sample.",
+        "previousAcceptance": "Source manifest pinned, license terms and derivative/redistribution conditions, offline cache or lawful provider plan, quantified coverage, real end-to-end pilot plus cost/resource budget; no mock result as final.",
+        "disposition": "gate",
+        "evidence": "Owner amendment; R4.1 existing rights/approval gates",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LIT-01",
+      "canonicalWorkstream": "R45-LIT-01",
+      "originalRecord": {
+        "id": "R45-LIT-01",
+        "repository": "gs-applabs/HELLENIKA",
+        "priority": "P1",
+        "title": "Persistent cache on current corpus owners",
+        "scope": "Do not create a new corpus store/importer. Add shared cache lookup contract and durable content-addressed cross-session access to already pinned sources; only missing capabilities: offline cache hits, selective source shards, integrity and indexed retrieval. R260 recovery and R4.1 outstanding access stay R4.1.",
+        "acceptance": "Actual persistent storage availability verified; repeated lookup of approved source zero network reads, exact bytes and stable IDs, no duplicate corpus/paid LFS; existing archive reused.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "GS Corpus Vault — persistent shared offline acquisition and exact-byte cache",
+        "previousScope": "Acquire each approved source once; persistent configurable local SSD/HDD vault plus GitHub rights-cleared small immutable text shards and manifests for cross-session access. Reuse existing corpus/importer owners and R260 bytes. Raw immutable objects content-addressed SHA256, normalized UTF-8/TEI, SQLite FTS5 index, exact source editions/CTS IDs, offsets, checkpoints, rights allowlist, no network on cache hit. Pin public snapshots; Project Gutenberg official catalog and mirror acquisition, no main-site scraping. Incremental refresh only by explicit version diff. Backup and restore; no assumed direct access to user's PC or persistent chat sandbox.",
+        "previousAcceptance": "First admission checks file-level rights, actual byte count/free space and representative whole-work retrieval in both apps; cache-hit source network requests=0, exact raw and normalized hash match, stable IDs and reader-active R260 preserved, no duplicates, recovery from missing/corrupt shard via manifest without manual source reread. GitHub only small text shards and manifests (proposed 1–8 MiB per shard, prefer smaller connector-readable chunks; test exact readback); no ZIP >100 MiB in ordinary Git, no LFS fees without approval, no private or unlicensed publication. Local path configurable, initial 20 GB budget proposal for text only, not measured size. User PC execution requires explicit available local environment; GitHub fallback persists across chats. Record actual storage and cache hit-rate; test offline restore and atomic sync. No corpus download under inactive R4.5.",
+        "disposition": "delta",
+        "evidence": "HELLENIKA prepare_offline.py (37b5fce), apply_translation_deltas.py (6e58229); PGK recover_corpus_local.py (e45ff5b), prepare_source_backlog.py (46bb5e1); R260 322818484 bytes",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LIT-02",
+      "canonicalWorkstream": "R45-LIT-02",
+      "originalRecord": {
+        "id": "R45-LIT-02",
+        "repository": "gs-applabs/HELLENIKA",
+        "priority": "P1",
+        "title": "Measured translation throughput improvements",
+        "scope": "Extend existing packets rather than implement again: contextual overlap, work-wide name/term memory, benchmarked source word/token budgets and conflict-safe leases/checkpoints beyond current implementation. HEL-01 absorbed as production assistance.",
+        "acceptance": "Representative benchmark both libraries on accepted words/hour, quality not degraded; zero known critical omissions; 2x only target if measured. Existing R4.1 translations stay R4.1.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LIT-01",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Translation production accelerator",
+        "previousScope": "One reusable packet schema and editorial tools adopted by both libraries: context windows across chapter boundaries, character/name/term registry, accepted translation memory exact and fuzzy suggestions only, parallel non-overlapping work leases, immutable source hashes, resume/checkpoints, atomic merge to existing canonical data. Ancient Greek directly to modern Greek; PGK original language directly to Greek.",
+        "previousAcceptance": "Benchmark at least 3 representative works per library on approved baseline; accepted source words/hour and cost per 1000 accepted words, not generated tokens. Proposed 2x throughput target with no quality regression; verify no skipped lines, no conflicting writes, no unauthorized reuse. No paid dependency; local tools for preprocessing/validation, existing user-authorized ChatGPT sessions for translation, optional models only if license/resources proven.",
+        "disposition": "delta",
+        "evidence": "PGK prepare_translation_batch.py (005fb37) already bounds by blocks and chars; translation-glossaries, HELLENIKA drafts/checkpoint; central file_scope_lease.py",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LIT-03",
+      "canonicalWorkstream": "R45-LIT-03",
+      "originalRecord": {
+        "id": "R45-LIT-03",
+        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "priority": "P1",
+        "title": "Measured semantic review throughput",
+        "scope": "Existing editorial reconciliation and structural validators stay baseline. Add risk-ranked re-review and traceable accepted-word metrics only for missing capability; full semantic review still required, no synthetic certification.",
+        "acceptance": "100% source alignment and primary review for every admitted book, critical issues closed; benchmark rework and quality; no external reviewer assumed.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LIT-02",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Philological quality pipeline and targeted re-review",
+        "previousScope": "Shared review protocol consumed by both libraries: structural validators 100% of passages, source-vs-translation semantic review 100% per accepted book, names/numbers/negation/references/omissions checks, risk-prioritized second review, versioned reviewer decisions and audit. AI assistance not independent human certification.",
+        "previousAcceptance": "Blind stratified comparison with previous accepted baseline; no critical omissions/inversions, 100% required sections source-aligned, unresolved critical issues block work. Measure accepted reviewed words/hour and error rates; distinguish automated checks, ChatGPT philological review and any external/human review, no false certification. No sampling substitutes for full primary editorial review.",
+        "disposition": "delta",
+        "evidence": "HELLENIKA apply_translation_deltas.py (6e58229), editorial-reviews; PGK export_completed_editorial_corpus.py (abc3dae), replay_editorial_r376.py, editorial-certification",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LIT-04",
+      "canonicalWorkstream": "R45-LIT-04",
+      "originalRecord": {
+        "id": "R45-LIT-04",
+        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "priority": "P1",
+        "title": "Collection-level completeness and reproducible delivery",
+        "scope": "Existing book publishing, artwork and exports are not new. Add collection-membership gate across existing pipelines and incremental, rights-cleared full-series delivery only if absent.",
+        "acceptance": "Actual complete collection manifest, no partial books advertised as complete, real reader/export/installer and provenance; no new parallel publication pipeline.",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04",
+          "R45-LIT-03",
+          "R45-LNX-01"
+        ],
+        "previousTitle": "Complete collection publishing factory",
+        "previousScope": "Reusable production pipeline with book manifest, chapter structure, approved translation, covers/back covers, recurring character visual bible, illustrations, reader ingestion, offline packages, exports and checksums; both apps reuse approved contract and existing reader tooling.",
+        "previousAcceptance": "Whole collection delivery with per-book proof, no drafts exposed as complete; source and image rights verified, real reader/export/installer checks, rollback and incremental content bundles.",
+        "disposition": "delta",
+        "evidence": "PGK export_completed_editorial_corpus.py (abc3dae), pack_corpus.py, verify_exports.py; HELLENIKA publish_unified_data.py, render_active_author_covers.py; R4.1 art/export",
+        "sourceAbsenceProven": false,
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-01",
+      "canonicalWorkstream": "R45-LNX-01",
+      "originalRecord": {
+        "id": "R45-LNX-01",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P0",
+        "title": "Cross-platform architecture and capability contract",
+        "products": "All active products",
+        "scope": "Extract only portable logic into net11.0 libraries, preserve Windows UI and APIs behind explicit OS providers. Inventory all native dependencies, architecture, filesystem, privileges, licenses, and existing Linux paths. Define capability matrix per product/desktop/distro; every feature must be native equivalent, portable, explicitly OS-specific, or blocked. Native Linux desktop apps, no mandatory Wine/VM or paid service.\nNative coexistence amendment: Extend existing ShellAuthorityManager and platform owner adapters, do not introduce a competing coordinator or duplicate GearWin ViVeTool owner. Capability evidence and exclusive per-resource leases, journaled handoff, external-change yield, conservative default.",
+        "acceptance": "Build and run shared-core tests on Windows and Linux; no Windows API reachable on Linux; existing Windows API/ABI and data preserved. Exact baseline source and capability inventory approved before ports.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-02",
+      "canonicalWorkstream": "R45-LNX-02",
+      "originalRecord": {
+        "id": "R45-LNX-02",
+        "repository": "gs-applabs/Opsis.UI-public",
+        "priority": "P1",
+        "title": "OPSIS.UI Linux design adapter",
+        "products": "All .NET desktop applications",
+        "scope": "Add open-source Avalonia adapter on existing shared semantic tokens/assets; preserve WPF/WinForms ABI and Electron CSS. X11 and Wayland capability gates, typography, polytonic Greek, keyboard, accessibility, DPI, reduced motion and themes. No paid XPF dependency; pin compatible stable Avalonia and verify package licenses.",
+        "acceptance": "Real Linux controls/host and shared design tests, accessible keyboard/screen-reader smoke, mixed DPI and Wayland/X11 tests. No second design owner.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-03",
+      "canonicalWorkstream": "R45-LNX-03",
+      "originalRecord": {
+        "id": "R45-LNX-03",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P1",
+        "title": "Cross-distro packaging, updates and local integration",
+        "products": "All active products",
+        "scope": "Flatpak primary for ordinary sandboxable desktop apps, AppImage and portable tar.zst fallback where compatible; DEB/RPM where useful, Arch/Nix recipes as admitted. Self-contained .NET linux-x64 and native matching libraries; musl/Alpine native targets only if dependencies support them, otherwise verified Flatpak or documented alternative. XDG dirs, desktop entries, portals, MIME, secrets, signed manifests and rollback. Privileged shell/system agents installed separately, not privileged Flatpaks; no sandbox disabling.",
+        "acceptance": "Real packages installed, launched, updated, rolled back and uninstalled on tested target families. Secure offline/portable path, dependency and license checks, no unapproved network/privilege; truthful per-platform catalog.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-04",
+      "canonicalWorkstream": "R45-LNX-04",
+      "originalRecord": {
+        "id": "R45-LNX-04",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P1",
+        "title": "Linux compatibility and Windows regression matrix",
+        "products": "All active products",
+        "scope": "Use existing GearWin distro test workflow as evidence and reuse compatible patterns, not desktop certification. Container tests for cores/package managers, VM or actual desktop tests for GNOME/KDE/Xfce/Cinnamon and Wayland/X11. Current supported x86_64 versions of Debian/Ubuntu, Mint/Pop!_OS, Fedora/RHEL-family, Arch/Manjaro/EndeavourOS, openSUSE, Alpine, NixOS and immutable systems. Gentoo, Void, Slackware and derivatives via capability-based tests and community tier. ARM64 optional follow-on only after dependency audit; no x86_64 package claim on ARM. Free CI limits and local VM capacity verified.\nNative coexistence amendment: Test OS cumulative update/build/UBR, feature rollout reversal, driver/shell restart, lock/sleep/resume, multi-display, battery/fullscreen, native Settings changes, simultaneous competing requests and third-party presence. Separate supported stable and experimental test lanes; no preview certification.",
+        "acceptance": "Versioned public compatibility table per app/distro/desktop/architecture; actual results with exact SHA and artifact. Windows full regression, Linux native install/run/core functionality, accessibility, permissions, offline, update and rollback. Untested listed separately; no blanket claim all distributions certified. No privileged tests on personal disks.\nMandatory native owner contract evidence where applicable; see NATIVE-OS-COEXISTENCE.md.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-05",
+      "canonicalWorkstream": "R45-LNX-05",
+      "originalRecord": {
+        "id": "R45-LNX-05",
+        "repository": "gs-applabs/Opsis",
+        "priority": "P1",
+        "title": "OPSIS Linux personalization and desktop adapters",
+        "products": "Opsis",
+        "scope": "Reuse gallery, wallpapers, widgets, layouts, themes, portable preferences and scene assets. Native adapters for GNOME/KDE and Xfce/Cinnamon; support desktop APIs, XDG portals, D-Bus and compositor-approved protocols. X11 window operations only where permitted; Wayland capability checks, no arbitrary global input interception. Windows-only Aero/DWM, Explorer shell replacement, Windhawk, Windows Start/taskbar stay Windows; equivalent Linux launcher, desktop widgets, file collections and native appearance where supported. No replacing Linux compositor or desktop shell by default.",
+        "acceptance": "Install actual Linux desktop app, apply/revert wallpapers/themes and widgets on admitted desktops; verified differences for live wallpaper/tiling/shortcuts; no breakage of compositor, session or native settings. Existing R4.1 shell work unchanged.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-06",
+      "canonicalWorkstream": "R45-LNX-06",
+      "originalRecord": {
+        "id": "R45-LNX-06",
+        "repository": "gs-applabs/GearWin",
+        "priority": "P1",
+        "title": "GearWin Linux system care",
+        "products": "GearWin",
+        "scope": "Extend existing portable migration CLI and recovery tooling plus existing linux-distros workflow. Linux provider for health via procfs/sysfs/hwmon/SMART when available, logs via journald or distro equivalent, package updates via apt/dnf/pacman/zypper/apk and admitted others, disk usage, cleanup, process and backup management. Polkit/explicit elevation, distro-native package manager locks and rollback capability. Registry, ViVeTool, Windows Defender and Windows drivers remain Windows-only; equivalent Linux functions where feasible, no unsafe kernel or package writes.",
+        "acceptance": "Real Linux GUI and read-only diagnostics in all admitted families; privileged actions isolated, consented, tested in disposable VM/loop disks, safe failure when unsupported. No false backup/restore or performance claims; existing migration/recovery functionality reused.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-07",
+      "canonicalWorkstream": "R45-LNX-07",
+      "originalRecord": {
+        "id": "R45-LNX-07",
+        "repository": "gs-applabs/OpsisMediaSuite",
+        "priority": "P1",
+        "title": "Media Suite native Linux packaging and audio/video providers",
+        "products": "OpsisMediaSuite",
+        "scope": "Retain Electron renderer, Node portable modules and creative tools. Add Linux build targets, Linux FFmpeg and LibVLC/portable playback provider, PipeWire/PulseAudio routing, device detection, MPRIS, native file dialogs and audio permissions. DirectShow, Equalizer APO and Windows native player remain Windows; no mandatory system-wide DSP or codec without rights/availability. Keep existing session owner.",
+        "acceptance": "Play real local audio/video, convert formats, sync subtitles, photo edits, collage and export on tested Linux systems, verify codecs and audio endpoints; package sandbox preserved. Windows native playback regression.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-08",
+      "canonicalWorkstream": "R45-LNX-08",
+      "originalRecord": {
+        "id": "R45-LNX-08",
+        "repository": "gs-applabs/Kombos",
+        "priority": "P1",
+        "title": "Kombos Linux agent workspace",
+        "products": "Kombos",
+        "scope": "Extract portable gateway, projects, presets and usage logic; Avalonia front end. Replace DPAPI with Secret Service/KWallet when available or user-controlled encrypted store, System.Speech with admitted local speech provider, Windows shell/Office integration with capability-based equivalents. Respect plugin platform and consent; no mandatory cloud.",
+        "acceptance": "Local/remote approved model workflows, projects, secure storage, plugin failure handling and explicit permissions tested; no cross-OS secret leakage.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-09",
+      "canonicalWorkstream": "R45-LNX-09",
+      "originalRecord": {
+        "id": "R45-LNX-09",
+        "repository": "gs-applabs/OpsisNewsCrawler",
+        "priority": "P1",
+        "title": "News Crawler Linux reader and desktop integration",
+        "products": "OpsisNewsCrawler",
+        "scope": "Reuse existing net11.0 core, providers, archive, caches and feed contracts. Avalonia desktop and optional ticker/notification/tray adapters via desktop-approved APIs; portable HTTP, storage and WebView alternative only if needed. No Windows taskbar emulation claim.",
+        "acceptance": "Actual feed/weather/markets using admitted free sources, archive, refresh, notification and offline fallback across tested desktops; no invented provider data.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-10",
+      "canonicalWorkstream": "R45-LNX-10",
+      "originalRecord": {
+        "id": "R45-LNX-10",
+        "repository": "gs-applabs/san-shmera",
+        "priority": "P1",
+        "title": "Chronikologio Linux cultural calendar",
+        "products": "san-shmera",
+        "scope": "Reuse existing portable core, ICS, cultural atlas and museum data. Avalonia desktop, portable fonts/render/export, native notification and calendar integration where supported; Linux plugin adapter shares feed contract.",
+        "acceptance": "Real offline calendar, Greek/Cyprus holidays, historical content, atlas/museum, ICS, timezone and locale on Linux, existing data integrity and rights preserved.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-11",
+      "canonicalWorkstream": "R45-LNX-11",
+      "originalRecord": {
+        "id": "R45-LNX-11",
+        "repository": "gs-applabs/HELLENIKA",
+        "priority": "P1",
+        "title": "HELLENIKA / ancient Greek literature Linux reader",
+        "products": "HELLENIKA",
+        "scope": "Reuse existing canonical corpus and translation/editorial tooling. Extract portable reader/services, Avalonia and Linux-compatible WebP/PDF/font rendering, polytonic search, parallel text, annotations, A5 export and installer content packages. If Ancient Greek Literature is a distinct product/repo, locate exact owner under LNX-14; do not assume or duplicate it.",
+        "acceptance": "Actual full rights-cleared corpus offline, Greek/polytonic typography, search, translation alignment, notes, exports and installed content gauges match Windows, no missing works or placeholder data.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-12",
+      "canonicalWorkstream": "R45-LNX-12",
+      "originalRecord": {
+        "id": "R45-LNX-12",
+        "repository": "gs-applabs/Pagkosmia-Logotechnia-App",
+        "priority": "P1",
+        "title": "World Literature Linux reader",
+        "products": "Pagkosmia-Logotechnia-App",
+        "scope": "Reuse canonical public reader corpus, exact R260 recovery and existing publication/translation tooling; share portable reader infrastructure with HELLENIKA where already compatible. Avalonia/Linux rendering, portable alternative to WebView2, annotations, complete collection updates and offline A5/EPUB where already approved. No second private/public corpus owner.",
+        "acceptance": "Actual rights-cleared corpus and complete collections readable/exportable offline, source and translation hashes, bookmarks round trip, fonts and pagination validated against Windows.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-13",
+      "canonicalWorkstream": "R45-LNX-13",
+      "originalRecord": {
+        "id": "R45-LNX-13",
+        "repository": "gs-applabs/EnfiaPro",
+        "priority": "P1",
+        "title": "ENFIA Pro Linux desktop",
+        "products": "EnfiaPro",
+        "scope": "Extract existing tax/E9 rules, calculator, legal source library and project model; Avalonia UI, Linux-compatible PDF/OCR/Excel paths and secure local file handling. No separate calculator, no invented rules, no automatic AADE submission; owner publication gate preserved.",
+        "acceptance": "Identical deterministic tax results for same reviewed rule versions/input, actual E9 imports/exports and document reading with Greek text; legal and owner approval still required.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-LNX-01",
+          "R45-LNX-02",
+          "R45-LNX-03"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    },
+    {
+      "id": "R45-LNX-14",
+      "canonicalWorkstream": "R45-LNX-14",
+      "originalRecord": {
+        "id": "R45-LNX-14",
+        "repository": "gs-applabs/gs-applabs",
+        "priority": "P0",
+        "title": "Remaining application discovery and Linux scope",
+        "products": "SoftOne Scheduled Importer, MotionDesk Studio, any distinct Ancient Greek Literature or unlocated active app",
+        "scope": "Locate exact repository, ownership and current product scope without assuming it is absent or complete. Windows-specific ERP desktop automation cannot be mirrored natively if vendor lacks Linux client/API: deliver approved portable scheduling/import preparation, supported vendor API or Windows bridge as applicable, explicitly mark remote Windows dependency; no fake native SoftOne runtime. MotionDesk reuse existing cinematic owner where appropriate. Apply same universal Linux admission to any recovered active product, no archive reactivation.",
+        "acceptance": "Exact source and vendor/platform evidence, owner-approved product-specific Linux capability and acceptance matrix; if unlocated or vendor-restricted, explicit blocked state, not silent exemption or completion. No new product without owner approval.",
+        "disposition": "new_cross_platform_requirement",
+        "evidence": "LINUX-COMPATIBILITY.md",
+        "state": "draft_blocked_by_R4_1",
+        "implemented": false,
+        "certified": false,
+        "sourceAbsenceProven": false,
+        "dependsOn": [
+          "R45-GOV-01",
+          "R45-GOV-04"
+        ],
+        "platformAcceptance": "Windows x64 and Linux x64 where portable or native equivalent; OS-specific exceptions require explicit evidence and documented capability, no silent omission. Linux admission and actual test matrix before release.",
+        "nativeCoexistenceAcceptance": "Applicable overlapping native/GS/third-party features use the existing owner, exclusive scope, supported capability evidence, explicit choice, fail-closed handoff and real regression/resource verification per NATIVE-OS-COEXISTENCE.md. Non-applicable requires reason; no duplicate implementation."
+      },
+      "baselineImplementation": "unknown_until_exact_tree_reconciliation",
+      "currentCertification": "not_certified",
+      "disposition": "retained_as_distinct_R5_workstream"
+    }
+  ],
+  "retiredAliases": [
+    {
+      "id": "R45-UI-02",
+      "repository": "gs-applabs/Opsis.UI-public",
+      "priority": "P1",
+      "title": "Existing shared motion",
+      "scope": "Retire standalone proposal: existing shared timer and reduced-motion behavior; any missing shared motion parity belongs to R4.1.",
+      "acceptance": "No R4.5 credit; reference existing motion owner and R4.1 criteria.",
+      "state": "retired_draft_alias",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04"
+      ],
+      "previousTitle": "Motion language",
+      "previousScope": "Βιβλιοθήκη διακριτικών μεταβάσεων με interruption, reduced motion και προσαρμογή ισχύος.",
+      "previousAcceptance": "Τα animation ακυρώνονται ομαλά, reduced motion παρακάμπτει μη ουσιώδη κίνηση, χωρίς δεύτερο renderer.",
+      "disposition": "covered_r41",
+      "evidence": "Opsis.UI src/Opsis.UI/Motion.cs (1c17c7c); R4.1 passes 6/24",
+      "sourceAbsenceProven": false
+    },
+    {
+      "id": "R45-OPS-05",
+      "repository": "gs-applabs/Opsis",
+      "priority": "P2",
+      "title": "Merged into OPS-01",
+      "scope": "Retire separate monitor/profile owner; optional remaining spatial simulation lives in OPS-01.",
+      "acceptance": "No independent task or duplicate implementation.",
+      "state": "retired_draft_alias",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04"
+      ],
+      "previousTitle": "Spatial desktop",
+      "previousScope": "Οπτικός χάρτης πολλαπλών monitors, ζώνες ανά virtual desktop, μεταφορά layout μεταξύ διαφορετικών αναλύσεων.",
+      "previousAcceptance": "Πιλοτικά 1/2/3 monitors και αλλαγή DPI/αποσύνδεση χωρίς offscreen παράθυρα.",
+      "disposition": "merged",
+      "evidence": "Opsis WorkspaceProfileService.cs (3296600) already stores monitor IDs, sizes and zones",
+      "sourceAbsenceProven": false
+    },
+    {
+      "id": "R45-NEWS-04",
+      "repository": "gs-applabs/OpsisNewsCrawler",
+      "priority": "P2",
+      "title": "Folded into NEWS-02",
+      "scope": "Retire generic weather/civic briefing; only differentiated composition of existing feeds in NEWS-02 if verified missing.",
+      "acceptance": "No second feed owner or duplicate briefing engine.",
+      "state": "retired_draft_alias",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04"
+      ],
+      "previousTitle": "Weather & civic briefing",
+      "previousScope": "Πολυήμερη σύγκριση τοποθεσιών, confidence alerts και ενιαία ημερήσια παρουσίαση πολιτισμού από Χρονικολόγιο.",
+      "previousAcceptance": "Alerts με πραγματική πηγή, stale/offline label, καμία επανάληψη τίτλου Σαν Σήμερα ανά κάρτα.",
+      "disposition": "merged",
+      "evidence": "Crawler HostWeatherPayload.cs, Hazards.cs, NewsDigest.cs and R4.1 Crawler/Chronikologio feed",
+      "sourceAbsenceProven": false
+    },
+    {
+      "id": "R45-HEL-01",
+      "repository": "gs-applabs/HELLENIKA",
+      "priority": "P1",
+      "title": "Folded into LIT-02",
+      "scope": "No independent philology lab or duplicate morphology/glossary owner; only benchmarked production assistance under LIT-02.",
+      "acceptance": "No separate task or count.",
+      "state": "retired_draft_alias",
+      "implemented": false,
+      "certified": false,
+      "dependsOn": [
+        "R45-GOV-01",
+        "R45-GOV-04",
+        "R45-LIT-02"
+      ],
+      "previousTitle": "Philology laboratory",
+      "previousScope": "Φιλολογικό εργαστήριο ως εργαλείο παραγωγής, όχι μόνο reader: alignment, ονοματολογία, μορφολογία και συντακτικά βοηθήματα με evidence, terminology memory, context packs, compare-and-edit πάνω στον πρωτότυπο αρχαίο λόγο.",
+      "previousAcceptance": "Δείγμα διαφορετικών ειδών (πεζός, ποίηση, τεχνικός λόγος), 100% passage IDs, source hashes and review ledger; no fabricated morphology or skipped lines; reviewer decisions traceable.",
+      "disposition": "merged",
+      "evidence": "HELLENIKA translation tools and R4.1 glossary/concordance; LIT-02 covers production",
+      "sourceAbsenceProven": false
+    }
+  ]
+}
