@@ -229,6 +229,39 @@ with sync_playwright() as p:
         assert page.request.get(base+"site.webmanifest").ok
         assert page.request.get(base+"offline-guide.html").ok
         assert "Offline manual" in page.request.get(base+"offline-guide.html").text()
+        assert page.locator("#trust-center .trust-metric").count()==6
+        assert page.locator("#gs-support-builder").is_visible()
+        page.locator("#gs-support-app").select_option("gearwin")
+        assert page.locator("#gs-support-save").is_disabled()
+        page.locator("#gs-support-version").select_option("v7.0.0")
+        page.locator("#gs-support-os").select_option("win11")
+        report=json.loads(page.locator("#gs-support-preview").inner_text())
+        assert report["product"]=="gearwin" and report["version"]=="v7.0.0"
+        assert report["release"]["notes"]=="https://github.com/gs-applabs/GearWin/releases/tag/v7.0.0"
+        assert report["device_inspected"] is False and report["logs_collected"] is False
+        page.locator("#gs-support-consent").check()
+        assert page.locator("#gs-support-save").is_enabled()
+        page.locator("#gs-support-os").select_option("linux")
+        assert page.locator("#gs-support-save").is_disabled()
+        assert "No verified Linux installer" in page.locator("#gs-support-advice").inner_text()
+        page.locator("#gs-support-consent").check()
+        with page.expect_download() as downloaded:
+            page.locator("#gs-support-save").click()
+        assert downloaded.value.suggested_filename=="gs-support-gearwin.json"
+        saved=json.loads(Path(downloaded.value.path()).read_text(encoding="utf-8"))
+        assert saved==json.loads(page.locator("#gs-support-preview").inner_text())
+        assert saved["os"]=="linux" and page.locator("#gs-support-save").is_disabled()
+        page.locator("#gs-support-app").select_option("hellenika")
+        report=json.loads(page.locator("#gs-support-preview").inner_text())
+        assert report["version"] is None and report["release"] is None
+        assert page.locator("#gs-support-links a").count()==1
+        page.locator("#lang").click()
+        assert page.locator("#gs-support-save").is_disabled()
+        assert page.locator("#gs-support-app").input_value()=="hellenika"
+        page.locator("#lang").click()
+        page.locator("#gs-support-reset").click()
+        assert page.locator("#gs-support-version").input_value()=="unknown"
+        assert page.evaluate("document.documentElement.scrollWidth <= innerWidth+1")
         page.locator("#gs-faq-search").fill("warning")
         assert page.locator("#faq details:visible").count()==1
         page.locator("#faq summary:visible").first.click()
