@@ -10,3 +10,13 @@ jobs:
     uses: ./.github/workflows/r5-continuity-reusable.yml
     with:
       journal: docs/roadmap/R5.0/MASTER-ROADMAP.md
+  continuity-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Exercise actual pinned continuity gate with isolated Git fixtures
+        run: python3 .github/scripts/test-r5-continuity.py
