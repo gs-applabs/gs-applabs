@@ -24898,7 +24898,7 @@
       {
         "id": "ILW-04",
         "title": "Interactive wallpaper production batch",
-        "state": "partial-source: Signature and Tide existing scene enhancements; production authoring started; 0/24 final packages",
+        "state": "partial-source: ILW-04B final diagnostic PASS; ILW-04C full-resolution Tide candidates in CI; 0/24 final packages",
         "targetCount": 24,
         "groups": [
           {
@@ -25140,7 +25140,7 @@
       }
     },
     "tideHybridTexture": {
-      "state": "implemented; first exact hybrid runtime CI PASS; subsequent source revisions pending",
+      "state": "implemented; final ILW-04B diagnostic WebView2 CI PASS; full-resolution candidate CI started",
       "existingMode": "Studio Tide",
       "productionTarget": "Moonlit Lagoon — reuse existing Moonlit Tide, no duplicate",
       "branch": "roadmap/r41-5-spectrum-brand",
@@ -25167,10 +25167,26 @@
           "bytes": 38231,
           "sha256": "924e2fb4c9bed914500834a784ff618178976c28cd38f13bd4cea07a2b1a891a"
         },
-        "profiles2k4k": "Source implemented; full production renders not yet verified or committed"
+        "profiles2k4k": "Full-resolution render and independently probed candidate staging automated; results pending"
       },
       "productionCountAdded": 0,
-      "limitations": "No approved binary texture, no finished new hybrid scene package, no actual 2K/4K GPU performance or installer acceptance; exact latest source CI pending."
+      "limitations": "No approved binary texture, no finished new hybrid scene package, no actual 2K/4K GPU performance or installer acceptance.",
+      "finalDiagnosticEvidence": {
+        "run": 50789853275,
+        "windows2022": "PASS",
+        "windows2025": "PASS"
+      },
+      "productionCandidate": {
+        "commit": "17ba2f52d7d4da2116c62f5b41594e341452b1e6",
+        "run": 50793731714,
+        "regressionRun": 50793731578,
+        "profiles": [
+          "2k",
+          "4k"
+        ],
+        "state": "queued/in progress at observation; no PASS asserted",
+        "acceptance": "Independent FFprobe/stream/hash checks; same bytes published into a CI-only checkout; Windows 2022 and 2025 actual WebView2 candidate decode, dimensions, pointer frame differences, neutral fallback and decoder release. Visual quality, physical GPU and installer separate."
+      }
     }
   }
 }
