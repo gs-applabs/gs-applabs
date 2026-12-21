@@ -929,7 +929,21 @@
         }
       },
       "r41CarryForwardIds": [],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "currentR5ResidualEvidence": {
+        "commit": "e82ce0e1a2c0799ae608679e1349fcfd80d9fe83",
+        "parent": "36341f6d5f758a65ee9134acb1ed570bde445ea3",
+        "scope": "HealthCheck results and export card text distinguish unavailable cleanup/score evidence from measured zero; existing maintenance eligibility and scoring remain unchanged; five regression cases added. No board artwork modifications.",
+        "runs": {
+          "focused": 50801165975,
+          "recovery": 50801165859,
+          "security": 50801165868,
+          "installer": 50801165886,
+          "snapshots": 50801166007
+        },
+        "state": "source committed, CI pending at observation",
+        "noCertificationCredit": true
+      }
     },
     {
       "id": "GW-02",
@@ -1038,9 +1052,14 @@
       "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
       "currentR41ResidualEvidence": {
         "commit": "0a998907c48f9fcf36ec4bee00c18d8291528739",
-        "scope": "Observed concurrent successor reconciles snapshot lifecycle regression, not full GW-04 acceptance",
+        "scope": "Concurrent successor changes reconciled before GW-01 write: read-only Analyze/Copy/Export toolbar with visible-current-row gating; game filter retains scan-in-progress status; document glyph reused; tests added by concurrent writer.",
         "run": 50799838701,
-        "status": "in progress"
+        "status": "source observed, exact latest CI pending",
+        "latestObservedCommits": [
+          "91ab33c84704a8ecfe337bdd2a98394e27bab74a",
+          "36341f6d5f758a65ee9134acb1ed570bde445ea3"
+        ],
+        "integratedHead": "e82ce0e1a2c0799ae608679e1349fcfd80d9fe83"
       }
     },
     {
