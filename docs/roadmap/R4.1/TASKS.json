@@ -24848,5 +24848,126 @@
       "currentVisualCompletion": null
     },
     "certificationPolicy": "Source and visuals first; consolidated full final certification only on frozen exact candidates. No new long run dispatched."
+  },
+  "interactiveLiveWallpapersR41": {
+    "id": "R41-ILW",
+    "date": "2026-12-21",
+    "owner": "CHATGPT",
+    "repository": "gs-applabs/Opsis",
+    "workstream": "CINEMATIC",
+    "legacyPackage": "GS2-O11",
+    "status": "partial-source; production planned",
+    "authority": "Owner explicit request: mouse-reactive live wallpapers in real core; upgrade existing implementation and add production to roadmap.",
+    "source": {
+      "branch": "roadmap/r41-5-spectrum-brand",
+      "commit": "a079a392b29d6b064e4bc969fa0a76f420592319",
+      "existingModes": 30,
+      "scope": "Existing native 33 ms per-monitor pointer pump to trusted built-in Studio renderer; bounded smoothed screen-space optical displacement, strength Off/Gentle/Standard/Strong. No new capture timer or external frame data.",
+      "certification": "pending native/shader/physical checks"
+    },
+    "packages": [
+      {
+        "id": "ILW-01",
+        "title": "Shared pointer routing and bounded Studio response",
+        "state": "implemented-candidate",
+        "acceptance": "Real mouse movement on correct monitor changes shader; no duplicate hooks; native/JS pause and neutral reset; no pointer data sent to third-party frame."
+      },
+      {
+        "id": "ILW-02",
+        "title": "Layer-specific 2.5D and true 3D interaction",
+        "state": "planned",
+        "acceptance": "Independent foreground/midground/background depth, camera bounds and occlusion, correct mouse translation and perspective; no whole-image-only claim."
+      },
+      {
+        "id": "ILW-03",
+        "title": "Scene-local reactive effects and controls",
+        "state": "planned",
+        "acceptance": "Pointer-driven wakes/ripples, light/refraction, particles/flocking, foliage and weather; optional click/drag where safe without consuming desktop clicks; Off, movement only, sensitivity, damping and scene-specific settings, localized and accessible."
+      },
+      {
+        "id": "ILW-04",
+        "title": "Interactive wallpaper production batch",
+        "state": "planned",
+        "targetCount": 24,
+        "groups": [
+          {
+            "id": "NATURE",
+            "count": 4,
+            "scenes": [
+              "Firefly Grove — firefly flock follows/avoids cursor",
+              "Cinder Pines — layer-specific forest depth and foliage sway",
+              "Red Canyon — depth-separated cliffs and responsive river",
+              "Alpine Meadow — grass, petals and butterfly movement"
+            ]
+          },
+          {
+            "id": "WATER",
+            "count": 4,
+            "scenes": [
+              "Rain on Glass — droplets deflect around cursor",
+              "Moonlit Lagoon — local wake and ripple field",
+              "Koi Pond — reactive fish steering and water rings",
+              "Ocean Shore — shoreline foam and local wave disturbance"
+            ]
+          },
+          {
+            "id": "SPACE",
+            "count": 4,
+            "scenes": [
+              "Nebula Drift — local dust flow and layered starfield",
+              "Gravity Lens — bounded optical bending",
+              "Saturn Observatory — camera orbit with separate rings and planet",
+              "Meteor Night — pointer-directed dust trails"
+            ]
+          },
+          {
+            "id": "GLASS",
+            "count": 4,
+            "scenes": [
+              "Spectrum Refraction — live light bending across prisms",
+              "Liquid Crystal — local shader deformation",
+              "Aurora Ribbon — pointer-driven flow",
+              "Opal Particles — local attraction/repulsion"
+            ]
+          },
+          {
+            "id": "URBAN",
+            "count": 4,
+            "scenes": [
+              "Rainy Neon City — foreground droplets and background parallax",
+              "Cyber Alley — independent depth planes and sign lighting",
+              "Digital Grid — local magnetic distortion",
+              "Night Skyline — layer-separated roofs and light beams"
+            ]
+          },
+          {
+            "id": "SEASONAL",
+            "count": 4,
+            "scenes": [
+              "Autumn Forest — responsive leaves",
+              "Winter Snow — snow displacement and accumulation visuals",
+              "Spring Garden — petals and insects",
+              "Summer Coast — responsive sand and water lighting"
+            ]
+          }
+        ],
+        "acceptance": "Each scene original/reviewed art, actual interactive renderer assets and manifest, motion independently observable at fixed time, static poster and fallback, no reused MP4 labeled interactive; reconcile existing gallery IDs and upgrade overlapping concepts rather than duplicate."
+      },
+      {
+        "id": "ILW-05",
+        "title": "Gallery, packaging and production integration",
+        "state": "planned",
+        "acceptance": "Dedicated Interactive category/filter and badges, genuine live preview, 2560×1440 and 3840×2160 adaptive rendering, offline source + asset hash/provenance, installer integration and restore/uninstall."
+      },
+      {
+        "id": "ILW-06",
+        "title": "Exact runtime and physical acceptance",
+        "state": "planned",
+        "acceptance": "Mouse motion, monitor crossing, negative coordinates, mixed DPI, desktop icons, focused applications, remote/local privacy, pause/fullscreen/battery/Reduced Motion, shader/GPU fallback, 30/60 FPS target per profile, 2K/4K capture, CPU/GPU/VRAM/thermal budgets, no extra polling when disabled, physical AMD and Windows VM, actual installer update."
+      }
+    ],
+    "certificationCreditAdded": 0,
+    "productionRelease": false,
+    "notes": "24 initial authored scene targets is a planning choice, not a delivered count or new historical denominator. Preserve existing legacy criterion counts and original ownership; not a new independent renderer/workstream."
   }
 }
