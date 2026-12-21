@@ -1,0 +1,75 @@
+name: R5 cumulative continuity (reusable)
+on:
+  workflow_call:
+    inputs:
+      journal:
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  continuity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - name: Validate exact delta and existing journal
+        env:
+          R5_BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
+          R5_AFTER: ${{ github.event.pull_request.head.sha || github.sha }}
+          R5_EVENT: ${{ github.event_name }}
+          R5_JOURNAL: ${{ inputs.journal }}
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, re, subprocess, sys
+          from pathlib import Path
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+          before, after, journal = os.environ["R5_BEFORE"], os.environ["R5_AFTER"], os.environ["R5_JOURNAL"]
+          if not before or set(before)=={"0"}:
+              before=git("rev-parse",after+"^").decode().strip()
+          if os.environ["R5_EVENT"]=="pull_request":
+              before=git("merge-base",before,after).decode().strip()
+          def read(ref,path,optional=False):
+              if optional and not git("ls-tree","--name-only",ref,"--",path).strip():return ""
+              return git("show",ref+":"+path).decode("utf-8-sig")
+          agents=read(after,"AGENTS.md")
+          for token in ("R5-CONTINUITY","docs/roadmap/R5.0/MASTER-ROADMAP.md","docs/roadmap/R5.0/TASKS.json",journal):
+              if token not in agents:raise ValueError("Missing AGENTS.md continuity reference: "+token)
+          def records(ref,optional=False):
+              data=read(ref,journal,optional)
+              out={}
+              for m in re.finditer(r"<!-- R5-CONTINUITY (\{[^\r\n]*\}) -->",data):
+                  item=json.loads(m.group(1))
+                  if not isinstance(item,dict) or not item.get("id") or item["id"] in out:raise ValueError("Invalid/duplicate continuity ID")
+                  out[item["id"]]=item
+              return out
+          old,new=records(before,True),records(after)
+          if any(new.get(k)!=v for k,v in old.items()):raise ValueError("Prior continuity evidence is append-only")
+          changed={p for p in git("diff","--name-only","--no-renames","-z",before,after).decode().split("\0") if p}
+          ext={".cs",".fs",".vb",".xaml",".csproj",".fsproj",".sln",".props",".targets",".c",".cpp",".h",".rs",".go",".java",".kt",".swift",".js",".jsx",".mjs",".cjs",".ts",".tsx",".css",".scss",".html",".py",".ps1",".sh",".bat",".cmd",".iss",".nsi",".svg",".ico",".png",".jpg",".jpeg",".webp",".gif",".avif",".mp4",".webm",".dll",".exe",".ttf",".otf"}
+          def substantive(p):
+              q=p.lower()
+              if q in {" .github/workflows/r5-continuity.yml".strip(),".github/workflows/r5-continuity-reusable.yml"}:return False
+              if q.startswith("docs/") and q.endswith((".md",".json")):return False
+              return Path(q).suffix in ext or q.startswith((".github/workflows/","installer/","installers/")) or q in {"package.json","package-lock.json","global.json","nuget.config"}
+          required={p for p in changed if substantive(p)}
+          coverage=set()
+          def nonempty(x):return isinstance(x,str) and bool(x.strip())
+          for k,e in new.items():
+              if k in old:continue
+              for field in ("existing","delta","design","tests","limitations"):
+                  if not nonempty(e.get(field)):raise ValueError(k+": missing "+field)
+              for field in ("requirements","paths","preserve"):
+                  if not isinstance(e.get(field),list) or not e[field] or not all(nonempty(x) for x in e[field]):raise ValueError(k+": invalid "+field)
+              sha=e.get("baseline","")
+              if not re.fullmatch(r"[a-f0-9]{40}",sha) or sha==after or subprocess.run(["git","merge-base","--is-ancestor",sha,after]).returncode:raise ValueError(k+": baseline is not an exact prior ancestor")
+              coverage.update(e["paths"])
+          missing=required-coverage
+          if missing:raise ValueError("New R5-CONTINUITY record required for: "+", ".join(sorted(missing)))
+          print(f"R5 continuity structure PASS: {len(required)} substantive changed paths, {len(set(new)-set(old))} new records; actual acceptance NOT certified.")
+          PY

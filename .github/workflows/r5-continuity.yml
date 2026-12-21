@@ -1,0 +1,12 @@
+name: R5 cumulative continuity
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  continuity:
+    uses: ./.github/workflows/r5-continuity-reusable.yml
+    with:
+      journal: docs/roadmap/R5.0/MASTER-ROADMAP.md
