@@ -24856,32 +24856,43 @@
     "repository": "gs-applabs/Opsis",
     "workstream": "CINEMATIC",
     "legacyPackage": "GS2-O11",
-    "status": "partial-source; production planned",
+    "status": "partial-source; hybrid WebM / real-time layers and scene production planned",
     "authority": "Owner explicit request: mouse-reactive live wallpapers in real core; upgrade existing implementation and add production to roadmap.",
     "source": {
       "branch": "roadmap/r41-5-spectrum-brand",
       "commit": "a079a392b29d6b064e4bc969fa0a76f420592319",
       "existingModes": 30,
       "scope": "Existing native 33 ms per-monitor pointer pump to trusted built-in Studio renderer; bounded smoothed screen-space optical displacement, strength Off/Gentle/Standard/Strong. No new capture timer or external frame data.",
-      "certification": "pending native/shader/physical checks"
+      "certification": "pending native/shader/physical checks",
+      "latest": {
+        "commit": "141d4d325e4c6d73be6379cf810cd8e70926179d",
+        "scope": "Independent procedural layer depth in existing Canyon, Snowfall and Fireflies, local wake/breeze/attraction; diagnostic renderer status and corrected test-only VM setup.",
+        "previousEvidence": {
+          "run": 50761052879,
+          "windows2022": "build+Node+publish passed; fixed-time pixel comparison failed",
+          "windows2025": "build+Node+publish passed; fixed-time pixel comparison failed"
+        },
+        "certification": "pending",
+        "newHistoricalCredit": 0
+      }
     },
     "packages": [
       {
         "id": "ILW-01",
         "title": "Shared pointer routing and bounded Studio response",
-        "state": "implemented-candidate",
+        "state": "partial-source; previous Node and .NET build PASS; pixel gate FAIL, revised diagnostics pending",
         "acceptance": "Real mouse movement on correct monitor changes shader; no duplicate hooks; native/JS pause and neutral reset; no pointer data sent to third-party frame."
       },
       {
         "id": "ILW-02",
         "title": "Layer-specific 2.5D and true 3D interaction",
-        "state": "planned",
+        "state": "partial-source; three existing procedural 2.5D scenes upgraded, full 3D pending",
         "acceptance": "Independent foreground/midground/background depth, camera bounds and occlusion, correct mouse translation and perspective; no whole-image-only claim."
       },
       {
         "id": "ILW-03",
         "title": "Scene-local reactive effects and controls",
-        "state": "planned",
+        "state": "partial-source; bounded river phase, foliage response and firefly attraction in existing shaders; physical simulation and controls pending",
         "acceptance": "Pointer-driven wakes/ripples, light/refraction, particles/flocking, foliage and weather; optional click/drag where safe without consuming desktop clicks; Off, movement only, sensitivity, damping and scene-specific settings, localized and accessible."
       },
       {
@@ -24951,13 +24962,13 @@
             ]
           }
         ],
-        "acceptance": "Each scene original/reviewed art, actual interactive renderer assets and manifest, motion independently observable at fixed time, static poster and fallback, no reused MP4 labeled interactive; reconcile existing gallery IDs and upgrade overlapping concepts rather than duplicate."
+        "acceptance": "Each scene original/reviewed art, actual interactive renderer assets and manifest, motion independently observable at fixed time, static poster and fallback, no reused MP4 labeled interactive; reconcile existing gallery IDs and upgrade overlapping concepts rather than duplicate. Hybrid WebM layers where artistically useful, live procedural layers and static fallback; scene-local actual pointer response."
       },
       {
         "id": "ILW-05",
         "title": "Gallery, packaging and production integration",
         "state": "planned",
-        "acceptance": "Dedicated Interactive category/filter and badges, genuine live preview, 2560×1440 and 3840×2160 adaptive rendering, offline source + asset hash/provenance, installer integration and restore/uninstall."
+        "acceptance": "Dedicated Interactive category/filter and badges, genuine live preview, 2560×1440 and 3840×2160 adaptive rendering, offline source + asset hash/provenance, installer integration and restore/uninstall. Extend existing package manifest for local WebM/depth/overlay layer descriptors and verified decoder support; enforce provenance and resource budget without duplicate package owner."
       },
       {
         "id": "ILW-06",
@@ -24968,6 +24979,60 @@
     ],
     "certificationCreditAdded": 0,
     "productionRelease": false,
-    "notes": "24 initial authored scene targets is a planning choice, not a delivered count or new historical denominator. Preserve existing legacy criterion counts and original ownership; not a new independent renderer/workstream."
+    "notes": "24 initial authored scene targets is a planning choice, not a delivered count or new historical denominator. Preserve existing legacy criterion counts and original ownership; not a new independent renderer/workstream.",
+    "architecture": {
+      "approved": "2026-12-21",
+      "decision": "Hybrid interactive scene packages, not standalone video. WebM is an optional or required layer according to authored scene; real-time procedural-only scenes are allowed when video adds no benefit.",
+      "layers": [
+        {
+          "format": "WebM (VP9 or AV1 subject to actual Windows/WebView2 decoding acceptance)",
+          "use": "Looping motion background or independently composited scene layer; alpha only if verified on supported runtime. No baked mouse effects advertised as live."
+        },
+        {
+          "format": "HTML5 / JavaScript / GLSL / WebGL",
+          "use": "Live input, depth planes, lighting, particles, material displacement and dynamic composition."
+        },
+        {
+          "format": "Cinematic Engine / reviewed 3D assets",
+          "use": "Complex geometry and physically plausible effects using existing owners; no duplicate renderer."
+        },
+        {
+          "format": "WebP / PNG",
+          "use": "Exact authored static poster and reduced-motion fallback."
+        }
+      ],
+      "packageContract": {
+        "offline": true,
+        "manifest": "Reuse opsis-wallpaper.json and existing WallpaperPackages owner; extend schema compatibly only where needed.",
+        "required": [
+          "stable existing scene ID or unique new ID",
+          "per-scene input capability and strength",
+          "local relative paths and SHA-256 for admitted assets",
+          "layer ordering, depth and fit",
+          "resolution / FPS profile and graceful degradation",
+          "poster and pause/reduced-motion policy",
+          "source/licence record and actual runtime evidence"
+        ],
+        "prohibitions": [
+          "No network requirement or arbitrary remote script",
+          "No duplicate scene ID or renderer",
+          "No standalone MP4/WebM classified as interactive",
+          "No mandatory AV1 or alpha until measured decoder support"
+        ]
+      },
+      "production": {
+        "target": "24 existing planned scene targets; upgrade overlaps, not 24 additional duplicates",
+        "resolution": [
+          "2560x1440",
+          "3840x2160"
+        ],
+        "fpsTargets": [
+          30,
+          60
+        ],
+        "renderBudget": "Existing adaptive quality, decoded texture and GPU/VRAM budgets; suspend video decode and pointer effects when paused, reduced motion or disabled as appropriate.",
+        "videoAdmission": "Validate exact codec, dimensions, duration/loop continuity, decode errors, layer alignment and static fallback; verify real-time interaction at fixed video and animation timestamps."
+      }
+    }
   }
 }
