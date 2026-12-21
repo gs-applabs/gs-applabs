@@ -677,5 +677,32 @@
       "Physical QA and exact pending workflows remain open.",
       "OPSIS Spectrum deferred; no change."
     ]
+  },
+  "activeScope20261221": {
+    "date": "2026-12-21",
+    "ownerDecision": "Exclude all archived repositories from active work, branch scanning, testing, retesting, certification and progress denominators. Preserve prior historical evidence; do not unarchive or delete. Check repository archived flag before work.",
+    "historicalInventoryDate": "2026-12-20",
+    "excluded": [
+      {
+        "name": "OpsisAppearance",
+        "branches": 2
+      },
+      {
+        "name": "Opsis.UI",
+        "branches": 28
+      },
+      {
+        "name": "OpsisMediaPlayerPro",
+        "branches": 1
+      }
+    ],
+    "activeRepositories": 13,
+    "activeBranchNames": 528,
+    "activeAttemptedBranches": 366,
+    "activeComparableBranches": 366,
+    "remainingUnattemptedActiveBranches": 162,
+    "activeRepositoriesWithAttemptedComparison": 12,
+    "scope": "Recalculation of recorded 2026-12-20 inventory, not a fresh comprehensive branch listing. Archived refs excluded including ten incomparable histories. Branch ancestry is not source or UI completion.",
+    "canonicalUI": "Opsis.UI-public only"
   }
 }
