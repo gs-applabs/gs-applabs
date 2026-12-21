@@ -1,7 +1,7 @@
 {
   "revision": "4.5",
   "date": "2026-12-17",
-  "status": "FINAL_PLAN_INACTIVE",
+  "status": "SUPERSEDED_BY_R5_0_HISTORICAL_ONLY",
   "executionAuthorized": false,
   "activation": {
     "requiresR41FullClosure": true,
@@ -1699,5 +1699,12 @@
     "evidence": "BRANCH-DELTA-REVIEW.md",
     "finalAdmissionRequired": true
   },
-  "finalizedDate": "2026-12-17"
+  "finalizedDate": "2026-12-17",
+  "supersession": {
+    "date": "2026-12-21",
+    "target": "https://github.com/gs-applabs/gs-applabs/blob/roadmap/r5.0-draft/docs/roadmap/R5.0/TASKS.json",
+    "importedRecords": 65,
+    "originalRegistryBlob": "35a3eb59e823721b7528e72ac9807f95deea1e5b",
+    "separateActivationForbidden": true
+  }
 }
