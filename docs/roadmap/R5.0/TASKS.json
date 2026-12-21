@@ -226,11 +226,23 @@
               "snapshotRun": 50799678350,
               "recoveryRun": 50799678265,
               "installerRun": 50799678371,
-              "state": "pending/queued when observed; no new PASS asserted"
+              "state": "superseded by newer branch head; focused/security/installer runs cancelled, recovery and snapshots were running at observation"
             },
             "sourceOnly": true,
             "releaseAuthorized": false,
-            "nativeVisualAcceptance": false
+            "nativeVisualAcceptance": false,
+            "latestObservedCandidate": {
+              "head": "0a998907c48f9fcf36ec4bee00c18d8291528739",
+              "parent": "f0e78ab0fea50188ba69fd90ba1b7e8247338a96",
+              "observedExternalAdvance": true,
+              "scope": "Existing branch advanced during work. New commit contains Bloatware usage review search alias, two existing filter catalog labels reviewed and snapshot lifecycle regression updated. Local alternate commit a211dac not applied; expected-SHA protection prevented overwriting concurrent work. Stop overlapping writes.",
+              "focusedRun": 50799838701,
+              "recoveryRun": 50799838681,
+              "installerRun": 50799838697,
+              "securityRun": 50799838892,
+              "snapshotRun": 50799838732,
+              "verification": "running/pending when observed; no PASS asserted"
+            }
           }
         }
       }
@@ -896,11 +908,23 @@
               "snapshotRun": 50799678350,
               "recoveryRun": 50799678265,
               "installerRun": 50799678371,
-              "state": "pending/queued when observed; no new PASS asserted"
+              "state": "superseded by newer branch head; focused/security/installer runs cancelled, recovery and snapshots were running at observation"
             },
             "sourceOnly": true,
             "releaseAuthorized": false,
-            "nativeVisualAcceptance": false
+            "nativeVisualAcceptance": false,
+            "latestObservedCandidate": {
+              "head": "0a998907c48f9fcf36ec4bee00c18d8291528739",
+              "parent": "f0e78ab0fea50188ba69fd90ba1b7e8247338a96",
+              "observedExternalAdvance": true,
+              "scope": "Existing branch advanced during work. New commit contains Bloatware usage review search alias, two existing filter catalog labels reviewed and snapshot lifecycle regression updated. Local alternate commit a211dac not applied; expected-SHA protection prevented overwriting concurrent work. Stop overlapping writes.",
+              "focusedRun": 50799838701,
+              "recoveryRun": 50799838681,
+              "installerRun": 50799838697,
+              "securityRun": 50799838892,
+              "snapshotRun": 50799838732,
+              "verification": "running/pending when observed; no PASS asserted"
+            }
           }
         }
       },
@@ -979,7 +1003,8 @@
         "branch": "chatgpt/r41-current-source-closure",
         "scope": "Existing circular updater caption bands and stable search anchor; prior R4.1 outcome badges retained. Existing Bloatware fixes, no separate updater owner.",
         "run": 50799678289,
-        "status": "pending; not a full GW-03 implementation or acceptance"
+        "status": "pending; not a full GW-03 implementation or acceptance",
+        "latestObservedCandidate": "0a998907c48f9fcf36ec4bee00c18d8291528739"
       }
     },
     {
@@ -1010,7 +1035,13 @@
         "acceptanceEvidence": null
       },
       "r41CarryForwardIds": [],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "currentR41ResidualEvidence": {
+        "commit": "0a998907c48f9fcf36ec4bee00c18d8291528739",
+        "scope": "Observed concurrent successor reconciles snapshot lifecycle regression, not full GW-04 acceptance",
+        "run": 50799838701,
+        "status": "in progress"
+      }
     },
     {
       "id": "KOM-01",
