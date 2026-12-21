@@ -120,6 +120,20 @@
         "runtimeNotCertified": true
       },
       "countSharedAssetsOnce": true
+    },
+    "sourceFirst": {
+      "mandatory": true,
+      "contract": "SOURCE-FIRST-RECONCILIATION.md",
+      "beforeProposalPromotion": [
+        "all_relevant_refs_exact_sha",
+        "unique_markdown_and_original_roadmaps",
+        "prs_and_source_tree",
+        "actual_code_tests_assets_dependencies",
+        "classify_existing_partial_new_blocked",
+        "content_rights_and_feasibility"
+      ],
+      "noFilenameAbsenceInference": true,
+      "noDuplicateEngines": true
     }
   },
   "rule": "All original scopes, acceptance, dependencies and repository owners retained. Mapping is planning consolidation only, not proof of equivalent scope. Resolve dependencies through canonicalWorkstream; execute only verified missing deltas, no duplicate engine or credit. Preserve distinct acceptance and actual repository ownership for cross-app packages. Existing implemented baseline features are not redone. R4.1 obligations remain in R4.1.",
@@ -172,7 +186,11 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-10",
+        "WRI-22"
+      ]
     },
     {
       "id": "CORE-03",
@@ -226,7 +244,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-21"
+      ]
     },
     {
       "id": "CORE-05",
@@ -253,7 +274,11 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-21",
+        "WRI-22"
+      ]
     },
     {
       "id": "CORE-06",
@@ -305,7 +330,13 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-02"
+      ],
+      "ownerAmendments": [
+        "SOURCE-FIRST-RECONCILIATION.md"
+      ]
     },
     {
       "id": "OPS-02",
@@ -332,7 +363,14 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-01",
+        "WRI-02"
+      ],
+      "ownerAmendments": [
+        "SOURCE-FIRST-RECONCILIATION.md"
+      ]
     },
     {
       "id": "OPS-03",
@@ -361,13 +399,19 @@
         "acceptanceEvidence": null
       },
       "ownerAmendments": [
-        "HARDWARE-MUSIC-INTEGRATION.md"
+        "HARDWARE-MUSIC-INTEGRATION.md",
+        "SOURCE-FIRST-RECONCILIATION.md"
+      ],
+      "integrationResearchIds": [
+        "WRI-01",
+        "WRI-02",
+        "WRI-06"
       ]
     },
     {
       "id": "OPS-04",
       "repository": "gs-applabs/Opsis",
-      "scopeAndAcceptance": "workspace studio with application layouts, per-context dashboard and change rehearsal; consented apply/rollback and resource budget; no duplicate R45 workspace engine.",
+      "scopeAndAcceptance": "DeskZones + existing Workspace Profiles evolution; verify remaining FancyZones/Workspaces capability gaps, application layouts, per-context dashboard and reversible preview; no separate Workspace Studio engine.",
       "origin": "R5.0",
       "inheritedIds": [
         "R45-OPS-06"
@@ -391,7 +435,12 @@
         "acceptanceEvidence": null
       },
       "ownerAmendments": [
-        "HARDWARE-MUSIC-INTEGRATION.md"
+        "HARDWARE-MUSIC-INTEGRATION.md",
+        "SOURCE-FIRST-RECONCILIATION.md"
+      ],
+      "integrationResearchIds": [
+        "WRI-02",
+        "WRI-06"
       ]
     },
     {
@@ -422,6 +471,11 @@
       },
       "ownerAmendments": [
         "HARDWARE-MUSIC-INTEGRATION.md"
+      ],
+      "integrationResearchIds": [
+        "WRI-01",
+        "WRI-03",
+        "WRI-05"
       ]
     },
     {
@@ -447,7 +501,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-03"
+      ]
     },
     {
       "id": "GW-03",
@@ -474,7 +531,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-04"
+      ]
     },
     {
       "id": "GW-04",
@@ -530,7 +590,12 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-09",
+        "WRI-10",
+        "WRI-17"
+      ]
     },
     {
       "id": "KOM-02",
@@ -557,7 +622,12 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-08",
+        "WRI-09",
+        "WRI-16"
+      ]
     },
     {
       "id": "KOM-03",
@@ -584,7 +654,11 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-10",
+        "WRI-22"
+      ]
     },
     {
       "id": "NEWS-01",
@@ -611,7 +685,11 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-11",
+        "WRI-15"
+      ]
     },
     {
       "id": "NEWS-02",
@@ -638,7 +716,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-11"
+      ]
     },
     {
       "id": "NEWS-03",
@@ -665,7 +746,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-12"
+      ]
     },
     {
       "id": "CHR-01",
@@ -692,7 +776,11 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-13",
+        "WRI-15"
+      ]
     },
     {
       "id": "CHR-02",
@@ -721,7 +809,11 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-13",
+        "WRI-14"
+      ]
     },
     {
       "id": "CHR-03",
@@ -801,7 +893,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-15"
+      ]
     },
     {
       "id": "ENF-03",
@@ -828,7 +923,11 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-16",
+        "WRI-17"
+      ]
     },
     {
       "id": "HEL-01",
@@ -855,7 +954,12 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-13",
+        "WRI-16",
+        "WRI-18"
+      ]
     },
     {
       "id": "HEL-02",
@@ -907,7 +1011,12 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-16",
+        "WRI-18",
+        "WRI-20"
+      ]
     },
     {
       "id": "PGK-01",
@@ -935,7 +1044,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-19"
+      ]
     },
     {
       "id": "PGK-02",
@@ -960,7 +1072,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-20"
+      ]
     },
     {
       "id": "PGK-03",
@@ -1101,6 +1216,9 @@
       },
       "ownerAmendments": [
         "HARDWARE-MUSIC-INTEGRATION.md"
+      ],
+      "integrationResearchIds": [
+        "WRI-07"
       ]
     },
     {
@@ -1133,6 +1251,9 @@
       },
       "ownerAmendments": [
         "HARDWARE-MUSIC-INTEGRATION.md"
+      ],
+      "integrationResearchIds": [
+        "WRI-22"
       ]
     },
     {
@@ -1162,7 +1283,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-08"
+      ]
     },
     {
       "id": "UX-05",
@@ -1218,7 +1342,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-08"
+      ]
     },
     {
       "id": "UX-07",
@@ -1356,7 +1483,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-21"
+      ]
     },
     {
       "id": "R45-OPS-02",
@@ -1467,6 +1597,9 @@
       },
       "ownerAmendments": [
         "HARDWARE-MUSIC-INTEGRATION.md"
+      ],
+      "integrationResearchIds": [
+        "WRI-06"
       ]
     },
     {
@@ -1602,7 +1735,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-19"
+      ]
     },
     {
       "id": "R45-LIT-02",
@@ -1683,7 +1819,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "integrationResearchIds": [
+        "WRI-19"
+      ]
     },
     {
       "id": "R45-LNX-01",
@@ -5112,6 +5251,325 @@
       "disposition": "merged",
       "evidence": "HELLENIKA translation tools and R4.1 glossary/concordance; LIT-02 covers production",
       "sourceAbsenceProven": false
+    }
+  ],
+  "integrationResearch": [
+    {
+      "id": "WRI-01",
+      "owners": [
+        "OPS-02",
+        "OPS-03",
+        "GW-01"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "EXISTING_BASELINE_DELTA_ONLY",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-02",
+      "owners": [
+        "OPS-01",
+        "OPS-04",
+        "OPS-02",
+        "OPS-03"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "EXISTING_BASELINE_DELTA_ONLY",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-03",
+      "owners": [
+        "GW-01",
+        "GW-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "EXISTING_BASELINE_DELTA_ONLY",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-04",
+      "owners": [
+        "GW-03"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "EXISTING_BASELINE_DELTA_ONLY",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-05",
+      "owners": [
+        "GW-01"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-06",
+      "owners": [
+        "R45-MED-05",
+        "OPS-03",
+        "OPS-04"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "EXISTING_BASELINE_DELTA_ONLY",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-07",
+      "owners": [
+        "UX-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-08",
+      "owners": [
+        "UX-04",
+        "UX-06",
+        "KOM-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-09",
+      "owners": [
+        "KOM-01",
+        "KOM-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-10",
+      "owners": [
+        "KOM-01",
+        "KOM-03",
+        "CORE-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-11",
+      "owners": [
+        "NEWS-01",
+        "NEWS-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-12",
+      "owners": [
+        "NEWS-03"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-13",
+      "owners": [
+        "CHR-01",
+        "CHR-02",
+        "HEL-01"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-14",
+      "owners": [
+        "CHR-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-15",
+      "owners": [
+        "CHR-01",
+        "NEWS-01",
+        "ENF-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "EXISTING_BASELINE_DELTA_ONLY",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-16",
+      "owners": [
+        "HEL-01",
+        "HEL-03",
+        "ENF-03",
+        "KOM-02"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-17",
+      "owners": [
+        "ENF-03",
+        "KOM-01"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-18",
+      "owners": [
+        "HEL-01",
+        "HEL-03"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-19",
+      "owners": [
+        "PGK-01",
+        "R45-LIT-01",
+        "R45-LIT-04"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-20",
+      "owners": [
+        "PGK-02",
+        "HEL-03"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-21",
+      "owners": [
+        "CORE-04",
+        "CORE-05",
+        "R45-UI-04"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
+    },
+    {
+      "id": "WRI-22",
+      "owners": [
+        "CORE-02",
+        "CORE-05",
+        "KOM-03",
+        "UX-03"
+      ],
+      "contract": "WEB-INTEGRATION-RESEARCH.md",
+      "reconciliation": "SOURCE-FIRST-RECONCILIATION.md",
+      "planningApproved": true,
+      "state": "CONDITIONAL_RECONCILIATION_REQUIRED",
+      "admitted": false,
+      "implemented": null,
+      "certified": false
     }
   ]
 }
