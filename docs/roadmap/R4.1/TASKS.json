@@ -25033,6 +25033,76 @@
         "renderBudget": "Existing adaptive quality, decoded texture and GPU/VRAM budgets; suspend video decode and pointer effects when paused, reduced motion or disabled as appropriate.",
         "videoAdmission": "Validate exact codec, dimensions, duration/loop continuity, decode errors, layer alignment and static fallback; verify real-time interaction at fixed video and animation timestamps."
       }
+    },
+    "archaeology20261221": {
+      "status": "targeted source reconciliation; full historical semantic review remains open",
+      "scope": "Four historical documents; nine successful follow-up tree inspections, prior candidate/main/handoff and active branch ancestry audits; no exhaustive all-file semantic claim",
+      "historicalSources": [
+        {
+          "path": "docs/ENGINE_ROADMAP.md",
+          "ref": "3b59a2dd7baa49aa7e5ad3a9a9f70ea1a194445e",
+          "reference": "Sucrose (ideas only, no GPL code) "
+        },
+        {
+          "path": "docs/WALLPAPER_API.md",
+          "ref": "3b59a2dd7baa49aa7e5ad3a9a9f70ea1a194445e",
+          "reference": "local page v1 pointer/audio/props API"
+        },
+        {
+          "path": "MOTIONDESK_MASTER_PROPOSALS_AND_ROADMAP.md",
+          "ref": "3b59a2dd7baa49aa7e5ad3a9a9f70ea1a194445e",
+          "reference": "Lively / Wallpaper Engine"
+        },
+        {
+          "path": "ROADMAP-100-EL.md",
+          "ref": "6f318ddd236e61659e25c85bdfc408225a2bab78",
+          "reference": "historical master plan"
+        }
+      ],
+      "verifiedCurrentOwners": [
+        "WallpaperWindow",
+        "WallpaperManifest",
+        "WallpaperPackages",
+        "WallpaperGalleryCatalog",
+        "AppActivity",
+        "AppSettings",
+        "WebView2Support",
+        "OtherAudioDetector",
+        "MediaSource",
+        "existing Studio renderer"
+      ],
+      "retired": [
+        {
+          "component": "ProcessFreezer",
+          "decision": "do not restore",
+          "evidence": "8d4c1f935e60fb9a68a7ab9ff71baa459a432cb0",
+          "reason": "Intentional removal in 3.0.1.3646: shared WebView2 process suspension can freeze OPSIS and Explorer; retain JS pause and hidden WebView2 TrySuspendAsync; old preference compatibility only"
+        }
+      ],
+      "open": [
+        {
+          "component": "ApplicationWallpaper",
+          "evidence": "Historical source at 3b59a2dd7baa49aa7e5ad3a9a9f70ea1a194445e, current file absent",
+          "decision": "Audit removal and security/ownership before any restoration; separate from current HTML/WebM scene scope"
+        }
+      ],
+      "candidate": {
+        "implementation": "715e26cdfb89c924b8d999e0c22a08a129d8ed49",
+        "doc": "b91981baf552ec6ad7499b4104cf38948f75a4b1",
+        "branch": "roadmap/r41-5-spectrum-brand",
+        "changes": "Reset frame/source subscriptions; coalesced generation-aware existing host calls; block delayed paused data and stale props; resend first pointer sample; restored current author API doc; no duplicate timer or renderer",
+        "priorRendererEvidence": {
+          "commit": "141d4d325e4c6d73be6379cf810cd8e70926179d",
+          "run": 50767993404,
+          "windows2022": "PASS",
+          "windows2025": "PASS",
+          "scope": "published WebView2 fixed-time synthetic pointer pixels, not physical hardware"
+        },
+        "currentRun": 50778710509,
+        "acceptance": "pending exact final CI and physical native acceptance"
+      },
+      "productionCount": 0,
+      "certificationCreditAdded": 0
     }
   }
 }
