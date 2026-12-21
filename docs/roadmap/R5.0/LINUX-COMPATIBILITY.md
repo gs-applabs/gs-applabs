@@ -1,5 +1,8 @@
 # R4.5 FINAL — Native Linux compatibility strategy
 
+> **Authority update — 2026-12-21:** R5.0 is the sole active development standard. All R4.1 obligations are integrated in [R41-CARRY-FORWARD.json](R41-CARRY-FORWARD.json) and the [active registry](TASKS.json). Older draft/inactive or separate R4.1 activation statements in this annex are historical and superseded; original requirements, technical constraints, owner responsibilities and separate acceptance gates remain in force. No automatic release, admission of unverified features or private PGK deletion.
+
+
 **FINAL PLAN / INACTIVE — 2026-12-17.** Owner requires Windows x64 AND broad Linux distribution compatibility for all active applications. This is a mandatory future delivery target, not a claim of existing compatibility. No R4.5 source implementation, builds, downloads, CI dispatch or releases until R4.1 fully closed and owner approval. Do not shift existing R4.1 obligations. All 51 retained candidates/gates plus 14 Linux packages = 65; four retired aliases remain historical. Linux port packages must reuse shared functionality and verify exact final R4.1 branch heads before any work.
 
 ## Exact source evidence

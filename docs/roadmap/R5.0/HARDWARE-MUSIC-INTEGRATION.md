@@ -1,4 +1,7 @@
 # R5.0 — Hardware Digital View and shared music visualizer evolution
+
+> **Authority update — 2026-12-21:** R5.0 is the sole active development standard. All R4.1 obligations are integrated in [R41-CARRY-FORWARD.json](R41-CARRY-FORWARD.json) and the [active registry](TASKS.json). Older draft/inactive or separate R4.1 activation statements in this annex are historical and superseded; original requirements, technical constraints, owner responsibilities and separate acceptance gates remain in force. No automatic release, admission of unverified features or private PGK deletion.
+
 Owner correction 2026-12-21. Existing work must be extended, not recreated. No separate task count or execution authorization; apply Content First and exact final R4.1 branch reconciliation before coding.
 
 ## Verified baseline (source inspection, not runtime acceptance)
@@ -30,7 +33,7 @@ Do not add unverified new packages. Develop actual production manifests within e
 - ENF-01/02/03: versioned official year/rule/form inventory, reviewed example coverage, local property dossiers and real user-data workflows; no invented tax calculations or boundary certainty.
 - HEL/PGK + LIT: canonical work/edition membership, rights, complete translations, review and output/illustrations first; no additional courses/collections until admitted complete sources and capacity, no duplicate corpus.
 - CORE/WEB/LNX: complete original asset/control/help catalogues, actual installed platform capability and real published versions, no placeholder product/download or false certification.
-All above are planning refinements of existing requirements. New production quantities are not claimed delivered. Existing HOLD on private PGK deletion and R4.1 activation prerequisite unchanged.
+All above are planning refinements of existing requirements. New production quantities are not claimed delivered. Existing HOLD on private PGK deletion unchanged; R4.1 closure is now an integrated obligation, not a separate activation prerequisite.
 
 ## Scoped GearWin implementation evidence — 2026-12-21
 Source implemented in [feature/r5-healthcheck-presentation](https://github.com/gs-applabs/GearWin/tree/feature/r5-healthcheck-presentation), exact head [9ede513](https://github.com/gs-applabs/GearWin/commit/9ede51336a6cd5e85ebe5a71d022f0125d79d270), based on current R4.1 closure 1e6417e8c555a84fb2d9f58d5b6293bbcb1222a3. Two commits, seven files including tests and existing development workflow admission. Exact tree comparison confirms unchanged original board and region-manifest blobs. Reuses one BoardScanVisual with bounded same-image detail crop, existing grouped thermal snapshot and eight-stage checklist. No extra probes/continuous animation/renderer; explicit observed/unknown/failure states. Added eight test cases (five parameterized crop cases, shared-group, state transitions, layout). [Existing Windows development checks](https://github.com/gs-applabs/GearWin/actions/runs/50789560870) observed in_progress; no successful test/build or native screenshot claim at recording. Entire GW-01 remains incomplete until full source reconciliation and native acceptance. No master/7.5 merge or release; R5 global activation and PGK deletion HOLD unchanged.

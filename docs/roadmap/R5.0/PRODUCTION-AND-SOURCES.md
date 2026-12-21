@@ -1,5 +1,8 @@
 # R4.5 — Production, free-source admission and literary scale
-**DRAFT / INACTIVE — 2026-12-17.** R4.1 remains sole active authority. This is a feasibility plan, not completed corpus acquisition or rendered output.
+
+> **Authority update — 2026-12-21:** R5.0 is the sole active development standard. All R4.1 obligations are integrated in [R41-CARRY-FORWARD.json](R41-CARRY-FORWARD.json) and the [active registry](TASKS.json). Older draft/inactive or separate R4.1 activation statements in this annex are historical and superseded; original requirements, technical constraints, owner responsibilities and separate acceptance gates remain in force. No automatic release, admission of unverified features or private PGK deletion.
+
+**Feasibility plan originally drafted 2026-12-17; adopted under unified R5.0 on 2026-12-21.** This is a feasibility plan, not completed corpus acquisition or rendered output.
 
 ## 1. Mandatory admission for all applications
 A proposal must have a sufficiently large, coherent deliverable, actual obtainable source bytes, clear intended redistribution and derivative rights, reproducible free toolchain, hardware/resource and time budget, an offline or sustainable free-provider path and a real end-to-end feasibility pilot. Free access alone is not public domain; no mandatory paid API/subscription. Do not circumvent limits, rely on free-trial credits or call small samples a finished product. For news/weather/markets use only lawful documented feeds and free tiers whose actual rate/coverage can sustain the planned feature; stale data labelled. For ENFIA use official legal sources and reviewed rule inputs only. For history use accessible source editions, dates, licenses and substantive coverage. For AI workflows local optional models need separately verified license, RAM/VRAM and quality; no free unlimited ChatGPT/API claim. If a candidate cannot pass, defer or redesign; never reduce a full collection to a token excerpt.

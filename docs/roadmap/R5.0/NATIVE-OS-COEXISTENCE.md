@@ -1,4 +1,7 @@
 # R4.5 — Native OS integration, ownership and conflict prevention
+
+> **Authority update — 2026-12-21:** R5.0 is the sole active development standard. All R4.1 obligations are integrated in [R41-CARRY-FORWARD.json](R41-CARRY-FORWARD.json) and the [active registry](TASKS.json). Older draft/inactive or separate R4.1 activation statements in this annex are historical and superseded; original requirements, technical constraints, owner responsibilities and separate acceptance gates remain in force. No automatic release, admission of unverified features or private PGK deletion.
+
 **Mandatory owner amendment, 2026-12-17. FINAL_PLAN_INACTIVE.** Applies to all 65 records; no added executable packages, no R4.1 work moved or delayed, no runtime changes/CI dispatch. No auto activation. Native Windows and native Linux capabilities must coexist with GS features using explicit resource ownership, not two engines on the same resource. At activation and before every feature release, reassess new stable/preview OS features and relevant upstream incidents. Future native functionality may require redesign, delegation, optional extension, or retirement of redundant GS backend only after tested parity and explicit decision. Preserve unique GS content, customization and alternative provider.
 
 ## Source and maturity ledger

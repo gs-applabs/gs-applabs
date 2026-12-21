@@ -1,4 +1,7 @@
 # R50-MED-UX — OPSIS Media Suite Ultimate UX Redesign
+
+> **Authority update — 2026-12-21:** R5.0 is the sole active development standard. All R4.1 obligations are integrated in [R41-CARRY-FORWARD.json](R41-CARRY-FORWARD.json) and the [active registry](TASKS.json). Older draft/inactive or separate R4.1 activation statements in this annex are historical and superseded; original requirements, technical constraints, owner responsibilities and separate acceptance gates remain in force. No automatic release, admission of unverified features or private PGK deletion.
+
 Owner amendment 2026-12-21. Mandatory R5.0 scope; inactive until predecessor gates and owner activation. No feature removals, new competing renderer, forced settings reset or replacement of approved R7 intro/branding.
 
 ## Baseline and reconciliation

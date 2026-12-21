@@ -1,4 +1,7 @@
 # ROADMAP 5.0 — Content-first admission and production contract
+
+> **Authority update — 2026-12-21:** R5.0 is the sole active development standard. All R4.1 obligations are integrated in [R41-CARRY-FORWARD.json](R41-CARRY-FORWARD.json) and the [active registry](TASKS.json). Older draft/inactive or separate R4.1 activation statements in this annex are historical and superseded; original requirements, technical constraints, owner responsibilities and separate acceptance gates remain in force. No automatic release, admission of unverified features or private PGK deletion.
+
 Owner amendment, 2026-12-21. Mandatory across every application and all 109 requirement records / 71 existing workstreams. No new workstream count, no separate engine, no activation of R5 or waiver of R4.1. Prioritize actual complete useful products, not empty shells. The PGK repository deletion remains on owner HOLD.
 
 ## Admission rules (R45-GOV-04 and R45-GOV-01)
