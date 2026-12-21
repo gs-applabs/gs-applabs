@@ -107,6 +107,19 @@
       "unknownRights": "quarantine_link_only_if_lawful_or_defer",
       "noMandatoryPaidSource": true,
       "scopeReductionRequiresOwnerApproval": true
+    },
+    "hardwareMusicIntegration": {
+      "contract": "HARDWARE-MUSIC-INTEGRATION.md",
+      "preserveExistingHardwareScene": true,
+      "illustrativePhotorealism": true,
+      "boardSpecificGeometryNotRequired": true,
+      "sharedVisualizerBaseline": {
+        "animatedModes": 20,
+        "albumArt": 1,
+        "sourceCodeVerified": true,
+        "runtimeNotCertified": true
+      },
+      "countSharedAssetsOnce": true
     }
   },
   "rule": "All original scopes, acceptance, dependencies and repository owners retained. Mapping is planning consolidation only, not proof of equivalent scope. Resolve dependencies through canonicalWorkstream; execute only verified missing deltas, no duplicate engine or credit. Preserve distinct acceptance and actual repository ownership for cross-app packages. Existing implemented baseline features are not redone. R4.1 obligations remain in R4.1.",
@@ -346,7 +359,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "OPS-04",
@@ -373,7 +389,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "GW-01",
@@ -400,7 +419,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "GW-02",
@@ -1076,7 +1098,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "UX-03",
@@ -1105,7 +1130,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "UX-04",
@@ -1271,7 +1299,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "UX-10",
@@ -1433,7 +1464,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "R45-HEL-04",
@@ -2858,7 +2892,10 @@
         "rightsEvidence": null,
         "feasibilityEvidence": null,
         "acceptanceEvidence": null
-      }
+      },
+      "ownerAmendments": [
+        "HARDWARE-MUSIC-INTEGRATION.md"
+      ]
     },
     {
       "id": "R45-KOM-01",
