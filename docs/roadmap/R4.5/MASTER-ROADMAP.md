@@ -1,5 +1,7 @@
 # GS APP LABS — MASTER ROADMAP 4.5
 
+> **SUPERSEDED FOR FUTURE EXECUTION — 2026-12-21.** Owner merged all 65 outstanding R4.5 requirements into the [unified R5.0 plan and registry](https://github.com/gs-applabs/gs-applabs/tree/roadmap/r5.0-draft/docs/roadmap/R5.0). This original plan is retained for historical traceability only; do not activate or dispatch R4.5 separately. R4.1 remains sole active master until its closure and explicit R5 activation.
+
 **FINAL PLAN / INACTIVE — 2026-12-17 — NEXT GENERATION EXPERIENCE, CONTENT EXPANSION & NATIVE LINUX**
 
 ## Authority & activation gate
