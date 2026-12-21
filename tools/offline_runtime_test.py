@@ -46,6 +46,9 @@ try:
         assert response and response.from_service_worker
         assert actual=="GS App Labs — Offline manual",actual
         assert page.locator("main article").count()==109
+        assert page.locator("#offline-troubleshooting").count()==1
+        assert page.locator("#offline-troubleshooting ol li").count()==8
+        assert "No files are read" in page.locator("#offline-troubleshooting").inner_text()
         assert page.locator("a[href*='releases/download']").count()==0
         assert page.locator("script").count()==0
         for route in ["release-data.js","assets/not-an-approved-installer.exe"]:
