@@ -59,6 +59,10 @@ Source-first gate: the three central `assets/logo*.svg` files at baseline `3a36c
 
 All new accepted intros must be MP4 at constant 30 FPS (Full HD 1920×1080 baseline, H.264 video / AAC audio where audio is present). The authentic elongated corporate logo must actually be visible; omitting it is not acceptable. A motion study without it is review-only and fails branding acceptance. Preserve archived masters without destructive conversion; validate actual decoded frame cadence, frame count, duration and playback before any runtime promotion.
 
+### Protected logo placement and real product-scene motion
+
+The horizontal corporate mark must not cover any content or visual effect at any rendered frame. Reserve a clear layout region or reduce its proportional size as needed; preserve legibility and never substitute or distort the mark. The application-specific emblem/title scene must have genuinely time-varying background effects (moving particles, light trajectories, animated waves or product-appropriate equivalents), not merely translation, zoom or pan of a static card. Keep product icon and text readable, respect reduced motion, and verify actual decoded frames at scene boundaries and during animation.
+
 ### Proposed 20-second version (not yet approved)
 
 | Time | Scene | Motion / purpose |
