@@ -55,6 +55,10 @@ The seven obsolete social-preview PNGs were removed from the current public bran
 
 Source-first gate: the three central `assets/logo*.svg` files at baseline `3a36c2deab98a0547c87685e9257eb6d6c75bec2` are square; the actual `logos/s1/GS-App-Labs-logo-transparent.png` within recovered R7 source ZIP (Git blob `508a8ad2ccc88e11177ffd8248afca808894c508`) is also square, 1200×1200. These are **not** the requested lockup. Locate the exact existing authorized horizontal asset, record path, immutable ref/blob and SHA-256, and confirm visual identity before rendering. If unavailable, block new branding acceptance rather than substituting. Reuse the existing source renderer and player; preserve exact originals and active approved runtime pins. No change to release acceptance or historical archives. Require actual rendered frames, player playback, skip/mute/static reduced-motion and relevant installed acceptance for each application. See [R5 registry](roadmap/R5.0/TASKS.json), amendment INTRO-BRAND-01.
 
+### Mandatory media format and visible branding
+
+All new accepted intros must be MP4 at constant 30 FPS (Full HD 1920×1080 baseline, H.264 video / AAC audio where audio is present). The authentic elongated corporate logo must actually be visible; omitting it is not acceptable. A motion study without it is review-only and fails branding acceptance. Preserve archived masters without destructive conversion; validate actual decoded frame cadence, frame count, duration and playback before any runtime promotion.
+
 ### Proposed 20-second version (not yet approved)
 
 | Time | Scene | Motion / purpose |
