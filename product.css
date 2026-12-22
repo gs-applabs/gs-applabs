@@ -41,6 +41,7 @@ html[data-theme=light] .product-page.opsis{--feature-accent:#146c79}html[data-th
 
 /* R4.1 contrast remediation: text tokens only; preserve decorative gradients,
    original product hues, logos, and the already-verified light theme. */
+html[data-theme=light] .product-page.gearwin{--feature-text-accent:#1d4d85}
 html:is([data-theme=dark],[data-theme=glass]) .product-page.gearwin{--feature-text-accent:#81b2e8}
 html:is([data-theme=dark],[data-theme=glass]) .product-page.media{--feature-text-accent:#bdaef0}
 html:is([data-theme=dark],[data-theme=glass]) .product-page.kombos{--feature-text-accent:#dda7cd}
