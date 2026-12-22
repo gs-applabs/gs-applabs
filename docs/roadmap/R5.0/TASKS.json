@@ -8244,8 +8244,16 @@
       "scope": "Use the authentic current owner-approved elongated horizontal GS App Labs corporate logo (original lockup) instead of plain typeset corporate-name text or the standalone square corporate mark. Preserve correct aspect ratio, clear space, contrast and legibility; no stretching, cropping, invented wordmark or arbitrary reconstruction. Independent app icons and app titles remain distinct and unchanged. Resolve exact original source, Git path/ref/blob and SHA-256 before render; if unresolved, block new branding acceptance, do not substitute a square mark. Reuse existing source-first R7 pipeline, approved audiovisual assets and application-specific player; preserve archived masters and current runtime pins until native review. No unrelated release or archived repository activation. The actual elongated corporate logo must visibly appear in every accepted intro; omission is not acceptance. All new accepted intros must be MP4 at constant 30 FPS (Full HD 1920×1080 baseline, H.264 video / AAC audio where audio is present). The authentic elongated corporate logo must actually be visible; omitting it is not acceptable. A motion study without it is review-only and fails branding acceptance. Preserve archived masters without destructive conversion; validate actual decoded frame cadence, frame count, duration and playback before any runtime promotion.",
       "acceptance": "Per application and exact SHA: demonstrate provenance of the authentic horizontal logo and verified current application icon, actual opening and closing frames, footer/overlay/poster where present, both language variants where supported, full playback and static reduced-motion fallback. No square-only or plain-text-only GS App Labs corporate branding in a newly accepted intro. Verify exact media checksums, duration/frame cadence/audio as applicable, actual installed player and skip/mute/accessibility behavior. No production activation from a specification or render alone. Require MP4 container, constant 30 FPS, 1920×1080 baseline, actual decoded frame count and exact duration; verify the visible authentic horizontal lockup in actual frames. A logo-free review is not eligible for acceptance.",
       "assetResolution": {
-        "state": "UNRESOLVED_EXACT_HORIZONTAL_SOURCE",
-        "checked": "Central main 3a36c2deab98a0547c87685e9257eb6d6c75bec2: assets/logo.svg, logo-light.svg and logo-dark.svg are square. Immutable central R7 source ZIP blob 508a8ad2ccc88e11177ffd8248afca808894c508 contains logos/s1/GS-App-Labs-logo-transparent.png, directly inspected as square 1200x1200. None of these is the requested horizontal logo. Continue source-first search of existing authorized assets/branches/history, no replacement invented."
+        "state": "RESOLVED_OWNER_SUPPLIED_CANONICAL",
+        "path": "assets/GS-App-Labs-logo-horizontal.webp",
+        "gitBlob": "dff319e73b7417eda10150dc59c15a634dd0221a",
+        "sha256": "735abe69ce69ca8a22a3f408bdc3698d4ff46d1d45403a46c4748241292ab78e",
+        "bytes": 29376,
+        "width": 1892,
+        "height": 578,
+        "format": "WebP RGBA",
+        "ownerSupplied": "2026-12-22",
+        "checked": "Exact supplied file visually inspected; Git blob verified identical to the supplied source. Square marks are not substitutes."
       },
       "durationProposal": {
         "state": "PROPOSED_NOT_APPROVED",

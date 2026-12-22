@@ -91,6 +91,13 @@ def main():
     allowed_names = {'Chronikologio','Crawler','ENFIA-Pro','EnterSoftOne','GearWin','HELLENIKA','Kombos','Literature','Media-Suite','OPSIS'}
     pins = {a['app']: a['poster_sha256'] for a in registry['apps']}
     require(set(pins) == allowed_names and len(registry['apps']) == 10, 'Unexpected R7 poster registry')
+    # Owner-supplied canonical intro lockup; exact bytes, not a reconstruction.
+    lockup = ROOT/'assets/GS-App-Labs-logo-horizontal.webp'
+    require(lockup.is_file(), 'Missing owner-supplied horizontal intro logo')
+    if lockup.is_file():
+        data = lockup.read_bytes()
+        require(len(data) == 29376 and hashlib.sha256(data).hexdigest() == '735abe69ce69ca8a22a3f408bdc3698d4ff46d1d45403a46c4748241292ab78e', 'Canonical horizontal intro logo bytes differ')
+        require(data[:4] == b'RIFF' and data[8:12] == b'WEBP', 'Invalid horizontal intro WebP')
     archive = ROOT/'assets/intro-r7/posters'
     expected = {archive/(name+'.png') for name in allowed_names}
     actual = set((ROOT/'assets').rglob('*.png'))
