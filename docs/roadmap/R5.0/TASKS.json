@@ -527,6 +527,12 @@
           "id": "INTRO-BRAND-01",
           "role": "shared-branding-contract",
           "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        },
+        {
+          "id": "OPS-READY-01",
+          "role": "shared-contract-coordination",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "scope": "OPSIS only"
         }
       ]
     },
@@ -575,7 +581,15 @@
         "HELLENIKA-PERFORMANCE",
         "Pagkosmia-Logotechnia-App-PERFORMANCE"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "OPS-READY-01",
+          "role": "shared-contract-coordination",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "scope": "OPSIS only"
+        }
+      ]
     },
     {
       "id": "CORE-06",
@@ -615,6 +629,12 @@
           "id": "INTRO-BRAND-01",
           "role": "shared-distribution-acceptance",
           "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        },
+        {
+          "id": "OPS-READY-01",
+          "role": "shared-contract-coordination",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "scope": "OPSIS only"
         }
       ]
     },
@@ -648,7 +668,13 @@
         "WRI-02"
       ],
       "ownerAmendments": [
-        "SOURCE-FIRST-RECONCILIATION.md"
+        "SOURCE-FIRST-RECONCILIATION.md",
+        {
+          "id": "OPS-READY-01",
+          "role": "consumer-existing-owner",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "scope": "OPSIS only"
+        }
       ],
       "r41CarryForwardIds": [
         "Opsis-O02",
@@ -692,7 +718,13 @@
         "WRI-02"
       ],
       "ownerAmendments": [
-        "SOURCE-FIRST-RECONCILIATION.md"
+        "SOURCE-FIRST-RECONCILIATION.md",
+        {
+          "id": "OPS-READY-01",
+          "role": "consumer-existing-owner",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "scope": "OPSIS only"
+        }
       ],
       "r41CarryForwardIds": [],
       "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
@@ -725,7 +757,13 @@
       },
       "ownerAmendments": [
         "HARDWARE-MUSIC-INTEGRATION.md",
-        "SOURCE-FIRST-RECONCILIATION.md"
+        "SOURCE-FIRST-RECONCILIATION.md",
+        {
+          "id": "OPS-READY-01",
+          "role": "consumer-existing-owner",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "scope": "OPSIS only"
+        }
       ],
       "integrationResearchIds": [
         "WRI-01",
@@ -809,7 +847,13 @@
       },
       "ownerAmendments": [
         "HARDWARE-MUSIC-INTEGRATION.md",
-        "SOURCE-FIRST-RECONCILIATION.md"
+        "SOURCE-FIRST-RECONCILIATION.md",
+        {
+          "id": "OPS-READY-01",
+          "role": "consumer-existing-owner",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "scope": "OPSIS only"
+        }
       ],
       "integrationResearchIds": [
         "WRI-02",
@@ -8212,6 +8256,20 @@
         "concept": "0–2s horizontal corporate logo reveal; 2–7s common R7 orbit/family identity; 7–10s selected product icon focus; 10–15s three actual product feature highlights with restrained camera motion and readable labels; 15–18s product title and one-line purpose; 18–20s horizontal corporate logo, final brand hold and transition into application.",
         "audio": "Retain original approved audio/rights; extending 15s to 20s needs separate authorized audio edit or matching original cue, no silent claim of packet identity.",
         "review": "Proposal only: retain 15s master until duration and scene/audio plan approved; no forced extra startup delay or production activation."
+      },
+      "admittedImplementation": false,
+      "certified": false
+    },
+    {
+      "id": "OPS-READY-01",
+      "ownerAmendment": "2026-12-22",
+      "state": "OWNER_APPROVED_RECONCILE_FIRST",
+      "appliesTo": "OPSIS Spectrum only; every existing/admitted end-user feature. Existing editors remain optional.",
+      "scope": "Factory-ready usable defaults and presets, device-aware automatic effective settings and safe fallback/recovery from the existing runtime owners. Wallpapers and Weather/Studio/Signature ready at selection, widgets and DeskStrip coherent layouts, DeskContainers and DeskZones/Workspace Profiles ready templates, appearance/Explorer/taskbar complete reversible previews and profiles, automation/scheduling and recovery/update guided safe defaults. Do not equate available editing tools with finished user workflows. Use existing hardware profile, performance governor, runtime session policy, monitor topology, preference storage, gallery and recovery owners; no duplicate engine or unreviewed content. Preserve manual overrides, explicit opt-outs and existing installation settings. Keep invasive OS changes, privileged/destructive operations, network location, audio, disclosure and startup consent gates intact; not authorization to enable all features automatically.",
+      "acceptance": "Per admitted module and exact SHA: fresh install/profile and upgrade with custom settings; complete useful defaults, one-click operation where lawful/safe, no mandatory manual editor or corrective tuning; low/balanced/high, battery/load, multi-monitor/DPI, offline/missing assets and fallback/recovery scenarios as applicable. Show actual runtime and installed behavior, not mock previews. Preserve user override and reset, rollback and opt-out; no fake data, unapproved visual substitutions, silent changes or release. Separate source, CI/VM, actual art review and physical acceptance.",
+      "firstSourceDelta": {
+        "commit": "d205cccbef39202ae8f39fe1b053afef26288499",
+        "scope": "Fresh wallpaper Auto depth, existing performance tier/power runtime selection and existing gallery Auto option. Six checks authored, VM pending at observation; not complete module or product acceptance."
       },
       "admittedImplementation": false,
       "certified": false
