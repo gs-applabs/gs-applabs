@@ -522,6 +522,11 @@
           "id": "LIB-PRINT-01",
           "role": "shared-contract",
           "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        },
+        {
+          "id": "INTRO-BRAND-01",
+          "role": "shared-branding-contract",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
         }
       ]
     },
@@ -604,7 +609,14 @@
         "HELLENIKA-INSTALLER",
         "Pagkosmia-Logotechnia-App-INSTALLER"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "INTRO-BRAND-01",
+          "role": "shared-distribution-acceptance",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        }
+      ]
     },
     {
       "id": "OPS-01",
@@ -8164,6 +8176,43 @@
       ],
       "scope": "Native OS printer discovery including installed local/network/virtual queues, actual OS default, refresh, exact queue identity, copies, paper/orientation/margins, page range, native settings/dialog, print preview, explicit submission and understandable error/cancel handling. Reuse existing reader/publishing pagination and rendering, not rasterized screenshots. Preserve typography, polytonic Greek, original/translation alignment, citations, notes, images and covers; print selected pages/chapter/work where existing lawful access and size limits allow. PDF remains a distinct export and actual Microsoft Print to PDF driver test.",
       "acceptance": "Per app and exact SHA: source reconciliation of existing print/export path first; no duplicate print engine. Actual Windows OS queue enumeration and explicit selection, default/removed/error/reconnect/cancel handling; real virtual-driver PDF with text extraction, pagination, margin and orientation checks; native printer spool submission distinguished from verified paper output; actual physical hardware gate separately; Linux CUPS native equivalent where supported and tested; installed candidate, accessibility, localization and actual before/after screenshots. No automatic print or OS default changes; preserve rights and original files.",
+      "admittedImplementation": false,
+      "certified": false
+    },
+    {
+      "id": "INTRO-BRAND-01",
+      "ownerAmendment": "2026-12-22",
+      "state": "OWNER_APPROVED_RECONCILE_FIRST",
+      "producer": "GS App Labs central branding / CORE-04 and CORE-06 coordination; each active application retains its existing renderer and runtime owner",
+      "consumers": [
+        "OPSIS Spectrum",
+        "GearWin",
+        "OPSIS Media Suite",
+        "OPSIS News Crawler",
+        "Kombos",
+        "Chronikologio",
+        "HELLENIKA",
+        "World Literature",
+        "ENFIA Pro",
+        "EnterSoftOne"
+      ],
+      "appliesTo": "All existing and future GS App Labs application intros, all intro variants and distribution contexts, including English/Greek, opening, closing, title/end cards, footer, overlays and associated posters whenever corporate branding appears.",
+      "scope": "Use the authentic current owner-approved elongated horizontal GS App Labs corporate logo (original lockup) instead of plain typeset corporate-name text or the standalone square corporate mark. Preserve correct aspect ratio, clear space, contrast and legibility; no stretching, cropping, invented wordmark or arbitrary reconstruction. Independent app icons and app titles remain distinct and unchanged. Resolve exact original source, Git path/ref/blob and SHA-256 before render; if unresolved, block new branding acceptance, do not substitute a square mark. Reuse existing source-first R7 pipeline, approved audiovisual assets and application-specific player; preserve archived masters and current runtime pins until native review. No unrelated release or archived repository activation.",
+      "acceptance": "Per application and exact SHA: demonstrate provenance of the authentic horizontal logo and verified current application icon, actual opening and closing frames, footer/overlay/poster where present, both language variants where supported, full playback and static reduced-motion fallback. No square-only or plain-text-only GS App Labs corporate branding in a newly accepted intro. Verify exact media checksums, duration/frame cadence/audio as applicable, actual installed player and skip/mute/accessibility behavior. No production activation from a specification or render alone.",
+      "assetResolution": {
+        "state": "UNRESOLVED_EXACT_HORIZONTAL_SOURCE",
+        "checked": "Central main 3a36c2deab98a0547c87685e9257eb6d6c75bec2: assets/logo.svg, logo-light.svg and logo-dark.svg are square. Immutable central R7 source ZIP blob 508a8ad2ccc88e11177ffd8248afca808894c508 contains logos/s1/GS-App-Labs-logo-transparent.png, directly inspected as square 1200x1200. None of these is the requested horizontal logo. Continue source-first search of existing authorized assets/branches/history, no replacement invented."
+      },
+      "durationProposal": {
+        "state": "PROPOSED_NOT_APPROVED",
+        "durationSeconds": 20,
+        "frameRate": 30,
+        "frames": 600,
+        "nativeGeneration": true,
+        "concept": "0–2s horizontal corporate logo reveal; 2–7s common R7 orbit/family identity; 7–10s selected product icon focus; 10–15s three actual product feature highlights with restrained camera motion and readable labels; 15–18s product title and one-line purpose; 18–20s horizontal corporate logo, final brand hold and transition into application.",
+        "audio": "Retain original approved audio/rights; extending 15s to 20s needs separate authorized audio edit or matching original cue, no silent claim of packet identity.",
+        "review": "Proposal only: retain 15s master until duration and scene/audio plan approved; no forced extra startup delay or production activation."
+      },
       "admittedImplementation": false,
       "certified": false
     }

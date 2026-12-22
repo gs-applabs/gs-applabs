@@ -48,3 +48,22 @@ The check command reports stale seasonal artwork without writing. The scheduled 
 ## Final media cleanup
 
 The seven obsolete social-preview PNGs were removed from the current public branding tree after migration to pixel-identical WebP and review of the public profile, website and product README references. Historical originals remain available at commit `fd20de6ac0a8e4aea0eee9faf679bdf7a58b8105`. Old external URLs pointing to `main` and the deleted filenames may cease to resolve. The branding check now rejects PNG assets in the profile repository. This policy does not alter application installer assets or temporary browser-test captures.
+
+## Universal intro branding — INTRO-BRAND-01
+
+**Mandatory owner instruction — 2026-12-22.** Applies to all ten existing products (OPSIS Spectrum, GearWin, OPSIS Media Suite, OPSIS News Crawler, Kombos, Chronikologio, HELLENIKA, World Literature, ENFIA Pro, EnterSoftOne) and all future GS App Labs applications, in all languages and intro variants. Whenever the corporate identity appears in opening, closing, title/end card, footer, overlay or associated poster, use the authentic current owner-approved **elongated horizontal GS App Labs logo** (original lockup). Plain typeset “GS App Labs” and the standalone square mark are not acceptable substitutes. Do not invent, stretch, crop or reconstruct the horizontal mark. Keep the original aspect ratio, adequate clear space, visible contrast and readable sizing. App-specific icons and titles are distinct; retain their exact latest approved sources.
+
+Source-first gate: the three central `assets/logo*.svg` files at baseline `3a36c2deab98a0547c87685e9257eb6d6c75bec2` are square; the actual `logos/s1/GS-App-Labs-logo-transparent.png` within recovered R7 source ZIP (Git blob `508a8ad2ccc88e11177ffd8248afca808894c508`) is also square, 1200×1200. These are **not** the requested lockup. Locate the exact existing authorized horizontal asset, record path, immutable ref/blob and SHA-256, and confirm visual identity before rendering. If unavailable, block new branding acceptance rather than substituting. Reuse the existing source renderer and player; preserve exact originals and active approved runtime pins. No change to release acceptance or historical archives. Require actual rendered frames, player playback, skip/mute/static reduced-motion and relevant installed acceptance for each application. See [R5 registry](roadmap/R5.0/TASKS.json), amendment INTRO-BRAND-01.
+
+### Proposed 20-second version (not yet approved)
+
+| Time | Scene | Motion / purpose |
+|---|---|---|
+| 0–2 s | Authentic horizontal corporate logo | Soft reveal and restrained light sweep |
+| 2–7 s | Shared R7 orbit of verified product icons | Controlled parallax and orbit; preserve family identity |
+| 7–10 s | Selected app icon comes forward | Smooth camera approach and focus, no strobing |
+| 10–15 s | Three real feature highlights from that product | Actual native UI captures or lawful real content, gentle pan/zoom and short readable labels |
+| 15–18 s | Product title and one-line purpose | Settle into stable title card |
+| 18–20 s | Horizontal corporate logo and product final hold | Clean fade into existing app UI; static poster counterpart |
+
+Proposed output: 1920×1080 at 30 FPS, 600 frames, native motion where generated. The opening and final marks are source images, not text substitutes. Use product-specific verified feature evidence, not fictional UI. Audio extension needs separate approved edit/rights and verification; do not claim identity to 15-second packet sequence. Respect skip/mute/reduced motion and avoid forcing a 20-second startup wait. This storyboard and the duration change remain unapproved; current 15-second originals and runtime pins are preserved.
