@@ -8329,8 +8329,24 @@
       ],
       "scope": "Owner expressly accepts permanent non-retention of these three obsolete installer archives only. Windows security blocked all three; no bypass, retry or publication authorized. This is disposition, not recovery or malware classification.",
       "evidence": "Owner supplied SafeResume console output: 42/45 SHA256-verified assets, 3 security blocked, 0 other failed; Git mirror/fsck and bundle restore fsck 6305 objects. Partial report not independently read. Public main commit 5bba1e08cf0ce0f77b8adebf99548c6cc14317c4 preserved five historical blobs.",
-      "remaining": "Read local partial report, confirm refs/LFS/issue-PR exports and backup restoration evidence, verify operational independence from private release URLs and archive access; no deletion until remaining gates pass. No other asset exclusion.",
-      "certified": false
+      "remaining": "Validate independent storage copy and remaining operational acceptance; new CI pending; no deletion by connector.",
+      "certified": false,
+      "backupReportReadback": {
+        "state": "VERIFIED_REPORT_METADATA",
+        "refs": 72,
+        "releases": 11,
+        "verifiedAssets": 42,
+        "excludedAssets": 3,
+        "verifiedBytes": 3934601114,
+        "lfsObjects": 0,
+        "restoreVerified": true,
+        "manifestVerified": true,
+        "issuesIncludingPrs": 3,
+        "pullRequests": 3,
+        "bundleSha256": "aeb8f0865c80e293534d70123e298d78cd0ce085093821aaa67f40eefbf1d636",
+        "sourceMain": "b60e40500cc3e5ed6bed8c72f4a096b294b7b2f3",
+        "independentStorageVerified": false
+      }
     }
   ]
 }
