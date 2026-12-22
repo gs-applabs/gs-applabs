@@ -27,6 +27,25 @@
       "immutableUrl": "https://github.com/gs-applabs/gs-applabs/blob/95c990829e42e2f836c5c1bf50a9295c30903653/docs/roadmap/R4.1/TASKS.json"
     }
   },
+  "ownerGearWinProductBoundary": {
+    "date": "2026-12-22",
+    "authority": "Owner explicit product separation",
+    "windowsProduct": "gs-applabs/GearWin",
+    "priority": "Complete and certify Windows 7.5 first",
+    "linuxFacingScope": "Windows-to-Linux user file migration only",
+    "deferredWorkstream": "R45-LNX-06",
+    "futureProduct": {
+      "name": null,
+      "repository": null,
+      "status": "DEFERRED_SEPARATE_LINUX_APPLICATION",
+      "preserveExistingSource": true,
+      "researchAfterWindows75": true
+    },
+    "windowsMigrationWorkstream": "R45-GW-05",
+    "evidence": "https://github.com/gs-applabs/GearWin/commit/a875c65b31fe8c7ec1fd0aef53ad559cc514104d",
+    "certificationCredit": 0,
+    "releaseAuthorized": false
+  },
   "counts": {
     "originalR5Records": 44,
     "importedR45Records": 65,
