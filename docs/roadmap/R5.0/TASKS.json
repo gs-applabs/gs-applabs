@@ -424,7 +424,14 @@
         "OpsisNewsCrawler-N04",
         "Opsis-O28"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "LIB-PRINT-01",
+          "role": "shared-contract",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        }
+      ]
     },
     {
       "id": "CORE-03",
@@ -509,7 +516,14 @@
         "HELLENIKA-ACCESSIBILITY",
         "Pagkosmia-Logotechnia-App-ACCESSIBILITY"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "LIB-PRINT-01",
+          "role": "shared-contract",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        }
+      ]
     },
     {
       "id": "CORE-05",
@@ -1619,7 +1633,16 @@
         "HELLENIKA-READER",
         "HELLENIKA-ATLAS-READER"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "LIB-PRINT-01",
+          "role": "consumer",
+          "scope": "Native OS printer discovery including installed local/network/virtual queues, actual OS default, refresh, exact queue identity, copies, paper/orientation/margins, page range, native settings/dialog, print preview, explicit submission and understandable error/cancel handling. Reuse existing reader/publishing pagination and rendering, not rasterized screenshots. Preserve typography, polytonic Greek, original/translation alignment, citations, notes, images and covers; print selected pages/chapter/work where existing lawful access and size limits allow. PDF remains a distinct export and actual Microsoft Print to PDF driver test.",
+          "acceptance": "Per app and exact SHA: source reconciliation of existing print/export path first; no duplicate print engine. Actual Windows OS queue enumeration and explicit selection, default/removed/error/reconnect/cancel handling; real virtual-driver PDF with text extraction, pagination, margin and orientation checks; native printer spool submission distinguished from verified paper output; actual physical hardware gate separately; Linux CUPS native equivalent where supported and tested; installed candidate, accessibility, localization and actual before/after screenshots. No automatic print or OS default changes; preserve rights and original files.",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        }
+      ]
     },
     {
       "id": "PGK-01",
@@ -1688,7 +1711,16 @@
         "Pagkosmia-Logotechnia-App-EDITORIAL",
         "Pagkosmia-Logotechnia-App-READER"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "LIB-PRINT-01",
+          "role": "consumer",
+          "scope": "Native OS printer discovery including installed local/network/virtual queues, actual OS default, refresh, exact queue identity, copies, paper/orientation/margins, page range, native settings/dialog, print preview, explicit submission and understandable error/cancel handling. Reuse existing reader/publishing pagination and rendering, not rasterized screenshots. Preserve typography, polytonic Greek, original/translation alignment, citations, notes, images and covers; print selected pages/chapter/work where existing lawful access and size limits allow. PDF remains a distinct export and actual Microsoft Print to PDF driver test.",
+          "acceptance": "Per app and exact SHA: source reconciliation of existing print/export path first; no duplicate print engine. Actual Windows OS queue enumeration and explicit selection, default/removed/error/reconnect/cancel handling; real virtual-driver PDF with text extraction, pagination, margin and orientation checks; native printer spool submission distinguished from verified paper output; actual physical hardware gate separately; Linux CUPS native equivalent where supported and tested; installed candidate, accessibility, localization and actual before/after screenshots. No automatic print or OS default changes; preserve rights and original files.",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        }
+      ]
     },
     {
       "id": "PGK-03",
@@ -1956,7 +1988,14 @@
       "r41CarryForwardIds": [
         "OpsisMediaSuite-M04"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "LIB-PRINT-01",
+          "role": "reference-and-regression",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        }
+      ]
     },
     {
       "id": "UX-06",
@@ -2112,7 +2151,14 @@
       "r41CarryForwardIds": [
         "OpsisMediaSuite-ACCEPT"
       ],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        {
+          "id": "LIB-PRINT-01",
+          "role": "reference-and-regression",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        }
+      ]
     },
     {
       "id": "R45-UI-04",
@@ -8104,5 +8150,22 @@
       }
     ],
     "supplementalOriginalLedgerRequired": true
-  }
+  },
+  "ownerAmendments": [
+    {
+      "id": "LIB-PRINT-01",
+      "ownerAmendment": "2026-12-22",
+      "state": "OWNER_APPROVED_RECONCILE_FIRST",
+      "producer": "CORE-02 / CORE-04; reuse verified OpsisMediaSuite UX-05/UX-10 patterns, portable contract and platform-native adapters",
+      "baseline": "https://github.com/gs-applabs/OpsisMediaSuite/commit/6be89159a59a43fbdf48b387602cd7eed3f4742b",
+      "consumers": [
+        "HEL-03",
+        "PGK-02"
+      ],
+      "scope": "Native OS printer discovery including installed local/network/virtual queues, actual OS default, refresh, exact queue identity, copies, paper/orientation/margins, page range, native settings/dialog, print preview, explicit submission and understandable error/cancel handling. Reuse existing reader/publishing pagination and rendering, not rasterized screenshots. Preserve typography, polytonic Greek, original/translation alignment, citations, notes, images and covers; print selected pages/chapter/work where existing lawful access and size limits allow. PDF remains a distinct export and actual Microsoft Print to PDF driver test.",
+      "acceptance": "Per app and exact SHA: source reconciliation of existing print/export path first; no duplicate print engine. Actual Windows OS queue enumeration and explicit selection, default/removed/error/reconnect/cancel handling; real virtual-driver PDF with text extraction, pagination, margin and orientation checks; native printer spool submission distinguished from verified paper output; actual physical hardware gate separately; Linux CUPS native equivalent where supported and tested; installed candidate, accessibility, localization and actual before/after screenshots. No automatic print or OS default changes; preserve rights and original files.",
+      "admittedImplementation": false,
+      "certified": false
+    }
+  ]
 }
