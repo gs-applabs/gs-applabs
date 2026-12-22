@@ -8368,7 +8368,22 @@
         "previousApprovedExclusions": 3,
         "remoteAssetTransferVerified": 0
       },
-      "certified": false
+      "certified": false,
+      "latestReadback": {
+        "date": "2026-12-22",
+        "publicReleaseCount": 11,
+        "publicReleaseAssetsExactMetadata": 33,
+        "publicGitAssetsOwnerReadback": 8,
+        "publicHistoricalAssets": 41,
+        "totalRetainedHistoricalAssets": 42,
+        "excludedSecurityAssets": 3,
+        "heldPrivateHistoryBundleId": 799002211,
+        "publicReleaseBytes": 3933429998,
+        "publicCorpusReplayCommit": "070b0509d63e42b4d043e16e775fe4ac09824e84",
+        "seedPending": true,
+        "rightsCertification": false,
+        "retirementCertified": false
+      }
     }
   ]
 }
