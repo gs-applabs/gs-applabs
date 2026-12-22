@@ -8300,6 +8300,37 @@
       },
       "admittedImplementation": false,
       "certified": false
+    },
+    {
+      "id": "PGK-RETIRE-ASSET-EXCEPTION-01",
+      "ownerAmendment": "2026-12-22",
+      "state": "OWNER_APPROVED_EXCLUSION",
+      "repositoryId": 1473506651,
+      "retainRepositoryId": 1476362580,
+      "assets": [
+        {
+          "id": 799002160,
+          "name": "PGK-artifact-PGK-R68-FULL-PAYLOAD-SETUP-15026640108.zip",
+          "bytes": 1544835,
+          "sha256": "cb90647283579d1129a999ccdc6df3072bafe88d065adc53180edbb9902ce70b"
+        },
+        {
+          "id": 799002193,
+          "name": "PGK-artifact-PGK-R75-FULL-PAYLOAD-SETUP-15139044846.zip",
+          "bytes": 1544854,
+          "sha256": "8069049cf23c5176e27d5f91db4cb0aea74519dc2d4814d1103243881efd87c0"
+        },
+        {
+          "id": 797088755,
+          "name": "PGK-artifact-PGK-R75-FULL-PAYLOAD-SETUP-15140725952.zip",
+          "bytes": 1544854,
+          "sha256": "a3a6e3a972b564e723cb1459b41e094171921a415589654f7427b452889dd25e"
+        }
+      ],
+      "scope": "Owner expressly accepts permanent non-retention of these three obsolete installer archives only. Windows security blocked all three; no bypass, retry or publication authorized. This is disposition, not recovery or malware classification.",
+      "evidence": "Owner supplied SafeResume console output: 42/45 SHA256-verified assets, 3 security blocked, 0 other failed; Git mirror/fsck and bundle restore fsck 6305 objects. Partial report not independently read. Public main commit 5bba1e08cf0ce0f77b8adebf99548c6cc14317c4 preserved five historical blobs.",
+      "remaining": "Read local partial report, confirm refs/LFS/issue-PR exports and backup restoration evidence, verify operational independence from private release URLs and archive access; no deletion until remaining gates pass. No other asset exclusion.",
+      "certified": false
     }
   ]
 }

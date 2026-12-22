@@ -22,3 +22,13 @@ The private repository still lists 11 releases and 45 assets totaling 3,939,235,
 4. Delete ONLY repository ID 1473506651 after backup/disposition verification, retain public ID 1476362580 and verify its accessibility afterward. The current connector has no repository-delete or binary-release-transfer operation, so the deletion and archive transfer remain blocked.
 
 The branch-tip audit is complete for the visible snapshot. Repository-retirement certification is not complete. No claim of 100% migration of historical Git objects or release binaries.
+
+
+### 2026-12-22 owner-approved asset disposition (supersedes prior requirement to retain these three assets only)
+Owner explicitly resumed retirement work and accepted permanent non-retention of the three security-blocked obsolete installer archives below. The earlier pause for another computer no longer prevents verification work; destructive deletion remains gated.
+
+- ID 799002160: `PGK-artifact-PGK-R68-FULL-PAYLOAD-SETUP-15026640108.zip`, 1544835 bytes, SHA-256 `cb90647283579d1129a999ccdc6df3072bafe88d065adc53180edbb9902ce70b` (GitHub-reported metadata only).
+- ID 799002193: `PGK-artifact-PGK-R75-FULL-PAYLOAD-SETUP-15139044846.zip`, 1544854 bytes, SHA-256 `8069049cf23c5176e27d5f91db4cb0aea74519dc2d4814d1103243881efd87c0` (GitHub-reported metadata only).
+- ID 797088755: `PGK-artifact-PGK-R75-FULL-PAYLOAD-SETUP-15140725952.zip`, 1544854 bytes, SHA-256 `a3a6e3a972b564e723cb1459b41e094171921a415589654f7427b452889dd25e` (GitHub-reported metadata only).
+
+Owner-supplied SafeResume output reports 42/45 release assets SHA-256 verified, three security-blocked, zero other failed; Git mirror and restored bundle fsck 6,305 objects. This satisfies release disposition count 45/45 (42 verified per owner log + 3 approved exclusions), not 45/45 binary recovery. Public main at 5bba1e08cf0ce0f77b8adebf99548c6cc14317c4 preserves 832/833 private main file entries by exact blob. Remaining operational history is private-backup material. Local partial-report JSON, LFS/metadata and exact ref/restore evidence still require readback; public runtime/build/replay dependency independence remains unverified. No security bypass, deletion, or unconditional retirement certification. No automatic exclusion of any other assets.
