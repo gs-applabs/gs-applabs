@@ -1796,6 +1796,14 @@
           "scope": "Native OS printer discovery including installed local/network/virtual queues, actual OS default, refresh, exact queue identity, copies, paper/orientation/margins, page range, native settings/dialog, print preview, explicit submission and understandable error/cancel handling. Reuse existing reader/publishing pagination and rendering, not rasterized screenshots. Preserve typography, polytonic Greek, original/translation alignment, citations, notes, images and covers; print selected pages/chapter/work where existing lawful access and size limits allow. PDF remains a distinct export and actual Microsoft Print to PDF driver test.",
           "acceptance": "Per app and exact SHA: source reconciliation of existing print/export path first; no duplicate print engine. Actual Windows OS queue enumeration and explicit selection, default/removed/error/reconnect/cancel handling; real virtual-driver PDF with text extraction, pagination, margin and orientation checks; native printer spool submission distinguished from verified paper output; actual physical hardware gate separately; Linux CUPS native equivalent where supported and tested; installed candidate, accessibility, localization and actual before/after screenshots. No automatic print or OS default changes; preserve rights and original files.",
           "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        },
+        {
+          "id": "PGK-R4-COVERS-01",
+          "role": "owner-approved series design",
+          "scope": "PGK adopts the actual HELLENIKA R4 geometry with PGK authentic App15-preview emblem, burgundy/gold, exact series signature Η ΒΙΒΛΙΟΘΗΚΗ ΤΗΣ ΠΑΓΚΟΣΜΙΑΣ ΛΟΓΟΤΕΧΝΙΑΣ; A5 148×210 mm, 300 DPI static faces. Preserve the owner-approved front composition without portrait; verified author portrait only on back, above author name, with two actual work-specific synopsis paragraphs. Recover existing exact historic portrait/art sources first, including Hugo; no invented author portrait, empty portrait frame, GIF, or needless redraw. Apply to all 117 current work entries and future entries; preserve source images and rights.",
+          "acceptance": "Per work and author, evidence of exact old source and provenance or documented absence, verified crop and static output, full no-crop A5 geometry, actual approved front unchanged, portrait visible only on back, synopsis complete, no clipped text, review and native library/preview/print/PDF and supported export parity. Stage candidate before runtime integration; do not overwrite existing approved art or promote default without verification. Reuse existing publishing/reader engine. Actual source retrieval and review not inferred from archive metadata.",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "implementation": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/da1f2ebf21645bb1450e59d368bef7c3cebe92ad"
         }
       ]
     },
