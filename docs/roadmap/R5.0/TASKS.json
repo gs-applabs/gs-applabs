@@ -782,7 +782,8 @@
           "role": "consumer-existing-owner",
           "state": "OWNER_APPROVED_RECONCILE_FIRST",
           "scope": "OPSIS only"
-        }
+        },
+        "OWNER-30-VISUALIZERS"
       ],
       "integrationResearchIds": [
         "WRI-01",
@@ -872,7 +873,8 @@
           "role": "consumer-existing-owner",
           "state": "OWNER_APPROVED_RECONCILE_FIRST",
           "scope": "OPSIS only"
-        }
+        },
+        "OWNER-30-VISUALIZERS"
       ],
       "integrationResearchIds": [
         "WRI-02",
@@ -1794,6 +1796,14 @@
           "scope": "Native OS printer discovery including installed local/network/virtual queues, actual OS default, refresh, exact queue identity, copies, paper/orientation/margins, page range, native settings/dialog, print preview, explicit submission and understandable error/cancel handling. Reuse existing reader/publishing pagination and rendering, not rasterized screenshots. Preserve typography, polytonic Greek, original/translation alignment, citations, notes, images and covers; print selected pages/chapter/work where existing lawful access and size limits allow. PDF remains a distinct export and actual Microsoft Print to PDF driver test.",
           "acceptance": "Per app and exact SHA: source reconciliation of existing print/export path first; no duplicate print engine. Actual Windows OS queue enumeration and explicit selection, default/removed/error/reconnect/cancel handling; real virtual-driver PDF with text extraction, pagination, margin and orientation checks; native printer spool submission distinguished from verified paper output; actual physical hardware gate separately; Linux CUPS native equivalent where supported and tested; installed candidate, accessibility, localization and actual before/after screenshots. No automatic print or OS default changes; preserve rights and original files.",
           "state": "OWNER_APPROVED_RECONCILE_FIRST"
+        },
+        {
+          "id": "PGK-R4-COVERS-01",
+          "role": "owner-approved series design",
+          "scope": "PGK adopts the actual HELLENIKA R4 geometry with PGK authentic App15-preview emblem, burgundy/gold, exact series signature Η ΒΙΒΛΙΟΘΗΚΗ ΤΗΣ ΠΑΓΚΟΣΜΙΑΣ ΛΟΓΟΤΕΧΝΙΑΣ; A5 148×210 mm, 300 DPI static faces. Preserve the owner-approved front composition without portrait; verified author portrait only on back, above author name, with two actual work-specific synopsis paragraphs. Recover existing exact historic portrait/art sources first, including Hugo; no invented author portrait, empty portrait frame, GIF, or needless redraw. Apply to all 117 current work entries and future entries; preserve source images and rights. The approved Fantine R4 is the full artistic and typographic model: static color cinematic realistic scenes characteristic of each work, suitable for the landscape illustration area, independent main title/subtitle and verified volume/year fields where applicable. Retain historical engravings separately; narrow old engraving placement alone is not full style conversion.",
+          "acceptance": "Per work and author, evidence of exact old source and provenance or documented absence, verified crop and static output, full no-crop A5 geometry, actual approved front unchanged, portrait visible only on back, synopsis complete, no clipped text, review and native library/preview/print/PDF and supported export parity. Stage candidate before runtime integration; do not overwrite existing approved art or promote default without verification. Reuse existing publishing/reader engine. Actual source retrieval and review not inferred from archive metadata. Distinguish legacy placement studies, new style candidates and accepted faces; inspect actual side-by-side artwork against the unchanged approved Fantine reference. No inflated completion counts. Generated narrative illustrations must be distinguished from documentary historical portraits.",
+          "state": "OWNER_APPROVED_RECONCILE_FIRST",
+          "implementation": "https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/da1f2ebf21645bb1450e59d368bef7c3cebe92ad"
         }
       ]
     },
@@ -1949,7 +1959,8 @@
         "acceptanceEvidence": null
       },
       "ownerAmendments": [
-        "HARDWARE-MUSIC-INTEGRATION.md"
+        "HARDWARE-MUSIC-INTEGRATION.md",
+        "OWNER-30-VISUALIZERS"
       ],
       "integrationResearchIds": [
         "WRI-07"
@@ -2189,7 +2200,8 @@
         "acceptanceEvidence": null
       },
       "ownerAmendments": [
-        "HARDWARE-MUSIC-INTEGRATION.md"
+        "HARDWARE-MUSIC-INTEGRATION.md",
+        "OWNER-30-VISUALIZERS"
       ],
       "r41CarryForwardIds": [
         "OpsisMediaSuite-M01",
@@ -2232,7 +2244,8 @@
           "id": "LIB-PRINT-01",
           "role": "reference-and-regression",
           "state": "OWNER_APPROVED_RECONCILE_FIRST"
-        }
+        },
+        "OWNER-30-VISUALIZERS"
       ]
     },
     {
@@ -2381,7 +2394,8 @@
         "acceptanceEvidence": null
       },
       "ownerAmendments": [
-        "HARDWARE-MUSIC-INTEGRATION.md"
+        "HARDWARE-MUSIC-INTEGRATION.md",
+        "OWNER-30-VISUALIZERS"
       ],
       "integrationResearchIds": [
         "WRI-06"
@@ -8384,6 +8398,34 @@
         "rightsCertification": false,
         "retirementCertified": false
       }
+    },
+    {
+      "id": "OWNER-30-VISUALIZERS",
+      "ownerAmendment": "2026-12-22",
+      "state": "OWNER_APPROVED_IMPLEMENTATION_STARTED",
+      "scope": "Exactly 30 distinct animated modes across OPSIS Media Suite and Spectrum; Album Art separate. Preserve 26 previously implemented IDs, add four original mechanisms only, continue qualitative overhaul toward above Winamp/MilkDrop and Windows Media Player. No count for palette variations; actual motion, material detail, audio response, GPU and comparative review required.",
+      "workstreams": [
+        "R45-MED-05",
+        "UX-02",
+        "UX-09",
+        "UX-10",
+        "OPS-03",
+        "OPS-04"
+      ],
+      "baseline": 26,
+      "target": 30,
+      "sourceCandidates": {
+        "mediaSuite": "78aca99df42a81e82a85634a0a0db08279ecd238",
+        "spectrum": "f869d22fd2d76cc5fe0102c393dad3e36f782bfa",
+        "sharedBlob": "6fd9648f1bf52f9b17d7ee5da550fbae88f05b29"
+      },
+      "newModeIds": [
+        "cymaticPlate",
+        "spectralPrism",
+        "ferrofluid",
+        "sonicMechanism"
+      ],
+      "certified": false
     }
   ]
 }

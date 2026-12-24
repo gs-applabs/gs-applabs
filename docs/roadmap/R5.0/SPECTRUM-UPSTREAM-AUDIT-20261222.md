@@ -1,0 +1,64 @@
+# OPSIS Spectrum — upstream reference and cinematic quality audit (2026-12-22)
+
+Status: research and source inspection; not implementation or release certification. Follow existing R5 source-first policy, without creating duplicate engines, products or roadmap credit. Scope: Opsis main 6f318ddd236e61659e25c85bdfc408225a2bab78 (714 tree entries), develop/3.6.0.3800 04816965d52e71d4f79da5208412cbb9ae0b2448 (1384), canonical Opsis.UI-public ec1377dd58874c9fd7746adc90274d555b3c5e42 (532). Earlier 163-branch inventory and 117/278 documentation-blob retrieval evidence remain separate; not a new complete semantic audit.
+
+## Reference registry and regression candidates
+
+The following 25 documented reference families are not a claim that every reference is a linked dependency. Reuse existing owners and check open/merged PRs before admission.
+
+| Reference | Audit finding / regression candidate |
+|---|---|
+| Sucrose | [GPL-3 player](https://github.com/Taiizor/Sucrose); inspect portrait scaling [#188](https://github.com/Taiizor/Sucrose/issues/188), duplicate black display [#81](https://github.com/Taiizor/Sucrose/issues/81), black screen [#101](https://github.com/Taiizor/Sucrose/issues/101), and vulnerable driver alert [#139](https://github.com/Taiizor/Sucrose/issues/139). No driver or GPL source import. |
+| Lively | Existing WallpaperInterop references WorkerW/negative origin; retest shell restart and multi-monitor offset; [URI loop #3088](https://github.com/rocksdanister/lively/issues/3088), [GPU decode #3228](https://github.com/rocksdanister/lively/issues/3228). |
+| Wallpaper Engine | Hardware-decoding stutter/artifacts: test same scene, driver, codec and frame cadence; no proprietary code/assets. |
+| DeskScapes | Persist monitor/stretch settings after topology change; do not copy Explorer restart mechanisms. |
+| PowerToys (FancyZones, Workspaces, Command Palette) | [Sleep/topology #19193](https://github.com/microsoft/PowerToys/issues/19193), [zone/workspace #34683](https://github.com/microsoft/PowerToys/issues/34683), [duplicate reopen #34571](https://github.com/microsoft/PowerToys/issues/34571). Existing DeskZones/workspace/launcher owners only. |
+| AquaSnap | Mixed-DPI, snap bounds and window state. |
+| GlazeWM | [Maximized moves #1259](https://github.com/glzr-io/glazewm/issues/1259); sleep/wake topology. |
+| DisplayFusion | Profile geometry and scaling restoration, monitor IDs and timeout. |
+| Fences | Recover offscreen containers after resolution change; retain safe Undo and original files. |
+| PecoFence | Reference for containers/portals and visual organization; current issue-by-issue review not completed. |
+| Groupy | Group move/resize and docking flicker; verify existing scope. |
+| Start11 | Native taskbar/Explorer lifecycle, monitor-correct flyout. |
+| Seelen UI | [Native taskbar hiding #1968](https://github.com/eythaann/Seelen-UI/issues/1968); bounded crash recovery, native fallback. |
+| TranslucentTB | [Secondary monitor #1321](https://github.com/TranslucentTB/TranslucentTB/issues/1321), [Explorer #1369](https://github.com/TranslucentTB/TranslucentTB/issues/1369); single owner. |
+| RoundedTB | Secondary taskbar visibility, DPI and restore. |
+| Mica For Everyone | [Compatibility #408](https://github.com/MicaForEveryone/MicaForEveryone/issues/408); supported DWM attributes only. |
+| WindowBlinds | Glass repaint/appearance state recovery; no injection. |
+| Rainmeter | [Official releases](https://github.com/rainmeter/rainmeter/releases): high-DPI and scaling regression candidates; preserve bounded declarative importer, no unrestricted Lua or plugins. Existing Opsis PR #57 for hex colors must be reconciled first. |
+| Flow Launcher | [Responsiveness #4281](https://github.com/Flow-Launcher/Flow.Launcher/issues/4281), [crash #3120](https://github.com/Flow-Launcher/Flow.Launcher/issues/3120); cancellation, stable selection; existing Opsis PR #58 first. |
+| FluentFlyout | [Duplicate sessions #973](https://github.com/unchihugo/FluentFlyout/issues/973), stale state/position #1086/#720; preserve single shared DSP/capture owner. GPL clean-room behavior only. |
+| Rainbow Music Visualizer Wallpaper | Existing historical mapping, unverified fonts; do not distribute reference assets; current issue-level audit incomplete. |
+| WinDynamicDesktop | [Theme change #463](https://github.com/t1m0thyj/WinDynamicDesktop/issues/463); timezone/DST and astronomical boundary testing. MPL file-level obligations if reuse ever admitted. |
+| Equinox | [Solar ordering #36](https://github.com/rlxone/Equinox/issues/36); time-based wallpaper transitions. macOS design reference only. |
+| LockscreenGif | Still-image/cache behavior; no privileged helper, cache modification or elevation automatically. |
+| tool-animated-wallpapers | Reference named in WallpaperInterop; upstream issue-level audit incomplete; no new dependency. |
+
+SecureUxTheme remains rejected; Windhawk/ExplorerBlurMica/TaskbarX historical references are not approved implementations. Archived OpsisAppearance and Opsis.UI remain archived, MotionDesk is historical Spectrum. No global keyboard hooks, retired WebView2 process-tree freezing, unsafe executable/HTML package imports, new renderer or capture path. Relevant existing Opsis PRs #55, #56, #57, #58, #61 must be reconciled to avoid double work.
+
+## Concrete Spectrum source finding
+At develop/3.6.0.3800, src/Widgets/WallpaperInterop.cs lines 228–231 and 275–277 return success after void RepositionRelativeToParent. At lines 309–331 GetWindowRect(parent) can fail without notifying caller; MoveWindow and SetWindowPos return values are not propagated. This is a static false-success path, not a reproduced customer failure. Candidate P0 regression: propagate positioning outcome, validate parent/bounds/z-order, clear stale attachment state, retry boundedly and preserve native desktop/poster fallback; test normal, portrait, negative origin, mixed DPI, missing WorkerW and Explorer recovery. Raised-desktop fallback at line 205 calls classic attachment to Progman; verify before modification. Existing first-frame readiness, watchdog, per-screen pause and demand-driven sensors in WallpaperWindow.cs and AppActivity.cs remain in use. WallpaperPackages.cs already implements quota/path/reparse/collision validation and transactional import/export. WallpaperGalleryCatalog.cs already performs inert discovery, IDs and deduplication. No claim these are absent. Tests and Windows reproduction still pending.
+
+## Sucrose Store evidence
+Player: Taiizor/Sucrose develop daaa61921210bdfdb9da3cbade171c749d2b24c9 (4299 tree entries). Store [Taiizor/Store](https://github.com/Taiizor/Store): whole recursive request failed; four category trees inspected completely: Landscape 88 manifest occurrences (425 blobs), Enchanted Forests 7 (28), Science Fiction 47 (181), Nature 29 (142), totaling 171 occurrences / 776 blobs. Ten store manifests read in detail, all Type 3 MP4, License:null. Credits are provider attribution, not proof of original author or technique.
+| Entry | Manifest credit | MP4 bytes |
+|---|---|---:|
+| Aesthetic Orange Autumn Forest | DesktopHut | 41051363 |
+| Aurora Forest | MoeWalls | 36031744 |
+| Autumn Hilltop Castle | DesktopHut | 40834856 |
+| Fireflies Forest | MoeWalls | 44057877 |
+| Moonlight Magical Tree | MoeWalls | 25073011 |
+| Bedroom Dystopian Cyberpunk City | MoeWalls | 97036253 |
+| Cyber Dreams | DesktopHut | 77240340 |
+| Crashing Waves Pier | MyLiveWallpapers | 28150440 |
+| Forest Stream | Live Wallpaper YouTube channel | 4048082 |
+| Green Forest | MoeWalls | 92052184 |
+
+DesktopHut provider page for [Aesthetic Forest](https://www.desktophut.com/aesthetic-forest) reports 3840x2160 HEVC and remastered 4K. That is provider metadata, not decoded/native resolution evidence. The Store's repository license is not blanket redistribution permission for individual third-party videos. Do not copy these assets.
+
+Six showcase manifests examined: Living Room (Dani John, HTML/Three.js and GLB model, post-process lighting), Rainy (Dani John, HTML/fragment shader), Fluid Simulation (Dani John, HTML/JS), Media Parallax (Dani John, HTML/JS/CSS), Sky Series (HTML date/time scene), Spirit Tree (VISUALDON, external YouTube source). These demonstrate distinct runtime formats, not a universal video generation method. VISUALDON publicly describes Cinema 4D/Redshift and seamless animation workflows; his exact project for Spirit Tree and other third-party source projects were not obtained. No original MP4 downloaded/decoded or visual side-by-side assessment performed.
+
+## Production quality route, existing owner only
+Reuse Opsis.UI-public cinematic engine (existing plate.py, PBR/Cycles, Vulkan, render_parallel.py, ncnn/RIFE/Real-ESRGAN paths, quality and safe_runner). No paid API or model download/adoption by default. Three suggested benchmarks drawn from already approved scene scope, without new gallery IDs or changing exclusions: (1) water-wheel discharge/water flow using PR #61 and physical scene motion, (2) layered forest with volumetric light/independent foliage and particles, (3) real-time rainy/parallax scene with pointer and wind response. Use original/licensed material (Poly Haven WRI-01 already known), scene lighting/camera, physically plausible motion, seamless temporal loops; do not substitute ordinary landscape recordings or a photo with trivial pan. Render frames then encode WebM using compatible VP9/AV1 as measured on the host. FHD minimum, native 4K preferred, 60fps 30–60s (1800–3600 frames); document native/rendered versus interpolated/upscaled. Real-time interactive scenes are distinct from prerecorded clips. Validate complete decode, frame cadence, start/end motion and luminance continuity, frozen/black frames, compression artifacts, visual review, GPU/CPU/RAM/VRAM, restart, pause/resume, mixed-DPI/multi-monitor and actual installation. AMD physical GPU, actual AI inference and new finished clips not certified in this audit. Technical feasibility is supported by existing tools; matching visual quality remains unproven until real render and comparison. Existing 30 Studio scenes and R5 target of 24 truly new distinct scenes unchanged; preserve all rejected/approved IDs.
+
+Disposition: scoped upstream research and one static source issue; no new workstream or certification count, code change, binary import, release, actual native testing or new cinematic output. Complete remaining source/issue investigation before admitting fixes.
