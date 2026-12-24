@@ -1,0 +1,175 @@
+{
+ "schema": 1,
+ "observedUtc": "2026-12-24T01:35Z",
+ "source": "GitHub release API. Digests are as reported by GitHub; installers were not downloaded or run.",
+ "products": {
+  "Opsis": {
+   "tag": "v2.8.0.2511",
+   "installer": "OpsisSetup.exe",
+   "size": 74314564,
+   "sha256": "ea3bc042d0edc98c530fc0c3c9312c49fa612face406a5b920829f7be398837b",
+   "versions": [
+    {
+     "tag": "v2.8.0.2511",
+     "date": "2026-11-25"
+    },
+    {
+     "tag": "v2.8.0.2510",
+     "date": "2026-11-25"
+    },
+    {
+     "tag": "v2.6.0",
+     "date": "2026-11-24"
+    },
+    {
+     "tag": "v2.4.6.2",
+     "date": "2026-11-18"
+    },
+    {
+     "tag": "v2.4.6.1",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  "GearWin": {
+   "tag": "v7.0.0",
+   "installer": "GearWin-Setup-7.0.0.exe",
+   "size": 104261869,
+   "sha256": "c2cd4ad1094ab24d6c6e0c3f178d2652d95abe573156c92fe0d4a47e26cd7276",
+   "versions": [
+    {
+     "tag": "v7.0.0",
+     "date": "2026-11-25"
+    },
+    {
+     "tag": "v6.9.11",
+     "date": "2026-11-18"
+    },
+    {
+     "tag": "v6.9.9",
+     "date": "2026-11-12"
+    },
+    {
+     "tag": "v6.9.8",
+     "date": "2026-11-10"
+    },
+    {
+     "tag": "v6.9.7",
+     "date": "2026-11-04"
+    }
+   ]
+  },
+  "OpsisMediaSuite": {
+   "tag": "v2.4.2",
+   "installer": "OpsisMediaSuite-Setup-2.4.2.exe",
+   "size": 83905997,
+   "sha256": "2e82a1b3bcf5bdc2e80c88bff29b691fda03a6d2f288ba1cde3bc419cbe5ad6c",
+   "versions": [
+    {
+     "tag": "v2.4.2",
+     "date": "2026-11-26"
+    },
+    {
+     "tag": "v2.4.1",
+     "date": "2026-11-18"
+    },
+    {
+     "tag": "v2.3.2",
+     "date": "2026-11-13"
+    },
+    {
+     "tag": "v2.3.1",
+     "date": "2026-11-10"
+    },
+    {
+     "tag": "v2.3.0",
+     "date": "2026-11-10"
+    }
+   ]
+  },
+  "OpsisNewsCrawler": {
+   "tag": "v0.30.0",
+   "installer": "OpsisNewsCrawler-Setup.exe",
+   "size": 7834554,
+   "sha256": "d027fe8ec07474d6a957ea2d42634e7f51429d1e2805f4c0e1f3e2f03dca5a1a",
+   "versions": [
+    {
+     "tag": "v0.30.0",
+     "date": "2026-11-26"
+    },
+    {
+     "tag": "v0.28.1",
+     "date": "2026-11-26"
+    },
+    {
+     "tag": "v0.28.0",
+     "date": "2026-11-24"
+    },
+    {
+     "tag": "v0.24.1",
+     "date": "2026-11-18"
+    },
+    {
+     "tag": "v0.24.0",
+     "date": "2026-11-12"
+    }
+   ]
+  },
+  "Kombos": {
+   "tag": "v4.9.9",
+   "installer": "KombosSetup-4.9.9.exe",
+   "size": 3304703,
+   "sha256": "2fac2d8132c5115a6475d5ce2fde598142a57cf6f2380113505ec75b1009f39c",
+   "versions": [
+    {
+     "tag": "v4.9.9",
+     "date": "2026-11-26"
+    },
+    {
+     "tag": "v4.9.8",
+     "date": "2026-11-18"
+    },
+    {
+     "tag": "v4.9.6",
+     "date": "2026-11-04"
+    },
+    {
+     "tag": "v4.9.5",
+     "date": "2026-11-04"
+    },
+    {
+     "tag": "v4.9.4",
+     "date": "2026-11-03"
+    }
+   ]
+  },
+  "san-shmera": {
+   "tag": "v2.0.0",
+   "installer": "ChronikologioSetup.exe",
+   "size": 226745720,
+   "sha256": "21df61f7e16f0e27e1576b36d2da36116171c944a8ee4d3f2dc0ae7a56ab90c6",
+   "versions": [
+    {
+     "tag": "v2.0.0",
+     "date": "2026-12-14"
+    },
+    {
+     "tag": "v1.2.1",
+     "date": "2026-11-26"
+    },
+    {
+     "tag": "v1.2.0",
+     "date": "2026-11-26"
+    },
+    {
+     "tag": "v1.1.0",
+     "date": "2026-11-26"
+    },
+    {
+     "tag": "v1.0.0",
+     "date": "2026-11-24"
+    }
+   ]
+  }
+ }
+}

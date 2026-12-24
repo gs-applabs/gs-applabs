@@ -1,0 +1,4123 @@
+{
+ "schema": 1,
+ "requirement": "R45-GOV-01",
+ "observedUtc": "2026-12-24T01:33Z",
+ "scope": "Branch heads and open PR numbers only. ahead > 0 means commits not reachable from the default branch; it does not show whether the same change already landed by another commit. No semantic reconciliation.",
+ "repositories": {
+  "Opsis": {
+   "defaultBranch": "main",
+   "head": "6f318ddd236e61659e25c85bdfc408225a2bab78",
+   "branches": [
+    {
+     "name": "2.6.0-beta",
+     "sha": "21ffd696b16871788075567895c83b16b60deef2",
+     "date": "2026-11-25",
+     "ahead": 166,
+     "behind": 64
+    },
+    {
+     "name": "archive/3.0.0.3200-rc-7a055f1",
+     "sha": "ef07bdaf005abe30f25ac28a435d4a0ddb2a6ae9",
+     "date": "2026-11-24",
+     "ahead": 277,
+     "behind": 220
+    },
+    {
+     "name": "authoring/seasonal-source-recovery-r7",
+     "sha": "44255f8cc1f5b1e17ae19a320174c7e9c700abef",
+     "date": "2026-12-08",
+     "ahead": 1138,
+     "behind": 6
+    },
+    {
+     "name": "authoring/spectrum-intro-app-variants",
+     "sha": "d504ca934895864ebf3038ae00717dfdc5a919dd",
+     "date": "2026-11-29",
+     "ahead": 235,
+     "behind": 220
+    },
+    {
+     "name": "chatgpt/r5-shared-media-visualizers",
+     "sha": "9895d38d2ea2215173ccc21f027e92fca74da70e",
+     "date": "2026-12-22",
+     "ahead": 2484,
+     "behind": 0
+    },
+    {
+     "name": "chore/spectrum-r5-asset-consolidation",
+     "sha": "2e47dbdbfa82fe1ed072d25542c643d420039c85",
+     "date": "2026-11-29",
+     "ahead": 4,
+     "behind": 6
+    },
+    {
+     "name": "ci/crawler-pass23-exact-host-r81",
+     "sha": "bea52a8ba9c124df6299dbbd76ffd89f4805ed81",
+     "date": "2026-11-28",
+     "ahead": 447,
+     "behind": 6
+    },
+    {
+     "name": "ci/dormant-opsis-palette-windows",
+     "sha": "522f9bebff9314fa485071cebd3c3805e2f1c9a8",
+     "date": "2026-12-04",
+     "ahead": 1060,
+     "behind": 6
+    },
+    {
+     "name": "ci/dormant-opsis-windows",
+     "sha": "f72897174ad802163061b33315629a010d9fc782",
+     "date": "2026-12-04",
+     "ahead": 1060,
+     "behind": 6
+    },
+    {
+     "name": "ci/opsis-rc2-extra-gates",
+     "sha": "163c4ea5242f428d268e9f5206cca7195b2a9ead",
+     "date": "2026-11-28",
+     "ahead": 496,
+     "behind": 6
+    },
+    {
+     "name": "ci/rc-validation-base",
+     "sha": "727d9164da360be95e0cbdc026050e6194dc1431",
+     "date": "2026-11-27",
+     "ahead": 409,
+     "behind": 220
+    },
+    {
+     "name": "cinematic/r87-video-recovery",
+     "sha": "64a3f7bebab16e2672ad9257281e24507d5177ea",
+     "date": "2026-12-04",
+     "ahead": 42,
+     "behind": 1
+    },
+    {
+     "name": "claude/3620-dark-installer",
+     "sha": "d2212b7f6981036c1c9a10d5cde0ae3b53debef1",
+     "date": "2026-12-10",
+     "ahead": 1145,
+     "behind": 6
+    },
+    {
+     "name": "claude/3620-splash",
+     "sha": "340465f088af108d43f6fa1c4c78e897d20a5083",
+     "date": "2026-12-10",
+     "ahead": 1158,
+     "behind": 6
+    },
+    {
+     "name": "claude/3800-r4-nonvisual",
+     "sha": "e8d9e750931a24ef7999a46cff2e9b511f0ad0ff",
+     "date": "2026-12-17",
+     "ahead": 1530,
+     "behind": 0
+    },
+    {
+     "name": "claude/r5-serial-fixes",
+     "sha": "0de91d90e251774734d25aa26310ea550fdc7c17",
+     "date": "2026-12-23",
+     "ahead": 2660,
+     "behind": 0
+    },
+    {
+     "name": "claude/uninstall-autostart",
+     "sha": "017f415efae77ec54a88ec7c7b62547628605911",
+     "date": "2026-12-10",
+     "ahead": 1,
+     "behind": 1
+    },
+    {
+     "name": "codex/3600-installer-integrity",
+     "sha": "7afbb2a2a7a462d5530b6cb2bcdd1198f4aee6e1",
+     "date": "2026-12-08",
+     "ahead": 954,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-09-sdk2-diagnostics",
+     "sha": "312b7b38c7c73c332489ff427f17c31841953ad0",
+     "date": "2026-12-08",
+     "ahead": 1147,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-10-durable-recovery",
+     "sha": "a9867a5e93907cbe8c6c0e8e42d4c2a0c232be7a",
+     "date": "2026-12-08",
+     "ahead": 1148,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-10-explorer-restart",
+     "sha": "b01834ca9c3cf8167632741b71479b4e6484bfc2",
+     "date": "2026-12-08",
+     "ahead": 1149,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-11-lifecycle",
+     "sha": "8bb2c09befc04a39c4b4e0df2d02d2e3f6ff7b2b",
+     "date": "2026-12-08",
+     "ahead": 1150,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-12-spectrum",
+     "sha": "a4a4cd0723ffe85ad85aa1aa8f502e3dcc39ea22",
+     "date": "2026-12-08",
+     "ahead": 1153,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-13-lifecycle",
+     "sha": "df885ff88cb176c766d3c757b29358ce8be39333",
+     "date": "2026-12-08",
+     "ahead": 1155,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-14-terminal",
+     "sha": "39d2be800a076bd8c8f89fe8c41a7b4ecdb1e8d0",
+     "date": "2026-12-08",
+     "ahead": 1157,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-15-resources",
+     "sha": "2f1438f0c43635c23f7d4d896222df55bc0e3561",
+     "date": "2026-12-08",
+     "ahead": 1159,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-16-regression",
+     "sha": "f12a9b6ab291f3ae085b3adf2b98482cf4c391a6",
+     "date": "2026-12-08",
+     "ahead": 1161,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-17-resource-owners",
+     "sha": "d5e5168b269ffe87c25841161d8017248bad4744",
+     "date": "2026-12-08",
+     "ahead": 1163,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-18-widget-audio",
+     "sha": "3a5f889b326ae4553b08a0125cc1df1f4f4fc64b",
+     "date": "2026-12-08",
+     "ahead": 1164,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-19-media-lifecycle",
+     "sha": "e44817c413d7a9c96054e0f68ca24694e89a6d8f",
+     "date": "2026-12-08",
+     "ahead": 1165,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-20-resource-hotspots",
+     "sha": "8d82ab7c4b845110ffa06032de68e3abbd3e440b",
+     "date": "2026-12-08",
+     "ahead": 1166,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-21-shell-owners",
+     "sha": "ffbb0ff955a746fafc7b0566a5d46431512f430b",
+     "date": "2026-12-09",
+     "ahead": 1171,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-22-consent-shell-snapshot",
+     "sha": "04abb34b517b7475a3f98a646931df3488aa65f8",
+     "date": "2026-12-09",
+     "ahead": 1174,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-23-float-media-coexistence",
+     "sha": "b27628400318e1f931d0e2d196e3ade8e4d51a72",
+     "date": "2026-12-09",
+     "ahead": 1177,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-24-live-media-matrix",
+     "sha": "9f0d89532017859540807c9c6f0be758597d96c7",
+     "date": "2026-12-09",
+     "ahead": 1187,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-25-installer-acceptance",
+     "sha": "e21fe981dce000d991924140637a55ad41b4a40c",
+     "date": "2026-12-09",
+     "ahead": 1198,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-27-physical-qa",
+     "sha": "d69fc3872d338df5632212f63c5caef012ed279c",
+     "date": "2026-12-09",
+     "ahead": 1216,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-installer-integrity",
+     "sha": "78fa45514651ded94206cfed00d3b4595297d8bc",
+     "date": "2026-12-08",
+     "ahead": 1155,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-r3-next-12-unified",
+     "sha": "ae3878970d08941748bb6b987099ff607e3083de",
+     "date": "2026-12-09",
+     "ahead": 1232,
+     "behind": 6
+    },
+    {
+     "name": "codex/3750-spectrum-only-intro",
+     "sha": "1a5b394b4f201ab707943513b67af72f32e2e570",
+     "date": "2026-12-09",
+     "ahead": 1207,
+     "behind": 6
+    },
+    {
+     "name": "delivery/3645-certified-rc1",
+     "sha": "9526df8ee4d053b4e42ff6c0fc22eb62212ca2da",
+     "date": "2026-12-10",
+     "ahead": 1179,
+     "behind": 6
+    },
+    {
+     "name": "develop/3.6.0.3750",
+     "sha": "2e349a04c93c082ce67e3b0f7b07e3706d2b73a2",
+     "date": "2026-12-13",
+     "ahead": 1346,
+     "behind": 6
+    },
+    {
+     "name": "develop/3.6.0.3800",
+     "sha": "04816965d52e71d4f79da5208412cbb9ae0b2448",
+     "date": "2026-12-20",
+     "ahead": 2483,
+     "behind": 0
+    },
+    {
+     "name": "feat/3.0-wallpaper-webm-output",
+     "sha": "4aba6194c09eaeadaf90487d49847339d3b54ec4",
+     "date": "2026-11-26",
+     "ahead": 231,
+     "behind": 220
+    },
+    {
+     "name": "feat/3.0.0.3200-integration",
+     "sha": "25f90e7219743b80ee852a3ced9e1054b06f1c7f",
+     "date": "2026-11-26",
+     "ahead": 231,
+     "behind": 220
+    },
+    {
+     "name": "feat/3600-claude-addon-recovery",
+     "sha": "e958a04e622e104f126d1855b9423bef428b2a44",
+     "date": "2026-12-06",
+     "ahead": 1093,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-claude-integration",
+     "sha": "8a403880d57c6197fe08cf9ce204927d1711068f",
+     "date": "2026-12-09",
+     "ahead": 1128,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-claude-mechanical-r2",
+     "sha": "ec4a5b4de8cb1b3b2074003026d2fc75bab7dcee",
+     "date": "2026-12-06",
+     "ahead": 1097,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-claude-native",
+     "sha": "c900ba90ef580d749961814d28ed72a8738ede9f",
+     "date": "2026-12-06",
+     "ahead": 1096,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-claude-open-items",
+     "sha": "487c8e9b3bf0944913eabcca88cd21e5e4dd19e7",
+     "date": "2026-12-06",
+     "ahead": 1112,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-claude-sdk2",
+     "sha": "e0b07d191003de8b88bc1e6c8b791c953f03d86f",
+     "date": "2026-12-06",
+     "ahead": 1092,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-claude-upgrade",
+     "sha": "e7478214f89066e28e5caaff8304ab4483c5bcd4",
+     "date": "2026-12-06",
+     "ahead": 1093,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-sdk2-async-ipc",
+     "sha": "690bc626552fa7b513b6890a64f6297306679280",
+     "date": "2026-11-30",
+     "ahead": 681,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-sdk2-async-lifecycle",
+     "sha": "79f5b14aad69560922137957686358ff127f6c69",
+     "date": "2026-11-30",
+     "ahead": 674,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-sdk2-feed-host-validation",
+     "sha": "c1a266b71d271dc3f3de107c9c6708526598d259",
+     "date": "2026-11-30",
+     "ahead": 699,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-sdk2-host-events",
+     "sha": "7f713f777d4b7005eb99974cb31af6429160bb0c",
+     "date": "2026-11-30",
+     "ahead": 687,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-sdk2-return-events",
+     "sha": "f97a1529dd8b6667785d7ce719eaaab7121061a4",
+     "date": "2026-11-30",
+     "ahead": 694,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-shell-preview-cursor-polish",
+     "sha": "cef65c0863ad6a369f4ce92d9217d1df9b8edf9d",
+     "date": "2026-11-30",
+     "ahead": 664,
+     "behind": 6
+    },
+    {
+     "name": "feat/3600-tray-icon-studio",
+     "sha": "c06d45f8c8650fc2170da606d01caba76bdc6dc3",
+     "date": "2026-11-30",
+     "ahead": 668,
+     "behind": 6
+    },
+    {
+     "name": "feat/athens-weather-europe-addon-split",
+     "sha": "c55e405ce30b2dbed6a0f51ead42ef0f04f2813c",
+     "date": "2026-11-24",
+     "ahead": 310,
+     "behind": 220
+    },
+    {
+     "name": "feat/europe-photo-acquisition-r17",
+     "sha": "5c1aefb4f587df83bb2b43a9a5ddd3ce1a76ca07",
+     "date": "2026-11-25",
+     "ahead": 322,
+     "behind": 220
+    },
+    {
+     "name": "feat/europe-photo-installer-r24",
+     "sha": "e72ee5877526c03ead97ce8bbdd098fe41b49838",
+     "date": "2026-11-26",
+     "ahead": 324,
+     "behind": 220
+    },
+    {
+     "name": "feat/p0-crawler-28-bridge-20261124",
+     "sha": "9fa970b8a2f046fa6b8dcddc6acfa7ca62bd4f69",
+     "date": "2026-11-24",
+     "ahead": 6,
+     "behind": 220
+    },
+    {
+     "name": "feat/p0-explorer-view-profiles",
+     "sha": "3eba0c1297a02bd9005ed0bb3f7cfc7c37595acd",
+     "date": "2026-11-24",
+     "ahead": 3,
+     "behind": 51
+    },
+    {
+     "name": "feat/p0-from-2.8.0.2510",
+     "sha": "a38631f50fddf25945faf781773a8a1e7adf81a1",
+     "date": "2026-11-24",
+     "ahead": 16,
+     "behind": 220
+    },
+    {
+     "name": "feat/p0-p1-unified-capability-switcher",
+     "sha": "96bd979a03b736c8d879add9e8af888295196e2f",
+     "date": "2026-11-25",
+     "ahead": 278,
+     "behind": 220
+    },
+    {
+     "name": "feat/p1-shell-customization-2.8.0.2510",
+     "sha": "92f87bc148321d5316ffdbeec49ab8e09ce21a24",
+     "date": "2026-11-24",
+     "ahead": 37,
+     "behind": 220
+    },
+    {
+     "name": "feat/p1-start-button-gallery",
+     "sha": "3f31f82376917b46a66c6e3782d6181d602df7c2",
+     "date": "2026-11-24",
+     "ahead": 236,
+     "behind": 220
+    },
+    {
+     "name": "feat/p2-win11-square-start-presets",
+     "sha": "2a1fb13a9606ad7f52387c6ddc8417f7f10a7c13",
+     "date": "2026-11-24",
+     "ahead": 244,
+     "behind": 220
+    },
+    {
+     "name": "feat/p3-p5-unified-experience",
+     "sha": "98f055026d37cff4b801e33e2b0b99b9d81076e4",
+     "date": "2026-11-24",
+     "ahead": 185,
+     "behind": 220
+    },
+    {
+     "name": "feat/unified-mod-core-update-guard",
+     "sha": "d9dea2318e96dba231b95d4a5aefa196a502e7ef",
+     "date": "2026-11-24",
+     "ahead": 42,
+     "behind": 220
+    },
+    {
+     "name": "feat/weather-wallpaper-25d-3d",
+     "sha": "e883bf6ea3f53c37bfccb76a6b152d0f25ca8c23",
+     "date": "2026-11-24",
+     "ahead": 52,
+     "behind": 220
+    },
+    {
+     "name": "fix/2.4.6.2-webview2-profile",
+     "sha": "09a94f1a0b3ab3da7b04b9eae1a2d92f6476ad71",
+     "date": "2026-11-24",
+     "ahead": 1,
+     "behind": 51
+    },
+    {
+     "name": "fix/3.0.0.3200-post-rc2-audit",
+     "sha": "2b3a19d1e00701f62e204c910e79a130cc022a32",
+     "date": "2026-11-30",
+     "ahead": 520,
+     "behind": 6
+    },
+    {
+     "name": "fix/3.0.0.3600-provider-detection",
+     "sha": "74fee1550deeeac1182c886be53a084635caea52",
+     "date": "2026-11-30",
+     "ahead": 525,
+     "behind": 6
+    },
+    {
+     "name": "fix/3.0.0.3630-crawler-current-only",
+     "sha": "c781e8db47a51131b1c9b89425425362e1a598b0",
+     "date": "2026-12-10",
+     "ahead": 1163,
+     "behind": 6
+    },
+    {
+     "name": "fix/3.0.1.3645-crawler-tray",
+     "sha": "e9a95ead9b0f088e4e20d019809abf9779fd1a02",
+     "date": "2026-12-11",
+     "ahead": 1180,
+     "behind": 6
+    },
+    {
+     "name": "fix/3600-3750-baseline",
+     "sha": "a746debb8f269860ca75633e8e30a9ccb926f581",
+     "date": "2026-12-07",
+     "ahead": 1125,
+     "behind": 6
+    },
+    {
+     "name": "fix/3600-about-updates-20261209",
+     "sha": "84a653fecb8c6969f9c3f663876284edd5e8087d",
+     "date": "2026-12-10",
+     "ahead": 1144,
+     "behind": 6
+    },
+    {
+     "name": "fix/3600-installer-transaction-policy",
+     "sha": "666130f28948793aae92bb56b5ef54f85c1ef327",
+     "date": "2026-12-02",
+     "ahead": 917,
+     "behind": 6
+    },
+    {
+     "name": "fix/3600-p0-container-recovery",
+     "sha": "86990b289fe9f71f1cdf72d5c761233a6dbaafe0",
+     "date": "2026-11-30",
+     "ahead": 673,
+     "behind": 6
+    },
+    {
+     "name": "fix/3600-p0-core-activity",
+     "sha": "a254a536e9522d59f95608eb7ca77beb085cb5f6",
+     "date": "2026-11-30",
+     "ahead": 672,
+     "behind": 6
+    },
+    {
+     "name": "fix/3600-p0-start-controls",
+     "sha": "355fa95df3bb59e9b59cba8ad6bec8db44a6eddc",
+     "date": "2026-11-30",
+     "ahead": 670,
+     "behind": 6
+    },
+    {
+     "name": "fix/3600-p0-taskbar-hover-dwell",
+     "sha": "0b0584f8aa285cd6f000ee1614ed81cc0aeac20b",
+     "date": "2026-11-30",
+     "ahead": 669,
+     "behind": 6
+    },
+    {
+     "name": "fix/3750-about-updates-20261209",
+     "sha": "5db398efc65315edea90eee1301598066dc4c5c6",
+     "date": "2026-12-09",
+     "ahead": 1189,
+     "behind": 6
+    },
+    {
+     "name": "fix/command-palette-selection-identity",
+     "sha": "cc87a1641a8f1e3f63b96870fc0c9563e771fd23",
+     "date": "2026-12-04",
+     "ahead": 1060,
+     "behind": 6
+    },
+    {
+     "name": "fix/media-suite-icon",
+     "sha": "acad89e91fe71b2fe6cfe6ac7c5ce66e2a91763b",
+     "date": "2026-12-19",
+     "ahead": 2467,
+     "behind": 0
+    },
+    {
+     "name": "fix/r28-winforms-radio-appearance-crawler-gate",
+     "sha": "69defc1d500a547124e7edda2e727b605e3cbbb7",
+     "date": "2026-11-27",
+     "ahead": 386,
+     "behind": 220
+    },
+    {
+     "name": "fix/rainmeter-hex-colors",
+     "sha": "2b3dc47098fc5c1d312d60751c58b1e089810a8a",
+     "date": "2026-12-04",
+     "ahead": 1059,
+     "behind": 6
+    },
+    {
+     "name": "fix/rc3-user-acceptance",
+     "sha": "f4b62613f167a3f46315ca9dd25689f108dfa01c",
+     "date": "2026-11-29",
+     "ahead": 540,
+     "behind": 6
+    },
+    {
+     "name": "fix/u51-evidence-gates-90plus",
+     "sha": "37f636e1c30d66912e7da086f0b9110fb4221037",
+     "date": "2026-12-03",
+     "ahead": 944,
+     "behind": 6
+    },
+    {
+     "name": "fix/u52-g22-qa-stress",
+     "sha": "64a81329efe75c6565bf0fabd709520e5afc766d",
+     "date": "2026-12-03",
+     "ahead": 951,
+     "behind": 6
+    },
+    {
+     "name": "fix/u57-gallery-admission",
+     "sha": "d10b724857199f1a3c7c392c3c019ec90de71eff",
+     "date": "2026-12-03",
+     "ahead": 956,
+     "behind": 6
+    },
+    {
+     "name": "fix/u58-installer-metadata",
+     "sha": "398eb4f58e5ad1e287c337929846fe7391ec11ac",
+     "date": "2026-12-03",
+     "ahead": 956,
+     "behind": 6
+    },
+    {
+     "name": "fix/u59-context-help",
+     "sha": "28cd11bfe2456c417a30dd37aabc27e8dc5157ef",
+     "date": "2026-12-03",
+     "ahead": 957,
+     "behind": 6
+    },
+    {
+     "name": "fix/u60-consolidated-qa",
+     "sha": "1269c1d0b9622004aaf38ae521ab5e87160a7862",
+     "date": "2026-12-03",
+     "ahead": 965,
+     "behind": 6
+    },
+    {
+     "name": "fix/u61-rainmeter-shape-variables",
+     "sha": "f280287a344008c7930dceb9029cc15d2ec04183",
+     "date": "2026-12-03",
+     "ahead": 968,
+     "behind": 6
+    },
+    {
+     "name": "fix/u62-verified-installer-path",
+     "sha": "64cf64c04c8af062a560b62b8cdc6da15e752325",
+     "date": "2026-12-03",
+     "ahead": 971,
+     "behind": 6
+    },
+    {
+     "name": "fix/u63-automation-live-theme",
+     "sha": "fdc84f80ddf8bed578cdb5cade3c46ca3ed76b90",
+     "date": "2026-12-03",
+     "ahead": 974,
+     "behind": 6
+    },
+    {
+     "name": "fix/u64-automation-bounded-scheduler",
+     "sha": "c5c3c3031ee80cb3b8f910288bb65cadb66ff98b",
+     "date": "2026-12-03",
+     "ahead": 978,
+     "behind": 6
+    },
+    {
+     "name": "fix/u65-automation-execution-tests",
+     "sha": "7ed1ba3abbf614d41dcef1db6e89309358453ffa",
+     "date": "2026-12-03",
+     "ahead": 981,
+     "behind": 6
+    },
+    {
+     "name": "fix/u66-deskflip-capture-admission",
+     "sha": "fff27dd522902298735c8be03747f118a5ba5ba6",
+     "date": "2026-12-03",
+     "ahead": 984,
+     "behind": 6
+    },
+    {
+     "name": "fix/u67-media-suite-3-audio-profile",
+     "sha": "869a3b08f68f0a23bf65e0fc9ca314fe39971fed",
+     "date": "2026-12-04",
+     "ahead": 1001,
+     "behind": 6
+    },
+    {
+     "name": "fix/u76-taskbar-preview-privacy",
+     "sha": "227104a44a239be7ace24c7c91fb72753380907d",
+     "date": "2026-12-03",
+     "ahead": 1000,
+     "behind": 6
+    },
+    {
+     "name": "fix/u80-intro-authoring-bounds",
+     "sha": "06a8dbd7fcf8ae9593cca0b1fac1549eb858c99b",
+     "date": "2026-12-04",
+     "ahead": 1003,
+     "behind": 6
+    },
+    {
+     "name": "fix/u82-family-deskflip-budget",
+     "sha": "5a025423c24a09643dca2b2befd169f619913998",
+     "date": "2026-12-04",
+     "ahead": 1006,
+     "behind": 6
+    },
+    {
+     "name": "fix/u84-wallpaper-preview",
+     "sha": "dfbbc0aef7768317bbcbf3181dda775c5636f2fc",
+     "date": "2026-12-04",
+     "ahead": 1008,
+     "behind": 6
+    },
+    {
+     "name": "fix/u88-physical-caption-fit",
+     "sha": "0e50c69f891b1aa321649e91adf8e7e9399e2619",
+     "date": "2026-12-04",
+     "ahead": 1012,
+     "behind": 6
+    },
+    {
+     "name": "fix/wallpaper-water-discharge-reference-20261208",
+     "sha": "266641fe97fb98c1669ae7cc7c5b4737668857f4",
+     "date": "2026-12-08",
+     "ahead": 1137,
+     "behind": 6
+    },
+    {
+     "name": "fix/weather-overlay-white-text",
+     "sha": "869b752efc67d4c94b0d32a0651d1ef499e3c142",
+     "date": "2026-11-24",
+     "ahead": 1,
+     "behind": 51
+    },
+    {
+     "name": "installer-app-logo",
+     "sha": "62c3de26da5ec63338cfb36fd3a6061afd4087b0",
+     "date": "2026-12-08",
+     "ahead": 1142,
+     "behind": 6
+    },
+    {
+     "name": "installer-automatic-intro",
+     "sha": "92f161cca5353b1ed30380ba09d485424565ff8e",
+     "date": "2026-12-08",
+     "ahead": 1147,
+     "behind": 6
+    },
+    {
+     "name": "integration/3.0-claude-r2",
+     "sha": "bae598577d4f561352dec0974d4a99f274b1ae6d",
+     "date": "2026-11-29",
+     "ahead": 517,
+     "behind": 6
+    },
+    {
+     "name": "integration/3.0.0.3200-on-2.8.0.2510",
+     "sha": "2d15e7814e7a5e6e0e20eae50d9dd7bbceae501c",
+     "date": "2026-11-24",
+     "ahead": 276,
+     "behind": 214
+    },
+    {
+     "name": "integration/ecosystem-source-evidence-20261205",
+     "sha": "613a923aba26e22f7378ac1a21ee306bee31d94b",
+     "date": "2026-12-05",
+     "ahead": 1077,
+     "behind": 6
+    },
+    {
+     "name": "integration/opsis-3600-unified-candidate",
+     "sha": "32892aa8909511c78320e044b257a59f21d37d02",
+     "date": "2026-12-03",
+     "ahead": 953,
+     "behind": 6
+    },
+    {
+     "name": "integration/opsis-unified-r102",
+     "sha": "fe1e3312b83b3cf78a1c5f167e97b59de2ce539b",
+     "date": "2026-11-29",
+     "ahead": 513,
+     "behind": 6
+    },
+    {
+     "name": "integration/opsis-unified-source-r27",
+     "sha": "cae751ab4b21d69996bbacd11bed9a3ae715b3ec",
+     "date": "2026-11-28",
+     "ahead": 446,
+     "behind": 6
+    },
+    {
+     "name": "integration/p1-crawler-opsis-widgets",
+     "sha": "182a62a05b20a39cbdcf989c34963578ec9fcc92",
+     "date": "2026-11-23",
+     "ahead": 10,
+     "behind": 51
+    },
+    {
+     "name": "integration/r28-on-3.0-mine",
+     "sha": "cbec5b952f8e7f88124e9e66d5cc9ec7af3c3da1",
+     "date": "2026-11-26",
+     "ahead": 311,
+     "behind": 220
+    },
+    {
+     "name": "main",
+     "sha": "6f318ddd236e61659e25c85bdfc408225a2bab78",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "opsis-275-wallpaper-check",
+     "sha": "fad6f90092c751b0afbd40e1f986ef06ada4cba5",
+     "date": "2026-11-19",
+     "ahead": 3,
+     "behind": 51
+    },
+    {
+     "name": "opsis-276-native-check",
+     "sha": "a5e98bb240b5f98acdb27cc1a2c9999b79e8d1ac",
+     "date": "2026-11-19",
+     "ahead": 5,
+     "behind": 51
+    },
+    {
+     "name": "opsis-277-audit-installer",
+     "sha": "5ff61aabca4264bdd19c6ca31575e070b304225c",
+     "date": "2026-11-20",
+     "ahead": 10,
+     "behind": 51
+    },
+    {
+     "name": "opsis-277-explorer-check",
+     "sha": "54f62d57f10d392160488a1c7b397bd089a47714",
+     "date": "2026-11-19",
+     "ahead": 9,
+     "behind": 51
+    },
+    {
+     "name": "opsis-277-layout-audit",
+     "sha": "b0a5e3f7ac6609d103b664645edb9a0b27872e31",
+     "date": "2026-11-20",
+     "ahead": 13,
+     "behind": 51
+    },
+    {
+     "name": "opsis-278-ui-check",
+     "sha": "67835df9539b36793dd430af0944939b349d7c31",
+     "date": "2026-11-19",
+     "ahead": 12,
+     "behind": 51
+    },
+    {
+     "name": "opsis-studio19-taskbar-audit",
+     "sha": "992ffc730e0707ce13fbe03944fc360cea5bec13",
+     "date": "2026-11-19",
+     "ahead": 2,
+     "behind": 51
+    },
+    {
+     "name": "opsis-studio21-inno-build",
+     "sha": "e476b0fbcf32188bc81ddc850a3c94b023ec006c",
+     "date": "2026-11-19",
+     "ahead": 2,
+     "behind": 51
+    },
+    {
+     "name": "opsis-studio22-gallery-check",
+     "sha": "6f02fd2df5e7f5f74b6252aab9b60c9fccbd80b7",
+     "date": "2026-11-19",
+     "ahead": 1,
+     "behind": 51
+    },
+    {
+     "name": "opsis-studio22-help-check",
+     "sha": "d8a87394b13d2dd6ef149194fd8403d08ab81fd1",
+     "date": "2026-11-19",
+     "ahead": 1,
+     "behind": 51
+    },
+    {
+     "name": "opsis-studio22-inno-build",
+     "sha": "e3783e691130c3d6016e5475d8071848eb6c5712",
+     "date": "2026-11-19",
+     "ahead": 1,
+     "behind": 51
+    },
+    {
+     "name": "opsis-studio22-islands-inno",
+     "sha": "6b114094626093b6bb4417b673bcbc2eb2b073cb",
+     "date": "2026-11-19",
+     "ahead": 1,
+     "behind": 51
+    },
+    {
+     "name": "opsis-studio23-weather-check",
+     "sha": "d0c415cf0a233acbb107651926b625f69cc8787d",
+     "date": "2026-11-19",
+     "ahead": 2,
+     "behind": 51
+    },
+    {
+     "name": "patch/3.0.0.3200-appearance",
+     "sha": "0173a75a766c055fed13fef684d4f1653f2450af",
+     "date": "2026-11-25",
+     "ahead": 296,
+     "behind": 220
+    },
+    {
+     "name": "qa/3645-plugin-compatibility",
+     "sha": "d5d571e26d507a5ec9a51f8443064d09ff4e2c6c",
+     "date": "2026-12-10",
+     "ahead": 1177,
+     "behind": 6
+    },
+    {
+     "name": "qa/intro-r5-spectrum-ending-only",
+     "sha": "3ce5eca1161926f49f3433e7ee7375b2b0d5af3f",
+     "date": "2026-12-10",
+     "ahead": 1141,
+     "behind": 6
+    },
+    {
+     "name": "qa/u136-final-amd-vm-endurance",
+     "sha": "8ba6415111082265a245581e8acc04429f73e16d",
+     "date": "2026-12-05",
+     "ahead": 1067,
+     "behind": 6
+    },
+    {
+     "name": "qa/u85-physical-priority",
+     "sha": "79c16c37191aa8aee0e37c3cb1dbba2bb260053d",
+     "date": "2026-12-04",
+     "ahead": 1013,
+     "behind": 6
+    },
+    {
+     "name": "qa/u90-intel-physical-evidence",
+     "sha": "a61d36d32a230c4796d43b82b170c61c5096b7e4",
+     "date": "2026-12-04",
+     "ahead": 1014,
+     "behind": 6
+    },
+    {
+     "name": "qa/u91-wallpaper-addon-inventory",
+     "sha": "bc12af448c1e187dae786c6ce087c5499026aef8",
+     "date": "2026-12-05",
+     "ahead": 1088,
+     "behind": 6
+    },
+    {
+     "name": "rc3.0-base",
+     "sha": "2a2b1317f6405eeda9aca721c52671d1e944d138",
+     "date": "2026-11-24",
+     "ahead": 284,
+     "behind": 220
+    },
+    {
+     "name": "recovery/wallpapers-addon-1.3.0",
+     "sha": "194be61215aa558602e3a8db88c56e8031652400",
+     "date": "2026-12-02",
+     "ahead": 633,
+     "behind": 6
+    },
+    {
+     "name": "release/2.8.0.2510",
+     "sha": "287ae18312616acad70304c1fea6d29ebc6bd3f1",
+     "date": "2026-11-25",
+     "ahead": 0,
+     "behind": 200
+    },
+    {
+     "name": "release/3.0.0.3200-rc2",
+     "sha": "0e6264ca7c55f8313381c626f3c5407137f0710a",
+     "date": "2026-11-28",
+     "ahead": 495,
+     "behind": 6
+    },
+    {
+     "name": "release/3.0.0.3200-rc2-r1",
+     "sha": "c958144601fd7caaf57ffab93061853f532ec01f",
+     "date": "2026-11-28",
+     "ahead": 502,
+     "behind": 6
+    },
+    {
+     "name": "release/3.0.0.3200-rc2-r2",
+     "sha": "bfa58869cfd501d1f224fca361361984eee08c9f",
+     "date": "2026-11-28",
+     "ahead": 506,
+     "behind": 6
+    },
+    {
+     "name": "review/wallpapers-100-addon-r19-handoff-20261124",
+     "sha": "3b59a2dd7baa49aa7e5ad3a9a9f70ea1a194445e",
+     "date": "2026-11-24",
+     "ahead": 3,
+     "behind": 51
+    },
+    {
+     "name": "roadmap/r41-5-spectrum-brand",
+     "sha": "0de91d90e251774734d25aa26310ea550fdc7c17",
+     "date": "2026-12-23",
+     "ahead": 2660,
+     "behind": 0
+    },
+    {
+     "name": "rollback/pre-2.6.0",
+     "sha": "f23aabf6ba27a8cb87fd2d0511609df1639748b7",
+     "date": "2026-11-10",
+     "ahead": 0,
+     "behind": 64
+    },
+    {
+     "name": "staged/r5-pass33-recovery-resize",
+     "sha": "2c6e3ff7de169bf76a850b394de56103d09bad0c",
+     "date": "2026-12-23",
+     "ahead": 2609,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass36-recovery-footer",
+     "sha": "088565ef1f8e310ac77655e958144219ac6ee9f6",
+     "date": "2026-12-23",
+     "ahead": 2612,
+     "behind": 0
+    },
+    {
+     "name": "test/3.0-r13-consolidated-build",
+     "sha": "334bb0f46c86f2bceb70481ffd8d6d11dd54289b",
+     "date": "2026-11-27",
+     "ahead": 280,
+     "behind": 220
+    },
+    {
+     "name": "test/3.0.0.3200-rc-vm-audit",
+     "sha": "ec979ce91131ec84501046878d27d685a75dde4b",
+     "date": "2026-11-24",
+     "ahead": 253,
+     "behind": 220
+    },
+    {
+     "name": "test/3.0.0.3200-rc3-full-certification",
+     "sha": "0da0681f7721637ea624cdf8b4025ab02052ca5e",
+     "date": "2026-11-30",
+     "ahead": 519,
+     "behind": 6
+    },
+    {
+     "name": "test/3.0.0.3600-ecosystem",
+     "sha": "dbc992393e5576dce61ee30cbca66ee94dfda68b",
+     "date": "2026-11-30",
+     "ahead": 521,
+     "behind": 6
+    },
+    {
+     "name": "test/3.0.0.3600-ecosystem-r2",
+     "sha": "f8b8bc2e74ae5259574a6ecef57dd43b9c125f12",
+     "date": "2026-11-30",
+     "ahead": 524,
+     "behind": 6
+    },
+    {
+     "name": "test/3600-container-recovery-gate",
+     "sha": "2317e06e27ae80f2cf6365a9fee65d4ffb37ee64",
+     "date": "2026-12-01",
+     "ahead": 766,
+     "behind": 6
+    },
+    {
+     "name": "test/3600-crawler-pass32-dev-compat",
+     "sha": "030f075702d156fc7d99c9467ef141bc2bb994fa",
+     "date": "2026-12-02",
+     "ahead": 656,
+     "behind": 6
+    },
+    {
+     "name": "test/3600-sdk2-worker-vm",
+     "sha": "08c25d40dfc57097815b760c43bf5f9ac4d72ddf",
+     "date": "2026-11-30",
+     "ahead": 668,
+     "behind": 6
+    },
+    {
+     "name": "test/appearance-audit",
+     "sha": "5e0a0cbd85fdd9535692baf0175e2e7f35b65919",
+     "date": "2026-12-14",
+     "ahead": 1299,
+     "behind": 6
+    },
+    {
+     "name": "test/crawler-pass56-current-host",
+     "sha": "8cfb2163ae5fa7d15d197d78b6c93972fc16abf0",
+     "date": "2026-12-03",
+     "ahead": 651,
+     "behind": 6
+    },
+    {
+     "name": "test/crawler-pass57-combined-host",
+     "sha": "5aa87c221627b32023c732b4adeeacda20fde059",
+     "date": "2026-12-03",
+     "ahead": 652,
+     "behind": 6
+    },
+    {
+     "name": "test/crawler-pass58-network-host",
+     "sha": "961720bcbd671d611f1023075d404abee517aeb1",
+     "date": "2026-12-03",
+     "ahead": 653,
+     "behind": 6
+    },
+    {
+     "name": "test/crawler-pass58-ui061-diagnostic",
+     "sha": "5b3199bf2667dffe76a1b333699f7b4389517003",
+     "date": "2026-12-03",
+     "ahead": 653,
+     "behind": 6
+    },
+    {
+     "name": "test/crawler-pass59-host",
+     "sha": "a87fba342d1afbeddf8136fb48702eeb15297b2d",
+     "date": "2026-12-03",
+     "ahead": 654,
+     "behind": 6
+    },
+    {
+     "name": "test/loaded-opsis-ui-evidence",
+     "sha": "7442a545f13f219c19ba58da0b0f02859d894b48",
+     "date": "2026-12-04",
+     "ahead": 654,
+     "behind": 6
+    }
+   ],
+   "openPullRequests": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    26,
+    27,
+    28,
+    29,
+    30,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    63,
+    64,
+    65,
+    73,
+    74,
+    75,
+    77,
+    79,
+    81
+   ]
+  },
+  "GearWin": {
+   "defaultBranch": "master",
+   "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+   "branches": [
+    {
+     "name": "acceptance/gearwin-7.3.0",
+     "sha": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 908
+    },
+    {
+     "name": "audit/7.1.0-endurance-retry-20261202",
+     "sha": "1d372c8ce9e87ce962c41337ad92d97b226d9cda",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1309
+    },
+    {
+     "name": "audit/7.1.0-inapp-retry-20261202",
+     "sha": "c4ffde332d0970c441a9627d190e26ef56bced67",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1307
+    },
+    {
+     "name": "audit/7.1.0-password-display-20261202",
+     "sha": "36d9913b602ae92d13f5f02fe5863c8723537d5f",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1299
+    },
+    {
+     "name": "audit/7.1.0-stability-20261202",
+     "sha": "dfad469c445c402a9d94022f2d7412369757382d",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1311
+    },
+    {
+     "name": "audit/7.1.0-ui-routing-20261202",
+     "sha": "3dab9680a702eb3945e57a2d314157bf8d799c0f",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1309
+    },
+    {
+     "name": "chatgpt/r41-current-source-closure",
+     "sha": "3757393643ae6b3424a190c883fd698a58876a82",
+     "date": "2026-12-23",
+     "ahead": 139,
+     "behind": 0
+    },
+    {
+     "name": "claude/7.1.0.2-release",
+     "sha": "7cf0813a55d08725d3c3c95e9a67f8dbbaf1ff9b",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 998
+    },
+    {
+     "name": "claude/7.1.0.4-release",
+     "sha": "cd3b2ca6352e31b4bf292253d576bec022f38f63",
+     "date": "2026-12-20",
+     "ahead": 4,
+     "behind": 997
+    },
+    {
+     "name": "claude/full-audit",
+     "sha": "5f29c176d7e087ed6869c37eb594a86c61814309",
+     "date": "2026-10-21",
+     "ahead": 0,
+     "behind": 1977
+    },
+    {
+     "name": "claude/gearwin-7.5-r5fix",
+     "sha": "3757393643ae6b3424a190c883fd698a58876a82",
+     "date": "2026-12-23",
+     "ahead": 139,
+     "behind": 0
+    },
+    {
+     "name": "claude/gearwin-7.5-sync01",
+     "sha": "dabbd1b82116b2f7e9c76dda644deb2414b11082",
+     "date": "2026-12-19",
+     "ahead": 1,
+     "behind": 260
+    },
+    {
+     "name": "claude/probe-weekly-7103",
+     "sha": "f070c69d3b20689b3245e485e5ed0cd81121866d",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 998
+    },
+    {
+     "name": "claude/security-hardening",
+     "sha": "c0878f5ee5eb8617efb46d61b137bef3d778a322",
+     "date": "2026-11-15",
+     "ahead": 0,
+     "behind": 1931
+    },
+    {
+     "name": "codex/installer-integrity-qa",
+     "sha": "6e2a10f8b09822a5b692ebd13ceadc775c0bed69",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 1146
+    },
+    {
+     "name": "dev/gearwin-7.3.0",
+     "sha": "7751deb08bc5a55a8a99f415ea9203d5fddccd82",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 908
+    },
+    {
+     "name": "dev/giga-audit-baseline-20261202",
+     "sha": "f4b3396688618681667cdb4c8d9356b56ff40027",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1316
+    },
+    {
+     "name": "dev/giga-audit-native-20261202",
+     "sha": "dfad469c445c402a9d94022f2d7412369757382d",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1311
+    },
+    {
+     "name": "dev/giga-audit-reconcile-20261202",
+     "sha": "ff1a0899569baa4fac592cb44a351db0126748b5",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1306
+    },
+    {
+     "name": "dev/giga-core-discovery-20261201",
+     "sha": "71d96130c86996cb5bce4be14732db90215e4d5d",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 1339
+    },
+    {
+     "name": "dev/giga-driver-lifecycle-20261202",
+     "sha": "890a0d9b7d2c9eb23c3532da67c191d91c601133",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1318
+    },
+    {
+     "name": "dev/giga-endurance-retry-20261202",
+     "sha": "2c571a025f7b374c45f2ae6e70a75a8138e82eeb",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1310
+    },
+    {
+     "name": "dev/giga-git-readback-20261201",
+     "sha": "dddc2c2319ed23ac5057f40140027873c272d21b",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 1344
+    },
+    {
+     "name": "dev/giga-inapp-binding-fix-20261202",
+     "sha": "c4ffde332d0970c441a9627d190e26ef56bced67",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1307
+    },
+    {
+     "name": "dev/giga-inapp-fixture-20261202",
+     "sha": "b6f439a9535bd6aa69ef890e1f30e04aba4d585c",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1309
+    },
+    {
+     "name": "dev/giga-native-cleanup-20261201",
+     "sha": "0f80c3938eebd080ab5b0400ebf3432dd37374d1",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 1332
+    },
+    {
+     "name": "dev/giga-password-display-20261202",
+     "sha": "36d9913b602ae92d13f5f02fe5863c8723537d5f",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1299
+    },
+    {
+     "name": "dev/giga-registry-backup-20261201",
+     "sha": "1948c40865fb69dc407f2517bb9305264bc0d9e7",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 1336
+    },
+    {
+     "name": "dev/giga-registry-restore-ui-20261201",
+     "sha": "5dd9b00270e1c24b5a316c6393487460fd00c487",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 1328
+    },
+    {
+     "name": "dev/giga-scheduled-maintenance-20261201",
+     "sha": "6968466e3af9f48a58fb8d34c1a024c9389e683a",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 1322
+    },
+    {
+     "name": "dev/giga-ui-routing-20261202",
+     "sha": "3dab9680a702eb3945e57a2d314157bf8d799c0f",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 1309
+    },
+    {
+     "name": "docs/gearwin-7.3-acceptance-evidence",
+     "sha": "11956c81d04811f4268f0fe45fca44c2ef42385e",
+     "date": "2026-12-14",
+     "ahead": 0,
+     "behind": 852
+    },
+    {
+     "name": "feat/migration-package-plan",
+     "sha": "be723003c6b87c5b7067151d71c656a8392a5775",
+     "date": "2026-11-20",
+     "ahead": 0,
+     "behind": 1925
+    },
+    {
+     "name": "feature/gearwin-7.3-board-scan-aura",
+     "sha": "efee075febebd2b708ea8e5e7dc4ed2e9a968618",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 894
+    },
+    {
+     "name": "feature/gearwin-7.3-home-tile-artwork",
+     "sha": "ad166fe4fa2cbe1814fbcbf50d19d8694b0f74f8",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 861
+    },
+    {
+     "name": "feature/gearwin-7.3-recovery-safety",
+     "sha": "9400e44821201439f45a720f00c40e527b45a350",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 846
+    },
+    {
+     "name": "feature/gearwin-7.3-release-engineering",
+     "sha": "c36b1347622beefb1b79e8df38675e7dc0bf2979",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 853
+    },
+    {
+     "name": "feature/gearwin-7.3-roadmap-closure",
+     "sha": "d294ed9a760fae1afc9dd0e85b4deaae59b6962f",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 830
+    },
+    {
+     "name": "feature/gearwin-7.3-universal-update",
+     "sha": "cef557503601ed7ff93b34fc6454b24c219879eb",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 858
+    },
+    {
+     "name": "feature/gearwin-7.3-ux-quick-wins",
+     "sha": "8c31d630a93a2858ba0942a8a8f49ed0433102ea",
+     "date": "2026-12-17",
+     "ahead": 0,
+     "behind": 264
+    },
+    {
+     "name": "feature/r5-healthcheck-presentation",
+     "sha": "9ede51336a6cd5e85ebe5a71d022f0125d79d270",
+     "date": "2026-12-21",
+     "ahead": 39,
+     "behind": 0
+    },
+    {
+     "name": "fix/gearwin-7.3-responsiveness",
+     "sha": "fb091dcfe25b1b276073cd6bcb954c0a59b38245",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 843
+    },
+    {
+     "name": "fix/gearwin-7102-maintenance-stability",
+     "sha": "631c0c480800f5645e1c3f805de06cfb7569e099",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1134
+    },
+    {
+     "name": "fix/gearwin-7102-recovery-stability",
+     "sha": "6d4212fafdc3ae7566c25091bd13e2313158a2c6",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1134
+    },
+    {
+     "name": "fix/gearwin-7102-stability-20261209",
+     "sha": "1ba7306181726da6be1f96dbd8d755d725988292",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1132
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "cb5d9b3763eccc61b27cb13e8926d36745943ebd",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1138
+    },
+    {
+     "name": "fix/media-suite-icon",
+     "sha": "4e04975b483049553464a312f942ae9a78e1a203",
+     "date": "2026-12-19",
+     "ahead": 1,
+     "behind": 2
+    },
+    {
+     "name": "fix/opsis-3600-gearwin-rc2-version-test",
+     "sha": "5e2af8942905da88473b214fd2295c3a6de8889c",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 1534
+    },
+    {
+     "name": "fix/opsis-3600-gearwin-ultra-compile",
+     "sha": "c1f84ad9978be233da2a6e3a3229fadc88a63c76",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 1414
+    },
+    {
+     "name": "fix/r3-wpf061-exact-candidate",
+     "sha": "e6b9c3b9283a0dd3da6078336b8dff4cc40a0e00",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 897
+    },
+    {
+     "name": "fix/r5-installer-current-logo",
+     "sha": "2ef24ef444c76895c909b761b85c37659a6acf86",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 1009
+    },
+    {
+     "name": "fix/tray-popup-reentrant-close-20261209",
+     "sha": "85e6f7804967b0efe823c281c6f505541ad45aeb",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1139
+    },
+    {
+     "name": "installer-app-logo",
+     "sha": "e090ef379d47872b86d00936827d9e759191c51d",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 1142
+    },
+    {
+     "name": "installer-dark-mode",
+     "sha": "c8dea013a14b0889f6fe04ae92f0382fd63b9fa5",
+     "date": "2026-11-26",
+     "ahead": 0,
+     "behind": 1916
+    },
+    {
+     "name": "integration/gearwin-7.1.0.2-stability",
+     "sha": "ebb4d233bddd67922d4ad9b5f88a913f9a5781d5",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1010
+    },
+    {
+     "name": "integration/gearwin-7.3-functional-smartupdate",
+     "sha": "cc33aaf9cb8eedd3410eafd2020ead44f18c2787",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 841
+    },
+    {
+     "name": "integration/gearwin-7.3-visual-performance",
+     "sha": "4fa1673c478f3e81a7c6fcfd5f2941a1555efeac",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 868
+    },
+    {
+     "name": "integration/opsis-ui6-wpf-tokens",
+     "sha": "348f1e68882468a762dbc19b130b35f09876ece8",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 1926
+    },
+    {
+     "name": "integration/opsis-wpf061-net11",
+     "sha": "de3ad64c099738bd3a7656f219c59d7b7da2632c",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 1153
+    },
+    {
+     "name": "master",
+     "sha": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+     "date": "2026-12-19",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "opsis-detect-exe-only",
+     "sha": "bd63f7195a92b9363349fa957c233925925b5f6c",
+     "date": "2026-11-25",
+     "ahead": 0,
+     "behind": 1916
+    },
+    {
+     "name": "opsis-intro",
+     "sha": "04db7a2990999d45ec6bae92fe2d9bb771f8aa53",
+     "date": "2026-12-14",
+     "ahead": 0,
+     "behind": 993
+    },
+    {
+     "name": "qa/7102-intro-fc443017",
+     "sha": "6d2b47296caed150fc6c55b39aabc114c6f8d6cb",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1003
+    },
+    {
+     "name": "release/7.0.0-net11",
+     "sha": "57e48151b467d0c8b1f5e031299ee7c4ca5c77e2",
+     "date": "2026-11-25",
+     "ahead": 0,
+     "behind": 1919
+    },
+    {
+     "name": "release/7.0.0-validation",
+     "sha": "80ca071092c2613a489b5160cd709d36b9d444b0",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 1917
+    },
+    {
+     "name": "release/7.1.0-certification",
+     "sha": "b1cf7f52c629475f9e3cf76aca64fda2a5978421",
+     "date": "2026-12-06",
+     "ahead": 0,
+     "behind": 1144
+    },
+    {
+     "name": "release/7.1.0-final",
+     "sha": "392567db685d84002f87f7bdb947ba92056a3e87",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1139
+    },
+    {
+     "name": "release/7.1.0-rc1",
+     "sha": "41cff0db87606c2b8249517f6300caf07e0c6099",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 1536
+    },
+    {
+     "name": "release/7.1.0-rc2",
+     "sha": "9b104ee8934afcb50951f76501771d4ae375ffcf",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 1535
+    },
+    {
+     "name": "release/7.1.0-ultra",
+     "sha": "e3588ac4e52cc2c9ad924cd55a3cec8bfeea8116",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 1415
+    },
+    {
+     "name": "release/7.1.0.2-certification",
+     "sha": "fc443017c79f1c38b182b328491dfd990555a908",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 1006
+    }
+   ],
+   "openPullRequests": [
+    6,
+    8,
+    9,
+    19,
+    27
+   ]
+  },
+  "OpsisMediaSuite": {
+   "defaultBranch": "master",
+   "head": "4fc2eb3b07e2e25517fbc71f546cc69272951ec0",
+   "branches": [
+    {
+     "name": "build/opsis-2.4.2-review-installer",
+     "sha": "56e2087410aa332a2867f088141056c613be484d",
+     "date": "2026-11-20",
+     "ahead": 26,
+     "behind": 594
+    },
+    {
+     "name": "chatgpt/r4-collage-visual-closure",
+     "sha": "2174b464dd163a96c4359bd4129d7ae75b7f50a3",
+     "date": "2026-12-17",
+     "ahead": 0,
+     "behind": 93
+    },
+    {
+     "name": "chatgpt/r4-visual-closure",
+     "sha": "c15a21ac0b88141b05856e0a083ba1228ab8887b",
+     "date": "2026-12-19",
+     "ahead": 0,
+     "behind": 27
+    },
+    {
+     "name": "chatgpt/r41-media-source-closure",
+     "sha": "c2e69075e6b0351afb4a3ed3365f84a052e388da",
+     "date": "2026-12-23",
+     "ahead": 120,
+     "behind": 0
+    },
+    {
+     "name": "claude/full-audit",
+     "sha": "b07095267ab7ffa2558d3a2667e2349fa28d02d5",
+     "date": "2026-10-01",
+     "ahead": 0,
+     "behind": 616
+    },
+    {
+     "name": "claude/hardening",
+     "sha": "72320d1a9ac26a6eba304a4ed57c54a3618585b5",
+     "date": "2026-11-16",
+     "ahead": 0,
+     "behind": 597
+    },
+    {
+     "name": "claude/r5-media-audit",
+     "sha": "79e2482de22091c64170c09640eaedab6dbd92ec",
+     "date": "2026-12-23",
+     "ahead": 119,
+     "behind": 0
+    },
+    {
+     "name": "codex/3750-smtc-owner",
+     "sha": "1cf7bc35216b8be5fcdc07eaa2217e47a5965b25",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 192
+    },
+    {
+     "name": "codex/flyout-test-download",
+     "sha": "9bdc7c60183e6ca3b8a536f07e99a96ebe15612b",
+     "date": "2026-11-19",
+     "ahead": 23,
+     "behind": 598
+    },
+    {
+     "name": "codex/media-installer-qa",
+     "sha": "22f9fb00006c96a13e1f69df8d90e6b180c61a1d",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 564
+    },
+    {
+     "name": "codex/opsis-media-flyout",
+     "sha": "9fbf5284640c5f2da15c34c11c3fac86c63f58d5",
+     "date": "2026-11-19",
+     "ahead": 23,
+     "behind": 594
+    },
+    {
+     "name": "feat/collage-advanced",
+     "sha": "c29259e2fdd0bce3400b7a7033fe813ea99cf17c",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 225
+    },
+    {
+     "name": "feat/collage-advanced-a2",
+     "sha": "ff662f4ac07ad516b0235bfa73aa6fbc49d65eff",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 222
+    },
+    {
+     "name": "feat/collage-studio-1",
+     "sha": "7ce9fec19bf650e1e12a5c1bf2aacf81cc97e829",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 235
+    },
+    {
+     "name": "feat/collage-studio-3",
+     "sha": "38c85d4e5c698c69e772bf003b3d64bcc3256a63",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 233
+    },
+    {
+     "name": "feat/collage-studio-4",
+     "sha": "ec39a0b9e8bdfbd861f733eeebc8436ab484b08d",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 230
+    },
+    {
+     "name": "feat/collage-studio-5",
+     "sha": "e0a3716ab2431cffd52373026452f5348c431f7f",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 228
+    },
+    {
+     "name": "feat/free-curve-ui",
+     "sha": "cd2d31c5df8094222cad2331a3fb051d7e76afde",
+     "date": "2026-12-06",
+     "ahead": 0,
+     "behind": 210
+    },
+    {
+     "name": "feat/p0-electron45-candidate",
+     "sha": "a5158a6ef75507a74ffb0983fcc2e742eda4ea2c",
+     "date": "2026-11-26",
+     "ahead": 0,
+     "behind": 574
+    },
+    {
+     "name": "feat/pending-batch",
+     "sha": "51ef97f805da4567eb1a06d0902c0681e322fc5a",
+     "date": "2026-12-04",
+     "ahead": 0,
+     "behind": 237
+    },
+    {
+     "name": "feat/photo-tools-fxsound-coexistence",
+     "sha": "360ac64c3032d68934526da4e6c12f39e92459ae",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 295
+    },
+    {
+     "name": "feat/playlist-i18n-on-r16",
+     "sha": "9309a690c4fc68b3f6408e6a2b037f14956409c1",
+     "date": "2026-12-03",
+     "ahead": 0,
+     "behind": 247
+    },
+    {
+     "name": "feat/r14-p1-unified-playback",
+     "sha": "35d09ffe5f9253a5021183d3af782a195c6673e9",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 275
+    },
+    {
+     "name": "feat/r15-8-photo-document-safety",
+     "sha": "b131b535fc8db49f41231be6bd8188b7be17d939",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 282
+    },
+    {
+     "name": "feat/r16-10-gallery-organization",
+     "sha": "ffcf7d6d40edfb8ea8cdfc3a68ac0ff5f76381b2",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 271
+    },
+    {
+     "name": "feat/r16-11-gallery-keyboard-recipe-restart",
+     "sha": "390ce08c432989a5afd8601f8ade48052b61df12",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 270
+    },
+    {
+     "name": "feat/r16-12-photo-batch",
+     "sha": "6a6c4fa410bc8d12e71d5d46f236a78f254a00f2",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 269
+    },
+    {
+     "name": "feat/r16-13-thumbnail-batch-lifecycle",
+     "sha": "1adb88c45c1644301d1da9277baf7a458c99b4bd",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 268
+    },
+    {
+     "name": "feat/r16-14-gallery-batch-report",
+     "sha": "166e22bf3e2af4e9d3cc46a8f969f9031bb2bbdd",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 267
+    },
+    {
+     "name": "feat/r16-15-photo-formats-budget",
+     "sha": "14f57c6c3c476a3b64f437ad852e9b65c2c1cc92",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 266
+    },
+    {
+     "name": "feat/r16-16-photo-cache-navigation",
+     "sha": "c477f91ebb41baddb2dcb66d489f53794aade89a",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 265
+    },
+    {
+     "name": "feat/r16-17-gallery-ratings",
+     "sha": "b7eb08396d0a4d25d40f27c666a8204c468c5628",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 264
+    },
+    {
+     "name": "feat/r16-18-photo-compare-final-progress",
+     "sha": "315b66d2af7289c8e827d6bf34ce59087caedc09",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 263
+    },
+    {
+     "name": "feat/r16-19-persistent-photo-ratings",
+     "sha": "ffea2ed2af26c1aeb8054f005e260394e27185c4",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 262
+    },
+    {
+     "name": "feat/r16-2-dependency-security",
+     "sha": "bcecb884bbe0d45b508bbc9e428447284bf153e7",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 274
+    },
+    {
+     "name": "feat/r16-20-upstream-perspective",
+     "sha": "6b8d77973111740a7d2d01123f416fd9bf879959",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 261
+    },
+    {
+     "name": "feat/r16-21-red-eye-reuse",
+     "sha": "e4d2322c700e0d89c6ae269aaf632ab2d090968b",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 260
+    },
+    {
+     "name": "feat/r16-22-guarded-slideshow",
+     "sha": "480f7198aa9834d4ff6f522fe12be6dcee926e11",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 259
+    },
+    {
+     "name": "feat/r16-23-text-watermark",
+     "sha": "bd51de8953a192c1ffb3e824a4b806e3dde1401c",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 258
+    },
+    {
+     "name": "feat/r16-24-spot-retouch",
+     "sha": "6a6b429d3f6c1fc518fafb2c351899546c583564",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 257
+    },
+    {
+     "name": "feat/r16-25-radial-masks",
+     "sha": "2e49e589adeb2a61c4318afd50e185d7316e4484",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 256
+    },
+    {
+     "name": "feat/r16-26-numbered-copies",
+     "sha": "ee1f1fba78d9139aeffa0879a3007a318a90f197",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 255
+    },
+    {
+     "name": "feat/r16-27-photo-pdf",
+     "sha": "5af50a992ea9958f36425fed18996e4cecece4bd",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 254
+    },
+    {
+     "name": "feat/r16-28-pdf-gate-repair",
+     "sha": "4d11814946e94be2772f83d91c65708b9f8651b3",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 253
+    },
+    {
+     "name": "feat/r16-29-pdf-layout-presets",
+     "sha": "8fb6ddbe689d3de9254ba3032b0d11f63aa33153",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 252
+    },
+    {
+     "name": "feat/r16-30-tiff-import",
+     "sha": "6360a1bf85ebb66ad27036fc689a1a87947580e1",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 250
+    },
+    {
+     "name": "feat/r16-31-tiff-gallery-batch",
+     "sha": "dd4b46c43acbaed0e6f4c01c137bbd4a3277f7f1",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 249
+    },
+    {
+     "name": "feat/r16-9-security-refresh",
+     "sha": "dc1332ce45af4e28a20ffae9cd6772ff87f5daf8",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 272
+    },
+    {
+     "name": "feat/resume-and-i18n",
+     "sha": "69e7fccd13f00b1886251172f4cb2112f9150551",
+     "date": "2026-12-04",
+     "ahead": 0,
+     "behind": 239
+    },
+    {
+     "name": "feat/rolling08-playback-workflows",
+     "sha": "7f9938de53f5cacc766dfa4f8cad20900810030e",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 159
+    },
+    {
+     "name": "feat/taskbar-coexistence",
+     "sha": "5d502b84fa72c6f5000d8340bee112742738cd06",
+     "date": "2026-12-06",
+     "ahead": 0,
+     "behind": 210
+    },
+    {
+     "name": "feat/tray-menu-minimize",
+     "sha": "d1d53fb47bb2e002fb8a981d333a3b95f1ac862b",
+     "date": "2026-12-20",
+     "ahead": 0,
+     "behind": 10
+    },
+    {
+     "name": "feat/ui-labels-i18n",
+     "sha": "5324fc422729fa6130f5bcacd92f205eaf3e9286",
+     "date": "2026-12-03",
+     "ahead": 0,
+     "behind": 246
+    },
+    {
+     "name": "feat/videoplayer-i18n",
+     "sha": "d696a70a00d3af19310ec832794c65cdc356a7e0",
+     "date": "2026-12-04",
+     "ahead": 0,
+     "behind": 238
+    },
+    {
+     "name": "fix/a3-minimatch-security",
+     "sha": "92c935e988a578bbaaffdb154d67305ee7a68c6b",
+     "date": "2026-12-06",
+     "ahead": 0,
+     "behind": 213
+    },
+    {
+     "name": "fix/collage-dependency-resolution-dec05",
+     "sha": "769ab84bfb7a23dc35f8e30e1e308a9a3f19c25f",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 232
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "dbfbe9103eb898405f7c31a20d685edd6b1ae22d",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 188
+    },
+    {
+     "name": "fix/opsis-3600-bridge-detection",
+     "sha": "523f45c88638a0cd23a8ac260cde460b32de2360",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 341
+    },
+    {
+     "name": "fix/r5-installer-current-logo",
+     "sha": "716649c833d109741273b732145e925d4225dc18",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 186
+    },
+    {
+     "name": "fix/rolling07-creative-locale-gate",
+     "sha": "b02dc907d54ec61bb172a7275854ef98995101c5",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 163
+    },
+    {
+     "name": "fix/seek-bar-width",
+     "sha": "ab9be62e06ac8361e6f5a5ccd2759ac1de83a57b",
+     "date": "2026-12-04",
+     "ahead": 0,
+     "behind": 242
+    },
+    {
+     "name": "fix/ui-audit",
+     "sha": "d68def33ac1bb696176f2f999367ef5f6b340bac",
+     "date": "2026-12-06",
+     "ahead": 0,
+     "behind": 210
+    },
+    {
+     "name": "fix/update-size-limit",
+     "sha": "1f9cd67d9303c3e7953a88ae19b95896e23ce143",
+     "date": "2026-12-20",
+     "ahead": 0,
+     "behind": 2
+    },
+    {
+     "name": "installer-app-logo-v2",
+     "sha": "bb97d69dfbf9b8062a5862ccfe529a6383838595",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 566
+    },
+    {
+     "name": "integration/collage-advanced-a3",
+     "sha": "0ccefcd6811504efebdb62c6c95c60ed5da246ae",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 136
+    },
+    {
+     "name": "integration/opsis-3600-media-r12-bridge",
+     "sha": "dbc2abb84833228e3c15baa0b3513342a8f4f262",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 338
+    },
+    {
+     "name": "integration/opsis-ui6-design-tokens",
+     "sha": "679a8f776082b0bef5be67501d445cfa031512f7",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 591
+    },
+    {
+     "name": "maintenance/media-suite-storage",
+     "sha": "1003d26ddf62170df64979ca9ddc6c691c777200",
+     "date": "2026-11-29",
+     "ahead": 0,
+     "behind": 380
+    },
+    {
+     "name": "master",
+     "sha": "4fc2eb3b07e2e25517fbc71f546cc69272951ec0",
+     "date": "2026-12-20",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "release/3.0.0-frozen",
+     "sha": "867c5fb24fdffb3d5612036f779c0e614971d1ae",
+     "date": "2026-12-14",
+     "ahead": 0,
+     "behind": 152
+    },
+    {
+     "name": "release/3.0.0-rc.1",
+     "sha": "51b9da101ef55d95d3f2085e50c1b5eb900a7a15",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 400
+    },
+    {
+     "name": "release/3.0.0-rc.1-original",
+     "sha": "7d5e1c18ffc4e0b9b64279b8e73c4fc8a59c21de",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 402
+    },
+    {
+     "name": "release/3.1.0",
+     "sha": "f66d61b861827c12d0dbff835a6d71cdb91b7cbb",
+     "date": "2026-12-20",
+     "ahead": 0,
+     "behind": 8
+    },
+    {
+     "name": "test/r16-9-merge",
+     "sha": "cbd42456878bded1a8c5792673532ca331a40830",
+     "date": "2026-12-06",
+     "ahead": 0,
+     "behind": 213
+    }
+   ],
+   "openPullRequests": [
+    1,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    47
+   ]
+  },
+  "OpsisNewsCrawler": {
+   "defaultBranch": "main",
+   "head": "e115096ccac9f933837fc304f257570855ae4027",
+   "branches": [
+    {
+     "name": "archive/certified-pass42",
+     "sha": "5f98bfdb6e9ae7e790fa49c7d5dab92a890265f8",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 245
+    },
+    {
+     "name": "archive/consolidated-pass47",
+     "sha": "a3333c2b3b37feeed79e20697cc3ff6c85903332",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 211
+    },
+    {
+     "name": "archive/crawler-workspace-20261129",
+     "sha": "09844b0be8eff13f126c5d545c3702b2e8c1e2fb",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 336
+    },
+    {
+     "name": "backup/031-giga2-20261130",
+     "sha": "4f9f36fc5734cad2be99608e8c56ae42aa8a658b",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 316
+    },
+    {
+     "name": "cert/031-giga1-410ebba",
+     "sha": "176a7e5a174c72ab4d56bcbd5b9c1613d79fefa1",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 319
+    },
+    {
+     "name": "ci-breaking-metrics",
+     "sha": "d0b5fce30d71f0eca262402924f93fefe9967f11",
+     "date": "2026-11-03",
+     "ahead": 0,
+     "behind": 608
+    },
+    {
+     "name": "claude/hardening",
+     "sha": "084bf089a66b3d9f6224fef063349c525d9bb90e",
+     "date": "2026-11-16",
+     "ahead": 0,
+     "behind": 582
+    },
+    {
+     "name": "claude/intro-mp4",
+     "sha": "f1b61011f47b79ea515e191df215f2ebcfc438db",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 171
+    },
+    {
+     "name": "contract/1.0.0.0-union",
+     "sha": "4ba8431868d32930449c262677e86e74304ea812",
+     "date": "2026-11-24",
+     "ahead": 0,
+     "behind": 511
+    },
+    {
+     "name": "develop/031-giga1-reliability",
+     "sha": "101558a1bf660328dc8c09620d63db4cd7d46dbc",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 320
+    },
+    {
+     "name": "docs/after-0.30.1",
+     "sha": "2f8d43fb9664f0cd6973e183e9cf9817ba1e25f7",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 339
+    },
+    {
+     "name": "docs/release-0.28.0-status",
+     "sha": "6d7455e4913df51aee7359a652e25e4114aada3e",
+     "date": "2026-11-25",
+     "ahead": 0,
+     "behind": 408
+    },
+    {
+     "name": "feat/0.29.0-news-intelligence",
+     "sha": "4bf9758bdd0520518c74baafac2d700b3c0fec6b",
+     "date": "2026-11-26",
+     "ahead": 0,
+     "behind": 398
+    },
+    {
+     "name": "feat/0.30.0-intelligence",
+     "sha": "effb9f16c280f073440a5af6df4022a786b4c53a",
+     "date": "2026-11-26",
+     "ahead": 0,
+     "behind": 394
+    },
+    {
+     "name": "feat/net11-opsis-280-ui6-compat",
+     "sha": "c51abf6e732e398b97fb69c4a5b5f9d1d227eb62",
+     "date": "2026-11-24",
+     "ahead": 0,
+     "behind": 505
+    },
+    {
+     "name": "feat/p0-opsis-28-coordinated-host-20261124",
+     "sha": "4d97e291317cec28ec9fd925efd9b0d97117eade",
+     "date": "2026-11-24",
+     "ahead": 0,
+     "behind": 460
+    },
+    {
+     "name": "feat/p1-news-widget-studio-20261124",
+     "sha": "a05ffa34736ca93275ae4247d29e0e11a9ad6ca2",
+     "date": "2026-11-24",
+     "ahead": 0,
+     "behind": 425
+    },
+    {
+     "name": "feat/p1-opsis-integration-live-video-20261123",
+     "sha": "56c32d6fe8fc1045a56ef8d7252fab599dc7a55f",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 544
+    },
+    {
+     "name": "feat/post-0301-analytics-completion",
+     "sha": "c1ec0638ec560edd87318d15cca917b035c2549a",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 293
+    },
+    {
+     "name": "feat/post-0301-archive-index",
+     "sha": "db6df9f3cb4b69dca49fb56c390fc332a6d200f3",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 328
+    },
+    {
+     "name": "feat/post-0301-auto-corporate-calendar",
+     "sha": "bf1612ec992dfb16aeb510fcbbff8ad6ff72da02",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 200
+    },
+    {
+     "name": "feat/post-0301-bls-observations",
+     "sha": "8cc08ab5249ab4ed0ac8db95d2788c5e535418c9",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 282
+    },
+    {
+     "name": "feat/post-0301-calendar-data-integrity",
+     "sha": "a20704bd3f6110be2fe7b831c4b4c001a9aefeeb",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 288
+    },
+    {
+     "name": "feat/post-0301-calendar-refresh",
+     "sha": "d628f9930b750fb25137ff1ce4aa0e75fa28587a",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 309
+    },
+    {
+     "name": "feat/post-0301-classified-calendar-import",
+     "sha": "c08ee85dae5bdc47d2c40c58db4adea3c15c31d2",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 229
+    },
+    {
+     "name": "feat/post-0301-corporate-calendar",
+     "sha": "342b6cee625c42ef4d30e085047f2fad4a931e6a",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 272
+    },
+    {
+     "name": "feat/post-0301-economic-calendar-ics",
+     "sha": "2821bc7d92be03534c473c10818466e6c2c73bd1",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 323
+    },
+    {
+     "name": "feat/post-0301-economic-calendar-online",
+     "sha": "55a82b8f701674c737e1eca19bd6d3e7a9c8cd12",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 318
+    },
+    {
+     "name": "feat/post-0301-eurostat-calendar",
+     "sha": "fa0450d424c9fff5cdcb12033dcd33136db861fd",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 313
+    },
+    {
+     "name": "feat/post-0301-eurostat-observations",
+     "sha": "e1595616bfec504c4b94ce6cbbb46aa6dad95f5c",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 277
+    },
+    {
+     "name": "feat/post-0301-indicator-charts",
+     "sha": "5f98bfdb6e9ae7e790fa49c7d5dab92a890265f8",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 245
+    },
+    {
+     "name": "feat/post-0301-personal-earnings-preview",
+     "sha": "7128eeb0c83627756dabaaf2097a873991a02eda",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 189
+    },
+    {
+     "name": "feat/r4-sync01-nonvisual",
+     "sha": "0eb99a87420dc76ce3185782cca3f7c41126d8d4",
+     "date": "2026-12-17",
+     "ahead": 0,
+     "behind": 129
+    },
+    {
+     "name": "final-0.28.0-net11",
+     "sha": "d0ea4f416e88f91bbcc58912863287448c920980",
+     "date": "2026-11-25",
+     "ahead": 0,
+     "behind": 410
+    },
+    {
+     "name": "fix/030-pass16-shutdown",
+     "sha": "655b8b55938d918c1a4ce6571e8a1048f33de637",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 351
+    },
+    {
+     "name": "fix/030-quality-opsis3-r28",
+     "sha": "b1b722108ed9db10d08c1f17914f9de7b3237fad",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 346
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "4df2574d2c62e34acb7a528d98f838f994b83c62",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 161
+    },
+    {
+     "name": "fix/installer-e2e-audit-notes",
+     "sha": "867d41a500128c81e17346472b7c04249c25e31b",
+     "date": "2026-11-25",
+     "ahead": 0,
+     "behind": 405
+    },
+    {
+     "name": "fix/media-suite-icon",
+     "sha": "eed84fd3af1fda352a14d4e9ae859367243971b3",
+     "date": "2026-12-19",
+     "ahead": 1,
+     "behind": 2
+    },
+    {
+     "name": "fix/post-0301-archive-integrity",
+     "sha": "2b3489156c46ce1046aa06e5be8ecc186bf68372",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 332
+    },
+    {
+     "name": "fix/post-0301-calendar-live-formats",
+     "sha": "f08c7ec3f923216e755cdd07f4240978f8c953bc",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 302
+    },
+    {
+     "name": "fix/post-0301-calendar-retention",
+     "sha": "8b0f19f4836c069d041b30590e4b9fb191bb874c",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 234
+    },
+    {
+     "name": "fix/post-0301-calendar-usability",
+     "sha": "e2b37cb5abd2dbbd53e2a648060fda5d88446970",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 266
+    },
+    {
+     "name": "fix/post-0301-corporate-request-budget",
+     "sha": "02e9458f5f0e3cb54fbe746e03d8651f7ff3c411",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 185
+    },
+    {
+     "name": "fix/post-0301-early-shutdown-registration",
+     "sha": "7c1b11b4ac50332e65e6f3c5e5b960d450e15685",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 196
+    },
+    {
+     "name": "fix/post-0301-family-feed-ownership",
+     "sha": "558b5ae6ca648990fe8cf25eb90480b8ff945828",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 335
+    },
+    {
+     "name": "fix/post-0301-free-provider-audit",
+     "sha": "d5761447d5d9a7a41f4e4c68801982343e7ab294",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 251
+    },
+    {
+     "name": "fix/post-0301-free-sources-only",
+     "sha": "6aee3deb548c49caf29961ecdbfa2340c38625aa",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 257
+    },
+    {
+     "name": "fix/post-0301-localized-calendar-help",
+     "sha": "a3333c2b3b37feeed79e20697cc3ff6c85903332",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 211
+    },
+    {
+     "name": "fix/post-0301-provider-refusal",
+     "sha": "fd2caee5e43fdc6c305ba630287c8e32b01dc093",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 238
+    },
+    {
+     "name": "fix/post-0301-release-staging",
+     "sha": "e19a2171cb65c1239fd1b2560fd59ab5ccc096b6",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 205
+    },
+    {
+     "name": "fix/rolling06-readlater-validation",
+     "sha": "304fffe75ed38fe97af2dc3a5d235b1fd93f93b4",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 143
+    },
+    {
+     "name": "fix/test-data-isolation",
+     "sha": "c07f99c0da78808d1a3ae3ed2cb3d2ee4d93f9d3",
+     "date": "2026-12-20",
+     "ahead": 0,
+     "behind": 1
+    },
+    {
+     "name": "improve/ticker-ux-visuals",
+     "sha": "d14e26184fc7de35dee3cab61cbe03b59a8a68b8",
+     "date": "2026-11-12",
+     "ahead": 0,
+     "behind": 583
+    },
+    {
+     "name": "installer-app-logo-v2",
+     "sha": "e1ab844ee44263b0282a52d718b397b7ce624882",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 174
+    },
+    {
+     "name": "installer-automatic-intro",
+     "sha": "f5ad0f98d1e03bd0219a87831f119cc4fb9f9de2",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 172
+    },
+    {
+     "name": "integration/post-0301-consolidated",
+     "sha": "1c25d97e76d84e488f526b1dddec9db67d2002aa",
+     "date": "2026-12-02",
+     "ahead": 0,
+     "behind": 195
+    },
+    {
+     "name": "integration/post-0301-pass57-full",
+     "sha": "cf06cfa3032745f557b33d39296bd304f0db2b9e",
+     "date": "2026-12-03",
+     "ahead": 0,
+     "behind": 194
+    },
+    {
+     "name": "integration/post-0301-pass58-network",
+     "sha": "75a427ffea14a9dc15b7a9ebb1f27ad25c176aa6",
+     "date": "2026-12-03",
+     "ahead": 0,
+     "behind": 193
+    },
+    {
+     "name": "integration/post-0301-pass59",
+     "sha": "0b41f4f38ad7a68bec5f5e69cc27a38137af9a98",
+     "date": "2026-12-03",
+     "ahead": 0,
+     "behind": 187
+    },
+    {
+     "name": "integration/post-0301-pass60",
+     "sha": "6aa0c1659e0622bf4c85e09dfdf0369470933127",
+     "date": "2026-12-03",
+     "ahead": 0,
+     "behind": 183
+    },
+    {
+     "name": "integration/post-0301-pass61",
+     "sha": "45a076ddbd4c4268f7a5a8a0b399669a3be9cb9a",
+     "date": "2026-12-14",
+     "ahead": 0,
+     "behind": 135
+    },
+    {
+     "name": "integration/r41-unified",
+     "sha": "e0769c937a883d2fa8c289c6749f4a573b75c2a8",
+     "date": "2026-12-20",
+     "ahead": 13,
+     "behind": 0
+    },
+    {
+     "name": "main",
+     "sha": "e115096ccac9f933837fc304f257570855ae4027",
+     "date": "2026-12-20",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "p0/stability-feed-contract-ui-audit-20261123",
+     "sha": "98a8280e26490cf4d116960d632d071e4eeaec22",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 556
+    },
+    {
+     "name": "r5/crawler-owner-20261223",
+     "sha": "2fe672f140db2b925cbc7311685b2615a334148b",
+     "date": "2026-12-23",
+     "ahead": 103,
+     "behind": 0
+    },
+    {
+     "name": "release/0.30.1",
+     "sha": "cc083644649e1ee7bada2bfa7c4e1800429599a4",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 341
+    },
+    {
+     "name": "release/030-claude-final-gate",
+     "sha": "a967987d8c46dc3c1c0b79d523ae419cae0ca6e2",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 343
+    },
+    {
+     "name": "release/p2-v0.28.0-20261123",
+     "sha": "3e7cdb1be9298af72420891e414ee101894b141f",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 532
+    },
+    {
+     "name": "release/p3-v0.28.0-contract1-20261123",
+     "sha": "48114b6c14fdee40d7cfeb7372122f9ebaa768d9",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 513
+    },
+    {
+     "name": "release/plugin-dll-1.0.0.0-opsis-280",
+     "sha": "ccb56d8fb55ab4df4e4f67668a06d65c0f35e757",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 570
+    },
+    {
+     "name": "release/v0.28.0-p2-opsis-ui",
+     "sha": "4e6a0d0f9d6c3d59481c48f6b6c0a91e36ccbe29",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 532
+    },
+    {
+     "name": "roadmap/r41-5-visual-motion",
+     "sha": "00c689c7d42a11e2e31eaaaa495b3c835837abc6",
+     "date": "2026-12-23",
+     "ahead": 94,
+     "behind": 0
+    },
+    {
+     "name": "roadmap/r5-pass27-weather-freshness",
+     "sha": "32914a3b41e8aa03973000df9c640b148940480e",
+     "date": "2026-12-23",
+     "ahead": 2,
+     "behind": 0
+    },
+    {
+     "name": "staged/030-pass18-breaking-demand",
+     "sha": "2f2616ce4280be150a0605799e2670ea5b3334dc",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 344
+    },
+    {
+     "name": "staged/031-giga1-final-gates",
+     "sha": "410ebba6b05703174be4d96e4f482cb2560ca5d4",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 321
+    },
+    {
+     "name": "staged/031-giga1-lifecycle",
+     "sha": "eb01241d7030f8a015cebb592aca8aa9e717ad1a",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 330
+    },
+    {
+     "name": "staged/031-giga2-next",
+     "sha": "043526bcaa0b8ecd0a3a8ff8890957e6a806891c",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 314
+    },
+    {
+     "name": "staged/031-giga2-resource",
+     "sha": "7e4026c3144b28f509af353c35e3ab69e17d3e2c",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 325
+    },
+    {
+     "name": "staged/r5-pass33-provider-repair",
+     "sha": "ba3c935e6067a4758ef777d06a7f9d52c156f2bd",
+     "date": "2026-12-23",
+     "ahead": 74,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass34-widget-placement",
+     "sha": "0f2817ae8a6e21dabe66a6ed1756abfdd7832782",
+     "date": "2026-12-23",
+     "ahead": 75,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass35-weather-truth",
+     "sha": "219659a80b5aadb58ca07e9685bddf659387b77a",
+     "date": "2026-12-23",
+     "ahead": 76,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass36-story-versions",
+     "sha": "b2b4e569b75142bf1203090cc73df83a1d3dbd25",
+     "date": "2026-12-23",
+     "ahead": 93,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass54-certification-repair",
+     "sha": "f34958a03222284d6ea9a704458f8138363c64de",
+     "date": "2026-12-23",
+     "ahead": 95,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass55-energy-identity",
+     "sha": "ced91139a60e0b8880e2a3927e3bde205b8ddd82",
+     "date": "2026-12-23",
+     "ahead": 96,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass56-certification",
+     "sha": "a146bd35ceb06c872f8bb079e541f72328a56a61",
+     "date": "2026-12-23",
+     "ahead": 97,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-pass60-dividend-window",
+     "sha": "d73b0f1c26fdf93f66dd47b0113aed56bcd592de",
+     "date": "2026-12-23",
+     "ahead": 102,
+     "behind": 0
+    },
+    {
+     "name": "staged/r5-serial-certification",
+     "sha": "983844958da6caed3a2cd7b08c05fd3a5fe4739d",
+     "date": "2026-12-23",
+     "ahead": 99,
+     "behind": 0
+    },
+    {
+     "name": "test/post-0301-calendar-acceptance",
+     "sha": "40b0f2ae599c76ca237076e6e2c2aca6bc072ee5",
+     "date": "2026-11-30",
+     "ahead": 0,
+     "behind": 306
+    },
+    {
+     "name": "test/post-0301-rc-security-gate",
+     "sha": "09f2565af1f5a0c83d8c1d3004a6f1239705d0b6",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 235
+    },
+    {
+     "name": "test/r3-installed-crawler-restart",
+     "sha": "6594403bfe59c4b488fd7d4b25ecacabb27cbbe9",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 162
+    }
+   ],
+   "openPullRequests": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    32,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    42,
+    43,
+    44,
+    47,
+    48,
+    49,
+    62,
+    64
+   ]
+  },
+  "Kombos": {
+   "defaultBranch": "master",
+   "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+   "branches": [
+    {
+     "name": "chatgpt/r41-source-closure-51",
+     "sha": "63ddef42675095b2776d33ef587ca3276a8b7d82",
+     "date": "2026-12-21",
+     "ahead": 10,
+     "behind": 0
+    },
+    {
+     "name": "claude/r4-kombos",
+     "sha": "7e901c2bc1676187e3afa48e5192c08975f75fe4",
+     "date": "2026-12-19",
+     "ahead": 1,
+     "behind": 56
+    },
+    {
+     "name": "claude/r5-kombos",
+     "sha": "773dc8d280c2edd7a852c03d30118cbbab21fcba",
+     "date": "2026-12-23",
+     "ahead": 12,
+     "behind": 0
+    },
+    {
+     "name": "claude/security-hardening",
+     "sha": "79b842381198229c1d431d33b4d3ba9be503b5ad",
+     "date": "2026-11-16",
+     "ahead": 0,
+     "behind": 112
+    },
+    {
+     "name": "claude/uninstall-autostart",
+     "sha": "5233c600d9d8d8aa0037dfa3cda0be416ad9ace0",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 83
+    },
+    {
+     "name": "codex/installer-integrity-qa",
+     "sha": "9dc4392b6a17d9aee37e41d9b833ce48fcdcfe51",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 82
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "5e3fa6a92e92d9fb394e08d451f2f64b466c19ab",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 73
+    },
+    {
+     "name": "fix/media-suite-icon",
+     "sha": "81550535983b038421cc3428076607b6b5361b30",
+     "date": "2026-12-19",
+     "ahead": 1,
+     "behind": 1
+    },
+    {
+     "name": "fix/r3-wpf061-test-host",
+     "sha": "3d7050baa0546f68e3b31c1ad50c5388dec7a1b0",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 80
+    },
+    {
+     "name": "installer-app-logo-v2",
+     "sha": "0cf5d739379854f1dc5073d3a8b258908f8dc273",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 85
+    },
+    {
+     "name": "integration/opsis-wpf061-net11",
+     "sha": "e77350c43c03ff36b64f368191ddfd4432cefe0d",
+     "date": "2026-12-14",
+     "ahead": 0,
+     "behind": 51
+    },
+    {
+     "name": "master",
+     "sha": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+     "date": "2026-12-19",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "net11",
+     "sha": "c4905d8a6133b6f34a730fdc8091637713fc9144",
+     "date": "2026-11-19",
+     "ahead": 0,
+     "behind": 106
+    },
+    {
+     "name": "opsis-detect-exe-only",
+     "sha": "5fe166db0ff017e478f9ec633513f019d25ac502",
+     "date": "2026-11-25",
+     "ahead": 0,
+     "behind": 105
+    },
+    {
+     "name": "opsis-intro",
+     "sha": "149346d2315e3b347caa2a3d6ae5a1e59f1e90ef",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 67
+    },
+    {
+     "name": "release/4.9.9",
+     "sha": "489d4433b6ebdc9025eea8638aad02cea2d8c83d",
+     "date": "2026-11-26",
+     "ahead": 0,
+     "behind": 102
+    }
+   ],
+   "openPullRequests": [
+    2,
+    10
+   ]
+  },
+  "san-shmera": {
+   "defaultBranch": "main",
+   "head": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+   "branches": [
+    {
+     "name": "assets/flag-webp-candidate",
+     "sha": "64ec429ef11956df50b595f7ce7fd5ef34e20661",
+     "date": "2026-12-01",
+     "ahead": 2,
+     "behind": 175
+    },
+    {
+     "name": "assets/webp-flags-verified",
+     "sha": "9b62376b49c574936ea89011e414ee8d35446048",
+     "date": "2026-12-01",
+     "ahead": 3,
+     "behind": 175
+    },
+    {
+     "name": "assets/webp-screenshots-giga2",
+     "sha": "7ef3dd9bd76af261b75dee855635308d4720f18d",
+     "date": "2026-12-01",
+     "ahead": 2,
+     "behind": 177
+    },
+    {
+     "name": "chatgpt/historical-reference-transfer",
+     "sha": "1e709b3a8d265af5cc3cd094140135c5a37d8dc0",
+     "date": "2026-12-21",
+     "ahead": 17,
+     "behind": 0
+    },
+    {
+     "name": "evidence/atlas-46846462659",
+     "sha": "153da195fdfc5e33acd5276656245b77e076223c",
+     "date": "2026-12-02",
+     "ahead": 1,
+     "behind": 171
+    },
+    {
+     "name": "evidence/final-rights-candidate",
+     "sha": "429f16772249f870ef0ae4043d8048fa9b20b60a",
+     "date": "2026-12-01",
+     "ahead": 1,
+     "behind": 175
+    },
+    {
+     "name": "evidence/giga2-46505903627",
+     "sha": "41d3081954811232bca71a4c7a2e01623ad7c86c",
+     "date": "2026-12-01",
+     "ahead": 1,
+     "behind": 184
+    },
+    {
+     "name": "evidence/giga2-46571820545",
+     "sha": "f7d1af7b6a30fbaf100f57c56365fb1f715fac96",
+     "date": "2026-12-01",
+     "ahead": 1,
+     "behind": 181
+    },
+    {
+     "name": "evidence/giga2-46574317994",
+     "sha": "a786adbae2dccfd007039ab7d87533bcab2adafc",
+     "date": "2026-12-01",
+     "ahead": 1,
+     "behind": 179
+    },
+    {
+     "name": "evidence/giga2-46578493114",
+     "sha": "5b36c22de4a87eb5ad292cc8e84f0e5e1d464c17",
+     "date": "2026-12-01",
+     "ahead": 1,
+     "behind": 175
+    },
+    {
+     "name": "evidence/giga2-46579465038",
+     "sha": "0b62a4ca1ad1174962b85c084ba46c215f97fa9c",
+     "date": "2026-12-01",
+     "ahead": 1,
+     "behind": 174
+    },
+    {
+     "name": "feat/cultural-data-integration",
+     "sha": "fbe8b7c745c88a60f31860daf9892b572c4cfb0e",
+     "date": "2026-11-29",
+     "ahead": 0,
+     "behind": 287
+    },
+    {
+     "name": "feat/history-evidence-links",
+     "sha": "ea86b4a4b474d709821e43ffcae7d1003a299969",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 323
+    },
+    {
+     "name": "feat/history-topics-and-learning",
+     "sha": "930f03c7b88783370181a52cc042f3397b994bc2",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 347
+    },
+    {
+     "name": "feat/independent-crawler-link",
+     "sha": "7f4de5cecb85b0abd3345d4fbc65685a9ed78d07",
+     "date": "2026-11-26",
+     "ahead": 0,
+     "behind": 590
+    },
+    {
+     "name": "feat/lives-matching",
+     "sha": "28110ef970f07f13cf4d10c69a45168abb2b1f3c",
+     "date": "2026-12-13",
+     "ahead": 0,
+     "behind": 24
+    },
+    {
+     "name": "feat/msoe-source-links",
+     "sha": "4b3bf7752ca3dbef470f1730e259a2da3770d790",
+     "date": "2026-12-14",
+     "ahead": 1,
+     "behind": 68
+    },
+    {
+     "name": "feat/portable-history-launch",
+     "sha": "9a79290a07a37ce1e9339e38b7d418c4233018d4",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 309
+    },
+    {
+     "name": "feat/private-calendar-backup-history",
+     "sha": "66dc83d2b35238a0966f1d3407096e2d7631fd47",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 355
+    },
+    {
+     "name": "feat/private-calendar-offline",
+     "sha": "b18b9e22648c054b45f3d16141f82645358029eb",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 370
+    },
+    {
+     "name": "feat/r4-calendar-nonvisual",
+     "sha": "fdd7347c26d4726e2b2292f0b40fabc04edd7efa",
+     "date": "2026-12-20",
+     "ahead": 121,
+     "behind": 0
+    },
+    {
+     "name": "feat/retain-cultural-data",
+     "sha": "641de30a7f46fe1dc0178511e7c3eea88f81df2e",
+     "date": "2026-11-29",
+     "ahead": 0,
+     "behind": 285
+    },
+    {
+     "name": "feat/source-access-policy",
+     "sha": "3b05de23a1ac32e32572f3aff86620c2a359e58e",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 306
+    },
+    {
+     "name": "feat/wpf-atlas-genealogy",
+     "sha": "9a9b300277be56d1b0241131f411556276d4fe9f",
+     "date": "2026-11-29",
+     "ahead": 0,
+     "behind": 292
+    },
+    {
+     "name": "feat/wpf-calendar-region-media",
+     "sha": "394cc47cf0e43867996e75a818dc0be3e5d4516d",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 296
+    },
+    {
+     "name": "feat/wpf-calendar-tools",
+     "sha": "a8495efb8ee87d3e34f7e006b45b0b5e0d9e0e81",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 302
+    },
+    {
+     "name": "feat/wpf-desktop-preview",
+     "sha": "6687f9a2b7f21338c24122a64dcc482f76fa8293",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 304
+    },
+    {
+     "name": "feat/wpf-genealogy-search",
+     "sha": "74986e4b04e583fc0b8e1c6a6077b9b341033059",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 294
+    },
+    {
+     "name": "feat/wpf-heritage-shell",
+     "sha": "658f404cf3399793d857ef7182414e7ff80d601f",
+     "date": "2026-12-06",
+     "ahead": 0,
+     "behind": 80
+    },
+    {
+     "name": "feat/wpf-history-astronomy-personal",
+     "sha": "c952a12bb679a718937c6898a7315abae6667aa5",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 299
+    },
+    {
+     "name": "feat/wpf-map-museum",
+     "sha": "921461e7585ec22b86122acf9574673dcc2c0a1f",
+     "date": "2026-11-29",
+     "ahead": 0,
+     "behind": 289
+    },
+    {
+     "name": "feat/wpf-parity-and-source-register",
+     "sha": "1ac54206ccc529043874b589cbe75002c34d4bb6",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 307
+    },
+    {
+     "name": "fix/3600-claude-nameday-card",
+     "sha": "c102382a66faf79b918bfbe2624c132374256783",
+     "date": "2026-12-06",
+     "ahead": 5,
+     "behind": 173
+    },
+    {
+     "name": "fix/3600-family-feed-invariant-dates",
+     "sha": "76d45f3079c02dbdba07288ccb14a904cf039065",
+     "date": "2026-12-01",
+     "ahead": 5,
+     "behind": 243
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "49d0ad1a4f01cc1d161ccf58a7b1e91917e568a0",
+     "date": "2026-12-09",
+     "ahead": 2,
+     "behind": 569
+    },
+    {
+     "name": "fix/historical-date-input-and-rights-review",
+     "sha": "ad1ba7e129b6666db891d0f7665daf5ca7522691",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 383
+    },
+    {
+     "name": "fix/history-tests-and-ics-import",
+     "sha": "4d35d4e46d69d4e090e4a3cffcb6d05c000c6bf8",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 333
+    },
+    {
+     "name": "fix/library-safety-followup",
+     "sha": "cf4fedecb2fd519ecb0eb3a66bcb422f0026cfcc",
+     "date": "2026-11-27",
+     "ahead": 0,
+     "behind": 422
+    },
+    {
+     "name": "fix/local-eclipse-and-calendar",
+     "sha": "b1fcc1f9a3422d0cb4944fb3e59d5efe4b6bb6e4",
+     "date": "2026-11-27",
+     "ahead": 0,
+     "behind": 400
+    },
+    {
+     "name": "fix/lunar-visibility-and-date-boundaries",
+     "sha": "cf3ec4067efc9cabf572b66c0450dfac31b8f494",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 392
+    },
+    {
+     "name": "fix/opsis-3600-plugin-package-abi",
+     "sha": "da439bed3751024483e945ecd129c845f123c194",
+     "date": "2026-11-30",
+     "ahead": 3,
+     "behind": 243
+    },
+    {
+     "name": "fix/performance-security-audit",
+     "sha": "9a9b300277be56d1b0241131f411556276d4fe9f",
+     "date": "2026-11-29",
+     "ahead": 0,
+     "behind": 292
+    },
+    {
+     "name": "fix/r3-published-1.2.1-plugin-abi",
+     "sha": "28178d68df192816c40032fb33c86cf10c7ecd42",
+     "date": "2026-12-09",
+     "ahead": 7,
+     "behind": 586
+    },
+    {
+     "name": "fix/resource-lifecycle-next",
+     "sha": "1a2ef201e7fc2748e56379aa62973f3743c3bf96",
+     "date": "2026-11-27",
+     "ahead": 0,
+     "behind": 465
+    },
+    {
+     "name": "fix/search-update-hardening",
+     "sha": "2d3140236f79e00fd9475b41acc88c7cdfbda7b2",
+     "date": "2026-11-27",
+     "ahead": 0,
+     "behind": 459
+    },
+    {
+     "name": "fix/ui061-header-and-theme-regression",
+     "sha": "ae42073fbcec0a76afea2eea706b0031fbc92f66",
+     "date": "2026-12-05",
+     "ahead": 2,
+     "behind": 574
+    },
+    {
+     "name": "fix/update-owner",
+     "sha": "fa660e24468b1c127d9b746bed5a5b5c0ba7a306",
+     "date": "2026-11-26",
+     "ahead": 0,
+     "behind": 587
+    },
+    {
+     "name": "fix/viewport-and-updater",
+     "sha": "bac52f7a6c9c46cf841a3e4464a0da6a257fc13f",
+     "date": "2026-11-27",
+     "ahead": 0,
+     "behind": 416
+    },
+    {
+     "name": "giga2/holiday-webp-checkpoint-343ccab",
+     "sha": "343ccabcfbd54f623aaf61e8facec80880e531ec",
+     "date": "2026-12-01",
+     "ahead": 0,
+     "behind": 178
+    },
+    {
+     "name": "giga3/genealogy-graph",
+     "sha": "c1b0814b16ec66357533e8322e42361aa9a8cb2b",
+     "date": "2026-12-05",
+     "ahead": 4,
+     "behind": 173
+    },
+    {
+     "name": "installer-app-logo",
+     "sha": "c850e022a83163fcc2790ec3312bfc88401b95e6",
+     "date": "2026-12-08",
+     "ahead": 0,
+     "behind": 570
+    },
+    {
+     "name": "integration/2.0.0-r3-next15",
+     "sha": "0584db85ec8bac5d5269202dcabb6417adc8524e",
+     "date": "2026-12-14",
+     "ahead": 0,
+     "behind": 20
+    },
+    {
+     "name": "integration/opsis-ui6-gallery-timeline",
+     "sha": "3ebd417efd03b6d4bb96843aff14cd2425d63f9e",
+     "date": "2026-11-23",
+     "ahead": 3,
+     "behind": 661
+    },
+    {
+     "name": "integration/opsis-wpf061-net11",
+     "sha": "ff64aedc0dfa96bbd699f9b0b3c6c32ea42d71e5",
+     "date": "2026-12-05",
+     "ahead": 6,
+     "behind": 173
+    },
+    {
+     "name": "integration/p1-rich-chronikologio-suite-eventbus",
+     "sha": "cb497c148e2c02714b05fe72b4c1510f5e2dda89",
+     "date": "2026-11-23",
+     "ahead": 4,
+     "behind": 660
+    },
+    {
+     "name": "integration/r5-chronikologio",
+     "sha": "626b4d11ccad08c4b6b25dd8e6cdd58e794a114b",
+     "date": "2026-12-23",
+     "ahead": 130,
+     "behind": 0
+    },
+    {
+     "name": "main",
+     "sha": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+     "date": "2026-12-17",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "plan/chronikologio-2-wpf-and-data",
+     "sha": "e01f6004f54f57bee9c96599faf3e60596fb5880",
+     "date": "2026-11-28",
+     "ahead": 0,
+     "behind": 308
+    },
+    {
+     "name": "qa/opsis-3600-exact-chronikologio-package",
+     "sha": "3d9345392a9c6a10d44177d48ace0e3e192e27a4",
+     "date": "2026-12-09",
+     "ahead": 6,
+     "behind": 173
+    },
+    {
+     "name": "release/1.2.2-rc",
+     "sha": "c2e89d260a7e19e0ab989202666290fb69d8feb3",
+     "date": "2026-12-09",
+     "ahead": 1,
+     "behind": 569
+    },
+    {
+     "name": "release/2.0.0",
+     "sha": "6dc19891de12fe19d24a9cbece6150eea44fcab3",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 68
+    },
+    {
+     "name": "release/2.0.0-opsis-3620",
+     "sha": "eeaf1ed128f6fffdab01b767c3db8bc4c4af4901",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 74
+    },
+    {
+     "name": "release/plugin-dll-1.0.0.0-opsis-280",
+     "sha": "3dbbdd19d6f25c2d2eb3d61210f9d247355aa01a",
+     "date": "2026-11-23",
+     "ahead": 20,
+     "behind": 661
+    }
+   ],
+   "openPullRequests": [
+    1,
+    3,
+    10,
+    13,
+    15,
+    16,
+    17,
+    20,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    38,
+    39,
+    42
+   ]
+  },
+  "EnfiaPro": {
+   "defaultBranch": "main",
+   "head": "f3671ba9e24acbbf256edf55042e59cdf36b0e3f",
+   "branches": [
+    {
+     "name": "claude/security-hardening",
+     "sha": "46fb737b3349bb426acd2720c2edf1491bfbd233",
+     "date": "2026-12-17",
+     "ahead": 0,
+     "behind": 81
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "c902c66d80627bec9af3de1cc9991e28d9022ac8",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 96
+    },
+    {
+     "name": "integration/opsis-ui6-wpf-tokens",
+     "sha": "092638699bff5e55763b3a29b922830e8ec44fd6",
+     "date": "2026-11-23",
+     "ahead": 0,
+     "behind": 137
+    },
+    {
+     "name": "integration/opsis-wpf061-net11",
+     "sha": "d92bce1aa81a3a060d2010fac7d61ecbda8c0f6d",
+     "date": "2026-12-14",
+     "ahead": 0,
+     "behind": 90
+    },
+    {
+     "name": "main",
+     "sha": "f3671ba9e24acbbf256edf55042e59cdf36b0e3f",
+     "date": "2026-12-23",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "r41/current-release-repair",
+     "sha": "11d99faecb1e6a34ad2d1679f9b47763750e780a",
+     "date": "2026-12-21",
+     "ahead": 0,
+     "behind": 6
+    },
+    {
+     "name": "r41/enfia-closure",
+     "sha": "7145bcef82507ee8fd3284330daa0a3517279456",
+     "date": "2026-12-19",
+     "ahead": 0,
+     "behind": 15
+    },
+    {
+     "name": "r41/intro-r7",
+     "sha": "7d247f6f225c5fd84110cdd3d00e1769d62d96ff",
+     "date": "2026-12-19",
+     "ahead": 0,
+     "behind": 14
+    },
+    {
+     "name": "r5/enfia-pro",
+     "sha": "f3671ba9e24acbbf256edf55042e59cdf36b0e3f",
+     "date": "2026-12-23",
+     "ahead": 0,
+     "behind": 0
+    }
+   ],
+   "openPullRequests": []
+  },
+  "HELLENIKA": {
+   "defaultBranch": "main",
+   "head": "3034ab76f1d973715b6316a173966c5e587704cc",
+   "branches": [
+    {
+     "name": "artwork/active-authors-a5-20261215",
+     "sha": "d9788eae01fd0d4e4f2f7ed433a33d5e90b55275",
+     "date": "2026-12-15",
+     "ahead": 1,
+     "behind": 663
+    },
+    {
+     "name": "chatgpt/app-1.5-uiux",
+     "sha": "8027048044f2899c27770e24a25ae2d058682145",
+     "date": "2026-12-17",
+     "ahead": 134,
+     "behind": 612
+    },
+    {
+     "name": "ci/editorial-audit-timeout",
+     "sha": "b1032efd85081f8df2b7db7e47c92df906aff15a",
+     "date": "2026-12-14",
+     "ahead": 1,
+     "behind": 740
+    },
+    {
+     "name": "claude/app-closure",
+     "sha": "0fbe88bdb2c0d45196535154fec87e126a7f8472",
+     "date": "2026-12-23",
+     "ahead": 220,
+     "behind": 0
+    },
+    {
+     "name": "claude/r5-reconciled",
+     "sha": "674368aef265eb3cb4fab055e93f563cbabddde0",
+     "date": "2026-12-23",
+     "ahead": 229,
+     "behind": 0
+    },
+    {
+     "name": "codex/installer-integrity-qa",
+     "sha": "e49d061bade434ae2cded00c754c9d86619bed88",
+     "date": "2026-12-08",
+     "ahead": 1,
+     "behind": 987
+    },
+    {
+     "name": "fix/data-pins-and-action-shas",
+     "sha": "1125030ecc7f855b4f4a13a001b0a06a937938bb",
+     "date": "2026-11-29",
+     "ahead": 0,
+     "behind": 1791
+    },
+    {
+     "name": "fix/data-safety-reader-layout",
+     "sha": "c522f83c0a8c2ed829eee80ffe7953a71c24ac8f",
+     "date": "2026-11-27",
+     "ahead": 0,
+     "behind": 1865
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "4a2c3559056fa343099075f0a2d16085cbcba2f1",
+     "date": "2026-12-10",
+     "ahead": 0,
+     "behind": 982
+    },
+    {
+     "name": "fix/smoke-time-limit",
+     "sha": "90cd683b7d7df85575e2bae33bb4d3071d400c3d",
+     "date": "2026-12-06",
+     "ahead": 1,
+     "behind": 1070
+    },
+    {
+     "name": "integration/opsis-wpf061-net11",
+     "sha": "fc5089db214f671a7e27c1d836e28e974120bca5",
+     "date": "2026-12-14",
+     "ahead": 2,
+     "behind": 1082
+    },
+    {
+     "name": "integration/r41-reader-main-reconciled",
+     "sha": "41ad752abbc098401b0d852a58485d80f11d93f7",
+     "date": "2026-12-23",
+     "ahead": 218,
+     "behind": 335
+    },
+    {
+     "name": "main",
+     "sha": "3034ab76f1d973715b6316a173966c5e587704cc",
+     "date": "2026-12-23",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "translation/antiphon-stepmother",
+     "sha": "498e802506f789aeb5662df2583248555ec2b6b7",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 975
+    },
+    {
+     "name": "translation/thucydides-open-seven",
+     "sha": "27094f5e9a76c6af56ab0e792b6cf7fe4fc19413",
+     "date": "2026-12-11",
+     "ahead": 0,
+     "behind": 977
+    },
+    {
+     "name": "translation/ugt21-mmg-4e3c71cf",
+     "sha": "d813f860a81f3ecc0ccd088dcc8f4386fb832bdf",
+     "date": "2026-12-21",
+     "ahead": 27,
+     "behind": 169
+    }
+   ],
+   "openPullRequests": [
+    4,
+    5,
+    10
+   ]
+  },
+  "Pagkosmia-Logotechnia-App": {
+   "defaultBranch": "main",
+   "head": "070b0509d63e42b4d043e16e775fe4ac09824e84",
+   "branches": [
+    {
+     "name": "archive/reconstructed-r260",
+     "sha": "cb419b55ead3e5d2e55a34f02811f80feb2a337b",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 663
+    },
+    {
+     "name": "chatgpt/app-1.5-uiux",
+     "sha": "8c0181f875debce376592a601e8c71998c6f0ebe",
+     "date": "2026-12-17",
+     "ahead": 108,
+     "behind": 798
+    },
+    {
+     "name": "claude/intro-mp4",
+     "sha": "efd9cbd3e8eb32126a7c4c2e035f99e6c77867cf",
+     "date": "2026-12-10",
+     "ahead": 2,
+     "behind": 939
+    },
+    {
+     "name": "claude/reader-10h",
+     "sha": "1972f41bafc3c394a99b18a59fe4dc18dc2e87e1",
+     "date": "2026-12-22",
+     "ahead": 254,
+     "behind": 133
+    },
+    {
+     "name": "editorial/s228-fantine-viii",
+     "sha": "2254394374805e7acc036bfb6871d706611130a0",
+     "date": "2026-12-22",
+     "ahead": 2,
+     "behind": 0
+    },
+    {
+     "name": "editorial/s229-onwards",
+     "sha": "5146794b98827eaba7900526d575ff0b1f63b649",
+     "date": "2026-12-23",
+     "ahead": 867,
+     "behind": 0
+    },
+    {
+     "name": "fix/gearwin-release-updater",
+     "sha": "e3afd6ae05e9ee4be848f9b045fe7ce4b60f3a79",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 945
+    },
+    {
+     "name": "integration/full-public-corpus",
+     "sha": "d0cf82caef66f7384bbe0b7aa48803c9005bcdee",
+     "date": "2026-12-15",
+     "ahead": 64,
+     "behind": 929
+    },
+    {
+     "name": "integration/opsis-wpf061-net11",
+     "sha": "f1f029fed68a1a2abf082f53c20b613f801e4409",
+     "date": "2026-12-14",
+     "ahead": 2,
+     "behind": 952
+    },
+    {
+     "name": "integration/public-unification-r3-next14",
+     "sha": "f1147165c899636ece063bf8a9d2ad032b9f1f12",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 943
+    },
+    {
+     "name": "integration/r41-reader-main-reconciled",
+     "sha": "b518e930e77e61e34fc94110537a0cbabf360d70",
+     "date": "2026-12-23",
+     "ahead": 247,
+     "behind": 133
+    },
+    {
+     "name": "main",
+     "sha": "070b0509d63e42b4d043e16e775fe4ac09824e84",
+     "date": "2026-12-22",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "migration/legacy-branch-tip-history-20261215",
+     "sha": "c32400dd19c8d6dfc04d10753034af92ecd0c55d",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 728
+    },
+    {
+     "name": "migration/original-product-snapshots-20261215",
+     "sha": "d12f24ecf947500dda0316f297334b04f9bca127",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 775
+    },
+    {
+     "name": "migration/reassemble-original-history-20261215",
+     "sha": "72e12457bc83d1f6cc89ad2e30aa301a2e294d13",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 730
+    },
+    {
+     "name": "migration/remaining-original-artifacts-20261215",
+     "sha": "fdaa0f111e4746b56c6f9126e29c8c59c3803532",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 759
+    }
+   ],
+   "openPullRequests": [
+    4,
+    5,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  "Opsis.UI-public": {
+   "defaultBranch": "main",
+   "head": "ec1377dd58874c9fd7746adc90274d555b3c5e42",
+   "branches": [
+    {
+     "name": "audit/r5-retro",
+     "sha": "150c99bb7f46ddab0c61bfb596a48e220a225e69",
+     "date": "2026-12-23",
+     "ahead": 250,
+     "behind": 0
+    },
+    {
+     "name": "candidate/ui-0.6.1",
+     "sha": "f4f65a03d09f7dbe7b281b54b4ca30fdb1fc1a76",
+     "date": "2026-12-05",
+     "ahead": 0,
+     "behind": 45
+    },
+    {
+     "name": "candidate/ui-0.7.0",
+     "sha": "98c0533c9be6b52eb457f3f7fa010be85ac27c7d",
+     "date": "2026-12-23",
+     "ahead": 251,
+     "behind": 0
+    },
+    {
+     "name": "candidate/wpf-0.6.1-net11",
+     "sha": "470bf1f0340846deaf16c02b70c9e339d24b5da5",
+     "date": "2026-12-10",
+     "ahead": 5,
+     "behind": 38
+    },
+    {
+     "name": "cert/ui061-public-net10",
+     "sha": "9f8920184b13b90443492e09f6186b973d0c5121",
+     "date": "2026-12-05",
+     "ahead": 2,
+     "behind": 44
+    },
+    {
+     "name": "chatgpt/cinematic-code-first-r135",
+     "sha": "f45e80643cc61912ba658b31b358506e58556315",
+     "date": "2026-12-23",
+     "ahead": 257,
+     "behind": 0
+    },
+    {
+     "name": "chatgpt/ui070-version-parity",
+     "sha": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+     "date": "2026-12-17",
+     "ahead": 197,
+     "behind": 0
+    },
+    {
+     "name": "delivery/ui-0.7.0",
+     "sha": "55271412f29883642949f5391263da029aaf33c5",
+     "date": "2026-12-14",
+     "ahead": 3,
+     "behind": 17
+    },
+    {
+     "name": "delivery/ui-0.7.0-a372e45",
+     "sha": "1aed1b83fda366f804a21ae2ded9b7d62629d571",
+     "date": "2026-12-23",
+     "ahead": 248,
+     "behind": 0
+    },
+    {
+     "name": "evidence/ui061-main-841bd9a",
+     "sha": "96727521eaa6a441decd561ab895bd7f11a674d4",
+     "date": "2026-12-05",
+     "ahead": 1,
+     "behind": 44
+    },
+    {
+     "name": "evidence/wpf061-frozen-c5f73a7",
+     "sha": "96554f2960b6b2797e54d164cde9c5f9e732dcd2",
+     "date": "2026-12-05",
+     "ahead": 1,
+     "behind": 43
+    },
+    {
+     "name": "feat/cinematic-claude-r134",
+     "sha": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+     "date": "2026-12-17",
+     "ahead": 197,
+     "behind": 0
+    },
+    {
+     "name": "feat/ui-nonvisual-sync01",
+     "sha": "6d4dab2e029b2b4a53cfceae44b73a1c4145df0b",
+     "date": "2026-12-17",
+     "ahead": 197,
+     "behind": 0
+    },
+    {
+     "name": "fix/control-accessibility",
+     "sha": "e11e364d2a3758f7c2afbf5c5f302c961070b076",
+     "date": "2026-12-23",
+     "ahead": 244,
+     "behind": 0
+    },
+    {
+     "name": "fix/gallery-nav-font-scale",
+     "sha": "c0d5d23f600977849c710f52b6fdd0d41b8ef607",
+     "date": "2026-12-22",
+     "ahead": 236,
+     "behind": 0
+    },
+    {
+     "name": "fix/qa-launcher-ps51-quoting",
+     "sha": "ff9c36f3f0c0b8f4c43b9b21681d15c375209243",
+     "date": "2026-12-23",
+     "ahead": 240,
+     "behind": 0
+    },
+    {
+     "name": "fix/r41-cinematic-ci",
+     "sha": "c1023c1a29fb7e93a6d5c8d3294ce31fadb3180b",
+     "date": "2026-12-19",
+     "ahead": 225,
+     "behind": 0
+    },
+    {
+     "name": "fix/r41-winforms-test-reconcile",
+     "sha": "b88159bf95bf0d4f6981c170807ba1328838ccca",
+     "date": "2026-12-18",
+     "ahead": 222,
+     "behind": 0
+    },
+    {
+     "name": "fix/search-box-name",
+     "sha": "af2d9d40b472994c0170c1ae70681f7ccd1efe7e",
+     "date": "2026-12-23",
+     "ahead": 246,
+     "behind": 0
+    },
+    {
+     "name": "fix/transparent-parent-backdrop",
+     "sha": "6eb8bc8431edc197876ffd3fbf085b6528628175",
+     "date": "2026-12-22",
+     "ahead": 238,
+     "behind": 0
+    },
+    {
+     "name": "fix/vulkan-planar-bind-groups",
+     "sha": "7e14866ef60f8a275cc29c1574e59624f969b808",
+     "date": "2026-12-23",
+     "ahead": 242,
+     "behind": 0
+    },
+    {
+     "name": "gate/crawler-0.31.0-host",
+     "sha": "343ed5f747815103a70a6968d88a1017115cb29e",
+     "date": "2026-12-05",
+     "ahead": 9,
+     "behind": 49
+    },
+    {
+     "name": "integration/ecosystem-current-3600",
+     "sha": "899589ee870e2b447c73f69caf66c74d0365045d",
+     "date": "2026-12-05",
+     "ahead": 8,
+     "behind": 49
+    },
+    {
+     "name": "integration/r3-glass-composition",
+     "sha": "f281e9775a1251984ccb18b79e7b8ab95a4a6a42",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 27
+    },
+    {
+     "name": "integration/r3-one-public-ui",
+     "sha": "0d8b077a347b5f3ef2e53f4a1c97de925e229646",
+     "date": "2026-12-09",
+     "ahead": 0,
+     "behind": 22
+    },
+    {
+     "name": "main",
+     "sha": "ec1377dd58874c9fd7746adc90274d555b3c5e42",
+     "date": "2026-12-15",
+     "ahead": 0,
+     "behind": 0
+    },
+    {
+     "name": "release/0.6.1-net11",
+     "sha": "7b25416765c8d87bea95443eb7d9318e6c91f90c",
+     "date": "2026-12-05",
+     "ahead": 2,
+     "behind": 44
+    },
+    {
+     "name": "release/ui061-runtime-closure",
+     "sha": "7d0270353006074fc40ceff6fa4d86cb75dcfe5d",
+     "date": "2026-12-05",
+     "ahead": 5,
+     "behind": 49
+    }
+   ],
+   "openPullRequests": [
+    2
+   ]
+  }
+ }
+}

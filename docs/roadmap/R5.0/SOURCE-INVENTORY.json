@@ -1,0 +1,925 @@
+{
+ "schema": 1,
+ "requirement": "R45-LNX-01",
+ "observedUtc": "2026-12-24T01:33Z",
+ "scope": "Project files at each default-branch head. Other branches are not scanned. Nothing was built or run.",
+ "repositories": {
+  "Opsis": {
+   "head": "6f318ddd236e61659e25c85bdfc408225a2bab78",
+   "projects": [
+    {
+     "path": "Opsis.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms",
+      "Windows runtime identifier"
+     ]
+    },
+    {
+     "path": "tests/AtomicWriteCrashHarness/AtomicWriteCrashHarness.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    }
+   ]
+  },
+  "GearWin": {
+   "head": "1a901e26393f7a5dfc3eeb0a5e4776fa1ac683c7",
+   "projects": [
+    {
+     "path": "migration/GearWin.Migration.Cli/GearWin.Migration.Cli.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [
+      "../GearWin.Migration.Core/GearWin.Migration.Core.csproj"
+     ],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "migration/GearWin.Migration.Core/GearWin.Migration.Core.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "Windows API markers in 5 source file(s)"
+     ]
+    },
+    {
+     "path": "migration/GearWin.Migration.Tests/GearWin.Migration.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../GearWin.Migration.Core/GearWin.Migration.Core.csproj"
+     ],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "wpf/GearWin.ModHost/GearWin.ModHost.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [
+      "../OptimizerWpf/OptimizerWpf.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    },
+    {
+     "path": "wpf/OptimizerWpf.Tests/OptimizerWpf.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "coverlet.collector",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../GearWin.ModHost/GearWin.ModHost.csproj",
+      "../OptimizerWpf/OptimizerWpf.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    },
+    {
+     "path": "wpf/OptimizerWpf/OptimizerWpf.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "LibreHardwareMonitorLib",
+      "Microsoft.Data.Sqlite",
+      "Microsoft.Diagnostics.Tracing.TraceEvent",
+      "PdfSharp",
+      "System.Management",
+      "WPF-UI"
+     ],
+     "projectReferences": [
+      "..//..//migration//GearWin.Migration.Core//GearWin.Migration.Core.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF",
+      "UseWindowsForms",
+      "package LibreHardwareMonitorLib",
+      "package Microsoft.Diagnostics.Tracing.TraceEvent",
+      "package System.Management"
+     ]
+    }
+   ]
+  },
+  "OpsisMediaSuite": {
+   "head": "4fc2eb3b07e2e25517fbc71f546cc69272951ec0",
+   "projects": [
+    {
+     "path": "native-player/Opsis.NativePlayer.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "DirectShowLib.Standard",
+      "LibVLCSharp",
+      "VideoLAN.LibVLC.Windows"
+     ],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms",
+      "Windows runtime identifier",
+      "package VideoLAN.LibVLC.Windows"
+     ]
+    },
+    {
+     "path": "opsis-plugin/src/MediaSuite.OpsisPlugin/MediaSuite.OpsisPlugin.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "opsis-plugin/tests/MediaSuite.OpsisPlugin.Tests/MediaSuite.OpsisPlugin.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../src/MediaSuite.OpsisPlugin/MediaSuite.OpsisPlugin.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "package.json",
+     "kind": "electron",
+     "testOrTool": false,
+     "packagingTargets": [
+      "win"
+     ],
+     "packages": [
+      "adm-zip",
+      "music-metadata"
+     ],
+     "classification": "windows_packaged_only",
+     "reasons": [
+      "Electron renderer; Linux needs a build target, native providers and real tests"
+     ]
+    },
+    {
+     "path": "windows-desktop/Opsis.WindowsDesktop.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": false,
+     "packages": [
+      "NAudio.Wasapi"
+     ],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF",
+      "UseWindowsForms"
+     ]
+    }
+   ]
+  },
+  "OpsisNewsCrawler": {
+   "head": "e115096ccac9f933837fc304f257570855ae4027",
+   "projects": [
+    {
+     "path": "src/OpsisNewsCrawler.App/OpsisNewsCrawler.App.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [
+      "../OpsisNewsCrawler.Core/OpsisNewsCrawler.Core.csproj",
+      "../OpsisNewsCrawler.Windows/OpsisNewsCrawler.Windows.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "src/OpsisNewsCrawler.Core/OpsisNewsCrawler.Core.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "src/OpsisNewsCrawler.OpsisPlugin/OpsisNewsCrawler.OpsisPlugin.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [
+      "../OpsisNewsCrawler.Core/OpsisNewsCrawler.Core.csproj",
+      "../OpsisNewsCrawler.Windows/OpsisNewsCrawler.Windows.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "src/OpsisNewsCrawler.Plugin.Abstractions/OpsisNewsCrawler.Plugin.Abstractions.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "src/OpsisNewsCrawler.Windows/OpsisNewsCrawler.Windows.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": false,
+     "packages": [
+      "Microsoft.Web.WebView2"
+     ],
+     "projectReferences": [
+      "../OpsisNewsCrawler.Core/OpsisNewsCrawler.Core.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF",
+      "UseWindowsForms",
+      "package Microsoft.Web.WebView2"
+     ]
+    },
+    {
+     "path": "tests/OpsisNewsCrawler.Core.Tests/OpsisNewsCrawler.Core.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../src/OpsisNewsCrawler.Core/OpsisNewsCrawler.Core.csproj"
+     ],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "tests/OpsisNewsCrawler.Host28Smoke/OpsisNewsCrawler.Host28Smoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "tests/OpsisNewsCrawler.Plugin.Tests/OpsisNewsCrawler.Plugin.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../src/OpsisNewsCrawler.Core/OpsisNewsCrawler.Core.csproj",
+      "../../src/OpsisNewsCrawler.OpsisPlugin/OpsisNewsCrawler.OpsisPlugin.csproj",
+      "../../src/OpsisNewsCrawler.Windows/OpsisNewsCrawler.Windows.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    }
+   ]
+  },
+  "Kombos": {
+   "head": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+   "projects": [
+    {
+     "path": "Kombos.Tests/Kombos.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../Kombos.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    },
+    {
+     "path": "Kombos.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "System.Speech"
+     ],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF",
+      "UseWindowsForms",
+      "package System.Speech"
+     ]
+    },
+    {
+     "path": "plugins-src/KombosBusinessToolkit/KombosBusinessToolkit.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework"
+     ]
+    },
+    {
+     "path": "plugins-src/KombosCreativeToolkit/KombosCreativeToolkit.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework"
+     ]
+    },
+    {
+     "path": "plugins-src/KombosDevToolkit/KombosDevToolkit.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework"
+     ]
+    },
+    {
+     "path": "plugins-src/KombosOfficeToolkit/KombosOfficeToolkit.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework"
+     ]
+    },
+    {
+     "path": "plugins-src/KombosWeather/KombosWeather.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework"
+     ]
+    }
+   ]
+  },
+  "san-shmera": {
+   "head": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+   "projects": [
+    {
+     "path": "src/Chronikologio.Core/Chronikologio.Core.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": false,
+     "packages": [
+      "CosineKitty.AstronomyEngine"
+     ],
+     "projectReferences": [],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "src/Chronikologio.Ics/Chronikologio.Ics.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": false,
+     "packages": [
+      "Ical.Net"
+     ],
+     "projectReferences": [
+      "../Chronikologio.Core/Chronikologio.Core.csproj"
+     ],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "src/Chronikologio.OpsisPlugin/Chronikologio.OpsisPlugin.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "SkiaSharp"
+     ],
+     "projectReferences": [
+      "../Chronikologio.Core/Chronikologio.Core.csproj",
+      "../Chronikologio.UI/Chronikologio.UI.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms",
+      "Windows runtime identifier"
+     ]
+    },
+    {
+     "path": "src/Chronikologio.UI/Chronikologio.UI.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "SkiaSharp"
+     ],
+     "projectReferences": [
+      "../Chronikologio.Core/Chronikologio.Core.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "src/Chronikologio.Windows/Chronikologio.Windows.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [
+      "../Chronikologio.Core/Chronikologio.Core.csproj",
+      "../Chronikologio.UI/Chronikologio.UI.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms",
+      "Windows runtime identifier"
+     ]
+    },
+    {
+     "path": "src/Chronikologio.Wpf/Chronikologio.Wpf.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "SkiaSharp"
+     ],
+     "projectReferences": [
+      "../Chronikologio.Core/Chronikologio.Core.csproj",
+      "../Chronikologio.Ics/Chronikologio.Ics.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    },
+    {
+     "path": "tests/Chronikologio.Core.Tests/Chronikologio.Core.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../src/Chronikologio.Core/Chronikologio.Core.csproj",
+      "../../src/Chronikologio.Ics/Chronikologio.Ics.csproj"
+     ],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "tests/Chronikologio.Plugin.Tests/Chronikologio.Plugin.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../src/Chronikologio.OpsisPlugin/Chronikologio.OpsisPlugin.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "tools/EmbeddedResourceAudit/EmbeddedResourceAudit.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "tools/FeedContractSmoke/FeedContractSmoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [
+      "../../src/Chronikologio.Core/Chronikologio.Core.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "tools/FlagWebpSmoke/FlagWebpSmoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [
+      "../../src/Chronikologio.UI/Chronikologio.UI.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms",
+      "Windows runtime identifier"
+     ]
+    },
+    {
+     "path": "tools/IcsCrashSmoke/IcsCrashSmoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [
+      "../../src/Chronikologio.Ics/Chronikologio.Ics.csproj"
+     ],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "tools/ImageConvert/ImageConvert.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": false,
+     "packages": [
+      "SkiaSharp"
+     ],
+     "projectReferences": [],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "vendor/Opsis.UI/src/Opsis.UI.Wpf/Opsis.UI.Wpf.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    }
+   ]
+  },
+  "EnfiaPro": {
+   "head": "f3671ba9e24acbbf256edf55042e59cdf36b0e3f",
+   "projects": [
+    {
+     "path": "EnfiaPro.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": false,
+     "packages": [
+      "ClosedXML",
+      "Docnet.Core",
+      "Microsoft.Web.WebView2"
+     ],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF",
+      "package Microsoft.Web.WebView2"
+     ]
+    },
+    {
+     "path": "tests/EnfiaPro.Tests/EnfiaPro.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "coverlet.collector",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../EnfiaPro.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    }
+   ]
+  },
+  "HELLENIKA": {
+   "head": "3034ab76f1d973715b6316a173966c5e587704cc",
+   "projects": [
+    {
+     "path": "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "Imazen.WebP.NativeRuntime.win-x64"
+     ],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    },
+    {
+     "path": "tests/Hellenika.Tests/Hellenika.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    }
+   ]
+  },
+  "Pagkosmia-Logotechnia-App": {
+   "head": "070b0509d63e42b4d043e16e775fe4ac09824e84",
+   "projects": [
+    {
+     "path": "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [
+      "Microsoft.Web.WebView2"
+     ],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF",
+      "Windows runtime identifier",
+      "package Microsoft.Web.WebView2"
+     ]
+    }
+   ]
+  },
+  "Opsis.UI-public": {
+   "head": "ec1377dd58874c9fd7746adc90274d555b3c5e42",
+   "projects": [
+    {
+     "path": "src/Opsis.UI.Composition/Opsis.UI.Composition.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [
+      "../Opsis.UI/Opsis.UI.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "src/Opsis.UI.Wpf/Opsis.UI.Wpf.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    },
+    {
+     "path": "src/Opsis.UI/Opsis.UI.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": false,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "tests/Opsis.UI.Composition.Smoke/Opsis.UI.Composition.Smoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [
+      "../../src/Opsis.UI.Composition/Opsis.UI.Composition.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "tests/Opsis.UI.Tests/Opsis.UI.Tests.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [
+      "Microsoft.NET.Test.Sdk",
+      "xunit",
+      "xunit.runner.visualstudio"
+     ],
+     "projectReferences": [
+      "../../src/Opsis.UI/Opsis.UI.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms"
+     ]
+    },
+    {
+     "path": "tests/Opsis.UI.Wpf.Smoke/Opsis.UI.Wpf.Smoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [
+      "../../src/Opsis.UI.Wpf/Opsis.UI.Wpf.csproj"
+     ],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWPF"
+     ]
+    },
+    {
+     "path": "tools/cinematic-engine/catalog-smoke/CatalogSmoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "portable_candidate_unverified",
+     "reasons": [
+      "no Windows marker found; not built or run on Linux"
+     ]
+    },
+    {
+     "path": "tools/cinematic-engine/host-smoke/HostSmoke.csproj",
+     "kind": "dotnet",
+     "targetFramework": "net11.0-windows10.0.19041.0",
+     "testOrTool": true,
+     "packages": [],
+     "projectReferences": [],
+     "classification": "windows_bound",
+     "reasons": [
+      "windows target framework",
+      "UseWindowsForms",
+      "Windows runtime identifier"
+     ]
+    }
+   ]
+  }
+ }
+}

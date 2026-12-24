@@ -2,7 +2,7 @@ name: GS App Labs site - validate and publish
 on:
   push:
     branches: [main]
-    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/build_verified_icons.py', 'tools/build_home_captures.py', 'tools/prerender_home.py', 'tools/check_site.py', 'tools/package_public_site.py', 'tools/browser_test.py', 'tools/keyboard_accessibility_test.py', 'tools/offline_runtime_test.py', 'tools/cross_browser_test.py', 'tools/audit_site.py', 'tools/contrast_evidence.py', 'tools/lighthouse_site.py', 'tools/check_publication_readiness.cjs', 'tools/test_download_catalogue.cjs', 'tools/build_offline_guide.py', 'tools/build_site_seo.py', 'tools/test_site_seo.py', 'tools/sync_site_downloads.py', 'tools/test_sync_site_downloads.py', 'tools/verify_mirrors.py', 'tools/test_mirrors.py', 'distribution/sourceforge-projects.json', 'site.webmanifest', 'tools/refresh_releases.py', 'distribution/catalogue-approvals.json', '.github/workflows/refresh-catalogue.yml']
+    paths: ['*.html', '*.js', '*.css', '*/index.html', 'assets/**', 'tools/build_feature_videos.py', 'tools/build_verified_icons.py', 'tools/build_home_captures.py', 'tools/prerender_home.py', 'tools/check_site.py', 'tools/package_public_site.py', 'tools/browser_test.py', 'tools/keyboard_accessibility_test.py', 'tools/offline_runtime_test.py', 'tools/cross_browser_test.py', 'tools/audit_site.py', 'tools/contrast_evidence.py', 'tools/lighthouse_site.py', 'tools/check_publication_readiness.cjs', 'tools/test_download_catalogue.cjs', 'tools/build_offline_guide.py', 'tools/build_site_seo.py', 'tools/test_site_seo.py', 'tools/sync_site_downloads.py', 'tools/test_sync_site_downloads.py', 'tools/platform_matrix.py', 'tools/build_release_history.py', 'tools/test_registers.py', 'distribution/release-history.json', 'docs/roadmap/R5.0/PLATFORM-MATRIX.json', 'docs/roadmap/R5.0/SOURCE-INVENTORY.json', 'tools/verify_mirrors.py', 'tools/test_mirrors.py', 'distribution/sourceforge-projects.json', 'site.webmanifest', 'tools/refresh_releases.py', 'distribution/catalogue-approvals.json', '.github/workflows/refresh-catalogue.yml']
   workflow_dispatch:
   schedule:
     - cron: '21 5 * * 1,4'
@@ -46,6 +46,7 @@ jobs:
           python tools/build_offline_guide.py
           python tools/test_site_seo.py
           python tools/test_sync_site_downloads.py
+          python tools/test_registers.py
       - name: Build educational feature videos and images
         run: |
           python -m pip install Pillow==11.3.0

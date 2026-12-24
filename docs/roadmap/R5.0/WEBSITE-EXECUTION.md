@@ -33,3 +33,31 @@ Readback 8/8 paths, site.js parse PASS, catalogue regression 28/28. Release-data
 - WEB-02: partial implementation. New trust/support code requires exact runtime evidence, broader actual native-version troubleshooting/reproducibility, manual WCAG/screen readers/physical device review, verified current release digest/architecture and complete installer acceptance. SourceForge authorization and GitHub Pages configuration/public deployment remain open.
 - R45-WEB-02: blocked/unadmitted pending actual rights-cleared published content, hashes and source evidence; no simulated inventory.
 - Full workstreams certified: 0/2 WEB-01 and WEB-02 (both partial), separate conditional content package not counted as complete. Nine historical criteria retained open/unverified until individually certified. No inferred percentage for entire R5 or transfer of historical evidence into new SHA certification.
+
+## R5 WEB PASS 02 — registers, version history, platform matrix (2026-12-24)
+
+Scope: the nine `gs-applabs/gs-applabs` workstreams only. Applications stay with their owners. No merge to main, Pages publication, release, certification dispatch or new artwork.
+
+### Status of the nine workstreams
+
+| ID | State | Evidence | Open |
+|---|---|---|---|
+| WEB-01 / gs-applabs-D01 | partial | 109 feature groups and clips, exact per-OS download gate, mobile and keyboard checks in CI; added: version history of catalogued releases | Clips are generated walkthroughs, not recordings of the released builds. Physical devices and full manual accessibility NOT VERIFIED. Catalogue is behind published releases (below) |
+| WEB-02 / gs-applabs-ACCEPT | partial | Trust center and guided local report (PASS 01; [run 50858976399](https://github.com/gs-applabs/gs-applabs/actions/runs/50858976399) succeeded); added: installer SHA-256 as reported by GitHub and Linux status table | Installer acceptance, upgrade, rollback, signing, screen readers NOT VERIFIED. Public site answered HTTP 404 on 2026-12-24: Pages is not configured |
+| R45-WEB-02 | blocked | No published rights-cleared content pack to list | Needs real packs, hashes and rights evidence from the content owners |
+| R45-GOV-01 / GOV-AUDIT | partial | `BASELINE-HEADS.json`: every branch head with ahead/behind and open PR numbers for 10 repositories | Semantic reconciliation of divergent branches and PRs; owner approval. Opsis-O01 and O16 belong to the Opsis owner |
+| R45-GOV-04 / GOV-OWNERSHIP | partial | Content-first contract exists; local toolchain recorded below | No source, rights or feasibility admission for any feature; all `contentAdmission` records stay pending. Owner gate |
+| R45-LNX-01 | partial | `SOURCE-INVENTORY.json` and `PLATFORM-MATRIX.json` (draft) | No shared-core build or test on Linux (NOT VERIFIED). Owner approval of the inventory is required before ports |
+| R45-LNX-03 | missing | Contract only: a package needs a state for install, launch, update, rollback, uninstall | No Linux package exists. Packaging belongs to each application after LNX-01 approval |
+| R45-LNX-04 | partial | Public table with every combination untested; a tested result is rejected without source commit, artifact digest and evidence | No distribution, desktop or session test was run (NOT VERIFIED) |
+| R45-LNX-14 | partial | MotionDesk Studio located (predecessor of OPSIS Spectrum) | SoftOne Scheduled Importer unlocated; separate Ancient Greek Literature product unconfirmed. Owner answer needed |
+
+No workstream is certified.
+
+### Published releases newer than the catalogue (observed 2026-12-24)
+
+Opsis v3.0.1.3645 (catalogue v2.8.0.2511), GearWin v7.1.1 (v7.0.0), OPSIS Media Suite v3.1.1 (v2.4.2), OPSIS News Crawler v0.31.0 (v0.30.0). `distribution/catalogue-approvals.json` is empty; moving the catalogue is an owner approval and was not done. After an approval, refresh `distribution/release-history.json` with `tools/build_release_history.py --from` in the same change, or `tools/test_registers.py` fails.
+
+### Local toolchain seen on the build machine
+
+.NET SDK 8.0.428, 10.0.405, 11.0.101; FFmpeg 9.0.2; Node 26; WSL Ubuntu 26.04 without .NET. Python here has no Pillow or Playwright, so feature media, browser, axe and Lighthouse suites were not run locally; they remain CI gates.

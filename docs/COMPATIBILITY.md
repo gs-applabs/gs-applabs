@@ -18,3 +18,5 @@ Documented target requirements from each public project README, not a new test o
 Related applications can operate separately where their documentation supports it. Plugin versions and integration modes depend on the exact host and release. No cross-version compatibility is implied. / Οι εκδόσεις των προσθέτων και οι τρόποι διασύνδεσης ελέγχονται ανά έκδοση.
 
 [Return to portfolio](../README.md)
+
+Linux capability and test state per product / Κατάσταση Linux ανά εφαρμογή: [PLATFORM-MATRIX.md](PLATFORM-MATRIX.md).

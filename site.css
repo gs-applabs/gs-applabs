@@ -71,3 +71,5 @@ select:focus-visible,textarea:focus-visible,[tabindex="0"]:focus-visible{outline
 .footer img.footer-lockup{height:40px;margin-bottom:6px}
 @media(max-width:600px){.top .brand img.brand-lockup{height:30px;padding:5px 7px}}
 @media(max-width:370px){.top .brand img.brand-lockup{height:26px;padding:2px 6px}}
+
+.digest{overflow-wrap:anywhere;font-size:.82rem}#version-history ul{margin:10px 0;padding-left:20px}

@@ -1,0 +1,86 @@
+{
+ "schema": 1,
+ "requirements": ["R45-LNX-01", "R45-LNX-03", "R45-LNX-04", "R45-LNX-14", "WEB-02"],
+ "status": "DRAFT_PENDING_OWNER_APPROVAL",
+ "date": "2026-12-24",
+ "scope": "Capability contract drafted from LINUX-COMPATIBILITY.md and the project files recorded in SOURCE-INVENTORY.json. Nothing here is a port, a build, a package or a test result.",
+ "capabilityClasses": {
+  "portable": "Same logic is expected to run on Linux. Unverified until built and tested there.",
+  "native_equivalent": "Needs a Linux provider behind the same feature.",
+  "os_specific": "Stays on its own operating system and is documented as such.",
+  "blocked": "No admitted way to deliver it yet."
+ },
+ "testStates": ["tested-pass", "tested-fail", "blocked", "untested", "os-specific"],
+ "packageLifecycle": ["install", "launch", "update", "rollback", "uninstall"],
+ "distroFamilies": [
+  {"id": "debian", "targets": "Debian, Ubuntu LTS, Linux Mint, Pop!_OS, Kali"},
+  {"id": "rpm", "targets": "Fedora, Rocky/AlmaLinux, RHEL-compatible"},
+  {"id": "arch", "targets": "Arch, Manjaro, EndeavourOS"},
+  {"id": "suse", "targets": "openSUSE Leap/Tumbleweed"},
+  {"id": "musl", "targets": "Alpine"},
+  {"id": "immutable", "targets": "Silverblue/Kinoite, NixOS, SteamOS"},
+  {"id": "other", "targets": "Gentoo, Void, Slackware and derivatives"}
+ ],
+ "desktops": ["GNOME", "KDE Plasma", "Xfce", "Cinnamon"],
+ "sessions": ["Wayland", "X11"],
+ "architectures": ["x86_64"],
+ "products": [
+  {"id": "opsis", "name": "OPSIS Spectrum", "repository": "Opsis", "workPackage": "R45-LNX-05", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Gallery, wallpapers, themes, widgets, layouts and scene assets", "class": "native_equivalent"},
+    {"name": "Aero/DWM, Explorer replacement, Windhawk, Windows Start and taskbar", "class": "os_specific"},
+    {"name": "Arbitrary global input interception under Wayland", "class": "blocked"}]},
+  {"id": "opsis-ui", "name": "OPSIS.UI", "repository": "Opsis.UI-public", "workPackage": "R45-LNX-02", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Semantic design tokens, assets and control contracts", "class": "portable"},
+    {"name": "Avalonia adapter for Linux hosts", "class": "native_equivalent"},
+    {"name": "WPF and WinForms binaries", "class": "os_specific"}]},
+  {"id": "gearwin", "name": "GearWin", "repository": "GearWin", "workPackage": "R45-LNX-06", "linuxScope": "windows_only",
+   "note": "Owner decision 2026-12-22: Windows application. The only Linux-facing function is Windows-to-Linux user file migration (R45-GW-05). Linux system care is a separate, deferred application.",
+   "capabilities": [
+    {"name": "Windows-to-Linux user file migration", "class": "portable"},
+    {"name": "PC care, registry, ViVeTool, Defender and drivers", "class": "os_specific"}]},
+  {"id": "media", "name": "OPSIS Media Suite", "repository": "OpsisMediaSuite", "workPackage": "R45-LNX-07", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Electron renderer, Node modules and creative tools", "class": "portable"},
+    {"name": "Playback, audio routing, device detection and dialogs", "class": "native_equivalent"},
+    {"name": "DirectShow, Equalizer APO and the Windows native player", "class": "os_specific"}]},
+  {"id": "crawler", "name": "OPSIS News Crawler", "repository": "OpsisNewsCrawler", "workPackage": "R45-LNX-09", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Core, providers, archive, cache and feed contracts", "class": "portable"},
+    {"name": "Desktop interface, notifications and tray", "class": "native_equivalent"},
+    {"name": "Windows taskbar ticker", "class": "os_specific"}]},
+  {"id": "kombos", "name": "Kombos AI", "repository": "Kombos", "workPackage": "R45-LNX-08", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Gateway, projects, presets and usage logic", "class": "portable"},
+    {"name": "Secret storage, speech and interface", "class": "native_equivalent"},
+    {"name": "Windows shell and Office integration", "class": "os_specific"}]},
+  {"id": "chronikologio", "name": "Χρονικολόγιο", "repository": "san-shmera", "workPackage": "R45-LNX-10", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Core data, ICS, cultural atlas and museum data", "class": "portable"},
+    {"name": "Interface, notifications and calendar integration", "class": "native_equivalent"}]},
+  {"id": "hellenika", "name": "HELLENIKA", "repository": "HELLENIKA", "workPackage": "R45-LNX-11", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Corpus, translation and editorial tooling", "class": "portable"},
+    {"name": "Reader interface, fonts, WebP and PDF rendering", "class": "native_equivalent"}]},
+  {"id": "world-literature", "name": "Παγκόσμια Λογοτεχνία", "repository": "Pagkosmia-Logotechnia-App", "workPackage": "R45-LNX-12", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Public reader corpus and publication tooling", "class": "portable"},
+    {"name": "Reader interface and WebView2 replacement", "class": "native_equivalent"}]},
+  {"id": "enfia", "name": "ENFIA Pro", "repository": "EnfiaPro", "workPackage": "R45-LNX-13", "linuxScope": "planned",
+   "capabilities": [
+    {"name": "Tax and E9 rules, calculator and legal source library", "class": "portable"},
+    {"name": "Interface, PDF, OCR and Excel paths", "class": "native_equivalent"},
+    {"name": "Automatic AADE submission", "class": "blocked"}]}
+ ],
+ "packages": [],
+ "results": [],
+ "existingEvidence": [
+  {"repository": "GearWin", "what": "linux-distros.yml container workflow (Debian, Fedora, Arch, openSUSE, Alpine)", "counts": "Migration and recovery command coverage only. No run was checked here; not a desktop result."}
+ ],
+ "discovery": [
+  {"item": "MotionDesk Studio", "state": "located", "finding": "Predecessor of OPSIS Spectrum, not a separate product.", "evidence": "SPECTRUM-UPSTREAM-AUDIT-20261222.md names MotionDesk as historical Spectrum; the owner's local MotionDeskStudio working copy tracks an Opsis repository (observed 2026-12-24)."},
+  {"item": "SoftOne Scheduled Importer", "state": "blocked_unlocated", "finding": "No repository found. The owner has to say where the source is, or that it does not exist.", "evidence": "Repository list of the gs-applabs organisation including private and archived, and top-level local working folders, 2026-12-24."},
+  {"item": "Ancient Greek Literature as a product distinct from HELLENIKA", "state": "blocked_unconfirmed", "finding": "No separate repository found. Owner confirmation is needed that HELLENIKA is this product.", "evidence": "Same search, 2026-12-24."}
+ ]
+}
