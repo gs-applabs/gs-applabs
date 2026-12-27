@@ -1,0 +1,43 @@
+name: OPSIS.UI stable adoption exact source pin inventory
+on:
+  push:
+    branches: ['integration/ui070-stable-adoption']
+    paths: ['.github/workflows/ui070-stable-pin-audit.yml']
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Read exact active source pins and notification gates
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p inventory
+          cat > refs.txt <<'REFS'
+          Opsis 04816965d52e71d4f79da5208412cbb9ae0b2448
+          OpsisNewsCrawler e115096ccac9f933837fc304f257570855ae4027
+          san-shmera 0477c9efc3f50e73966f715d2289bfb5cbbac97e
+          GearWin dcc96a4c6b082c15ab6b1012c7e8203beb7ad2f0
+          Kombos fb74fb7b31f8360286e3f311b454d015e1e198c8
+          HELLENIKA 41ad752abbc098401b0d852a58485d80f11d93f7
+          Pagkosmia-Logotechnia-App 77c41bdddd063336614c5f89eba3442ca985c346
+          EnfiaPro 11d99faecb1e6a34ad2d1679f9b47763750e780a
+          OpsisMediaSuite 7d2d7fe172088979bc57fecb6e73a6106ba0dc54
+          REFS
+          while read -r repo ref; do
+            git init -q "$repo"
+            git -C "$repo" remote add origin "https://github.com/gs-applabs/$repo.git"
+            git -C "$repo" fetch --quiet --depth=1 --filter=blob:none origin "$ref"
+            test "$(git -C "$repo" rev-parse FETCH_HEAD)" = "$ref"
+            echo "=== $repo $ref ==="
+            git -C "$repo" grep -n -I -i -E '84fa9cb89627af87c28f467403c48f24ec43db8c8d0aca319652470b4f914737|7dba792bc8721780ef1f405ce485a4e7798d7ae316d3dfbfe58b5049a9c086ab|308dc500b729cbdac19b126d841d52ddedc7925af32b3da2e138eecbd3e91590|OPSIS_WPF_CANDIDATE|OpsisWpfPinned|Opsis.UI.Wpf.manifest|Opsis.UI.Wpf.admission|NotificationRouter|0\.6\.1.{0,30}(package|DLL|product|manifest|version)|Opsis.UI.{0,30}0\.6\.1' FETCH_HEAD -- '*.csproj' '*.props' '*.targets' '*.cs' '*.ps1' '*.py' '*.iss' '*.yml' '*.yaml' '*manifest.json' '*admission.json' ':(exclude)history/**' ':(exclude)docs/history/**' ':(exclude)vendor/**' ':(exclude)**/node_modules/**' ':(exclude)**/obj/**' ':(exclude)**/bin/**' > "inventory/$repo.txt" || test "$?" -eq 1
+            cat "inventory/$repo.txt"
+            rm -rf "$repo"
+          done < refs.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: exact-stable-pin-inventory
+          path: inventory/
+          if-no-files-found: error
