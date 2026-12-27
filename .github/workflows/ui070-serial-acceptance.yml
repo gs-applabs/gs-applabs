@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 240
     env:
       UI_BASE_SOURCE: 78baa56b34b8cc59a5ac1a4cb91dcda502a9bbb9
-      UI_SOURCE: eb961457bda26440828dfc0196c4b2325cefb0cb
+      UI_SOURCE: d96d01df75d681255cb981ecb022971816c794ea
       UI_DELIVERY: c5968a1b7942c087a4270c72eca8f852528e7a06
       HOST_REF: 04816965d52e71d4f79da5208412cbb9ae0b2448
       HOST_VERSION: '3.6.0.3800'
@@ -236,13 +236,34 @@ jobs:
             if ($LASTEXITCODE -ne 0) { throw 'Media npm ci failed' }
             node --test --test-concurrency=1 test/appearance-settings.test.js test/desktop-controls.test.js test/branding.test.js test/track-notification-policy.test.js 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'node-tests.log')
             if ($LASTEXITCODE -ne 0) { throw 'Media renderer regression failed' }
+            # Electron 45 package declares an explicit install-electron executable.
+            # npm ci alone installs the JS package but the previous runner lacked the runtime.
+            $electronVersion = node -p "require('./package-lock.json').packages['node_modules/electron'].version"
+            if ($LASTEXITCODE -ne 0 -or $electronVersion -ne '45.5.0') { throw 'Unexpected locked Electron version' }
+            $installedVersion = node -p "require('./node_modules/electron/package.json').version"
+            if ($LASTEXITCODE -ne 0 -or $installedVersion -ne $electronVersion) { throw 'Electron package differs from lock' }
+            if (!(Test-Path -LiteralPath 'node_modules/electron/dist/electron.exe' -PathType Leaf)) {
+              node node_modules/electron/install.js
+              if ($LASTEXITCODE -ne 0) { throw 'Locked Electron runtime installation failed' }
+            }
+            $electronRuntime = node -p "require('electron')"
+            if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $electronRuntime -PathType Leaf)) { throw 'Electron runtime missing after installation' }
+            $expectedRuntime = (Resolve-Path 'node_modules/electron/dist/electron.exe').Path
+            if ((Resolve-Path -LiteralPath $electronRuntime).Path -ne $expectedRuntime) { throw 'Unexpected external Electron executable' }
+            $env:ELECTRON_RUN_AS_NODE = '1'
+            try {
+              $actualElectronVersion = & $expectedRuntime -p 'process.versions.electron'
+              if ($LASTEXITCODE -ne 0 -or "$actualElectronVersion".Trim() -ne $electronVersion) { throw 'Electron runtime version differs from lock' }
+            } finally { Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue }
+            Write-Host "Verified Electron runtime: $electronVersion"
+            [ordered]@{packageVersion=$installedVersion;runtimeVersion="$actualElectronVersion".Trim();runtimeSha256=(Get-FileHash -LiteralPath $expectedRuntime -Algorithm SHA256).Hash} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'electron-runtime.json')
             Copy-Item $capture 'ui070-media-renderer.cjs'
             $env:UI070_MEDIA_EVIDENCE = $mediaOut
             $env:WAVEFRAME_USER_DATA = Join-Path $env:RUNNER_TEMP 'ui070-media-profile'
             $env:WAVEFRAME_NO_SPLASH = '1'
             try {
               Add-Content -LiteralPath 'main.js' -Value "`nrequire('./ui070-media-renderer.cjs');" -Encoding utf8
-              $exe = (Resolve-Path node_modules/electron/dist/electron.exe).Path
+              $exe = $expectedRuntime
               $proc = Start-Process -FilePath $exe -ArgumentList '.', '--disable-features=CalculateNativeWinOcclusion' -RedirectStandardOutput (Join-Path $mediaOut 'electron.stdout.log') -RedirectStandardError (Join-Path $mediaOut 'electron.stderr.log') -PassThru
               if (!$proc.WaitForExit(150000)) { Stop-Process -Id $proc.Id -Force; throw 'Electron renderer acceptance timed out' }
               if ($proc.ExitCode -ne 0) { Get-Content (Join-Path $mediaOut 'electron.stderr.log') -Tail 30; throw "Electron renderer exit $($proc.ExitCode)" }
