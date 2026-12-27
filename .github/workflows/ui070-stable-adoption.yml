@@ -1,0 +1,256 @@
+name: OPSIS.UI 0.7.0 stable adoption serial normal-build verification
+on:
+  push:
+    branches: [integration/ui070-stable-adoption]
+    paths:
+      - '.github/workflows/ui070-stable-adoption.yml'
+      - 'tools/roadmap/ui070-stable-normal-build.ps1'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ui070-stable-adoption-serial
+  cancel-in-progress: false
+jobs:
+  serial-windows:
+    runs-on: windows-2025
+    timeout-minutes: 240
+    env:
+      UI_SOURCE: d96d01df75d681255cb981ecb022971816c794ea
+      HOST_REF: 507f1c071b3316f485e3341f0abe690ecf353742
+      HOST_VERSION: '3.6.0.3800'
+      CRAWLER_REF: c6c0d5168e3c3c943a34959950caed0ae8036aba
+      CHRONIKOLOGIO_REF: 089a3239868702aff9a82b1055cd4f39289ee7a3
+      MEDIA_REF: 06338f6444a043726fedcf68826bbdbd8df356de
+      KOMBOS_REF: 32e2114c771716797d79496d6c25fe48bdcb076a
+      UI070_SCOPE: full
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify published stable release without rebuilding
+        id: stable_release
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $zip = 'Opsis.UI-0.7.0-net11.zip'
+          Invoke-WebRequest -UseBasicParsing -Uri 'https://github.com/gs-applabs/Opsis.UI-public/releases/download/v0.7.0/Opsis.UI-0.7.0-net11.zip' -OutFile $zip
+          if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne '2d06faf031eac240bb044aa0045a1faec55a3303a1d27f9f925b3ebcd8738252') { throw 'Stable archive mismatch' }
+          Expand-Archive $zip canonical-ui
+          $m = Get-Content canonical-ui/manifest.json -Raw | ConvertFrom-Json
+          if ($m.source -ne $env:UI_SOURCE -or $m.version -ne '0.7.0' -or $m.status -ne 'stable-core-library' -or $m.wpfAbi -ne '0.6.1.0' -or $m.winformsAbi -ne '0.1.0.0') { throw 'Stable manifest mismatch' }
+          foreach ($item in $m.files.PSObject.Properties) {
+            if ((Get-FileHash (Join-Path canonical-ui $item.Name) -Algorithm SHA256).Hash -ne $item.Value) { throw "Payload mismatch: $($item.Name)" }
+          }
+          if ((Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash -ne '1a0abf38ad63c0a3f3bf21ad08ef781cad621320c6d2e2669082027ee36a86f9') { throw 'WinForms hash mismatch' }
+          if ((Get-FileHash canonical-ui/Opsis.UI.Wpf.dll -Algorithm SHA256).Hash -ne '2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51') { throw 'WPF hash mismatch' }
+      - uses: actions/checkout@v7
+        if: env.UI070_SCOPE == 'full'
+        with:
+          repository: gs-applabs/Opsis
+          ref: ${{ env.HOST_REF }}
+          path: host
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        if: env.UI070_SCOPE == 'full'
+        with:
+          repository: gs-applabs/OpsisNewsCrawler
+          ref: ${{ env.CRAWLER_REF }}
+          path: crawler
+          persist-credentials: false
+      - uses: actions/checkout@v7
+        if: env.UI070_SCOPE == 'full'
+        with:
+          repository: gs-applabs/san-shmera
+          ref: ${{ env.CHRONIKOLOGIO_REF }}
+          path: chronikologio
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: |
+            10.0.x
+            11.0.x
+      - name: Verify committed stable UI and shared plugin contract
+        if: steps.stable_release.outcome == 'success'
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force compat-results | Out-Null
+          $refs = [ordered]@{host = $env:HOST_REF; crawler = $env:CRAWLER_REF; chronikologio = $env:CHRONIKOLOGIO_REF}
+          foreach ($dir in $refs.Keys) {
+            if ((git -C $dir rev-parse HEAD).Trim() -ne $refs[$dir]) { throw "Incorrect consumer source: $dir" }
+          }
+          $refs | ConvertTo-Json | Set-Content compat-results/source-identities.json
+          $dll = (Resolve-Path canonical-ui/Opsis.UI.dll).Path
+          $hash = (Get-FileHash $dll -Algorithm SHA256).Hash
+          if ([Reflection.AssemblyName]::GetAssemblyName($dll).Version.ToString() -ne '0.1.0.0' -or
+              [Diagnostics.FileVersionInfo]::GetVersionInfo($dll).FileVersion -ne '0.7.0.0') { throw 'Unexpected shared UI identity' }
+          $abi = (Get-FileHash host/lib/OpsisNewsCrawler.Plugin.Abstractions.dll -Algorithm SHA256).Hash
+          foreach ($dir in 'host/lib', 'crawler/libs', 'chronikologio/libs') {
+            if ((Get-FileHash "$dir/OpsisNewsCrawler.Plugin.Abstractions.dll" -Algorithm SHA256).Hash -ne $abi) { throw "Contract mismatch: $dir" }
+            if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $hash) { throw "Committed UI mismatch: $dir" }
+          }
+          Write-Host "Opsis.UI 0.7.0 SHA256: $hash"
+          "ui=$hash`nhost=$env:HOST_REF`ncrawler=$env:CRAWLER_REF`nchronikologio=$env:CHRONIKOLOGIO_REF" | Set-Content compat-results/identities.txt
+      - name: Build and test the consumers
+        if: success() && steps.stable_release.outcome == 'success'
+        shell: pwsh
+        run: |
+          # Normal build: use only the committed production pins.
+          $candidateHash = (Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash
+          foreach ($dir in 'host/lib', 'crawler/libs', 'chronikologio/libs') {
+            if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $candidateHash) { throw "Staged UI differs: $dir" }
+          }
+          foreach ($project in 'crawler/tests/OpsisNewsCrawler.Plugin.Tests/OpsisNewsCrawler.Plugin.Tests.csproj',
+            'chronikologio/tests/Chronikologio.Plugin.Tests/Chronikologio.Plugin.Tests.csproj') {
+            $label = if ($project.StartsWith('crawler/')) { 'crawler' } else { 'chronikologio' }
+            dotnet test $project -c Release -m:1 --nologo --logger "trx;LogFileName=$label.trx" --results-directory "$PWD/compat-results"
+            if ($LASTEXITCODE -ne 0) { throw "Consumer tests failed: $project" }
+            [xml]$trx = Get-Content "compat-results/$label.trx" -Raw
+            $counters = $trx.TestRun.ResultSummary.Counters
+            if ([int]$counters.total -lt 1 -or [int]$counters.passed -ne [int]$counters.total) { throw "Incomplete consumer test evidence: $label" }
+          }
+          # Normal publish: no candidate MSBuild overrides.
+          if ((Get-FileHash host/lib/Opsis.UI.dll -Algorithm SHA256).Hash -ne $candidateHash) { throw 'Host staged UI differs from verified artifact' }
+          dotnet publish host/Opsis.csproj -c Release -r win-x64 --self-contained false -o host-publish -m:1 --nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Host build failed' }
+          if ((Get-Item host-publish/Opsis.exe).VersionInfo.FileVersion -ne $env:HOST_VERSION) { throw 'Unexpected host version' }
+          dotnet publish crawler/src/OpsisNewsCrawler.OpsisPlugin/OpsisNewsCrawler.OpsisPlugin.csproj -c Release -o crawler-publish -m:1 --nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Crawler publish failed' }
+          dotnet publish chronikologio/src/Chronikologio.OpsisPlugin/Chronikologio.OpsisPlugin.csproj -c Release -o chron-publish -m:1 --nologo
+          if ($LASTEXITCODE -ne 0) { throw 'Chronikologio publish failed' }
+          $hash = (Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash
+          foreach ($dir in 'host-publish', 'crawler-publish', 'chron-publish') {
+            if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $hash) { throw "Published UI mismatch: $dir" }
+          }
+      - name: Load both plugins in the real host
+        if: success() && steps.stable_release.outcome == 'success'
+        shell: pwsh
+        run: |
+          $appData = Join-Path $env:RUNNER_TEMP 'ui070-compat-appdata'
+          $env:OPSIS_APPDATA = $appData
+          $env:OPSIS_E2E = '1'
+          $crawlerDir = Join-Path $appData 'plugins/Crawler'
+          $chronDir = Join-Path $appData 'plugins/Chronikologio'
+          New-Item -ItemType Directory -Force $crawlerDir, $chronDir | Out-Null
+          Copy-Item crawler-publish/* $crawlerDir -Force -Recurse
+          Copy-Item chron-publish/* $chronDir -Force -Recurse
+          $p = Start-Process (Resolve-Path host-publish/Opsis.exe).Path -ArgumentList '--test-plugin-widget', (Resolve-Path compat-results).Path -PassThru
+          if (-not $p.WaitForExit(150000)) { Stop-Process -Id $p.Id -Force; throw 'Plugin smoke timeout' }
+          if ($p.ExitCode -ne 0) { throw "Host exit $($p.ExitCode)" }
+          $summary = Get-Content compat-results/plugin-widget.txt -Raw
+          Write-Host $summary
+          foreach ($pattern in 'replaced=True', 'chronikologio', '\.opsisnewscrawler', 'feeds=san-simera',
+            'pluginDlls=.*chronikologio@1\.0\.0\.0', 'pluginDlls=.*\.opsisnewscrawler@1\.0\.0\.0') {
+            if ($summary -notmatch $pattern) { throw "Missing plugin evidence: $pattern" }
+          }
+          $log = Join-Path $appData 'plugins.log'
+          if (-not (Test-Path $log)) { throw 'Missing plugin log' }
+          Copy-Item $log compat-results/plugins.log
+          if (Select-String $log -Pattern 'Failed to load|failed to start|MissingMethodException|ReflectionTypeLoadException|FileLoadException' -Quiet) { throw 'Host compatibility error' }
+          # Reuse the host's existing live diagnostic, not a second loader or a disk-only proxy.
+          $evidencePath = 'compat-results/loaded-ui.json'
+          $loaded = Get-Content $evidencePath -Raw | ConvertFrom-Json
+          $mvid = [guid]::Empty
+          $hash = (Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash
+          $hostUi = (Resolve-Path host-publish/Opsis.UI.dll).Path
+          if ($loaded.schema -ne 1 -or $loaded.assemblyName -cne 'Opsis.UI' -or
+              $loaded.assemblyVersion -ne '0.1.0.0' -or $loaded.fileVersion -ne '0.7.0.0' -or
+              $loaded.loadedAssemblyCount -ne 1 -or
+              $loaded.isDefaultLoadContext -isnot [bool] -or -not $loaded.isDefaultLoadContext -or
+              $loaded.sha256 -ne $hash -or
+              -not [guid]::TryParse([string]$loaded.mvid, [ref]$mvid) -or $mvid -eq [guid]::Empty -or
+              [IO.Path]::GetFullPath([string]$loaded.location) -ne $hostUi) {
+            throw 'The host did not load exactly one canonical Opsis.UI assembly in the default context'
+          }
+          [ordered]@{
+            schema=1
+            stableSource=$env:UI_SOURCE
+            hostSource=$env:HOST_REF
+            crawlerSource=$env:CRAWLER_REF
+            chronikologioSource=$env:CHRONIKOLOGIO_REF
+            uiSha256=$hash
+            loadedUiMvid=$mvid.ToString()
+            loadedUiEvidenceSha256=(Get-FileHash $evidencePath -Algorithm SHA256).Hash
+          } | ConvertTo-Json | Set-Content compat-results/runtime-gate.json
+      - name: Serial WPF consumer acceptance on exact current sources
+        if: always() && steps.stable_release.outcome == 'success'
+        shell: pwsh
+        run: |
+          & ./tools/roadmap/ui070-stable-normal-build.ps1
+      - name: Media Suite existing design adapter and renderer tests
+        if: always() && steps.stable_release.outcome == 'success'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          if ((Get-FileHash canonical-ui/design/opsis-ui6.css -Algorithm SHA256).Hash -ne '1A7B018B755B97A540D8835B1A1E2D969E914968631AB5CDAA0B576A57126B30') { throw 'Wrong canonical CSS' }
+          git init media
+          if ($LASTEXITCODE -ne 0) { throw 'Media init' }
+          git -C media fetch --depth 1 https://github.com/gs-applabs/OpsisMediaSuite.git $env:MEDIA_REF
+          if ($LASTEXITCODE -ne 0) { throw 'Media fetch' }
+          # Force Windows CRLF checkout behavior; the vendored CSS must still stay LF by its tracked attribute.
+          git -C media -c core.autocrlf=true checkout --detach FETCH_HEAD
+          if ($LASTEXITCODE -ne 0 -or (git -C media rev-parse HEAD).Trim() -ne $env:MEDIA_REF) { throw 'Wrong Media source' }
+          $cssHash = (Get-FileHash media/renderer/opsis-ui6.css -Algorithm SHA256).Hash
+          git -C media ls-files --eol renderer/opsis-ui6.css
+          Write-Host "Media CSS actual SHA256: $cssHash"
+          if ($cssHash -ne (Get-FileHash canonical-ui/design/opsis-ui6.css -Algorithm SHA256).Hash) { throw 'Media adapter differs' }
+          if (!(Select-String -LiteralPath 'media/renderer/styles.css' -Pattern 'opsis-ui6.css' -SimpleMatch -Quiet)) { throw 'Media adapter not imported' }
+          $mediaOut = Join-Path $PWD 'serial-results/MediaSuite'
+          New-Item -ItemType Directory -Force $mediaOut | Out-Null
+          $capture = Join-Path $PWD 'tools/roadmap/ui070-stable-media-renderer.cjs'
+          Push-Location media
+          try {
+            npm ci
+            if ($LASTEXITCODE -ne 0) { throw 'Media npm ci failed' }
+            node --test --test-concurrency=1 test/appearance-settings.test.js test/desktop-controls.test.js test/branding.test.js test/track-notification-policy.test.js 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'node-tests.log')
+            if ($LASTEXITCODE -ne 0) { throw 'Media renderer regression failed' }
+            # Electron 45 package declares an explicit install-electron executable.
+            # npm ci alone installs the JS package but the previous runner lacked the runtime.
+            $electronVersion = node -p "require('./package-lock.json').packages['node_modules/electron'].version"
+            if ($LASTEXITCODE -ne 0 -or $electronVersion -ne '45.5.0') { throw 'Unexpected locked Electron version' }
+            $installedVersion = node -p "require('./node_modules/electron/package.json').version"
+            if ($LASTEXITCODE -ne 0 -or $installedVersion -ne $electronVersion) { throw 'Electron package differs from lock' }
+            if (!(Test-Path -LiteralPath 'node_modules/electron/dist/electron.exe' -PathType Leaf)) {
+              node node_modules/electron/install.js
+              if ($LASTEXITCODE -ne 0) { throw 'Locked Electron runtime installation failed' }
+            }
+            $electronRuntime = node -p "require('electron')"
+            if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $electronRuntime -PathType Leaf)) { throw 'Electron runtime missing after installation' }
+            $expectedRuntime = (Resolve-Path 'node_modules/electron/dist/electron.exe').Path
+            if ((Resolve-Path -LiteralPath $electronRuntime).Path -ne $expectedRuntime) { throw 'Unexpected external Electron executable' }
+            Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue
+            $env:UI070_ELECTRON_EXPECTED = $electronVersion
+            [ordered]@{packageVersion=$installedVersion;runtimeSha256=(Get-FileHash -LiteralPath $expectedRuntime -Algorithm SHA256).Hash} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'electron-runtime.json')
+            Copy-Item $capture 'ui070-media-renderer.cjs'
+            $env:UI070_MEDIA_EVIDENCE = $mediaOut
+            $env:WAVEFRAME_USER_DATA = Join-Path $env:RUNNER_TEMP 'ui070-media-profile'
+            $env:WAVEFRAME_NO_SPLASH = '1'
+            try {
+              Add-Content -LiteralPath 'main.js' -Value "`nrequire('./ui070-media-renderer.cjs');" -Encoding utf8
+              $exe = $expectedRuntime
+              $proc = Start-Process -FilePath $exe -ArgumentList '.', '--disable-features=CalculateNativeWinOcclusion' -RedirectStandardOutput (Join-Path $mediaOut 'electron.stdout.log') -RedirectStandardError (Join-Path $mediaOut 'electron.stderr.log') -PassThru
+              if (!$proc.WaitForExit(150000)) { Stop-Process -Id $proc.Id -Force; throw 'Electron renderer acceptance timed out' }
+              if ($proc.ExitCode -ne 0) { Get-Content (Join-Path $mediaOut 'electron.stderr.log') -Tail 30; throw "Electron renderer exit $($proc.ExitCode)" }
+              $report = Get-Content (Join-Path $mediaOut 'renderer.json') -Raw | ConvertFrom-Json
+              if ($report.source -ne $env:MEDIA_REF -or $report.status -ne 'PASS' -or $report.electronVersion -ne $electronVersion -or @($report.captures).Count -ne 4) { throw 'Electron renderer evidence missing' }
+              foreach ($captureFile in $report.captures) {
+                if (!(Test-Path (Join-Path $mediaOut $captureFile))) { throw "Missing screenshot $captureFile" }
+              }
+            } finally { git restore -- main.js }
+          } finally { Pop-Location }
+          [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;cssSha256=$cssHash;scope='Exact CSS, focused Node regressions, actual Electron DOM and four renderer captures; no physical visual acceptance';status='PASS'} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'receipt.json')
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ui070-stable-normal-build-evidence
+          path: |
+            compat-results/
+            serial-results/
+            canonical-ui/manifest.json
+          if-no-files-found: warn

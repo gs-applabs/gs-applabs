@@ -1,0 +1,18 @@
+{
+  "release": "v0.7.0",
+  "provider": "d96d01df75d681255cb981ecb022971816c794ea",
+  "releaseZipSha256": "2d06faf031eac240bb044aa0045a1faec55a3303a1d27f9f925b3ebcd8738252",
+  "status": "9/9 committed stable dependency adoption; post-adoption acceptance pending",
+  "applications": [
+    "507f1c071b3316f485e3341f0abe690ecf353742",
+    "c6c0d5168e3c3c943a34959950caed0ae8036aba",
+    "089a3239868702aff9a82b1055cd4f39289ee7a3",
+    "06338f6444a043726fedcf68826bbdbd8df356de",
+    "32e2114c771716797d79496d6c25fe48bdcb076a",
+    "efe30ec997b019c96328a7a550165722b810ab3a",
+    "a6378d2dae9022fb8704f47d6ab945d33492da44",
+    "ea5d23abfa336de0a0941f37bd19b706a5764678",
+    "82512cf07f01f382d72e159fce3953fa011e44c4"
+  ],
+  "scope": "One Windows runner, normal production builds, no provider rebuild, no pin overrides, no installer publication; native Electron version check in actual main process."
+}
