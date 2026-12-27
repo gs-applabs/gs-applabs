@@ -6,6 +6,12 @@ on:
       - '.github/workflows/ui070-serial-acceptance.yml'
       - 'tools/roadmap/ui070-serial-consumers.ps1'
   workflow_dispatch:
+    inputs:
+      scope:
+        description: Residual gate or complete revalidation
+        type: choice
+        options: [residual, full]
+        default: residual
 permissions:
   contents: read
 concurrency:
@@ -22,7 +28,9 @@ jobs:
       HOST_VERSION: '3.6.0.3800'
       CRAWLER_REF: e115096ccac9f933837fc304f257570855ae4027
       CHRONIKOLOGIO_REF: 0477c9efc3f50e73966f715d2289bfb5cbbac97e
-      MEDIA_REF: 4fc2eb3b07e2e25517fbc71f546cc69272951ec0
+      MEDIA_REF: 7d2d7fe172088979bc57fecb6e73a6106ba0dc54
+      KOMBOS_REF: fb74fb7b31f8360286e3f311b454d015e1e198c8
+      UI070_SCOPE: ${{ inputs.scope || 'residual' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -60,18 +68,21 @@ jobs:
           if ((Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash -ne '5247E328B82B742D393E59CDC730D8A5FEE4A447B114ACF31BEEA943172CE71D') { throw 'WinForms hash mismatch' }
           if ((Get-FileHash canonical-ui/Opsis.UI.Wpf.dll -Algorithm SHA256).Hash -ne '6C0C00E6119B7C95FE39920BFAFF0A3568B4535B5CBFDBFC22FFC0CD8A165A75') { throw 'WPF hash mismatch' }
       - uses: actions/checkout@v7
+        if: env.UI070_SCOPE == 'full'
         with:
           repository: gs-applabs/Opsis
           ref: ${{ env.HOST_REF }}
           path: host
           persist-credentials: false
       - uses: actions/checkout@v7
+        if: env.UI070_SCOPE == 'full'
         with:
           repository: gs-applabs/OpsisNewsCrawler
           ref: ${{ env.CRAWLER_REF }}
           path: crawler
           persist-credentials: false
       - uses: actions/checkout@v7
+        if: env.UI070_SCOPE == 'full'
         with:
           repository: gs-applabs/san-shmera
           ref: ${{ env.CHRONIKOLOGIO_REF }}
@@ -83,6 +94,7 @@ jobs:
             10.0.x
             11.0.x
       - name: Stage one UI DLL and check the shared plugin contract
+        if: env.UI070_SCOPE == 'full'
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force compat-results | Out-Null
@@ -103,6 +115,7 @@ jobs:
           Write-Host "Opsis.UI 0.7.0 SHA256: $hash"
           "ui=$hash`nhost=$env:HOST_REF`ncrawler=$env:CRAWLER_REF`nchronikologio=$env:CHRONIKOLOGIO_REF" | Set-Content compat-results/identities.txt
       - name: Build and test the consumers
+        if: env.UI070_SCOPE == 'full'
         shell: pwsh
         run: |
           # All consumers keep their original hash gate active. Only this
@@ -135,6 +148,7 @@ jobs:
             if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $hash) { throw "Published UI mismatch: $dir" }
           }
       - name: Load both plugins in the real host
+        if: env.UI070_SCOPE == 'full'
         shell: pwsh
         run: |
           $appData = Join-Path $env:RUNNER_TEMP 'ui070-compat-appdata'
@@ -185,6 +199,7 @@ jobs:
           } | ConvertTo-Json | Set-Content compat-results/runtime-gate.json
       - name: Serial WPF consumer acceptance on exact current sources
         if: always()
+        # Residual mode reruns only the newer Kombos source; older PASS receipts remain separate.
         shell: pwsh
         run: |
           & ./tools/roadmap/ui070-serial-consumers.ps1
@@ -198,19 +213,41 @@ jobs:
           if ($LASTEXITCODE -ne 0) { throw 'Media init' }
           git -C media fetch --depth 1 https://github.com/gs-applabs/OpsisMediaSuite.git $env:MEDIA_REF
           if ($LASTEXITCODE -ne 0) { throw 'Media fetch' }
-          git -C media checkout --detach FETCH_HEAD
+          # Force Windows CRLF checkout behavior; the vendored CSS must still stay LF by its tracked attribute.
+          git -C media -c core.autocrlf=true checkout --detach FETCH_HEAD
           if ($LASTEXITCODE -ne 0 -or (git -C media rev-parse HEAD).Trim() -ne $env:MEDIA_REF) { throw 'Wrong Media source' }
-          if ((Get-FileHash media/renderer/opsis-ui6.css -Algorithm SHA256).Hash -ne (Get-FileHash canonical-ui/design/opsis-ui6.css -Algorithm SHA256).Hash) { throw 'Media adapter differs' }
+          $cssHash = (Get-FileHash media/renderer/opsis-ui6.css -Algorithm SHA256).Hash
+          git -C media ls-files --eol renderer/opsis-ui6.css
+          Write-Host "Media CSS actual SHA256: $cssHash"
+          if ($cssHash -ne (Get-FileHash canonical-ui/design/opsis-ui6.css -Algorithm SHA256).Hash) { throw 'Media adapter differs' }
           if (!(Select-String media/renderer/styles.css -SimpleMatch 'opsis-ui6.css' -Quiet)) { throw 'Media adapter not imported' }
+          $mediaOut = Join-Path $PWD 'serial-results/MediaSuite'
+          New-Item -ItemType Directory -Force $mediaOut | Out-Null
+          $capture = Join-Path $PWD 'tools/roadmap/ui070-media-renderer.cjs'
           Push-Location media
           try {
             npm ci
             if ($LASTEXITCODE -ne 0) { throw 'Media npm ci failed' }
-            node --test --test-concurrency=1 test/appearance-settings.test.js test/desktop-controls.test.js test/branding.test.js
+            node --test --test-concurrency=1 test/appearance-settings.test.js test/desktop-controls.test.js test/branding.test.js test/track-notification-policy.test.js 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'node-tests.log')
             if ($LASTEXITCODE -ne 0) { throw 'Media renderer regression failed' }
+            Copy-Item $capture 'ui070-media-renderer.cjs'
+            $env:UI070_MEDIA_EVIDENCE = $mediaOut
+            $env:WAVEFRAME_USER_DATA = Join-Path $env:RUNNER_TEMP 'ui070-media-profile'
+            $env:WAVEFRAME_NO_SPLASH = '1'
+            try {
+              Add-Content -LiteralPath 'main.js' -Value "`nrequire('./ui070-media-renderer.cjs');" -Encoding utf8
+              $exe = (Resolve-Path node_modules/electron/dist/electron.exe).Path
+              $proc = Start-Process -FilePath $exe -ArgumentList '.', '--disable-features=CalculateNativeWinOcclusion' -RedirectStandardOutput (Join-Path $mediaOut 'electron.stdout.log') -RedirectStandardError (Join-Path $mediaOut 'electron.stderr.log') -PassThru
+              if (!$proc.WaitForExit(150000)) { Stop-Process -Id $proc.Id -Force; throw 'Electron renderer acceptance timed out' }
+              if ($proc.ExitCode -ne 0) { Get-Content (Join-Path $mediaOut 'electron.stderr.log') -Tail 30; throw "Electron renderer exit $($proc.ExitCode)" }
+              $report = Get-Content (Join-Path $mediaOut 'renderer.json') -Raw | ConvertFrom-Json
+              if ($report.source -ne $env:MEDIA_REF -or $report.status -ne 'PASS' -or @($report.captures).Count -ne 4) { throw 'Electron renderer evidence missing' }
+              foreach ($captureFile in $report.captures) {
+                if (!(Test-Path (Join-Path $mediaOut $captureFile))) { throw "Missing screenshot $captureFile" }
+              }
+            } finally { git restore -- main.js }
           } finally { Pop-Location }
-          New-Item -ItemType Directory -Force serial-results | Out-Null
-          [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;scope='CSS byte identity, renderer import and focused tests; no visual acceptance';status='PASS'} | ConvertTo-Json | Set-Content serial-results/MediaSuite.json
+          [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;cssSha256=$cssHash;scope='Exact CSS, focused Node regressions, actual Electron DOM and four renderer captures; no physical visual acceptance';status='PASS'} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'receipt.json')
       - uses: actions/upload-artifact@v4
         if: always()
         with:

@@ -20,7 +20,7 @@ $apps = @'
   {
     "app": "Kombos",
     "repo": "Kombos",
-    "ref": "46963a831ffd04c1f75cd1e162a65179d3bbac63",
+    "ref": "fb74fb7b31f8360286e3f311b454d015e1e198c8",
     "project": "Kombos.csproj",
     "test": "Kombos.Tests/Kombos.Tests.csproj"
   },
@@ -54,6 +54,10 @@ $apps = @'
   }
 ]
 '@ | ConvertFrom-Json
+if ($env:UI070_SCOPE -eq 'residual') {
+    $apps = @($apps | Where-Object { $_.app -eq 'Kombos' })
+    if ($apps.Count -ne 1 -or $apps[0].ref -ne $env:KOMBOS_REF) { throw 'Wrong residual candidate' }
+} elseif ($env:UI070_SCOPE -ne 'full') { throw 'Unknown acceptance scope' }
 $failed = @()
 function Check-Native([string]$message) {
     if ($LASTEXITCODE -ne 0) { throw "$message (exit $LASTEXITCODE)" }
