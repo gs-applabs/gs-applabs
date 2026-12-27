@@ -1,4 +1,4 @@
-name: OPSIS.UI 0.7.0 exact current-consumer serial acceptance
+name: OPSIS.UI 0.7.0 stable normal-build serial acceptance
 on:
   push:
     branches: [integration/ui-0.7.0-serial]
@@ -18,13 +18,13 @@ jobs:
     env:
       UI_BASE_SOURCE: 78baa56b34b8cc59a5ac1a4cb91dcda502a9bbb9
       UI_SOURCE: d96d01df75d681255cb981ecb022971816c794ea
-      UI_DELIVERY: c5968a1b7942c087a4270c72eca8f852528e7a06
-      HOST_REF: 04816965d52e71d4f79da5208412cbb9ae0b2448
+      UI_DELIVERY: 72ac15fadd9a8d97c528f6468166944a73bf9e69
+      HOST_REF: 507f1c071b3316f485e3341f0abe690ecf353742
       HOST_VERSION: '3.6.0.3800'
-      CRAWLER_REF: e115096ccac9f933837fc304f257570855ae4027
-      CHRONIKOLOGIO_REF: 0477c9efc3f50e73966f715d2289bfb5cbbac97e
-      MEDIA_REF: 7d2d7fe172088979bc57fecb6e73a6106ba0dc54
-      KOMBOS_REF: fb74fb7b31f8360286e3f311b454d015e1e198c8
+      CRAWLER_REF: c6c0d5168e3c3c943a34959950caed0ae8036aba
+      CHRONIKOLOGIO_REF: 089a3239868702aff9a82b1055cd4f39289ee7a3
+      MEDIA_REF: 06338f6444a043726fedcf68826bbdbd8df356de
+      KOMBOS_REF: 32e2114c771716797d79496d6c25fe48bdcb076a
       UI070_SCOPE: full
     steps:
       - uses: actions/checkout@v4
@@ -33,35 +33,36 @@ jobs:
       - uses: actions/checkout@v4
         with:
           repository: gs-applabs/Opsis.UI-public
-          ref: c5968a1b7942c087a4270c72eca8f852528e7a06
+          ref: 72ac15fadd9a8d97c528f6468166944a73bf9e69
           path: provider
           persist-credentials: false
           sparse-checkout: |
-            delivery/unified-0.7.0-exact
+            distribution/0.7.0/exact
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Admit exact previously certified binaries without rebuilding
+      - name: Admit official stable release payload without rebuilding
+        id: stable_provider
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
-          if ((git -C provider rev-parse HEAD).Trim() -ne $env:UI_DELIVERY) { throw 'Wrong delivery commit' }
-          $dir = 'provider/delivery/unified-0.7.0-exact'
-          $zip = "$dir/Opsis.UI-unified-0.7.0-development.zip"
-          if ((Get-FileHash $zip -Algorithm SHA256).Hash -ne 'E4A02B1190CC6CB0435279EA4A4EBAE520A7160280647EC65354BE7594B0EEE3') { throw 'Wrong immutable unified ZIP' }
-          $wzip = "$dir/Opsis.UI.Wpf-0.7.0-net11-reproducible.zip"
-          if ((Get-FileHash $wzip -Algorithm SHA256).Hash -ne 'DB07E7C5481C00B3B4C9C0656474017B96BF7A7BB6B59CBDCF06A2F6A00F3A96') { throw 'Wrong immutable WPF ZIP' }
-          Expand-Archive $zip canonical-ui
-          $m = Get-Content canonical-ui/manifest.json -Raw | ConvertFrom-Json
-          if ($m.source -ne $env:UI_BASE_SOURCE -or $m.version -ne '0.7.0' -or $m.wpfAssemblyVersion -ne '0.6.1.0' -or $m.status -ne 'development-candidate-not-release') { throw 'Wrong canonical manifest' }
+          if ((git -C provider rev-parse HEAD).Trim() -ne $env:UI_DELIVERY) { throw 'Wrong stable delivery commit' }
+          $dir = 'provider/distribution/0.7.0/exact'
+          if ((Get-FileHash "$dir/manifest.json" -Algorithm SHA256).Hash -ne '8D123F2B0F8F2373A7501CCDB262CD0E4B8954E96C9D497DE7CA8ABD6606B4B9') { throw 'Wrong released manifest' }
+          $m = Get-Content "$dir/manifest.json" -Raw | ConvertFrom-Json
+          if ($m.source -ne $env:UI_SOURCE -or $m.version -ne '0.7.0' -or $m.status -ne 'stable-core-library' -or $m.acceptanceRun -ne '52057591603') { throw 'Wrong stable manifest identity' }
           foreach ($item in $m.files.PSObject.Properties) {
-            if ((Get-FileHash (Join-Path canonical-ui $item.Name) -Algorithm SHA256).Hash -ne $item.Value) { throw "Payload mismatch: $($item.Name)" }
+            if ($item.Name -eq 'README.md') { continue }
+            if ((Get-FileHash (Join-Path $dir $item.Name) -Algorithm SHA256).Hash -ne $item.Value) { throw "Payload mismatch: $($item.Name)" }
           }
-          if ((Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash -ne '5247E328B82B742D393E59CDC730D8A5FEE4A447B114ACF31BEEA943172CE71D') { throw 'WinForms hash mismatch' }
-          if ((Get-FileHash canonical-ui/Opsis.UI.Wpf.dll -Algorithm SHA256).Hash -ne '6C0C00E6119B7C95FE39920BFAFF0A3568B4535B5CBFDBFC22FFC0CD8A165A75') { throw 'WPF hash mismatch' }
+          if ($m.files.'Opsis.UI.dll' -ne '1a0abf38ad63c0a3f3bf21ad08ef781cad621320c6d2e2669082027ee36a86f9' -or $m.files.'Opsis.UI.Wpf.dll' -ne '2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51') { throw 'Wrong stable DLL identity' }
+          Copy-Item $dir canonical-ui -Recurse
+          New-Item -ItemType Directory -Force provider-evidence | Out-Null
+          Copy-Item "$dir/manifest.json" provider-evidence/manifest.json
+          Write-Host 'Official stable core payload PASS; no provider rebuild'
       - uses: actions/checkout@v7
         if: env.UI070_SCOPE == 'full'
         with:
@@ -88,19 +89,8 @@ jobs:
           dotnet-version: |
             10.0.x
             11.0.x
-      - uses: actions/checkout@v4
-        with:
-          repository: gs-applabs/Opsis.UI-public
-          ref: ${{ env.UI_SOURCE }}
-          path: notification-provider
-          persist-credentials: false
-      - name: Rebuild and certify reconciled WinForms and WPF provider
-        id: notification_provider
-        shell: pwsh
-        run: |
-          & ./tools/roadmap/ui070-build-notification-provider.ps1
-      - name: Stage one UI DLL and check the shared plugin contract
-        if: steps.notification_provider.outcome == 'success'
+      - name: Verify committed host and plugin DLLs without replacing them
+        if: steps.stable_provider.outcome == 'success'
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force compat-results | Out-Null
@@ -116,16 +106,15 @@ jobs:
           $abi = (Get-FileHash host/lib/OpsisNewsCrawler.Plugin.Abstractions.dll -Algorithm SHA256).Hash
           foreach ($dir in 'host/lib', 'crawler/libs', 'chronikologio/libs') {
             if ((Get-FileHash "$dir/OpsisNewsCrawler.Plugin.Abstractions.dll" -Algorithm SHA256).Hash -ne $abi) { throw "Contract mismatch: $dir" }
-            Copy-Item $dll "$dir/Opsis.UI.dll" -Force
+            if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $hash) { throw "Committed dependency differs: $dir" }
           }
           Write-Host "Opsis.UI 0.7.0 SHA256: $hash"
           "ui=$hash`nhost=$env:HOST_REF`ncrawler=$env:CRAWLER_REF`nchronikologio=$env:CHRONIKOLOGIO_REF" | Set-Content compat-results/identities.txt
       - name: Build and test the consumers
-        if: success() && steps.notification_provider.outcome == 'success'
+        if: success() && steps.stable_provider.outcome == 'success'
         shell: pwsh
         run: |
-          # All consumers keep their original hash gate active. Only this
-          # isolated CI build accepts the exact artifact produced above.
+          # Actual normal build: never override production hash properties.
           $candidateHash = (Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash
           foreach ($dir in 'host/lib', 'crawler/libs', 'chronikologio/libs') {
             if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $candidateHash) { throw "Staged UI differs: $dir" }
@@ -133,28 +122,27 @@ jobs:
           foreach ($project in 'crawler/tests/OpsisNewsCrawler.Plugin.Tests/OpsisNewsCrawler.Plugin.Tests.csproj',
             'chronikologio/tests/Chronikologio.Plugin.Tests/Chronikologio.Plugin.Tests.csproj') {
             $label = if ($project.StartsWith('crawler/')) { 'crawler' } else { 'chronikologio' }
-            dotnet test $project -c Release -m:1 --nologo --logger "trx;LogFileName=$label.trx" --results-directory "$PWD/compat-results" "-p:OpsisCertifiedUiSha256=$candidateHash"
+            dotnet test $project -c Release -m:1 --nologo --logger "trx;LogFileName=$label.trx" --results-directory "$PWD/compat-results"
             if ($LASTEXITCODE -ne 0) { throw "Consumer tests failed: $project" }
             [xml]$trx = Get-Content "compat-results/$label.trx" -Raw
             $counters = $trx.TestRun.ResultSummary.Counters
             if ([int]$counters.total -lt 1 -or [int]$counters.passed -ne [int]$counters.total) { throw "Incomplete consumer test evidence: $label" }
           }
-          # CI-only candidate hash supplied as an MSBuild global property; keep ValidateCertifiedSharedUi active.
-          # The production source pin remains unchanged and publication is not authorized by this job.
+          # Build private test payloads only; application release is not authorized by this job.
           if ((Get-FileHash host/lib/Opsis.UI.dll -Algorithm SHA256).Hash -ne $candidateHash) { throw 'Host staged UI differs from verified artifact' }
-          dotnet publish host/Opsis.csproj -c Release -r win-x64 --self-contained false -o host-publish -m:1 --nologo "-p:OpsisCertifiedUiSha256=$candidateHash"
+          dotnet publish host/Opsis.csproj -c Release -r win-x64 --self-contained false -o host-publish -m:1 --nologo
           if ($LASTEXITCODE -ne 0) { throw 'Host build failed' }
           if ((Get-Item host-publish/Opsis.exe).VersionInfo.FileVersion -ne $env:HOST_VERSION) { throw 'Unexpected host version' }
-          dotnet publish crawler/src/OpsisNewsCrawler.OpsisPlugin/OpsisNewsCrawler.OpsisPlugin.csproj -c Release -o crawler-publish -m:1 --nologo "-p:OpsisCertifiedUiSha256=$candidateHash"
+          dotnet publish crawler/src/OpsisNewsCrawler.OpsisPlugin/OpsisNewsCrawler.OpsisPlugin.csproj -c Release -o crawler-publish -m:1 --nologo
           if ($LASTEXITCODE -ne 0) { throw 'Crawler publish failed' }
-          dotnet publish chronikologio/src/Chronikologio.OpsisPlugin/Chronikologio.OpsisPlugin.csproj -c Release -o chron-publish -m:1 --nologo "-p:OpsisCertifiedUiSha256=$candidateHash"
+          dotnet publish chronikologio/src/Chronikologio.OpsisPlugin/Chronikologio.OpsisPlugin.csproj -c Release -o chron-publish -m:1 --nologo
           if ($LASTEXITCODE -ne 0) { throw 'Chronikologio publish failed' }
           $hash = (Get-FileHash canonical-ui/Opsis.UI.dll -Algorithm SHA256).Hash
           foreach ($dir in 'host-publish', 'crawler-publish', 'chron-publish') {
             if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $hash) { throw "Published UI mismatch: $dir" }
           }
       - name: Load both plugins in the real host
-        if: success() && steps.notification_provider.outcome == 'success'
+        if: success() && steps.stable_provider.outcome == 'success'
         shell: pwsh
         run: |
           $appData = Join-Path $env:RUNNER_TEMP 'ui070-compat-appdata'
@@ -204,8 +192,8 @@ jobs:
             loadedUiEvidenceSha256=(Get-FileHash $evidencePath -Algorithm SHA256).Hash
           } | ConvertTo-Json | Set-Content compat-results/runtime-gate.json
       - name: Serial WPF consumer acceptance on exact current sources
-        if: always() && steps.notification_provider.outcome == 'success'
-        # Changed WPF binary requires all six consumer paths to be revalidated.
+        if: always() && steps.stable_provider.outcome == 'success'
+        # Verify the newly committed normal production dependency without candidate flags.
         shell: pwsh
         run: |
           & ./tools/roadmap/ui070-serial-consumers.ps1
@@ -250,13 +238,11 @@ jobs:
             if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $electronRuntime -PathType Leaf)) { throw 'Electron runtime missing after installation' }
             $expectedRuntime = (Resolve-Path 'node_modules/electron/dist/electron.exe').Path
             if ((Resolve-Path -LiteralPath $electronRuntime).Path -ne $expectedRuntime) { throw 'Unexpected external Electron executable' }
-            $env:ELECTRON_RUN_AS_NODE = '1'
-            try {
-              $actualElectronVersion = & $expectedRuntime -p 'process.versions.electron'
-              if ($LASTEXITCODE -ne 0 -or "$actualElectronVersion".Trim() -ne $electronVersion) { throw 'Electron runtime version differs from lock' }
-            } finally { Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue }
-            Write-Host "Verified Electron runtime: $electronVersion"
-            [ordered]@{packageVersion=$installedVersion;runtimeVersion="$actualElectronVersion".Trim();runtimeSha256=(Get-FileHash -LiteralPath $expectedRuntime -Algorithm SHA256).Hash} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'electron-runtime.json')
+            # Verify version inside the actual Electron process, not GUI stdout.
+            Remove-Item Env:ELECTRON_RUN_AS_NODE -ErrorAction SilentlyContinue
+            $env:UI070_ELECTRON_EXPECTED = $electronVersion
+            $env:UI070_ELECTRON_PATH = $expectedRuntime
+            [ordered]@{packageVersion=$installedVersion;expectedVersion=$electronVersion;runtimeSha256=(Get-FileHash -LiteralPath $expectedRuntime -Algorithm SHA256).Hash;fileVersion=[Diagnostics.FileVersionInfo]::GetVersionInfo($expectedRuntime).FileVersion} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'electron-runtime-expected.json')
             Copy-Item $capture 'ui070-media-renderer.cjs'
             $env:UI070_MEDIA_EVIDENCE = $mediaOut
             $env:WAVEFRAME_USER_DATA = Join-Path $env:RUNNER_TEMP 'ui070-media-profile'
@@ -268,6 +254,8 @@ jobs:
               if (!$proc.WaitForExit(150000)) { Stop-Process -Id $proc.Id -Force; throw 'Electron renderer acceptance timed out' }
               if ($proc.ExitCode -ne 0) { Get-Content (Join-Path $mediaOut 'electron.stderr.log') -Tail 30; throw "Electron renderer exit $($proc.ExitCode)" }
               $report = Get-Content (Join-Path $mediaOut 'renderer.json') -Raw | ConvertFrom-Json
+              $runtime = Get-Content (Join-Path $mediaOut 'electron-runtime-actual.json') -Raw | ConvertFrom-Json
+              if ($runtime.actual -ne $electronVersion -or [IO.Path]::GetFullPath([string]$runtime.executable) -ne $expectedRuntime) { throw 'Actual Electron runtime identity differs from lock' }
               if ($report.source -ne $env:MEDIA_REF -or $report.status -ne 'PASS' -or @($report.captures).Count -ne 4) { throw 'Electron renderer evidence missing' }
               foreach ($captureFile in $report.captures) {
                 if (!(Test-Path (Join-Path $mediaOut $captureFile))) { throw "Missing screenshot $captureFile" }

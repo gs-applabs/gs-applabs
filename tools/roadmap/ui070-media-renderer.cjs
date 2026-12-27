@@ -12,6 +12,13 @@ const requireCondition = (ok, message) => { if (!ok) throw new Error(message); }
 (async () => {
   requireCondition(out, 'Evidence directory required');
   fs.mkdirSync(out, {recursive:true});
+  const runtime = {expected:process.env.UI070_ELECTRON_EXPECTED,actual:process.versions.electron||null,
+    chromium:process.versions.chrome||null,executable:process.execPath};
+  fs.writeFileSync(path.join(out,'electron-runtime-actual.json'),JSON.stringify(runtime,null,2));
+  requireCondition(runtime.expected && runtime.actual===runtime.expected,
+    'Electron runtime differs from lock: expected '+runtime.expected+', actual '+runtime.actual);
+  requireCondition(runtime.chromium && path.resolve(runtime.executable).toLowerCase()===path.resolve(process.env.UI070_ELECTRON_PATH).toLowerCase(),
+    'Unexpected Electron process executable or Chromium missing');
   await app.whenReady();
   let win;
   const deadline = Date.now() + 60000;

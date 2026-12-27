@@ -1,5 +1,5 @@
-# Reuses the provider's existing explicit candidate-admission and real consumer tests.
-# One runner, no production pin changes, no release, no parallel consumer jobs.
+# Verify normal consumer builds against the exact released, committed WPF payload.
+# One runner, no hash overrides or package publication.
 $ErrorActionPreference = 'Stop'
 $root = (Get-Location).Path
 $out = Join-Path $root 'serial-results'
@@ -7,51 +7,51 @@ New-Item -ItemType Directory -Force $out | Out-Null
 $dll = (Resolve-Path 'canonical-ui/Opsis.UI.Wpf.dll').Path
 $hash = (Get-FileHash $dll -Algorithm SHA256).Hash
 $manifest = Get-Content 'provider-evidence/manifest.json' -Raw | ConvertFrom-Json
-if ($manifest.source -ne $env:UI_SOURCE -or [string]$manifest.run -ne $env:GITHUB_RUN_ID -or
-    $manifest.status -ne 'tested-development-candidate' -or
-    $hash -ne $manifest.files.'Opsis.UI.Wpf.dll') { throw 'Wrong exact tested WPF DLL' }
+if ($manifest.source -ne $env:UI_SOURCE -or $manifest.acceptanceRun -ne '52057591603' -or
+    $manifest.status -ne 'stable-core-library' -or
+    $hash -ne $manifest.files.'Opsis.UI.Wpf.dll') { throw 'Wrong exact released WPF DLL' }
 if ([Reflection.AssemblyName]::GetAssemblyName($dll).Version.ToString() -ne '0.6.1.0' -or [Diagnostics.FileVersionInfo]::GetVersionInfo($dll).FileVersion -ne '0.7.0.0') { throw 'Wrong WPF product or ABI' }
 $apps = @'
 [
   {
     "app": "GearWin",
     "repo": "GearWin",
-    "ref": "dcc96a4c6b082c15ab6b1012c7e8203beb7ad2f0",
+    "ref": "efe30ec997b019c96328a7a550165722b810ab3a",
     "project": "wpf/OptimizerWpf/OptimizerWpf.csproj",
     "test": "wpf/OptimizerWpf.Tests/OptimizerWpf.Tests.csproj"
   },
   {
     "app": "Kombos",
     "repo": "Kombos",
-    "ref": "fb74fb7b31f8360286e3f311b454d015e1e198c8",
+    "ref": "32e2114c771716797d79496d6c25fe48bdcb076a",
     "project": "Kombos.csproj",
     "test": "Kombos.Tests/Kombos.Tests.csproj"
   },
   {
     "app": "HELLENIKA",
     "repo": "HELLENIKA",
-    "ref": "41ad752abbc098401b0d852a58485d80f11d93f7",
+    "ref": "a6378d2dae9022fb8704f47d6ab945d33492da44",
     "project": "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
     "test": "tests/Hellenika.Tests/Hellenika.Tests.csproj"
   },
   {
     "app": "PGK",
     "repo": "Pagkosmia-Logotechnia-App",
-    "ref": "77c41bdddd063336614c5f89eba3442ca985c346",
+    "ref": "ea5d23abfa336de0a0941f37bd19b706a5764678",
     "project": "PGK.Desktop.Wpf/PGK.Desktop.Wpf.csproj",
     "test": ""
   },
   {
     "app": "ENFIA",
     "repo": "EnfiaPro",
-    "ref": "11d99faecb1e6a34ad2d1679f9b47763750e780a",
+    "ref": "82512cf07f01f382d72e159fce3953fa011e44c4",
     "project": "EnfiaPro.csproj",
     "test": "tests/EnfiaPro.Tests/EnfiaPro.Tests.csproj"
   },
   {
     "app": "Chronikologio-WPF",
     "repo": "san-shmera",
-    "ref": "0477c9efc3f50e73966f715d2289bfb5cbbac97e",
+    "ref": "089a3239868702aff9a82b1055cd4f39289ee7a3",
     "project": "src/Chronikologio.Wpf/Chronikologio.Wpf.csproj",
     "test": ""
   }
@@ -70,7 +70,7 @@ foreach ($app in $apps) {
     $work = Join-Path $env:RUNNER_TEMP "ui070-$label"
     $evidence = Join-Path $out $label
     New-Item -ItemType Directory -Force $evidence | Out-Null
-    $record = [ordered]@{app=$label;repo=$app.repo;source=$app.ref;provider=$env:UI_SOURCE;sha256=$hash;status='FAIL';scope='Exact candidate build and existing consumer tests; no production pin, installer or physical acceptance'}
+    $record = [ordered]@{app=$label;repo=$app.repo;source=$app.ref;provider=$env:UI_SOURCE;sha256=$hash;status='FAIL';scope='Exact normal build with committed stable pin; no installer or physical acceptance'}
     try {
         if (Test-Path $work) { throw 'Unexpected previous checkout' }
         git init $work
@@ -93,19 +93,20 @@ foreach ($app in $apps) {
                 Check-Native 'HELLENIKA fixture'
                 if (!(Test-Path Hellenika.Desktop.Wpf/Data/hellenika-content.zip)) { throw 'Missing generated corpus' }
             }
-            $args = @("-p:OpsisWpfDll=$dll",'-p:OpsisWpfCertification=true',"-p:OpsisWpfExpectedSha256=$hash")
-            if ($label -eq 'PGK') { $args += '-p:OpsisWpfCandidateProductVersion=0.7.0.0' }
-            dotnet build $app.project -c Release -m:1 --nologo @args
+            $projectDir = (Get-Item $app.project).Directory.FullName
+            $dependency = if ($label -eq 'GearWin') { Join-Path $projectDir 'libs/0.7.0/Opsis.UI.Wpf.dll' } else { Join-Path $projectDir 'libs/Opsis.UI.Wpf.dll' }
+            if ((Get-FileHash -LiteralPath $dependency -Algorithm SHA256).Hash -ne $hash) { throw 'Committed WPF dependency differs from stable release' }
+            dotnet build $app.project -c Release -m:1 --nologo
             Check-Native 'Consumer build'
             $projectDir = (Get-Item $app.project).Directory.FullName
             $copies = @(Get-ChildItem "$projectDir/bin/Release" -Recurse -Filter Opsis.UI.Wpf.dll)
-            if (!$copies.Count) { throw 'Missing deployed WPF candidate' }
+            if (!$copies.Count) { throw 'Missing deployed stable WPF DLL' }
             foreach ($copy in $copies) { if ((Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $hash) { throw 'Deployed DLL differs' } }
             $record['deployedCopies'] = $copies.Count
             if ($app.test) {
                 $testArgs = @()
                 if ($label -eq 'GearWin') { $testArgs = @('--','xUnit.ParallelizeTestCollections=false','xUnit.DiagnosticMessages=true') }
-                dotnet test $app.test -c Release -m:1 --nologo @args --logger 'trx;LogFileName=consumer.trx' --results-directory $evidence @testArgs
+                dotnet test $app.test -c Release -m:1 --nologo --logger 'trx;LogFileName=consumer.trx' --results-directory $evidence @testArgs
                 Check-Native 'Consumer tests'
                 [xml]$trx = Get-Content (Join-Path $evidence 'consumer.trx') -Raw
                 $c = $trx.TestRun.ResultSummary.Counters
@@ -113,7 +114,7 @@ foreach ($app in $apps) {
                 $record['testsPassed'] = [int]$c.passed
                 $testDir = (Get-Item $app.test).Directory.FullName
                 $testCopies = @(Get-ChildItem "$testDir/bin/Release" -Recurse -Filter Opsis.UI.Wpf.dll)
-                if (!$testCopies.Count) { throw 'Missing candidate in test output' }
+                if (!$testCopies.Count) { throw 'Missing stable DLL in test output' }
                 foreach ($copy in $testCopies) { if ((Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $hash) { throw 'Test output DLL differs' } }
             }
             if ($label -eq 'PGK') {
