@@ -6,7 +6,10 @@ $out = Join-Path $root 'serial-results'
 New-Item -ItemType Directory -Force $out | Out-Null
 $dll = (Resolve-Path 'canonical-ui/Opsis.UI.Wpf.dll').Path
 $hash = (Get-FileHash $dll -Algorithm SHA256).Hash
-if ($hash -ne '6C0C00E6119B7C95FE39920BFAFF0A3568B4535B5CBFDBFC22FFC0CD8A165A75') { throw 'Wrong exact WPF DLL' }
+$manifest = Get-Content 'provider-evidence/manifest.json' -Raw | ConvertFrom-Json
+if ($manifest.source -ne $env:UI_SOURCE -or [string]$manifest.run -ne $env:GITHUB_RUN_ID -or
+    $manifest.status -ne 'tested-development-candidate' -or
+    $hash -ne $manifest.files.'Opsis.UI.Wpf.dll') { throw 'Wrong exact tested WPF DLL' }
 if ([Reflection.AssemblyName]::GetAssemblyName($dll).Version.ToString() -ne '0.6.1.0' -or [Diagnostics.FileVersionInfo]::GetVersionInfo($dll).FileVersion -ne '0.7.0.0') { throw 'Wrong WPF product or ABI' }
 $apps = @'
 [

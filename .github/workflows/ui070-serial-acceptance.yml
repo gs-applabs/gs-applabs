@@ -6,12 +6,6 @@ on:
       - '.github/workflows/ui070-serial-acceptance.yml'
       - 'tools/roadmap/ui070-serial-consumers.ps1'
   workflow_dispatch:
-    inputs:
-      scope:
-        description: Residual gate or complete revalidation
-        type: choice
-        options: [residual, full]
-        default: residual
 permissions:
   contents: read
 concurrency:
@@ -22,7 +16,8 @@ jobs:
     runs-on: windows-2025
     timeout-minutes: 240
     env:
-      UI_SOURCE: 78baa56b34b8cc59a5ac1a4cb91dcda502a9bbb9
+      UI_BASE_SOURCE: 78baa56b34b8cc59a5ac1a4cb91dcda502a9bbb9
+      UI_SOURCE: eb961457bda26440828dfc0196c4b2325cefb0cb
       UI_DELIVERY: c5968a1b7942c087a4270c72eca8f852528e7a06
       HOST_REF: 04816965d52e71d4f79da5208412cbb9ae0b2448
       HOST_VERSION: '3.6.0.3800'
@@ -30,7 +25,7 @@ jobs:
       CHRONIKOLOGIO_REF: 0477c9efc3f50e73966f715d2289bfb5cbbac97e
       MEDIA_REF: 7d2d7fe172088979bc57fecb6e73a6106ba0dc54
       KOMBOS_REF: fb74fb7b31f8360286e3f311b454d015e1e198c8
-      UI070_SCOPE: ${{ inputs.scope || 'residual' }}
+      UI070_SCOPE: full
     steps:
       - uses: actions/checkout@v4
         with:
@@ -61,7 +56,7 @@ jobs:
           if ((Get-FileHash $wzip -Algorithm SHA256).Hash -ne 'DB07E7C5481C00B3B4C9C0656474017B96BF7A7BB6B59CBDCF06A2F6A00F3A96') { throw 'Wrong immutable WPF ZIP' }
           Expand-Archive $zip canonical-ui
           $m = Get-Content canonical-ui/manifest.json -Raw | ConvertFrom-Json
-          if ($m.source -ne $env:UI_SOURCE -or $m.version -ne '0.7.0' -or $m.wpfAssemblyVersion -ne '0.6.1.0' -or $m.status -ne 'development-candidate-not-release') { throw 'Wrong canonical manifest' }
+          if ($m.source -ne $env:UI_BASE_SOURCE -or $m.version -ne '0.7.0' -or $m.wpfAssemblyVersion -ne '0.6.1.0' -or $m.status -ne 'development-candidate-not-release') { throw 'Wrong canonical manifest' }
           foreach ($item in $m.files.PSObject.Properties) {
             if ((Get-FileHash (Join-Path canonical-ui $item.Name) -Algorithm SHA256).Hash -ne $item.Value) { throw "Payload mismatch: $($item.Name)" }
           }
@@ -93,8 +88,19 @@ jobs:
           dotnet-version: |
             10.0.x
             11.0.x
+      - uses: actions/checkout@v4
+        with:
+          repository: gs-applabs/Opsis.UI-public
+          ref: ${{ env.UI_SOURCE }}
+          path: notification-provider
+          persist-credentials: false
+      - name: Rebuild and certify reconciled WinForms and WPF provider
+        id: notification_provider
+        shell: pwsh
+        run: |
+          & ./tools/roadmap/ui070-build-notification-provider.ps1
       - name: Stage one UI DLL and check the shared plugin contract
-        if: env.UI070_SCOPE == 'full'
+        if: steps.notification_provider.outcome == 'success'
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force compat-results | Out-Null
@@ -115,7 +121,7 @@ jobs:
           Write-Host "Opsis.UI 0.7.0 SHA256: $hash"
           "ui=$hash`nhost=$env:HOST_REF`ncrawler=$env:CRAWLER_REF`nchronikologio=$env:CHRONIKOLOGIO_REF" | Set-Content compat-results/identities.txt
       - name: Build and test the consumers
-        if: env.UI070_SCOPE == 'full'
+        if: success() && steps.notification_provider.outcome == 'success'
         shell: pwsh
         run: |
           # All consumers keep their original hash gate active. Only this
@@ -148,7 +154,7 @@ jobs:
             if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $hash) { throw "Published UI mismatch: $dir" }
           }
       - name: Load both plugins in the real host
-        if: env.UI070_SCOPE == 'full'
+        if: success() && steps.notification_provider.outcome == 'success'
         shell: pwsh
         run: |
           $appData = Join-Path $env:RUNNER_TEMP 'ui070-compat-appdata'
@@ -198,8 +204,8 @@ jobs:
             loadedUiEvidenceSha256=(Get-FileHash $evidencePath -Algorithm SHA256).Hash
           } | ConvertTo-Json | Set-Content compat-results/runtime-gate.json
       - name: Serial WPF consumer acceptance on exact current sources
-        if: always()
-        # Residual mode reruns only the newer Kombos source; older PASS receipts remain separate.
+        if: always() && steps.notification_provider.outcome == 'success'
+        # Changed WPF binary requires all six consumer paths to be revalidated.
         shell: pwsh
         run: |
           & ./tools/roadmap/ui070-serial-consumers.ps1
@@ -220,7 +226,7 @@ jobs:
           git -C media ls-files --eol renderer/opsis-ui6.css
           Write-Host "Media CSS actual SHA256: $cssHash"
           if ($cssHash -ne (Get-FileHash canonical-ui/design/opsis-ui6.css -Algorithm SHA256).Hash) { throw 'Media adapter differs' }
-          if (!(Select-String media/renderer/styles.css -SimpleMatch 'opsis-ui6.css' -Quiet)) { throw 'Media adapter not imported' }
+          if (!(Select-String -LiteralPath 'media/renderer/styles.css' -Pattern 'opsis-ui6.css' -SimpleMatch -Quiet)) { throw 'Media adapter not imported' }
           $mediaOut = Join-Path $PWD 'serial-results/MediaSuite'
           New-Item -ItemType Directory -Force $mediaOut | Out-Null
           $capture = Join-Path $PWD 'tools/roadmap/ui070-media-renderer.cjs'
@@ -255,4 +261,5 @@ jobs:
           path: |
             compat-results/
             serial-results/
+            provider-evidence/
           if-no-files-found: warn
