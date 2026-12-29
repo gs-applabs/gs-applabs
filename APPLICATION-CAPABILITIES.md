@@ -93,11 +93,11 @@ For every finding record ID, app, exact commit and path/line/symbol pairs, calli
 
 | ID | App | Evidence and locations | Disposition |
 |---|---|---|---|
-| MED-DUP-001 | Media Suite | CONFIRMED_EXACT: active claude/r5-media-audit at [79e2482](https://github.com/gs-applabs/OpsisMediaSuite/tree/79e2482de22091c64170c09640eaedab6dbd92ec), renderer/convlib.js line 27 sanitizeSuffix and renderer/vidlib.js line 47 sanitizeSuffix: identical string conversion, invalid-character filtering, trailing-dot/space stripping, 40-character bound. Also present in default branch at 62aabfb7de96a84a141501f9e66b27ea2776a81c. | Keep one implementation, preserve both public exports/default suffixes; existing renderer/path-identity.js is an internal shared UMD module loaded by index.html before lazy converter libraries. Verify other browser/test entry points and add parity tests before centralizing. No code removed yet. |
+| MED-DUP-001 | Media Suite | CONSOLIDATED_SOURCE: canonical development lane `chatgpt/r41-media-source-closure` originally [06338f6](https://github.com/gs-applabs/OpsisMediaSuite/tree/06338f6444a043726fedcf68826bbdbd8df356de): `renderer/convlib.js` line 27 and `renderer/vidlib.js` line 135 contain identical sanitizeSuffix bodies. Also observed in parallel Claude ref 79e2482 and default branch 62aabfb. | [0cbb888](https://github.com/gs-applabs/OpsisMediaSuite/commit/0cbb888bc1bf30cd4860d637287192d7614c8171) moved one unchanged body to existing `renderer/path-identity.js`; removed both redundant bodies, both original public exports share one function. Existing converter test expanded to Node/browser VM parity and original defaults. Atomic commit verified on canonical branch; regression execution and parallel-lane reconciliation pending. No new release or CI queue. |
 | GW-DUP-001 | GearWin | CANDIDATE_SEMANTIC: [1f7f991](https://github.com/gs-applabs/GearWin/tree/1f7f991a8d95ba4c37b2a526eed548873fdd901a), GameSaveBackupService.cs DirSize uses EnumerateFilesNoReparse; SystemService.cs references a similar safe directory walk in QuickCleanService. Existing tools/audit/source_inventory.py already provides duplicate-window-candidates.csv and summary. | Compare actual traversal semantics, reparse protection, cancellation, inaccessible directories and callers before selecting owner. Reuse existing scanner; no confirmed dead code. |
 | HEL-DUP-001 | HELLENIKA | CANDIDATE_SEMANTIC: [e4395ce](https://github.com/gs-applabs/HELLENIKA/tree/e4395ce75be483076ef417a12f7adf2a84b7043a), App.xaml merges shared Controls.xaml and local Resources/OpsisControls.xaml. | Compare effective resource keys, intentional overrides, themes and visual regression. Retain more complete styles; not confirmed duplicate merely from both imports. |
 | CHR-DUP-001 | Chronikologio | INTENTIONAL until contrary evidence: [653fa8f](https://github.com/gs-applabs/san-shmera/tree/653fa8f8fc6537f1b930522ae0392a77d3786853), Core FeedExchange and FeedPublication cooperate via shared lease; WPF FeedWorkspace invokes FeedExchange.Build. | Preserve cooperating owner and adapter; no second feed engine found in inspected excerpts. |
-| OPS-DUP-000 | Spectrum | Search only, no confirmed redundant production body yet. | Full source scan pending. |
+| OPS-DUP-001 | Spectrum | CONFIRMED_EXACT FILE CONTENT at certified 507f1c0: `widget-sdk/catalog/day-progress/theme.css` and `widget-sdk/catalog/local-time/theme.css`, same blob cd990c7a88d8d5d0696204cb22f9e21d15449015 (350 bytes). | INTENTIONAL package-local dependency provisionally retained: each distinct widget has its own manifest and index.html directly referencing theme.css. Removing one breaks its standalone package unless canonical build-time materialization and install/load parity are verified. No duplicated functional engine found by this match. |
 | NEWS-DUP-000 | News Crawler | Search only, no confirmed redundant production body yet. | Compare actual local controls, checkpoints and notification paths on active tree. |
 | KOM-DUP-000 | Kombos | Search only; native tray presentation and router are not automatically duplicates. | Full source scan pending, preserve released Windows 5.0.0. |
 | PGK-DUP-000 | World Literature | Search only, ReaderState callers and recovery smoke are not production duplicate bodies. | Full source scan pending. |
@@ -105,3 +105,22 @@ For every finding record ID, app, exact commit and path/line/symbol pairs, calli
 | UI-DUP-000 | OPSIS.UI | Search only. Separate platform adapters and optional composition are not inherently duplicates. | Full source scan pending. |
 
 Coverage of this first pass: targeted search of ten repositories, full read of Media Suite converter modules at default branch and relevant lines of active branch, read of GearWin's existing audit script. No full repository clone, semantic reachability or branch-wide duplicate audit yet; network unavailable from local runtime. No candidate is authorized for deletion solely by this table.
+
+### 4.1 Exact-file hash census — 2026-12-29
+Each app compared **only against itself**. GitHub recursive tree read of the nine exact stable consumer commits and provider listed in section 1. HELLENIKA recursive root was truncated; separately read complete WPF, installer and tools subtrees plus two root build scripts. Filtered source suffixes cs, xaml, js/cjs/mjs/ts/tsx, py, ps1, cpp/h/hpp/c/rs, html/css, sh/bat/cmd/iss; excluded tests/fixtures, history/archive, vendor/third-party, generated/minified, bin/obj, data/corpus, samples, .github and empty blobs. This counts identical nonempty **entire file** Git blobs, not duplicated methods or unused code.
+ 
+| App | Exact baseline SHA (see section 1) | Source files compared | Identical whole-file groups |
+|---|---|---:|---:|
+| Spectrum | 507f1c0 | 442 | 1 (OPS-DUP-001) |
+| Media Suite | 06338f6 | 130 | 0 |
+| News Crawler | c6c0d51 | 202 | 0 |
+| GearWin | efe30ec | 455 | 0 |
+| Kombos | 32e2114 | 92 | 0 |
+| Chronikologio | 089a323 | 286 | 0 |
+| HELLENIKA | a6378d2 | 108 | 0 (selected source subtrees only) |
+| World Literature | ea5d23a | 134 | 0 |
+| ENFIA Pro | 82512cf | 88 | 0 |
+| OPSIS.UI | d96d01d | 388 | 0 |
+| **Total** | | **2325** | **1** |
+
+All non-HELLENIKA recursive trees were nontruncated. A zero in this census means no identical whole-file blobs within the specified scope, not zero method/semantic duplicates. Confirmed Media Suite method-level duplicate independently, now consolidated at source on canonical branch. Continue with existing GearWin lexical scanner and per-repository repeated-method, near-clone, reachability and caller audit; re-read newer branch tips and preserve strongest implementation. Do not equate lexical candidates with redundant behavior or erase cross-platform adapters. Full per-method audit, active-branch reconciliation, native execution and regression acceptance remain pending.
