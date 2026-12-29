@@ -14,6 +14,16 @@
 ## 0.1 Mandatory three-way reconciliation (owner instruction 2026-12-29)
 Before each session, for **each affected application and each active requirement**, compare (A) latest officially published stable release tag and resolved commit/installer identity, (B) current canonical development branch and exact HEAD, including outstanding parallel branches, (C) applicable active roadmap revision, requirement ID and original acceptance criteria. If no stable release exists, record NO_STABLE_RELEASE, separately record latest published product beta and archived/draft releases; never use an archive as a released production version. Compare actual source, call sites, UI/resources, settings/migrations, assets and tests on both sides, not README or version labels alone. Determine what is already released, what is new in development, what is only partial and precisely what remains. If development is behind/diverged, reconcile missing release fixes and preserve newer useful changes; don't overwrite either history. Use commit ancestry/diff as a locator, not a feature-completion metric; for truncated comparisons use trees/diffs by path. Update section 5 and the requirement rows **in place** at the end of each session, recording exact SHA/paths/receipts and residual criteria, including when a feature is removed or regresses. Only implement verified missing deltas, preserving best existing code; do not redo fulfilled criteria. Keep roadmap and TASKS.json as the requirement authority, this file as the observed implementation/evidence authority. For each requirement track release and development implementation independently from certification and deployment. Use UNASSESSED if evidence is missing; never infer NOT_IMPLEMENTED from silence. Reuse unchanged evidence by exact SHA and refresh affected rows only. 
 
+## 0.2 Unified ROADMAP 5.0 — sole active comparison authority
+Owner clarification 2026-12-29: the third side of every release/development comparison is the **complete unified [ROADMAP 5.0](docs/roadmap/R5.0/MASTER-ROADMAP.md)**, not just older roadmap lists or their carry-forward obligations. Read the live master, [TASKS.json](docs/roadmap/R5.0/TASKS.json), [R41-CARRY-FORWARD.json](docs/roadmap/R5.0/R41-CARRY-FORWARD.json) and applicable linked annexes/amendments before reconciling. R4.1 and R4.5 are incorporated in R5.0 and are not separate execution queues. Preserve every original criterion and its acceptance evidence; one canonical implementation may satisfy multiple mapped obligations only when each criterion is individually verified. Do not double-count mapped requirements, recreate retired aliases, or reduce R5-only scope to older carry-forward work.
+
+Verified source snapshot: MASTER-ROADMAP Git blob `a5b34f949de2af0e85c28edf8fffba4cd0edcee2`; TASKS Git blob `329b4b507b0bc3910171cee71dd5771e7f3e4e96`; revision `5.0-unified-R41-R45`. Refresh on changed blob/revision and owner amendments.
+- 44 original R5 requirements (34 original core/product workstreams and 10 UX owner-amendment workstreams).
+- 65 imported R4.5 requirements: 38 mapped to existing R5 owners, 27 standalone. Therefore 71 canonical coordination workstreams and 109 original R5/R4.5 requirement records, **not 174 separate tasks**.
+- R4.1 carry-forward: 103 workstream records, 100 open/unverified at source and 3 historical; 104 original packages, 312 criteria (303 active), 20 reader requirements and 38 reader app-specific gates. Reconcile under existing R5 owners without losing original acceptance.
+- Include 22 conditional integration-research records, all applicable owner amendments and product/platform annexes. Four retired aliases are read-only traceability, never new development.
+- Distinguish full, partial, missing, regression, deferred and unassessed separately for released version and development branch; verify each original functional, visual, data/security, platform and acceptance criterion. No blended progress percentage or inflated counts. Section 5 is implementation evidence, not a second roadmap.
+
 ## 1. Baseline identity and common OPSIS.UI
 Observed on 2026-12-29: exact stable provider [v0.7.0](https://github.com/gs-applabs/Opsis.UI-public/releases/tag/v0.7.0), source d96d01df75d681255cb981ecb022971816c794ea. WPF SHA256 2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51; WinForms SHA256 1a0abf38ad63c0a3f3bf21ad08ef781cad621320c6d2e2669082027ee36a86f9; Electron CSS SHA256 1a7b018b755b97a540d8835b1a1e2d969e914968631ab5cdaA0b576a57126b30 (case insensitive). FileVersion 0.7.0.0; frozen WPF ABI 0.6.1.0, WinForms ABI 0.1.0.0. Do not confuse ABI or retained rollback manifests with product version.
 [Run 52061137700](https://github.com/gs-applabs/gs-applabs/actions/runs/52061137700) completed success, one Windows job 160974187113, 4932/4932 logged automated tests, zero failed, real host/plugin load, WPF normal builds/smoke and actual Electron renderer. [Receipt](https://github.com/gs-applabs/gs-applabs/blob/integration/ui070-stable-adoption/docs/roadmap/ui070-stable-adoption-receipt.json). Exact certified baseline below, NOT assertion of latest active heads, full feature coverage or final installers. Before claiming a missing 0.7.0 pin, inspect actual project reference and current branch, compare to these commits.
@@ -152,79 +162,79 @@ Maintain one row per atomic requirement/criterion, including inherited requireme
 The initial index below is seeded from the actual [TASKS.json](docs/roadmap/R5.0/TASKS.json) blob `329b4b507b0bc3910171cee71dd5771e7f3e4e96`. `U` = UNASSESSED (no criterion-level conclusion from this ancestry audit), `NR` = no stable release baseline for reader products, not absent code. `P` may be assigned only when specific implemented and missing criteria are documented. A known code change or scoped stable UI PASS is evidence to inspect, not a blanket roadmap PASS. Rows point to original scopes/acceptance rather than redefining them.
 
 ### 5.2 Active canonical workstreams (71)
-| App/repo | Requirement ID | Release | Dev | Acceptance | Evidence / residual |
-|---|---|---|---|---|---|
-| Opsis.UI-public | CORE-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis.UI-public | CORE-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis.UI-public | CORE-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis.UI-public | CORE-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis.UI-public | CORE-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis.UI-public | CORE-06 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis | OPS-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis | OPS-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis | OPS-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis | OPS-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| GearWin | GW-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| GearWin | GW-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| GearWin | GW-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| GearWin | GW-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Kombos | KOM-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Kombos | KOM-02 | U | U | U | HEAD 31ec9ec commit message cites unified cited retrieval/project-file admission; inspect actual code and compare all original criteria. |
-| Kombos | KOM-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisNewsCrawler | NEWS-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisNewsCrawler | NEWS-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisNewsCrawler | NEWS-03 | U | U | U | HEAD ff9d428 commit message cites fresh near-move observations; inspect actual code and compare all original criteria. |
-| san-shmera | CHR-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| san-shmera | CHR-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| san-shmera | CHR-03 | U | U | U | HEAD f039a30 commit message cites private GEDCOM leaf editing; inspect actual code and compare all original criteria. |
-| EnfiaPro | ENF-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| EnfiaPro | ENF-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| EnfiaPro | ENF-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| HELLENIKA | HEL-01 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| HELLENIKA | HEL-02 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| HELLENIKA | HEL-03 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Pagkosmia-Logotechnia-App | PGK-01 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Pagkosmia-Logotechnia-App | PGK-02 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Pagkosmia-Logotechnia-App | PGK-03 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | WEB-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | WEB-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-06 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-07 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-08 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | UX-09 | U | U | U | Stable UI scoped run 52061137700 passed exact Media Suite baseline; full UX-09, later HEAD, physical and all modes not established. |
-| OpsisMediaSuite | UX-10 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis.UI-public | R45-UI-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis | R45-OPS-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis | R45-OPS-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| GearWin | R45-GW-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisMediaSuite | R45-MED-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| HELLENIKA | R45-HEL-04 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | R45-WEB-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | R45-GOV-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | R45-GOV-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| HELLENIKA | R45-LIT-01 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| HELLENIKA | R45-LIT-02 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Pagkosmia-Logotechnia-App | R45-LIT-03 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Pagkosmia-Logotechnia-App | R45-LIT-04 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | R45-LNX-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis.UI-public | R45-LNX-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | R45-LNX-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | R45-LNX-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Opsis | R45-LNX-05 | U | DEFERRED | U | Owner Linux hold for Spectrum/Crawler; no implementation admission. |
-| GearWin | R45-LNX-06 | U | DEFERRED | U | Owner Windows-only GearWin rule; native Linux system care separate future product. |
-| OpsisMediaSuite | R45-LNX-07 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Kombos | R45-LNX-08 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| OpsisNewsCrawler | R45-LNX-09 | U | DEFERRED | U | Owner Linux hold for Spectrum/Crawler; no implementation admission. |
-| san-shmera | R45-LNX-10 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| HELLENIKA | R45-LNX-11 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| Pagkosmia-Logotechnia-App | R45-LNX-12 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| EnfiaPro | R45-LNX-13 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
-| gs-applabs | R45-LNX-14 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| App/repo | Requirement ID | Origin in unified R5 | Release | Dev | Acceptance | Evidence / residual |
+|---|---|---|---|---|---|---|
+| Opsis.UI-public | CORE-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-02 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-03 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-04 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-05 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-06 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-02 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-03 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-04 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-02 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-03 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-04 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Kombos | KOM-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Kombos | KOM-02 | R5.0 original | U | U | U | HEAD 31ec9ec commit message cites unified cited retrieval/project-file admission; inspect actual code and compare all original criteria. |
+| Kombos | KOM-03 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | NEWS-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | NEWS-02 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | NEWS-03 | R5.0 original | U | U | U | HEAD ff9d428 commit message cites fresh near-move observations; inspect actual code and compare all original criteria. |
+| san-shmera | CHR-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| san-shmera | CHR-02 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| san-shmera | CHR-03 | R5.0 original | U | U | U | HEAD f039a30 commit message cites private GEDCOM leaf editing; inspect actual code and compare all original criteria. |
+| EnfiaPro | ENF-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| EnfiaPro | ENF-02 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| EnfiaPro | ENF-03 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | HEL-01 | R5.0 original | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | HEL-02 | R5.0 original | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | HEL-03 | R5.0 original | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | PGK-01 | R5.0 original | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | PGK-02 | R5.0 original | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | PGK-03 | R5.0 original | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | WEB-01 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | WEB-02 | R5.0 original | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-01 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-02 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-03 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-04 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-05 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-06 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-07 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-08 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-09 | R5.0 UX | U | U | U | Stable UI scoped run 52061137700 passed exact Media Suite baseline; full UX-09, later HEAD, physical and all modes not established. |
+| OpsisMediaSuite | UX-10 | R5.0 UX | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | R45-UI-04 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | R45-OPS-02 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | R45-OPS-04 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | R45-GW-05 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | R45-MED-05 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-HEL-04 | R4.5 standalone | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-WEB-02 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-GOV-01 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-GOV-04 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-LIT-01 | R4.5 standalone | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-LIT-02 | R4.5 standalone | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | R45-LIT-03 | R4.5 standalone | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | R45-LIT-04 | R4.5 standalone | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-01 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | R45-LNX-02 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-03 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-04 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | R45-LNX-05 | R4.5 standalone | U | DEFERRED | U | Owner Linux hold for Spectrum/Crawler; no implementation admission. |
+| GearWin | R45-LNX-06 | R4.5 standalone | U | DEFERRED | U | Owner Windows-only GearWin rule; native Linux system care separate future product. |
+| OpsisMediaSuite | R45-LNX-07 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Kombos | R45-LNX-08 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | R45-LNX-09 | R4.5 standalone | U | DEFERRED | U | Owner Linux hold for Spectrum/Crawler; no implementation admission. |
+| san-shmera | R45-LNX-10 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-LNX-11 | R4.5 standalone | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | R45-LNX-12 | R4.5 standalone | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| EnfiaPro | R45-LNX-13 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-14 | R4.5 standalone | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
 
 ### 5.3 Inherited R4.5 requirement rows (65)
 These are original obligations, not separate new development tickets. Reuse canonical parent evidence only if the specific inherited criterion is covered; assess each independently.
@@ -417,3 +427,33 @@ The carry-forward contains 104 original packages with 312 atomic criteria and 20
 | OWNER-30-VISUALIZERS | U | U | U | Compare each affected application's exact source and release against original owner amendment. |
 
 Coverage limitation: this first reconciliation resolves real release/development refs and indexes all canonical workstreams, inherited R4.5 requirements and R4.1 workstreams; it does not claim per-criterion inspection has been finished. Later sessions must replace U with actual release/dev evidence and exact missing criteria, not repeat the index creation. This section does not supersede the intra-app redundancy register in section 4. No source modification, certification queue, installer or release was started by creating this comparison.
+
+### 5.6 Unified R5 integration research and retired aliases
+Research is conditional, not a new independent implementation or certification queue. The original source contract and applicable owner criteria govern. U means release/development evidence unassessed; preserve planning admission state until actual evidence is reviewed.
+
+| Research ID | Existing canonical owners | Admission state | Release | Dev | Acceptance |
+|---|---|---|---|---|---|
+| WRI-01 | OPS-02, OPS-03, GW-01 | EXISTING_BASELINE_DELTA_ONLY | U | U | U |
+| WRI-02 | OPS-01, OPS-04, OPS-02, OPS-03 | EXISTING_BASELINE_DELTA_ONLY | U | U | U |
+| WRI-03 | GW-01, GW-02 | EXISTING_BASELINE_DELTA_ONLY | U | U | U |
+| WRI-04 | GW-03 | EXISTING_BASELINE_DELTA_ONLY | U | U | U |
+| WRI-05 | GW-01 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-06 | R45-MED-05, OPS-03, OPS-04 | EXISTING_BASELINE_DELTA_ONLY | U | U | U |
+| WRI-07 | UX-02 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-08 | UX-04, UX-06, KOM-02 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-09 | KOM-01, KOM-02 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-10 | KOM-01, KOM-03, CORE-02 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-11 | NEWS-01, NEWS-02 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-12 | NEWS-03 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-13 | CHR-01, CHR-02, HEL-01 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-14 | CHR-02 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-15 | CHR-01, NEWS-01, ENF-02 | EXISTING_BASELINE_DELTA_ONLY | U | U | U |
+| WRI-16 | HEL-01, HEL-03, ENF-03, KOM-02 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-17 | ENF-03, KOM-01 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-18 | HEL-01, HEL-03 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-19 | PGK-01, R45-LIT-01, R45-LIT-04 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-20 | PGK-02, HEL-03 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-21 | CORE-04, CORE-05, R45-UI-04 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+| WRI-22 | CORE-02, CORE-05, KOM-03, UX-03 | CONDITIONAL_RECONCILIATION_REQUIRED | U | U | U |
+
+Retired aliases (non-executable, retained for traceability): `R45-UI-02` (Existing shared motion); `R45-OPS-05` (Merged into OPS-01); `R45-NEWS-04` (Folded into NEWS-02); `R45-HEL-01` (Folded into LIT-02). No independent development or acceptance credit.
