@@ -11,6 +11,9 @@
 7. For each atomic capability, retain stable ID, aliases, platforms, owning repo/ref/SHA, exact source symbols/paths, UI route, configuration/data owner, common dependencies, tests/receipts, status, missing delta, last verified date. Record all capabilities including existing hidden/advanced features; enumerate per-app UI destinations and controls, presets, visualizations, workflows, integrations and failure modes. Missing fields are UNKNOWN, not absent. Archive, fixture, generated and vendored copies are classified separately; do not remove blindly.
 8. Universal rules: one balloon per event with common OPSIS.UI routing where compatible, no parallel native/custom notification; preserve branding, local languages, accessibility and quiet settings. Code and visuals first; one consolidated serial Windows runner per candidate, no duplicate queues. Platform-specific acceptance and licenses remain mandatory. Windows-only GearWin, Crawler/Spectrum Linux hold, separate native reader Linux lanes; Kombos Linux separately verify. Existing owner decisions and release locks remain in force.
 
+## 0.1 Mandatory three-way reconciliation (owner instruction 2026-12-29)
+Before each session, for **each affected application and each active requirement**, compare (A) latest officially published stable release tag and resolved commit/installer identity, (B) current canonical development branch and exact HEAD, including outstanding parallel branches, (C) applicable active roadmap revision, requirement ID and original acceptance criteria. If no stable release exists, record NO_STABLE_RELEASE, separately record latest published product beta and archived/draft releases; never use an archive as a released production version. Compare actual source, call sites, UI/resources, settings/migrations, assets and tests on both sides, not README or version labels alone. Determine what is already released, what is new in development, what is only partial and precisely what remains. If development is behind/diverged, reconcile missing release fixes and preserve newer useful changes; don't overwrite either history. Use commit ancestry/diff as a locator, not a feature-completion metric; for truncated comparisons use trees/diffs by path. Update section 5 and the requirement rows **in place** at the end of each session, recording exact SHA/paths/receipts and residual criteria, including when a feature is removed or regresses. Only implement verified missing deltas, preserving best existing code; do not redo fulfilled criteria. Keep roadmap and TASKS.json as the requirement authority, this file as the observed implementation/evidence authority. For each requirement track release and development implementation independently from certification and deployment. Use UNASSESSED if evidence is missing; never infer NOT_IMPLEMENTED from silence. Reuse unchanged evidence by exact SHA and refresh affected rows only. 
+
 ## 1. Baseline identity and common OPSIS.UI
 Observed on 2026-12-29: exact stable provider [v0.7.0](https://github.com/gs-applabs/Opsis.UI-public/releases/tag/v0.7.0), source d96d01df75d681255cb981ecb022971816c794ea. WPF SHA256 2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51; WinForms SHA256 1a0abf38ad63c0a3f3bf21ad08ef781cad621320c6d2e2669082027ee36a86f9; Electron CSS SHA256 1a7b018b755b97a540d8835b1a1e2d969e914968631ab5cdaA0b576a57126b30 (case insensitive). FileVersion 0.7.0.0; frozen WPF ABI 0.6.1.0, WinForms ABI 0.1.0.0. Do not confuse ABI or retained rollback manifests with product version.
 [Run 52061137700](https://github.com/gs-applabs/gs-applabs/actions/runs/52061137700) completed success, one Windows job 160974187113, 4932/4932 logged automated tests, zero failed, real host/plugin load, WPF normal builds/smoke and actual Electron renderer. [Receipt](https://github.com/gs-applabs/gs-applabs/blob/integration/ui070-stable-adoption/docs/roadmap/ui070-stable-adoption-receipt.json). Exact certified baseline below, NOT assertion of latest active heads, full feature coverage or final installers. Before claiming a missing 0.7.0 pin, inspect actual project reference and current branch, compare to these commits.
@@ -124,3 +127,293 @@ Each app compared **only against itself**. GitHub recursive tree read of the nin
 | **Total** | | **2325** | **1** |
 
 All non-HELLENIKA recursive trees were nontruncated. A zero in this census means no identical whole-file blobs within the specified scope, not zero method/semantic duplicates. Confirmed Media Suite method-level duplicate independently, now consolidated at source on canonical branch. Continue with existing GearWin lexical scanner and per-repository repeated-method, near-clone, reachability and caller audit; re-read newer branch tips and preserve strongest implementation. Do not equate lexical candidates with redundant behavior or erase cross-platform adapters. Full per-method audit, active-branch reconciliation, native execution and regression acceptance remain pending.
+
+## 5. Release ↔ development ↔ roadmap reconciliation — living evidence
+Last observation: 2026-12-29. Baselines below were obtained from GitHub latest-release API, published release lists for readers, resolved tag commits and direct branch/compare API reads. Selected development refs are observed lanes, not a guarantee of sole/current owner across all parallel branches. Resolve and compare actual active HEAD every time. Counts are ancestry, never requirement progress. Product release status is independent of test or installer certification. Linux-specific development/ref and release baselines remain UNASSESSED; add separate platform rows without assigning Windows results to Linux.
+
+| Application | Latest stable release (beta explicitly labeled) / exact tag commit | Observed development lane / exact HEAD | Ahead / behind release | Reconciliation note |
+|---|---|---|---:|---|
+| Spectrum | [v3.0.1.3645](https://github.com/gs-applabs/Opsis/releases/tag/v3.0.1.3645) / [e9a95ea](https://github.com/gs-applabs/Opsis/commit/e9a95ead9b0f088e4e20d019809abf9779fd1a02) | `develop/3.6.0.3800` / [507f1c0](https://github.com/gs-applabs/Opsis/commit/507f1c071b3316f485e3341f0abe690ecf353742) | 1310 / 0 | 300-file compare cap; inspect exact paths |
+| Media Suite | [v3.1.1](https://github.com/gs-applabs/OpsisMediaSuite/releases/tag/v3.1.1) / [1f9cd67](https://github.com/gs-applabs/OpsisMediaSuite/commit/1f9cd67d9303c3e7953a88ae19b95896e23ce143) | `chatgpt/r41-media-source-closure` / [0cbb888](https://github.com/gs-applabs/OpsisMediaSuite/commit/0cbb888bc1bf30cd4860d637287192d7614c8171) | 130 / 0 | MED-DUP-001 consolidated after stable UI acceptance; regression execution pending |
+| News Crawler | [v0.31.0](https://github.com/gs-applabs/OpsisNewsCrawler/releases/tag/v0.31.0) / [920affa](https://github.com/gs-applabs/OpsisNewsCrawler/commit/920affa2ec68b73f008da816a7991dc28c37dd0d) | `r5/crawler-owner-20261223` / [ff9d428](https://github.com/gs-applabs/OpsisNewsCrawler/commit/ff9d428e690f12cfdf0e5ea5b9c8bbdc9a010562) | 318 / 0 | Later HEAD than stable UI baseline; verify pin/criteria |
+| GearWin | [v7.1.1](https://github.com/gs-applabs/GearWin/releases/tag/v7.1.1) / [e5de23d](https://github.com/gs-applabs/GearWin/commit/e5de23d260a81c41c7a1bbe52b3bbdcc3087c725) | `claude/gearwin-7.5-r5fix` / [6307099](https://github.com/gs-applabs/GearWin/commit/6307099cceaa9d1d4db916efde844e8bedabd2c4) | 1136 / 0 | 300-file compare cap; compare with stable UI commit efe30ec; canonical owner lane still to reconcile |
+| Kombos Windows | [v5.0.0](https://github.com/gs-applabs/Kombos/releases/tag/v5.0.0) / [f710726](https://github.com/gs-applabs/Kombos/commit/f71072649c0f1f958c7b56b7c76c25a1289102b7) | `chatgpt/r41-source-closure-51` / [31ec9ec](https://github.com/gs-applabs/Kombos/commit/31ec9ec5ec60d823945e724d7d0dc380e0fcdc16) | 24 / 0 | Development only; published 5.0.0 remains intact |
+| Chronikologio | [v2.0.0](https://github.com/gs-applabs/san-shmera/releases/tag/v2.0.0) / [28110ef](https://github.com/gs-applabs/san-shmera/commit/28110ef970f07f13cf4d10c69a45168abb2b1f3c) | `integration/r5-chronikologio` / [f039a30](https://github.com/gs-applabs/san-shmera/commit/f039a302106175a624ff9db9ed79f0df26555b34) | 182 / 0 | Compare actual GEDCOM and earlier features against original criteria |
+| HELLENIKA | [v1.1.2-beta](https://github.com/gs-applabs/HELLENIKA/releases/tag/v1.1.2-beta) / [c33056b](https://github.com/gs-applabs/HELLENIKA/commit/c33056bd19bd08378e3bde54389ead211825a806) | `integration/r41-reader-main-reconciled` / [a6378d2](https://github.com/gs-applabs/HELLENIKA/commit/a6378d2dae9022fb8704f47d6ab945d33492da44) | 1087 / 0 | NO_STABLE_RELEASE; published beta comparison only; 300-file cap |
+| World Literature | NO_STABLE_RELEASE | `integration/r41-reader-main-reconciled` / [ea5d23a](https://github.com/gs-applabs/Pagkosmia-Logotechnia-App/commit/ea5d23abfa336de0a0941f37bd19b706a5764678) | N/A | NO_STABLE_RELEASE; archive prereleases exist, newest published archive pgk-archive-v0.8.0-beta; no production baseline inferred |
+| ENFIA Pro | [v3.3.0](https://github.com/gs-applabs/EnfiaPro/releases/tag/v3.3.0) / [fdc747f](https://github.com/gs-applabs/EnfiaPro/commit/fdc747f6125d25bc5ab506c7f6b37bed342db9b9) | `r41/current-release-repair` / [82512cf](https://github.com/gs-applabs/EnfiaPro/commit/82512cf07f01f382d72e159fce3953fa011e44c4) | 1 / 5 | DIVERGED: reconcile five release-side commits and stable UI commit; no blind merge |
+| OPSIS.UI | [v0.7.0](https://github.com/gs-applabs/Opsis.UI-public/releases/tag/v0.7.0) / [b02a784](https://github.com/gs-applabs/Opsis.UI-public/commit/b02a784beb7c1badc1364a7126b7bcf64a08f1c4) | `feat/r5-core-ui` / [3ed58fe](https://github.com/gs-applabs/Opsis.UI-public/commit/3ed58fef09562d19d28091c9a2ccce6e48f196a2) | 0 / 6 | BEHIND release; old feature lane, not proven canonical current development. Determine owner before changes |
+
+Additional provider observations: OPSIS.UI `main` [551470b](https://github.com/gs-applabs/Opsis.UI-public/commit/551470bf82cc1587bc928ff492dc078c4e08d023) is 2 ahead / 258 behind v0.7.0; `integration/r3-glass-composition` [f281e97](https://github.com/gs-applabs/Opsis.UI-public/commit/f281e9775a1251984ccb18b79e7b8ab95a4a6a42) is 0 ahead / 285 behind. Do not select either by name alone. No merge or promotion performed by this audit.
+
+### 5.1 Requirement-level status contract
+Maintain one row per atomic requirement/criterion, including inherited requirements and owner amendments. Columns: ID; released state (RELEASED_FULL, RELEASED_PARTIAL, VERIFIED_ABSENT, NO_STABLE_RELEASE, UNASSESSED); development state (IMPLEMENTED_FULL, IMPLEMENTED_PARTIAL, VERIFIED_NOT_IMPLEMENTED, DEFERRED, BLOCKED, REGRESSED, UNASSESSED); acceptance state (NOT_RUN, PARTIAL, PASS scoped to exact SHA, FAIL, UNASSESSED); exact evidence and residual action. Implementation full requires all original functional and visual subcriteria satisfied, not certification alone. PASS requires original gate evidence; final published release separately verified. A completed source requirement with tests outstanding is not reimplemented. For partial, explicitly list done and missing subcriteria, and preserve previous accepted code; keep original requirement ID and link to source authority. For actual regression, record lost released behavior and recovery source. If a criterion is known absent only on one side, do not generalize to other platforms. No artificial percentages; counts by state from verified atomic criteria only. 
+
+The initial index below is seeded from the actual [TASKS.json](docs/roadmap/R5.0/TASKS.json) blob `329b4b507b0bc3910171cee71dd5771e7f3e4e96`. `U` = UNASSESSED (no criterion-level conclusion from this ancestry audit), `NR` = no stable release baseline for reader products, not absent code. `P` may be assigned only when specific implemented and missing criteria are documented. A known code change or scoped stable UI PASS is evidence to inspect, not a blanket roadmap PASS. Rows point to original scopes/acceptance rather than redefining them.
+
+### 5.2 Active canonical workstreams (71)
+| App/repo | Requirement ID | Release | Dev | Acceptance | Evidence / residual |
+|---|---|---|---|---|---|
+| Opsis.UI-public | CORE-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | CORE-06 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | OPS-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | GW-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Kombos | KOM-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Kombos | KOM-02 | U | U | U | HEAD 31ec9ec commit message cites unified cited retrieval/project-file admission; inspect actual code and compare all original criteria. |
+| Kombos | KOM-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | NEWS-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | NEWS-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | NEWS-03 | U | U | U | HEAD ff9d428 commit message cites fresh near-move observations; inspect actual code and compare all original criteria. |
+| san-shmera | CHR-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| san-shmera | CHR-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| san-shmera | CHR-03 | U | U | U | HEAD f039a30 commit message cites private GEDCOM leaf editing; inspect actual code and compare all original criteria. |
+| EnfiaPro | ENF-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| EnfiaPro | ENF-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| EnfiaPro | ENF-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | HEL-01 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | HEL-02 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | HEL-03 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | PGK-01 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | PGK-02 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | PGK-03 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | WEB-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | WEB-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-06 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-07 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-08 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | UX-09 | U | U | U | Stable UI scoped run 52061137700 passed exact Media Suite baseline; full UX-09, later HEAD, physical and all modes not established. |
+| OpsisMediaSuite | UX-10 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | R45-UI-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | R45-OPS-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | R45-OPS-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| GearWin | R45-GW-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisMediaSuite | R45-MED-05 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-HEL-04 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-WEB-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-GOV-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-GOV-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-LIT-01 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-LIT-02 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | R45-LIT-03 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | R45-LIT-04 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-01 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis.UI-public | R45-LNX-02 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-03 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-04 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Opsis | R45-LNX-05 | U | DEFERRED | U | Owner Linux hold for Spectrum/Crawler; no implementation admission. |
+| GearWin | R45-LNX-06 | U | DEFERRED | U | Owner Windows-only GearWin rule; native Linux system care separate future product. |
+| OpsisMediaSuite | R45-LNX-07 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Kombos | R45-LNX-08 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| OpsisNewsCrawler | R45-LNX-09 | U | DEFERRED | U | Owner Linux hold for Spectrum/Crawler; no implementation admission. |
+| san-shmera | R45-LNX-10 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| HELLENIKA | R45-LNX-11 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| Pagkosmia-Logotechnia-App | R45-LNX-12 | NR | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| EnfiaPro | R45-LNX-13 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+| gs-applabs | R45-LNX-14 | U | U | U | Evaluate original criteria against both exact refs; record only missing delta. |
+
+### 5.3 Inherited R4.5 requirement rows (65)
+These are original obligations, not separate new development tickets. Reuse canonical parent evidence only if the specific inherited criterion is covered; assess each independently.
+| Original ID | Canonical parent | Release | Dev | Acceptance | Evidence / residual |
+|---|---|---|---|---|---|
+| R45-UI-01 | CORE-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-UI-03 | OPS-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-UI-04 | R45-UI-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-OPS-01 | OPS-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-OPS-02 | R45-OPS-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-OPS-03 | OPS-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-OPS-04 | R45-OPS-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-OPS-06 | OPS-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GW-01 | GW-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GW-02 | GW-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GW-03 | GW-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GW-04 | GW-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GW-05 | R45-GW-05 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-MED-01 | UX-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-MED-02 | UX-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-MED-03 | UX-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-MED-04 | UX-05 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-MED-05 | R45-MED-05 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-KOM-01 | KOM-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-KOM-02 | KOM-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-KOM-03 | KOM-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-KOM-04 | KOM-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-NEWS-01 | NEWS-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-NEWS-02 | NEWS-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-NEWS-03 | NEWS-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-CHR-01 | CHR-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-CHR-02 | CHR-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-CHR-03 | CHR-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-CHR-04 | CHR-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-HEL-02 | HEL-01 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-HEL-03 | HEL-02 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-HEL-04 | R45-HEL-04 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-PGK-01 | PGK-03 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-PGK-02 | PGK-01 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-PGK-03 | PGK-01 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-PGK-04 | PGK-03 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-ENF-01 | ENF-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-ENF-02 | ENF-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-ENF-03 | ENF-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-ENF-04 | ENF-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-WEB-01 | WEB-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-WEB-02 | R45-WEB-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-WEB-03 | WEB-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GOV-01 | R45-GOV-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GOV-02 | CORE-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GOV-03 | CORE-05 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-GOV-04 | R45-GOV-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LIT-01 | R45-LIT-01 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LIT-02 | R45-LIT-02 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LIT-03 | R45-LIT-03 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LIT-04 | R45-LIT-04 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-01 | R45-LNX-01 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-02 | R45-LNX-02 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-03 | R45-LNX-03 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-04 | R45-LNX-04 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-05 | R45-LNX-05 | U | DEFERRED | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-06 | R45-LNX-06 | U | DEFERRED | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-07 | R45-LNX-07 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-08 | R45-LNX-08 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-09 | R45-LNX-09 | U | DEFERRED | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-10 | R45-LNX-10 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-11 | R45-LNX-11 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-12 | R45-LNX-12 | NR | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-13 | R45-LNX-13 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+| R45-LNX-14 | R45-LNX-14 | U | U | U | Inspect original scope and criteria; no duplicate implementation. |
+
+### 5.4 R4.1 carry-forward (103)
+Authority: [R41-CARRY-FORWARD.json](docs/roadmap/R5.0/R41-CARRY-FORWARD.json) blob `f34014460cd7eae485318f8ea9336dca8391553e`. Original historical status is retained there; U here means a **new release/development comparison not yet completed**, not that prior evidence is erased. Carry-forward mapping does not imply semantic equivalence or completion. Historical-only entries do not generate work.
+| Original workstream | Parent | Execution repo | Release | Dev | Acceptance | Evidence / residual |
+|---|---|---|---|---|---|---|
+| GOV-AUDIT | R45-GOV-01 | gs-applabs | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GOV-OWNERSHIP | R45-GOV-04 | gs-applabs | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GOV-DISTRIBUTION | CORE-06 | gs-applabs | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GOV-SECURITY | CORE-02 | gs-applabs | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GOV-QA | CORE-05 | gs-applabs | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| UI-PRODUCER | CORE-04 | Opsis.UI-public | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GearWin-UI-ADOPTION | CORE-04 | GearWin | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Kombos-UI-ADOPTION | CORE-04 | Kombos | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-UI-ADOPTION | CORE-04 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-UI-ADOPTION | CORE-04 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O01 | R45-GOV-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O02 | OPS-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O03 | OPS-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O04 | OPS-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O05 | OPS-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O06 | CORE-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O07 | OPS-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O08 | OPS-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O09 | OPS-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O10 | CORE-02 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| CINEMATIC | OPS-03 | Opsis.UI-public | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O14 | CORE-06 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-ACCEPT | CORE-05 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-M01 | UX-09 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-M02 | UX-02 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-M03 | UX-03 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-M04 | UX-05 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-M05 | CORE-02 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-ACCEPT | UX-10 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisNewsCrawler-N01 | CORE-04 | OpsisNewsCrawler | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisNewsCrawler-N02 | NEWS-03 | OpsisNewsCrawler | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisNewsCrawler-N03 | NEWS-02 | OpsisNewsCrawler | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisNewsCrawler-N04 | CORE-02 | OpsisNewsCrawler | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisNewsCrawler-ACCEPT | CORE-05 | OpsisNewsCrawler | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| san-shmera-CULTURAL | CHR-01 | san-shmera | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| san-shmera-C02 | CHR-01 | san-shmera | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| san-shmera-ACCEPT | CORE-05 | san-shmera | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GearWin-W01 | GW-03 | GearWin | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GearWin-W02 | GW-02 | GearWin | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GearWin-W03 | GW-03 | GearWin | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GearWin-ACCEPT | CORE-05 | GearWin | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Kombos-K01 | KOM-03 | Kombos | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Kombos-K02 | KOM-03 | Kombos | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Kombos-K03 | CORE-01 | Kombos | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Kombos-ACCEPT | CORE-05 | Kombos | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-E01 | ENF-01 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-E02 | ENF-01 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-E03 | ENF-01 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-E04 | ENF-03 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-E05 | ENF-01 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-CORPUS | HEL-02 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-CORPUS | PGK-01 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-EDITORIAL | PGK-02 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-READER | HEL-03 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-ACCEPT | CORE-05 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-ACCEPT | CORE-05 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| gs-applabs-D01 | WEB-01 | gs-applabs | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| gs-applabs-ACCEPT | WEB-02 | gs-applabs | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HIST-OpsisAppearance |  |  | U | HISTORICAL_ONLY | U | Read-only retained evidence; no new work. |
+| HIST-OpsisMediaPlayerPro |  |  | U | HISTORICAL_ONLY | U | Read-only retained evidence; no new work. |
+| HIST-- |  |  | U | HISTORICAL_ONLY | U | Read-only retained evidence; no new work. |
+| Opsis-O16 | R45-GOV-01 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O17 | CORE-06 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O18 | CORE-05 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O19 | CORE-05 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O20 | CORE-03 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O21 | CORE-06 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O22 | CORE-05 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-UI-ADOPTION | CORE-04 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O24 | OPS-03 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O25 | OPS-04 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O26 | OPS-04 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O27 | R45-MED-05 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Opsis-O28 | CORE-02 | Opsis | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisNewsCrawler-UI-ADOPTION | CORE-04 | OpsisNewsCrawler | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisNewsCrawler-N07 | NEWS-01 | OpsisNewsCrawler | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-UI-ADOPTION | CORE-04 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| OpsisMediaSuite-M08 | UX-09 | OpsisMediaSuite | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| san-shmera-UI-ADOPTION | CORE-04 | san-shmera | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| GearWin-W05 | GW-03 | GearWin | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Kombos-K05 | KOM-03 | Kombos | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-E06 | ENF-01 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| EnfiaPro-E07 | ENF-03 | EnfiaPro | U | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-READER | PGK-02 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-UI-ADOPTION | CORE-04 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-BRANDING | CORE-04 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-BRANDING | CORE-04 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-CONTROLS | CORE-04 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-CONTROLS | CORE-04 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-THEMES | CORE-04 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-THEMES | CORE-04 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-READER-LAYOUT | CORE-04 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-READER-LAYOUT | CORE-04 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-LIBRARY | HEL-02 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-LIBRARY | PGK-01 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-ATLAS-READER | HEL-03 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-ATLAS-READER | PGK-03 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-PERFORMANCE | CORE-05 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-PERFORMANCE | CORE-05 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-ACCESSIBILITY | CORE-04 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-ACCESSIBILITY | CORE-04 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| HELLENIKA-INSTALLER | CORE-06 | HELLENIKA | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+| Pagkosmia-Logotechnia-App-INSTALLER | CORE-06 | Pagkosmia-Logotechnia-App | NR | U | U | Reconcile linked original packages/criteria and reader requirements individually. |
+
+### 5.5 Criterion and amendment completion rule
+The carry-forward contains 104 original packages with 312 atomic criteria and 20 reader requirements. As each workstream is audited, expand the relevant row with **every original criterion ID**, its independent release/dev/test state and exact residual. Never substitute parent-level progress for those criteria. Include all applicable owner amendments and current additional requirements; reference the original authority, not new roadmap IDs. Retired aliases stay historical.
+
+| Owner amendment ID | Release | Dev | Acceptance | Evidence / residual |
+|---|---|---|---|---|
+| LIB-PRINT-01 | U | U | U | Compare each affected application's exact source and release against original owner amendment. |
+| INTRO-BRAND-01 | U | U | U | Compare each affected application's exact source and release against original owner amendment. |
+| OPS-READY-01 | U | U | U | Compare each affected application's exact source and release against original owner amendment. |
+| PGK-RETIRE-ASSET-EXCEPTION-01 | U | U | U | Compare each affected application's exact source and release against original owner amendment. |
+| PGK-PUBLIC-ONLY-STORAGE-01 | U | U | U | Compare each affected application's exact source and release against original owner amendment. |
+| OWNER-30-VISUALIZERS | U | U | U | Compare each affected application's exact source and release against original owner amendment. |
+
+Coverage limitation: this first reconciliation resolves real release/development refs and indexes all canonical workstreams, inherited R4.5 requirements and R4.1 workstreams; it does not claim per-criterion inspection has been finished. Later sessions must replace U with actual release/dev evidence and exact missing criteria, not repeat the index creation. This section does not supersede the intra-app redundancy register in section 4. No source modification, certification queue, installer or release was started by creating this comparison.
