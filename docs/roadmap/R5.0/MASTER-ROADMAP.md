@@ -1,6 +1,8 @@
 # GS APP LABS — MASTER ROADMAP 5.0
 SOLE ACTIVE MASTER — UNIFIED R4.1 + R4.5 + R5.0 — 2026-12-21 — Premium, local-first, professional applications
 
+**Mandatory product priority — release-nearest (owner 2026-12-29):** follow section 0.3 of [APPLICATION-CAPABILITIES.md](https://github.com/gs-applabs/gs-applabs/blob/main/APPLICATION-CAPABILITIES.md). Select the nearest viable complete release by verified remaining roadmap requirements, code, UI/content, installer and exact acceptance evidence. Work on one product until its closure/certification; switch only for explicit owner direction or a documented blocker. This overrides older fixed product ordering, not safety, platform holds, release locks or acceptance gates. Reassess upon material changes and record the reason in the same registry. No duplicate CI queues or automatic publication.
+
 ## P0 — old World Literature repo retirement (verification resumed; deletion gated)
 **OWNER HOLD — 2026-12-21:** Owner is using another computer; defer local backup and deletion until the owner explicitly resumes. Keep both repositories unchanged; public remains the sole development owner. R5 active development proceeds for unrelated work; this hold does not waive backup, retirement or release acceptance gates. Do not delete either repository while HOLD remains.
 
