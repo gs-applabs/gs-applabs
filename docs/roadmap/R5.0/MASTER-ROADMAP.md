@@ -1,6 +1,8 @@
 # GS APP LABS — MASTER ROADMAP 5.0
 SOLE ACTIVE MASTER — UNIFIED R4.1 + R4.5 + R5.0 — 2026-12-21 — Premium, local-first, professional applications
 
+**Mandatory full-portfolio evaluation gate (owner 2026-12-29):** before resuming product development, complete the three-way evaluation of all active applications under [APPLICATION-CAPABILITIES.md](https://github.com/gs-applabs/gs-applabs/blob/main/APPLICATION-CAPABILITIES.md), sections 0.4 and 5.9. Only then select the nearest viable release and proceed one application at a time. Existing historical scoped evidence must be preserved; no duplicate source work, new product changes, additional certification queues or release promotion until the evaluation gate is satisfied or the owner explicitly overrides it.
+
 **Mandatory product priority — release-nearest (owner 2026-12-29):** follow section 0.3 of [APPLICATION-CAPABILITIES.md](https://github.com/gs-applabs/gs-applabs/blob/main/APPLICATION-CAPABILITIES.md). Select the nearest viable complete release by verified remaining roadmap requirements, code, UI/content, installer and exact acceptance evidence. Work on one product until its closure/certification; switch only for explicit owner direction or a documented blocker. This overrides older fixed product ordering, not safety, platform holds, release locks or acceptance gates. Reassess upon material changes and record the reason in the same registry. No duplicate CI queues or automatic publication.
 
 ## P0 — old World Literature repo retirement (verification resumed; deletion gated)
