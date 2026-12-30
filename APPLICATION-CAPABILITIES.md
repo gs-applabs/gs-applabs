@@ -1072,4 +1072,7 @@ Reader requirements (20 original; each applicable reader evaluated independently
 
 **News Crawler open PR ancestry triage (2026-12-30):** 29/30 exact PR heads found in 811 reachable commits from ff9d428 (read 10 pages). Contained PR numbers: #62, #49, #48, #47, #44, #43, #42, #40, #39, #38, #37, #36, #35, #34, #32, #29, #28, #27, #26, #25, #24, #23, #22, #9, #8, #7, #6, #5, #4. Remaining direct compares: #64 32914a3 diverged 142/2. 0 outside scanned ancestry remain unclassified. Reachability is not proof every feature survives subsequent edits; inspect only unique changes or regressions, never merge an old ancestor blindly. No PR closed, merged or modified.
 
+
+**Chronikologio open PR ancestry triage (2026-12-30):** 26/26 exact PR heads found in 846 reachable commits from f039a30 (read 10 pages). Contained PR numbers: #42, #39, #38, #36, #35, #34, #33, #32, #31, #30, #29, #28, #27, #26, #25, #24, #23, #22, #20, #17, #16, #15, #13, #10, #3, #1. Remaining direct compares: none. 0 outside scanned ancestry remain unclassified. Reachability is not proof every feature survives subsequent edits; inspect only unique changes or regressions, never merge an old ancestor blindly. No PR closed, merged or modified.
+
 Current gate: **EVALUATION_INCOMPLETE**. This audit provides concrete source, release and failure evidence, not the completed full evaluation requested. Update these rows in place with actual current criteria evidence, not another blanket inventory. No product implementation or CI was started in this assessment.
