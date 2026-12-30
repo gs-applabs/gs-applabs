@@ -1078,4 +1078,7 @@ Reader requirements (20 original; each applicable reader evaluated independently
 
 **Spectrum open PR ancestry triage (2026-12-30):** 42/64 exact PR heads found in 1400 reachable commits from 507f1c0 (read 14 pages). Contained PR numbers: #79, #77, #75, #74, #73, #65, #64, #63, #61, #60, #59, #58, #57, #56, #55, #54, #53, #52, #51, #50, #49, #48, #47, #46, #45, #44, #43, #42, #40, #39, #38, #37, #36, #35, #34, #33, #32, #30, #29, #28, #27, #26. Remaining direct compares: #81 acad89e diverged 20/3; #23 f4b6261 ahead 1950/0. 20 outside scanned ancestry remain unclassified. Reachability is not proof every feature survives subsequent edits; inspect only unique changes or regressions, never merge an old ancestor blindly. No PR closed, merged or modified.
 
+
+Spectrum continuation, same immutable HEAD: 20 additional PR heads found in pages 15–24 (1000 more reachable commits): #22, #21, #20, #19, #18, #17, #16, #15, #14, #13, #12, #11, #10, #9, #8, #7, #6, #5, #4, #3. Direct comparisons: none. Remaining unclassified: none.
+
 Current gate: **EVALUATION_INCOMPLETE**. This audit provides concrete source, release and failure evidence, not the completed full evaluation requested. Update these rows in place with actual current criteria evidence, not another blanket inventory. No product implementation or CI was started in this assessment.
