@@ -192,6 +192,56 @@ Canonical lanes re-read via exact Git trees. Filter: nonempty source suffixes cs
 
 HELLENIKA root recursive response truncated; separate untruncated WPF 71, installer 3, tools 32, artwork-candidates/docs/.opsis 0, plus two distinct root build scripts. Extra lanes independently inspected: GearWin 6307099 682 files, Kombos Linux b251ba6 143 files, zero identical groups each. All other listed tree responses nontruncated. Only confirmed whole-file pair remains OPS-DUP-001, intentional widget-local CSS. Existing MED-DUP-001 consolidated, full regression remains. Updated GW-DUP-001/HEL-DUP-001 actual implementation/policy comparison above. Runtime git ls-remote failed DNS resolution; no full local clones, no compiler-assisted reachability or all-method semantic scan performed. Exact-file equality is not dead-code proof. Do not remove any code from this census.
 
+### 4.3 Targeted lexical and ownership audit — 2026-12-31
+
+Direct exact-head source reads; 23 complete source files across eight products/providers. For each product independently, compared overlapping windows of six trimmed nontrivial source lines, excluding blank lines, line comments, using declarations and brace-only lines, requiring at least 150 characters. No repeated identical windows in these scoped groups. This is a conservative lexical scan, NOT complete semantic clone or unused-code analysis; no cross-product comparison and no deletion.
+
+| Product / exact head | Files inspected | Lines read | Exact repeated windows |
+|---|---:|---:|---:|
+| Spectrum 507f1c0 | ShellAuthorityManager e1965d8, ShellPickerRuntimeJournal 51eb59e | 366 | 0 |
+| Media Suite 0cbb888 | convlib 093ec3a, vidlib 5daa992 | 877 | 0 |
+| Crawler ff9d428 | PriceAlertCheckpoint 237c5db, WeatherAlertCheckpoint ab77818, PriceAlerts f45c974, WeatherAlerts 255b1b1 | 426 | 0 |
+| Kombos 31ec9ec | SettingsStore ab33f4e, AgentSettingsWindow aac0eca, SettingsWindow 9994b97 | 1587 | 0 |
+| Chronikologio f039a30 | FeedExchange a439d1a, FeedPublication fa68fea | 165 | 0 |
+| ENFIA d4c9abb | AtomicLocalFile 26bd227, DocLibrary f18a43e, ProjectFile daa3517, Rules a9d38f5 | 815 | 0 |
+| PGK ea5d23a | CorpusTextRepository 40ad8c3, LibraryRepository 9ef274a, ReaderState 95123b0, TranslationOverlay 9d12b59 | 402 | 0 |
+| OPSIS.UI 1967663 | NotificationRouter 7da6756, Notifications 2b2817e | 149 | 0 |
+| Total | 23 files | 4787 | 0 |
+
+- MED-DUP-001: confirmed current convlib line 27 and vidlib line 135 both reference identity.sanitizeSuffix; old redundant bodies not present in the two read files. Keep separate queue owners.
+- NEWS-DUP-001: PriceAlertCheckpoint lines 34–59 restores exact unique rule SHA256 and threshold/latch state; WeatherAlertCheckpoint lines 17–61 tracks time-bounded active weather keys, clears on successful empty result, quarantines invalid schema. Both use common SafeFile writer; different business state and recovery policy. INTENTIONAL separate checkpoint models; candidate common bounded reader only after preserving price-specific byte-read/validation, weather failure and downgrade semantics. No redundant whole engine.
+- KOM-DUP-000: settings windows and store contain no exact repeated six-line blocks under this filter; SettingsStore lines 128–164 owns atomic settings persistence, while AgentSettingsWindow lines 180/190/327/360 uses separate preset and hive-memory owners. NO_FINDING_WITHIN_SCOPE, not a full app verdict.
+- PGK-DUP-000: LibraryRepository lines 7–18 explicitly wraps CorpusTextRepository for Windows bitmap decode/cache, delegates folding and JSON string extraction; portable core is not a second reader implementation. ReaderState export (line 97) and save (lines 153–174) differ in conflict, backup and replacement semantics; candidate shared writer only if these are preserved. No exact redundancy verified.
+- CHR-DUP-001 confirmed intentional at current head: FeedExchange line 62 creates FeedPublication; FeedPublication lines 27/34 acquires lock and calls FeedExchange.Write. One serialization owner with cooperating publication gate.
+- OPS and UI scoped: ShellAuthorityManager line 61 gates on ShellPickerRuntimeJournal.AllowsRuntime; admission and transition journal distinct; NotificationRouter and Notifications files no repeated windows, platform adapters not assumed redundant.
+- ENF-DUP-001: Rules.cs lines 402–426 uses exclusive update lease, rechecks previous rule version, writes async with cancellation, Flush(true), moves only after cancellation check; AtomicLocalFile lines 16–29 writes same-directory unique temp with flush and atomic move, called by DocLibrary and ProjectFile. LawWatch.cs lines 81–82 separately writes/moves state. CANDIDATE_SEMANTIC shared atomic-write primitive, not identical bodies: preserve cancellation, lease, version check, state serialization and durability before consolidation; no deletion.
+
+### 4.4 Media divergent PR #1 — scoped semantic disposition
+
+Direct current PR 9fbf528 vs canonical 0cbb888, 64 paths: 12 exact (licenses/docs/taskbar spectrum/project/manifest), 43 changed, 9 absent at old path. All nine absent paths now have a concrete owner/replacement or explicit removed-scope disposition, not blanket semantic equivalence:
+
+| Old path(s) | Current disposition |
+|---|---|
+| audio-tags.js | Existing music-tags.js 9d68b16 and main.js read/preview plus test 18f67d4; old separate Greek repair owner not needed. |
+| ffmpeg-path.js | Existing main.js validated resolver already audited; no second resolver. |
+| renderer/desktop-i18n.js | Current renderer/i18n.js f36d851 explicit localized focused lock labels; taskbar-policy 8335be1 bounds supplied labels and English fallback, actual taskbar test c7f64c6 checks translated tooltip. Removed external mixer/session labels not automatically a regression; full retained string/locale parity open. |
+| renderer/lock-toast.html, renderer/lock-toast.js | Old separate toast replaced by local focused opt-in indicator; desktop-controls tests 3552a33 reject unfocused/synthetic events and denied persistence and check language update. Preserve owner keyboard compatibility; no global lock monitor. |
+| test/flyout.test.js | Old 5ed1262 tested arbitrary browser session/mixer and owner closure. Current 3552a33 tests exact frame/URL/visibility/destroyed owner, cleanup and native Settings mixer handoff. flyout-main c5d4fa8 sends only when live/ready, manual focus or inactive automatic display; flyout-policy 9f6e9e1 restricts target identity, seek and volume. Removed arbitrary other-app control is intentional scope change; remaining exact focus/layout behavior and execution need comparison. |
+| test/windows-desktop.smoke.js | Old a747147 checked system media/mixer; current taskbar-widget tests f42b562 check disabled, one-helper lifetime, backpressure, persisted position and failure, taskbar c7f64c6 tests no competing Windows global shortcut. Not equivalent physical/native smoke; old external controls not restored. |
+| windows-desktop.js | Current taskbar-widget 476cfd0 single helper lifecycle, bounded known actions and status, stop/close/backpressure. Old generic helper no longer correct owner. |
+| windows-desktop/MediaServices.cs | Old 807207d enumerates arbitrary system sessions and audio mixer, applies writes; current Program 10fa0d9 expressly taskbar-only, no keyboard hook/mixer/other apps' sessions; taskbar-policy 8335be1 uses renderer system MediaSession, native mixer via fixed Windows Settings URI. Existing explicit SuiteSession 449e0a4 owns Media Suite session only. Intentional scope restriction under native ownership policy, not blind restoration. |
+
+This resolves disposition of missing paths; remaining 43 changed-path edge semantics, exact native layout/language and runtime acceptance are NOT certified. Do not merge old PR wholesale or close it solely by path similarity.
+
+### 4.5 Concrete source defects and implementation residuals
+
+- ENFIA-FEK-001 (confirmed source-level failure path, current d4c9abb): DocLibrary.cs f18a43e lines 89–91 returns existing source URL if Markdown exists, without checking PDF. ToDoc line 30 reports PDF separately, ReadPdf line 50 returns null if missing. LawWatch.cs 6747147 lines 269/426 saves same FekUrl via ImportText, which creates Markdown and index but not PDF (DocLibrary lines 102–110). Therefore later explicit DownloadFekAsync may return a text-only record without downloading official PDF, even though its contract promises PDF for visual verification. Existing FekDownloadTests.cs 7d29b89 lines 24–35 covers initial download then reuse with PDF present, not text-only existing entry/missing PDF. Repair existing owner, retain text/edit history/verification status, verify downloaded bytes and add text-first/missing-PDF recovery regressions. Current download checks only first two bytes %P and minimum length, unlike LawWatch provenance SHA256; inspect bounded complete PDF admission and reuse safe parser. No actual runtime reproduction in this audit, no code change.
+- Spectrum: 10-minute wallpaper weather cache vs requested 5-minute cadence and simplified welcome guide need exact caller/first-run reconciliation; do not create new refresh or welcome engine.
+- Media: preserve existing catalogue watcher and separate conversion queues; resolve remaining changed PR semantics and latest renderer/native test scope.
+- Reader corpus: R260 public metadata verified, pinned R376 seed path 404; actual archive bytes, rights and independent philological review not recovered.
+- Repository source limitation: direct local git ls-remote in available container failed DNS resolution of github.com; GitHub connector can inspect exact text files/trees, not download binary archives or run a full local clone/static-analysis build. Whole-repo method/semantic/dead-code proof remains unavailable in this session. No new runner or product modifications.
+
+
 ## 5. Release ↔ development ↔ roadmap reconciliation — living evidence
 Last observation: 2026-12-29. Baselines below were obtained from GitHub latest-release API, published release lists for readers, resolved tag commits and direct branch/compare API reads. Selected development refs are observed lanes, not a guarantee of sole/current owner across all parallel branches. Resolve and compare actual active HEAD every time. Counts are ancestry, never requirement progress. Product release status is independent of test or installer certification. Linux-specific development/ref and release baselines remain UNASSESSED; add separate platform rows without assigning Windows results to Linux.
 
@@ -1182,5 +1232,8 @@ Spectrum continuation, same immutable HEAD: 20 additional PR heads found in page
 
 
 **2026-12-31 combined registry checkpoint:** concurrent session already assigned explicit dispositions to the previously 13 outstanding canonical/inherited entries; preserved those states. Independent evidence appended to 3 corresponding rows (cinematic queue and translation checkpoint). Current registry counts: {"### 5.2":{"total":71,"unknown":0,"dev":{"IMPLEMENTED_PARTIAL":60,"BLOCKED":8,"DEFERRED":3}},"### 5.3":{"total":65,"unknown":0,"dev":{"IMPLEMENTED_PARTIAL":46,"BLOCKED":16,"DEFERRED":3}},"### 5.4":{"total":103,"unknown":0,"dev":{"IMPLEMENTED_PARTIAL":100,"HISTORICAL_ONLY":3}},"### 5.5":{"total":6,"unknown":0,"dev":{"IMPLEMENTED_PARTIAL":5,"BLOCKED":1}},"#### Reader requirements":{"total":38,"unknown":0,"dev":{"IMPLEMENTED_PARTIAL":36,"BLOCKED":2}}}; atomic {"total":312,"unknown":0,"dev":{"BLOCKED":31,"IMPLEMENTED_PARTIAL":220,"IMPLEMENTED_FULL":4,"U":48,"HISTORICAL_ONLY":9}}. Zero double-U rows means each listed workstream has a documented development or acceptance disposition, NOT all functions fully implemented or all source/acceptance unknowns resolved. Explicit BLOCKED, PARTIAL, DEFERRED and exact runtime gaps remain. No readiness ranking, new CI or application changes.
+
+
+**2026-12-31 final available-evidence checkpoint:** Current registry already has no both-U development/acceptance cells in 71 canonical, 65 inherited and 103 historical parent rows; concurrent changes retained rather than repeated. 312 atomic criteria, 0 all-U, 31 BLOCKED. Added actual 23-file/4787-line scoped lexical audit, current ownership classifications, nine absent Media PR path dispositions and confirmed ENFIA-FEK-001 text-first cache failure path with exact source and missing fixture. Whole-file 2472-source census already recorded; no new tests/CI. Do not claim full semantic scan or complete original R3 recovery. No final ranking or gate lift without remaining source access/semantic proof; this is the final disposition for evidence available in this pass, not an assertion that every feature is implemented. No product changes.
 
 Current gate: **EVALUATION_INCOMPLETE**. This audit provides concrete source, release and failure evidence, not the completed full evaluation requested. Update these rows in place with actual current criteria evidence, not another blanket inventory. No product implementation or CI was started in this assessment.
