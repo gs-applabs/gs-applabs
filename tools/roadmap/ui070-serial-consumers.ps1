@@ -16,7 +16,7 @@ $apps = @'
   {
     "app": "GearWin",
     "repo": "GearWin",
-    "ref": "a8e75532f1ba3bd80576220a17d6106b6ca82273",
+    "ref": "e15b65766ce3f739a6f29ca499f3f48a6b00bf8b",
     "project": "wpf/OptimizerWpf/OptimizerWpf.csproj",
     "test": "wpf/OptimizerWpf.Tests/OptimizerWpf.Tests.csproj"
   },
@@ -123,16 +123,25 @@ foreach ($app in $apps) {
             if ($label -eq 'GearWin' -and $env:UI070_SCOPE -eq 'gearwin-media') {
                 $env:GEARWIN_TEST_HOST = '1'
                 $env:GEARWIN_UI_SWEEP = Join-Path $evidence 'ui-sweep'
-                $env:GEARWIN_UI_CLICKTHROUGH = '1'
                 try {
-                    dotnet test $app.test -c Release -m:1 --nologo --filter 'FullyQualifiedName~UiSweepTests|FullyQualifiedName~UIAutomationClickThroughTests' --logger 'trx;LogFileName=ui-sweep.trx' --results-directory $evidence --blame-hang-timeout 30m --blame-hang-dump-type none -- xUnit.ParallelizeTestCollections=false
-                    Check-Native 'GearWin UI sweep and clickthrough'
-                    [xml]$ui = Get-Content (Join-Path $evidence 'ui-sweep.trx') -Raw
-                    $u = $ui.TestRun.ResultSummary.Counters
-                    if ([int]$u.total -lt 1 -or [int]$u.passed -ne [int]$u.total) { throw 'Incomplete GearWin UI sweep evidence' }
-                    $record['uiTestsPassed'] = [int]$u.passed
+                    # Separate processes on the same runner: avoid reuse of a WPF Application on a different STA.
+                    dotnet test $app.test -c Release -m:1 --nologo --filter 'FullyQualifiedName~UiSweepTests' --logger 'trx;LogFileName=ui-sweep.trx' --results-directory $evidence --blame-hang-timeout 30m --blame-hang-dump-type none -- xUnit.ParallelizeTestCollections=false
+                    $sweepExit = $LASTEXITCODE
+                    Remove-Item Env:GEARWIN_UI_SWEEP -ErrorAction SilentlyContinue
+                    $env:GEARWIN_UI_CLICKTHROUGH = '1'
+                    $env:GEARWIN_UI_CLICKTRACE = Join-Path $evidence 'clickthrough-trace.txt'
+                    dotnet test $app.test -c Release -m:1 --nologo --filter 'FullyQualifiedName~UIAutomationClickThroughTests' --logger 'trx;LogFileName=clickthrough.trx' --results-directory $evidence --blame-hang-timeout 30m --blame-hang-dump-type none -- xUnit.ParallelizeTestCollections=false
+                    $clickExit = $LASTEXITCODE
+                    if (Test-Path $env:GEARWIN_UI_CLICKTRACE) { Get-Content $env:GEARWIN_UI_CLICKTRACE -Tail 30 }
+                    if ($sweepExit -ne 0 -or $clickExit -ne 0) { throw "GearWin UI gates failed: sweep=$sweepExit clickthrough=$clickExit" }
+                    foreach ($testFile in 'ui-sweep.trx','clickthrough.trx') {
+                        [xml]$ui = Get-Content (Join-Path $evidence $testFile) -Raw
+                        $u = $ui.TestRun.ResultSummary.Counters
+                        if ([int]$u.total -lt 1 -or [int]$u.passed -ne [int]$u.total) { throw "Incomplete GearWin evidence: $testFile" }
+                        $record[$testFile] = [int]$u.passed
+                    }
                 } finally {
-                    Remove-Item Env:GEARWIN_UI_SWEEP,Env:GEARWIN_UI_CLICKTHROUGH,Env:GEARWIN_TEST_HOST -ErrorAction SilentlyContinue
+                    Remove-Item Env:GEARWIN_UI_SWEEP,Env:GEARWIN_UI_CLICKTHROUGH,Env:GEARWIN_UI_CLICKTRACE,Env:GEARWIN_TEST_HOST -ErrorAction SilentlyContinue
                 }
                 $record['scope'] = 'Exact normal build, full desktop tests, UI sweep and clickthrough on Windows 2025; no installer or physical acceptance'
             }

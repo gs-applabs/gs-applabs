@@ -23,7 +23,7 @@ jobs:
       HOST_VERSION: '3.6.0.3800'
       CRAWLER_REF: c6c0d5168e3c3c943a34959950caed0ae8036aba
       CHRONIKOLOGIO_REF: 089a3239868702aff9a82b1055cd4f39289ee7a3
-      MEDIA_REF: ee2434c9fe9c7d5188fce6e03ff0b341367ab488
+      MEDIA_REF: 323ca56ea3ea1b5cc8b9a52ace1171d86063676f
       KOMBOS_REF: 32e2114c771716797d79496d6c25fe48bdcb076a
       UI070_SCOPE: gearwin-media
     steps:
@@ -245,7 +245,18 @@ jobs:
             if ($LASTEXITCODE -ne 0) { throw 'Media npm ci failed' }
             git ls-files '*.js' '*.cjs' | ForEach-Object { node --check $_; if ($LASTEXITCODE -ne 0) { throw "Media syntax failed: $_" } }
             npm audit --audit-level=high 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'npm-audit.log')
-            if ($LASTEXITCODE -ne 0) { throw 'Media dependency audit failed' }
+            $auditExit = $LASTEXITCODE
+            if ($auditExit -ne 0) {
+              Write-Warning 'Exact lock audit FAILED; separate functional evidence may run, but certification must fail.'
+              $proposal = Join-Path $mediaOut 'dependency-proposal'
+              New-Item -ItemType Directory -Force $proposal | Out-Null
+              Copy-Item package.json,package-lock.json $proposal
+              Push-Location $proposal
+              try {
+                npm audit fix --package-lock-only --ignore-scripts --no-fund 2>&1 | Tee-Object -FilePath (Join-Path $proposal 'proposal.log')
+                npm audit --package-lock-only --audit-level=high --json | Set-Content (Join-Path $proposal 'audit.json')
+              } finally { Pop-Location }
+            }
             & ./.github/scripts/ensure-ffmpeg.ps1
             if ($LASTEXITCODE -ne 0) { throw 'Media FFmpeg setup failed' }
             cmake -S native-dsp -B native-dsp-build -DCMAKE_BUILD_TYPE=Release
@@ -314,7 +325,9 @@ jobs:
               }
             } finally { git restore -- main.js }
           } finally { Pop-Location }
-          [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;cssSha256=$cssHash;scope='Exact CSS, full Node suite, native DSP, dependency audit, isolated print verification, queue restart, selftest, actual Electron DOM and four renderer captures; no installer or physical visual acceptance';status='PASS'} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'receipt.json')
+          $status = if ($auditExit -eq 0) { 'PASS' } else { 'FAIL' }
+          [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;cssSha256=$cssHash;auditExit=$auditExit;scope='Exact CSS, full Node suite, native DSP, dependency audit, isolated print verification, queue restart, selftest, actual Electron DOM and four renderer captures; no installer or physical visual acceptance';status=$status} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'receipt.json')
+          if ($auditExit -ne 0) { throw 'Media dependency audit failed; functional evidence is not release acceptance' }
       - uses: actions/upload-artifact@v4
         if: always()
         with:
