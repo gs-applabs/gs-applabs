@@ -1063,6 +1063,20 @@
           },
           "noFullCertification": true
         }
+      },
+      "currentSerialCandidateEvidence": {
+        "date": "2027-01-01",
+        "productCommit": "b06cdc2c214c1650243873f4836c4289e18a9632",
+        "workflowCommit": "190b439e998dae7ec82aae6dd792640bbc6939a4",
+        "runId": 53173517713,
+        "state": "IN_PROGRESS_OBSERVED",
+        "runner": "windows-2025",
+        "jobs": 1,
+        "serial": true,
+        "parallelReconciliation": "10 paths; one channel preference and existing shared router retained",
+        "scope": "Desktop/migration tests, native UI sweep and clickthrough, snapshots, security and installer E2E",
+        "excluded": "Second Windows image, both 300-minute endurance modes, physical hardware/mixed DPI, recovery boot and Linux migration rehearsal, R7 rendering; not full roadmap certification",
+        "certificationCredit": 0
       }
     },
     {
@@ -1111,6 +1125,20 @@
         },
         "status": "source committed, exact CI pending",
         "certificationCreditAdded": 0
+      },
+      "currentSerialCandidateEvidence": {
+        "date": "2027-01-01",
+        "productCommit": "b06cdc2c214c1650243873f4836c4289e18a9632",
+        "workflowCommit": "190b439e998dae7ec82aae6dd792640bbc6939a4",
+        "runId": 53173517713,
+        "state": "IN_PROGRESS_OBSERVED",
+        "runner": "windows-2025",
+        "jobs": 1,
+        "serial": true,
+        "parallelReconciliation": "10 paths; one channel preference and existing shared router retained",
+        "scope": "Desktop/migration tests, native UI sweep and clickthrough, snapshots, security and installer E2E",
+        "excluded": "Second Windows image, both 300-minute endurance modes, physical hardware/mixed DPI, recovery boot and Linux migration rehearsal, R7 rendering; not full roadmap certification",
+        "certificationCredit": 0
       }
     },
     {
@@ -1155,6 +1183,20 @@
         "run": 50799678289,
         "status": "pending; not a full GW-03 implementation or acceptance",
         "latestObservedCandidate": "0a998907c48f9fcf36ec4bee00c18d8291528739"
+      },
+      "currentSerialCandidateEvidence": {
+        "date": "2027-01-01",
+        "productCommit": "b06cdc2c214c1650243873f4836c4289e18a9632",
+        "workflowCommit": "190b439e998dae7ec82aae6dd792640bbc6939a4",
+        "runId": 53173517713,
+        "state": "IN_PROGRESS_OBSERVED",
+        "runner": "windows-2025",
+        "jobs": 1,
+        "serial": true,
+        "parallelReconciliation": "10 paths; one channel preference and existing shared router retained",
+        "scope": "Desktop/migration tests, native UI sweep and clickthrough, snapshots, security and installer E2E",
+        "excluded": "Second Windows image, both 300-minute endurance modes, physical hardware/mixed DPI, recovery boot and Linux migration rehearsal, R7 rendering; not full roadmap certification",
+        "certificationCredit": 0
       }
     },
     {
@@ -1200,6 +1242,20 @@
           "commit": "8c118feef0211401e3d3f396e722ba6b23c8aa74",
           "scope": "Concurrent branch addition of user-defined game categories, series and collections with local filtering; preserved in current candidate, no duplicate work; native and exact regression acceptance pending."
         }
+      },
+      "currentSerialCandidateEvidence": {
+        "date": "2027-01-01",
+        "productCommit": "b06cdc2c214c1650243873f4836c4289e18a9632",
+        "workflowCommit": "190b439e998dae7ec82aae6dd792640bbc6939a4",
+        "runId": 53173517713,
+        "state": "IN_PROGRESS_OBSERVED",
+        "runner": "windows-2025",
+        "jobs": 1,
+        "serial": true,
+        "parallelReconciliation": "10 paths; one channel preference and existing shared router retained",
+        "scope": "Desktop/migration tests, native UI sweep and clickthrough, snapshots, security and installer E2E",
+        "excluded": "Second Windows image, both 300-minute endurance modes, physical hardware/mixed DPI, recovery boot and Linux migration rehearsal, R7 rendering; not full roadmap certification",
+        "certificationCredit": 0
       }
     },
     {
@@ -2373,7 +2429,21 @@
         "acceptanceEvidence": null
       },
       "r41CarryForwardIds": [],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "currentSerialCandidateEvidence": {
+        "date": "2027-01-01",
+        "productCommit": "b06cdc2c214c1650243873f4836c4289e18a9632",
+        "workflowCommit": "190b439e998dae7ec82aae6dd792640bbc6939a4",
+        "runId": 53173517713,
+        "state": "IN_PROGRESS_OBSERVED",
+        "runner": "windows-2025",
+        "jobs": 1,
+        "serial": true,
+        "parallelReconciliation": "10 paths; one channel preference and existing shared router retained",
+        "scope": "Desktop/migration tests, native UI sweep and clickthrough, snapshots, security and installer E2E",
+        "excluded": "Second Windows image, both 300-minute endurance modes, physical hardware/mixed DPI, recovery boot and Linux migration rehearsal, R7 rendering; not full roadmap certification",
+        "certificationCredit": 0
+      }
     },
     {
       "id": "R45-MED-05",
