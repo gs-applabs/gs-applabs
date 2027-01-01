@@ -16,7 +16,7 @@ $apps = @'
   {
     "app": "GearWin",
     "repo": "GearWin",
-    "ref": "e15b65766ce3f739a6f29ca499f3f48a6b00bf8b",
+    "ref": "32e44f23a176592220666dc81fe0ff0f84b17e29",
     "project": "wpf/OptimizerWpf/OptimizerWpf.csproj",
     "test": "wpf/OptimizerWpf.Tests/OptimizerWpf.Tests.csproj"
   },
@@ -30,7 +30,7 @@ $apps = @'
   {
     "app": "HELLENIKA",
     "repo": "HELLENIKA",
-    "ref": "a6378d2dae9022fb8704f47d6ab945d33492da44",
+    "ref": "94493215f108868e737f00b4aba009948296f098",
     "project": "Hellenika.Desktop.Wpf/Hellenika.Desktop.Wpf.csproj",
     "test": "tests/Hellenika.Tests/Hellenika.Tests.csproj"
   },
@@ -63,6 +63,9 @@ if ($env:UI070_SCOPE -eq 'residual') {
 } elseif ($env:UI070_SCOPE -eq 'gearwin-media') {
     $apps = @($apps | Where-Object { $_.app -eq 'GearWin' })
     if ($apps.Count -ne 1) { throw 'Wrong GearWin candidate scope' }
+} elseif ($env:UI070_SCOPE -eq 'gearwin-media-hellenika') {
+    $apps = @($apps | Where-Object { $_.app -in @('GearWin','HELLENIKA') })
+    if ($apps.Count -ne 2 -or ($apps | Where-Object app -eq 'HELLENIKA').ref -ne $env:HELLENIKA_REF) { throw 'Wrong three-app scope' }
 } elseif ($env:UI070_SCOPE -ne 'full') { throw 'Unknown acceptance scope' }
 $failed = @()
 function Check-Native([string]$message) {
@@ -120,7 +123,7 @@ foreach ($app in $apps) {
                 if (!$testCopies.Count) { throw 'Missing stable DLL in test output' }
                 foreach ($copy in $testCopies) { if ((Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $hash) { throw 'Test output DLL differs' } }
             }
-            if ($label -eq 'GearWin' -and $env:UI070_SCOPE -eq 'gearwin-media') {
+            if ($label -eq 'GearWin' -and $env:UI070_SCOPE -in @('gearwin-media','gearwin-media-hellenika')) {
                 $env:GEARWIN_TEST_HOST = '1'
                 $env:GEARWIN_UI_SWEEP = Join-Path $evidence 'ui-sweep'
                 try {
@@ -144,6 +147,19 @@ foreach ($app in $apps) {
                     Remove-Item Env:GEARWIN_UI_SWEEP,Env:GEARWIN_UI_CLICKTHROUGH,Env:GEARWIN_UI_CLICKTRACE,Env:GEARWIN_TEST_HOST -ErrorAction SilentlyContinue
                 }
                 $record['scope'] = 'Exact normal build, full desktop tests, UI sweep and clickthrough on Windows 2025; no installer or physical acceptance'
+            }
+            if ($label -eq 'HELLENIKA' -and $env:UI070_SCOPE -eq 'gearwin-media-hellenika') {
+                python tests/check_print_contract.py
+                Check-Native 'HELLENIKA static print contract'
+                python tests/check_visual_contract.py
+                Check-Native 'HELLENIKA static visual contract'
+                $exe=Get-ChildItem "$projectDir/bin/Release" -Recurse -Filter Hellenika.Desktop.Wpf.exe | Where-Object { $_.DirectoryName -notmatch '[\\/]ref[\\/]' } | Select-Object -First 1
+                if (!$exe) { throw 'HELLENIKA executable missing' }
+                $p=Start-Process $exe.FullName -ArgumentList '--smoke-book-layout' -PassThru
+                $null=$p.Handle
+                if (!$p.WaitForExit(300000)) { Stop-Process -Id $p.Id -Force; throw 'HELLENIKA book-layout timeout' }
+                if ($p.ExitCode -ne 0) { throw "HELLENIKA book-layout failed: $($p.ExitCode)" }
+                $record['bookLayoutSmoke']='PASS'
             }
             if ($label -eq 'PGK') {
                 $exe = Get-ChildItem "$projectDir/bin/Release" -Recurse -Filter PGK.Desktop.Wpf.exe | Where-Object { $_.DirectoryName -notmatch '[\\/]ref[\\/]' } | Select-Object -First 1

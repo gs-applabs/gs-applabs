@@ -25,7 +25,8 @@ jobs:
       CHRONIKOLOGIO_REF: 089a3239868702aff9a82b1055cd4f39289ee7a3
       MEDIA_REF: 323ca56ea3ea1b5cc8b9a52ace1171d86063676f
       KOMBOS_REF: 32e2114c771716797d79496d6c25fe48bdcb076a
-      UI070_SCOPE: gearwin-media
+      HELLENIKA_REF: 94493215f108868e737f00b4aba009948296f098
+      UI070_SCOPE: gearwin-media-hellenika
     steps:
       - uses: actions/checkout@v4
         with:
@@ -291,6 +292,16 @@ jobs:
               & ./test/r5-print-driver.ps1 -Mode setup
               if ($LASTEXITCODE -ne 0) { throw 'Media print setup failed' }
               $printReady = $true
+              # GITHUB_ENV is applied only after this step. Read the verified isolated queues now.
+              $env:OPSIS_R5_PRINT_EVIDENCE = Join-Path $env:RUNNER_TEMP 'r5-print-evidence'
+              $driverStatus = Get-Content (Join-Path $env:OPSIS_R5_PRINT_EVIDENCE 'driver-status.json') -Raw | ConvertFrom-Json
+              if ($driverStatus.status -ne 'available' -or @($driverStatus.queues).Count -ne 2) { throw 'Isolated print queues unavailable' }
+              foreach ($orientation in 'portrait','landscape') {
+                $name = "OPSIS-R5-PDF-$($env:GITHUB_RUN_ID)-$($env:GITHUB_RUN_ATTEMPT)-$orientation"
+                $queue = @($driverStatus.queues | Where-Object { $_.name -ceq $name -and $_.driver -ceq 'Microsoft Print To PDF' })
+                if ($queue.Count -ne 1 -or $queue[0].port -ne (Join-Path $env:OPSIS_R5_PRINT_EVIDENCE "microsoft-$orientation.pdf")) { throw 'Wrong isolated print queue identity' }
+                [Environment]::SetEnvironmentVariable("OPSIS_R5_PRINT_QUEUE_$($orientation.ToUpperInvariant())",$name,'Process')
+              }
               node test/queue-restart.js 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'queue-restart.log')
               if ($LASTEXITCODE -ne 0) { throw 'Media queue restart failed' }
               $env:OPSIS_RESOURCE_PROFILE = '1'
@@ -328,6 +339,46 @@ jobs:
           $status = if ($auditExit -eq 0) { 'PASS' } else { 'FAIL' }
           [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;cssSha256=$cssHash;auditExit=$auditExit;scope='Exact CSS, full Node suite, native DSP, dependency audit, isolated print verification, queue restart, selftest, actual Electron DOM and four renderer captures; no installer or physical visual acceptance';status=$status} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'receipt.json')
           if ($auditExit -ne 0) { throw 'Media dependency audit failed; functional evidence is not release acceptance' }
+      - name: HELLENIKA real author-by-author production cover and export audit
+        if: always() && env.UI070_SCOPE == 'gearwin-media-hellenika' && steps.stable_provider.outcome == 'success'
+        shell: pwsh
+        run: |
+          $ErrorActionPreference='Stop'
+          $evidence=Join-Path $PWD 'serial-results/HELLENIKA-production'
+          New-Item -ItemType Directory -Force $evidence | Out-Null
+          git init hellenika-production
+          if ($LASTEXITCODE -ne 0) { throw 'HELLENIKA init failed' }
+          git -C hellenika-production fetch --no-tags --depth=1 https://github.com/gs-applabs/HELLENIKA.git $env:HELLENIKA_REF
+          if ($LASTEXITCODE -ne 0) { throw 'HELLENIKA exact source fetch failed' }
+          git -C hellenika-production checkout --detach FETCH_HEAD
+          if ($LASTEXITCODE -ne 0 -or (git -C hellenika-production rev-parse HEAD).Trim() -ne $env:HELLENIKA_REF) { throw 'Wrong HELLENIKA source' }
+          $hash=(Get-FileHash canonical-ui/Opsis.UI.Wpf.dll -Algorithm SHA256).Hash
+          if ((Get-FileHash hellenika-production/Hellenika.Desktop.Wpf/libs/Opsis.UI.Wpf.dll -Algorithm SHA256).Hash -ne $hash) { throw 'HELLENIKA stable pin mismatch' }
+          $record=[ordered]@{source=$env:HELLENIKA_REF;scope='Production catalogue and explicit volume native cover captures by author; independent export samples';status='FAIL'}
+          Push-Location hellenika-production
+          try {
+            foreach ($phase in 'Prepare','Build','Render','Validate') {
+              & ./tools/run_book_editorial_audit.ps1 -Phase $phase
+              $record['lastCompletedPhase']=$phase
+            }
+            $index=Get-Content (Join-Path $env:EDITORIAL_OUTPUT 'author-cover-index.json') -Raw | ConvertFrom-Json
+            if ($index.failures -ne 0 -or $index.renderedPairs -ne ($index.works+$index.volumes) -or $index.works -ne 4067) { throw 'Incomplete production cover inventory' }
+            $record['authors']=$index.authors
+            $record['works']=$index.works
+            $record['volumes']=$index.volumes
+            $record['renderedPairs']=$index.renderedPairs
+            $record['missingSynopses']=$index.missingSynopses
+            $record['status']='RENDERED_REVIEW_PENDING'
+          } catch {
+            $record['error']=$_.Exception.Message
+            throw
+          } finally {
+            Pop-Location
+            if ($env:EDITORIAL_OUTPUT -and (Test-Path $env:EDITORIAL_OUTPUT)) {
+              Copy-Item (Join-Path $env:EDITORIAL_OUTPUT '*') $evidence -Recurse -Force
+            }
+            $record | ConvertTo-Json -Depth 4 | Set-Content (Join-Path $evidence 'serial-receipt.json')
+          }
       - uses: actions/upload-artifact@v4
         if: always()
         with:
