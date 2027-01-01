@@ -70,7 +70,7 @@ Legend: C = source/path observed (not full runtime verification); D = documented
 - NEWS-C04 [O/U] 0.33.0 numbering, publisher-source visualization, expanded help reported; verify exact feature state and current active branch; Linux HOLD.
 
 ### GearWin
-- GW-C01 [D/C] Windows updates, cleanup, repair, WinGet, drivers, Defender, firewall, privacy; UpdatesHubService, UpdateNotificationService, CoreFeatureLifecycle, TrayIconService, AppSettingsService. Preserve existing dedup and timer ownership.
+- GW-C01 [D/C] Windows updates, cleanup, repair, WinGet, drivers, Defender, firewall, privacy; UpdatesHubService, UpdateNotificationService, CoreFeatureLifecycle, TrayIconService, AppSettingsService. Preserve existing dedup and timer ownership. 2027-01-01 responsive maintenance visuals: canonical [603358b](https://github.com/gs-applabs/GearWin/commit/603358b23bba73d877b214de5307609b8e13af86), based on live 32e44f2; eight HealthView action/description rows adapt below 520 DIP, same original handlers, glyph template, safety and wider layout. Six isolated source checks passed and six xUnit cases authored, three source blobs read back; native compile/render and full visual roadmap still pending. No new queue or release; separate Claude lane untouched.
 - GW-C02 [D] System image, migration planner, offline cloning kit; Windows-to-Linux user-file migration only, no native Linux system-care development. Physical boot/restore not certified.
 - GW-C03 [T] Stable versioned WPF pin at wpf/OptimizerWpf/libs/0.7.0/; 3260 tests in stable run. Legacy unversioned manifest is not evidence that normal build uses 0.6.1. Inspect project reference before changing.
  
