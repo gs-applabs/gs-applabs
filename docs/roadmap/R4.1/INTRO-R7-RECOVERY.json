@@ -52,7 +52,20 @@
       "rendered": false,
       "activated": false,
       "staticAnchorChecks": 24,
-      "isolatedSourceChecks": 15
+      "isolatedSourceChecks": 15,
+      "reviewRender": "GearWin-first selectable; manual-only single Linux job; no dispatch",
+      "continuousFinalMotion": true,
+      "decodedFrameReceiptIndices": [
+        0,
+        60,
+        190,
+        320,
+        347,
+        390,
+        420,
+        435,
+        449
+      ]
     }
   },
   "apps": [

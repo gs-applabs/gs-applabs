@@ -64,7 +64,7 @@ import shutil
 p=sp.Popen(f'ffmpeg -y -loglevel error -f rawvideo -pix_fmt rgb24 -s 1920x1080 -r 30 -i - -i {src} -map 0:v -map 1:a -af aresample=48000:async=1:first_pts=0,apad,atrim=end_sample=720000 -c:v libx264 -preset veryfast -threads 3 -crf 15 -pix_fmt yuv420p -c:a aac -b:a 224k -movflags +faststart spectrum/{name}.mp4'.split(),stdin=sp.PIPE)
 with open('common.rgb','rb') as cache:shutil.copyfileobj(cache,p.stdin,1048576)
 for frame in range(348,450):
- t=11.6+min(frame-348,72)/30;op=ease((t-11.6)/.83)
+ t=frame/30;op=ease((t-11.6)/.83)
  im=Image.blend(old,bg,op);d=ImageDraw.Draw(im,'RGBA')
  for x,y,q,b in stars:
   x=(x+17*t*sin(q))%1920;y=(y-9*t*(1+b))%1080

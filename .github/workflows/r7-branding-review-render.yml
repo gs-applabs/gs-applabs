@@ -1,0 +1,43 @@
+name: R7 branding review render (manual only)
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        description: Review output scope
+        required: true
+        default: GearWin
+        type: choice
+        options:
+          - GearWin
+          - all
+permissions:
+  contents: read
+concurrency:
+  group: r7-branding-review-render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      REVIEW_SCOPE: ${{ inputs.scope }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install original renderer dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-open-sans fonts-dejavu-core python3-pil python3-numpy
+      - name: Stage verified source and render sequentially
+        run: |
+          /usr/bin/python3 tools/r7-branding/prepare.py "$RUNNER_TEMP/r7-review"
+          cd "$RUNNER_TEMP/r7-review"
+          PATH=/usr/bin:/bin bash produce.sh "$REVIEW_SCOPE"
+      - name: Retain review media and technical receipts
+        uses: actions/upload-artifact@v4
+        with:
+          name: r7-branding-review-${{ inputs.scope }}-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/r7-review/Spectrum-R7-Branding-Review-*.zip
+            ${{ runner.temp }}/r7-review/branding-input-manifest.json
+          if-no-files-found: error
+          retention-days: 30

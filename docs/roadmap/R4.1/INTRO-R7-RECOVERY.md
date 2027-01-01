@@ -94,3 +94,8 @@ Run 50482045115 overall FAILURE: verify, Kombos native (230/230) and Chronikolog
 ## 2027-01-01 — actual branding source correction, review only
 
 Seven archived ICOs matched current development blobs; World Literature and Spectrum authoritative sources copied without modification; authentic horizontal GS App Labs logo replaces textual branding in common/final scenes. Exact recovered renderer extracted and corrected in `tools/r7-branding`; original archive and active players unchanged. Nine-product review render only until original EnterSoftOne icon is resolved; no rendered media, playback, installation or activation credit yet. 24 exact source transformations and 15 isolated source checks passed.
+
+
+## 2027-01-01 — GearWin-first corrected R7 rendering path
+
+The existing corrected renderer now admits a single-product GearWin review or the full nine-product sequence, retains continuous final-scene motion, and writes exact decoded sample frames and SHA-256 receipts. Added manual-only read-only single-runner workflow; not dispatched. Local GitHub DNS blocks source binary transfer. Existing production pins, original archive and ten-product acceptance gate unchanged.

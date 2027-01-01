@@ -13,7 +13,9 @@ From a checkout of this central repository:
 ```sh
 python3 tools/r7-branding/prepare.py /path/to/new-review-dir
 cd /path/to/new-review-dir
-bash produce.sh
+bash produce.sh GearWin  # or: all, sequentially
 ```
 
 Requires Python, Pillow, NumPy, FFmpeg (libx264/AAC), ffprobe and the original Open Sans/DejaVu system font dependencies. Outputs a distinctly named review ZIP. Do not point an installed player at it before visual acceptance and coordinated hash/publish/installer tests. No automatic CI or release.
+
+The default review scope is GearWin only. The optional `all` scope renders all nine admitted products sequentially. Every output includes exact decoded sample frames, SHA-256 receipts and a technical report; no native playback or visual approval is implied. The final animated background continues until frame 449. A manual-only GitHub Actions workflow provides the same path when local asset transfer is unavailable; it neither publishes nor activates anything.
