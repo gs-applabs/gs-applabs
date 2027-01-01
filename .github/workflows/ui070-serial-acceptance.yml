@@ -14,7 +14,7 @@ concurrency:
 jobs:
   serial-windows:
     runs-on: windows-2025
-    timeout-minutes: 240
+    timeout-minutes: 340
     env:
       UI_BASE_SOURCE: 78baa56b34b8cc59a5ac1a4cb91dcda502a9bbb9
       UI_SOURCE: d96d01df75d681255cb981ecb022971816c794ea
@@ -23,9 +23,9 @@ jobs:
       HOST_VERSION: '3.6.0.3800'
       CRAWLER_REF: c6c0d5168e3c3c943a34959950caed0ae8036aba
       CHRONIKOLOGIO_REF: 089a3239868702aff9a82b1055cd4f39289ee7a3
-      MEDIA_REF: 06338f6444a043726fedcf68826bbdbd8df356de
+      MEDIA_REF: ee2434c9fe9c7d5188fce6e03ff0b341367ab488
       KOMBOS_REF: 32e2114c771716797d79496d6c25fe48bdcb076a
-      UI070_SCOPE: full
+      UI070_SCOPE: gearwin-media
     steps:
       - uses: actions/checkout@v4
         with:
@@ -50,7 +50,29 @@ jobs:
         run: |
           $ErrorActionPreference = 'Stop'
           if ((git -C provider rev-parse HEAD).Trim() -ne $env:UI_DELIVERY) { throw 'Wrong stable delivery commit' }
-          $dir = 'provider/distribution/0.7.0/exact'
+          # Recover pinned Git blob bytes, not autocrlf-transformed working-tree files.
+          $checkoutManifest = 'provider/distribution/0.7.0/exact/manifest.json'
+          Write-Host "Provider checkout manifest SHA256: $((Get-FileHash $checkoutManifest -Algorithm SHA256).Hash)"
+          @'
+          import os, pathlib, subprocess
+          root = pathlib.Path('canonical-ui')
+          root.mkdir(exist_ok=False)
+          prefix = 'distribution/0.7.0/exact/'
+          ref = os.environ['UI_DELIVERY']
+          names = subprocess.check_output(['git', '-C', 'provider', 'ls-tree', '-r', '--name-only', '-z', ref, '--', prefix]).decode('utf-8').split('\0')
+          for name in filter(None, names):
+              if not name.startswith(prefix):
+                  raise RuntimeError('Unexpected stable payload path')
+              rel = pathlib.PurePosixPath(name[len(prefix):])
+              if rel.is_absolute() or '..' in rel.parts:
+                  raise RuntimeError('Unsafe stable payload path')
+              dst = root.joinpath(*rel.parts)
+              dst.parent.mkdir(parents=True, exist_ok=True)
+              dst.write_bytes(subprocess.check_output(['git', '-C', 'provider', 'cat-file', 'blob', ref + ':' + name]))
+          '@ | python -
+          if ($LASTEXITCODE -ne 0) { throw 'Exact provider blob extraction failed' }
+          $dir = 'canonical-ui'
+          Write-Host "Provider raw manifest SHA256: $((Get-FileHash "$dir/manifest.json" -Algorithm SHA256).Hash)"
           if ((Get-FileHash "$dir/manifest.json" -Algorithm SHA256).Hash -ne '8D123F2B0F8F2373A7501CCDB262CD0E4B8954E96C9D497DE7CA8ABD6606B4B9') { throw 'Wrong released manifest' }
           $m = Get-Content "$dir/manifest.json" -Raw | ConvertFrom-Json
           if ($m.source -ne $env:UI_SOURCE -or $m.version -ne '0.7.0' -or $m.status -ne 'stable-core-library' -or $m.acceptanceRun -ne '52057591603') { throw 'Wrong stable manifest identity' }
@@ -59,7 +81,6 @@ jobs:
             if ((Get-FileHash (Join-Path $dir $item.Name) -Algorithm SHA256).Hash -ne $item.Value) { throw "Payload mismatch: $($item.Name)" }
           }
           if ($m.files.'Opsis.UI.dll' -ne '1a0abf38ad63c0a3f3bf21ad08ef781cad621320c6d2e2669082027ee36a86f9' -or $m.files.'Opsis.UI.Wpf.dll' -ne '2361d9aa10c08faa7d6854e59b11920e846f85728e69803839940984b201fa51') { throw 'Wrong stable DLL identity' }
-          Copy-Item $dir canonical-ui -Recurse
           New-Item -ItemType Directory -Force provider-evidence | Out-Null
           Copy-Item "$dir/manifest.json" provider-evidence/manifest.json
           Write-Host 'Official stable core payload PASS; no provider rebuild'
@@ -90,7 +111,7 @@ jobs:
             10.0.x
             11.0.x
       - name: Verify committed host and plugin DLLs without replacing them
-        if: steps.stable_provider.outcome == 'success'
+        if: env.UI070_SCOPE == 'full' && steps.stable_provider.outcome == 'success'
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force compat-results | Out-Null
@@ -111,7 +132,7 @@ jobs:
           Write-Host "Opsis.UI 0.7.0 SHA256: $hash"
           "ui=$hash`nhost=$env:HOST_REF`ncrawler=$env:CRAWLER_REF`nchronikologio=$env:CHRONIKOLOGIO_REF" | Set-Content compat-results/identities.txt
       - name: Build and test the consumers
-        if: success() && steps.stable_provider.outcome == 'success'
+        if: success() && env.UI070_SCOPE == 'full' && steps.stable_provider.outcome == 'success'
         shell: pwsh
         run: |
           # Actual normal build: never override production hash properties.
@@ -142,7 +163,7 @@ jobs:
             if ((Get-FileHash "$dir/Opsis.UI.dll" -Algorithm SHA256).Hash -ne $hash) { throw "Published UI mismatch: $dir" }
           }
       - name: Load both plugins in the real host
-        if: success() && steps.stable_provider.outcome == 'success'
+        if: success() && env.UI070_SCOPE == 'full' && steps.stable_provider.outcome == 'success'
         shell: pwsh
         run: |
           $appData = Join-Path $env:RUNNER_TEMP 'ui070-compat-appdata'
@@ -198,7 +219,7 @@ jobs:
         run: |
           & ./tools/roadmap/ui070-serial-consumers.ps1
       - name: Media Suite existing design adapter and renderer tests
-        if: always()
+        if: always() && steps.stable_provider.outcome == 'success'
         shell: pwsh
         run: |
           $ErrorActionPreference = 'Stop'
@@ -222,8 +243,18 @@ jobs:
           try {
             npm ci
             if ($LASTEXITCODE -ne 0) { throw 'Media npm ci failed' }
-            node --test --test-concurrency=1 test/appearance-settings.test.js test/desktop-controls.test.js test/branding.test.js test/track-notification-policy.test.js 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'node-tests.log')
-            if ($LASTEXITCODE -ne 0) { throw 'Media renderer regression failed' }
+            git ls-files '*.js' '*.cjs' | ForEach-Object { node --check $_; if ($LASTEXITCODE -ne 0) { throw "Media syntax failed: $_" } }
+            npm audit --audit-level=high 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'npm-audit.log')
+            if ($LASTEXITCODE -ne 0) { throw 'Media dependency audit failed' }
+            & ./.github/scripts/ensure-ffmpeg.ps1
+            if ($LASTEXITCODE -ne 0) { throw 'Media FFmpeg setup failed' }
+            cmake -S native-dsp -B native-dsp-build -DCMAKE_BUILD_TYPE=Release
+            if ($LASTEXITCODE -ne 0) { throw 'Media native DSP configure failed' }
+            cmake --build native-dsp-build --config Release
+            if ($LASTEXITCODE -ne 0 -or !(Test-Path native-dsp-build/Release/opsis_dsp_pcm.exe)) { throw 'Media native DSP build failed' }
+            $env:OPSIS_R5_CREATIVE_ENCODE_EVIDENCE = Join-Path $mediaOut 'creative-encoding'
+            npm test 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'node-tests.log')
+            if ($LASTEXITCODE -ne 0) { throw 'Media full regression failed' }
             # Electron 45 package declares an explicit install-electron executable.
             # npm ci alone installs the JS package but the previous runner lacked the runtime.
             $electronVersion = node -p "require('./package-lock.json').packages['node_modules/electron'].version"
@@ -243,6 +274,27 @@ jobs:
             $env:UI070_ELECTRON_EXPECTED = $electronVersion
             $env:UI070_ELECTRON_PATH = $expectedRuntime
             [ordered]@{packageVersion=$installedVersion;expectedVersion=$electronVersion;runtimeSha256=(Get-FileHash -LiteralPath $expectedRuntime -Algorithm SHA256).Hash;fileVersion=[Diagnostics.FileVersionInfo]::GetVersionInfo($expectedRuntime).FileVersion} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'electron-runtime-expected.json')
+            # Reuse the product's actual self-test with isolated print queues and resource cycles.
+            $printReady = $false
+            try {
+              & ./test/r5-print-driver.ps1 -Mode setup
+              if ($LASTEXITCODE -ne 0) { throw 'Media print setup failed' }
+              $printReady = $true
+              node test/queue-restart.js 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'queue-restart.log')
+              if ($LASTEXITCODE -ne 0) { throw 'Media queue restart failed' }
+              $env:OPSIS_RESOURCE_PROFILE = '1'
+              $env:OPSIS_RESOURCE_SOAK = '1'
+              $env:OPSIS_SOAK_CYCLES = '20'
+              npm run selftest 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'selftest.log')
+              if ($LASTEXITCODE -ne 0) { throw 'Media native selftest failed' }
+              python -m pip install --disable-pip-version-check PyMuPDF==1.26.5
+              if ($LASTEXITCODE -ne 0) { throw 'Media PDF verifier dependency failed' }
+              python test/r5-print-verify.py "$env:RUNNER_TEMP/r5-print-evidence" 2>&1 | Tee-Object -FilePath (Join-Path $mediaOut 'print-verify.log')
+              if ($LASTEXITCODE -ne 0) { throw 'Media PDF verification failed' }
+            } finally {
+              if (Test-Path "$env:RUNNER_TEMP/r5-print-evidence") { Copy-Item "$env:RUNNER_TEMP/r5-print-evidence" $mediaOut -Recurse -Force }
+              & ./test/r5-print-driver.ps1 -Mode cleanup
+            }
             Copy-Item $capture 'ui070-media-renderer.cjs'
             $env:UI070_MEDIA_EVIDENCE = $mediaOut
             $env:WAVEFRAME_USER_DATA = Join-Path $env:RUNNER_TEMP 'ui070-media-profile'
@@ -262,7 +314,7 @@ jobs:
               }
             } finally { git restore -- main.js }
           } finally { Pop-Location }
-          [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;cssSha256=$cssHash;scope='Exact CSS, focused Node regressions, actual Electron DOM and four renderer captures; no physical visual acceptance';status='PASS'} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'receipt.json')
+          [ordered]@{source=$env:MEDIA_REF;uiSource=$env:UI_SOURCE;cssSha256=$cssHash;scope='Exact CSS, full Node suite, native DSP, dependency audit, isolated print verification, queue restart, selftest, actual Electron DOM and four renderer captures; no installer or physical visual acceptance';status='PASS'} | ConvertTo-Json | Set-Content (Join-Path $mediaOut 'receipt.json')
       - uses: actions/upload-artifact@v4
         if: always()
         with:

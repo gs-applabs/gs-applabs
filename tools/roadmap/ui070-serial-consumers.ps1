@@ -16,7 +16,7 @@ $apps = @'
   {
     "app": "GearWin",
     "repo": "GearWin",
-    "ref": "efe30ec997b019c96328a7a550165722b810ab3a",
+    "ref": "a8e75532f1ba3bd80576220a17d6106b6ca82273",
     "project": "wpf/OptimizerWpf/OptimizerWpf.csproj",
     "test": "wpf/OptimizerWpf.Tests/OptimizerWpf.Tests.csproj"
   },
@@ -60,6 +60,9 @@ $apps = @'
 if ($env:UI070_SCOPE -eq 'residual') {
     $apps = @($apps | Where-Object { $_.app -eq 'Kombos' })
     if ($apps.Count -ne 1 -or $apps[0].ref -ne $env:KOMBOS_REF) { throw 'Wrong residual candidate' }
+} elseif ($env:UI070_SCOPE -eq 'gearwin-media') {
+    $apps = @($apps | Where-Object { $_.app -eq 'GearWin' })
+    if ($apps.Count -ne 1) { throw 'Wrong GearWin candidate scope' }
 } elseif ($env:UI070_SCOPE -ne 'full') { throw 'Unknown acceptance scope' }
 $failed = @()
 function Check-Native([string]$message) {
@@ -116,6 +119,22 @@ foreach ($app in $apps) {
                 $testCopies = @(Get-ChildItem "$testDir/bin/Release" -Recurse -Filter Opsis.UI.Wpf.dll)
                 if (!$testCopies.Count) { throw 'Missing stable DLL in test output' }
                 foreach ($copy in $testCopies) { if ((Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $hash) { throw 'Test output DLL differs' } }
+            }
+            if ($label -eq 'GearWin' -and $env:UI070_SCOPE -eq 'gearwin-media') {
+                $env:GEARWIN_TEST_HOST = '1'
+                $env:GEARWIN_UI_SWEEP = Join-Path $evidence 'ui-sweep'
+                $env:GEARWIN_UI_CLICKTHROUGH = '1'
+                try {
+                    dotnet test $app.test -c Release -m:1 --nologo --filter 'FullyQualifiedName~UiSweepTests|FullyQualifiedName~UIAutomationClickThroughTests' --logger 'trx;LogFileName=ui-sweep.trx' --results-directory $evidence --blame-hang-timeout 30m --blame-hang-dump-type none -- xUnit.ParallelizeTestCollections=false
+                    Check-Native 'GearWin UI sweep and clickthrough'
+                    [xml]$ui = Get-Content (Join-Path $evidence 'ui-sweep.trx') -Raw
+                    $u = $ui.TestRun.ResultSummary.Counters
+                    if ([int]$u.total -lt 1 -or [int]$u.passed -ne [int]$u.total) { throw 'Incomplete GearWin UI sweep evidence' }
+                    $record['uiTestsPassed'] = [int]$u.passed
+                } finally {
+                    Remove-Item Env:GEARWIN_UI_SWEEP,Env:GEARWIN_UI_CLICKTHROUGH,Env:GEARWIN_TEST_HOST -ErrorAction SilentlyContinue
+                }
+                $record['scope'] = 'Exact normal build, full desktop tests, UI sweep and clickthrough on Windows 2025; no installer or physical acceptance'
             }
             if ($label -eq 'PGK') {
                 $exe = Get-ChildItem "$projectDir/bin/Release" -Recurse -Filter PGK.Desktop.Wpf.exe | Where-Object { $_.DirectoryName -notmatch '[\\/]ref[\\/]' } | Select-Object -First 1
