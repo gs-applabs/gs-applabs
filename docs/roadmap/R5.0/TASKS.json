@@ -693,7 +693,8 @@
           "role": "consumer-existing-owner",
           "state": "OWNER_APPROVED_RECONCILE_FIRST",
           "scope": "OPSIS only"
-        }
+        },
+        "OWNER-OPS-ISLAND-DOCK-SHELL"
       ],
       "r41CarryForwardIds": [
         "Opsis-O02",
@@ -874,7 +875,8 @@
           "state": "OWNER_APPROVED_RECONCILE_FIRST",
           "scope": "OPSIS only"
         },
-        "OWNER-30-VISUALIZERS"
+        "OWNER-30-VISUALIZERS",
+        "OWNER-OPS-ISLAND-DOCK-SHELL"
       ],
       "integrationResearchIds": [
         "WRI-02",
@@ -2307,7 +2309,10 @@
         "acceptanceEvidence": null
       },
       "r41CarryForwardIds": [],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        "OWNER-OPS-ISLAND-DOCK-SHELL"
+      ]
     },
     {
       "id": "R45-OPS-04",
@@ -2336,7 +2341,10 @@
         "acceptanceEvidence": null
       },
       "r41CarryForwardIds": [],
-      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance."
+      "executionPolicy": "Existing R4.1 residuals first; only verified source deltas after exact admission. Preserve source owner and distinct acceptance.",
+      "ownerAmendments": [
+        "OWNER-OPS-ISLAND-DOCK-SHELL"
+      ]
     },
     {
       "id": "R45-GW-05",
@@ -8426,6 +8434,35 @@
         "sonicMechanism"
       ],
       "certified": false
+    },
+    {
+      "id": "OWNER-OPS-ISLAND-DOCK-SHELL",
+      "ownerAmendment": "2027-01-01",
+      "state": "OWNER_APPROVED_ROADMAP_RECONCILE_FIRST",
+      "workstreams": [
+        "OPS-01",
+        "OPS-04",
+        "R45-OPS-02",
+        "R45-OPS-04"
+      ],
+      "scope": "Optional independent top-centre Dynamic Island, Island Dock, Unified Island and Modular Shell presets in OPSIS Spectrum and Shell OPSIS Spectrum. Optional taskbar/Start replacement only via existing owners; standalone Island remains available without replacement. Existing DeskStrip, ReplacementTaskbar, DesktopLauncher, ShellPicker, ShellAuthorityManager and Recovery Journal reused after exact-source reconciliation. No competing mechanisms or default replacement.",
+      "references": [
+        "https://github.com/sonder-studio/Nectar",
+        "https://github.com/eythaann/Seelen-UI",
+        "https://github.com/septianlesmana/island-shell",
+        "https://github.com/andrealo20/crest",
+        "https://github.com/alztrk/opentaskbar",
+        "https://github.com/SumirSeth/wisp",
+        "https://github.com/N3uralCreativity/WinNotch",
+        "https://github.com/mturan77/DynamicWin_Source",
+        "https://github.com/Joansitoh/lumbak",
+        "https://github.com/RC014/GlassDock",
+        "https://github.com/candiesdoodle/glintbar",
+        "https://github.com/cairoshell/ManagedShell"
+      ],
+      "acceptance": "Verify reference existence, upstream licenses, versions, issues and provenance before reuse. No code or asset import absent compatible rights. Shared OPSIS.UI, per-monitor mixed DPI, accessibility and reduced motion, native app/Store launch, tray, search, previews, widgets, pinning and auto-hide; explicit opt-in, safe shell recovery on crash/sign-out/uninstall, no credential-screen or secure desktop interception, no global hooks reintroduction. Test existing Explorer coexistence and explicit replacement modes separately. Linux implementation remains on hold.",
+      "certified": false,
+      "implemented": false
     }
   ]
 }

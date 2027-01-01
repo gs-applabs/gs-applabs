@@ -1248,3 +1248,7 @@ Spectrum continuation, same immutable HEAD: 20 additional PR heads found in page
 
 **2026-12-31 owner-authorized source/visual development checkpoint:** Media Suite selected provisionally as closest observed Windows release lane under latest owner instruction. Actual code commit 3db2a12, 3 files, read-back verified at canonical branch; prior native/installer receipts remain historical. No CI queued, no installer/release published, no progress overstatement. Portfolio audit remains incomplete as separately documented; development admission is now explicitly authorized by owner.
 Current gate: **EVALUATION_INCOMPLETE**. This audit provides concrete source, release and failure evidence, not the completed full evaluation requested. Update these rows in place with actual current criteria evidence, not another blanket inventory. No product implementation or CI was started in this assessment.
+
+
+### Owner amendment 2027-01-01 — OWNER-OPS-ISLAND-DOCK-SHELL
+Existing OPS-01/OPS-04 and R45-OPS-02/R45-OPS-04: Optional independent top-centre Dynamic Island, Island Dock, Unified Island and Modular Shell presets in OPSIS Spectrum and Shell OPSIS Spectrum. Optional taskbar/Start replacement only via existing owners; standalone Island remains available without replacement. Existing DeskStrip, ReplacementTaskbar, DesktopLauncher, ShellPicker, ShellAuthorityManager and Recovery Journal reused after exact-source reconciliation. No competing mechanisms or default replacement. Research and native acceptance pending; zero completion credit.
