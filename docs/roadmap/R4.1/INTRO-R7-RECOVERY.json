@@ -37,7 +37,23 @@
     "verifiedArchiveOnlyPatches": 7,
     "stagingRun": 50298253144,
     "stagingResult": "success",
-    "applicationActivation": false
+    "applicationActivation": false,
+    "brandingCorrection": {
+      "date": "2027-01-01",
+      "state": "CORRECTED_SOURCE_STAGED_NOT_RENDERED",
+      "sourceArchiveBlob": "508a8ad2ccc88e11177ffd8248afca808894c508",
+      "sourceOverlay": "tools/r7-branding",
+      "unchangedIcoCount": 7,
+      "replacedIco": "a8c0f6b61d61b8f941490fa7c00db294a429e8c8",
+      "spectrumArtwork": "ff6275e2ebe9e30f9b575ef1d34d304c03a558cc",
+      "corporateArtwork": "dff319e73b7417eda10150dc59c15a634dd0221a",
+      "reviewProducts": 9,
+      "blockedProduct": "EnterSoftOne",
+      "rendered": false,
+      "activated": false,
+      "staticAnchorChecks": 24,
+      "isolatedSourceChecks": 15
+    }
   },
   "apps": [
     {
