@@ -1257,3 +1257,24 @@ Current gate: **EVALUATION_INCOMPLETE**. This audit provides concrete source, re
 
 ### Owner amendment 2027-01-01 — OWNER-OPS-ISLAND-DOCK-SHELL
 Existing OPS-01/OPS-04 and R45-OPS-02/R45-OPS-04: Optional independent top-centre Dynamic Island, Island Dock, Unified Island and Modular Shell presets in OPSIS Spectrum and Shell OPSIS Spectrum. Optional taskbar/Start replacement only via existing owners; standalone Island remains available without replacement. Existing DeskStrip, ReplacementTaskbar, DesktopLauncher, ShellPicker, ShellAuthorityManager and Recovery Journal reused after exact-source reconciliation. No competing mechanisms or default replacement. Research and native acceptance pending; zero completion credit.
+
+### 5.11 Portfolio identity and CI refresh — 2027-01-02 (gate still EVALUATION_INCOMPLETE)
+Read-only pass: handoff 2027-01-02 hashes 31/31; bootstrap recovered 12/12 public repositories and every live primary equalled its manifest pin; no queued or in-progress run in any of the 12. No build, test, dispatch, merge or release was performed. Criterion-level acceptance in 5.2–5.4 was NOT re-assessed here.
+
+| Repo | Primary @ HEAD | Latest stable | Latest CI on primary (run / SHA / result) | 5.2 rows (dev) | Open PRs |
+|---|---|---|---|---|---:|
+| Opsis.UI-public | candidate/ui-0.7.0 @ c5968a1 | v0.7.0 | 51488646691 / 78baa56 / PASS | 7 partial, 1 blocked | 1 |
+| Opsis | roadmap/r41-5-spectrum-brand @ 6fe65f9 | v3.0.1.3645 | serial 51483557988 / caea770 / PASS (HEAD one commit later) | 5 partial, 1 blocked, 1 deferred | 64 |
+| OpsisMediaSuite | chatgpt/r41-media-source-closure @ bfdb922 | v3.1.1 | 51910311864 / 338c85f / PASS; APPS note: 53258332908 / 0440b82 / FAIL | 11 partial, 1 blocked | 42 |
+| GearWin | chatgpt/r41-current-source-closure @ f158241 | v7.1.1 | 51909410093 / abb6220 / PASS; APPS note: 53254652134 / ea2df70 / PASS | 5 partial, 1 deferred | 5 |
+| OpsisNewsCrawler | r5/crawler-owner-20261223 @ bb03897 | v0.31.0 | serial 53267642521 / bb03897 / FAIL | 3 partial, 1 deferred | 30 |
+| san-shmera | integration/r5-chronikologio @ e3db4eb | v2.0.0 | 52136625758 / 192d145 / FAIL (older source) | 4 partial | 26 |
+| Kombos | chatgpt/r41-source-closure-51 @ 31ec9ec | v5.0.0 | 52161400223 / cfa28e0 / FAIL (older source) | 4 partial | 2 |
+| EnfiaPro | r5/enfia-pro @ d4c9abb | v3.3.0 | 51493529392 / 3a2c434 / PASS (HEAD one commit later) | 3 partial, 1 blocked | 0 |
+| HELLENIKA | integration/r41-reader-main-reconciled @ 1c26f89 | none (beta v1.1.2) | 51305586527 / 41ad752 / PASS (older source) | 5 partial, 2 blocked | 3 |
+| Pagkosmia-Logotechnia-App | integration/r41-reader-main-reconciled @ ea5d23a | none | 51311883954 / b518e93 / PASS; cover review 51311883996 / FAIL | 6 partial | 5 |
+| gs-applabs | main @ 5ad0c82 | none | 52970544610 / 8552e90 / PASS (site); 53291151737 / f67c49d / FAIL (seasonal art) | 7 partial, 2 blocked | 1 |
+
+Parallel work NOT yet in the primaries (reconcile before any development in these lanes): HELLENIKA `claude/r5-reconciled` 6a2bb195 (Linux reader exports, print options, study tools; 347 commits not in primary, primary has 28 not in it); gs-applabs `feat/r5-web-registers` 9bbfe24 (release history with SHA-256, Linux matrix; 5 commits). The 2026-12-24 session commits for Opsis caea770, Opsis.UI c5968a1, GearWin e665d40, Media ad5220d, Chronikologio fffcb51, Kombos c2eb6c9, EnfiaPro 3a2c434 and News Crawler b853497 are ancestors of the primaries.
+
+Provisional release-nearest reading (not an authorization): ENFIA Pro has no open PRs, PASS one commit behind HEAD and a fixed-but-unreleased defect in v3.3.0 (Settings drop-downs). Code-closable residuals: in-document redaction (R45-ENF-03), Windows High Contrast, 100–200% DPI captures. External gates remain: map geometry, independent legal review, AADE comparison. This differs from the 2027-01-01 owner-directed Media Suite lane in 5.8; the owner decides which applies. Still missing for the 0.4 gate: criterion-level acceptance of current heads, semantic disposition of open PRs, original R4.1 atomic comparison.
